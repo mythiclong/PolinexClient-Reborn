@@ -11,7 +11,7 @@
 - 6 处 `PXDyn` 伪类型强转按原 `checkcast` 类型修正（PiP 渲染器 4 处、PiP 渲染路径 2 处；`IIIlIllIIlIIlll...y()` 的 `Integer/PXDyn` 包装一并还原）。
 - 证据：`.analysis/evidence/r2002-client-startup/manifest.json`（含源码哈希、构建/运行摘要、日志摘录）。
 - R2002/R2003 源码与证据已推送公开仓 `PolinexClient-Reborn/main`（b357e1a，双仓文件 blob 已核对一致）。
-- R2003：`.analysis/tools/fix_pxdyn_casts.py` 按原版 invokevirtual/invokeinterface 接收者类型批量替换 PXDyn 伪强转 178 处（PXDyn 581→403，65 文件）；随后按“接口优先”策略（Collection/Iterator/List/Map/Number/Comparable/String）再修 39 处（403→363），实机复测零错误；无法唯一确定的 172 处保持原样（见 `.analysis/reports/R2003-pxdyn-remaining.json`）；机械替换后编译失败的文件已回退待人工处理；追加的“producer-chain”精度尝试（按表达式来源调用在字节码中配对）也未能通过编译，已放弃，剩余站点须逐处对照原 `checkcast` 人工处理；客户端复测零错误。证据：`.analysis/evidence/r2003-pxdyn-sweep/manifest.json`。
+- R2003：`.analysis/tools/fix_pxdyn_casts.py` 按原版 invokevirtual/invokeinterface 接收者类型批量替换 PXDyn 伪强转 178 处（PXDyn 581→403，65 文件）；随后按“接口优先”策略（Collection/Iterator/List/Map/Number/Comparable/String）再修 39 处（403→362，含两批策略增量），实机复测零错误；无法唯一确定的 172 处保持原样（见 `.analysis/reports/R2003-pxdyn-remaining.json`）；机械替换后编译失败的文件已回退待人工处理；追加的“producer-chain”精度尝试（按表达式来源调用在字节码中配对）也未能通过编译，已放弃，剩余站点须逐处对照原 `checkcast` 人工处理；客户端复测零错误。证据：`.analysis/evidence/r2003-pxdyn-sweep/manifest.json`。
 
 ## 环境备注与构建验证（2026-12-04）
 

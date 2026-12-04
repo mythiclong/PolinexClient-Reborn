@@ -2088,7 +2088,7 @@ public final class IlIIIIIllIllIIllIIlIllIIIlllIIlIIlIlllIIlIllllIllllIlIlllIlIl
                            var27 = var11;
                         }
 
-                        Iterator var13 = ((me.octo.client.PXDyn)var27).iterator();
+                        Iterator var13 = ((java.lang.Iterable)(var27)).iterator();
 
                         label74:
                         while (true) {

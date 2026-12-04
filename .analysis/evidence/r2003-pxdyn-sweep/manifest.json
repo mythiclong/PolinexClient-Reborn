@@ -8,7 +8,9 @@
   "pxdyn_occurrences_after": 403,
   "fixed_sites_committed": 178,
   "ambiguous_left": 173,
-  "files_changed": 65
+  "files_changed": 65,
+  "pxdyn_occurrences_final": 362,
+  "fixed_sites_total": 218
  },
  "build": {
   "tool": "fastjavac.sh",
@@ -30,7 +32,11 @@
  },
  "commits": [
   "21162cd",
-  "de1b72a"
+  "de1b72a",
+  "ec91690",
+  "296b55d",
+  "b25931d",
+  "1854fcf"
  ],
  "acceptance": {
   "compile": "pass",
