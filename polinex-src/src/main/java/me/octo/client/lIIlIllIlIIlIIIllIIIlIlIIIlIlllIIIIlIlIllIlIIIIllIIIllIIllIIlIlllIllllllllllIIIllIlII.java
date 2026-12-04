@@ -140,8 +140,8 @@ public final class lIIlIllIlIIlIIIllIIIlIlIIIlIlllIIIIlIlIllIlIIIIllIIIllIIllIIl
       double var28;
       double var31;
       label43: {
-         double var2 = ((me.octo.client.PXDyn)(Object)(IIlIlllIIlIllIIlIllIlIIllIIlIIlIllIIIIlIIlIIllIllllIllIIIlllIlIlIlIllIIIllIllIllIIIIl.a())).Q();
-         double var4 = ((me.octo.client.PXDyn)(Object)(IIlIlllIIlIllIIlIllIlIIllIIlIIlIllIIIIlIIlIIllIllllIllIIIlllIlIlIlIllIIIllIllIllIIIIl.a())).R();
+         double var2 = ((me.octo.client.lIIlIllIIllIIllllllIllllIIIIIIIllllIIllIIIIlllIllIIIIlIIlIlIllIlIlllIllIlIIIllIIllIll)(IIlIlllIIlIllIIlIllIlIIllIIlIIlIllIIIIlIIlIIllIllllIllIIIlllIlIlIlIllIIIllIllIllIIIIl.a())).Q();
+         double var4 = ((me.octo.client.lIIlIllIIllIIllllllIllllIIIIIIIllllIIllIIIIlllIllIIIIlIIlIlIllIlIlllIllIlIIIllIIllIll)(IIlIlllIIlIllIIlIllIlIIllIIlIIlIllIIIIlIIlIIllIllllIllIIIlllIlIlIlIllIIIllIllIllIIIIl.a())).R();
          double var6 = 1000.0 / var4;
          double var8 = 1000.0 / var2;
          this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
@@ -221,7 +221,7 @@ public final class lIIlIllIlIIlIIIllIIIlIlIIIlIlllIIIIlIlIllIlIIIIllIIIllIIllIIl
       short var10001 = -26060;
       short var10002 = 18314;
       Intrinsics.checkNotNullParameter(var1, "event");
-      if (((me.octo.client.PXDyn)(Object)(IIlIlllIIlIllIIlIllIlIIllIIlIIlIllIIIIlIIlIIllIllllIllIIIlllIlIlIlIllIIIllIllIllIIIIl.b())).ae()) {
+      if (((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(IIlIlllIIlIllIIlIllIlIIllIIlIIlIllIIIIlIIlIIllIllllIllIIIlllIlIlIlIllIIIllIllIllIIIIl.b())).ae()) {
          this.c(false);
       }
    }

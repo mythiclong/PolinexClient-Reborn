@@ -88,7 +88,7 @@ public final class IIIlIllIIlIIlllIllIlIlIllIlIIIIIIlIlllllllIllIlIIIIllIlIlIIlI
             float var10001 = var6.b();
             if (!var2) {
                var10000 = 24.0F + var10001;
-               var10001 = ((me.octo.client.PXDyn)(Object)(lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.a())).ae() ? 4.0F : 0.0F;
+               var10001 = ((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.a())).ae() ? 4.0F : 0.0F;
             }
 
             float var7 = var10000 + var10001;
@@ -104,7 +104,7 @@ public final class IIIlIllIIlIIlllIllIlIlIllIlIIIIIIlIlllllllIllIlIIIIllIlIlIIlI
                3.0F
             );
             if (!var2) {
-               if (((me.octo.client.PXDyn)(Object)(lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.a())).ae()) {
+               if (((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.a())).ae()) {
                   me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
                      var8 + var7 - 2.0F,
                      var4 + 2.0F,
@@ -138,7 +138,7 @@ public final class IIIlIllIIlIIlllIllIlIlIllIlIIIIIIlIlllllllIllIlIIIIllIlIlIIlI
 
    private final List<IIIlIllIIlIIlllIllIlIlIllIlIIIIIIlIlllllllIllIlIIIIllIlIlIIlIIIIIlIIIllIllllIIIIlIIII.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll> y() {
       Object var10 = null; // PX-FIX
-      int var2 = RangesKt.coerceAtLeast(((Integer)((me.octo.client.PXDyn)(Object)(lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.b())).O()).intValue(), 1);
+      int var2 = RangesKt.coerceAtLeast(((me.octo.client.IllIIlIllIIIllIlllllIIlIIIllllIlIllllllIIIllIllIIIIIIIIIIllIIIllIllIlIIllIIlIllIIIIIl)(lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.b())).O(), 1);
       int var10000 = ((lIllIIIlllIllllIIlIlllIIIlIlllllIIllIIlIIIlIllIIlIlIIlllIlllIIllllllIIllllIIIllllIlII.x()) ? 1 : 0);
       List var3 = new ArrayList();
       boolean var1 = (var10000 != 0);
@@ -320,7 +320,7 @@ public final class IIIlIllIIlIIlllIllIlIlIllIlIIIIIIlIlllllllIllIlIIIIllIlIlIIlI
             return 80.0F;
          }
 
-         var10000 = ((me.octo.client.PXDyn)(Object)(lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.a())).ae();
+         var10000 = ((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.a())).ae();
       }
 
       float var3;

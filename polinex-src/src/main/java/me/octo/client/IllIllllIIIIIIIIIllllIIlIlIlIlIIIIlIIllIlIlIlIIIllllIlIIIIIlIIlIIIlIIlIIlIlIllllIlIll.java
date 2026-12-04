@@ -590,7 +590,7 @@ while (true) {
                            var var3x = this;
                            if (var2x == null) {
                               if (this.O() <= 60) {
-                                 throw new RuntimeException("PX-FIX break");
+                                 return; // px-restore r2002: original bytecode returns here (irreducible-bytecode artifact)
                               }
 
                               var3x = this;

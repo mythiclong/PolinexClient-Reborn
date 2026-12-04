@@ -92,7 +92,7 @@ public final class IIIlIIlllIIIIllIIIlIIlllIlIlllIIlIIlllIlIlIlIIllIlIlllllIIIII
          label47: {
             label46: {
                label45: {
-                  String var10 = ((me.octo.client.PXDyn)(Object)(IIIIlllIIlIIIlIIlIllllIllIIIIllIIIlIIIlIIlIllllIIIIIlIIIIIIIIllIlIlIIIllllllIlIIIllII.a())).y();
+                  String var10 = ((me.octo.client.lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII)(IIIIlllIIlIIIlIIlIllllIllIIIIllIIIlIIIlIIlIllllIIIIIlIIIIIIIIllIlIlIIIllllllIlIIIllII.a())).y();
                   int var15 = var10.hashCode();
                   if (var2 == null) {
                      switch (var15) {
@@ -162,8 +162,8 @@ public final class IIIlIIlllIIIIllIIIlIIlllIlIlllIIlIIlllIlIlIlIIllIlIlllllIIIII
          .play(
             SimpleSoundInstance.forUI(
                var1,
-               ((me.octo.client.PXDyn)(Object)(IIIIlllIIlIIIlIIlIllllIllIIIIllIIIlIIIlIIlIllllIIIIIlIIIIIIIIllIlIlIIIllllllIlIIIllII.c())).n(),
-               ((me.octo.client.PXDyn)(Object)(IIIIlllIIlIIIlIIlIllllIllIIIIllIIIlIIIlIIlIllllIIIIIlIIIIIIIIllIlIlIIIllllllIlIIIllII.b())).n()
+               ((me.octo.client.IllIIIIlIlIllllIIIllIllIIIIIlIIllIIIlIIIIllIlIIlIIIIIIIllIIIIIllIlIllIIIIIIlIlllllIII)(IIIIlllIIlIIIlIIlIllllIllIIIIllIIIlIIIlIIlIllllIIIIIlIIIIIIIIllIlIlIIIllllllIlIIIllII.c())).n(),
+               ((me.octo.client.IllIIIIlIlIllllIIIllIllIIIIIlIIllIIIlIIIIllIlIIlIIIIIIIllIIIIIllIlIllIIIIIIlIlllllIII)(IIIIlllIIlIIIlIIlIllllIllIIIIllIIIlIIIlIIlIllllIIIIIlIIIIIIIIllIlIlIIIllllllIlIIIllII.b())).n()
             )
          );
    }

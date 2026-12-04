@@ -381,8 +381,8 @@ public final class IIlllIIIIIlllIIlllIIIllIIIIIIlIlIIlIIIIllIlIIIllIllIlIlIIlIII
          var29 = var26.iterator();
 
          label102:
-         while (((me.octo.client.PXDyn)var29).hasNext()) {
-            Long var35 = (Long)((Pair)((me.octo.client.PXDyn)var29).next()).component1();
+         while (((java.util.Iterator)(var29)).hasNext()) {
+            Long var35 = (Long)((Pair)((java.util.Iterator)(var29)).next()).component1();
             me.octo.client.utils.IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII var70 = me.octo.client.utils.IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
             Intrinsics.checkNotNull(var35);
             BlockPos var71 = var70.e(var35);

@@ -139,7 +139,7 @@ while (true) {
                                     .b()
                                     .j(5);
                                  if (var1 != null) {
-                                    throw new RuntimeException("PX-FIX break");
+                                    return; // px-restore r2002: original bytecode returns here (irreducible-bytecode artifact)
                                  }
                               }
 

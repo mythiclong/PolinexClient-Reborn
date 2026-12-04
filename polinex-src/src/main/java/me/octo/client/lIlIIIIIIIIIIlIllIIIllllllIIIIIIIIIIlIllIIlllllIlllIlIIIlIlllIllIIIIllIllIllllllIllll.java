@@ -107,7 +107,7 @@ public final class lIlIIIIIIIIIIlIllIIIllllllIIIIIIIIIIlIllIIlllllIlllIlIIIlIlll
       this.a(var5 + 64.0F, var8, 28.0F, 28.0F, "D", var1.d());
       var8 += 32.0F;
       boolean var2 = var10000;
-      var10000 = ((me.octo.client.PXDyn)(Object)(IlIllIIlIIIIlllllllIIIlllIlIIIIIIlIIllllllIIlIllIllIlllIllIlIIlIllIlIIlIllIIIIlIIIIlI.a())).ae();
+      var10000 = ((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(IlIllIIlIIIIlllllllIIIlllIlIIIIIIlIIllllllIIlIllIllIlllIllIlIIlIllIlIIlIllIIIIlIIIIlI.a())).ae();
       if (var2) {
          if (var10000) {
             float var9 = (var6 - 4.0F) / 2.0F;
@@ -121,7 +121,7 @@ public final class lIlIIIIIIIIIIlIllIIIllllllIIIIIIIIIIlIllIIlllllIlllIlIIIlIlll
             var8 += 32.0F;
          }
 
-         var10000 = ((me.octo.client.PXDyn)(Object)(IlIllIIlIIIIlllllllIIIlllIlIIIIIIlIIllllllIIlIllIllIlllIllIlIIlIllIlIIlIllIIIIlIIIIlI.b())).ae();
+         var10000 = ((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(IlIllIIlIIIIlllllllIIIlllIlIIIIIIlIIllllllIIlIllIllIlllIllIlIIlIllIlIIlIllIIIIlIIIIlI.b())).ae();
       }
 
       if (var10000) {
@@ -194,12 +194,12 @@ public final class lIlIIIIIIIIIIlIllIIIllllllIIIIIIIIIIlIllIIlllllIlllIlIIIlIlll
    private final float A() {
       float var1 = 6.0F;
       int var2 = 2;
-      if (((me.octo.client.PXDyn)(Object)(IlIllIIlIIIIlllllllIIIlllIlIIIIIIlIIllllllIIlIllIllIlllIllIlIIlIllIlIIlIllIIIIlIIIIlI.a())).ae()) {
+      if (((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(IlIllIIlIIIIlllllllIIIlllIlIIIIIIlIIllllllIIlIllIllIlllIllIlIIlIllIlIIlIllIIIIlIIIIlI.a())).ae()) {
          var2++;
       }
 
       float var3 = var1 * 2 + var2 * 28.0F + (var2 - 1) * 4.0F;
-      if (((me.octo.client.PXDyn)(Object)(IlIllIIlIIIIlllllllIIIlllIlIIIIIIlIIllllllIIlIllIllIlllIllIlIIlIllIlIIlIllIIIIlIIIIlI.b())).ae()) {
+      if (((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(IlIllIIlIIIIlllllllIIIlllIlIIIIIIlIIllllllIIlIllIllIlllIllIlIIlIllIlIIlIllIIIIlIIIIlI.b())).ae()) {
          var3 += 18.0F;
       }
 

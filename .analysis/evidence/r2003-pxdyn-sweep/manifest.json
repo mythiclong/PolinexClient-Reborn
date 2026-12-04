@@ -1,0 +1,45 @@
+{
+ "slice_id": "R2003-pxdyn-sweep",
+ "date_utc": "2026-12-04T07:03:17.885737Z",
+ "tool": ".analysis/tools/fix_pxdyn_casts.py, .analysis/tools/revert_broken_sources.py",
+ "method": "for each ((PXDyn)(Object)(expr)).m / ((PXDyn)var).m site, locate enclosing method in original jar (javap -p -c), take receiver type of the matching invokevirtual/invokeinterface; intersect candidates across overloads; rewrite only when unique; compile and revert files whose mechanical rewrite does not compile",
+ "stats": {
+  "pxdyn_occurrences_before": 581,
+  "pxdyn_occurrences_after": 403,
+  "fixed_sites_committed": 178,
+  "ambiguous_left": 173,
+  "files_changed": 65
+ },
+ "build": {
+  "tool": "fastjavac.sh",
+  "exit_code": 0,
+  "errors": 0
+ },
+ "runtime": {
+  "log": "run_r2003b_pxdyn.log (gitignored)",
+  "world_joined": true,
+  "error_lines": [],
+  "excerpt": [
+   "[14:59:34] [Render thread/INFO] (Polinex) Loaded 170 modules",
+   "[14:59:40] [Render thread/INFO] (Polinex) Initializing Polinex Rendering (pt2).",
+   "[14:59:40] [Render thread/INFO] (Polinex) Loaded config successfully",
+   "[14:59:40] [Render thread/INFO] (Polinex) Picture-in-Picture window opened (854x480 @ 144fps)",
+   "[14:59:44] [Server thread/INFO] (Minecraft) Player628 joined the game",
+   "[15:01:32] [Polinex-Worker-1/INFO] (Polinex) [PNX DEBUG] Config saved successfully"
+  ]
+ },
+ "commits": [
+  "21162cd",
+  "de1b72a"
+ ],
+ "acceptance": {
+  "compile": "pass",
+  "runtime_no_errors": "pass (observed, >2 min in-world)",
+  "behavior_equivalence": "partial: mechanical receiver-type restoration validated by javac; ambiguous sites untouched"
+ },
+ "open_items": [
+  "173 ambiguous PXDyn sites need per-site manual resolution",
+  "reverted files with compile failures need manual cast fixes",
+  "PXDyn occurrences still 403"
+ ]
+}

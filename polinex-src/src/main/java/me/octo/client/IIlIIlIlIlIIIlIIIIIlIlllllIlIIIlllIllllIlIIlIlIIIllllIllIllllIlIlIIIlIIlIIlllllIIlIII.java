@@ -1281,7 +1281,7 @@ public final class IIlIIlIlIlIIIlIIIIIlIlllllIlIIIlllIllllIlIIlIlIIIllllIllIllll
                   label57: {
                      label56: {
                         label80: {
-                           var21 = ((me.octo.client.PXDyn)var20).contains(var18.a());
+                           var21 = ((java.util.ArrayList)(var20)).contains(var18.a());
                            if (var1 != null) {
                               if (((Boolean)(var21))) {
                                  break label80;
@@ -1493,7 +1493,7 @@ public final class IIlIIlIlIlIIIlIIIIIlIlllllIlIIIlllIllllIlIIlIlIIIllllIllIllll
                      break label77;
                   }
 
-                  if (((me.octo.client.PXDyn)var16).isEmpty()) {
+                  if (((java.util.Collection)(var16)).isEmpty()) {
                      return false;
                   }
                }
@@ -1582,7 +1582,7 @@ public final class IIlIIlIlIlIIIlIIIIIlIlllllIlIIIlllIllllIlIIlIlIIIllllIllIllll
                break label62;
             }
 
-            if (((me.octo.client.PXDyn)var10000).isEmpty()) {
+            if (((java.util.Collection)(var10000)).isEmpty()) {
                return false;
             }
          }

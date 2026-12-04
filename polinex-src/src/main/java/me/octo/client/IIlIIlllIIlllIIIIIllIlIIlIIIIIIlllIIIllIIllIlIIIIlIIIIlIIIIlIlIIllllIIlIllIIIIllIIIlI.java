@@ -2468,7 +2468,7 @@ public final class IIlIIlllIIlllIIIIIllIlIIlIIIIIIlllIIIllIIllIlIIIIlIIIIlIIIIlI
             var23 = var5;
          }
 
-         Iterator var7 = ((me.octo.client.PXDyn)var23).iterator();
+         Iterator var7 = ((java.lang.Iterable)(var23)).iterator();
 
          label224:
          while (true) {
@@ -2522,7 +2522,7 @@ public final class IIlIIlllIIlllIIIIIllIlIIlIIIIIIlllIIIllIIllIlIIIIlIIIIlIIIIlI
             var26 = var20;
          }
 
-         Iterator var11 = ((me.octo.client.PXDyn)var26).iterator();
+         Iterator var11 = ((java.lang.Iterable)(var26)).iterator();
 
          label201:
          while (true) {
@@ -2885,7 +2885,7 @@ public final class IIlIIlllIIlllIIIIIllIlIIlIIIIIIlllIIIllIIllIlIIIIlIIIIlIIIIlI
                               var17 = var7;
                            }
 
-                           Iterator var9 = ((me.octo.client.PXDyn)var17).iterator();
+                           Iterator var9 = ((java.lang.Iterable)(var17)).iterator();
 
                            label46:
                            while (true) {

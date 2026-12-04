@@ -2082,7 +2082,7 @@ public final class IIlIlllIlIllIIIlIllllllIIlIIIIIlIIllIllIIlllIllIIllllIlIlIIIl
                      break label86;
                   }
 
-                  if (((me.octo.client.PXDyn)var10000).isEmpty()) {
+                  if (((java.util.Collection)(var10000)).isEmpty()) {
                      var9 = false;
                      break label94;
                   }
@@ -2091,7 +2091,7 @@ public final class IIlIlllIlIllIIIlIllllllIIlIIIIIlIIllIllIIlllIllIIllllIlIlIIIl
                var10000 = var2;
             }
 
-            Iterator var4 = ((me.octo.client.PXDyn)var10000).iterator();
+            Iterator var4 = ((java.lang.Iterable)(var10000)).iterator();
 
             label65:
             while (true) {
@@ -2228,7 +2228,7 @@ public final class IIlIlllIlIllIIIlIllllllIIlIIIIIlIIllIllIIlllIllIIllllIlIlIIIl
                   break label150;
                }
 
-               if (((me.octo.client.PXDyn)var19).isEmpty()) {
+               if (((java.util.Collection)(var19)).isEmpty()) {
                   var18 = (short)((0 != 0) ? 1 : 0);
                   break label155;
                }
@@ -2237,7 +2237,7 @@ public final class IIlIlllIlIllIIIlIllllllIIlIIIIIlIIllIllIIlllIllIIllllIlIlIIIl
             var19 = var5;
          }
 
-         Iterator var7 = ((me.octo.client.PXDyn)var19).iterator();
+         Iterator var7 = ((java.lang.Iterable)(var19)).iterator();
 
          label141:
          while (true) {

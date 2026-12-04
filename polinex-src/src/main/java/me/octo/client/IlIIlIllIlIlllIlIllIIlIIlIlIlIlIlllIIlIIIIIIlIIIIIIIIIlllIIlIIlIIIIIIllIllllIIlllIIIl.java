@@ -2103,8 +2103,8 @@ public final class IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlI
       Object var9 = var4.iterator();
 
       while (true) {
-         if (((me.octo.client.PXDyn)var9).hasNext()) {
-            Object var10 = ((me.octo.client.PXDyn)var9).next();
+         if (((java.util.Iterator)(var9)).hasNext()) {
+            Object var10 = ((java.util.Iterator)(var9)).next();
             IIIlIIlIIlIIlllllIIIIlllIllllllllIIIIlllIIlIIIllIlIIIIIlllIllIIllIlIlIlIIlIIIlIllIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var12 = (IIIlIIlIIlIIlllllIIIIlllIllllllllIIIIlllIIlIIIllIlIIIIIlllIllIIllIlIlIlIIlIIIlIllIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)var10;
             boolean var13 = false;
             var37 = this.i();
@@ -2181,7 +2181,7 @@ public final class IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlI
                      continue;
                   }
 
-                  ((me.octo.client.PXDyn)var9).add(var30);
+                  ((java.util.Collection)(var9)).add(var30);
                }
 
                if (var1 == null) {
@@ -2225,7 +2225,7 @@ public final class IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlI
                   continue;
                }
 
-               ((me.octo.client.PXDyn)var9).add(var31);
+               ((java.util.Collection)(var9)).add(var31);
             }
 
             if (var1 == null) {
@@ -2250,20 +2250,20 @@ public final class IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlI
       label169: {
          label170: {
             var21 = var6.iterator();
-            boolean var48 = ((me.octo.client.PXDyn)var21).hasNext();
+            boolean var48 = ((java.util.Iterator)(var21)).hasNext();
             if (var1 != null) {
                if (!var48) {
                   var10000 = null;
                   break label169;
                }
 
-               var9 = ((me.octo.client.PXDyn)var21).next();
+               var9 = ((java.util.Iterator)(var21)).next();
                var10000 =((String)( var21));
                if (var1 == null) {
                   break label170;
                }
 
-               var48 = ((me.octo.client.PXDyn)var21).hasNext();
+               var48 = ((java.util.Iterator)(var21)).hasNext();
             }
 
             if (!var48) {
@@ -2280,7 +2280,7 @@ public final class IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlI
 
          label82:
          while (true) {
-            Object var29 = ((me.octo.client.PXDyn)var21).next();
+            Object var29 = ((java.util.Iterator)(var21)).next();
             IIIlIIlIIlIIlllllIIIIlllIllllllllIIIIlllIIlIIIllIlIIIIIlllIllIIllIlIlIlIIlIIIlIllIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var32 = (IIIlIIlIIlIIlllllIIIIlllIllllllllIIIIlllIIlIIIllIlIIIIIlllIllIIllIlIlIlIIlIIIlIllIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)var29;
             boolean var35 = false;
             double var33 = this.b(var32);
@@ -2289,7 +2289,7 @@ public final class IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlI
                var25 = var33;
             }
 
-            while (!(Boolean)((me.octo.client.PXDyn)var21).hasNext()) {
+            while (!(Boolean)((java.util.Iterator)(var21)).hasNext()) {
                if (var1 != null) {
                   var10000 = (String)var9;
                   break label82;

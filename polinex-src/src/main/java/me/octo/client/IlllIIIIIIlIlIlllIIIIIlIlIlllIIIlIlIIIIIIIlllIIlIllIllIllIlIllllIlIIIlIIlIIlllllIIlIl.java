@@ -62,7 +62,7 @@ public final class IlllIIIIIIlIlIlllIIIIIlIlIlllIIIlIlIIIIIIIlllIIlIllIllIllIlIl
                   me.octo.client.utils.IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl var6 = me.octo.client.utils.IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
                   BlockPos var10001 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
                      .r();
-                  int var10002 = ((me.octo.client.PXDyn)(Object)(IIIlIIIIIlllIlllllllIlIlIllllIlIlIIllIllIIIIIlIlIlIlIIlIllIlIIlIlIIIllIllIlIlIllIIlll.b())).M();
+                  int var10002 = ((me.octo.client.IllIIlIllIIIllIlllllIIlIIIllllIlIllllllIIIllIllIIIIIIIIIIllIIIllIllIlIIllIIlIllIIIIIl)(IIIlIIIIIlllIlllllllIlIlIllllIlIlIIllIllIIIIIlIlIlIlIIlIllIlIIlIlIIIllIllIlIlIllIIlll.b())).M();
                   lIlIlIlIlllIlIlIllIIIllIIIllIIlIlIlIllllIIlIlIIIIIIIIlIIlIlIlIllllllIllllIIIlIIIIIlII var10003 = IIIlIIIIIlllIlllllllIlIlIllllIlIlIIllIllIIIIIlIlIlIlIIlIllIlIIlIlIIIllIllIlIlIllIIlll.a();
                   short var10004 = 4166;
                   short var10005 = -3831;
@@ -132,7 +132,7 @@ public final class IlllIIIIIIlIlIlllIIIIIlIlIlllIIIlIlIIIIIIIlllIIlIllIllIllIlIl
                double var4 = var3.getX();
                double var6 = var3.getY() + var3.getEyeHeight();
                double var8 = var3.getZ();
-               int var13 = ((me.octo.client.PXDyn)(Object)(IIIlIIIIIlllIlllllllIlIlIllllIlIlIIllIllIIIIIlIlIlIlIIlIllIlIIlIlIIIllIllIlIlIllIIlll.b())).M();
+               int var13 = ((me.octo.client.IllIIlIllIIIllIlllllIIlIIIllllIlIllllllIIIllIllIIIIIIIIIIllIIIllIllIlIIllIIlIllIIIIIl)(IIIlIIIIIlllIlllllllIlIlIllllIlIlIIllIllIIIIIlIlIlIlIIlIllIlIIlIlIIIllIllIlIlIllIIlll.b())).M();
                boolean var14 = false;
                double var10 = var13 * var13;
 

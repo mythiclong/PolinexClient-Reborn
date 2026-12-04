@@ -4040,7 +4040,7 @@ public final class lllIllIlllIllIllIlIIIlIIlIIIllIIIlIIllllllllIIlIIIIIlIIIlIllI
                               var20 = var8;
                            }
 
-                           double var9 = ((me.octo.client.PXDyn)(Object)(var20.a())).distToCenterSqr(var5);
+                           double var9 = ((net.minecraft.core.BlockPos)(var20.a())).distToCenterSqr(var5);
                            double var21 = var2 - var9;
                            if (var4 != null) {
                               if (var21 < 16.0) {

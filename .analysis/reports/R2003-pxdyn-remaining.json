@@ -1,0 +1,1184 @@
+{
+ "count": 172,
+ "items": [
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIIIIIIIIIIIIlIllllIIllIllIIlllIIlIIlIlIIlIlIIllIIIIlIlIlllllllIlIIlIIlIlllllIIIIlIll.java",
+   "method": "g",
+   "call": "a",
+   "candidates": [
+    "me/octo/client/lIllllIlIlIlIlIIIlIlIllIIlIIIlIIIIIllllIllllIIlIllIlIIllIlIlIIIllllIllIIlIIIlllIIllII",
+    "me/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIIIIIIIIIIIIlIllllIIllIllIIlllIIlIIlIlIIlIlIIllIIIIlIlIlllllllIlIIlIIlIlllllIIIIlIll.java",
+   "method": "g",
+   "call": "b",
+   "candidates": [
+    "me/octo/client/IlIIIlIIIlIIIlIIlIIllIIIIlIllIllIlIlIIllllIIlIIIIIllIIIlIlllIIIlIIllIllIlIlllIllIllIl",
+    "me/octo/client/lIllllIlIlIlIlIIIlIlIllIIlIIIlIIIIIllllIllllIIlIllIlIIllIlIlIIIllllIllIIlIIIlllIIllII",
+    "me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIIIIIllIllIlIlllIlllIIIlllIIIlllllIIllllIIIIlIIlIlIIllIIllIllllllllIIIllllIIlIlllIIl.java",
+   "method": "b",
+   "call": "b",
+   "candidates": [
+    "me/octo/client/lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll",
+    "me/octo/client/utils/IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIIIIIllIllIlIlllIlllIIIlllIIIlllllIIllllIIIIlIIlIlIIllIIllIllllllllIIIllllIIlIlllIIl.java",
+   "method": "c",
+   "call": "d",
+   "candidates": [
+    "me/octo/client/lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll",
+    "me/octo/client/lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIIIlllllllIlIlIlllIlIIllIlIlllllIlIIlIIIIllllIIIllIlIIlIIIlIIIIlIlIlIlIlllIIlllIllll.java",
+   "method": "a",
+   "call": "a",
+   "candidates": [
+    "me/octo/client/IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+    "me/octo/client/lllIIllIllIIllIlIIIllllIllllIlIIllIlIllllIIlIlIlIlllIIlIlIlIIllIIlIIlllIIIIlIlllIIlIl",
+    "me/octo/client/utils/IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII",
+    "me/octo/client/utils/IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllllIlllIlIIlIllIIIlIIIlIlIl"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.java",
+   "method": "a",
+   "call": "b",
+   "candidates": [
+    "me/octo/client/lIlIllIIlIlllllIIlIllIIllIlllIlllllIlIIlllllIllIIIllIIlllIIIllIlIIIIllllllIlIllIIIIIl",
+    "me/octo/client/llIllIIIlIIlIIIlIlllIIIlIlllIllIllIIIIllllIIllllIlIIlIlllIIIlIlIlIIlIlIIIlIIllllIIIII"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIIlIIllIIllIIIlIIllIIIllIIlIllIlllIIIlIlIIIIIlllIIllIIIllIllIIIIlIIIIIIlIIlIIIlIlIll.java",
+   "method": "a",
+   "call": "intValue",
+   "candidates": [
+    "java/lang/Integer",
+    "java/lang/Number"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIIllIlIIllIIlIlllIIIIlllllIllIlIIIIlIIIlIlIIIlIllIllIIlIIllIIIIllIIlIllIlIIllIllIIll.java",
+   "method": "a",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIlIIlIlIlIIIlIIIIIlIlllllIlIIIlllIllllIlIIlIlIIIllllIllIllllIlIlIIIlIIlIIlllllIIlIII.java",
+   "method": "u",
+   "call": "a",
+   "candidates": [
+    "me/octo/client/IIIlIIlIIlIIlllllIIIIlllIllllllllIIIIlllIIlIIIllIlIIIIIlllIllIIllIlIlIlIIlIIIlIllIlll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+    "me/octo/client/utils/IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl",
+    "me/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI",
+    "me/octo/client/utils/lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI",
+    "me/octo/client/utils/player/IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll",
+    "me/octo/client/utils/player/llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIlIIlIlIlIIIlIIIIIlIlllllIlIIIlllIllllIlIIlIlIIIllllIllIllllIlIlIIIlIIlIIlllllIIlIII.java",
+   "method": "E",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/Collection",
+    "java/util/List"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIlIIlIlIlIIIlIIIIIlIlllllIlIIIlllIllllIlIIlIlIIIllllIllIllllIlIlIIIlIIlIIlllllIIlIII.java",
+   "method": "E",
+   "call": "iterator",
+   "candidates": [
+    "java/lang/Iterable",
+    "java/util/List"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIlIIlIlIlIIIlIIIIIlIlllllIlIIIlllIllllIlIIlIlIIIllllIllIllllIlIlIIIlIIlIIlllllIIlIII.java",
+   "method": "E",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/Collection",
+    "java/util/List"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIlIIlIlIlIIIlIIIIIlIlllllIlIIIlllIllllIlIIlIlIIIllllIllIllllIlIlIIIlIIlIIlllllIIlIII.java",
+   "method": "E",
+   "call": "iterator",
+   "candidates": [
+    "java/lang/Iterable",
+    "java/util/List"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.java",
+   "method": "c",
+   "call": "a",
+   "candidates": [
+    "me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl",
+    "me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIlIIlllIIlllIIIIIllIlIIlIIIIIIlllIIIllIIllIlIIIIlIIIIlIIIIlIlIIllllIIlIllIIIIllIIIlI.java",
+   "method": "aC",
+   "call": "ordinal",
+   "candidates": [
+    "me/octo/client/IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI",
+    "me/octo/client/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI",
+    "me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIlIIlllIIlllIIIIIllIlIIlIIIIIIlllIIIllIIllIlIIIIlIIIIlIIIIlIlIIllllIIlIllIIIIllIIIlI.java",
+   "method": "M",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/ArrayList",
+    "java/util/Collection"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIlIIlllIIlllIIIIIllIlIIlIIIIIIlllIIIllIIllIlIIIIlIIIIlIIIIlIlIIllllIIlIllIIIIllIIIlI.java",
+   "method": "M",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/ArrayList",
+    "java/util/Collection"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIlIIlllIIlllIIIIIllIlIIlIIIIIIlllIIIllIIllIlIIIIlIIIIlIIIIlIlIIllllIIlIllIIIIllIIIlI.java",
+   "method": "bt",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/Collection",
+    "net/minecraft/world/item/ItemStack"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIlIllIllIlIIIIIllIlIllIIIIIIlIIIlllIIIlIllIIlIIIllIlIIIIIlIllIlllIIlIlllllIllIIlllII.java",
+   "method": "a",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIllIIIIlllIIIlIIllIIIIIIIIlIlIlllIlIllIIllllIlIIIlIlIIIllIllIlllllIlllllIlIIIlIIllll.java",
+   "method": "IIllIIIIlllIIIlIIllIIIIIIIIlIlIlllIlIllIIllllIlIIIlIlIIIllIllIlllllIlllllIlIIIlIIllll",
+   "call": "b",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IIllIIIIlllIIIlIIllIIIIIIIIlIlIlllIlIllIIllllIlIIIlIlIIIllIllIlllllIlllllIlIIIlIIllll.java",
+   "method": "IIllIIIIlllIIIlIIllIIIIIIIIlIlIlllIlIllIIllllIlIIIlIlIIIllIllIlllllIlllllIlIIIlIIllll",
+   "call": "b",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIIIIllIllIIllIIlIllIIIlllIIlIIlIlllIIlIllllIllllIlIlllIlIllIIIIIlIIlllllllIIllIlII.java",
+   "method": "bp",
+   "call": "iterator",
+   "candidates": [
+    "java/lang/Iterable",
+    "java/util/List"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIIlIlIlIIIlIIIIlIlllIlllIlIIlIllIlIIllIIIllIlIlIlIIIIIllIlllIIlIlIIIllIllIIllllllI.java",
+   "method": "b",
+   "call": "al",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIIlllllllIIIIIIlIIllllIlIlIllIIlIIlIlIIIlllIIllllIlIlIIIIllIlllIIIIIlllIIlIlIllIlI.java",
+   "method": "IlIIIlllllllIIIIIIlIIllllIlIlIllIIlIIlIlIIIlllIIllllIlIlIIIIllIlllIIIIIlllIIlIlIllIlI",
+   "call": "b",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIIIIIllIlIlllllllllIllIlIIIlIIllllllIlllIIllIllIlIIlIIllllllllllIIlllIlllIllllll.java",
+   "method": "a",
+   "call": "c",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIIIIllIlIIIllllIIlIIIIIIlIlIIlIllIIIIIIllllllllIlIlIllIIIIIIIIIlIIIlIIlIIlIlIIII.java",
+   "method": "d",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIIIIllIlIIIllllIIlIIIIIIlIlIIlIllIIIIIIllllllllIlIlIllIIIIIIIIIlIIIlIIlIIlIlIIII.java",
+   "method": "d",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIIIIllIlIIIllllIIlIIIIIIlIlIIlIllIIIIIIllllllllIlIlIllIIIIIIIIIlIIIlIIlIIlIlIIII.java",
+   "method": "d",
+   "call": "a",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlIIlIIIIIIllIllllIIlllIIIl.java",
+   "method": "A",
+   "call": "distanceToSqr",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlIIlIIIIIIllIllllIIlllIIIl.java",
+   "method": "a",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlIIlIIIIIIllIllllIIlllIIIl.java",
+   "method": "a",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlIIlIIIIIIllIllllIIlllIIIl.java",
+   "method": "a",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlIIlIIIIIIllIllllIIlllIIIl.java",
+   "method": "a",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlIIlIIIIIIllIllllIIlllIIIl.java",
+   "method": "a",
+   "call": "contains",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlIIlIIIIIIllIllllIIlllIIIl.java",
+   "method": "b",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlIllIlIlllIlIllIIlIIlIlIlIlIlllIIlIIIIIIlIIIIIIIIIlllIIlIIlIIIIIIllIllllIIlllIIIl.java",
+   "method": "b",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI.java",
+   "method": null,
+   "call": "toArray",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IllIIIIllIlIlIllllllllIIllIIllIIlllIllIlllIlIIIIlIIlIIlIlllllIlllIlllIIllIIllIIIlIlll.java",
+   "method": "aD",
+   "call": "a",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IllIIlIIlIlIIllIIIlIIIIlIIllIIIlllllIIlllIIIllIIlllIlllIIIIlIIlllIlIllIIIIllIIlllIlll.java",
+   "method": "a",
+   "call": "a",
+   "candidates": [
+    "me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl",
+    "me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IllIlIIIIIIlIIIlllllIlIlIIIllllIllIlIllllIIIlIllllIIllllIIIlIIllIIIIIlIIIlllllIIIIIIl.java",
+   "method": "aC",
+   "call": "c",
+   "candidates": [
+    "me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll",
+    "me/octo/client/utils/llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IllIllIlIIIIIIIIIIIlllIIlIlllIllIIllIlllIIlIlIIllllIIllIIIllIIIIllIIIllllllIllIlIllIl.java",
+   "method": "a",
+   "call": "a",
+   "candidates": [
+    "me/octo/client/IIIIIIIIIIlllIIIIlIllIlIllIIlIlllIIIllIllIlllllIllIlIlIIlIIIlIllIIllIIlIlIIlIllIllIIl",
+    "me/octo/client/IlIlllIIllllllIIIIIlIIllllIlIlIIllllIIIIlIlIIlIIIIlIIIlllIlIIIllIlIlIIllllIllllIlIllI",
+    "me/octo/client/lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl",
+    "me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI",
+    "me/octo/client/utils/player/llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IllIllIlIIIIIIIIIIIlllIIlIlllIllIIllIlllIIlIlIIllllIIllIIIllIIIIllIIIllllllIllIlIllIl.java",
+   "method": "b",
+   "call": "a",
+   "candidates": [
+    "me/octo/client/IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIllIIIlllllIIllIlIlIIlllllI",
+    "me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI",
+    "me/octo/client/utils/player/llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IllIllIlIIIIIllIlIlIlIIIIllllIIIllllIllIIlllIIlIllIllIlllIIllIIlIlllllIIlIIllllIlIlll.java",
+   "method": "a",
+   "call": "a",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IllIlllIllIIlIIlIllllIlIIIIlIlllIIIlllIIlIllIlIIIIIlIllIlllIlllIlIIIIIlIllIIIlIllIIII.java",
+   "method": "aC",
+   "call": "d",
+   "candidates": [
+    "me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll",
+    "me/octo/client/utils/IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlIlIllllIlIllIIlIIIllIlIll"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.java",
+   "method": "a",
+   "call": "invoke",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.java",
+   "method": null,
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.java",
+   "method": "a",
+   "call": "n",
+   "candidates": [
+    "me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI",
+    "me/octo/client/utils/player/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIIlllIIlIlIllllIllIIIllIIlIllIlllIIllllIIlIlIIIIIIlllllllIlIlllllIlIIlIIlIIIIlIIlII.java",
+   "method": "a",
+   "call": "getItem",
+   "candidates": [
+    "net/minecraft/world/entity/player/Inventory",
+    "net/minecraft/world/item/ItemStack"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.java",
+   "method": null,
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIlIllllIIlIlIlIlllIIlIIIllIIIIlIIllIIIlIIlIllIIIlllIlIlllIlIlllIIllIllIIlIIIllllIll.java",
+   "method": "a",
+   "call": "a",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIlIlllllllllIlllIIIllIIIlIlIIllIllIllIlIIlIlllllIllllIIIlIIlIIlIllIlIlllIIlIllllIll.java",
+   "method": "b",
+   "call": "iterator",
+   "candidates": [
+    "java/lang/Iterable",
+    "java/util/List"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIlIlllllllllIlllIIIllIIIlIlIIllIllIllIlIIlIlllllIllllIIIlIIlIIlIllIlIlllIIlIllllIll.java",
+   "method": "b",
+   "call": "c",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIllllIIllIllIIIlIIIlIlIIIIlI.java",
+   "method": "oreTickOriginal",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIllllIIllIllIIIlIIIlIlIIIIlI.java",
+   "method": "oreTickOriginal",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIllllIIllIllIIIlIIIlIlIIIIlI.java",
+   "method": "oreTickOriginal",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIllllIIllIllIIIlIIIlIlIIIIlI.java",
+   "method": "oreTickOriginal",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIllllIIllIllIIIlIIIlIlIIIIlI.java",
+   "method": "oreTickOriginal",
+   "call": "k",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIllllIIllIllIIIlIIIlIlIIIIlI.java",
+   "method": "oreTickOriginal",
+   "call": "b",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIllllIIllIllIIIlIIIlIlIIIIlI.java",
+   "method": "oreTickOriginal",
+   "call": "c",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIllllIIllIllIIIlIIIlIlIIIIlI.java",
+   "method": "oreTickOriginal",
+   "call": "j",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIllllIIllIllIIIlIIIlIlIIIIlI.java",
+   "method": "M",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/ArrayList",
+    "java/util/Collection"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIllllIIllIllIIIlIIIlIlIIIIlI.java",
+   "method": "M",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/ArrayList",
+    "java/util/Collection"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIlIIIIIIIIIIIlIIIlIlIIlIlllIllIlIlIIIlIlIlIlIIllIllIIlIIIIlllllIllIllIllI.java",
+   "method": "aC",
+   "call": "d",
+   "candidates": [
+    "me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll",
+    "me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIlIIIIIIIIIIIlIIIlIlIIlIlllIllIlIlIIIlIlIlIlIIllIllIIlIIIIlllllIllIllIllI.java",
+   "method": "aC",
+   "call": "k",
+   "candidates": [
+    "me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll",
+    "me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIlIIIIIIIIIIIlIIIlIlIIlIlllIllIlIlIIIlIlIlIlIIllIllIIlIIIIlllllIllIllIllI.java",
+   "method": "a",
+   "call": "b",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIIllllIIlIIIIIIIIIIIlIIIlIlIIlIlllIllIlIlIIIlIlIlIlIIllIllIIlIIIIlllllIllIllIllI.java",
+   "method": "a9",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/Collection",
+    "net/minecraft/world/item/ItemStack"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.java",
+   "method": "llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+   "call": "al",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.java",
+   "method": "llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+   "call": "al",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.java",
+   "method": "llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+   "call": "q",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.java",
+   "method": "llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+   "call": "q",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.java",
+   "method": "llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+   "call": "q",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIlllIIIIIIIIllIIlIllIIIIIIlllIIIIIIlllIlIIlIIlIlIlIIlIIIlllIllIllIllIIIIlllIIIIlIII.java",
+   "method": "bt",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/ArrayList",
+    "java/util/Collection"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIlllIIIIIIIIllIIlIllIIIIIIlllIIIIIIlllIlIIlIIlIlIlIIlIIIlllIllIllIllIIIIlllIIIIlIII.java",
+   "method": "bD",
+   "call": "g",
+   "candidates": [
+    "me/octo/client/IllllllllllIIIIlIlllllllllllIllllIlIIIllIIlIIlIIIlIIlIIIlllIlIllIIIIlIIlllIllIlIllIlI",
+    "me/octo/client/utils/player/lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIlllIIIIIIIIllIIlIllIIIIIIlllIIIIIIlllIlIIlIIlIlIlIIlIIIlllIllIllIllIIIIlllIIIIlIII.java",
+   "method": "bL",
+   "call": "f",
+   "candidates": [
+    "me/octo/client/IllllllllllIIIIlIlllllllllllIllllIlIIIllIIlIIlIIIlIIlIIIlllIlIllIIIIlIIlllIllIlIllIlI",
+    "me/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.java",
+   "method": "g",
+   "call": "getFirst",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.java",
+   "method": "g",
+   "call": "getSecond",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.java",
+   "method": "b",
+   "call": "add",
+   "candidates": [
+    "java/util/ArrayList",
+    "java/util/List"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIIlllIIIIlIlIlIIlIlIIIIllIIIIllIlIIllIIlIllIllllllllllllIlllIlIlllIIIllIlIIllIIIIIIl.java",
+   "method": "a",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIlIIlIIlllIlIlIlllIlllIIIIlllIlIIIIIllIllllIllIIIIIIlIlIIIIIIIlllIIllIIIllIIIllIIIlI.java",
+   "method": "g",
+   "call": "c",
+   "candidates": [
+    "me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll",
+    "me/octo/client/utils/IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIlIIlIIlllIlIlIlllIlllIIIIlllIlIIIIIllIllllIllIIIIIIlIlIIIIIIIlllIIllIIIllIIIllIIIlI.java",
+   "method": "b",
+   "call": "iterator",
+   "candidates": [
+    "java/lang/Iterable",
+    "java/util/List"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIlIIlIIlllIlIlIlllIlllIIIIlllIlIIIIIllIllllIllIIIIIIlIlIIIIIIIlllIIllIIIllIIIllIIIlI.java",
+   "method": "b",
+   "call": "a",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIlIIlIIlllIlIlIlllIlllIIIIlllIlIIIIIllIllllIllIIIIIIlIlIIIIIIIlllIIllIIIllIIIllIIIlI.java",
+   "method": "b",
+   "call": "a",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIlIIlIIlllIlIlIlllIlllIIIIlllIlIIIIIllIllllIllIIIIIIlIlIIIIIIIlllIIllIIIllIIIllIIIlI.java",
+   "method": "b",
+   "call": "iterator",
+   "candidates": [
+    "java/lang/Iterable",
+    "java/util/List"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIllIIIllIllllllIIIIIlIIIIIlIllIIlllIllIIllIlIIIIIIIlIlllIlIIIllIIlIlIIIIIIlIlIIlIIlI.java",
+   "method": "a",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIllIIIllIllllllIIIIIlIIIIIlIllIIlllIllIIllIlIIIIIIIlIlllIlIIIllIIlIlIIIIIIlIlIIlIIlI.java",
+   "method": "a",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIllIIIllllIIIlIllIlllllIlIlIIlIIlIlIIlIlIlIIIIIIIIIIIlllIllIIllIlIlIIlIIIIlllllIIIlI.java",
+   "method": "a",
+   "call": "ae",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIllIIIllllIIIlIllIlllllIlIlIIlIIlIlIIlIlIlIIIIIIIIIIIlllIllIIllIlIlIIlIIIIlllllIIIlI.java",
+   "method": "a",
+   "call": "ae",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIllIlIIIIIIIlIIIIIIllIlIlIIlllllllllllIIIIIIllIlIIlIIlllIIIIIlIlllllIlllIlIIIlIllllI.java",
+   "method": "a",
+   "call": "g",
+   "candidates": [
+    "me/octo/client/utils/player/lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI",
+    "me/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIllIlIIIIIIIlIIIIIIllIlIlIIlllllllllllIIIIIIllIlIIlIIlllIIIIIlIlllllIlllIlIIIlIllllI.java",
+   "method": "a",
+   "call": "a",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIllIlIIIIIIIlIIIIIIllIlIlIIlllllllllllIIIIIIllIlIIlIIlllIIIIIlIlllllIlllIlIIIlIllllI.java",
+   "method": "a",
+   "call": "b",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.java",
+   "method": "d",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/Collection",
+    "java/util/List"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIIIIlllllllIlIIllllllIIIIlIlIlIlllllIlllllIlIlIlIlIIIIlIlIIIIlIllIIlllllIIllIIlIll.java",
+   "method": "M",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/ArrayList",
+    "java/util/Collection"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIIIllllIIIIlIIIlIlllllIllllIlIlIlIlIlIlIIlIIIllllIIlIllllIIlIlllIlIlIlIIIlllllIlll.java",
+   "method": "G",
+   "call": "Q",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIIIllllIIIIlIIIlIlllllIllllIlIlIlIlIlIlIIlIIIllllIIlIllllIIlIlllIlIlIlIIIlllllIlll.java",
+   "method": "B",
+   "call": "Q",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIIIllllIIIIlIIIlIlllllIllllIlIlIlIlIlIlIIlIIIllllIIlIllllIIlIlllIlIlIlIIIlllllIlll.java",
+   "method": "a",
+   "call": "Q",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIIIllllIIIIlIIIlIlllllIllllIlIlIlIlIlIlIIlIIIllllIIlIllllIIlIlllIlIlIlIIIlllllIlll.java",
+   "method": "A",
+   "call": "Q",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIlIIIlIIIlIllIlIllIIlIIlIlllIIIIlIIlIIIllIlIlIlIIIllllIllIIIllllIIIIIllIllIIllllll.java",
+   "method": "ah",
+   "call": "q",
+   "candidates": [
+    "me/octo/client/IIlIlllIIIIIlIIIIIIIIlllIIlllIIIIllllIIIlllIlIlIIllIlllIllIIIlIIIlIllIIIlIIllIIIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+    "me/octo/client/IllIIIIlIlIllllIIIllIllIIIIIlIIllIIIlIIIIllIlIIlIIIIIIIllIIIIIllIlIllIIIIIIlIlllllIII"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIlllIIlIIIIlIIIIllIIIIlIlllIllIlllIIIIlIlllIlIIllIlIIIllllllIIIlIIIIlIIlIlIlIllllI.java",
+   "method": "aD",
+   "call": "ordinal",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIlllIIlIIIIlIIIIllIIIIlIlllIllIlllIIIIlIlllIlIIllIlIIIllllllIIIlIIIIlIIlIlIlIllllI.java",
+   "method": "aD",
+   "call": "b",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIlllIIlIIIIlIIIIllIIIIlIlllIllIlllIIIIlIlllIlIIllIlIIIllllllIIIlIIIIlIIlIlIlIllllI.java",
+   "method": "aD",
+   "call": "j",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIlllIIlIIIIlIIIIllIIIIlIlllIllIlllIIIIlIlllIlIIllIlIIIllllllIIIlIIIIlIIlIlIlIllllI.java",
+   "method": "aD",
+   "call": "c",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIlllIIlIIIIlIIIIllIIIIlIlllIllIlllIIIIlIlllIlIIllIlIIIllllllIIIlIIIIlIIlIlIlIllllI.java",
+   "method": "aD",
+   "call": "b",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIlllIIlIIIIlIIIIllIIIIlIlllIllIlllIIIIlIlllIlIIllIlIIIllllllIIIlIIIIlIIlIlIlIllllI.java",
+   "method": "aD",
+   "call": "j",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIlllIIlIIIIlIIIIllIIIIlIlllIllIlllIIIIlIlllIlIIllIlIIIllllllIIIlIIIIlIIlIlIlIllllI.java",
+   "method": "ba",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIIlllIIlIIIIlIIIIllIIIIlIlllIllIlllIIIIlIlllIlIIllIlIIIllllllIIIlIIIIlIIlIlIlIllllI.java",
+   "method": "ba",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIlIlIIlIIlIlIllIIIIIIIIlIIIIlIIlIIllllllIIIllIIllllIlIlllIIIIllIIIIlllllIlIIllllIIl.java",
+   "method": "etherwarpTickOriginal",
+   "call": "a",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llIlIlIIlIIlIlIllIIIIIIIIlIIIIlIIlIIllllllIIIllIIllllIlIlllIIIIllIIIIlllllIlIIllllIIl.java",
+   "method": "etherwarpTickOriginal",
+   "call": "f",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lllIllIlllIllIllIlIIIlIIlIIIllIIIlIIllllllllIIlIIIIIlIIIlIllIIlIlIllIllIIlIIIIllIlIIl.java",
+   "method": "aD",
+   "call": "d",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lllIllIlllIllIllIlIIIlIIlIIIllIIIlIIllllllllIIlIIIIIlIIIlIllIIlIlIllIllIIlIIIIllIlIIl.java",
+   "method": "aD",
+   "call": "k",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lllIllIlllIllIllIlIIIlIIlIIIllIIIlIIllllllllIIlIIIIIlIIIlIllIIlIlIllIllIIlIIIIllIlIIl.java",
+   "method": "aD",
+   "call": "d",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lllIllIlllIllIllIlIIIlIIlIIIllIIIlIIllllllllIIlIIIIIlIIIlIllIIlIlIllIllIIlIIIIllIlIIl.java",
+   "method": "aD",
+   "call": "k",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lllIlllllllllIIlIllIIIIlIIlIlIIIllllIlIlllIlIIIlIlIIIIIIlllIllllIIIllIllIlIlIllIlllll.java",
+   "method": "b",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lllIlllllllllIIlIllIIIIlIIlIlIIIllllIlIlllIlIIIlIlIIIIIIlllIllllIIIllIllIlIlIllIlllll.java",
+   "method": "b",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llllIIIlIIlIIIllllIllIIllIIIllIlIIllIIIIlllIIlllIlIIIIIIIlllIIllIlIllIlIlIIIIlIIlIlll.java",
+   "method": "e",
+   "call": "get",
+   "candidates": [
+    "com/mojang/authlib/properties/PropertyMap",
+    "java/util/List"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llllIlllIlllIlIIIIlllIlIlllllIllllllIllIIIIlIllllllIIIlIIIlIllIIIllllllIlllIlIlIlIllI.java",
+   "method": "b",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llllIlllIlllIlIIIIlllIlIlllllIllllllIllIIIIlIllllllIIIlIIIlIllIIIllllllIlllIlIlIlIllI.java",
+   "method": "b",
+   "call": "a",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llllIlllIlllIlIIIIlllIlIlllllIllllllIllIIIIlIllllllIIIlIIIlIllIIIllllllIlllIlIlIlIllI.java",
+   "method": "i",
+   "call": "a",
+   "candidates": [
+    "me/octo/client/llllIlllIlllIlIIIIlllIlIlllllIllllllIllIIIIlIllllllIIIlIIIlIllIIIllllllIlllIlIlIlIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+    "me/octo/client/utils/IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lllllIIIllllllIIlIlIIIIIIIllIIIIIlIlIlIlIlIlIlIIIlIlIIIlIllIIlIllllIlllIlIIllllIlIIIl.java",
+   "method": "a",
+   "call": "b",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lllllIIIllllllIIlIlIIIIIIIllIIIIIlIlIlIlIlIlIlIIIlIlIIIlIllIIlIllllIlllIlIIllllIlIIIl.java",
+   "method": "hashCode",
+   "call": "b",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\lllllIIIllllllIIlIlIIIIIIIllIIIIIlIlIlIlIlIlIlIIIlIlIIIlIllIIlIllllIlllIlIIllllIlIIIl.java",
+   "method": "equals",
+   "call": "b",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\llllllllIllIIlIIllIlIIlIlIIIlIIIIlllIIlIlIIllIIIlIIIIIIlllllIIIIlIllllllIIIIllIIlIIll.java",
+   "method": "a",
+   "call": "isEmpty",
+   "candidates": [
+    "java/util/Collection",
+    "net/minecraft/world/item/ItemStack"
+   ]
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\mixin\\entity\\EntityRaycastMixin.java",
+   "method": "0",
+   "call": "getString",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl.java",
+   "method": "c",
+   "call": "setAccessible",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl.java",
+   "method": "c",
+   "call": "get",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.java",
+   "method": "a",
+   "call": "shutdownNow",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\IIIlIllIIIllllllIllllIIIlIllIllIllIIIIlllllllIIIIlllllIllIIIIlIIlIIIIIlIlllllIlIlIlII.java",
+   "method": "a",
+   "call": "contains",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.java",
+   "method": "b",
+   "call": "get",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.java",
+   "method": "b",
+   "call": "get",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.java",
+   "method": "b",
+   "call": "get",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIIIlIIlIlIIIIIlIllIIIlIlIlI.java",
+   "method": "a",
+   "call": "doubleValue",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\lIIIIIllIIIIlIIIIIllIIIlIIIlllIlIIlIlIlIIlIIIlIIIIlllIIlIlIIIIlIlllIllIlIIIlllllIIIll.java",
+   "method": "a",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\lIIIIIllIIIIlIIIIIllIIIlIIIlllIlIIlIlIlIIlIIIlIIIIlllIIlIlIIIIlIlllIllIlIIIlllllIIIll.java",
+   "method": "q",
+   "call": "get",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\lIIIIIllIIIIlIIIIIllIIIlIIIlllIlIIlIlIlIIlIIIlIIIIlllIIlIlIIIIlIlllIllIlIIIlllllIIIll.java",
+   "method": "q",
+   "call": "get",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\lIllllIIlllIllIlIllIIIlIIlIIllIllIIIlIIlIIIlIllIIlIIIlIIllIIlllIllIIlIllllIlIIllIllIl.java",
+   "method": "b",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\llIIlIlllIlllIlIlIlIlllllIlIlIIlllIIllIIllllllIlIlIIIlIllIllIlllIIIlIIIllllllllIIIIlI.java",
+   "method": "a",
+   "call": "isLan",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.java",
+   "method": "a",
+   "call": "toArray",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.java",
+   "method": "a",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.java",
+   "method": "b",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\llIlIlIIIllIIIIIIlIIIllllIlllIIIlIlIlIlIlIlIIlIlllIIIIIlllllllIIIIIllIllllIllIIlllllI.java",
+   "method": "a",
+   "call": "getMessage",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\llIlIlIIIllIIIIIIlIIIllllIlllIIIlIlIlIlIlIlIIlIlllIIIIIlllllllIIIIIllIllllIllIIlllllI.java",
+   "method": "a",
+   "call": "getMessage",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\llIlIlIIIllIIIIIIlIIIllllIlllIIIlIlIlIlIlIlIIlIlllIIIIIlllllllIIIIIllIllllIllIIlllllI.java",
+   "method": "a",
+   "call": "printStackTrace",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.java",
+   "method": "a",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.java",
+   "method": "a",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.java",
+   "method": "a",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.java",
+   "method": "a",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.java",
+   "method": "a",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.java",
+   "method": "a",
+   "call": "get",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "g",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "d",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "d",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "d",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "d",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "h",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "h",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "h",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "h",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "h",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "h",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "p",
+   "call": "isEmpty",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+   "method": "p",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl.java",
+   "method": "i",
+   "call": "intValue",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl.java",
+   "method": "i",
+   "call": "getEyePosition",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.java",
+   "method": "b",
+   "call": "j",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\lIllIllIIlIIlllIIIIIlIIlIlIIIIlIIlIllIIIIIIIIIlIIIIlIIlIlllIIIIIlIIIlIIIIIllIllIlIIIl.java",
+   "method": "a",
+   "call": "i",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\lIllIllIIlIIlllIIIIIlIIlIlIIIIlIIlIllIIIIIIIIIlIIIIlIIlIlllIIIIIlIIIlIIIIIllIllIlIIIl.java",
+   "method": "a",
+   "call": "l",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\lIllIllIIlIIlllIIIIIlIIlIlIIIIlIIlIllIIIIIIIIIlIIIIlIIlIlllIIIIIlIIIlIIIIIllIllIlIIIl.java",
+   "method": "a",
+   "call": "h",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\lIllIllIIlIIlllIIIIIlIIlIlIIIIlIIlIllIIIIIIIIIlIIIIlIIlIlllIIIIIlIIIlIIIIIllIllIlIIIl.java",
+   "method": "a",
+   "call": "i",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\lIllIllIIlIIlllIIIIIlIIlIlIIIIlIIlIllIIIIIIIIIlIIIIlIIlIlllIIIIIlIIIlIIIIIllIllIlIIIl.java",
+   "method": "a",
+   "call": "a",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.java",
+   "method": "e",
+   "call": "a",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.java",
+   "method": "a",
+   "call": "iterator",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.java",
+   "method": "a",
+   "call": "intValue",
+   "candidates": []
+  },
+  {
+   "file": "polinex-src/src/main/java\\me\\octo\\client\\utils\\player\\llIlllIlIIIIlIlIIIIlIIIlIIIIIIlIlIIIIlIllIllllllIlIIlIIIlllIIlllIIllIIIIllIllllIlIIII.java",
+   "method": "c",
+   "call": "a",
+   "candidates": []
+  }
+ ]
+}

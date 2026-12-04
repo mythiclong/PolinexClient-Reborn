@@ -749,7 +749,7 @@ public final class IIIllIlllIIllllIlllIllllIllIlIIIIIIIlIIIIIIIlllIIlIlIIIIIIIll
                var10001 = "";
             }
 
-            ((me.octo.client.PXDyn)var13).add(var10001);
+            ((java.util.Set)(var13)).add(var10001);
             IIIllIlllIIllllIlllIllllIllIlIIIIIIIlIIIIIIIlllIIlIlIIIIIIIlllIllIIIlllIIIlIIlIIIlllI var14 = this;
             if (var2 == 0) {
                short var20 = -13929;

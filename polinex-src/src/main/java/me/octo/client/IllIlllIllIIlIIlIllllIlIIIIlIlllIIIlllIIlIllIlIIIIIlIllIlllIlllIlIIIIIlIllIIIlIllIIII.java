@@ -203,14 +203,14 @@ public final class IllIlllIllIIlIIlIllllIlIIIIlIlllIIIlllIIlIllIlIIIIIlIllIlllIl
 
                                     Object var6 = var40;
                                     boolean var7 = false;
-                                    var41 = ((me.octo.client.PXDyn)var6).toArray(new String[0]);
+                                    var41 = ((java.util.Collection)(var6)).toArray(new String[0]);
                                     break label312;
                                  }
 
                                  var39 = llIllllIllllIllIlIIIIIIllIIIlIIIlllIlllIIIlIllIIIlIlllIIlIIlIIIIlIIllIlIllIllIlllIIll.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
                               }
 
-                              llIllllIllllIllIlIIIIIIllIIIlIIIlllIlllIIIlIllIIIlIlllIIlIIlIIIIlIIllIlIllIllIlllIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI[] var42 = ((me.octo.client.PXDyn)var39).ag();
+                              llIllllIllllIllIlIIIIIIllIIIlIIIlllIlllIIIlIllIIIlIlllIIlIIlIIIIlIIllIlIllIllIlllIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI[] var42 = ((me.octo.client.llIllllIllllIllIlIIIIIIllIIIlIIIlllIlllIIIlIllIIIlIlllIIlIIlIIIIlIIllIlIllIllIlllIIll)(var39)).ag();
                               if (var42 != null) {
                                  llIllllIllllIllIlIIIIIIllIIIlIIIlllIlllIIIlIllIIIlIlllIIlIIlIIIIlIIllIlIllIllIlllIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI[] var27 = var42;
                                  boolean var8 = false;
@@ -654,7 +654,7 @@ public final class IllIlllIllIIlIIlIllllIlIIIIlIlllIIIlllIIlIllIlIIIIIlIllIlllIl
                return;
             }
 
-            ((me.octo.client.PXDyn)var52).k();
+            ((me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll)(var52)).k();
          }
 
          this.a(

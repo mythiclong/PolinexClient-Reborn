@@ -72,7 +72,7 @@ public final class IlllIlIllIllIIllIIlIIIIIIIllllIlIllIIlllIIIllIlIlIIIIIIlIIlll
                   Intrinsics.checkNotNullExpressionValue(var8, "getString(...)");
                   String var4 = var8;
                   if (var2 == null) {
-                     if (!StringsKt.contains(var4, ((me.octo.client.PXDyn)(Object)(lllIIllIIlIlllIlllIIlIIllIIlIllllIlIlIIlllllllIlIlIIllIlIlllIlllIIIIllIlIlIIIIlIllIIl.a())).U(), false)) {
+                     if (!StringsKt.contains(var4, ((me.octo.client.lIIIlIIlIllIlIIlIlIIIIlllllIllllIIllIlIlIlllIIIIllIlIllIIllIlIlllIlIIIIlIIIIIIlllllII)(lllIIllIIlIlllIlllIIlIIllIIlIllllIlIlIIlllllllIlIlIIllIlIlllIlllIIIIllIlIlIIIIlIllIIl.a())).U(), false)) {
                         return;
                      }
 
@@ -104,7 +104,7 @@ public final class IlllIlIllIllIIllIIlIIIIIIIllllIlIllIIlllIIIllIlIlIIIIIIlIIlll
          var10003 = -335;
          Intrinsics.checkNotNullExpressionValue(var10, "content(...)");
          String var5 = var10;
-         if (StringsKt.contains(var5, ((me.octo.client.PXDyn)(Object)(lllIIllIIlIlllIlllIIlIIllIIlIllllIlIlIIlllllllIlIlIIllIlIlllIlllIIIIllIlIlIIIIlIllIIl.a())).U(), false)) {
+         if (StringsKt.contains(var5, ((me.octo.client.lIIIlIIlIllIlIIlIlIIIIlllllIllllIIllIlIlIlllIIIIllIlIllIIllIlIlllIlIIIIlIIIIIIlllllII)(lllIIllIIlIlllIlllIIlIIllIIlIllllIlIlIIlllllllIlIlIIllIlIlllIlllIIIIllIlIlIIIIlIllIIl.a())).U(), false)) {
             this.ag();
          }
       }
@@ -114,7 +114,7 @@ public final class IlllIlIllIllIIllIIlIIIIIIIllllIlIllIIlllIIIllIlIlIIIIIIlIIlll
       int[] var1 = lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
       if (((java.util.function.Supplier<Boolean>)(() -> { this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.a(1000); return false; })).get()) {
          label19: {
-            String var2 = ((me.octo.client.PXDyn)(Object)(lllIIllIIlIlllIlllIIlIIllIIlIllllIlIlIIlllllllIlIlIIllIlIlllIlllIIIIllIlIlIIIIlIllIIl.d())).y();
+            String var2 = ((me.octo.client.lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII)(lllIIllIIlIlllIlllIIlIIllIIlIllllIlIlIIlllllllIlIlIIllIlIlllIlllIIIIllIlIlIIIIlIllIIl.d())).y();
             short var10001 = 8407;
             short var10002 = 16331;
             boolean var10000 = Intrinsics.areEqual(var2, "Confirm");
@@ -143,7 +143,7 @@ public final class IlllIlIllIllIIllIIlIIIIIIIllllIlIllIIlllIIIllIlIlIIIIIIlIIlll
    private final void ah() {
       me.octo.client.utils.IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .a(
-            ((me.octo.client.PXDyn)(Object)(lllIIllIIlIlllIlllIIlIIllIIlIllllIlIlIIlllllllIlIlIIllIlIlllIlllIIIIllIlIlIIIIlIllIIl.b())).M(),
+            ((me.octo.client.IllIIlIllIIIllIlllllIIlIIIllllIlIllllllIIIllIllIIIIIIIIIIllIIIllIllIlIIllIIlIllIIIIIl)(lllIIllIIlIlllIlllIIlIIllIIlIllllIlIlIIlllllllIlIlIIllIlIlllIlllIIIIllIlIlIIIIlIllIIl.b())).M(),
             IlllIlIllIllIIllIIlIIIIIIIllllIlIllIIlllIIIllIlIlIIIIIIlIIlllIlIllIlIIIllIllIIlIlllll::aG
          );
    }
@@ -151,7 +151,7 @@ public final class IlllIlIllIllIIllIIlIIIIIIIllllIlIllIIlllIIIllIlIlIIIIIIlIIlll
    private final void ai() {
       me.octo.client.utils.IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .a(
-            ((me.octo.client.PXDyn)(Object)(lllIIllIIlIlllIlllIIlIIllIIlIllllIlIlIIlllllllIlIlIIllIlIlllIlllIIIIllIlIlIIIIlIllIIl.c())).M(),
+            ((me.octo.client.IllIIlIllIIIllIlllllIIlIIIllllIlIllllllIIIllIllIIIIIIIIIIllIIIllIllIlIIllIIlIllIIIIIl)(lllIIllIIlIlllIlllIIlIIllIIlIllllIlIlIIlllllllIlIlIIllIlIlllIlllIIIIllIlIlIIIIlIllIIl.c())).M(),
             IlllIlIllIllIIllIIlIIIIIIIllllIlIllIIlllIIIllIlIlIIIIIIlIIlllIlIllIlIIIllIllIIlIlllll::aH
          );
    }

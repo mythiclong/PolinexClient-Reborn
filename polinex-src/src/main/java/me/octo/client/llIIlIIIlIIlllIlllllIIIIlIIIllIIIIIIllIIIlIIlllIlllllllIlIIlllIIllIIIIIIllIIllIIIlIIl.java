@@ -485,7 +485,7 @@ public final class llIIlIIIlIIlllIlllllIIIIlIIIllIIIIIIllIIIlIIlllIlllllllIlIIll
             int var37 =(( var3) ? 1 : 0);
             if (var4 == null) {
                if (!var3) {
-                  var37 = ((me.octo.client.PXDyn)(Object)(IlIlIlIlIIIllIlIllIIIIlllIlllllllIIIlIlIIIllllIlIlIIIIIIIIIIllIlllIlllllllIIlIIIIIlll.a())).size();
+                  var37 = ((java.util.List)(IlIlIlIlIIIllIlIllIIIIlllIlllllllIIIlIlIIIllllIlIlIIIIIIIIIIllIlllIlllllllIIlIIIIIlll.a())).size();
                } else {
                   label155: {
                      if (var19 != null) {

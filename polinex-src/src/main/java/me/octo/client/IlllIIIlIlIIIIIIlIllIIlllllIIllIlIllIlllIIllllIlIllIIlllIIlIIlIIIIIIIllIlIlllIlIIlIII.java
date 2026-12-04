@@ -83,7 +83,7 @@ public class IlllIIIlIlIIIIIIlIllIIlllllIIllIlIllIlllIIllllIlIllIIlllIIlIIlIIIII
                         .a(var3.content().getString().trim());
                      short var10001 = 3993;
                      short var10002 = 4966;
-                     var11 = ((me.octo.client.PXDyn)var8).startsWith("Evacuating to Hub...");
+                     var11 = ((java.lang.String)(var8)).startsWith("Evacuating to Hub...");
                      if (!var2) {
                         if ((me.octo.client.PxTruth.truth(var11))) {
                            break label101;
@@ -91,7 +91,7 @@ public class IlllIIIlIlIIIIIIlIllIIlllllIIllIlIllIlllIIllllIlIllIIlllIIlIIlIIIII
 
                         var10001 = 3994;
                         var10002 = 3173;
-                        var11 = ((me.octo.client.PXDyn)var8).startsWith("☠ You");
+                        var11 = ((java.lang.String)(var8)).startsWith("☠ You");
                      }
 
                      if (var2) {
@@ -113,7 +113,7 @@ public class IlllIIIlIlIIIIIIlIllIIlllllIIllIlIllIlllIIllllIlIllIIlllIIlIIlIIIII
 
                short var15 = 3995;
                short var17 = -27164;
-               var11 = ((me.octo.client.PXDyn)var8).startsWith("[Important] This server will restart soon");
+               var11 = ((java.lang.String)(var8)).startsWith("[Important] This server will restart soon");
             }
 
             if ((me.octo.client.PxTruth.truth(var11))) {
@@ -127,7 +127,7 @@ public class IlllIIIlIlIIIIIIlIllIIlllllIIllIlIllIlllIIllllIlIllIIlllIIlIIlIIIII
          }
 
          String var5 =((String)( var12));
-         String var6 = ((me.octo.client.PXDyn)var8).toLowerCase();
+         String var6 = ((java.lang.String)(var8)).toLowerCase();
          String[] var7 = var6.split(":");
          int var13 = ((var6.contains(var5)) ? 1 : 0);
          if (!var2) {

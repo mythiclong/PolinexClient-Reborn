@@ -184,7 +184,7 @@ public final class IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIII
             var14 = var1;
          }
 
-         var15 = (Double)((me.octo.client.PXDyn)var14).getY() + var6.getYsize() * 0.5;
+         var15 = (Double)((net.minecraft.world.entity.LivingEntity)(var14)).getY() + var6.getYsize() * 0.5;
       }
 
       double var7 = var15;
@@ -235,7 +235,7 @@ public final class IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIII
             var14 = var1;
          }
 
-         var15 = (Double)((me.octo.client.PXDyn)var14).getY() + var6.getYsize() * 0.5;
+         var15 = (Double)((net.minecraft.world.entity.LivingEntity)(var14)).getY() + var6.getYsize() * 0.5;
       }
 
       double var7 = var15;

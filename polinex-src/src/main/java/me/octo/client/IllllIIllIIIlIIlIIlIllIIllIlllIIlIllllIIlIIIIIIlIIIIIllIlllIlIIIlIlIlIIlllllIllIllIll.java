@@ -88,7 +88,7 @@ public final class IllllIIllIIIlIIlIIlIllIIllIlllIIlIllllIIlIIIIIIlIIIIIllIlllIl
       var10000.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = false;
       if (var1 == null) {
          label24: {
-            if (!((Boolean)((me.octo.client.PXDyn)(Object)(IlIlllIllIllIlIlIlllIIIllIIllIIlIlIlIIlIlIlIllllIIIllIllIlllIIlIllIlIIIIIlIIllIIllIIl.a())).al())) {
+            if (!((Boolean)((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(IlIlllIllIllIlIlIlllIIIllIIllIIlIlIlIIlIlIlIllllIIIllIllIlllIIlIllIlIIIIIlIIllIIllIIl.a())).al())) {
                var10000 = this;
                if (var1 != null) {
                   break label24;
@@ -128,7 +128,7 @@ public final class IllllIIllIIIlIIlIIlIllIIllIlllIIlIllllIIlIIIIIIlIIIIIllIlllIl
             return false;
          }
 
-         var10000 = ((me.octo.client.PXDyn)(Object)(IlIlllIllIllIlIlIlllIIIllIIllIIlIlIlIIlIlIlIllllIIIllIllIlllIIlIllIlIIIIIlIIllIIllIIl.a())).al();
+         var10000 = ((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(IlIlllIllIllIlIlIlllIIIllIIllIIlIlIlIIlIlIlIllllIIIllIllIlllIIlIllIlIIIIIlIIllIIllIIl.a())).al();
       }
 
       label48: {
@@ -154,7 +154,7 @@ public final class IllllIIllIIIlIIlIIlIllIIllIlllIIlIllllIIlIIIIIIlIIIIIllIlllIl
                return true;
             }
 
-            return ((Boolean)((me.octo.client.PXDyn)(Object)(IlIlllIllIllIlIlIlllIIIllIIllIIlIlIlIIlIlIlIllllIIIllIllIlllIIlIllIlIIIIIlIIllIIllIIl.b())).al())
+            return ((Boolean)((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(IlIlllIllIllIlIlIlllIIIllIIllIIlIlIlIIlIlIlIllllIIIllIllIlllIIlIllIlIIIIIlIIllIIllIIl.b())).al())
                && this.ap().options.getCameraType() == CameraType.FIRST_PERSON;
          }
 
@@ -209,7 +209,7 @@ public final class IllllIIllIIIlIIlIIlIllIIllIlllIIlIllllIIlIIIIIIlIIIIIllIlllIl
    private final void d(boolean var1) {
       String var2 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
       if (this.ap().player != null) {
-         boolean var10000 = ((me.octo.client.PXDyn)(Object)(IlIlllIllIllIlIlIlllIIIllIIllIIlIlIlIIlIlIlIllllIIIllIllIlllIIlIllIlIIIIIlIIllIIllIIl.a())).al();
+         boolean var10000 = ((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(IlIlllIllIllIlIlIlllIIIllIIllIIlIlIlIIlIlIlIllllIIIllIllIlllIIlIllIlIIIIIlIIllIIllIIl.a())).al();
          if (var2 == null) {
             if (var10000) {
                if (var1) {

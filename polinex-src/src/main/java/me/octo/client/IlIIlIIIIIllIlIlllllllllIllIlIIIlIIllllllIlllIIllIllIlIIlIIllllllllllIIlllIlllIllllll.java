@@ -404,7 +404,7 @@ public final class IlIIlIIIIIllIlIlllllllllIllIlIIIlIIllllllIlllIIllIllIlIIlIIll
             var48 = var31;
          }
 
-         Iterator var19 = ((me.octo.client.PXDyn)var48).iterator();
+         Iterator var19 = ((java.lang.Iterable)(var48)).iterator();
          int var20 = 0;
 
          while (true) {

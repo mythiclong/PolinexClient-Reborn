@@ -162,7 +162,7 @@ public final class IIIIllIllIIlllIIIlllIIllllIllIlllIIllIlIlllIlIllIIIllllIIlllI
                break label36;
             }
 
-            if (((me.octo.client.PXDyn)var11).isEmpty()) {
+            if (((java.util.Collection)(var11)).isEmpty()) {
                return false;
             }
          }

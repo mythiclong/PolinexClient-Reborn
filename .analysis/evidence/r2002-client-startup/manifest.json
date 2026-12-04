@@ -1,0 +1,93 @@
+{
+ "slice_id": "R2002-client-startup-restoration",
+ "date_utc": "2026-12-04T06:37:07.905155Z",
+ "baseline_commit": "ec54576",
+ "changes": [
+  {
+   "kind": "semantics-restore",
+   "file": "IIlIllIIIIllIlIIIIllIlIlIllIllIlIIIIIIIIlIIIIllIIIllIlIlllIlIIIllIIIllIlllIIIlIIIIIIl.java",
+   "summary": "2x irreducible-bytecode artifact throws -> return (IRC module am/an), bytecode verified"
+  },
+  {
+   "kind": "semantics-restore",
+   "file": "IllIllllIIIIIIIIIllllIIlIlIlIlIIIIlIIllIlIlIlIIIllllIlIIIIIlIIlIIIlIIlIIlIlIllllIlIll.java",
+   "summary": "1x artifact throw -> return (Clipping FPS setter b)"
+  },
+  {
+   "kind": "semantics-restore",
+   "file": "lIIIIIlIIIIllllllllIIIlIIlIIIIIIlIlIlIlllIlllIlllIllIIIIIlllllIIIIlIIlIlIlIlIllIIIIlI.java",
+   "summary": "1x artifact throw -> return (slayer module C)"
+  },
+  {
+   "kind": "semantics-restore",
+   "file": "llIIlIlIIIlIIIllIlIIlIllIlIlllIlllllllIlllIIIllIIllIllIIIlIllIllllllIllIlIlllIlIIllIl.java",
+   "summary": "10x artifact throw -> return (PiP setting toggles)"
+  },
+  {
+   "kind": "body-restore",
+   "file": "utils/lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.java",
+   "summary": "PiP window open/close/frame-capture rewritten from original bytecode (guard inverted in decompile; h() was comment-only)"
+  },
+  {
+   "kind": "native-handler-restore",
+   "file": "Polinex.java",
+   "summary": "Polinex.a(client-initialized) and a(close) transcribed from JNIC natives RVA 0x43ca9 / 0x472f5; config load deferred to client-init event; Identifier factory initialised in onInitialize"
+  },
+  {
+   "kind": "fake-type-fix",
+   "file": "IIIlIllIIlIIlllIllIlIlIllIlIIIIIIlIlllllllIllIlIIIIllIlIlIIlIIIIIlIIIllIllllIIIIlIIII.java",
+   "summary": "4x PXDyn mis-cast replaced with original checkcast types (y(), b(List) x3)"
+  },
+  {
+   "kind": "fake-type-fix",
+   "file": "IlIIIlIlIlIIIlIIIIlIlllIlllIlIIlIllIlIIllIIIllIlIlIlIIIIIllIlllIIlIlIIIllIllIIllllllI.java",
+   "summary": "2x PXDyn mis-cast replaced with original checkcast types"
+  }
+ ],
+ "source_sha256": {
+  "Polinex.java": "C81E99C8EA9D3B05AB3758D96A59F8FC73036A2BB75442BB8174D9FA5CB61AF2",
+  "IIlIllIIIIllIlIIIIllIlIlIllIllIlIIIIIIIIlIIIIllIIIllIlIlllIlIIIllIIIllIlllIIIlIIIIIIl.java": "4902097B3423D149E127BC77D4909F7A46E86D3C288820E346E122A8014DA9E1",
+  "IllIllllIIIIIIIIIllllIIlIlIlIlIIIIlIIllIlIlIlIIIllllIlIIIIIlIIlIIIlIIlIIlIlIllllIlIll.java": "F1539AB0019E3FBF831D940C843AC0E3911D0E7ED7E89BC0BD9FE700F51CEF3C",
+  "lIIIIIlIIIIllllllllIIIlIIlIIIIIIlIlIlIlllIlllIlllIllIIIIIlllllIIIIlIIlIlIlIlIllIIIIlI.java": "EF25E6B9F67555C8FEA752F1F999761EFEBFCF98F531FDAC2D50FC15EF11D3F1",
+  "llIIlIlIIIlIIIllIlIIlIllIlIlllIlllllllIlllIIIllIIllIllIIIlIllIllllllIllIlIlllIlIIllIl.java": "1FC1B8E6F383826A8B19B22720964FF17E240F2A1D4EA6D09F87434D0A4665CA",
+  "lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.java": "F9F29087DA950C13662A59A467742DFDE03E807D3B9D316858CBAE5032E86880",
+  "IIIlIllIIlIIlllIllIlIlIllIlIIIIIIlIlllllllIllIlIIIIllIlIlIIlIIIIIlIIIllIllllIIIIlIIII.java": "1A5579C93462D967A71987C0DACEB20FA8B8D257040A6CE9793002E622DD3CF0",
+  "IlIIIlIlIlIIIlIIIIlIlllIlllIlIIlIllIlIIllIIIllIlIlIlIIIIIllIlllIIlIlIIIllIllIIllllllI.java": "6B35C0E0799BD826B72205FEFB4D3AA75092DB9933DFA22261F16D2FA9B7C32D"
+ },
+ "build": {
+  "tool": "fastjavac.sh",
+  "exit_code": 0,
+  "errors": 0,
+  "files": 1608
+ },
+ "runtime": {
+  "log": ".analysis/run_r2002g.log (gitignored; excerpts below)",
+  "committed_excerpt": [
+   "[14:34:22] [Render thread/INFO] (Polinex) Loaded 170 modules",
+   "[14:34:28] [Render thread/INFO] (Polinex) Initializing Polinex Rendering (pt2).",
+   "[14:34:28] [Render thread/INFO] (Polinex) Loaded config successfully",
+   "[14:34:28] [Render thread/INFO] (Polinex) Picture-in-Picture window opened (854x480 @ 144fps)",
+   "[14:34:32] [Server thread/INFO] (Minecraft) Player601 joined the game",
+   "[14:34:34] [Render thread/INFO] (Polinex) Commands initialized with 25 commands"
+  ],
+  "error_lines": [],
+  "world_joined": true,
+  "observations": [
+   "client reaches world with 170 modules loaded",
+   "deferred config load runs after window creation",
+   "PiP window opens 854x480 @144fps",
+   "zero POLINEX ERROR / Unreported exception / event-handler exceptions during >2 min in-world run"
+  ]
+ },
+ "acceptance": {
+  "compile": "pass",
+  "runtime_no_errors": "pass (observed)",
+  "behavior_equivalence": "partial: startup chain limited to the operations proven from native bodies; PXDyn fake-cast sweep ongoing"
+ },
+ "open_items": [
+  "Restore remaining Polinex no-arg natives a()..g() (startup chain) from RVAs 0x40106/0x4057d/0x41dd5/0x42141/0x42f34/0x43203/0x436af",
+  "Systematic PXDyn cast sweep (566 occurrences / 135 files) using original checkcast types",
+  "PiP h() tick/capture exercised only indirectly so far",
+  "close handler not exercised (client killed, not gracefully closed)"
+ ]
+}

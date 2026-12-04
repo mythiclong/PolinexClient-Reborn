@@ -60,7 +60,7 @@ public final class IlIIIllIllIIIIIllIIllllIlIIlIIIlIIIIllllIllIlllIllIlIlllIllIl
          if (var14 != null) {
             ClientLevel var3 = var14;
             int var4 = new me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(
-                  ((me.octo.client.PXDyn)(Object)(lIlIllIIlIIllIlIllllllllllIlIIlIIllIlIIIlIIlllIllIllIIlIIIlIIIlIlIllIlllIIllIIlIlllII.a())).j()
+                  ((me.octo.client.llllIIllIIlIlIlIIIllIlIllIIlIlllllIIlllllIIIlIllIlIIllllIlIIIIllIlIlIllIIlllIlIIlllII)(lIlIllIIlIIllIlIllllllllllIlIIlIIllIlIIIlIIlllIllIllIIlIIIlIIIlIlIllIlllIIllIIlIlllII.a())).j()
                )
                .o();
             Iterator var5 = var3.entitiesForRendering().iterator();

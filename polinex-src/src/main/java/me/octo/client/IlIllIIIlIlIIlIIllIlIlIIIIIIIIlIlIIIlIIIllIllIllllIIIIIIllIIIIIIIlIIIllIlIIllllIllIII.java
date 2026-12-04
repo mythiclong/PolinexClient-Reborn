@@ -168,7 +168,7 @@ public final class IlIllIIIlIlIIlIIllIlIlIIIIIIIIlIlIIIlIIIllIllIllllIIIIIIllIII
             EntityHitResult var12 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
                .H();
             var7 = var12 != null ? var12.getEntity() : null;
-            var13 = ((me.octo.client.PXDyn)(Object)(llIlIIlIllllIlllIIlIlIllIIlIIlIIIIlIIlIIIlIIIllIlIIIlIllllIllIIIlIlIIlIllIIIlllIIlllI.a())).ae();
+            var13 = ((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(llIlIIlIllllIlllIIlIlIllIIlIIlIIIIlIIlIIIlIIIllIlIIIlIllllIllIIIlIlIIlIllIIIlllIIlllI.a())).ae();
             label67:
             if (var2 == 0) {
                if ((me.octo.client.PxTruth.truth(var13))) {

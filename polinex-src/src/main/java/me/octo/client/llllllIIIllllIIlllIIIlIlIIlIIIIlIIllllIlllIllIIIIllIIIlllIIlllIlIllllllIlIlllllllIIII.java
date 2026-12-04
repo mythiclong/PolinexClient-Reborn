@@ -103,7 +103,7 @@ public class llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIll
                   var12 = var3;
                }
 
-               boolean var13 = ((me.octo.client.PXDyn)var12).isAlive();
+               boolean var13 = ((net.minecraft.world.entity.Entity)(var12)).isAlive();
                if (var1 != null) {
                   if (!var13) {
                      continue;

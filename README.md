@@ -7,7 +7,11 @@
   <a href="README_EN.md"><img src="https://img.shields.io/badge/Language-English-blue?style=for-the-badge" alt="切换至英文"></a>
 </p>
 
-## 当前进度（2026-11-23 UTC）
+## 当前进度（2026-12-04 UTC）
+
+R2003 对全树 `PXDyn` 伪类型强转做了一轮按原版字节码的批量修正：对每处 `((PXDyn)(Object)(expr)).m(...)` / `((PXDyn)var).m(...)`，在 `javap -p -c` 中原类里定位对应方法，取 `invokevirtual/invokeinterface` 的接收者类型（有紧邻 `checkcast` 时优先），仅在唯一确定时改写；共修正 178 处（`PXDyn` 581→403），无法唯一确定的 172 处保持原样并按文件记录在 `.analysis/reports/R2003-pxdyn-remaining.json`，机械改写后编译失败的文件已回退。Temurin JDK 25 全树 `javac` exit 0；实机 `runClient --quickPlaySingleplayer "New World"` 进入世界并持续运行，日志零 `POLINEX ERROR`。这是静态类型层面的恢复，不代表剩余 403 处已全部等价。
+
+R2002 恢复了客户端启动链：按 JNIC 原生体（RVA 0x43ca9 / 0x472f5）转录 `Polinex.a(ClientInitialized)` 与 `a(Close)` 两个事件处理器（渲染线程断言、settings.aL()、渲染管线初始化、15 个元素单例注册、关闭时配置保存与执行器关停）；`polinex/config.json` 改为在 client-initialized 事件中加载（原版 bytecode 无调用者，由原生启动驱动），消除 PiP 在窗口创建前开窗导致的 NPE；PiP 工具类开窗守卫与帧捕获 `h()` 按原完整字节码重写；14 处 `PX-FIX break` 假异常按原字节码恢复为 `return`；首个 PXDyn 伪强转批次按原 `checkcast` 修正。实机日志可见 170 模块加载、配置加载成功、PiP 窗口打开（854x480 @144fps），进入世界后无 `POLINEX ERROR`。证据见 `.analysis/evidence/r2002-client-startup/`。
 
 R2001 恢复了 Pathfinder v2 缓存生成器的文件枚举、chunk 读取、合并与聚合写出路径，并按完整原版 descriptor 修正非空 chunk 合并循环。Temurin JDK 25 强制全树编译和两个离线探针均 exit 0：原版/当前编译类对 9-chunk 零值与稀疏夹具结果一致；稀疏合并记录 SHA-256 为 `9280978275a7f4584556dee1d876c55ca411312c6bfc47abbaceada7a738f514`。生成器夹具读入 18 个文件，零值维度按原版行为不产出聚合文件；稀疏维度产出 5 个状态、27 字节记录并捕获一次 `Generated` 消息。离线隔离时用仅用于测试的 shim 替代需要 Minecraft 单例初始化的坐标索引宿主，并捕获聊天日志；这不等于客户端、有效世界或真实 cache consumer 验收。Pathfinder 正常请求/路线执行、缓存加载与失效生命周期、Powder Macro 和 Commission Macro 仍未闭环。见 [R2001 机器记录](.analysis/evidence/mining/r2001-pathfinder-v2-cache-generation/manifest.json)、[静态复核](.analysis/evidence/mining/r2001-pathfinder-v2-cache-generation/static-review.txt)、[实际构建与探针输出](.analysis/evidence/mining/r2001-pathfinder-v2-cache-generation/run-r2001-combined.log)。
 
