@@ -1788,7 +1788,7 @@ public final class llIIIIIlllllllIlIIllllllIIIIlIlIlIlllllIlllllIlIlIlIlIIIIlIlI
                            break label146;
                         }
 
-                        if (((me.octo.client.PXDyn)var17).isEmpty()) {
+                        if (((java.util.Collection)(var17)).isEmpty()) {
                            var18 = true;
                            break label166;
                         }

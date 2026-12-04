@@ -2551,7 +2551,7 @@ public final class lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIlll
                   break label205;
                }
 
-               if (((me.octo.client.PXDyn)var21).isEmpty()) {
+               if (((java.util.Collection)(var21)).isEmpty()) {
                   var22 = false;
                   break label212;
                }
@@ -2599,7 +2599,7 @@ public final class lIIllIIllllIIIIlIlIIlllllllIlIllIIIlIIIllIIlllIIIIllIlIllIlll
                         break label180;
                      }
 
-                     if (((me.octo.client.PXDyn)var24).isEmpty()) {
+                     if (((java.util.Collection)(var24)).isEmpty()) {
                         var25 = false;
                         break label215;
                      }

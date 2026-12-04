@@ -1,0 +1,27 @@
+{
+ "slice_id": "R2004-build-run-verification",
+ "date_utc": "2026-12-04T07:39:44.711536Z",
+ "head": "ff853bb",
+ "commands": {
+  "build": "JAVA_TOOL_OPTIONS=\"-Xmx2g -Xms128m\" ./gradlew.bat build --offline --console=plain --no-daemon -Dorg.gradle.jvmargs=\"-Xmx1500m -Dfile.encoding=UTF-8\" --max-workers=2",
+  "run": "same env + runClient --no-daemon --args=--quickPlaySingleplayer \"New World\"",
+  "helper": ".analysis/tools/verify_build.sh [run]"
+ },
+ "results": {
+  "build": "BUILD SUCCESSFUL (exit 0)",
+  "run_world_joined": true,
+  "error_lines": [],
+  "markers": [
+   "[15:36:48] [Render thread/INFO] (Polinex) Loaded 170 modules",
+   "[15:36:54] [Render thread/INFO] (Polinex) Initializing Polinex Rendering (pt2).",
+   "[15:36:54] [Render thread/INFO] (Polinex) Loaded config successfully",
+   "[15:36:54] [Render thread/INFO] (Polinex) Picture-in-Picture window opened (177x100 @ 144fps)",
+   "[15:36:59] [Server thread/INFO] (Minecraft) Player295 joined the game"
+  ]
+ },
+ "notes": [
+  "host commit-memory pressure required constrained JVM sizes; plain ./gradlew build failed with JVM commit error, constrained build succeeds reproducibly",
+  "client remained in-world and error-free for the sampled window before being stopped"
+ ],
+ "commits": []
+}

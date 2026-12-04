@@ -2459,7 +2459,7 @@ public final class IIlIIlllIIlllIIIIIllIlIIlIIIIIIlllIIIllIIllIlIIIIlIIIIlIIIIlI
                   break label233;
                }
 
-               if (((me.octo.client.PXDyn)var23).isEmpty()) {
+               if (((java.util.Collection)(var23)).isEmpty()) {
                   var24 = 0;
                   break label238;
                }
@@ -2513,7 +2513,7 @@ public final class IIlIIlllIIlllIIIIIllIlIIlIIIIIIlllIIIllIIllIlIIIIlIIIIlIIIIlI
                   break label210;
                }
 
-               if (((me.octo.client.PXDyn)var26).isEmpty()) {
+               if (((java.util.Collection)(var26)).isEmpty()) {
                   var27 = false;
                   break label241;
                }
@@ -2876,7 +2876,7 @@ public final class IIlIIlllIIlllIIIIIllIlIIlIIIIIIlllIIIllIIllIlIIIIlIIIIlIIIIlI
                                     break label55;
                                  }
 
-                                 if (((me.octo.client.PXDyn)var17).isEmpty()) {
+                                 if (((java.util.Collection)(var17)).isEmpty()) {
                                     var18 = false;
                                     break label74;
                                  }
