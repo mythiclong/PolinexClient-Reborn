@@ -11,6 +11,11 @@
 - 6 处 `PXDyn` 伪类型强转按原 `checkcast` 类型修正（PiP 渲染器 4 处、PiP 渲染路径 2 处；`IIIlIllIIlIIlll...y()` 的 `Integer/PXDyn` 包装一并还原）。
 - 证据：`.analysis/evidence/r2002-client-startup/manifest.json`（含源码哈希、构建/运行摘要、日志摘录）。
 - R2002/R2003 源码与证据已推送公开仓 `PolinexClient-Reborn/main`（b357e1a，双仓文件 blob 已核对一致）。
+- R2005：解码两个最小 `Polinex` 原生启动方法并接入 onInitialize：
+  - `c()`（RVA 0x41dd5）= 日志 “Init Polinex Events” + 事件桥 `events.impl.base.IIlllIlIIIllll….a()`（注册 ClientTick/LevelRender/EntityLoad/LevelChange/ChunkLoad/HUD 等 Fabric 回调）；
+  - `e()`（RVA 0x42f34）= 日志 “Init Polinex Listeners.” + 监听器注册表 `IlIllIIllIlIlIl….a()`（向模组总线注册 5 个固定监听器）。
+  两者此前均无 Java 调用者（仅原生可达），实机日志已见 “Init Polinex Events”/“Registering 5 listeners”/“Listeners initialized”，进入世界零错误。证据：`.analysis/evidence/r2005-event-bridge/manifest.json`。
+- `a()`（RVA 0x40106）已解出日志 “Init Polinex Commands”，但后续命令分发器字段/方法操作数尚未完全确认，且仓库内已有命令注册路径，暂不接入以免重复注册。
 - R2003：`.analysis/tools/fix_pxdyn_casts.py` 按原版 invokevirtual/invokeinterface 接收者类型批量替换 PXDyn 伪强转 178 处（PXDyn 581→403，65 文件）；随后按“接口优先”策略（Collection/Iterator/List/Map/Number/Comparable/String）再修 39 处（403→362，含两批策略增量），实机复测零错误；无法唯一确定的 172 处保持原样（见 `.analysis/reports/R2003-pxdyn-remaining.json`）；机械替换后编译失败的文件已回退待人工处理；追加的“producer-chain”精度尝试（按表达式来源调用在字节码中配对）也未能通过编译，已放弃，剩余站点须逐处对照原 `checkcast` 人工处理；客户端复测零错误。证据：`.analysis/evidence/r2003-pxdyn-sweep/manifest.json`。
 
 ## 环境备注与构建验证（2026-12-04）

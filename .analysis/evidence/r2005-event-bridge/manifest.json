@@ -1,0 +1,35 @@
+{
+ "slice_id": "R2005-event-bridge-and-listeners",
+ "date_utc": "2026-12-04T07:53:15.441344Z",
+ "native": "Polinex.c() RVA 0x41dd5",
+ "decoded": {
+  "message": "Init Polinex Events",
+  "call": "me.octo.client.events.impl.base.IIlllIlIIIllll....IIIIIIIIIllIlIll....a()V"
+ },
+ "change": "Polinex.onInitialize now performs the same log + event-bridge start; previously no Java caller existed so the Fabric callbacks (ClientTick START/END, LevelRender END_MAIN/BEFORE_BLOCK_OUTLINE, EntityLoad, LevelChange, ChunkLoad, HUD element registration) were never registered.",
+ "source_sha256": {
+  "Polinex.java": "87FF02F353DB3FE81BA765D96A13724BDBD8A3E9EDE58B575C5F93137F2EC6B1"
+ },
+ "build": "javac exit 0",
+ "runtime": {
+  "log": "run_verify.log (gitignored)",
+  "world_joined": true,
+  "error_lines": [],
+  "markers": [
+   "[15:50:26] [Render thread/INFO] (Polinex) Init Polinex Events",
+   "[15:50:31] [Render thread/INFO] (Polinex) Initializing Polinex Rendering (pt2).",
+   "[15:50:31] [Render thread/INFO] (Polinex) Picture-in-Picture window opened (177x100 @ 144fps)",
+   "[15:50:35] [Server thread/INFO] (Minecraft) Player967 joined the game",
+   "Init Polinex Listeners.",
+   "Registering 5 listeners",
+   "Listeners initialized"
+  ]
+ },
+ "open_items": [
+  "other Polinex natives a/b/d/e/f/g not yet decoded/restored"
+ ],
+ "natives": [
+  "Polinex.c() RVA 0x41dd5: log + event bridge a()V",
+  "Polinex.e() RVA 0x42f34: log + listener registry a()V (5 singletons)"
+ ]
+}
