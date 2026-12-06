@@ -14,6 +14,8 @@
 
 R2010 恢复了第一段 Pathfinder 缓存初始化回调的循环、异常记录与退出分支。全树构建和隔离回调探针通过；枚举字段顺序与序号已核对。R2011 恢复了九项缓存标签，但底层 `Enum.name()` 和 `a(String)` 仍与原版不同。实际文件解析、缓存读写和客户端入口尚未验证。见 [R2010](.analysis/evidence/r2010-cache-init-callback/manifest.json) 和 [R2011](.analysis/evidence/r2011-cache-enum-labels/manifest.json)。
 
+R2012 静态解码了 Pathfinder 缓存文件解析器的首个门控：零值调用 `File.exists()`，存在时进入读取枚举 `b()` 标签的分支；非零值先调用 `a(File)`，再将结果和原枚举参数传给 `b(enum,String)`。仅静态证据，未替换 native，未实测文件副作用或客户端。 [R2012](.analysis/evidence/r2012-cache-resolver-dispatch/manifest.json)
+
 ## R2006：实体射线名称
 
 恢复原版实体名称读取并移除两处 `PXDyn`。全树 javac 和 Gradle 构建通过，实机射线未验收。 [R2006](.analysis/evidence/r2006-raycast-name/manifest.json)

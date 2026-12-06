@@ -1,0 +1,166 @@
+{
+  "id": "R2012",
+  "started_utc": "2026-12-06T19:03:44.873039+00:00",
+  "finished_utc": "2026-12-06T19:03:45.743550+00:00",
+  "exit_code": 0,
+  "original_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+  "pe_sha256": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+  "keystream_sha256": "5ff9bcd0eff99d8037e4fee224e6ce8a47016816e0ae8192047b39b03cff6334",
+  "commands": [
+    [
+      "python",
+      "-B",
+      ".analysis/tools/verify_r2012_cache_resolver_dispatch.py"
+    ],
+    [
+      "javap",
+      "-J-Duser.language=en",
+      "-J-Duser.country=US",
+      "-J-Dfile.encoding=UTF-8",
+      "-p",
+      "-c",
+      "-s",
+      "-cp",
+      ".analysis/cracked.jar",
+      "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+    ],
+    [
+      "javap",
+      "-J-Duser.language=en",
+      "-J-Duser.country=US",
+      "-J-Dfile.encoding=UTF-8",
+      "-p",
+      "-c",
+      "-s",
+      "-cp",
+      ".analysis/cracked.jar",
+      "me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll"
+    ]
+  ],
+  "owner": "me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII",
+  "name": "a",
+  "descriptor": "(Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Ljava/io/File;",
+  "prefix": [
+    [
+      "0xfc86c",
+      "me/octo/client/utils/llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d()I"
+    ],
+    [
+      "0xfc8a3",
+      "JNI AllocObject java/io/File"
+    ],
+    [
+      "0xfc8e8",
+      "GetStaticObjectField me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl:Ljava/lang/String;"
+    ],
+    [
+      "0xfc92a",
+      "java/io/File.<init>(Ljava/lang/String;)V"
+    ]
+  ],
+  "gate_body": [
+    "descriptor: ()I",
+    "Code:",
+    "0: invokestatic  #60                 // Method c:()I",
+    "3: istore_0",
+    "4: iload_0",
+    "5: ifne          11",
+    "8: bipush        62",
+    "10: ireturn",
+    "11: iconst_0",
+    "12: ireturn"
+  ],
+  "gate_zero": {
+    "state": 200,
+    "rva": "0xfbc08",
+    "call": [
+      "0xfbc23",
+      "java/io/File.exists()Z"
+    ],
+    "if_true": {
+      "state": 189,
+      "rva": "0xfbf1c",
+      "call": [
+        "0xfbf76",
+        "b()Ljava/lang/String;",
+        "original_enum_argument"
+      ]
+    },
+    "if_false": {
+      "state": 186,
+      "rva": "0xfbdd4",
+      "selected_next_state": 137,
+      "selected_next_rva": "0xfcf70",
+      "following_zero_state": -164
+    }
+  },
+  "gate_nonzero": {
+    "state": 192,
+    "rva": "0xfcb67",
+    "calls": [
+      [
+        "0xfcba3",
+        "a(Ljava/io/File;)Ljava/lang/String;",
+        [
+          "base_file"
+        ]
+      ],
+      [
+        "0xfcbe8",
+        "b(Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;Ljava/lang/String;)Ljava/lang/String;",
+        [
+          "original_enum_argument",
+          "first_result"
+        ]
+      ]
+    ],
+    "next_state": -80
+  },
+  "exists_exception": {
+    "type": "java/lang/Throwable",
+    "exception_cleared_if_matched": true,
+    "normal_handler": {
+      "state": 182,
+      "rva": "0xfc6c9"
+    },
+    "secondary_type_check_branch": {
+      "state": 34,
+      "rva": "0xfcf9d"
+    },
+    "helper_at_both_targets": "a(Ljava/lang/Throwable;)Ljava/lang/Throwable;"
+  },
+  "class_init_prefix": {
+    "range": [
+      "0x103447",
+      "0x104bbe"
+    ],
+    "state": 13,
+    "block": "0x10358c",
+    "object_array_length": 15,
+    "new_string_utf16_units": 303
+  },
+  "probe_state": "static only; native methods not run",
+  "production_source_changes": false,
+  "acceptance": {
+    "static": "bounded prefix only",
+    "build": "not rerun; no production edits",
+    "direct_runtime_probe": "not run",
+    "normal_user_path": "not run",
+    "original_runtime_comparison": "not run",
+    "server": "not run",
+    "screenshots": []
+  },
+  "open": [
+    "Complete both gate paths and exception edges before transcription.",
+    "Decode a(File), b(enum,String), and class initialization dependencies as needed.",
+    "Verify actual filesystem effects and normal Pathfinder cache lifecycle."
+  ],
+  "baseline": "b9041c820d2641cc341fd1daeb00f55347d76c96",
+  "source_content": {
+    "scheme": "SHA256(sorted repo-relative UTF-8 path + NUL + raw SHA256 bytes per file)",
+    "root": "polinex-src/src",
+    "files": 1728,
+    "sha256": "6116a5a2a32cdae874f5438240913aad2120ef33f84a4c71e3c1ad99e6edbbe2",
+    "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed"
+  }
+}
