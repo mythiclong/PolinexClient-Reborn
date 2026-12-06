@@ -1,0 +1,117 @@
+{
+  "id": "R2029",
+  "status": "isolated_checks_passed_client_cache_not_accepted",
+  "evidence_production_baseline": "84c604316457d5894b7ec0b9902c5368a8c857a3",
+  "source_content": {
+    "paths": {
+      "polinex-src/src/main/java/me/octo/client/utils/IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.java": {
+        "before_sha256": "351b06d953b15cdc8f9876a0de889cf101f015edcb3ca0bc91ef4876ed66fe40",
+        "after_sha256": "8635f07f77ea4e742b56f2f68cd8004bfa147f5bdc71fcdf4c9136758083de5c"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/lIIllIIIlIlIIIlIIIIIlIlIIlIIIIIIIIlIIllIIIIlIlllIIllIIllIIlllllllIIllIllIlllllIlIlIII.java": {
+        "before_sha256": "6fff4845d1ba2fa346b48d9932b2e7abc4edaebfc25ac8718a19ee8a41ea0050",
+        "after_sha256": "e38a5dc2f89ee83311ab6d67218dee2a6cde10bff568e11caf13b54035aaa75b"
+      }
+    },
+    "gradle_input_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "gradle_input_uncommitted": true,
+    "src_tree_entries": 1728,
+    "src_tree_sha256": "e47d78499698be08d6d50abb7a3e6129ce6d1c073c83ea2cd830aef2dff3bb90",
+    "tree_digest_format": "sorted paths relative to polinex-src, UTF-8 path + NUL + raw SHA-256 per file",
+    "jar_sha256": "b9bef7fe28a05d2e6ad811d882052bffee44a5bc8e098ebbbb2214ce7af30b4b"
+  },
+  "static": [
+    {
+      "owner": "me.octo.client.utils.lIIllIIIlIlIIIlIIIIIlIlIIlIIIIIIIIlIIllIIIIlIlllIIllIIllIIlllllllIIllIllIlllllIlIlIII",
+      "method": "a(Lme/octo/client/events/impl/IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll;)V",
+      "basis": "Offsets 81-99 go from Iterator.next and the Kotlin null check to Entry; no Packet cast."
+    },
+    {
+      "owner": "me.octo.client.utils.IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl",
+      "methods": [
+        "h()Z",
+        "i()Z",
+        "<clinit>()V"
+      ],
+      "basis": "Both predicates return false for absent/empty sidebar. The initializer at offsets 0-346 sets null discriminator, decodes the length-prefixed streams (XOR constants 11 and 124), interns 112 strings, allocates a separate lazy cache, publishes singleton, writes two Unknown fields and constructs two distinct timers in order."
+    }
+  ],
+  "checks": {
+    "javac": {
+      "command": "FASTJAVAC_TAG=r2029-registry bash .analysis/fastjavac.sh",
+      "start_utc": "2026-12-06T23:13:04Z",
+      "end_utc": "2026-12-06T23:13:29Z",
+      "elapsed_s": 25,
+      "exit_code": 0,
+      "errors": 0
+    },
+    "packet_and_predicate": {
+      "start_utc": "2026-12-06T23:14:39.3775430Z",
+      "end_utc": "2026-12-06T23:14:45.8246374Z",
+      "exit_code": 0,
+      "command": "java -cp <ASM; build dependencies> .analysis/tmp-r2029/R2029Inputs.java .analysis/me-octo-only.jar polinex-src/build/libs/polinex-1.0.0.jar",
+      "probe_sha256": "731ac3694df0d9d4d23783fac31b736299464ce5c90a2fea7d8cbc021b53d705",
+      "actual": "packets=164 predicates=36 mismatches=0",
+      "boundary": "Actual vanilla packet/entry objects; extracted methods with substituted gate, sidebar and storage boundaries."
+    },
+    "initializer": {
+      "command": "java -cp <isolated base; probe; original archive or javac output; dependencies> R2029Init",
+      "original": {
+        "start_utc": "2026-12-06T23:12:50.8961115Z",
+        "end_utc": "2026-12-06T23:12:51.3704407Z",
+        "exit_code": 0
+      },
+      "rebuilt": {
+        "start_utc": "2026-12-06T23:14:07.5182640Z",
+        "end_utc": "2026-12-06T23:14:08.0868183Z",
+        "exit_code": 0
+      },
+      "probe_sha256": "684f03c82e2603fe3d95ec84f30151753795216d488eebfc722d929b0301bf96",
+      "isolation_sha256": "215e2ee1ba33b63998e7226ab368506a6e1146a8beaa1fd2df922ffd1f136126",
+      "boundary": "Only the common base-class constructor is replaced to avoid live Minecraft.getInstance; registry initializer and timers execute.",
+      "actual": "112 interned entries, 112 empty slots, singleton, Unknown identity, null discriminator, distinct timers; SHA-256=b1fcc36b781fb74a0cb44ea350ca937d598a67751cf9099494efd44e7aa68a23"
+    },
+    "local_gradle_and_fixture": {
+      "start_utc": "2026-12-06T23:13:39.9636288Z",
+      "end_utc": "2026-12-06T23:14:50.7565575Z",
+      "exit_code": 0,
+      "command": [
+        "gradlew.bat",
+        "build",
+        "-I",
+        "../.analysis/tmp-r2029/r2029-fixture-c.init.gradle",
+        "runClient",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1400m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "fixture_source_sha256": "6eb4c9c561a0f0cc0adcaa666cffe9d59247ea826a2b773350ce8962621dcbc4",
+      "fixture_jar_sha256": "027908e6b59ea028ea5b965daf071b1921486e85b86135e42cf16f8f4a7be80b",
+      "log_sha256": "234c80fad30869c495a38ed40994a2a47b8bb5a3c9d2e452524fc4fe0538ee76",
+      "production_instrumentation": false,
+      "screenshot_sha256": null,
+      "expected": "Integrated-server sidebar and player-info packets trigger Hub then The Park, load one seed entry per region and publish both maps; sidebar removal returns to Unknown.",
+      "actual": "R2029 verdict hub=false park=false removedSidebar=true observerException=false serverTicks=270",
+      "samples": [
+        "sample tick=1 stage=1 sidebar=true tabHub=false tabPark=false region=Unknown cached=Unknown ready=true entries=0 hub=null park=null statesSame=false nearSame=false",
+        "sample tick=70 stage=2 sidebar=true tabHub=false tabPark=false region=Unknown cached=Unknown ready=true entries=0 hub=null park=null statesSame=false nearSame=false",
+        "sample tick=150 stage=3 sidebar=false tabHub=false tabPark=false region=Unknown cached=Unknown ready=true entries=0 hub=null park=null statesSame=false nearSame=false"
+      ],
+      "build": "BUILD SUCCESSFUL",
+      "target_errors": {
+        "Float.floatValue": 948,
+        "Exception in event handler": 474,
+        "ValuesView": 24
+      },
+      "config_written": false,
+      "earlier_runs": "A observer assumed non-null cache region; B exposed null current registry value. Neither verifies cache loading. C has no observer failure but does not load either region."
+    }
+  },
+  "open": [
+    "No fixture-free client acceptance for R2029.",
+    "Trace actual incoming packet dispatch to the tab listener and its state initialization; no tab label observed despite fixture server writes.",
+    "Scoreboard drawing failures; shutdown cast/config; route request/execute/stop; empty-cache build; authorized live-server parity."
+  ]
+}

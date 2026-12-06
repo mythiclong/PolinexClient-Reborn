@@ -65,11 +65,12 @@ public final class lIIllIIIlIlIIIlIIIIIlIlIIlIIIIIIIIlIIllIIIIlIlllIIllIIllIIlll
                         return;
                      }
 
-                     var29 = (Packet)var5.next();
+                     // PX-RESTORE R2029: iterator result is not a Packet; original offsets 81-99.
+                     Object next = var5.next();
                      var10002 = -32430;
                      var10003 = 3927;
-                     Intrinsics.checkNotNullExpressionValue(var29, "next(...)");
-                     var6 = (Entry)(Object)var29;
+                     Intrinsics.checkNotNullExpressionValue(next, "next(...)");
+                     var6 = (Entry)next;
                      var21 = var4.contains(Action.ADD_PLAYER);
                      if (var2 == null) {
                         if (var21) {

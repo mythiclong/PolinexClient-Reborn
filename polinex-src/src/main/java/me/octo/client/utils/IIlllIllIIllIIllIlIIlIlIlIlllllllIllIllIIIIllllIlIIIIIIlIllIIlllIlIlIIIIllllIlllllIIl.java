@@ -308,7 +308,12 @@ public final class IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllII
       if (var1 == null) {
          return false;
       }
-      for (String var5 : IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlIlIllllIlIllIIlIIIllIlIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d()) {
+      // PX-RESTORE R2029: h()/i() take the original early return when the sidebar is absent or empty.
+      var lines = IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlIlIllllIlIllIIlIIIllIlIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d();
+      if (lines == null || lines.isEmpty()) {
+         return false;
+      }
+      for (String var5 : lines) {
          if (StringsKt.contains((CharSequence)var5, (CharSequence)"SKYBLOCK", true) || StringsKt.contains((CharSequence)var5, (CharSequence)"SKIBLOCK", true)) {
             return true;
          }
@@ -321,7 +326,12 @@ public final class IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllII
       if (var1 == null) {
          return false;
       }
-      for (String var5 : IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlIlIllllIlIllIIlIIIllIlIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d()) {
+      // PX-RESTORE R2029: h()/i() take the original early return when the sidebar is absent or empty.
+      var lines = IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlIlIllllIlIllIIlIIIllIlIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d();
+      if (lines == null || lines.isEmpty()) {
+         return false;
+      }
+      for (String var5 : lines) {
          if (StringsKt.contains((CharSequence)var5, (CharSequence)"HYPIXEL", true) || StringsKt.contains((CharSequence)var5, (CharSequence)"PROTOTYPE", true)) {
             return true;
          }
@@ -672,7 +682,91 @@ public final class IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllII
       return d[var2];
    }
    static {
+      // PX-RESTORE R2029: original <clinit>()V, offsets 0-346.
+      String[] strings = new String[112];
+      String encoded = "\367\364\161\264\337\073\011\217\270\002\160\214\037\151\134\265\016\114\243\127\121\355\160\342" +
+               "\342\261\242\254\101\324\017\007\360\012\217\156\314\316\273\013\240\264\355\176\050\370\244\151" +
+               "\075\232\375\014\170\236\364\151\337\073\007\007\271\170\223\350\011\070\350\166\345\013\301\212" +
+               "\111\002\004\126\067\333\107\006\243\067\261\133\366\344\014\054\322\225\010\055\205\157\057\166" +
+               "\340\301\314\017\333\042\100\141\330\140\117\031\020\230\177\376\267\104\350\015\361\310\301\361" +
+               "\253\114\032\135\334\264\022\037\271\021\227\127\176\026\203\145\040\105\115\176\002\220\136\174" +
+               "\365\073\056\013\105\165\121\106\277\377\122\207\154\200\255\007\165\135\150\145\314\123\314\020" +
+               "\025\035\201\033\335\123\047\264\337\217\067\260\202\301\037\134\012\227\006\013\050\364\062\073" +
+               "\076\112\266\016\150\047\154\255\000\122\221\255\303\260\167\302\112\310\016\253\177\234\251\236" +
+               "\125\350\164\027\370\164\235\035\211\032\153\344\070\075\003\315\062\050\053\355\062\151\144\267" +
+               "\115\100\022\212\240\036\102\263\221\002\236\350\013\344\137\145\003\071\127\212\226\165\073\350" +
+               "\015\372\312\240\261\207\104\237\134\147\222\023\037\020\014\225\345\242\356\313\131\263\264\355" +
+               "\223\262\242\010\214\333\243\030\342\155\143\175\010\347\044\356\343\117\026\322\026\007\043\071" +
+               "\047\037\116\355\157\010\366\365\067\370\327\161\153\065\005\160\012\360\224\013\014\022\063\273" +
+               "\216\342\346\366\260\034\372\350\123\017\130\231\316\203\036\121\051\370\366\311\234\056\024\023" +
+               "\002\010\127\017\072\001\224\057\276\362\017\143\173\154\043\007\063\317\066\047\305\003\247\041" +
+               "\331\243\022\263\052\163\154\374\161\305\233\210\172\262\037\115\042\034\231\211\330\011\343\130" +
+               "\205\343\045\113\006\036\034\011\102\270\331\362\122\320\276\255\207\020\266\315\077\377\302\207" +
+               "\114\046\303\317\255\270\176\353\264\061\014\040\356\006\304\111\051\176\127\135\341\351\066\011" +
+               "\331\245\174\373\316\336\237\150\265\005\046\014\076\244\300\003\054\211\364\004\222\136\351\057" +
+               "\020\127\014\003\307\102\205\263\334\060\146\166\306\017\066\320\317\010\066\110\057\117\324\207" +
+               "\013\353\005\335\044\143\246\024\007\315\220\120\124\043\360\376\005\251\017\317\304\376\017\244" +
+               "\144\224\300\030\117\054\271\133\064\214\231\320\036\235\006\037\215\046\014\004\016\006\160\173" +
+               "\201\105\301\005\010\302\254\261\323\005\034\147\216\007\125\377\046\225\210\134\036\013\076\125" +
+               "\076\102\122\177\354\202\316\224\064\007\107\277\171\330\022\030\140\004\347\210\355\260\013\113" +
+               "\162\212\272\160\207\353\235\012\167\254\011\247\074\015\157\064\332\051\067\123\017\004\370\220" +
+               "\233\230\201\151\164\175\024\063\153\270\163\035\010\112\311\260\321\203\015\324\326\020\103\341" +
+               "\117\002\340\147\234\312\153\350\042\344\165\214\254\245\014\305\212\323\064\136\214\225\010\026" +
+               "\360\376\326\011\330\125\303\210\000\233\305\115\360\012\236\177\072\251\141\133\110\177\041\073" +
+               "\011\347\036\005\053\065\122\011\046\127\023\014\205\150\366\052\260\000\013\044\235\244\230\175" +
+               "\375\236\262\016\174\271\012\062\202\277\270\142\040\373\174\002\373\016\047\331\111\242\017\064" +
+               "\313\351\053\344\303\067\226\235\005\156\123\070\211\370\012\213\223\210\232\204\144\076\346\236" +
+               "\366\006\042\212\032\017\030\247\013\333\147\246\364\160\134\306\373\043\014\267\007\217\233\030" +
+               "\065\047\307\324\007\164\265\147\360\310\177\051\013\017\045\014\353\024\115\067\175\357\274\134" +
+               "\013\044\031\151\154\270\275\242\143\135\177\012\014\054\040\172\354\334\357\364\051\017\062\244" +
+               "\323\014\143\021\156\073\104\326\337\250\151\036\157\311\012\253\175\214\107\004\337\044\203\227" +
+               "\037\017\207\136\360\207\224\247\275\244\157\215\303\367\335\321\167\004\112\371\356\332\021\220" +
+               "\352\236\241\237\223\243\233\075\245\014\353\237\023\315\326\051\004\352\155\047\210\017\120\150" +
+               "\061\050\366\111\212\074\250\074\150\152\125\326\264\011\252\076\215\345\311\066\374\370\327\021" +
+               "\134\033\142\045\151\334\071\115\155\242\170\025\312\126\356\232\137\013\370\313\366\077\370\211" +
+               "\145\040\110\176\221\015\113\357\220\025\207\225\103\331\202\045\156\027\352\016\056\253\132\230" +
+               "\244\267\111\052\011\157\213\026\021\212\013\147\277\017\003\300\260\375\173\310\253\364\005\227" +
+               "\314\014\114\224\006\014\351\337\143\240\052\015\014\135\170\103\232\137\363\223\350\014\213\001" +
+               "\301\014\375\366\136\361\373\013\222\027\064\342\246\044\014\153\122\222\242\301\046\127\020\173" +
+               "\025\052\067\016\163\210\017\130\154\354\034\172\162\112\101\235\214\043\010\125\120\103\114\133" +
+               "\357\254\360\010\132\373\151\034\251\355\012\155\017\025\032\242\017\336\266\364\206\106\311\346" +
+               "\177\171\300\343\014\202\125\251\102\240\177\240\206\021\230\000\041\010\213\004\241\140\347\003" +
+               "\320\167\012\137\000\022\350\327\052\117\065\302\304\014\264\206\157\070\170\060\254\172\177\261" +
+               "\203\043\020\105\227\213\112\234\171\017\361\332\047\227\245\226\143\235\010\012\036\016\072\051" +
+               "\322\022\353\064\335\062\010\263\146\217\044\144\263\050\007\013\340\327\057\032\167\005\373\320" +
+               "\204\151\103\014\365\101\007\305\020\055\060\104\031\321\012\124\004\047\010\170\052\004\042\131" +
+               "\156\013\017\322\353\237\315\064\230\154\301\136\356\211\312\266\217\126\016\147\006\164\236\233" +
+               "\225\171\310\133\144\366\141\044\264";
+      b((String)null);
+      int[] keys = {114, 81, 118, 67, 12, 41, 82};
+      int slot = 0;
+      for (int phase = 0; phase < 2; phase++) {
+         if (phase == 1) {
+            encoded = "\030\307\353\015\343\221\032\103\111\203\337\075\375\041\257\064\227";
+         }
+         int length = phase == 0 ? 6 : 3;
+         int xor = phase == 0 ? 11 : 124;
+         for (int start = 0; ; ) {
+            int end = start + length;
+            char[] chars = encoded.substring(start, end).toCharArray();
+            for (int i = 0; i < chars.length; i++) {
+               chars[i] = (char)(chars[i] ^ keys[i % keys.length] ^ xor);
+            }
+            strings[slot++] = new String(chars).intern();
+            if (end >= encoded.length()) {
+               break;
+            }
+            length = encoded.charAt(end);
+            start = end + 1;
+         }
+      }
+      c = strings;
+      d = new String[112];
       IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = new IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl();
+      IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
+      lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
    }
 
 }
