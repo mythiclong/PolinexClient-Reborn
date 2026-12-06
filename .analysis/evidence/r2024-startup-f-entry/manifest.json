@@ -1,0 +1,309 @@
+{
+  "id": "R2024",
+  "source_baseline": "1f1212b02912476f2491a57812ac01d2ba311249",
+  "source_content": {
+    "source_entries": 1728,
+    "source_tree_sha256": "c70f12b1f29b6e0079663c5834fcd7dd5c6808e7824e073cd82ca4d3473f16b3",
+    "built_jar_sha256": "58b4c8d24d15f12af7dbc4bd3a814c52ce0faf6c1fb44e93a1e98f364eb2b5c9",
+    "digest_format": "lexicographically sorted polinex-src/src paths relative to polinex-src, UTF-8 path + NUL + raw SHA-256 per file",
+    "changed_source_sha256": "927a927ac3c7c9c6e2f19cd0236354363c765993e9584db12500728934fca350",
+    "control_source_sha256": "48f5a83ae29461f6b00902860b8e7c4efd34f7cdf7f01f3b43244165daf1ef74",
+    "control_java_entries": 1602,
+    "control_java_diffs": [
+      "me/octo/client/Polinex.java"
+    ],
+    "build_gradle_worktree_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "build_gradle_lf_normalized_matches_baseline": true
+  },
+  "probe_state": "No source instrumentation. Passive JDK threads; reconstructed pre-change control is not original JNIC runtime. R2023 isolated ItemParser evidence is separate. No screenshots collected.",
+  "static": {
+    "original": {
+      "command": [
+        "javap",
+        "-p",
+        "-c",
+        "-s",
+        "-cp",
+        ".analysis/cracked.jar",
+        "me.octo.client.Polinex"
+      ],
+      "exit_code": 0,
+      "body": [
+        "    descriptor: ()V"
+      ]
+    },
+    "rebuilt_command": [
+      "javap",
+      "-p",
+      "-c",
+      "-s",
+      "-cp",
+      "polinex-src/build/libs/polinex-1.0.0.jar",
+      "me.octo.client.Polinex"
+    ],
+    "rebuilt_exit_code": 0,
+    "rebuilt_full_body_sha256": "8594e2e06a8afd030a079b9820499da3f3f4a9e2781212d302287d49eabebce3",
+    "rebuilt_tail": [
+      "       122: aload_0",
+      "       123: invokevirtual #127                // Method me/octo/client/events/impl/base/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a:(Ljava/lang/Object;)V",
+      "       126: invokestatic  #132                // Method pxRegisterHandlers:()V",
+      "       129: aload_0",
+      "       130: invokevirtual #135                // Method f:()V",
+      "       133: return"
+    ],
+    "native": {
+      "cmd": [
+        "llvm-objdump",
+        "-d",
+        "--no-show-raw-insn",
+        "--start-address=0x18003fd2b",
+        "--stop-address=0x180040106",
+        ".analysis/artifacts/jnic-windows-x64.static-pe.bin"
+      ],
+      "started_utc": "2026-12-06T21:40:57.265799+00:00",
+      "finished_utc": "2026-12-06T21:40:57.297138+00:00",
+      "exit_code": 0,
+      "asm_sha256": "361bb6c3ad294e843d4731bc000585c0d9ac3d0371138b676537ff82115505dc",
+      "rva": [
+        "0x3fd2b",
+        "0x40106"
+      ]
+    },
+    "decoded_name_and_descriptor_immediates_by_key_offset": [
+      [
+        "0x3a3b9",
+        "0x58",
+        "0xbf29e6",
+        "a:()V"
+      ],
+      [
+        "0x3a3bd",
+        "0xd3",
+        "0x5a3069",
+        "b:()V"
+      ],
+      [
+        "0x3a3c1",
+        "0x35",
+        "0xf7cec2",
+        "c:()V"
+      ],
+      [
+        "0x3a3c5",
+        "0x0c",
+        "0x373230",
+        "d:()V"
+      ],
+      [
+        "0x3a384",
+        "0x5a",
+        "0x2c3430",
+        "e:()V"
+      ],
+      [
+        "0x3a388",
+        "0x55",
+        "0x7f608d",
+        "f:()V"
+      ]
+    ],
+    "receiver": "Same incoming instance. CallVoidMethod JNI slot 61, ExceptionCheck slot 228. Calls at 0x3fd60,0x3fd96,0x3fdcc,0x3fe02,0x3fe2f,0x3fe5c. First five pending exceptions branch to return; final call checked before return. No g() call. Only f() integrated; earlier hybrid body preserved.",
+    "minecraft_prerequisite": "Minecraft.<init>(GameConfig)V assigns instance at offset 125 and gameDirectory at 143 before runtime creates the cache root below the supplied game directory and reaches the scheduler."
+  },
+  "builds": {
+    "full_javac": {
+      "command": "FASTJAVAC_TAG=r2024 bash .analysis/fastjavac.sh",
+      "end_utc": "2026-12-06T21:43:51Z",
+      "elapsed_s": 27,
+      "exit_code": 0,
+      "errors": 0,
+      "units": 1602
+    },
+    "gradle": {
+      "command": [
+        "gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1500m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-06T21:43:43.4638279Z",
+      "end_utc": "2026-12-06T21:44:08.3300398Z",
+      "exit_code": 0,
+      "raw_log_sha256": "ca84996f02a727e3ffb24f7115334ed14101630582cc36a9e9474f88513f61c2",
+      "marker": "BUILD SUCCESSFUL in 24s",
+      "cached_dependencies": true
+    }
+  },
+  "runtime": {
+    "expected": "Normal Fabric startup invokes f(), creates cache directory and starts macro daemon. Confirm join/exit and separate existing errors from changes. No real HTTP success expected from the decoded empty URL.",
+    "preliminary": [
+      {
+        "experiment": "A",
+        "command": [
+          "gradlew.bat",
+          "-I",
+          "../.analysis/tmp-r2020/r2024-client.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "-Dorg.gradle.jvmargs=-Xmx1200m -Dfile.encoding=UTF-8",
+          "--max-workers=2",
+          "--args=--quickPlaySingleplayer \"New World\""
+        ],
+        "exit_code": 1,
+        "raw_log_sha256": "71f938b632c125ab7f0990a8f610cce07a10b8814536170852cfb35c959a21df",
+        "disposition": "VOID for mod behavior; early Loom config triggered missing mappings; no client."
+      },
+      {
+        "experiment": "B",
+        "command": [
+          "gradlew.bat",
+          "-I",
+          "../.analysis/tmp-r2020/r2024-client-b.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "-Dorg.gradle.jvmargs=-Xmx1200m -Dfile.encoding=UTF-8",
+          "--max-workers=2"
+        ],
+        "exit_code": 0,
+        "raw_log_sha256": "72497d3d820a56c6f270ecf06696411d54dc1066e25330d685aa021c03404d77",
+        "disposition": "Client launched; fresh onboarding prevented world join. Closed via WM_CLOSE. Reran once with onboarding completed in isolated options."
+      },
+      {
+        "experiment": "Control setup C",
+        "command": [
+          "gradlew.bat",
+          "-I",
+          "../.analysis/tmp-r2020/r2024-control.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "-Dorg.gradle.jvmargs=-Xmx1200m -Dfile.encoding=UTF-8",
+          "--max-workers=2"
+        ],
+        "exit_code": 1,
+        "raw_log_sha256": "9cc311b6fc5a474604a5b32ea374adced33e5fa401df36d48fd0ab69a87d7804",
+        "disposition": "VOID; Loom finalized the JavaExec classpath before attempted override. Switched to the existing pxSrc Gradle option."
+      }
+    ],
+    "rebuilt": {
+      "command": [
+        "gradlew.bat",
+        "-I",
+        "../.analysis/tmp-r2020/r2024-client-b.init.gradle",
+        "runClient",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1200m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-06T21:47:02.9613305Z",
+      "end_utc": "2026-12-06T21:48:08.0959401Z",
+      "exit_code": 0,
+      "raw_log_sha256": "fd28047762bf0a6fc7f1b14c0c0ca80692cc3e2ab0c532b630db38318e4183b3",
+      "init_script_sha256": "7c0e0bec4bef4e784c40b665da0c7148505984bdd38ba946167033d666a89a21",
+      "init_script": "gradle.projectsEvaluated {\n    def p = gradle.rootProject\n    p.tasks.named('runClient').configure {\n        doFirst {\n            def dir = p.file('.gradle/r2024-client')\n            workingDir dir\n            args '--gameDir', dir.absolutePath, '--quickPlaySingleplayer', 'New World'\n        }\n    }\n}",
+      "inputs": {
+        "game_dir": "polinex-src/.gradle/r2024-client",
+        "world": "copy of the same workspace singleplayer fixture",
+        "onboardAccessibility": false,
+        "polinex_config_present_at_start": false
+      },
+      "observed": {
+        "joined": true,
+        "close_input": "WM_CLOSE to the unique visible main window owned by the isolated client PID; no kill",
+        "minecraft_stopping": true,
+        "integrated_server_saving_worlds": true,
+        "polinex_config_written": false,
+        "cache_directory_created": true,
+        "pathfinder_worker_regions_with_malformed_url": [
+          "HUB",
+          "DWARVEN_CAMP",
+          "DWARVEN_MINES",
+          "CRIMSON_ISLE",
+          "PARK",
+          "GALATEA",
+          "BARN",
+          "MUSHROOM_DESERT",
+          "SPIDER_DEN"
+        ],
+        "macro_daemon_in_thread_dump": true,
+        "render_null_signature_count": 5744,
+        "shutdown_cast_signature_count": 12,
+        "thread_dump_command": "jcmd <isolated client PID> Thread.print",
+        "thread_dump_exit": 0,
+        "thread_dump_sha256": "626b70c9f259a80d26704989bd15f9286d458fdbf893c1d53758dba0a000a487"
+      }
+    },
+    "pre_change_control": {
+      "command": [
+        "gradlew.bat",
+        "-I",
+        "../.analysis/tmp-r2020/r2024-control-d.init.gradle",
+        "-PpxSrc=.gradle/r2024-control-java",
+        "runClient",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1200m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-06T21:49:34.8265221Z",
+      "end_utc": "2026-12-06T21:51:04.5121448Z",
+      "exit_code": 0,
+      "raw_log_sha256": "cf584a0375c7d5594886dfd132e6b0835ef7aa9fc35c93739ded9a4db28a8ca2",
+      "init_script_sha256": "57bdabdc35e5f959a1a94082cc146dd53ec6e7263b4759520ecb6156160d401e",
+      "init_script": "gradle.beforeProject { p -> p.layout.buildDirectory.set(p.layout.projectDirectory.dir('.gradle/r2024-control-build')) }\ngradle.projectsEvaluated {\n    def p = gradle.rootProject\n    p.tasks.named('runClient').configure {\n        doFirst {\n            def dir = p.file('.gradle/r2024-control')\n            workingDir dir\n            args '--gameDir', dir.absolutePath, '--quickPlaySingleplayer', 'New World'\n        }\n    }\n}",
+      "inputs": {
+        "game_dir": "polinex-src/.gradle/r2024-control",
+        "world": "copy of the same workspace singleplayer fixture",
+        "onboardAccessibility": false,
+        "polinex_config_present_at_start": false
+      },
+      "observed": {
+        "joined": true,
+        "close_input": "WM_CLOSE to the unique visible main window owned by the isolated client PID; no kill",
+        "minecraft_stopping": true,
+        "integrated_server_saving_worlds": true,
+        "polinex_config_written": false,
+        "cache_directory_created": false,
+        "pathfinder_worker_regions_with_malformed_url": [],
+        "macro_daemon_in_thread_dump": false,
+        "render_null_signature_count": 10504,
+        "shutdown_cast_signature_count": 10,
+        "thread_dump_command": "jcmd <isolated client PID> Thread.print",
+        "thread_dump_exit": 0,
+        "thread_dump_sha256": "61783f2e2f792ba5994c99fa44cbfdf28a27c9a3f12f91aa87e73bb37ed76f72"
+      }
+    },
+    "exception_evidence": {
+      "cache": "HTTP request failed url= cause=MalformedURLException:no protocol: (9 regions; no resolved data). Prior original differential used an HTTP stand-in, not original real-world network acceptance.",
+      "world_render": "PXEvMid.a() on null in lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl.j(), same signature in rebuilt and pre-change control; blocks zero-error runtime.",
+      "shutdown": "ConcurrentHashMap$ValuesView cannot be cast to me.octo.client.PXDyn in lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.G(), same signature in both; blocks clean shutdown/config acceptance.",
+      "environment_noise": "Offline dev auth: Realms SignedJWT: FabricMC; Discord local IPC connect failure; these are not evidence of live service acceptance."
+    }
+  },
+  "acceptance": {
+    "static_final_startup_edge": "pass",
+    "full_tree_javac": "pass",
+    "offline_gradle": "pass",
+    "normal_launch_signature_and_singleplayer_join": "observed",
+    "cache_content_or_consumer": "open",
+    "item_parser_normal_listener_enumeration": "not checked; see R2023 isolated real bus",
+    "clean_shutdown_or_config": "fail",
+    "normal_runtime_no_errors": "fail",
+    "original_full_client_differential": "not run",
+    "authorized_live_server": "not run"
+  }
+}

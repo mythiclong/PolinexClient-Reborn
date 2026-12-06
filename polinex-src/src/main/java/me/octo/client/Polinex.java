@@ -139,6 +139,8 @@ public final class Polinex implements ModInitializer {
       }
       me.octo.client.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.a(this);
       pxRegisterHandlers();
+      // R2024: native onInitialize() invokes f() on this as its final startup step.
+      f();
    }
 
    /**
@@ -260,8 +262,7 @@ public final class Polinex implements ModInitializer {
    private final native void e();
 
    private final void f() {
-      // PX-RESTORE R2008: original native body at RVA 0x43203. Leave startup wiring pending
-      // until both native utility entrypoints below have been restored and verified.
+      // PX-RESTORE R2008: original native body at RVA 0x43203.
       IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d();
       me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.a();
       me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.a();
