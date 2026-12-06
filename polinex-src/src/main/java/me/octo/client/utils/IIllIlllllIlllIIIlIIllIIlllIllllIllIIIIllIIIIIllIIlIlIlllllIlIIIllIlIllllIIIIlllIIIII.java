@@ -60,9 +60,50 @@ public class IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllI
       }
    }
 
-   public static native File a(
+   public static File a(
       IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0
-   );
+   ) {
+      // PX-RESTORE R2017: RVA 0xfb52b. Capture the resolver gate separately from the hash helper's gate.
+      int var1 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d();
+      File var2 = new File(IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl);
+      if (var1 != 0) {
+         String var3 = b(var0, a(var2));
+         // States -80/-41 check the String directly against JsonObject; this edge never calls Gson.fromJson.
+         Throwable var4;
+         if (var3 == null) {
+            // Null receiver takes five identity/rethrow edges before the parse diagnostic.
+            var4 = a(a(a(a(a(new NullPointerException())))));
+         } else {
+            var4 = new ClassCastException("");
+         }
+         System.err.println("Error parsing/saving pathfinder response: " + var4.getMessage());
+         return var2;
+      }
+
+      if (!var2.exists() && !var2.mkdirs()) {
+         System.err.println("Failed to create pathfinder cache directory: " + var2.getAbsolutePath());
+         return null;
+      }
+      File var5 = new File(var2, java.util.Objects.requireNonNull(var0).b() + ".dat");
+      String var6 = b(var0, a(var5));
+      if (var6 != null) {
+         try {
+            com.google.gson.JsonObject var7 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.fromJson(var6, com.google.gson.JsonObject.class);
+            if (var7 != null && !(var7.has("upToDate") && var7.get("upToDate").getAsBoolean())
+               && var7.has("data") && !var7.get("data").isJsonNull()) {
+               String var8 = var7.get("data").getAsString();
+               byte[] var9 = java.util.Base64.getDecoder().decode(var8);
+               try (java.io.FileOutputStream var10 = new java.io.FileOutputStream(var5)) {
+                  var10.write(var9);
+               }
+               return var5;
+            }
+         } catch (Exception var11) {
+            System.err.println("Error parsing/saving pathfinder response: " + var11.getMessage());
+         }
+      }
+      return var5.exists() ? var5 : null;
+   }
 
    public static void a() {
       // PX-RESTORE R2009: JNIC RVA 0x102279 submits the no-capture lambda and discards its Future.

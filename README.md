@@ -24,6 +24,8 @@ R2015 恢复 Pathfinder 缓存字符串的延迟解码和缓存复用。静态�
 
 R2016 恢复 Pathfinder 缓存文件的 SHA-256 计算。原版门控为零时检查普通文件并返回完整摘要；非零时只检查存在性，且最多格式化摘要的第一个字节。30 组隔离用例核对了文件访问顺序、返回、异常和诊断输出；全树 javac 与本地离线 Gradle 通过。尚未接入启动，也未验收游戏内寻路或服务器。见 [R2016](.analysis/evidence/r2016-cache-hash/manifest.json)。
 
+R2017 恢复 Pathfinder 缓存文件解析器：保留原版两个门控分支的路径、JSON/Base64 写入和异常行为。86 组文件/响应夹具及 9 组解析、写入和关闭故障注入结果与原版一致；全树 javac 与本地离线 Gradle 通过。测试未发出真实 HTTP 请求、未启动客户端，寻路启动接入、游戏内路径执行和服务器验收仍未完成。见 [R2017](.analysis/evidence/r2017-cache-resolver/manifest.json)。
+
 ## R2006：实体射线名称
 
 恢复原版实体名称读取并移除两处 `PXDyn`。全树 javac 和 Gradle 构建通过，实机射线未验收。 [R2006](.analysis/evidence/r2006-raycast-name/manifest.json)

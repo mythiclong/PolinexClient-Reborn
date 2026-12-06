@@ -24,6 +24,8 @@ R2015 restored lazy decoding and reuse of Pathfinder cache strings. Static check
 
 R2016 restored Pathfinder cache file hashing. With the original gate at zero, it checks that the file is regular and returns the full SHA-256 digest; with a nonzero gate, it only checks existence and formats at most the first digest byte. Thirty isolated cases matched file access order, returns, exceptions, and diagnostics; full-tree javac and the local offline Gradle build passed. Startup integration, in-game pathfinding, and server compatibility remain unverified. See [R2016](.analysis/evidence/r2016-cache-hash/manifest.json).
 
+R2017 restores the Pathfinder cache file resolver, preserving the original gate-specific paths, JSON/Base64 writes, and exception handling. The original and rebuilt methods matched in 86 file/response fixtures and nine injected parse, write, and close failures. Full-tree javac and the local offline Gradle build passed. No live HTTP or Minecraft client was used; startup integration, in-game path execution, and server acceptance remain open. See [R2017](.analysis/evidence/r2017-cache-resolver/manifest.json).
+
 ## R2006: Entity names in raycast filtering
 
 Restored original entity-name extraction and removed two `PXDyn` casts. Whole-tree javac and Gradle build passed; live raycasting remains untested. [Evidence](.analysis/evidence/r2006-raycast-name/manifest.json)

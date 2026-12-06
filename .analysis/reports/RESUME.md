@@ -1,7 +1,7 @@
 # OpenPolinex 当前交接
 
-- 集成：`codex/handoff-progress-2026-11-15`。R2016 证据产生基线 `d44c5fe`（R2015）；入库提交从 Git 查询。复现时保留本地未提交改动，并将临时文件与输出放在自己的项目目录内。
-- 原版行为事实源为本地未发布的原 jar 与 JNIC PE；原 jar SHA-256 `d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26`。现场指标：PXDyn 360、`native_decl_like` 198；两个 `native*` 匹配都会纳入部分注释，不用它们判定完成度。
+- 集成：`codex/handoff-progress-2026-11-15`。R2017 证据产生基线 `3e0273c`；入库提交从 Git 查询。复现时保留本地未提交改动，并将临时文件与输出放在自己的项目目录内。
+- 原版行为事实源为本地未发布的原 jar 与 JNIC PE；原 jar SHA-256 `d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26`。现场指标：PXDyn 360、`native_decl_like` 197；两个 `native*` 匹配都会纳入部分注释，不用它们判定完成度。
 
 ## 当前唯一切片：启动 `f()V` 的依赖闭合
 
@@ -12,7 +12,9 @@
 - [R2013](../evidence/r2013-cache-helpers/manifest.json): restored `a(enum,String)`, `b(enum,String)`, and `a(Throwable)`. The archived native allocates a fresh empty string for all inputs; `b` passes it to the existing HTTP helper; Throwable is identity. Differential leaf checks and isolated forwarding/propagation passed with full javac and Gradle. No network or cache test.
 - [R2014](../evidence/r2014-cache-clinit/manifest.json): replaced the empty `$jnicClinit()` with the recovered two-segment loop and four field stores. Unmodified original native initialization and managed body matched on missing and existing/Unicode game-directory fixtures; no cache I/O or client started. The original loader registers nine entries, but the managed `$jnicLoader()` is a placeholder, not that registration code. Do not reactivate the original table or wire `f()` while `a(enum)File` and the second startup target remain unresolved.
 - [R2015](../evidence/r2015-cache-decoder/manifest.json)：`a(II)Ljava/lang/String;` 已托管化。全部 256 项 mask 来自原版分派及汇合路径；2,063 次冷解码、4,126 次热查询及空串、越界、null 三种隔离用例与原版一致。全树 javac 与本地离线 Gradle 通过。
-- [R2016](../evidence/r2016-cache-hash/manifest.json)：恢复 `a(Ljava/io/File;)Ljava/lang/String;` 的文件门控、SHA-256、逐字节格式化及异常边界。原版差分 30 组通过（含目录、缺失、受控摘要提供者和错误传播）；全树 javac、离线 Gradle 通过。下一步闭合 `a(enum)File` 的 `-164`、`-80` 和异常路径，随后恢复第二个启动工具，当前不接入 `f()`。
+- [R2016](../evidence/r2016-cache-hash/manifest.json)：恢复 `a(Ljava/io/File;)Ljava/lang/String;` 的文件门控、SHA-256、逐字节格式化及异常边界。原版差分 30 组通过（含目录、缺失、受控摘要提供者和错误传播）；全树 javac、离线 Gradle 通过。
+- R2017（证据产生基线 `3e0273c`）恢复 `a(enum)File`；按原版门控保留子路径/基路径、JSON/Base64、关闭与异常路径。86 组文件/响应及 9 组故障注入差分通过；全树 javac、离线 Gradle 通过。真实 HTTP、正常客户端启动及缓存消费者尚未验收。[证据](../evidence/r2017-cache-resolver/manifest.json)
+- 下一步：从 `Polinex.f()V` 的第二个静态目标 RVA `0xaa135` 核对完整本体和下游依赖；确认后再接入 `f()`，不要开启原注册表。
 - 原版 `onInitialize` 按序调用 `a,b,c,d,e,f`，不包括 `g`；不要把未恢复的依赖接入。
 - [R2007](../evidence/r2007-command-bootstrap/manifest.json)：命令初始化 `a()V` 已转录但未接入。助手在 `0x31e3c` 启动 daemon，正文 `[0x326bb,0x3f0a8)`；前缀反射 `net.minecraft.client.Minecraft` / `getInstance`，用途未判定。保留原列表空门控，不能再注册一个命令回调。
 

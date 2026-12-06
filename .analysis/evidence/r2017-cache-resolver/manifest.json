@@ -1,0 +1,1201 @@
+{
+  "id": "R2017",
+  "source_baseline": "3e0273cc2a1e2369681d7b372689a7e82b60d792",
+  "source_content": {
+    "path_count": 1663,
+    "inputs": [
+      "polinex-src/build.gradle",
+      "polinex-src/settings.gradle",
+      "polinex-src/gradle.properties",
+      "polinex-src/src",
+      "polinex-src/gradle/wrapper",
+      "polinex-src/gradlew",
+      "polinex-src/gradlew.bat"
+    ],
+    "sha256": "a68ef91203b15c6c1d5e60086683898de3ccf5ce595036f643f8204f3f2bad13",
+    "digest_format": "git ls-files order; UTF-8 path + NUL + raw SHA-256 of worktree bytes per input, actual checkout bytes",
+    "method_file": "polinex-src/src/main/java/me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.java",
+    "method_file_sha256": "00cd9768731da8e2860e61060d7f84e6b22c1084449c56dae4dff440f530087f",
+    "build_gradle_lf_normalized_matches_baseline": true
+  },
+  "original": {
+    "jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+    "pe_sha256": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+    "owner": "me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII",
+    "method": "a(Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Ljava/io/File;",
+    "native_range": [
+      "0xfb52b",
+      "0x101cb4"
+    ],
+    "native_disassembly_sha256": "c0bd665e1738d0ea22967a4b00a8ca405136ebeb034721b1396ef6d49453607c"
+  },
+  "probe_state": "No production instrumentation. Original has native owner/loader; rebuilt test owner redirects only <clinit> to the managed initializer. Gate, Minecraft directory, and HTTP are injected fixtures in both. Fault-only Gson replacement and javaagent affect only test JVMs.",
+  "static": {
+    "javap": [
+      {
+        "cmd": [
+          "javap",
+          "-J-Duser.language=en",
+          "-J-Duser.country=US",
+          "-p",
+          "-c",
+          "-s",
+          "-cp",
+          ".analysis/cracked.jar",
+          "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+        ],
+        "started_utc": "2026-12-06T20:25:11.204460+00:00",
+        "finished_utc": "2026-12-06T20:25:11.552447+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "bcf859bdef08c56df9a19ea30dea11d6e56e9cb7b5718ff9d84da58e520f2c2f"
+      },
+      {
+        "cmd": [
+          "javap",
+          "-J-Duser.language=en",
+          "-J-Duser.country=US",
+          "-p",
+          "-c",
+          "-s",
+          "-cp",
+          ".analysis/fast-out-r2017-accepted",
+          "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+        ],
+        "started_utc": "2026-12-06T20:25:11.552447+00:00",
+        "finished_utc": "2026-12-06T20:25:11.885854+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "9a0d71d134fd9d997f3c80bc86eae7098c3194fa76c4bc98d0f75606d4d94e66"
+      }
+    ],
+    "asserted_rebuilt_operands": [
+      "File.mkdirs:()Z",
+      "java/io/File.exists:()Z",
+      "fromJson:",
+      "JsonObject.has:",
+      "JsonElement.getAsBoolean:",
+      "JsonElement.isJsonNull:",
+      "JsonElement.getAsString:",
+      "Base64$Decoder.decode:",
+      "FileOutputStream.write:",
+      "FileOutputStream.close:",
+      "Throwable.addSuppressed:",
+      "Class java/lang/Exception",
+      "Class java/lang/Throwable"
+    ],
+    "identity_calls_on_null_nonzero": 5,
+    "original_control_flow": {
+      "0xfc86c": "read the gate once",
+      "0xfbc23": "zero branch base exists",
+      "0xfb9fa": "missing base mkdirs",
+      "0xfbf76": "enum.b()",
+      "0xfbfe3": "decoded .dat suffix",
+      "0xfd393": "nonzero response type check",
+      "0xfd3d0": "nonnull response empty-message ClassCastException",
+      "0x101280": "create cache output stream",
+      "0xfd79b": "write bytes",
+      "0xfde51": "normal close then child return without exists check",
+      "0xfd4b7": "close on Throwable",
+      "0x101643": "addSuppressed helper backpatch"
+    }
+  },
+  "checks": {
+    "differential": {
+      "cmd": [
+        "python",
+        "-B",
+        ".analysis/tools/verify_r2017_cache_resolver.py",
+        "--compiled",
+        "../fast-out-r2017-accepted",
+        "--faults"
+      ],
+      "started_utc": "2026-12-06T20:22:52.821118+00:00",
+      "finished_utc": "2026-12-06T20:23:25.251454+00:00",
+      "exit_code": 0,
+      "assertions": "Compare returns/errors, diagnostic output, exact file bytes and tree, gate/HTTP call counts, and forwarded argument; normalize only each fixture directory path.",
+      "case_count": 86,
+      "fault_case_count": 9,
+      "case_index": [
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "directory",
+          "response": "null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "base-file",
+          "response": "null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "null",
+          "null_region": true,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "directory",
+          "response": "null",
+          "null_region": true,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "current",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "update",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "data",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "bad64",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "data-null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "new-empty",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "json-null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "current-data",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "empty",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "text",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "whitespace",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "json",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "throw",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "error",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "current",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "update",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "data",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "bad64",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "data-null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "new-empty",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "json-null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "current-data",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "empty",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "text",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "whitespace",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "json",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "throw",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "error",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "directory",
+          "response": "null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "base-file",
+          "response": "null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "null",
+          "null_region": true,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "directory",
+          "response": "null",
+          "null_region": true,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "current",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "update",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "data",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "bad64",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "data-null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "new-empty",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "json-null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "current-data",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "empty",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "text",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "whitespace",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "json",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "throw",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "missing",
+          "response": "error",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "current",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "update",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "data",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "bad64",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "data-null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "new-empty",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "json-null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "current-data",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "empty",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "text",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "whitespace",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "json",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "throw",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "error",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target-directory",
+          "response": "update",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "parent-file",
+          "response": "update",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "base-file",
+          "response": "update",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "target-empty",
+          "response": "update",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "flag-null",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "flag-number",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "data-number",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "array",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 62,
+          "shape": "target",
+          "response": "update",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 62,
+          "hash_gate": 0,
+          "shape": "target",
+          "response": "update",
+          "null_region": false,
+          "region_index": 0,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "update",
+          "null_region": false,
+          "region_index": 1,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "update",
+          "null_region": false,
+          "region_index": 2,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "update",
+          "null_region": false,
+          "region_index": 3,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "update",
+          "null_region": false,
+          "region_index": 4,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "update",
+          "null_region": false,
+          "region_index": 5,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "update",
+          "null_region": false,
+          "region_index": 6,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "update",
+          "null_region": false,
+          "region_index": 7,
+          "pass": true
+        },
+        {
+          "gate": 0,
+          "hash_gate": 0,
+          "shape": "missing",
+          "response": "update",
+          "null_region": false,
+          "region_index": 8,
+          "pass": true
+        }
+      ],
+      "injected_faults": [
+        {
+          "mode": "parse-error",
+          "expected_return_or_throw": "throws:java.lang.AssertionError:r2017-parse",
+          "expected_diagnostic": null,
+          "pass": true,
+          "original": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=throws:java.lang.AssertionError:r2017-parse",
+              "polinex dir",
+              "polinex/pathfind-cache dir"
+            ],
+            "stderr": []
+          },
+          "rebuilt": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=throws:java.lang.AssertionError:r2017-parse",
+              "polinex dir",
+              "polinex/pathfind-cache dir"
+            ],
+            "stderr": []
+          }
+        },
+        {
+          "mode": "parse-io",
+          "expected_return_or_throw": "null",
+          "expected_diagnostic": "r2017-parse",
+          "pass": true,
+          "original": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=null",
+              "polinex dir",
+              "polinex/pathfind-cache dir"
+            ],
+            "stderr": [
+              "Error parsing/saving pathfinder response: r2017-parse"
+            ]
+          },
+          "rebuilt": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=null",
+              "polinex dir",
+              "polinex/pathfind-cache dir"
+            ],
+            "stderr": [
+              "Error parsing/saving pathfinder response: r2017-parse"
+            ]
+          }
+        },
+        {
+          "mode": "parse-throwable",
+          "expected_return_or_throw": "throws:java.lang.Throwable:r2017-parse",
+          "expected_diagnostic": null,
+          "pass": true,
+          "original": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=throws:java.lang.Throwable:r2017-parse",
+              "polinex dir",
+              "polinex/pathfind-cache dir"
+            ],
+            "stderr": []
+          },
+          "rebuilt": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=throws:java.lang.Throwable:r2017-parse",
+              "polinex dir",
+              "polinex/pathfind-cache dir"
+            ],
+            "stderr": []
+          }
+        },
+        {
+          "mode": "write=error",
+          "expected_return_or_throw": "throws:java.lang.AssertionError:r2017-write",
+          "expected_diagnostic": null,
+          "pass": true,
+          "original": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=throws:java.lang.AssertionError:r2017-write",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat "
+            ],
+            "stderr": []
+          },
+          "rebuilt": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=throws:java.lang.AssertionError:r2017-write",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat "
+            ],
+            "stderr": []
+          }
+        },
+        {
+          "mode": "write=io",
+          "expected_return_or_throw": "polinex/pathfind-cache/HUB.dat",
+          "expected_diagnostic": "r2017-write",
+          "pass": true,
+          "original": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=polinex/pathfind-cache/HUB.dat",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat "
+            ],
+            "stderr": [
+              "Error parsing/saving pathfinder response: r2017-write"
+            ]
+          },
+          "rebuilt": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=polinex/pathfind-cache/HUB.dat",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat "
+            ],
+            "stderr": [
+              "Error parsing/saving pathfinder response: r2017-write"
+            ]
+          }
+        },
+        {
+          "mode": "close=error",
+          "expected_return_or_throw": "throws:java.lang.AssertionError:r2017-close",
+          "expected_diagnostic": null,
+          "pass": true,
+          "original": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=throws:java.lang.AssertionError:r2017-close",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat AQD/"
+            ],
+            "stderr": []
+          },
+          "rebuilt": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=throws:java.lang.AssertionError:r2017-close",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat AQD/"
+            ],
+            "stderr": []
+          }
+        },
+        {
+          "mode": "close=io",
+          "expected_return_or_throw": "polinex/pathfind-cache/HUB.dat",
+          "expected_diagnostic": "r2017-close",
+          "pass": true,
+          "original": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=polinex/pathfind-cache/HUB.dat",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat AQD/"
+            ],
+            "stderr": [
+              "Error parsing/saving pathfinder response: r2017-close"
+            ]
+          },
+          "rebuilt": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=polinex/pathfind-cache/HUB.dat",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat AQD/"
+            ],
+            "stderr": [
+              "Error parsing/saving pathfinder response: r2017-close"
+            ]
+          }
+        },
+        {
+          "mode": "write=error,close=io",
+          "expected_return_or_throw": "throws:java.lang.AssertionError:r2017-write;suppressed:java.io.IOException:r2017-close",
+          "expected_diagnostic": null,
+          "pass": true,
+          "original": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=throws:java.lang.AssertionError:r2017-write;suppressed:java.io.IOException:r2017-close",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat "
+            ],
+            "stderr": []
+          },
+          "rebuilt": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=throws:java.lang.AssertionError:r2017-write;suppressed:java.io.IOException:r2017-close",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat "
+            ],
+            "stderr": []
+          }
+        },
+        {
+          "mode": "write=io,close=error",
+          "expected_return_or_throw": "polinex/pathfind-cache/HUB.dat",
+          "expected_diagnostic": "r2017-write",
+          "pass": true,
+          "original": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=polinex/pathfind-cache/HUB.dat",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat "
+            ],
+            "stderr": [
+              "Error parsing/saving pathfinder response: r2017-write"
+            ]
+          },
+          "rebuilt": {
+            "exit_code": 0,
+            "stdout": [
+              "label=HUB gateCalls=2 httpCalls=1 httpArg= result=polinex/pathfind-cache/HUB.dat",
+              "polinex dir",
+              "polinex/pathfind-cache dir",
+              "polinex/pathfind-cache/HUB.dat "
+            ],
+            "stderr": [
+              "Error parsing/saving pathfinder response: r2017-write"
+            ]
+          }
+        }
+      ],
+      "local_run_record_sha256": "048997efbb1fedc7f67a7d23ad8c7edf5377f662fdfec78f2c3e64979ec619a1"
+    },
+    "full_javac": {
+      "cmd": [
+        "Git Bash",
+        ".analysis/fastjavac.sh"
+      ],
+      "env": {
+        "FASTJAVAC_TAG": "r2017-accepted"
+      },
+      "started_utc": "2026-12-06T20:21:15.6821586Z",
+      "finished_utc": "2026-12-06T20:21:42.5124251Z",
+      "exit_code": 0,
+      "errors": 0
+    },
+    "offline_gradle": {
+      "cmd": [
+        "Git Bash",
+        ".analysis/tools/verify_build.sh"
+      ],
+      "started_utc": "2026-12-06T20:21:36.5233639Z",
+      "finished_utc": "2026-12-06T20:22:04.2641796Z",
+      "exit_code": 0,
+      "excerpt": [
+        "> Task :compileJava",
+        "> Task :jar",
+        "> Task :test NO-SOURCE",
+        "BUILD SUCCESSFUL in 26s"
+      ]
+    },
+    "stats": {
+      "cmd": [
+        "python",
+        "-B",
+        ".analysis/stats.py"
+      ],
+      "started_utc": "2026-12-06T20:25:11.887360+00:00",
+      "finished_utc": "2026-12-06T20:25:13.998679+00:00",
+      "exit_code": 0,
+      "stdout_sha256": "69175e91922562835d09be4547142f69876aa062bae6e7415d22f2143b9266a0",
+      "summary": [
+        "java_files=1602",
+        "java_lines=1158317",
+        "pxdyn_lines=354",
+        "pxdyn_occurrences=360",
+        "pxfix_markers=7010",
+        "pxfix_stub_throws=0",
+        "decompiler_artifact_throws=0",
+        "native_declarations=217",
+        "native_files=20",
+        "native_decl_like=197"
+      ]
+    }
+  },
+  "acceptance": {
+    "static": "matched resolver branch, call and exception structure; original resolver was native",
+    "original_contrast": "95 isolated cases pass; no production HTTP request",
+    "build": "full javac and local offline Gradle pass; no clean-cache regression run",
+    "normal_user_path": "not tested; no client or world opened; f() stays unwired",
+    "server": "not tested",
+    "screenshots": "not applicable to isolated file probes"
+  }
+}
