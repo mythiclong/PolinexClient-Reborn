@@ -36,6 +36,8 @@ R2021 修复宏状态字符串到枚举的分派。隔离原版对照通过 48 �
 
 R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔离原版对照匹配合法／无效输入、顺序部分写入、状态迁移矩阵、回调顺序和异常传播；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，游戏内宏和寻路未验收。见 [R2022](.analysis/evidence/r2022-macro-json/manifest.json)。
 
+**R2028：** 恢复 Pathfinder 上游的地区检测 tick（原重建路径为空）及 31 个地区标签。原版对照的 23,040 组 tick 和 31 个标签全部匹配；全树 javac、离线 Gradle 和无探针单人进世界通过。真实地区切换、缓存加载和路线执行仍未验收；已知退出强转异常仍存在。见 [R2028](.analysis/evidence/r2028-region-tick/manifest.json)。
+
 **R2027：** 用真实本地文件执行原版和构建产物中提取的旧版寻路缓存读取器；13 组隔离用例全部一致，包括有效键值写入、两种门控、坏文件删除与异常恢复。未改生产源码；真实地区切换、缓存下载和路线执行仍未验收。见 [R2027](.analysis/evidence/r2027-legacy-cache/manifest.json)。
 
 **R2026：** 恢复 Pathfinder 缓存刷新事件的地区门控、就绪标志和任务提交顺序。原版与最终产物的 2,016 个隔离用例全部一致；全树 javac 和离线 Gradle 通过。单人启动可进世界，退出时已知 `PXDyn` 强转异常仍会复现。有效缓存文件的消费与路径执行还未验收。见 [R2026](.analysis/evidence/r2026-pathfinder-cache-event/manifest.json)。

@@ -1,0 +1,151 @@
+{
+  "id": "R2028",
+  "evidence_production_baseline": "73afdb53c737c7c589e586a357688e964b0c54bb",
+  "source_content": {
+    "path": "polinex-src/src/main/java/me/octo/client/utils/IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.java",
+    "before_sha256": "b5648fd807a80e5a2995e24482a4f6c27902850bd65656323201ff00c8961170",
+    "after_sha256": "351b06d953b15cdc8f9876a0de889cf101f015edcb3ca0bc91ef4876ed66fe40",
+    "final_jar_sha256": "8302018f85e3389af5952290642ad846b44cf1f7ac4cb99a4790a014cf77fed0",
+    "src_tree_entries": 1728,
+    "src_tree_sha256": "72989b92fc9b29add95e335978dfd9a1e8c209ad3663aeba6f85dfe3844c098b",
+    "tree_digest_format": "sorted paths relative to polinex-src, UTF-8 path + NUL + raw SHA-256 per file"
+  },
+  "original_jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+  "static": {
+    "owner": "me.octo.client.utils.IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl",
+    "methods": [
+      "a(Lme/octo/client/events/impl/llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII;)V",
+      "c(Lme/octo/client/IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;)Ljava/lang/String;"
+    ],
+    "javap": {
+      "arguments": [
+        "javap",
+        "-p",
+        "-s",
+        "-c",
+        "-cp",
+        "<archive>",
+        "me.octo.client.utils.IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl"
+      ],
+      "original_stdout_sha256": "6e1830c06ea27754487bb99423a3b04b88c4783798c8ba4ed3d93d68e12535c5",
+      "rebuilt_stdout_sha256": "9b0fe4f404d3aaca4169ceafec8a34a0c8111893687ecba07b0dbe9482065166",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "original_switch_initializer_disassembly_sha256": "d67288fdb33b59a3b037719419ba03c8411ff5a3afd8f4b720edd3d88c41e65c"
+    },
+    "basis": [
+      "Before: rebuilt tick at offsets 0–2 only stores null and returns; rebuilt c(region) returns null. Original tick body read in full, including exception relay (identity), and c(region) labels resolved through the full original switch initialization.",
+      "Nonnull string gate: in-world, unlock, and 500 ms interval; SkyBlock selects first case-sensitive Area: line after writing Unknown; non-SkyBlock chooses Lobby or Unknown. Unchanged region resets timer without writing previous again; changed but Unknown skips notification.",
+      "Null string gate forwards the same m() value to classification; optional Lobby write is followed by Unknown, with previous-region comparison and timer reset. No predicate, parser, or elapsed call on that branch.",
+      "Notifications preserve Limbo active macro fallback, payload keys/boolean flags, and ordering before previous-region publication and timer reset. Originally relayed exceptions propagate unchanged. No new exception swallowing."
+    ]
+  },
+  "checks": {
+    "javac": {
+      "command": "FASTJAVAC_TAG=r2028-final bash .analysis/fastjavac.sh",
+      "end_utc": "2026-12-06T22:43:23Z",
+      "elapsed_s": 29,
+      "exit_code": 0,
+      "error_count": 0
+    },
+    "gradle": {
+      "command": [
+        "gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1500m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "start_utc": "2026-12-06T22:43:13.6379051Z",
+      "end_utc": "2026-12-06T22:43:47.3823598Z",
+      "exit_code": 0,
+      "log_sha256": "721f286bd87d402758f5f87df7d27daf948cd770cdbfa7877be671b347b692ec"
+    },
+    "differential": {
+      "command": [
+        "java",
+        "-Djava.io.tmpdir=<workspace-scratch>",
+        "-cp",
+        "<asm-9.10.1;kotlin-stdlib-2.3.20;rebuilt-jar>",
+        ".analysis/tmp-r2028/R2028RegionTick.java",
+        ".analysis/cracked.jar",
+        "polinex-src/build/libs/polinex-1.0.0.jar"
+      ],
+      "start_utc": "2026-12-06T22:44:56.2820638Z",
+      "end_utc": "2026-12-06T22:44:57.8591735Z",
+      "exit_code": 0,
+      "probe_sha256": "3414db483b477f51d90baa0679eccc5ffe78eb81ca668aad5452d4092c1b83ad",
+      "log_sha256": "7a615b2ad14920f2f3b6b5c72abd470f0593d2e74db88523e8af5debd5633bbc",
+      "label_cases": 31,
+      "event_cases": 23040,
+      "mismatches": 0,
+      "log_excerpt": "labels=31 cases=23040 mismatches=0",
+      "scope": "Archive handler and label bodies execute. Built region enum carries real field identities; switch tables are loaded from their respective artifact. Fixture replaces gate, world, lock, time, tab list, area classification, region storage, macro and notification transport; traces repeat reads, writes, call sequencing, short-circuits and fault identity. No connection or telemetry transmission."
+    },
+    "client": {
+      "command": [
+        "gradlew.bat",
+        "-I",
+        "../.analysis/tmp-r2028/client.init.gradle",
+        "runClient",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1200m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "environment": "Workspace-local runtime Gradle cache, Java home directory override for user data, and scratch. Isolated copy of singleplayer fixture with quick-play; no code instrumentation, input injection, or seeded regions.",
+      "start_utc": "2026-12-06T22:47:46.0109326Z",
+      "end_utc": "2026-12-06T22:49:30.6361159Z",
+      "exit_code": 0,
+      "log_sha256": "d6fb76cb72ced7dffe29c0a0464df8a06a3f5016868ff9f49960f9c3da6d5e23",
+      "init_script_sha256": "7f857b2c4dab0ba9be436a89fcfb2e9fd77c295e1f09870ca7270c9860c020d4",
+      "close_time_utc": "2026-12-06T22:49:27.2139546Z",
+      "screenshot_sha256": null,
+      "observed": {
+        "joined": 1,
+        "close": "PID and exact main title verified before WM_CLOSE; same PID first closed a separate PiP window, not counted as main close. Process gone after Gradle returned.",
+        "world_save_at_close": "All dimensions are saved",
+        "event_handler_errors": 0,
+        "polinex_errors": 0,
+        "unreported_exceptions": 0,
+        "empty_url_diagnostics": 9,
+        "valid_cache_load_diagnostics": 0,
+        "known_shutdown_cast": 10,
+        "config_saved": false
+      },
+      "other_diagnostics": [
+        "Realms session parsing (offline dev account).",
+        "Discord IPC close NullPointerException, outside the restored handler."
+      ],
+      "prelaunch_void": [
+        {
+          "reason": "Offline asset index absent in first workspace Gradle cache; client never started.",
+          "start_utc": "2026-12-06T22:44:29.5475187Z",
+          "end_utc": "2026-12-06T22:44:40.3144983Z",
+          "exit_code": 1,
+          "log_sha256": "d26af09573ca408e2092c68c8b40b456d44ac68185114d55aa6db85fe8ac56a3"
+        },
+        {
+          "reason": "Existing workspace assets reused; same cache still missing two offline runtime dependencies, so client never started. Changed to the workspace cache containing runtime dependencies.",
+          "start_utc": "2026-12-06T22:46:57.5602577Z",
+          "end_utc": "2026-12-06T22:47:13.0471109Z",
+          "exit_code": 1,
+          "log_sha256": "9ce9fa8bfa166be794684fd8648f95b37757be988d504f39deec1c97e1159704"
+        }
+      ]
+    }
+  },
+  "acceptance": {
+    "static": "Pass for these two methods",
+    "gradle_build": "Pass with existing cache",
+    "original_client_user_path": "Not tested; original comparison only at extracted method boundary.",
+    "normal_rebuilt_path": "Entered and saved a singleplayer world; no SkyBlock region change, valid file load, or route execution demonstrated.",
+    "clean_shutdown": "Fail: pre-existing ValuesView -> PXDyn reproduced; configuration not generated.",
+    "live_server": "Not tested."
+  }
+}
