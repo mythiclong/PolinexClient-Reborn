@@ -8,6 +8,12 @@
 </p>
 
 
+## 启动链恢复（R2007–R2009）
+
+按原版 JNIC 方法体恢复了 `Polinex.a()V`（命令初始化）和 `Polinex.f()V` 的调用顺序。两者均未接入 `onInitialize()`：命令后台任务仍是 native。`f()` 的第一个工具入口已恢复为向执行器提交任务；第二个工具入口仍是 native。全树 javac 与 Gradle 构建通过；本批未实机验证，不代表启动功能等价。见 [R2007](.analysis/evidence/r2007-command-bootstrap/manifest.json) 、[R2008](.analysis/evidence/r2008-startup-f/manifest.json) 和 [R2009](.analysis/evidence/r2009-startup-submit/manifest.json)。
+
+R2010 恢复了第一段 Pathfinder 缓存初始化回调的循环、异常记录与退出分支。全树构建和隔离回调探针通过；枚举字段顺序与序号已核对。R2011 恢复了九项缓存标签，但底层 `Enum.name()` 和 `a(String)` 仍与原版不同。实际文件解析、缓存读写和客户端入口尚未验证。见 [R2010](.analysis/evidence/r2010-cache-init-callback/manifest.json) 和 [R2011](.analysis/evidence/r2011-cache-enum-labels/manifest.json)。
+
 ## R2006：实体射线名称
 
 恢复原版实体名称读取并移除两处 `PXDyn`。全树 javac 和 Gradle 构建通过，实机射线未验收。 [R2006](.analysis/evidence/r2006-raycast-name/manifest.json)

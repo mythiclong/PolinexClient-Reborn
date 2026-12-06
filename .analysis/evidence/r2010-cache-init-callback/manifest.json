@@ -1,0 +1,233 @@
+{
+  "slice": "R2010",
+  "baseline": "64e7e98fb045f1982ee9ff9f07dfee12a2443887",
+  "source": "polinex-src/src/main/java/me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.java",
+  "source_sha256": "a35071d85bbe40d419de2915e1e3eb8c064f109ae444b5c6b861a5f72f57f32d",
+  "source_git_blob": "6fdece4f74d44db04e56a803eecb99d3463a056d",
+  "build_inputs": {
+    "file_count": 1731,
+    "sha256": "0bd2d78d767f8f65810f324765437d4efe0fa3bc213195407a04d33595d55bab",
+    "algorithm": "SHA-256 of compact key-sorted JSON mapping repository-relative POSIX path to file-byte SHA-256 for src/main and root build.gradle, settings.gradle, gradle.properties (if present)",
+    "tracked_build_gradle_preexisting_dirty": true,
+    "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed"
+  },
+  "original_inputs": {
+    ".analysis/cracked.jar": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+    ".analysis/artifacts/jnic-windows-x64.static-pe.bin": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+    ".analysis/artifacts/jnic-windows-x64.derived-keystream.bin": "5ff9bcd0eff99d8037e4fee224e6ce8a47016816e0ae8192047b39b03cff6334"
+  },
+  "static_and_isolated_probe": {
+    "command": [
+      "python",
+      "-B",
+      ".analysis/tools/verify_r2010_cache_init.py"
+    ],
+    "started_utc": "2026-12-06T18:43:02.690300+00:00",
+    "finished_utc": "2026-12-06T18:43:05.262982+00:00",
+    "exit_code": 0,
+    "evidence": {
+      "method": "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII#lambda$init$0()Lkotlin/Unit;",
+      "method_range": [
+        "0x10279f",
+        "0x10339c"
+      ],
+      "decoded_states": {
+        "entry": {
+          "state": -10,
+          "target_rva": "0x103116",
+          "key_offset": "0x26a9d",
+          "xor": "0x90fa661a"
+        },
+        "array_exhausted": {
+          "state": -13,
+          "target_rva": "0x10332c",
+          "key_offset": "0x26aa1",
+          "xor": "0x4f3cf68c"
+        },
+        "next_element": {
+          "state": 9,
+          "target_rva": "0x102850",
+          "key_offset": "0x26aa5",
+          "xor": "0xc9cfb943"
+        },
+        "caught_exception": {
+          "state": 6,
+          "target_rva": "0x10297a",
+          "key_offset": "0x26aa9",
+          "xor": "0x73cee49b"
+        },
+        "successful_operation": {
+          "state": 4,
+          "target_rva": "0x102972",
+          "key_offset": "0x26ab1",
+          "xor": "0x64e3cac4"
+        },
+        "nonzero_gate_tail": {
+          "state": -12,
+          "target_rva": "0x1031f0",
+          "key_offset": "0x26d5d",
+          "xor": "0xe93736de"
+        },
+        "zero_gate_tail": {
+          "state": -13,
+          "target_rva": "0x10332c",
+          "key_offset": "0x26d61",
+          "xor": "0x704ebf7c"
+        }
+      },
+      "original_javap": [
+        "javap",
+        "-J-Duser.language=en",
+        "-J-Duser.country=US",
+        "-J-Dfile.encoding=UTF-8",
+        "-p",
+        "-c",
+        "-s",
+        "-cp",
+        ".analysis/cracked.jar",
+        "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+      ],
+      "compiled_javap": [
+        "javap",
+        "-J-Duser.language=en",
+        "-J-Duser.country=US",
+        "-J-Dfile.encoding=UTF-8",
+        "-p",
+        "-c",
+        "-s",
+        "-v",
+        "-cp",
+        ".analysis/fast-out-r2010",
+        "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+      ],
+      "exit_codes": [
+        0,
+        0
+      ],
+      "compiled_body": [
+        "    descriptor: ()Lkotlin/Unit;",
+        "    flags: (0x000a) ACC_PRIVATE, ACC_STATIC",
+        "    Code:",
+        "      stack=3, locals=6, args_size=0",
+        "         0: invokestatic  #21                 // Method me/octo/client/utils/llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.c:()I",
+        "         3: istore_0",
+        "         4: invokestatic  #27                 // Method me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a:()[Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;",
+        "         7: astore_1",
+        "         8: aload_1",
+        "         9: arraylength",
+        "        10: istore_2",
+        "        11: iconst_0",
+        "        12: istore_3",
+        "        13: iload_3",
+        "        14: iload_2",
+        "        15: if_icmpge     68",
+        "        18: aload_1",
+        "        19: iload_3",
+        "        20: aaload",
+        "        21: astore        4",
+        "        23: aload         4",
+        "        25: invokestatic  #32                 // Method a:(Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Ljava/io/File;",
+        "        28: pop",
+        "        29: goto          55",
+        "        32: astore        5",
+        "        34: getstatic     #39                 // Field java/lang/System.err:Ljava/io/PrintStream;",
+        "        37: aload         4",
+        "        39: invokevirtual #45                 // Method me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b:()Ljava/lang/String;",
+        "        42: aload         5",
+        "        44: invokevirtual #49                 // Method java/lang/Exception.getMessage:()Ljava/lang/String;",
+        "        47: invokedynamic #52,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+        "        52: invokevirtual #56                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V",
+        "        55: iload_0",
+        "        56: ifne          62",
+        "        59: goto          68",
+        "        62: iinc          3, 1",
+        "        65: goto          13",
+        "        68: getstatic     #62                 // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;",
+        "        71: areturn",
+        "      Exception table:",
+        "         from    to  target type",
+        "            23    29    32   Class java/lang/Exception"
+      ],
+      "business_path": "Read c()I once, then enumerate array in order; a(enum) returns File and discards it. Only that call catches Exception; log through System.err then take the same gate-controlled loop tail. Errors escape. Normal return Unit.INSTANCE.",
+      "probe": {
+        "command": [
+          "java",
+          "-XX:ActiveProcessorCount=2",
+          "-Xmx256m",
+          "-Djava.io.tmpdir=.analysis/tmp-r2010",
+          "-cp",
+          ".gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;.gradle-home\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar;.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+          ".analysis/tools/R2010CacheInitProbe.java",
+          ".analysis/fast-out-r2010",
+          ".analysis/cracked.jar"
+        ],
+        "started_utc": "2026-12-06T18:43:03.927409+00:00",
+        "finished_utc": "2026-12-06T18:43:05.253453+00:00",
+        "exit_code": 0,
+        "stdout": [
+          "enum[0]: original-name=HUB, name-match=false, original-label=HUB, label-match=false",
+          "enum[1]: original-name=DWARVEN_CAMP, name-match=false, original-label=DWARVEN_CAMP, label-match=false",
+          "enum[2]: original-name=DWARVEN_MINES, name-match=false, original-label=DWARVEN_MINES, label-match=false",
+          "enum[3]: original-name=CRIMSON_ISLE, name-match=false, original-label=CRIMSON_ISLE, label-match=false",
+          "enum[4]: original-name=PARK, name-match=false, original-label=PARK, label-match=false",
+          "enum[5]: original-name=GALATEA, name-match=false, original-label=GALATEA, label-match=false",
+          "enum[6]: original-name=BARN, name-match=false, original-label=BARN, label-match=false",
+          "enum[7]: original-name=MUSHROOM_DESERT, name-match=false, original-label=MUSHROOM_DESERT, label-match=false",
+          "enum[8]: original-name=SPIDER_DEN, name-match=false, original-label=SPIDER_DEN, label-match=false",
+          "zero: gateReads=1, visits=[0], Unit, stderr=",
+          "positive: gateReads=1, visits=[0, 1, 2, 3, 4, 5, 6, 7, 8], Unit, stderr=",
+          "negative: gateReads=1, visits=[0, 1, 2, 3, 4, 5, 6, 7, 8], Unit, stderr=",
+          "exception-continues: gateReads=1, visits=[0, 1, 2, 3, 4, 5, 6, 7, 8], Unit, stderr=Failed to initialize pathfinder cache for : expected",
+          "exception-zero: gateReads=1, visits=[0], Unit, stderr=Failed to initialize pathfinder cache for : null",
+          "error-propagates: gateReads=1, visits=[0], propagated Error, stderr="
+        ],
+        "stderr": [],
+        "scope": "Compiled callback bytecode unmodified; fixture replaces only native File resolver and class initialization, controls c()I; uses real compiled enum and compares its static field order/ordinal/name/label to isolated original enum. Original native callback not invoked."
+      }
+    },
+    "discarded_attempts": [
+      {
+        "exit_code": 1,
+        "reason": "Verifier matched literal control characters instead of javap escaped recipe; corrected verifier without altering compiled source."
+      },
+      {
+        "exit_code": 1,
+        "reason": "Original enum compared by Enum.name rather than static field identity; confirmed real enum name mismatch, corrected field-order assertion and report name/label differences separately."
+      }
+    ]
+  },
+  "fastjavac": {
+    "command": "FASTJAVAC_TAG=r2010 bash .analysis/fastjavac.sh",
+    "jvm_options": "-Xmx1500m -XX:+UseSerialGC -XX:ActiveProcessorCount=2",
+    "started_utc_approx": "2026-12-06T18:38:03+00:00",
+    "finished_utc": "2026-12-06T18:38:53Z",
+    "exit_code": 0,
+    "errors": 0,
+    "sources": 1602
+  },
+  "gradle": {
+    "command": "bash .analysis/tools/verify_build.sh",
+    "started_utc": "2026-12-06T18:39:32.2987922Z",
+    "finished_utc": "2026-12-06T18:39:59.8608358Z",
+    "exit_code": 0,
+    "result": "BUILD SUCCESSFUL in 27s; test NO-SOURCE",
+    "artifact_sha256": "b63535fe005231909a85d01617163b70b3bb4ad82fac26d3ef31951cecf88a35"
+  },
+  "runtime": {
+    "probe_state": "No production instrumentation. Fixture isolates callback from native dependencies.",
+    "normal_user_path": "not run; Polinex.f() remains unwired",
+    "original_comparison": "original native control flow and direct original enum comparison; no original callback runtime",
+    "server": "not run",
+    "screenshots": []
+  },
+  "inventory": {
+    "native_decl_like_before": 203,
+    "native_decl_like_after": 202,
+    "pxdyn": 360
+  },
+  "gaps": [
+    "All nine rebuilt Enum.name() and b() labels differ from original despite field order/ordinal parity.",
+    "Native File resolver and utility class initialization unresolved; no real file side effects exercised.",
+    "Second utility startup target at RVA 0xaa135 unresolved; Polinex.f() is not wired."
+  ]
+}

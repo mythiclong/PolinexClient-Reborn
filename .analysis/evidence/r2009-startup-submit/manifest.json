@@ -1,0 +1,162 @@
+{
+  "slice": "R2009",
+  "baseline": "11c1928d835606c5999be554af660a0687e85f4e",
+  "source": "polinex-src/src/main/java/me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.java",
+  "source_sha256": "85488fbbbebddf5e76660f56e8760576199541e8223ebc4aecb311eadc9d1e55",
+  "source_git_blob": "b8424f241053a5d339ac76c43381711406b8e81e",
+  "build_inputs": {
+    "file_count": 1731,
+    "sha256": "23325813cade0a981c3ecd7c0efb8a03dec5c209f538e9d6eb1724609e174053",
+    "algorithm": "SHA-256 of compact key-sorted JSON mapping repository-relative POSIX path to file-byte SHA-256 for src/main and root build.gradle, settings.gradle, gradle.properties (if present)",
+    "tracked_build_gradle_preexisting_dirty": true,
+    "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed"
+  },
+  "probes": "No runtime instrumentation added.",
+  "static": {
+    "command": [
+      "python",
+      "-B",
+      ".analysis/tools/verify_r2009_startup_submit.py"
+    ],
+    "started_utc": "2026-12-06T18:32:59.143153+00:00",
+    "finished_utc": "2026-12-06T18:33:00.808305+00:00",
+    "exit_code": 0,
+    "assertion": "Exact receiver field, invoke descriptor, LambdaMetafactory operands, discarded Future, and return match the decoded successful business path.",
+    "evidence": {
+      "method": "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII#a()V",
+      "rva_range": [
+        "0x102279",
+        "0x10279f"
+      ],
+      "original_javap": [
+        "javap",
+        "-J-Duser.language=en",
+        "-J-Duser.country=US",
+        "-J-Dfile.encoding=UTF-8",
+        "-p",
+        "-c",
+        "-s",
+        "-cp",
+        ".analysis/cracked.jar",
+        "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+      ],
+      "compiled_javap": [
+        "javap",
+        "-J-Duser.language=en",
+        "-J-Duser.country=US",
+        "-J-Dfile.encoding=UTF-8",
+        "-p",
+        "-c",
+        "-s",
+        "-v",
+        "-cp",
+        ".analysis/fast-out-r2009",
+        "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+      ],
+      "javap_exit_codes": [
+        0,
+        0
+      ],
+      "decoded_operations_match": [
+        [
+          "getstatic",
+          "me/octo/client/utils/IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl:Lme/octo/client/utils/IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII;"
+        ],
+        [
+          "invokedynamic",
+          "#0:invoke:()Lkotlin/jvm/functions/Function0;"
+        ],
+        [
+          "invokevirtual",
+          "me/octo/client/utils/IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.a:(Lkotlin/jvm/functions/Function0;)Ljava/util/concurrent/Future;"
+        ],
+        [
+          "pop",
+          ""
+        ],
+        [
+          "return",
+          ""
+        ]
+      ],
+      "compiled_bootstrap": [
+        "  0: #61 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;",
+        "    Method arguments:",
+        "      #55 ()Ljava/lang/Object;",
+        "      #57 REF_invokeStatic me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.lambda$init$0:()Lkotlin/Unit;",
+        "      #60 ()Lkotlin/Unit;"
+      ],
+      "native_sequence": [
+        [
+          "0x1022ba",
+          "GetStaticObjectField executor singleton; pending exception returns"
+        ],
+        [
+          "0x1026cf",
+          "cold path: LambdaMetafactory.metafactory(lookup, invoke, ()Function0, ()Object, findStatic(owner, lambda$init$0, ()Unit), ()Unit)"
+        ],
+        [
+          "0x1026e1",
+          "cache CallSite global ref; warm path skips linking"
+        ],
+        [
+          "0x102726",
+          "CallSite.getTarget()"
+        ],
+        [
+          "0x102749",
+          "MethodHandle.invokeWithArguments(null Object[]); pending exception returns"
+        ],
+        [
+          "0x10277c",
+          "executor.a(Function0)Future; Future unused, exception remains pending"
+        ]
+      ],
+      "limitations": "Java indy uses JVM linkage caching; native linker uses its own CallSite cache. Normal successful linkage statically matched; bootstrap failures and threading not runtime tested. Native lambda and class initialization remain open."
+    },
+    "first_verifier_attempt": {
+      "exit_code": 1,
+      "classification": "VOID: javap emitted localized CP936 metadata while verifier expected UTF-8; rerun fixed javap locale/encoding, no source change."
+    }
+  },
+  "fastjavac": {
+    "command": "FASTJAVAC_TAG=r2009 bash .analysis/fastjavac.sh",
+    "jvm_options": "-Xmx1500m -XX:+UseSerialGC -XX:ActiveProcessorCount=2",
+    "started_utc_approx": "2026-12-06T18:29:09+00:00",
+    "finished_utc": "2026-12-06T18:30:17Z",
+    "exit_code": 0,
+    "errors": 0,
+    "sources": 1602
+  },
+  "gradle": {
+    "command": "bash .analysis/tools/verify_build.sh",
+    "started_utc": "2026-12-06T18:30:50.3487441Z",
+    "finished_utc": "2026-12-06T18:31:42.3042671Z",
+    "exit_code": 0,
+    "result": "BUILD SUCCESSFUL in 51s; test NO-SOURCE",
+    "artifact_sha256": "73ccec77b399afde7f1cc56c3dc471baa51f0633b2704825a2ece2e5304de139"
+  },
+  "runtime": {
+    "direct_probe": "not run",
+    "normal_user_path": "not run; Polinex.f() remains unwired",
+    "original_comparison": "static only",
+    "server": "not run",
+    "screenshots": []
+  },
+  "inventory": {
+    "native_decl_like_before": 204,
+    "native_decl_like_after": 203,
+    "pxdyn": 360
+  },
+  "next_native_lambda": {
+    "entry_rva": "0x10279f",
+    "initial_state": -10,
+    "state_calculation": "i32(le32(key[0x26a9d:]) XOR 0x90fa661a)",
+    "dispatch": "0x10287f adds 14; index 4 in table 0x139010 resolves to 0x103116",
+    "initial_business_calls": [
+      "0x10313e invokestatic me/octo/client/utils/llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.c()I",
+      "0x103186 invokestatic own nested enum a()\u2192enum[]",
+      "0x1031a9 GetArrayLength; stores array and length; next transition unverified"
+    ]
+  }
+}

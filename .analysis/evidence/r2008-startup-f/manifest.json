@@ -1,0 +1,129 @@
+{
+  "slice": "R2008",
+  "baseline": "45a9dce2e44fdf008bfd210080bb0bff7722899e",
+  "source": "polinex-src/src/main/java/me/octo/client/Polinex.java",
+  "source_sha256": "005cd1470aebc20b94c91fc056ff8173635ac68bf8695bcc0a240140b510e2d8",
+  "source_git_blob": "1fb178ed107b8e842c0992df0bcd601903dc1f7f",
+  "build_inputs": {
+    "file_count": 1731,
+    "sha256": "cd8b1c7183022be26518a9ae0951bb3b626e3320b2f1476929959cfdbcbdb630",
+    "algorithm": "SHA-256 of compact key-sorted JSON mapping repository-relative POSIX path to file-byte SHA-256 for src/main and root build.gradle, settings.gradle, gradle.properties (if present)",
+    "tracked_build_gradle_preexisting_dirty": true,
+    "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed"
+  },
+  "probes": "No runtime instrumentation added.",
+  "static": {
+    "command": [
+      "python",
+      "-B",
+      ".analysis/tools/verify_r2008_startup_f.py"
+    ],
+    "started_utc": "2026-12-06T18:24:05.633800+00:00",
+    "finished_utc": "2026-12-06T18:24:07.886836+00:00",
+    "exit_code": 0,
+    "assertion": "Exact getstatic, invokevirtual, invokestatic, invokestatic, return operands/order match decoded JNI.",
+    "evidence": {
+      "method": "me.octo.client.Polinex#f()V",
+      "pe_sha256": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+      "keystream_sha256": "5ff9bcd0eff99d8037e4fee224e6ce8a47016816e0ae8192047b39b03cff6334",
+      "original": {
+        "command": [
+          "javap",
+          "-p",
+          "-c",
+          "-s",
+          "-cp",
+          ".analysis/cracked.jar",
+          "me.octo.client.Polinex"
+        ],
+        "exit_code": 0,
+        "body": [
+          "    descriptor: ()V"
+        ]
+      },
+      "rebuilt": {
+        "command": [
+          "javap",
+          "-p",
+          "-c",
+          "-s",
+          "-cp",
+          ".analysis/fast-out-r2008",
+          "me.octo.client.Polinex"
+        ],
+        "exit_code": 0,
+        "body": [
+          "    descriptor: ()V",
+          "    Code:",
+          "         0: getstatic     #310                // Field me/octo/client/IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl:Lme/octo/client/IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII;",
+          "         3: invokevirtual #315                // Method me/octo/client/IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII.d:()V",
+          "         6: invokestatic  #317                // Method me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.a:()V",
+          "         9: invokestatic  #320                // Method me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.a:()V",
+          "        12: return"
+        ]
+      },
+      "jni_rvas_in_order": [
+        "0x43245",
+        "0x4327e",
+        "0x432bc",
+        "0x432f9"
+      ],
+      "expected_jvm": [
+        [
+          "getstatic",
+          "me/octo/client/IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl:Lme/octo/client/IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII;"
+        ],
+        [
+          "invokevirtual",
+          "me/octo/client/IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII.d:()V"
+        ],
+        [
+          "invokestatic",
+          "me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.a:()V"
+        ],
+        [
+          "invokestatic",
+          "me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.a:()V"
+        ],
+        [
+          "return",
+          ""
+        ]
+      ],
+      "exception_behavior": "Pending JNI exceptions prevent later business calls; rebuilt body has no handler."
+    },
+    "original_rva_range": [
+      "0x43203",
+      "0x434b4"
+    ]
+  },
+  "fastjavac": {
+    "command": "FASTJAVAC_TAG=r2008 bash .analysis/fastjavac.sh",
+    "jvm_options": "-Xmx1500m -XX:+UseSerialGC -XX:ActiveProcessorCount=2",
+    "started_utc_approx": "2026-12-06T18:19:49+00:00",
+    "finished_utc": "2026-12-06T18:20:45Z",
+    "exit_code": 0,
+    "errors": 0,
+    "sources": 1602
+  },
+  "gradle": {
+    "command": "bash .analysis/tools/verify_build.sh",
+    "started_utc": "2026-12-06T18:22:23.2875259Z",
+    "finished_utc": "2026-12-06T18:23:32.3829916Z",
+    "exit_code": 0,
+    "result": "BUILD SUCCESSFUL in 1m 8s; test NO-SOURCE",
+    "artifact_sha256": "dbc2e6a51018fe4ebe0a3fdd3f80622e35d7621564dec01d398dde620cb5fb81"
+  },
+  "runtime": {
+    "direct_probe": "not run",
+    "normal_user_path": "not run; f() is unwired",
+    "original_comparison": "static only",
+    "server": "not run",
+    "screenshots": []
+  },
+  "inventory": {
+    "native_decl_like_before": 205,
+    "native_decl_like_after": 204,
+    "pxdyn": 360
+  }
+}

@@ -8,6 +8,12 @@ This repository contains the managed-source reconstruction of a Minecraft 26.1.2
 </p>
 
 
+## Startup restoration (R2007–R2009)
+
+The original JNIC bodies now back the Java call sequences in `Polinex.a()V` (command bootstrap) and `Polinex.f()V`. Neither is wired into `onInitialize()`: the command daemon is still native. The first utility called by `f()` now submits its task through the executor; the second utility is still native. Full-tree javac and Gradle builds passed; this batch did not verify runtime equivalence. See [R2007](.analysis/evidence/r2007-command-bootstrap/manifest.json), [R2008](.analysis/evidence/r2008-startup-f/manifest.json), and [R2009](.analysis/evidence/r2009-startup-submit/manifest.json).
+
+R2010 restores the loop, exception logging, and exit branches of the first Pathfinder cache startup callback. The full build and isolated callback probe passed. Enum field order and ordinals match the original. R2011 restores all nine cache labels, but the underlying `Enum.name()` and `a(String)` still differ. The real file resolver, cache I/O, and client startup path remain unverified. See [R2010](.analysis/evidence/r2010-cache-init-callback/manifest.json) and [R2011](.analysis/evidence/r2011-cache-enum-labels/manifest.json).
+
 ## R2006: Entity names in raycast filtering
 
 Restored original entity-name extraction and removed two `PXDyn` casts. Whole-tree javac and Gradle build passed; live raycasting remains untested. [Evidence](.analysis/evidence/r2006-raycast-name/manifest.json)

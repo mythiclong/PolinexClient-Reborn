@@ -243,7 +243,13 @@ public final class Polinex implements ModInitializer {
    private static boolean pxOpenGuiDone = false;
    private static boolean pxCommandSent = false;
 
-   private final native void a();
+   private final void a() {
+      // PX-RESTORE R2007: original native body at RVA 0x40106; startup wiring awaits the final helper.
+      me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("Init Polinex Commands");
+      me.octo.client.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+         .IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.b();
+      me.octo.client.utils.IIIlIlIIlIIIlIIIIIllIIllIIllllIIIIIIIIIlIIIlIIlIlIllIIIIIIIllllIlIlllIIlIlIlIIlIlIlIl.a();
+   }
 
    private final native void b();
 
@@ -253,7 +259,13 @@ public final class Polinex implements ModInitializer {
 
    private final native void e();
 
-   private final native void f();
+   private final void f() {
+      // PX-RESTORE R2008: original native body at RVA 0x43203. Leave startup wiring pending
+      // until both native utility entrypoints below have been restored and verified.
+      IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d();
+      me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.a();
+      me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.a();
+   }
 
    private final native void g();
 

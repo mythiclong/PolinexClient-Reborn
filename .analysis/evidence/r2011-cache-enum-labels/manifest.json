@@ -1,0 +1,235 @@
+{
+  "slice": "R2011",
+  "baseline": "fe02c40acbdad282b0e2a9af658cdfb615b2ca4c",
+  "source": "polinex-src/src/main/java/me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.java",
+  "source_sha256": "1353050a1a8b2b400633b6aeba30fa1319e7ff1b681760325374854161556f9c",
+  "source_git_blob": "50a89931106577223758e4372bdcf04c36b5474f",
+  "build_inputs": {
+    "file_count": 1731,
+    "sha256": "6331b790cc8d696a82c88dd190b22913085670d2ad39f74c29775801a7eca84c",
+    "algorithm": "SHA-256 of compact key-sorted JSON mapping repository-relative POSIX path to file-byte SHA-256 for src/main and root build.gradle, settings.gradle, gradle.properties (if present)",
+    "tracked_build_gradle_preexisting_dirty": true,
+    "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed"
+  },
+  "original_inputs": {
+    ".analysis/cracked.jar": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+    ".analysis/artifacts/jnic-windows-x64.static-pe.bin": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+    ".analysis/artifacts/jnic-windows-x64.derived-keystream.bin": "5ff9bcd0eff99d8037e4fee224e6ce8a47016816e0ae8192047b39b03cff6334"
+  },
+  "static_and_isolated_probe": {
+    "command": [
+      "python",
+      "-B",
+      ".analysis/tools/verify_r2011_cache_enum_labels.py"
+    ],
+    "started_utc": "2026-12-06T18:52:47.514888+00:00",
+    "finished_utc": "2026-12-06T18:52:49.937589+00:00",
+    "exit_code": 0,
+    "evidence": {
+      "enum": "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+      "method": "<clinit>()V",
+      "javap": [
+        [
+          "javap",
+          "-J-Duser.language=en",
+          "-J-Dfile.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-cp",
+          ".analysis/cracked.jar",
+          "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll"
+        ],
+        [
+          "javap",
+          "-J-Duser.language=en",
+          "-J-Dfile.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-cp",
+          ".analysis/fast-out-r2011",
+          "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll"
+        ]
+      ],
+      "constructor_operands": [
+        {
+          "field": "IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl",
+          "ordinal": 0,
+          "name_slot": 9,
+          "label_slot": 0,
+          "original_name": "HUB",
+          "label": "HUB"
+        },
+        {
+          "field": "lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII",
+          "ordinal": 1,
+          "name_slot": 11,
+          "label_slot": 5,
+          "original_name": "DWARVEN_CAMP",
+          "label": "DWARVEN_CAMP"
+        },
+        {
+          "field": "IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl",
+          "ordinal": 2,
+          "name_slot": 2,
+          "label_slot": 10,
+          "original_name": "DWARVEN_MINES",
+          "label": "DWARVEN_MINES"
+        },
+        {
+          "field": "lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI",
+          "ordinal": 3,
+          "name_slot": 12,
+          "label_slot": 3,
+          "original_name": "CRIMSON_ISLE",
+          "label": "CRIMSON_ISLE"
+        },
+        {
+          "field": "IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII",
+          "ordinal": 4,
+          "name_slot": 17,
+          "label_slot": 4,
+          "original_name": "PARK",
+          "label": "PARK"
+        },
+        {
+          "field": "IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI",
+          "ordinal": 5,
+          "name_slot": 14,
+          "label_slot": 16,
+          "original_name": "GALATEA",
+          "label": "GALATEA"
+        },
+        {
+          "field": "IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll",
+          "ordinal": 6,
+          "name_slot": 15,
+          "label_slot": 6,
+          "original_name": "BARN",
+          "label": "BARN"
+        },
+        {
+          "field": "lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll",
+          "ordinal": 7,
+          "name_slot": 1,
+          "label_slot": 7,
+          "original_name": "MUSHROOM_DESERT",
+          "label": "MUSHROOM_DESERT"
+        },
+        {
+          "field": "IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII",
+          "ordinal": 8,
+          "name_slot": 13,
+          "label_slot": 8,
+          "original_name": "SPIDER_DEN",
+          "label": "SPIDER_DEN"
+        }
+      ],
+      "resolver_investigation": {
+        "native_range": [
+          "0xfb52b",
+          "0x101cb4"
+        ],
+        "entry_state": -34,
+        "entry_block": "0xfc846",
+        "prefix": [
+          [
+            "0xfc86c",
+            "me/octo/client/utils/llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d()I"
+          ],
+          [
+            "0xfc8a3",
+            "JNI AllocObject java/io/File"
+          ],
+          [
+            "0xfc8e8",
+            "GetStaticObjectField me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl:Ljava/lang/String;"
+          ],
+          [
+            "0xfc92a",
+            "java/io/File.<init>(Ljava/lang/String;)V"
+          ]
+        ],
+        "remaining": "No subsequent resolver branches or file effects claimed."
+      },
+      "probe": {
+        "command": [
+          "java",
+          "-XX:ActiveProcessorCount=2",
+          "-Xmx256m",
+          "-Djava.io.tmpdir=.analysis/tmp-r2011",
+          "-cp",
+          ".gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;.gradle-home\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar;.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+          ".analysis/tools/R2010CacheInitProbe.java",
+          ".analysis/fast-out-r2011",
+          ".analysis/cracked.jar",
+          "--require-labels"
+        ],
+        "started_utc": "2026-12-06T18:52:48.623753+00:00",
+        "finished_utc": "2026-12-06T18:52:49.927668+00:00",
+        "exit_code": 0,
+        "stdout": [
+          "original-valueOf: IllegalArgumentException (renamed values() not visible to JDK)",
+          "enum[0]: original-name=HUB, name-match=false, original-label=HUB, label-match=true",
+          "enum[1]: original-name=DWARVEN_CAMP, name-match=false, original-label=DWARVEN_CAMP, label-match=true",
+          "enum[2]: original-name=DWARVEN_MINES, name-match=false, original-label=DWARVEN_MINES, label-match=true",
+          "enum[3]: original-name=CRIMSON_ISLE, name-match=false, original-label=CRIMSON_ISLE, label-match=true",
+          "enum[4]: original-name=PARK, name-match=false, original-label=PARK, label-match=true",
+          "enum[5]: original-name=GALATEA, name-match=false, original-label=GALATEA, label-match=true",
+          "enum[6]: original-name=BARN, name-match=false, original-label=BARN, label-match=true",
+          "enum[7]: original-name=MUSHROOM_DESERT, name-match=false, original-label=MUSHROOM_DESERT, label-match=true",
+          "enum[8]: original-name=SPIDER_DEN, name-match=false, original-label=SPIDER_DEN, label-match=true",
+          "rebuilt-valueOf: IllegalArgumentException (No enum constant for HUB); javac name resolves",
+          "zero: gateReads=1, visits=[0], Unit, stderr=",
+          "positive: gateReads=1, visits=[0, 1, 2, 3, 4, 5, 6, 7, 8], Unit, stderr=",
+          "negative: gateReads=1, visits=[0, 1, 2, 3, 4, 5, 6, 7, 8], Unit, stderr=",
+          "exception-continues: gateReads=1, visits=[0, 1, 2, 3, 4, 5, 6, 7, 8], Unit, stderr=Failed to initialize pathfinder cache for HUB: expected",
+          "exception-zero: gateReads=1, visits=[0], Unit, stderr=Failed to initialize pathfinder cache for HUB: null",
+          "error-propagates: gateReads=1, visits=[0], propagated Error, stderr="
+        ],
+        "stderr": []
+      },
+      "known_difference": "Enum.name() and the original a(String) lookup still differ; labels and intern identity matched."
+    },
+    "first_probe": {
+      "exit_code": 1,
+      "classification": "Valid counterexample to test assumption, not a reconstruction regression: original a(String) calls Enum.valueOf but renamed values() prevents JDK lookup. Revised probe independently asserts the original and rebuilt outcomes.",
+      "key_excerpt": "IllegalArgumentException: ... is not an enum class at java.lang.Class.enumConstantDirectory"
+    }
+  },
+  "fastjavac": {
+    "command": "FASTJAVAC_TAG=r2011 bash .analysis/fastjavac.sh",
+    "jvm_options": "-Xmx1500m -XX:+UseSerialGC -XX:ActiveProcessorCount=2",
+    "started_utc_approx": "2026-12-06T18:46:27+00:00",
+    "finished_utc": "2026-12-06T18:47:18Z",
+    "exit_code": 0,
+    "errors": 0,
+    "sources": 1602
+  },
+  "gradle": {
+    "command": "bash .analysis/tools/verify_build.sh",
+    "started_utc": "2026-12-06T18:49:20.4894348Z",
+    "finished_utc": "2026-12-06T18:50:02.5246545Z",
+    "exit_code": 0,
+    "result": "BUILD SUCCESSFUL in 41s; test NO-SOURCE",
+    "artifact_sha256": "fb4aa69585502517200431f9bf085c99009029686ffea1cd0b87738ff540c03a"
+  },
+  "runtime": {
+    "probe_state": "No production instrumentation. Label/enum surfaces compare actual classes; callback test isolates file resolver/counter/outer initialization.",
+    "normal_user_path": "not run; Polinex.f() remains unwired",
+    "original_comparison": "original enum labels compare equal and intern-identical; original callback not invoked",
+    "server": "not run",
+    "screenshots": []
+  },
+  "inventory": {
+    "native_decl_like_before": 202,
+    "native_decl_like_after": 202,
+    "pxdyn": 360
+  },
+  "gaps": [
+    "Enum.name() and JDK enum discovery/lookup still differ; no production caller changed.",
+    "Native File resolver prefix decoded only; no actual file side effects exercised.",
+    "Utility class initialization and second startup target unresolved; f() stays unwired."
+  ]
+}

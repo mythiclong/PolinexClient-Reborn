@@ -1,0 +1,67 @@
+{
+  "slice": "R2007",
+  "baseline": "a16d1ea5b51347f4cc5989b36791df01ecc84489",
+  "source": "polinex-src/src/main/java/me/octo/client/Polinex.java",
+  "source_sha256": "a87667f7fb8abb78a9d108e5354f8b255c3832c8c5d51704ed21b4bc126f0b02",
+  "source_git_blob": "be66d2c9622017bbbc00d02421154e90c54b2fda",
+  "original_native": {
+    "method": "me.octo.client.Polinex#a()V",
+    "rva": "0x40106",
+    "pe_sha256": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+    "keystream_sha256": "5ff9bcd0eff99d8037e4fee224e6ce8a47016816e0ae8192047b39b03cff6334",
+    "ordered_calls": [
+      [
+        "0x40179",
+        "NewString",
+        "Init Polinex Commands"
+      ],
+      [
+        "0x401bb",
+        "CallStaticVoidMethod",
+        "logger.d(String)"
+      ],
+      [
+        "0x401fd",
+        "GetStaticObjectField",
+        "event-bus singleton"
+      ],
+      [
+        "0x40236",
+        "GetObjectField",
+        "singleton command manager"
+      ],
+      [
+        "0x40267",
+        "CallVoidMethod",
+        "manager.b()V"
+      ],
+      [
+        "0x4029f",
+        "CallStaticVoidMethod",
+        "startup helper.a()V"
+      ]
+    ],
+    "exception_behavior": "Pending exception exits native method after JNI business calls; Java body does not catch failures."
+  },
+  "compiled_review": "javap -p -c -s confirms the ordered ldc, invokestatic, getstatic, getfield, invokevirtual, invokestatic, return sequence.",
+  "javac": {
+    "utc": "2026-12-06T18:06:46Z",
+    "rc": 0,
+    "elapsed_s": 41,
+    "errors": 0,
+    "n_srcs": 1602
+  },
+  "gradle": {
+    "command": "bash .analysis/tools/verify_build.sh",
+    "exit_code": 0,
+    "result": "BUILD SUCCESSFUL in 31s; test NO-SOURCE",
+    "artifact_sha256": "9e18b45cc52010e23a506ffb7e076bf4cb37c84c1ef45a2e267b1f6cb863326a"
+  },
+  "status": "Unwired. Last helper at RVA 0x31e3c creates a Runnable-backed daemon thread; lambda at 0x326bb is not recovered. Existing lazy command-manager population on empty list is retained. No client or command runtime test in this slice.",
+  "inventory": {
+    "pxdyn": 360,
+    "native_decl_like_before": 206,
+    "native_decl_like_after": 205,
+    "native_declarations_counter": 223
+  }
+}
