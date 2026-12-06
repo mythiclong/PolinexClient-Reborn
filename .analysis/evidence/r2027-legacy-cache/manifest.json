@@ -1,0 +1,61 @@
+{
+  "id": "R2027",
+  "evidence_production_baseline": "ba1a68afabe7e4816122f2f20561c562ecb96b6b",
+  "production_source_changes": false,
+  "probe_source_sha256": "8134c27aac7e6f4b842211f11d9e40af885e620c7dfbd847d0eb2e14660947d3",
+  "source_file": "polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.java",
+  "source_sha256": "c075f165d0a1bdf5e7f44a7b0486def5d4c964b72c81f5be4947ce0ac0cc4ae7",
+  "probe": {
+    "command": [
+      "java",
+      "-Djava.io.tmpdir=<workspace-scratch>",
+      "-cp",
+      "<asm-9.10.1;fastutil-8.5.18;kotlin-stdlib-2.3.20>",
+      ".analysis/tmp-r2027/R2027LegacyCache.java",
+      ".analysis/cracked.jar",
+      "polinex-src/build/libs/polinex-1.0.0.jar",
+      ".analysis/tmp-r2027"
+    ],
+    "started_utc": "2026-12-06T22:33:32.9427760Z",
+    "ended_utc": "2026-12-06T22:33:34.3735880Z",
+    "exit_code": 0,
+    "raw_log_sha256": "04a2b5768069803b0d4d98d3143de623c5dc6ded32c0219e002b2f2a891ade4d",
+    "original_archive_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+    "rebuilt_archive_sha256": "8a1f7bde518ad062b21f75fd42b08025c44ee79e7d19fd5a7f4a78c19e87e361",
+    "mode": "Isolated ASM extraction, not Fabric; real File, mapped FileChannel, fastutil map, stdlib exception/close utilities and extracted coordinate packer. Fixture supplies region registry, gate, cache/index fields, index install callback, time, root/cache directory and diagnostic sink. No production instrumentation or original binaries published.",
+    "method_descriptors": [
+      "n()Lkotlin/Unit;",
+      "polinex$loadPathfinderCacheOriginal()Lkotlin/Unit;",
+      "polinex$validPathfinderCache(Ljava/io/File;)Z",
+      "polinex$invalidatePathfinderCache(Ljava/io/File;)Lkotlin/Unit;",
+      "polinex$recoverPathfinderLoadFailure(Ljava/lang/Throwable;)Lkotlin/Unit;",
+      "coordinate a(III)J"
+    ],
+    "cases": 13,
+    "mismatches": 0,
+    "assertions": [
+      "Original checked independently against exact per-case expected return identity, readiness, timestamp, packed map and file list, ordered index/install/readiness/diagnostic events and stderr; then original vs rebuilt compared.",
+      "Populated: 2 records, signed chunk coordinates, signed state bytes, zero-valued state, unsigned 8-bit height, duplicate effective position (last wins), seeded unrelated key retained. Zero gate ignores file body; nonzero remaps default region, handles missing file and validates before mapping. Truncated, negative and trailing inputs invalidate and delete; wrong index type triggers original broad catch, clears map and leaves file."
+    ],
+    "populated_packed_entries": {
+      "-8796093022160": 0,
+      "-4655811657666": 7,
+      "4681581461463": -1,
+      "123": 88
+    },
+    "log_excerpt": [
+      "Loaded 4 cached states in 23ms.",
+      "Polinex: discarded an invalid pathfinder cache; using live chunks.",
+      "Polinex: pathfinder cache load failed; using live chunks.",
+      "cases=13 mismatches=0"
+    ]
+  },
+  "acceptance": {
+    "static": "Reviewed complete loader and wrapper; no production change. Coordinate packer disassembled from both archives, matching instructions.",
+    "build": "Existing verified R2026 artifact reused by SHA-256; no new build.",
+    "direct": "Pass within fixture boundary.",
+    "normal_user_path": "Not run; the actual neighboring-map publisher, region transition, URL resolver and end-to-end execution are not proven by this probe.",
+    "live_server": "Not tested.",
+    "screenshot_sha256": null
+  }
+}
