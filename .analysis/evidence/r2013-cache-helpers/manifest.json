@@ -1,0 +1,196 @@
+{
+  "javap": [
+    [
+      "javap",
+      "-J-Duser.language=en",
+      "-J-Duser.country=US",
+      "-J-Dfile.encoding=UTF-8",
+      "-p",
+      "-c",
+      "-s",
+      "-cp",
+      ".analysis/cracked.jar",
+      "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+    ],
+    [
+      "javap",
+      "-J-Duser.language=en",
+      "-J-Duser.country=US",
+      "-J-Dfile.encoding=UTF-8",
+      "-p",
+      "-c",
+      "-s",
+      "-cp",
+      ".analysis/fast-out-r2013",
+      "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+    ]
+  ],
+  "methods": [
+    {
+      "owner": "me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII",
+      "name": "a",
+      "descriptor": "(Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;Ljava/lang/String;)Ljava/lang/String;",
+      "rva": [
+        "0xf8d94",
+        "0xf8dd5"
+      ],
+      "native_body_sha256": "69789d7bb0547645c2805b158a91975d5c34533692d9bf602a43da44872d10ea",
+      "original_javap": [
+        "  private static native java.lang.String a(me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll, java.lang.String);",
+        "    descriptor: (Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;Ljava/lang/String;)Ljava/lang/String;"
+      ],
+      "rebuilt_javap": [
+        "  private static java.lang.String a(me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll, java.lang.String);",
+        "    descriptor: (Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;Ljava/lang/String;)Ljava/lang/String;",
+        "    Code:",
+        "         0: new           #7                  // class java/lang/String",
+        "         3: dup",
+        "         4: invokespecial #9                  // Method java/lang/String.\"<init>\":()V",
+        "         7: areturn"
+      ]
+    },
+    {
+      "owner": "me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII",
+      "name": "b",
+      "descriptor": "(Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;Ljava/lang/String;)Ljava/lang/String;",
+      "rva": [
+        "0xf8dd5",
+        "0xf8f14"
+      ],
+      "native_body_sha256": "c69b0e2e1385f579cd2c4bd061515bf8a54f208c8b1df639df35e6797577dd76",
+      "original_javap": [
+        "  public static native java.lang.String b(me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll, java.lang.String);",
+        "    descriptor: (Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;Ljava/lang/String;)Ljava/lang/String;"
+      ],
+      "rebuilt_javap": [
+        "  public static java.lang.String b(me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll, java.lang.String);",
+        "    descriptor: (Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;Ljava/lang/String;)Ljava/lang/String;",
+        "    Code:",
+        "         0: aload_0",
+        "         1: aload_1",
+        "         2: invokestatic  #10                 // Method a:(Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;Ljava/lang/String;)Ljava/lang/String;",
+        "         5: invokestatic  #16                 // Method me/octo/client/utils/IllIIIIIIIllIlIlIllIlIlllllllIlIIlIllIlIlIIIIlIlIllllIIIIIllIllIIlIIIllllIIlllllIIllI.d:(Ljava/lang/String;)Ljava/lang/String;",
+        "         8: areturn"
+      ]
+    },
+    {
+      "owner": "me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII",
+      "name": "a",
+      "descriptor": "(Ljava/lang/Throwable;)Ljava/lang/Throwable;",
+      "rva": [
+        "0x104d96",
+        "0x104d9f"
+      ],
+      "native_body_sha256": "fdef1f9e9e09bcf509c8e39cebb87b83d498f6fe90826369309d15b6cb765aa1",
+      "original_javap": [
+        "  private static native java.lang.Throwable a(java.lang.Throwable);",
+        "    descriptor: (Ljava/lang/Throwable;)Ljava/lang/Throwable;"
+      ],
+      "rebuilt_javap": [
+        "  private static java.lang.Throwable a(java.lang.Throwable);",
+        "    descriptor: (Ljava/lang/Throwable;)Ljava/lang/Throwable;",
+        "    Code:",
+        "         0: aload_0",
+        "         1: areturn"
+      ]
+    }
+  ],
+  "pe_sha256": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+  "native_jni_review": [
+    "0xf8d94: ignore both Java arguments; JNI NewString at 0xf8dae receives null pointer and length 0; pending VM exception is not cleared.",
+    "0xf8dd5: 0xf8e2a calls the private helper with the original arguments; pending exception returns immediately, no clearing. 0xf8e6d calls the decoded HTTP receiver with the helper result only; returns that result or preserves the pending exception.",
+    "0x104d96: move %r8 (first Java argument) to %rax and return; no calls, allocation, branch or exception handling."
+  ],
+  "test_dll_build": {
+    "cmd": [
+      "x86_64-w64-mingw32-clang.exe",
+      "-shared",
+      "-o",
+      ".analysis/tmp-r2013/oracle.dll",
+      ".analysis/tmp-r2013/oracle.S"
+    ],
+    "start_utc": "2026-12-06T19:11:37.243669+00:00",
+    "end_utc": "2026-12-06T19:11:37.540694+00:00",
+    "exit_code": 0,
+    "stdout": [],
+    "stderr": []
+  },
+  "isolated_probe": {
+    "cmd": [
+      "java",
+      "-Xcheck:jni",
+      "--enable-native-access=ALL-UNNAMED",
+      "-Xmx192m",
+      "-XX:ActiveProcessorCount=2",
+      "-Djava.io.tmpdir=.analysis/tmp-r2013",
+      "-cp",
+      ".gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;.gradle-home\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar",
+      ".analysis/tools/R2013CacheHelpersProbe.java",
+      ".analysis/fast-out-r2013",
+      ".analysis/tmp-r2013/oracle.dll"
+    ],
+    "start_utc": "2026-12-06T19:11:37.541692+00:00",
+    "end_utc": "2026-12-06T19:11:38.727580+00:00",
+    "exit_code": 0,
+    "stdout": [
+      "40 original/rebuilt fresh-empty comparisons; 4 original/rebuilt Throwable identities;",
+      "40 forwarding result/receiver checks and 2 propagation checks against an isolated HTTP fixture; no HTTP traffic."
+    ],
+    "stderr": []
+  },
+  "id": "R2013",
+  "baseline": "dec68361bd03fd339a19ec0d66122a96b3fdcc0d",
+  "original_jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+  "source_content": {
+    "scheme": "SHA256(sorted repo-relative UTF-8 path + NUL + raw SHA256 bytes per file)",
+    "root": "polinex-src/src",
+    "files": 1728,
+    "sha256": "919ee22fd64ea01d69eb1dd5cb8a25757f1003a564248185903e02076a0b79dc",
+    "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed"
+  },
+  "fastjavac": {
+    "cmd": "FASTJAVAC_TAG=r2013 bash .analysis/fastjavac.sh",
+    "start_utc": "2026-12-06T19:07:21.7326958Z",
+    "end_utc": "2026-12-06T19:08:06.5376742Z",
+    "exit_code": 0,
+    "errors": 0,
+    "sources": 1602
+  },
+  "gradle": {
+    "cmd": "bash .analysis/tools/verify_build.sh",
+    "start_utc": "2026-12-06T19:08:25.8014235Z",
+    "end_utc": "2026-12-06T19:09:06.0133408Z",
+    "exit_code": 0,
+    "stdout": [
+      "Task :compileJava",
+      "Task :test NO-SOURCE",
+      "BUILD SUCCESSFUL in 39s"
+    ],
+    "artifact_sha256": "aea9a81b1d6a6c3afbcd502d30c8538597cb05f11944aabe76985c60d35580b3"
+  },
+  "probe_attempt_1": {
+    "exit_code": 1,
+    "reason": "Test harness omitted kotlin-stdlib; reflection could not resolve kotlin.Unit before invoking any method. Fixed classpath, no gameplay or method behavior inferred."
+  },
+  "acceptance": {
+    "production_probe_state": "none",
+    "original_runtime": "two exact, position-independent native leaf bodies only, in a test DLL built within the workspace; no original loader",
+    "HTTP_wrapper": "original complete call chain decoded statically; rebuilt body executed with HTTP receiver fixture (no network); null result, exception and Error propagation checked",
+    "normal_user_path": "not run; f() stays unwired",
+    "filesystem": "not exercised",
+    "server": "not run",
+    "screenshots": []
+  },
+  "open": [
+    "Complete resolver a(enum)File, a(File), and class init before activation. Original $jnicLoader at 0x10ae8b registers a fixed 9 entries, including replaced methods; partial-class registration is not accepted. The preexisting R2009/R2010 managed bodies already conflicted with that frozen table.",
+    "Behavior is that of the archived cracked reference; the original undistributed upstream cache URL was not inferred.",
+    "Do not ship the test-only DLL or its generated assembly."
+  ],
+  "stats": {
+    "cmd": "python -B .analysis/stats.py",
+    "exit_code": 0,
+    "native_decl_like_before": 202,
+    "native_decl_like_after": 199,
+    "pxdyn_occurrences": 360
+  }
+}

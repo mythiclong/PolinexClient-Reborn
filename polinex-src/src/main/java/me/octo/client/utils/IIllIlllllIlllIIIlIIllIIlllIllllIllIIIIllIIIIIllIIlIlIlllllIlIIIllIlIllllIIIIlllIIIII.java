@@ -10,15 +10,21 @@ public class IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllI
    private static String[] a;
    private static String[] b;
 
-   private static native String a(
+   private static String a(
       IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0,
       String var1
-   );
+   ) {
+      // PX-RESTORE R2013: RVA 0xf8d94 calls JNI NewString(NULL, 0), even for null arguments.
+      return new String();
+   }
 
-   public static native String b(
+   public static String b(
       IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0,
       String var1
-   );
+   ) {
+      // PX-RESTORE R2013: RVA 0xf8dd5 forwards only the private helper result to d(String).
+      return IllIIIIIIIllIlIlIllIlIlllllllIlIIlIllIlIlIIIIlIlIllllIIIIIllIllIIlIIIllllIIlllllIIllI.d(a(var0, var1));
+   }
 
    private static native String a(File var0);
 
@@ -33,7 +39,10 @@ public class IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllI
       );
    }
 
-   private static native Throwable a(Throwable var0);
+   private static Throwable a(Throwable var0) {
+      // PX-RESTORE R2013: RVA 0x104d96 returns the identical argument (including null).
+      return var0;
+   }
 
    private static native String a(int var0, int var1);
    private static kotlin.Unit lambda$init$0() {
