@@ -1,0 +1,248 @@
+{
+  "id": "R2020",
+  "source_baseline": "b7ad89159356912280a58876a215188932b7bba6",
+  "source_content": {
+    "inputs": [
+      "polinex-src/build.gradle",
+      "polinex-src/settings.gradle",
+      "polinex-src/gradle.properties",
+      "polinex-src/src",
+      "polinex-src/gradle/wrapper",
+      "polinex-src/gradlew",
+      "polinex-src/gradlew.bat"
+    ],
+    "path_count": 1663,
+    "sha256": "eeb795463e3e49e706c51da0b0dad948c6478ded2a98a943fdd0b1d15b09c561",
+    "method_file": "polinex-src/src/main/java/me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.java",
+    "method_file_sha256": "ea1bf5a2055b790aa5995b838175ccb9a94b01aafb92c60c1cb3f8ce46a589db",
+    "digest_format": "git ls-files order; UTF-8 path + NUL + raw SHA-256 of worktree bytes per input, actual checkout bytes",
+    "local_build_file_differs_from_commit": false
+  },
+  "original": {
+    "owner": "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI",
+    "method": "a(II)Ljava/lang/String;",
+    "jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+    "pe_sha256": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+    "native_range": [
+      "0xb4aeb",
+      "0xbadf0"
+    ],
+    "normalized_assembly_sha256": "3f814fe5fb5d956b158c397fd1ec5e0f4af5c0588f1a561aa0473de45a4fac19"
+  },
+  "static": {
+    "javap": [
+      {
+        "cmd": [
+          "javap",
+          "-J-XX:-UsePerfData",
+          "-J-Duser.language=en",
+          "-J-Duser.country=US",
+          "-p",
+          "-c",
+          "-s",
+          "-cp",
+          ".analysis/cracked.jar",
+          "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+        ],
+        "started_utc": "2026-12-06T21:06:22.551476+00:00",
+        "finished_utc": "2026-12-06T21:06:22.977756+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "7861d705ab34291ce05b282d0864ce2d76caa0b7ca8b3b108d8fe092ecd1ddc2"
+      },
+      {
+        "cmd": [
+          "javap",
+          "-J-XX:-UsePerfData",
+          "-J-Duser.language=en",
+          "-J-Duser.country=US",
+          "-p",
+          "-c",
+          "-s",
+          "-cp",
+          ".analysis/fast-out-r2020-final",
+          "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+        ],
+        "started_utc": "2026-12-06T21:06:22.979059+00:00",
+        "finished_utc": "2026-12-06T21:06:23.372960+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "b86be39f3b4b055622c20238b9972be819ccf8ab34f51161e329a778b9ca8cc6"
+      }
+    ],
+    "dispatch": {
+      "cmd": [
+        "python",
+        "-B",
+        ".analysis/tools/verify_r2020_macro_mask_dispatch.py"
+      ],
+      "started_utc": "2026-12-06T21:06:23.374961+00:00",
+      "finished_utc": "2026-12-06T21:06:23.615517+00:00",
+      "exit_code": 0,
+      "stdout_sha256": "4af7d8722a42c553fffd0b0a94d88aa626537043bd9b24afb62cc533b4085f30",
+      "result": {
+        "cmd": [
+          "llvm-objdump",
+          "-d",
+          "--no-show-raw-insn",
+          "--start-address=0x1800b4aeb",
+          "--stop-address=0x1800badf0",
+          ".analysis/artifacts/jnic-windows-x64.static-pe.bin"
+        ],
+        "selectors": 256,
+        "zero_selector": 157,
+        "convergence_rva": "0xb67b6",
+        "masks_sha256": "b4d316620c8ff825c63ed41e5327cf6934df9452458612eda1115df61428627c"
+      }
+    },
+    "observations": [
+      "Original declaration is private static native; replacement keeps owner and descriptor.",
+      "Low 16 bits of index XOR 0xb78a; get cache b first, read seed a only on miss. A seed code unit selects the mask by its low byte. Low and next byte of key are reduced by the mask modulo 256. Alternating keys rotate right 3 and XOR with decoded code unit, keeping low 8 bits. Result is interned, stored to the selected slot, and returned."
+    ]
+  },
+  "differential": {
+    "owner": "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI",
+    "probe_state": "Unmodified original/rebuilt classes; separate JVMs. Probe mutates only its JVM-local decoder fixtures and compares exact UTF-16 code units via digest.",
+    "source_probe_sha256": "5084850bfd92a2e94a5088fd2e7b054ac73bb330e206c2235c8d1a56b6df40e3",
+    "cwd": ".analysis/tmp-r2020/probe-f46940e9b72b",
+    "compile": {
+      "cmd": [
+        "javac",
+        "-J-XX:-UsePerfData",
+        "-J-Djava.io.tmpdir=.",
+        "-d",
+        ".",
+        "..\\..\\tools\\R2020MacroDecoderProbe.java"
+      ],
+      "started_utc": "2026-12-06T20:59:43.529415+00:00",
+      "finished_utc": "2026-12-06T20:59:44.221580+00:00",
+      "exit_code": 0,
+      "stdout": [],
+      "stderr": []
+    },
+    "runs": {
+      "original": {
+        "cmd": [
+          "java",
+          "-XX:-UsePerfData",
+          "-Djava.io.tmpdir=.",
+          "-Xmx192m",
+          "-XX:ActiveProcessorCount=2",
+          "-Duser.home=.",
+          "-XX:ErrorFile=./hs_err_pid%p.log",
+          "--enable-native-access=ALL-UNNAMED",
+          "-cp",
+          ".;..\\..\\cracked.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+          "R2020MacroDecoderProbe"
+        ],
+        "started_utc": "2026-12-06T20:59:44.221580+00:00",
+        "finished_utc": "2026-12-06T20:59:44.513897+00:00",
+        "exit_code": 0,
+        "stdout": [
+          "2094 cold; 4188 warm aliases; 256 selectors; 46 original slots; SHA-256=14f5ad777248cc4e3831f65f20817f7476ab5911952e60826b6675b31ddbc393",
+          "empty=java.lang.ArrayIndexOutOfBoundsException: Array region 0..1 out of bounds for length 0",
+          "null=java.lang.NullPointerException: null",
+          "oob=java.lang.ArrayIndexOutOfBoundsException: Index 46 out of bounds for length 46"
+        ],
+        "stderr": []
+      },
+      "rebuilt": {
+        "cmd": [
+          "java",
+          "-XX:-UsePerfData",
+          "-Djava.io.tmpdir=.",
+          "-Xmx192m",
+          "-XX:ActiveProcessorCount=2",
+          "-Duser.home=.",
+          "-XX:ErrorFile=./hs_err_pid%p.log",
+          "--enable-native-access=ALL-UNNAMED",
+          "-cp",
+          ".;..\\..\\fast-out-r2020-final;..\\..\\cracked.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+          "R2020MacroDecoderProbe"
+        ],
+        "started_utc": "2026-12-06T20:59:44.513897+00:00",
+        "finished_utc": "2026-12-06T20:59:44.821416+00:00",
+        "exit_code": 0,
+        "stdout": [
+          "2094 cold; 4188 warm aliases; 256 selectors; 46 original slots; SHA-256=14f5ad777248cc4e3831f65f20817f7476ab5911952e60826b6675b31ddbc393",
+          "empty=java.lang.ArrayIndexOutOfBoundsException: Array region 0..1 out of bounds for length 0",
+          "null=java.lang.NullPointerException: null",
+          "oob=java.lang.ArrayIndexOutOfBoundsException: Index 46 out of bounds for length 46"
+        ],
+        "stderr": []
+      }
+    },
+    "pass": true,
+    "execution": {
+      "cmd": [
+        "python",
+        "-B",
+        ".analysis/tools/verify_r2020_macro_decoder.py"
+      ],
+      "started_utc": "2026-12-06T20:59:43.416872+00:00",
+      "finished_utc": "2026-12-06T20:59:44.829449+00:00",
+      "exit_code": 0
+    }
+  },
+  "void_and_limitations": [
+    "First probe had a warm cache slot for the empty/null seed cases; those observations are VOID. Final test clears it.",
+    "Reflection-forced null backing cache array violates the initialized invariant: archived native code crashed the JVM, managed code throws NPE. Not equivalent in that case, not emulated, excluded from final probe. No crash log published."
+  ],
+  "full_javac": {
+    "cmd": [
+      "Git Bash",
+      ".analysis/fastjavac.sh"
+    ],
+    "env": {
+      "FASTJAVAC_TAG": "r2020-final"
+    },
+    "started_utc": "2026-12-06T20:56:03.4553768Z",
+    "finished_utc": "2026-12-06T20:56:30.2710056Z",
+    "exit_code": 0,
+    "errors": 0
+  },
+  "offline_gradle": {
+    "cmd": [
+      "Git Bash",
+      ".analysis/tools/verify_build.sh"
+    ],
+    "started_utc": "2026-12-06T20:59:44.8419365Z",
+    "finished_utc": "2026-12-06T21:00:07.6275476Z",
+    "exit_code": 0,
+    "excerpt": [
+      "> Task :compileJava",
+      "> Task :jar",
+      "BUILD SUCCESSFUL in 22s"
+    ]
+  },
+  "stats": {
+    "cmd": [
+      "python",
+      "-B",
+      ".analysis/stats.py"
+    ],
+    "started_utc": "2026-12-06T21:06:23.617558+00:00",
+    "finished_utc": "2026-12-06T21:06:26.989725+00:00",
+    "exit_code": 0,
+    "stdout_sha256": "ec69dc536024d7cc96183ca84201855e2bf67a48186415bf9695a69bdb9ff343",
+    "stdout": [
+      "java_files=1602",
+      "java_lines=1158457",
+      "pxdyn_lines=354",
+      "pxdyn_occurrences=360",
+      "pxfix_markers=7008",
+      "pxfix_stub_throws=0",
+      "decompiler_artifact_throws=0",
+      "native_declarations=214",
+      "native_files=20",
+      "native_decl_like=192"
+    ]
+  },
+  "acceptance": {
+    "static": "native mapping and all 256 mask branches checked",
+    "direct_original_contrast": "isolated reflection, 2094 cold / 4188 warm; exact UTF-16 digest, cache/intern identity, failure type/message and no cache write",
+    "normal_user_path": "not run; f remains unwired",
+    "server": "not run",
+    "live_http": "none",
+    "screenshots": "not applicable",
+    "user_features_closed": []
+  }
+}

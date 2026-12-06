@@ -89,7 +89,44 @@ public class IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIl
       return var0;
    }
 
-   private static native String a(int var0, int var1);
+   private static final String polinex$macroKeyMasks =
+      "\334\064\044\277\310\306\027\050\307\353\304\065\370\035\037\260\047\247\271\103\311\024\327\051\146\137\017\316\107\220\326\251" +
+      "\173\252\214\110\136\036\312\100\106\376\261\104\155\043\074\346\244\253\267\374\230\151\016\217\007\067\023\052\213\341\030\076" +
+      "\245\102\156\134\313\232\020\337\055\320\257\010\276\264\351\340\324\112\057\004\216\125\202\363\367\206\054\015\075\176\153\021" +
+      "\011\127\111\255\241\222\231\365\274\330\177\105\242\256\116\070\233\350\147\325\201\305\167\154\355\335\223\362\071\060\226\203" +
+      "\166\262\122\131\042\273\366\331\265\345\025\013\172\041\073\026\160\130\066\375\040\045\225\152\012\132\133\356\377\000\114\175" +
+      "\053\014\240\352\364\141\006\347\174\315\360\163\170\164\123\005\332\205\165\321\063\034\302\046\022\204\373\077\243\372\200\250" +
+      "\072\246\215\275\135\031\221\142\140\144\207\003\032\263\254\336\101\237\314\317\343\150\115\234\303\342\062\270\161\357\371\143" +
+      "\002\162\113\224\124\266\211\171\121\061\117\361\272\126\157\301\227\344\210\333\354\323\322\033\145\056\001\120\300\235\212\236";
+
+   private static String a(int var0, int var1) {
+      // PX-RESTORE R2020: RVA 0xb4aeb. Even/odd key streams feed back the decrypted char.
+      int slot = (var0 & 0xffff) ^ 0xb78a;
+      if (b[slot] == null) {
+         // JNI rejects a null receiver with an NPE without a detail message.
+         char[] chars = java.util.Objects.requireNonNull(a[slot]).toCharArray();
+         if (chars.length == 0) {
+            // JNI GetCharArrayRegion checks the same one-code-unit read before entering the loop.
+            throw new ArrayIndexOutOfBoundsException("Array region 0..1 out of bounds for length 0");
+         }
+         int mask = polinex$macroKeyMasks.charAt(chars[0] & 0xff);
+         int even = ((var1 & 0xff) - mask) & 0xff;
+         int odd = (((var1 >>> 8) & 0xff) - mask) & 0xff;
+         for (int i = 0; i < chars.length; i++) {
+            if ((i & 1) == 0) {
+               chars[i] = (char)(chars[i] ^ even);
+               even = ((even >>> 3) | (even << 5)) ^ chars[i];
+               even &= 0xff;
+            } else {
+               chars[i] = (char)(chars[i] ^ odd);
+               odd = ((odd >>> 3) | (odd << 5)) ^ chars[i];
+               odd &= 0xff;
+            }
+         }
+         b[slot] = new String(chars).intern();
+      }
+      return b[slot];
+   }
 
    private static Thread lambda$init$0(Runnable var0) {
       // PX-RESTORE R2018: 0xb1e0b; the constructor accepts a null runnable and never starts the thread.

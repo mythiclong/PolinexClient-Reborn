@@ -30,6 +30,8 @@ R2018 restores the second static startup call from `Polinex.f()`: it creates a s
 
 R2019 restores the macro-status class initializer: it decodes 46 interned strings, allocates a 46-slot lazy cache, and installs 15 macro aliases in the original order. Isolated cold initialization and reflective re-entry matched the original, including object identity, state resets, and preservation of the executor and timeout. Full-tree javac and the local offline Gradle build passed. No client or live network was used; macro, pathfinding, and server acceptance remain open. See [R2019](.analysis/evidence/r2019-macro-initializer/manifest.json).
 
+R2020 replaces the macro-status JNI string decoder with Java. Static replay checked all 256 mask branches; isolated original/rebuilt probes matched for 2,094 cold decodes and 4,188 warm calls. Full-tree javac and the local offline Gradle build passed. Startup is still unwired; in-game pathfinding and live servers were not tested. See [R2020](.analysis/evidence/r2020-macro-decoder/manifest.json).
+
 ## R2006: Entity names in raycast filtering
 
 Restored original entity-name extraction and removed two `PXDyn` casts. Whole-tree javac and Gradle build passed; live raycasting remains untested. [Evidence](.analysis/evidence/r2006-raycast-name/manifest.json)

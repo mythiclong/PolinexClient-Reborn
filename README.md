@@ -30,6 +30,8 @@ R2018 恢复 `Polinex.f()` 的第二个静态启动调用：创建单线程 daem
 
 R2019 恢复宏状态类的初始化：按原版解出 46 个驻留字符串、分配 46 个惰性缓存槽，并按原顺序填入 15 项宏名映射。隔离冷启动和再次初始化均与原版一致，包括对象身份、状态重置，以及不改写现有执行器和超时值。全树 javac 与本地离线 Gradle 通过。未启动客户端或请求真实网络；宏、寻路与服务器仍未验收。见 [R2019](.analysis/evidence/r2019-macro-initializer/manifest.json)。
 
+R2020 将宏状态的 JNI 字符串解码器重建为 Java。静态核对覆盖全部 256 个掩码分支；隔离原版对照通过 2,094 次冷缓存解码和 4,188 次热缓存调用；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，未验证游戏内寻路或服务器。见 [R2020](.analysis/evidence/r2020-macro-decoder/manifest.json)。
+
 ## R2006：实体射线名称
 
 恢复原版实体名称读取并移除两处 `PXDyn`。全树 javac 和 Gradle 构建通过，实机射线未验收。 [R2006](.analysis/evidence/r2006-raycast-name/manifest.json)
