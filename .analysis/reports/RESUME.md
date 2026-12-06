@@ -1,13 +1,13 @@
 # OpenPolinex 当前交接
 
-- 集成：`codex/handoff-progress-2026-11-15`。R2029 证据产生基线 `84c6043`，入库提交从 Git 查询。仅在指定集成目录内产生文件（包括临时目录、Gradle/JVM 缓存和游戏目录）；保留预存改动，特别是 `polinex-src/build.gradle`。
+- 集成：`codex/handoff-progress-2026-11-15`。R2030 证据产生基线 `f41791b`，入库提交从 Git 查询。仅在指定集成目录内产生文件，包括临时、Gradle/JVM 与游戏目录。保留预存改动，特别是 `polinex-src/build.gradle`。
 
-## 当前唯一切片：Pathfinder 玩家列表更新 → 地区识别 → 缓存
+## 当前唯一切片：Pathfinder 启动注册 → 玩家列表 → 地区缓存
 
-- [R2029](../evidence/r2029-region-input/manifest.json)：恢复地区类初始化、空计分板判定与玩家列表条目类型。全树 javac、离线 Gradle 通过；164 包、36 判定和 112 项初始字符串与原版隔离对照一致。集成服务器发送两次真实包，客户端看到 sidebar 变化但未看到 `Area:` 行、地区未变，两个缓存均未加载；观察器自身无异常。计分板渲染空引用、退出强转再次复现，配置未写入。
-- 有效前置证据：[R2028 地区 tick/标签](../evidence/r2028-region-tick/manifest.json)、[R2027 本地缓存 IO](../evidence/r2027-legacy-cache/manifest.json)、[R2026 缓存事件](../evidence/r2026-pathfinder-cache-event/manifest.json)。隔离对照不能替代运行验收。R2029 已排除「地区注册表初始为 null 造成观察器中断」这一当前阻断，不等于修好实际事件分发。
-- 下一步：完整对照 `ConnectionMixin.onReceive`、事件总线注册和 Tab 列表读写方法，查明玩家列表包为何不出现在地区检测输入中。先区分监听器未注册、分发未到或写入后读出失败；不直接写地区字段代替验收。之后重跑地区和缓存夹具，再检查正常路线请求→执行→停止。
+- [R2030](../evidence/r2030-packet-dispatch/manifest.json)：恢复连接收发派发，原字节码两个完整方法逐指令匹配。全树编译、离线 Gradle 通过。夹具验证两次入站地区更新和一次出站挥手事件，但同时直接观察到 Tab 与地区监听器均未注册，Tab 原始表没有地区标签、地区缓存未加载。先前三次观察器因自带字段名错误作废。恢复派发还暴露另一监听器 `ArrayList.removeIf` 空谓词异常；原计分板和退出异常仍未解决。
+- [R2029](../evidence/r2029-region-input/manifest.json) 已恢复地区注册表初始状态、空 sidebar 分支和 Tab 包条目读取；[R2028](../evidence/r2028-region-tick/manifest.json)、[R2027](../evidence/r2027-legacy-cache/manifest.json)、[R2026](../evidence/r2026-pathfinder-cache-event/manifest.json) 是下游隔离通过证据，不代表正常入口验收。
+- 下一步：按原 `Polinex.d()V` 完整恢复启动路径。已解码 RVA `0x42141` 前缀：JNI 调用 `0x42241 / 0x42278 / 0x422aa` 依次调用 utility registrar 所在类的 `b()V / d()V / c()V`。原 registrar `b()V` 在索引 0/8 取地区/Tab 单例，然后经总线注册；现启动没有这条调用。核对并恢复其余 native 操作、依赖、副作用和异常顺序，不临时直注册这两个类冒充验收。之后重跑地区和缓存夹具，再检查路线请求→执行→停止。
 
 ## 仍开放的验收
 
-- 计分板渲染、正常退出/配置读写、ClickGUI 设置闭环、Pathfinder 路线、Powder/Commission、空缓存构建、授权真实服务器登录/交互/断开/重连。没有一项因编译或隔离通过而自动关闭。
+- 计分板渲染、恢复派发后暴露的空谓词异常、正常退出/配置读写、ClickGUI 设置闭环、Pathfinder 路线、Powder/Commission、空缓存构建、授权真实服务器登录/交互/断开/重连。

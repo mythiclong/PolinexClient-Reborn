@@ -36,6 +36,8 @@ R2021 修复宏状态字符串到枚举的分派。隔离原版对照通过 48 �
 
 R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔离原版对照匹配合法／无效输入、顺序部分写入、状态迁移矩阵、回调顺序和异常传播；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，游戏内宏和寻路未验收。见 [R2022](.analysis/evidence/r2022-macro-json/manifest.json)。
 
+**R2030：** 按原版恢复连接收发钩子的事件派发；此前误调用了注销监听器的方法。完整方法字节码对照一致；单人夹具在总线上观察到两次入站地区包和一次出站挥手包。Tab 与地区监听器未注册，地区缓存仍未加载；恢复派发后还暴露了另一监听器的空谓词异常。见 [R2030](.analysis/evidence/r2030-packet-dispatch/manifest.json)。
+
 **R2029：** 恢复 Pathfinder 地区注册表初始状态、空计分板判定和玩家列表包的条目类型。全树 javac、离线 Gradle 通过；164 组包、36 组判定及 112 项初始字符串与原版隔离对照一致。单人测试服发出了 Hub / The Park 更新，但客户端未观察到地区切换或载入缓存，计分板渲染异常仍在。寻路执行和真实服务器未验收。见 [R2029](.analysis/evidence/r2029-region-input/manifest.json)。
 
 **R2028：** 恢复 Pathfinder 上游的地区检测 tick（原重建路径为空）及 31 个地区标签。原版对照的 23,040 组 tick 和 31 个标签全部匹配；全树 javac、离线 Gradle 和无探针单人进世界通过。真实地区切换、缓存加载和路线执行仍未验收；已知退出强转异常仍存在。见 [R2028](.analysis/evidence/r2028-region-tick/manifest.json)。

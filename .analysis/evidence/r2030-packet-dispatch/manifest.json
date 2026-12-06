@@ -1,0 +1,180 @@
+{
+  "id": "R2030",
+  "evidence_production_baseline": "f41791bbc81eafa28f62ae2c827f58a008ab968a",
+  "status": "exact_hook_bytecode_and_fixture_dispatch_confirmed_full_runtime_not_accepted",
+  "source_content": {
+    "path": "polinex-src/src/main/java/me/octo/client/mixin/network/ConnectionMixin.java",
+    "before_sha256": "ca9132d9ee311941eabde4d8cb6126ba8f3816f225d14426c3a64207397c10b1",
+    "after_sha256": "e9814de8f8cdd2e8e675db238b9bdf2e10bd463549d413cf302274a7f7b06c26",
+    "source_entries": 1728,
+    "source_tree_sha256": "e7cc193d7fb45711c57565c6f01bd49bcfb25f5c5c9185318e85b0769df3483a",
+    "digest_format": "sorted paths relative to polinex-src, UTF-8 path + NUL + raw SHA-256 per file",
+    "gradle_input_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "local_build_file_uncommitted": true,
+    "jar_sha256": "e0d4a75aab9ed8e299d69483bc28403665431ee0554e2e9c96f1315439199489"
+  },
+  "static": {
+    "start_utc": "2026-12-06T23:22:25.7828147Z",
+    "end_utc": "2026-12-06T23:22:25.9780029Z",
+    "exit_code": 0,
+    "owner": "me.octo.client.mixin.network.ConnectionMixin",
+    "methods": [
+      "onSend(Lnet/minecraft/network/protocol/Packet;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V",
+      "onReceive(Lio/netty/channel/ChannelHandlerContext;Lnet/minecraft/network/protocol/Packet;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V"
+    ],
+    "commands": [
+      "javap -p -s -c -cp <reference archive or pre/post javac output> me.octo.client.mixin.network.ConnectionMixin",
+      "python -B .analysis/tmp-r2030/compare.py"
+    ],
+    "compare_source_sha256": "8cd1ceed613ebbf313267936ac9bedf36e479516ebd542ea901cd3f181b4af64",
+    "outputs": {
+      "original": "272dc38dadfb33c3d5aa96b47adeff968b7e7e33fdcdf63d6c52b91a2dc2242d",
+      "before": "9192b0bf9d10e2f417003c4c799c08477ddf24d8e8849a8adf4255b34ea0f790",
+      "after": "41c155f792a224978df611647c3f09468c97d370282a37ae17be2a2d634ae020"
+    },
+    "actual": [
+      "onSend: all original offsets, opcodes, branch targets, and symbolic operands match; old target was b(Object)Z; sha256=40afb71b0757c096f1cf6abe8550b3d47b01770a87220de8fdfc5482dae5c32b",
+      "onReceive: all original offsets, opcodes, branch targets, and symbolic operands match; old target was b(Object)Z; sha256=26ec545ea6b5c47d91107105bbc5870db245fe0673160e80eb4aeab539fd1a47"
+    ],
+    "original_target": "a(Lme/octo/client/events/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Z",
+    "old_target": "b(Ljava/lang/Object;)Z removes a listener target; it does not dispatch the event."
+  },
+  "javac": {
+    "command": "FASTJAVAC_TAG=r2030-final bash .analysis/fastjavac.sh",
+    "start_utc": "2026-12-06T23:21:11Z",
+    "end_utc": "2026-12-06T23:21:37Z",
+    "exit_code": 0,
+    "errors": 0
+  },
+  "runs": {
+    "client-fixture": {
+      "start_utc": "2026-12-06T23:21:41.5200326Z",
+      "end_utc": "2026-12-06T23:22:43.4898552Z",
+      "exit_code": 0,
+      "command": [
+        "gradlew.bat",
+        "build",
+        "-I",
+        "../.analysis/tmp-r2030/r2030-fixture.init.gradle",
+        "runClient",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1400m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "log_sha256": "f32c0966bb1f5adec9bb2d8c688ef7a3a2c3aceceeff21968b5c9cfc61046cfb",
+      "actual": [
+        "R2029 server sent player-info display name Area: Hub",
+        "R2029 sample tick=1 stage=1 sidebar=true tabHub=false tabPark=false region=Unknown cached=Unknown ready=true entries=0 hub=null park=null statesSame=false nearSame=false",
+        "R2029 server sent player-info display name Area: The Park",
+        "R2029 sample tick=66 stage=2 sidebar=true tabHub=false tabPark=false region=Unknown cached=Unknown ready=true entries=0 hub=null park=null statesSame=false nearSame=false",
+        "R2029 sample tick=146 stage=3 sidebar=false tabHub=false tabPark=false region=Unknown cached=Unknown ready=true entries=0 hub=null park=null statesSame=false nearSame=false",
+        "R2029 verdict hub=false park=false removedSidebar=true observerException=false serverTicks=274"
+      ],
+      "joined": true,
+      "build_success": true,
+      "error_signature_line_counts": {
+        "Float.floatValue": 628,
+        "java.util.ArrayList.removeIf": 8,
+        "ValuesView": 28
+      },
+      "production_probes": false,
+      "screenshot_sha256": null,
+      "expected": "Previously used R2029 fixture should exercise normal region/cache flow after packet hooks are restored."
+    },
+    "client-observer-d": {
+      "start_utc": "2026-12-06T23:29:37.1101170Z",
+      "end_utc": "2026-12-06T23:30:27.4523531Z",
+      "exit_code": 0,
+      "command": [
+        "gradlew.bat",
+        "-I",
+        "../.analysis/tmp-r2030/r2030-observer-d.init.gradle",
+        "runClient",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1400m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "log_sha256": "6e23bb1743d7cce024bec5f550baccb81974be3f07ff3c10be82fc74e1a0acfb",
+      "actual": [
+        "R2030 server sent player-info display name Area: Hub",
+        "R2030 received fixture label=Area: Hub",
+        "R2030 sample tick=1 stage=1 tabRegistered=false regionRegistered=false gateNull=true in=1 out=0 rawHub=false rawPark=false sidebar=true tabHub=false tabPark=false region=Unknown cached=Unknown ready=true entries=0 hub=null park=null statesSame=false nearSame=false",
+        "R2030 observed outgoing swing",
+        "R2030 sample tick=5 stage=1 tabRegistered=false regionRegistered=false gateNull=true in=1 out=1 rawHub=false rawPark=false sidebar=true tabHub=false tabPark=false region=Unknown cached=Unknown ready=true entries=0 hub=null park=null statesSame=false nearSame=false",
+        "R2030 server sent player-info display name Area: The Park",
+        "R2030 received fixture label=Area: The Park",
+        "R2030 sample tick=66 stage=2 tabRegistered=false regionRegistered=false gateNull=true in=2 out=1 rawHub=false rawPark=false sidebar=true tabHub=false tabPark=false region=Unknown cached=Unknown ready=true entries=0 hub=null park=null statesSame=false nearSame=false",
+        "R2030 sample tick=147 stage=3 tabRegistered=false regionRegistered=false gateNull=true in=2 out=1 rawHub=false rawPark=false sidebar=false tabHub=false tabPark=false region=Unknown cached=Unknown ready=true entries=0 hub=null park=null statesSame=false nearSame=false",
+        "R2030 verdict hub=false park=false removedSidebar=true observerException=false incoming=2 outgoing=1 serverTicks=273"
+      ],
+      "joined": true,
+      "build_success": true,
+      "error_signature_line_counts": {
+        "Float.floatValue": 756,
+        "java.util.ArrayList.removeIf": 8,
+        "ValuesView": 28
+      },
+      "production_probes": false,
+      "screenshot_sha256": null,
+      "expected": "Observe both fixture player-info labels on the mod bus and one outgoing swing; read target registration and tab storage without inserting production listeners or state.",
+      "fixture_source_sha256": "e1d9efda0e73d2bcc063234511cd845ac61aa4ce36afb1abd75299e80403d9eb",
+      "fixture_jar_sha256": "ab7627a1fadfb4ce903bafbc6cf9cfd75fad90903d3e5a0b8025069bf16a4191",
+      "fixture_only_bus_listener": true
+    }
+  },
+  "void": [
+    {
+      "start_utc": "2026-12-06T23:24:03.2589167Z",
+      "end_utc": "2026-12-06T23:24:40.0549783Z",
+      "exit_code": 1,
+      "id": "client-observer",
+      "reason": "Fixture used an incorrect reflected event-bus field name; client initializer failed before testing.",
+      "log_sha256": "b6d1760870948a5835d0bd8ec08938309fb91d98d69821471b8afc0434ee9724"
+    },
+    {
+      "start_utc": "2026-12-06T23:26:17.6745833Z",
+      "end_utc": "2026-12-06T23:26:46.9798273Z",
+      "exit_code": 1,
+      "id": "client-observer-b",
+      "reason": "Fixture used an incorrect reflected event-bus field name; client initializer failed before testing.",
+      "log_sha256": "532dde7fa91a5fd98863a12b4e712e24ca5b32aafbf0a8410fb4b264461d3fd8"
+    },
+    {
+      "start_utc": "2026-12-06T23:27:49.4817810Z",
+      "end_utc": "2026-12-06T23:28:17.3721767Z",
+      "exit_code": 1,
+      "id": "client-observer-c",
+      "reason": "Fixture used an incorrect reflected event-bus field name; client initializer failed before testing.",
+      "log_sha256": "463fb9c8a5d6ab6f8fe6af43938d2d3802426c6b2e4c308595c348957c3fb5ed"
+    }
+  ],
+  "next_native_basis": {
+    "method": "me.octo.client.Polinex#d()V",
+    "rva": "0x42141",
+    "owner": "me.octo.client.lIllllIIlIllIIlllIIlIllIIlIlIIllIlIlllIlIIlIIlllIIlIlllIlIlIIlllIllIlIIIIllIlIIlIIIlI",
+    "decoded_calls": [
+      [
+        "0x42241",
+        "b()V"
+      ],
+      [
+        "0x42278",
+        "d()V"
+      ],
+      [
+        "0x422aa",
+        "c()V"
+      ]
+    ],
+    "original_java_registration": "Utility registrar b()V constructs 19 targets including region at index 0 and Tab at index 8. Rebuilt onInitialize has no call to native d() or this registrar.",
+    "boundary": "Decoded prefix only; remainder of native d() still needs reconstruction."
+  },
+  "unverified": [
+    "Cache, route, fixture-free client and live server acceptance are open.",
+    "Restored dispatch exposes Netty-side ArrayList.removeIf NPE in another existing listener, in addition to prior scoreboard/shutdown errors."
+  ]
+}

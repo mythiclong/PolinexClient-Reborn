@@ -48,10 +48,11 @@ public class ConnectionMixin {
       at = {@At("HEAD")},
       cancellable = true
    )
+   // PX-RESTORE R2030: original posts the packet event via a(Event)Z, not b(Object)Z.
    private void onSend(Packet<?> var1, CallbackInfo var2) {
       if (llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-         .b(
+         .a(
             (me.octo.client.events.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)(new IIIIIIlIIIlIIIIllIllIlIllIIIIIIlIIIllIllllllIIIllllIlIIlIlIIIlllIIIIllllIIIIlIIIllllI(
                var1
             ))
@@ -65,6 +66,7 @@ public class ConnectionMixin {
       at = {@At("HEAD")},
       cancellable = true
    )
+   // PX-RESTORE R2030: keep the original packet filters and post via a(Event)Z.
    private void onReceive(ChannelHandlerContext var1, Packet<?> var2, CallbackInfo var3) {
       if (!(var2 instanceof ClientboundLevelParticlesPacket)
          && !(var2 instanceof ClientboundSetPlayerTeamPacket)
@@ -99,7 +101,7 @@ public class ConnectionMixin {
          if (var4
             && llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                .lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               .b(
+               .a(
                   (me.octo.client.events.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)(new IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll(
                      var2
                   ))
