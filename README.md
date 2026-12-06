@@ -36,6 +36,8 @@ R2021 修复宏状态字符串到枚举的分派。隔离原版对照通过 48 �
 
 R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔离原版对照匹配合法／无效输入、顺序部分写入、状态迁移矩阵、回调顺序和异常传播；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，游戏内宏和寻路未验收。见 [R2022](.analysis/evidence/r2022-macro-json/manifest.json)。
 
+**R2025：** 修复玩家射线入口误调用空壳重载、以及未命中结果的伴生对象未写入静态字段。原版隔离对照验证了共享未命中对象；全树 javac 与离线 Gradle 通过。单人世界复测约 28 秒，未再出现此前的射线渲染异常，窗口正常关闭，世界存档写入；仍未验证配置保存、有效寻路缓存、路径执行或服务器。见 [R2025](.analysis/evidence/r2025-raycast-entry/manifest.json)。
+
 **R2024：** 将 `Polinex.f()` 接到 Fabric 正常启动入口，保持它是 `onInitialize()` 最后一步。全树 javac 与本地离线 Gradle 通过；隔离客户端创建 Pathfinder 缓存目录、启动宏 daemon，并进入单人世界。9 个地区均遇到空 URL，未加载有效缓存。改前与改后都复现渲染和退出异常，不能判定运行或配置验收通过。未验证真实服务器。见 [R2024](.analysis/evidence/r2024-startup-f-entry/manifest.json)。
 
 R2023 对齐启动时 ItemParser 的事件注册分支。隔离原版对照使用真实事件总线，验证首次注册两个监听器、重复调用不重复注册、关闭守卫时回写原值，以及注册抛异常后的重试。全树 javac 与本地离线 Gradle 通过。完整客户端启动链仍待接入验收。见 [R2023](.analysis/evidence/r2023-startup-registration/manifest.json)。

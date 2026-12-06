@@ -1,0 +1,192 @@
+{
+  "id": "R2025",
+  "evidence_production_baseline": "aee05f833c62643c75ce2f45db524a34389370a3",
+  "scope": "Restore the player raycast entry and result companion initialization that blocked singleplayer rendering in R2024. The pathfind command is a debug/visualization command, not proof of movement execution.",
+  "production_content": {
+    "file": "polinex-src/src/main/java/me/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.java",
+    "baseline_checkout_sha256": "ec3beb5ba55f3a65e7813bcd1c53300e59dc4bc4086f055e32d1cd03f0801ccd",
+    "bridge_only_sha256": "b1b3568c70e9181c33848022d0b34f3758ec4c2dbfebdd1ad3cf3acb28d44ad7",
+    "final_file_sha256": "d1a732631354beb522fd33b6070aebf249aaf26cb9ac5f5a476398ea67009c6a",
+    "src_tree_entries": 1728,
+    "src_tree_sha256": "9c9ec96a174f45b4afb5998e3e30a9e56da1bcec80d0925a4e1843f8a7e1dbdf",
+    "tree_digest_format": "sorted paths relative to polinex-src, UTF-8 path + NUL + raw SHA-256 per file",
+    "final_jar_sha256": "de3f854822b760b4ca3eeb90e59090c7b0fc8a91b3628291448b2799acd58ec6"
+  },
+  "static": {
+    "original_jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+    "javap_args": [
+      "javap",
+      "-p",
+      "-s",
+      "-c",
+      "-cp",
+      "<archive>",
+      "<fqcn>"
+    ],
+    "exit_codes_all": 0,
+    "owners": [
+      "me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll",
+      "me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+      "me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll"
+    ],
+    "method_basis": {
+      "outer": "a(D)Lme/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;: gate read; current player via this, explicit singleton for static bridge with yaw, pitch, distance, false, mask 8, null; null bridge result also returns the original shared miss. The original handler relays the same NoWhenBranchMatchedException; Java does not intercept it. No unrelated mask or bridge changes.",
+      "result": "<clinit>()V preserves existing string decode first; the original then writes the companion field via its marker constructor, then writes new result(false,null,null). A shadowing local removed the first putstatic.",
+      "companion": "<init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V delegates to the original private no-argument constructor; replaces the decompiler varargs signature for this nested class only."
+    },
+    "entry_before_target": "a:(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;",
+    "entry_after_target_descriptor_suffix": ";FFDZILjava/lang/Object;)Lme/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$PXEvMid;",
+    "javap_stdout_sha256": {
+      "ray-cracked.javap.txt": "2daefb452a16d663d9260fbbba3caf8c67a7ef0a35f845ee3388eba9efee5bab",
+      "ray-rebuilt.javap.txt": "f729566df40d9e8fca896a1c831e6a938e8a5f637153c298160f3c28c852bb7c",
+      "ray-result-original.javap.txt": "28a8b03a0aaade8c6e71447fe30aeb73ca476bc7394c4c40b8b2c465b8c97fae",
+      "ray-result-rebuilt.javap.txt": "6299f105d9d78eba1e36da649a0f23dcbf34b3a538c4303618c41b8d0608ac2c",
+      "ray-companion-original.javap.txt": "6dd64eef2753522e9cd739df7db6150a156a9ae69a4add6e65c5ea99d30dcebc",
+      "final-1.javap.txt": "f400472ee48c396d791a553d94c1da033269151bdda09175b455516317327496",
+      "final-2.javap.txt": "f69796259b742cfd64ab7b4d85908fbf56362b0a1f29c6f42500e47381df5ffb",
+      "final-3.javap.txt": "39dfb9b27d1ed1a9cab5c0c8966056bbc0a178673ed831bb87dae6b7607181b2"
+    }
+  },
+  "checks": {
+    "javac": {
+      "command": "FASTJAVAC_TAG=r2025-final bash .analysis/fastjavac.sh",
+      "end_utc": "2026-12-06T22:06:27Z",
+      "elapsed_s": 34,
+      "exit_code": 0,
+      "error_count": 0
+    },
+    "gradle": {
+      "command": [
+        "gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1500m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-06T22:06:14.4545910Z",
+      "end_utc": "2026-12-06T22:06:48.2503133Z",
+      "exit_code": 0,
+      "log_sha256": "6f7fbb18c486c5baf61778fef08fef957292353089310f4ce0344c050e44b672"
+    },
+    "direct_probe": {
+      "source": "R2025RayMiss.java",
+      "source_sha256": "80e077593e25f3524580c38dbc0ceef54a1090f500e7c9e37225201f78cbf4da",
+      "commands": [
+        "java @.analysis/tmp-r2025/original.args",
+        "java @.analysis/tmp-r2025/before.args",
+        "java @.analysis/tmp-r2025/after.args"
+      ],
+      "argfile_format": "--class-path, quoted <archive-or-classes>;<project classpath>, probe source path, result class name, one per line",
+      "classpaths_first_entry": [
+        ".analysis/cracked.jar",
+        ".analysis/fast-out-r2025",
+        "polinex-src/build/libs/polinex-1.0.0.jar"
+      ],
+      "result_classes": [
+        "me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+        "me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$PXEvMid",
+        "me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$PXEvMid"
+      ],
+      "started_utc": [
+        "2026-12-06T22:06:50.6863433Z",
+        "2026-12-06T22:06:53.0701118Z",
+        "2026-12-06T22:07:14.1917638Z"
+      ],
+      "exit_codes": [
+        0,
+        2,
+        0
+      ],
+      "original_and_final_output": "companion_present=true, shared_miss=true, success=false, pos=null, block=null, marker_constructor=true",
+      "bridge_only_output": "companion_present=false, sentinel_present=true"
+    },
+    "run_client": {
+      "common_input": "Fresh workspace-local game dirs, same copied New World fixture and options with onboarding complete, default mod config; WM_CLOSE to PID and title-verified main window; no force kill. No production probe or screenshots.",
+      "baseline_comparison": "R2024 manifest: old null return in render listener and ValuesView cast on exit.",
+      "bridge_only": {
+        "command": [
+          "gradlew.bat",
+          "-I",
+          "../.analysis/tmp-r2025/client.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "-Dorg.gradle.jvmargs=-Xmx1200m -Dfile.encoding=UTF-8",
+          "--max-workers=2"
+        ],
+        "cwd": "polinex-src",
+        "started_utc": "2026-12-06T22:03:53.9806143Z",
+        "finished_utc": "2026-12-06T22:05:22.8926161Z",
+        "exit_code": 0,
+        "log_sha256": "730925a25b2ff9e3159850dfbfeab0b0e8b8d65ba044d2c8f2611ac715c2be84",
+        "game_dir": "polinex-src/.gradle/r2025-client",
+        "init_script": "gradle.projectsEvaluated {\n    def p = gradle.rootProject\n    p.tasks.named('runClient').configure {\n        doFirst {\n            def dir = p.file('.gradle/r2025-client')\n            workingDir dir\n            args '--gameDir', dir.absolutePath, '--quickPlaySingleplayer', 'New World'\n        }\n    }\n}",
+        "joined": 1,
+        "init_cache_empty_url_failures": 9,
+        "old_ray_result_null": 0,
+        "companion_field_null": 10272,
+        "polinex_event_errors": 5136,
+        "runtime_error_lines": 5148,
+        "shutdown_valuesview_cast": 12,
+        "stopped": 1,
+        "saved_worlds": 1,
+        "config_file_written": false,
+        "log_markers": [
+          "[06:04:46] joined the game",
+          "[06:05:17] Stopping!",
+          "[06:05:17] Saving worlds",
+          "BUILD SUCCESSFUL in 1m 28s"
+        ]
+      },
+      "final": {
+        "command": [
+          "gradlew.bat",
+          "-I",
+          "../.analysis/tmp-r2025/client-final.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "-Dorg.gradle.jvmargs=-Xmx1200m -Dfile.encoding=UTF-8",
+          "--max-workers=2"
+        ],
+        "cwd": "polinex-src",
+        "started_utc": "2026-12-06T22:07:18.9588315Z",
+        "finished_utc": "2026-12-06T22:08:36.5525390Z",
+        "exit_code": 0,
+        "log_sha256": "704be8e02d0b5f9d18b4b74bd6232c450107a6a0a69ac17663318201a926cb10",
+        "game_dir": "polinex-src/.gradle/r2025-final",
+        "init_script": "gradle.projectsEvaluated {\n    def p = gradle.rootProject\n    p.tasks.named('runClient').configure {\n        doFirst {\n            def dir = p.file('.gradle/r2025-final')\n            workingDir dir\n            args '--gameDir', dir.absolutePath, '--quickPlaySingleplayer', 'New World'\n        }\n    }\n}",
+        "joined": 1,
+        "init_cache_empty_url_failures": 9,
+        "old_ray_result_null": 0,
+        "companion_field_null": 0,
+        "polinex_event_errors": 0,
+        "runtime_error_lines": 0,
+        "shutdown_valuesview_cast": 0,
+        "stopped": 1,
+        "saved_worlds": 1,
+        "config_file_written": false,
+        "log_markers": [
+          "[06:08:04] joined the game",
+          "[06:08:32] Stopping!",
+          "[06:08:32] Saving worlds",
+          "BUILD SUCCESSFUL in 1m 17s"
+        ]
+      },
+      "outside_target": "Empty cache URLs still fail; dev Realms token and Discord IPC diagnostics persist. The earlier shutdown cast did not recur in the final sample, but its source was not changed and no configuration file was produced."
+    }
+  },
+  "acceptance": {
+    "tested_raycast_caller_render_exception": "absent in final 28-second post-join sample",
+    "original_ray_miss_singleton": "isolated differential pass",
+    "ray_hit_geometry_and_normal_user_raycast_equivalence": "not tested",
+    "pathfinder_cache_consumer_or_request_execute_stop": "not tested",
+    "config_save_reload": "not passed",
+    "authorized_live_server": "not tested"
+  }
+}
