@@ -20,6 +20,8 @@ R2013 按参考包的 native 实现恢复了三个 Pathfinder 缓存助手：分
 
 R2014 恢复了 Pathfinder 缓存类初始化：15 项字符串池、延迟数组、路径后缀和默认 Gson。原版原生初始化与重建理辑在两种目录夹具下一致；全树 javac 与 Gradle 通过。未启动 Minecraft，未进行缓存文件读写。 [R2014](.analysis/evidence/r2014-cache-clinit/manifest.json)
 
+R2015 恢复 Pathfinder 缓存字符串的延迟解码和缓存复用。静态核对全部 256 项分派；隔离原版对照通过 2,063 次冷解码、4,126 次热查询和三种无效输入。全树 javac 与 Gradle 本机构建通过。尚未接入启动，也未验收缓存文件生命周期、游戏内寻路或服务器。见 [R2015](.analysis/evidence/r2015-cache-decoder/manifest.json)。
+
 ## R2006：实体射线名称
 
 恢复原版实体名称读取并移除两处 `PXDyn`。全树 javac 和 Gradle 构建通过，实机射线未验收。 [R2006](.analysis/evidence/r2006-raycast-name/manifest.json)

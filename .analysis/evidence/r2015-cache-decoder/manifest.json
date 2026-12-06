@@ -1,0 +1,271 @@
+{
+  "id": "R2015",
+  "source_baseline": "20554457e6fd1f790a882fc2fa472318eeeacdda",
+  "source_content": {
+    "path_count": 1661,
+    "inputs": [
+      "polinex-src/build.gradle",
+      "polinex-src/settings.gradle",
+      "polinex-src/gradle.properties",
+      "polinex-src/src",
+      "polinex-src/gradle/wrapper"
+    ],
+    "sha256": "e6aff3ad6afc0d0378833ef81a3666892032b8c30660382a378209ffdffa3119",
+    "digest_format": "git ls-files order; concatenate UTF-8 path, NUL, raw SHA-256 of worktree bytes for each path",
+    "modified_method_file_sha256": "7985da7a9d61c39506ca40cc34cb9f5a08868bd082e4f5f49f182b2baf5c50d8",
+    "local_build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "captured_after_build_before_probes": true,
+    "build_gradle_lf_normalized_matches_baseline": true
+  },
+  "probe_state": "No production probe. Source-mode isolated comparator with original native loader and fixture-only Minecraft directory holder; managed test classloader redirects only clinit to its managed initializer.",
+  "original_jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+  "static_mask_dispatch": {
+    "cmd": [
+      "python",
+      "-B",
+      ".analysis/tools/verify_r2015_mask_dispatch.py"
+    ],
+    "started_utc": "2026-12-06T19:36:51.138026+00:00",
+    "finished_utc": "2026-12-06T19:36:51.312411+00:00",
+    "exit_code": 0,
+    "stdout": {
+      "cmd": [
+        "llvm-objdump",
+        "-d",
+        "--no-show-raw-insn",
+        "--start-address=0x180104d9f",
+        "--stop-address=0x18010aa00",
+        ".analysis/artifacts/jnic-windows-x64.static-pe.bin"
+      ],
+      "selectors": 256,
+      "common_setup_rva": "0x107f27",
+      "direct_selector": 255,
+      "zero_selector": 114,
+      "mask_sha256": "dda452bdd1f2a2215a7856e59c417f81a59c3831abd8ffb95a85d296dbd87ddf"
+    },
+    "stderr": []
+  },
+  "isolated_differential": {
+    "cmd": [
+      "python",
+      "-B",
+      ".analysis/tools/verify_r2015_cache_decoder.py"
+    ],
+    "started_utc": "2026-12-06T19:36:51.312411+00:00",
+    "finished_utc": "2026-12-06T19:36:57.206364+00:00",
+    "exit_code": 0,
+    "stdout": {
+      "owner": "me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII",
+      "method": "a(II)Ljava/lang/String;",
+      "native_range": [
+        "0x104d9f",
+        "0x10aa00"
+      ],
+      "pe_sha256": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+      "javap": [
+        [
+          "javap",
+          "-J-Duser.language=en",
+          "-J-Duser.country=US",
+          "-p",
+          "-c",
+          "-s",
+          "-cp",
+          ".analysis/cracked.jar",
+          "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+        ],
+        [
+          "javap",
+          "-J-Duser.language=en",
+          "-J-Duser.country=US",
+          "-p",
+          "-c",
+          "-s",
+          "-cp",
+          ".analysis/fast-out-r2015-final",
+          "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+        ]
+      ],
+      "fixture_compile": {
+        "cmd": [
+          "javac",
+          "-J-Djava.io.tmpdir=.",
+          "-d",
+          "fixture-classes",
+          "fixture/Minecraft.java",
+          "fixture/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.java"
+        ],
+        "cwd": ".analysis/tmp-r2015",
+        "started_utc": "2026-12-06T19:36:52.135505+00:00",
+        "finished_utc": "2026-12-06T19:36:52.673048+00:00",
+        "exit_code": 0,
+        "stdout": [],
+        "stderr": []
+      },
+      "runs": {
+        "valid": {
+          "cmd": [
+            "java",
+            "--enable-native-access=ALL-UNNAMED",
+            "-Xmx192m",
+            "-XX:ActiveProcessorCount=2",
+            "-Djava.io.tmpdir=.",
+            "-Dr2014.gameDir=missing-fixture-directory",
+            "-cp",
+            "fixture-classes;../cracked.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+            "../tools/R2015CacheDecoderProbe.java",
+            "../fast-out-r2015-final"
+          ],
+          "cwd": ".analysis/tmp-r2015",
+          "started_utc": "2026-12-06T19:36:52.674056+00:00",
+          "finished_utc": "2026-12-06T19:36:53.826121+00:00",
+          "exit_code": 0,
+          "stdout": [
+            "OK cold=2063 selectorCoverage=256 actualSlots=15 warmIdentity=4126"
+          ],
+          "stderr": []
+        },
+        "empty": {
+          "cmd": [
+            "java",
+            "--enable-native-access=ALL-UNNAMED",
+            "-Xmx192m",
+            "-XX:ActiveProcessorCount=2",
+            "-Djava.io.tmpdir=.",
+            "-Dr2014.gameDir=missing-fixture-directory",
+            "-cp",
+            "fixture-classes;../cracked.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+            "../tools/R2015CacheDecoderProbe.java",
+            "../fast-out-r2015-final",
+            "empty"
+          ],
+          "cwd": ".analysis/tmp-r2015",
+          "started_utc": "2026-12-06T19:36:53.826121+00:00",
+          "finished_utc": "2026-12-06T19:36:55.029256+00:00",
+          "exit_code": 0,
+          "stdout": [
+            "original=java.lang.ArrayIndexOutOfBoundsException: Array region 0..1 out of bounds for length 0",
+            "rebuilt=java.lang.ArrayIndexOutOfBoundsException: Array region 0..1 out of bounds for length 0"
+          ],
+          "stderr": []
+        },
+        "oob": {
+          "cmd": [
+            "java",
+            "--enable-native-access=ALL-UNNAMED",
+            "-Xmx192m",
+            "-XX:ActiveProcessorCount=2",
+            "-Djava.io.tmpdir=.",
+            "-Dr2014.gameDir=missing-fixture-directory",
+            "-cp",
+            "fixture-classes;../cracked.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+            "../tools/R2015CacheDecoderProbe.java",
+            "../fast-out-r2015-final",
+            "oob"
+          ],
+          "cwd": ".analysis/tmp-r2015",
+          "started_utc": "2026-12-06T19:36:55.030257+00:00",
+          "finished_utc": "2026-12-06T19:36:56.094726+00:00",
+          "exit_code": 0,
+          "stdout": [
+            "original=java.lang.ArrayIndexOutOfBoundsException: Index 15 out of bounds for length 15",
+            "rebuilt=java.lang.ArrayIndexOutOfBoundsException: Index 15 out of bounds for length 15"
+          ],
+          "stderr": []
+        },
+        "null": {
+          "cmd": [
+            "java",
+            "--enable-native-access=ALL-UNNAMED",
+            "-Xmx192m",
+            "-XX:ActiveProcessorCount=2",
+            "-Djava.io.tmpdir=.",
+            "-Dr2014.gameDir=missing-fixture-directory",
+            "-cp",
+            "fixture-classes;../cracked.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+            "../tools/R2015CacheDecoderProbe.java",
+            "../fast-out-r2015-final",
+            "null"
+          ],
+          "cwd": ".analysis/tmp-r2015",
+          "started_utc": "2026-12-06T19:36:56.094726+00:00",
+          "finished_utc": "2026-12-06T19:36:57.194804+00:00",
+          "exit_code": 0,
+          "stdout": [
+            "original=java.lang.NullPointerException: null",
+            "rebuilt=java.lang.NullPointerException: null"
+          ],
+          "stderr": []
+        }
+      }
+    },
+    "stderr": []
+  },
+  "stats": {
+    "cmd": [
+      "python",
+      "-B",
+      ".analysis/stats.py"
+    ],
+    "started_utc": "2026-12-06T19:36:57.206884+00:00",
+    "finished_utc": "2026-12-06T19:36:59.285093+00:00",
+    "exit_code": 0,
+    "stdout": [
+      "java_files=1602",
+      "java_lines=1158244",
+      "pxdyn_lines=354",
+      "pxdyn_occurrences=360",
+      "pxfix_markers=7010",
+      "pxfix_stub_throws=0",
+      "decompiler_artifact_throws=0",
+      "native_declarations=218",
+      "native_files=20",
+      "native_decl_like=198"
+    ],
+    "stderr": []
+  },
+  "javac": {
+    "cmd": [
+      "bash",
+      ".analysis/fastjavac.sh"
+    ],
+    "env": {
+      "FASTJAVAC_TAG": "r2015-final"
+    },
+    "started_utc": "2026-12-06T19:33:26.7019150Z",
+    "finished_utc": "2026-12-06T19:33:55.8534336Z",
+    "exit_code": 0,
+    "stdout": [
+      "javac exit=0 elapsed=28s errors=0"
+    ]
+  },
+  "gradle": {
+    "cmd": [
+      "bash",
+      ".analysis/tools/verify_build.sh"
+    ],
+    "mode": "workspace-local cache, offline",
+    "started_utc": "2026-12-06T19:33:43.8084841Z",
+    "finished_utc": "2026-12-06T19:34:15.6338592Z",
+    "exit_code": 0,
+    "stdout": [
+      ":compileJava",
+      ":test NO-SOURCE",
+      ":jar",
+      ":build",
+      "BUILD SUCCESSFUL in 31s"
+    ],
+    "known_nonblocking_notice": "Fabric Loom javadoc metadata for fabric-content-registries-v0",
+    "jar": "polinex-src/build/libs/polinex-1.0.0.jar",
+    "jar_sha256": "37bbcd9664ab47a931c2fecb1dea6e4fc90f1724023e04eaec007f52d4813ed9"
+  },
+  "screenshot_sha256": null,
+  "acceptance": {
+    "static_restore": "matched original dispatcher to 256 Java mask literals; audited cache read / miss / odd-even key feedback / intern / store and reread",
+    "build": "full javac and Gradle wrapper build pass, using an existing local cache; empty-cache not tested",
+    "direct_probe": "2063 cold outputs and cache stores by intern identity; 4126 warm lookups; all 256 selectors; 15 actual seeds with test keys; held-out lengths/UTF-16 units; exact exception class/message on three injected invalid states",
+    "normal_user_path": "not tested; f() stays unwired",
+    "original_comparison": "isolated decoder only, not a proof of all inputs or cache lifecycle; no client or server"
+  },
+  "next": "Restore a(File):String and remaining enum resolver states, plus second startup target before integrating f()."
+}

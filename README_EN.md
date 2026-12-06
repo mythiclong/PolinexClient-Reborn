@@ -20,6 +20,8 @@ R2013 rebuilt three Pathfinder cache helpers from the archived native reference:
 
 R2014 restored the Pathfinder cache class initializer: the 15 interned strings, lazy array, cache path, and default Gson. The original native initializer and the rebuilt body matched on two directory fixtures; full-tree javac and Gradle passed. Minecraft was not launched and actual cache file reads/writes were not tested. [R2014](.analysis/evidence/r2014-cache-clinit/manifest.json)
 
+R2015 restored lazy decoding and reuse of Pathfinder cache strings. Static checks covered all 256 selector branches; isolated comparison against the archived original passed 2,063 cold decodes, 4,126 warm lookups, and three invalid-input cases. Full-tree javac and the local Gradle build passed. Startup integration, cache file lifecycle, in-game pathfinding, and server compatibility remain unverified. See [R2015](.analysis/evidence/r2015-cache-decoder/manifest.json).
+
 ## R2006: Entity names in raycast filtering
 
 Restored original entity-name extraction and removed two `PXDyn` casts. Whole-tree javac and Gradle build passed; live raycasting remains untested. [Evidence](.analysis/evidence/r2006-raycast-name/manifest.json)

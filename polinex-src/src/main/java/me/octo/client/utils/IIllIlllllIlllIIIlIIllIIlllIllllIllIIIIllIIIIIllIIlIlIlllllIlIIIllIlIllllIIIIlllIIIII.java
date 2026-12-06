@@ -44,7 +44,46 @@ public class IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllI
       return var0;
    }
 
-   private static native String a(int var0, int var1);
+   // PX-RESTORE R2015: first UTF-16 code unit masked to one byte indexes the RVA 0x139880 dispatch table.
+   private static final String polinex$cacheKeyMasks =
+      "\312\120\276\172\212\116\006\342\174\236\324\376\365\256\104\366\037\300\017\325\113\267\217\340\014\326\323\137\040\157\136\131"
+      + "\333\303\344\015\223\041\064\315\347\301\177\141\266\162\016\322\240\163\124\176\200\241\377\103\247\077\343\320\054\123\332\060"
+      + "\076\244\245\302\171\367\100\034\207\115\045\127\271\110\027\066\243\277\117\246\020\237\372\355\363\274\055\030\351\053\226\305"
+      + "\270\145\073\164\140\056\125\227\336\331\150\067\046\167\166\025\146\154\000\204\361\201\005\352\155\254\111\011\216\346\051\134"
+      + "\213\070\316\042\360\052\224\173\151\024\251\063\004\265\230\147\153\321\330\260\130\203\304\205\021\317\341\043\362\033\121\313"
+      + "\001\374\356\107\214\337\152\327\105\311\032\373\126\255\370\075\135\371\170\357\132\023\035\062\221\047\232\026\335\061\106\013"
+      + "\233\261\050\065\012\375\007\353\112\234\242\252\102\211\002\142\156\235\354\122\250\220\262\210\160\314\206\350\074\264\175\031"
+      + "\161\133\003\144\215\253\071\165\364\072\275\307\257\345\022\101\222\202\057\263\143\225\010\272\114\231\044\310\306\036\273\334";
+
+   private static String a(int var0, int var1) {
+      // PX-RESTORE R2015: RVA 0x104d9f. Even/odd key streams feed back the decrypted char.
+      int slot = (var0 & 0xffff) ^ 0x39b9;
+      if (b[slot] == null) {
+         // JNI rejects a null receiver with an NPE without a detail message.
+         char[] chars = java.util.Objects.requireNonNull(a[slot]).toCharArray();
+         if (chars.length == 0) {
+            // JNI GetCharArrayRegion checks the same one-code-unit read before entering the loop.
+            throw new ArrayIndexOutOfBoundsException("Array region 0..1 out of bounds for length 0");
+         }
+         int mask = polinex$cacheKeyMasks.charAt(chars[0] & 0xff);
+         int even = ((var1 & 0xff) - mask) & 0xff;
+         int odd = (((var1 >>> 8) & 0xff) - mask) & 0xff;
+         for (int i = 0; i < chars.length; i++) {
+            if ((i & 1) == 0) {
+               chars[i] = (char)(chars[i] ^ even);
+               even = ((even >>> 3) | (even << 5)) ^ chars[i];
+               even &= 0xff;
+            } else {
+               chars[i] = (char)(chars[i] ^ odd);
+               odd = ((odd >>> 3) | (odd << 5)) ^ chars[i];
+               odd &= 0xff;
+            }
+         }
+         b[slot] = new String(chars).intern();
+      }
+      return b[slot];
+   }
+
    private static kotlin.Unit lambda$init$0() {
       // PX-RESTORE R2010: JNIC RVA 0x10279f; the captured integer controls the loop tail.
       int v0 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.c();
