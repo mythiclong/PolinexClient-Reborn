@@ -1,0 +1,236 @@
+{
+  "owner": "me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII",
+  "method": "$jnicClinit()V",
+  "native_range": [
+    "0x103447",
+    "0x104bbe"
+  ],
+  "pe_sha256": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+  "javap": [
+    [
+      "javap",
+      "-J-Duser.language=en",
+      "-J-Duser.country=US",
+      "-p",
+      "-c",
+      "-s",
+      "-cp",
+      ".analysis/cracked.jar",
+      "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+    ],
+    [
+      "javap",
+      "-J-Duser.language=en",
+      "-J-Duser.country=US",
+      "-p",
+      "-c",
+      "-s",
+      "-cp",
+      ".analysis/fast-out-r2014-final",
+      "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+    ]
+  ],
+  "pool_segments": [
+    {
+      "seed_rva": "0x154b22",
+      "key_offset": "0x26d69",
+      "lengths": [
+        42,
+        4,
+        45,
+        42,
+        23,
+        4,
+        2,
+        4,
+        69,
+        37,
+        7,
+        8,
+        4
+      ]
+    },
+    {
+      "seed_rva": "0x154d81",
+      "key_offset": "0x26fe7",
+      "lengths": [
+        11,
+        8
+      ]
+    }
+  ],
+  "static_store_order": [
+    "a:[Ljava/lang/String;",
+    "b:[Ljava/lang/String;",
+    "IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl:Ljava/lang/String;",
+    "lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII:Lcom/google/gson/Gson;"
+  ],
+  "path_suffix": "/polinex/pathfind-cache",
+  "fixture_compile": {
+    "cmd": [
+      "javac",
+      "-J-Djava.io.tmpdir=.",
+      "-d",
+      "fixture-classes",
+      "fixture/Minecraft.java",
+      "fixture/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.java"
+    ],
+    "cwd": ".analysis/tmp-r2014",
+    "started_utc": "2026-12-06T19:25:00.946950+00:00",
+    "finished_utc": "2026-12-06T19:25:01.551035+00:00",
+    "exit_code": 0,
+    "stdout": [],
+    "stderr": []
+  },
+  "runs": [
+    {
+      "cmd": [
+        "java",
+        "--enable-native-access=ALL-UNNAMED",
+        "-Xmx192m",
+        "-XX:ActiveProcessorCount=2",
+        "-Djava.io.tmpdir=.",
+        "-Dr2014.gameDir=missing-fixture-directory",
+        "-cp",
+        "fixture-classes;../cracked.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+        "../tools/R2014CacheClinitProbe.java",
+        "../fast-out-r2014-final"
+      ],
+      "cwd": ".analysis/tmp-r2014",
+      "started_utc": "2026-12-06T19:25:01.554450+00:00",
+      "finished_utc": "2026-12-06T19:25:02.706327+00:00",
+      "exit_code": 0,
+      "stdout": [
+        "slot 0 42 34d16c188ccc18debb76e761f309b345ec93461c6f69acfed5e8478f3f057737",
+        "slot 1 4 3a4bc4c8e8ef6fddc8a1a5e58a2cd4b81814013af53f0925e2fa78cd1cafd6ae",
+        "slot 2 45 43116f5133ac1165760e111c8fc4b8badf63ef0ce24e86065a24a7399ed7aa63",
+        "slot 3 42 5b71c842b447016a67d6b994de1e19874f0b4f30f1ffd70f1ed83427b3de1498",
+        "slot 4 23 19376d819cea3eb79d794f0a61c3161919805d152ad3643997eea36e503a19ee",
+        "slot 5 4 3f2ed22bf19bac5733ad47ddf9918b9104b309d7da21c88b3e8a53207279d4e5",
+        "slot 6 2 3e7d534f0524bf3b2313f02b4642e4a320d2e5793e66bc842ffb2acbacf892cd",
+        "slot 7 4 c8e9b0873311bcb6b2351d05bb3962265f113817a9367d49b6ab614f16452ce4",
+        "slot 8 69 052bdc72c4e53fa5664a2229a45a3b3df8c8ca0a6985ef406bf5cea20f192659",
+        "slot 9 37 423cc94cc42f0b406e299805b27f7f13dd327e51c315ef4c3bd0f567a2d773af",
+        "slot 10 7 72f5a9dc511eb2468c29c7b97ea023b4f7597494e77ef825a032b295db8eb068",
+        "slot 11 8 7ce0c201275b1b0471b8f1b8b552135aa829730783e7b1b54ed7849f99bc3024",
+        "slot 12 4 fab8f60da1ff35f93ba8cb98c61f3a0c54d4ca86e2f1643d7b52ffab604007a4",
+        "slot 13 11 04abde0fa33f126f207bad494cb9b46d55eb450decb72b1a7c2149b7f8428d38",
+        "slot 14 8 2b719f8225882a529d45b764dfdc633df8a53c2d949bb504dd80d824cbaad0a9",
+        "OK gameDirExists=false poolInterns=15 nullSlots=15 gsonSamples=4 pathsEqual=true directoryTreeUnchanged=true"
+      ],
+      "stderr": []
+    },
+    {
+      "cmd": [
+        "java",
+        "--enable-native-access=ALL-UNNAMED",
+        "-Xmx192m",
+        "-XX:ActiveProcessorCount=2",
+        "-Djava.io.tmpdir=.",
+        "-Dr2014.gameDir=fixture games/case \u03a9",
+        "-cp",
+        "fixture-classes;../cracked.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+        "../tools/R2014CacheClinitProbe.java",
+        "../fast-out-r2014-final"
+      ],
+      "cwd": ".analysis/tmp-r2014",
+      "started_utc": "2026-12-06T19:25:02.707332+00:00",
+      "finished_utc": "2026-12-06T19:25:03.950008+00:00",
+      "exit_code": 0,
+      "stdout": [
+        "slot 0 42 34d16c188ccc18debb76e761f309b345ec93461c6f69acfed5e8478f3f057737",
+        "slot 1 4 3a4bc4c8e8ef6fddc8a1a5e58a2cd4b81814013af53f0925e2fa78cd1cafd6ae",
+        "slot 2 45 43116f5133ac1165760e111c8fc4b8badf63ef0ce24e86065a24a7399ed7aa63",
+        "slot 3 42 5b71c842b447016a67d6b994de1e19874f0b4f30f1ffd70f1ed83427b3de1498",
+        "slot 4 23 19376d819cea3eb79d794f0a61c3161919805d152ad3643997eea36e503a19ee",
+        "slot 5 4 3f2ed22bf19bac5733ad47ddf9918b9104b309d7da21c88b3e8a53207279d4e5",
+        "slot 6 2 3e7d534f0524bf3b2313f02b4642e4a320d2e5793e66bc842ffb2acbacf892cd",
+        "slot 7 4 c8e9b0873311bcb6b2351d05bb3962265f113817a9367d49b6ab614f16452ce4",
+        "slot 8 69 052bdc72c4e53fa5664a2229a45a3b3df8c8ca0a6985ef406bf5cea20f192659",
+        "slot 9 37 423cc94cc42f0b406e299805b27f7f13dd327e51c315ef4c3bd0f567a2d773af",
+        "slot 10 7 72f5a9dc511eb2468c29c7b97ea023b4f7597494e77ef825a032b295db8eb068",
+        "slot 11 8 7ce0c201275b1b0471b8f1b8b552135aa829730783e7b1b54ed7849f99bc3024",
+        "slot 12 4 fab8f60da1ff35f93ba8cb98c61f3a0c54d4ca86e2f1643d7b52ffab604007a4",
+        "slot 13 11 04abde0fa33f126f207bad494cb9b46d55eb450decb72b1a7c2149b7f8428d38",
+        "slot 14 8 2b719f8225882a529d45b764dfdc633df8a53c2d949bb504dd80d824cbaad0a9",
+        "OK gameDirExists=true poolInterns=15 nullSlots=15 gsonSamples=4 pathsEqual=true directoryTreeUnchanged=true"
+      ],
+      "stderr": []
+    }
+  ],
+  "id": "R2014",
+  "baseline": "b921a88bba532a5075030296a84128326d73f159",
+  "original_jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+  "source_content": {
+    "scheme": "SHA256(sorted repo-relative UTF-8 path + NUL + raw SHA256 bytes per file)",
+    "root": "polinex-src/src",
+    "files": 1728,
+    "sha256": "b042e0433a490a7c534838745405232247e86bb50b7cefbac486675e9fb5da17",
+    "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed"
+  },
+  "fastjavac": {
+    "cmd": "FASTJAVAC_TAG=r2014-final bash .analysis/fastjavac.sh",
+    "start_utc": "2026-12-06T19:20:56.8537383Z",
+    "end_utc": "2026-12-06T19:21:29.7286934Z",
+    "exit_code": 0,
+    "errors": 0,
+    "sources": 1602
+  },
+  "gradle": {
+    "cmd": "bash .analysis/tools/verify_build.sh",
+    "start_utc": "2026-12-06T19:21:29.7286934Z",
+    "end_utc": "2026-12-06T19:21:52.9641970Z",
+    "exit_code": 0,
+    "stdout": [
+      "Task :compileJava",
+      "Task :test NO-SOURCE",
+      "BUILD SUCCESSFUL in 22s"
+    ],
+    "artifact_sha256": "39129a7a6d205b6faa3f6899ff16e2b886295442b7ac96a4085bb56ecf82b32f"
+  },
+  "earlier_attempts": [
+    {
+      "exit_code": 1,
+      "classification": "VOID: PowerShell split unquoted -Djava.io.tmpdir; JVM did not run probe."
+    },
+    {
+      "exit_code": 1,
+      "classification": "VOID for behavior: original-only probe omitted the Minecraft directory holder dependency; missing owner/descriptor resolution caused EXCEPTION_ACCESS_VIOLATION, native frames +0x48136 -> +0x1044e8. No valid-world inference."
+    },
+    {
+      "exit_code": 0,
+      "classification": "Pre-edit compile only; source substitution had failed and this compile is not a slice gate."
+    },
+    {
+      "exit_code": 1,
+      "classification": "VOID: javap rendered modified string operands in a local codepage and replay mis-decoded stdout. Fixed ASCII analysis on raw subprocess bytes."
+    }
+  ],
+  "control_flow": [
+    "0x10358c stages length-15 String array and decodes first seed; exhaustion selects state -1 at 0x103784 for second seed.",
+    "Substring/char array and modulo-7 XOR loop, then new String(char[]).intern; append 13+2 entries. Native pending exception exits the initializer (not swallowed).",
+    "0x1041aa and 0x104217 write a and fresh zero-filled b in order, then state 6 reads the Minecraft holder and gameDirectory, calls File.getAbsolutePath(), and concatenates the decoded suffix at 0x104aba.",
+    "0x104afc writes the base path; 0x104b68 constructs default Gson and 0x104b99 writes it. No directory creation on these paths."
+  ],
+  "acceptance": {
+    "static": "descriptor, dispatch, seed layout, mask, receivers, field store order",
+    "production_probe_state": "none",
+    "original_runtime": "archived unmodified cache initializer and original native loader run; two narrow holder/File fixtures",
+    "rebuilt_runtime": "same holder; replaced rebuilt outer clinit entry only within test loader to bypass unresolved JNIC startup",
+    "normal_user_path": "not run; f() stays unwired",
+    "filesystem": "two root inputs with unchanged directory trees and preserved marker; no cache read/write exercised",
+    "server": "not run",
+    "screenshots": []
+  },
+  "open": [
+    "Production $jnicLoader is an empty legacy placeholder, not a call to the original RegisterNatives table. The original does register its nine entries; copying it back would conflict with restored Java methods. Current production JNICLoader.init remains and remaining declarations are unresolved. Do not wire f() early.",
+    "The two filesystem-related native methods and a(int,int) still need complete restoration. Recover and test the original File resolver and deferred pool decoder with bounded fixtures."
+  ],
+  "stats": {
+    "cmd": "python -B .analysis/stats.py",
+    "exit_code": 0,
+    "native_decl_like_before": 199,
+    "native_decl_like_after": 199,
+    "pxdyn_occurrences": 360
+  }
+}

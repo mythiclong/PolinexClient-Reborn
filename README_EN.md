@@ -18,6 +18,8 @@ R2012 decoded the first Pathfinder cache file resolver branch: zero calls `File.
 
 R2013 rebuilt three Pathfinder cache helpers from the archived native reference: allocate a fresh empty string, forward it to the HTTP helper, and return the identical throwable. Full-tree javac and Gradle passed. Two leaf methods passed differential probes against their original native bodies; forwarding was tested with an isolated receiver. No network request was made and startup and real cache I/O remain unverified. [R2013](.analysis/evidence/r2013-cache-helpers/manifest.json)
 
+R2014 restored the Pathfinder cache class initializer: the 15 interned strings, lazy array, cache path, and default Gson. The original native initializer and the rebuilt body matched on two directory fixtures; full-tree javac and Gradle passed. Minecraft was not launched and actual cache file reads/writes were not tested. [R2014](.analysis/evidence/r2014-cache-clinit/manifest.json)
+
 ## R2006: Entity names in raycast filtering
 
 Restored original entity-name extraction and removed two `PXDyn` casts. Whole-tree javac and Gradle build passed; live raycasting remains untested. [Evidence](.analysis/evidence/r2006-raycast-name/manifest.json)

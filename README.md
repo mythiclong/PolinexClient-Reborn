@@ -18,6 +18,8 @@ R2012 静态解码了 Pathfinder 缓存文件解析器的首个门控：零值�
 
 R2013 按参考包的 native 实现恢复了三个 Pathfinder 缓存助手：分配新的空字符串、将结果转给 HTTP 助手、原样返回异常对象。全树 javac 和 Gradle 构建通过；两个叶子方法经原生体差分探针验证，HTTP 转发仅用隔离夹具测试。未发出网络请求，未接入启动，实际缓存读写仍待验证。 [R2013](.analysis/evidence/r2013-cache-helpers/manifest.json)
 
+R2014 恢复了 Pathfinder 缓存类初始化：15 项字符串池、延迟数组、路径后缀和默认 Gson。原版原生初始化与重建理辑在两种目录夹具下一致；全树 javac 与 Gradle 通过。未启动 Minecraft，未进行缓存文件读写。 [R2014](.analysis/evidence/r2014-cache-clinit/manifest.json)
+
 ## R2006：实体射线名称
 
 恢复原版实体名称读取并移除两处 `PXDyn`。全树 javac 和 Gradle 构建通过，实机射线未验收。 [R2006](.analysis/evidence/r2006-raycast-name/manifest.json)
