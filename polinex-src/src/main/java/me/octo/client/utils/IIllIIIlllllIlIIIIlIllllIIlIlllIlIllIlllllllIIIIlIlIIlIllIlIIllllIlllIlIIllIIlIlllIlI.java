@@ -170,81 +170,27 @@ public class IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIl
       public static IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI b(
          String var0
       ) {
-      Object var4 = null; // PX-FIX
+         // PX-RESTORE R2021: match b(String) offsets 0–179, including the guard's hash-only branch.
          String var1 = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.PXEvMid.b();
-         String var10000 = var0;
+         if (var1 == null && var0 == null) {
+            return lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+         }
+         String var2 = var1 == null ? var0.toLowerCase() : var0;
+         int var3 = var2.hashCode();
          if (var1 == null) {
-            if (var0 == null) {
-               return lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-            }
-
-            var10000 = var0.toLowerCase();
+            var3 = switch (var3) {
+               case 3522445 -> var2.equals("safe") ? 0 : -1;
+               case 108523402 -> var2.equals("risky") ? 1 : -1;
+               case -840246874 -> var2.equals("unsafe") ? 2 : -1;
+               default -> -1;
+            };
          }
-
-         String var2 = var10000;
-         byte var3 = -1;
-         var4 = var2.hashCode();
-         label47:
-         if (var1 == null) {
-            switch ((Integer)(var4)) {
-               case 3522445:
-                  short var10001 = -13911;
-                  short var10002 = 20228;
-                  var4 = var2.equals("safe");
-                  if (var1 != null) {
-                     break label47;
-                  }
-
-                  if (((Boolean)(var4))) {
-                     break;
-                  }
-
-                  var3 = 0;
-                  if (var1 == null) {
-                     break;
-                  }
-               case 108523402:
-                  short var5 = -13913;
-                  short var7 = 11056;
-                  var4 = var2.equals("risky");
-                  if (var1 != null) {
-                     break label47;
-                  }
-
-                  if (((Boolean)(var4))) {
-                     break;
-                  }
-
-                  var3 = 1;
-                  if (var1 == null) {
-                     break;
-                  }
-               case -840246874:
-                  short var6 = -13905;
-                  short var8 = 28042;
-                  var4 = var2.equals("unsafe");
-                  if (var1 != null) {
-                     break label47;
-                  }
-
-                  if (!((Boolean)var4)) {
-                     var3 = 2;
-                  }
-            }
-
-            var4 = var3;
-         }
-
-         switch ((Integer)(var4)) {
-            case 0:
-               return IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            case 1:
-               return lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-            case 2:
-               return IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-            default:
-               return lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-         }
+         return switch (var3) {
+            case 0 -> IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+            case 1 -> lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+            case 2 -> IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+            default -> lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+         };
       }
 
       public String b() {

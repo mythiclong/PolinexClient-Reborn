@@ -1,0 +1,231 @@
+{
+  "id": "R2021",
+  "source_baseline": "ff911676cd979d47e034050fd8d74178aebe7bb8",
+  "source_content": {
+    "inputs": [
+      "polinex-src/build.gradle",
+      "polinex-src/settings.gradle",
+      "polinex-src/gradle.properties",
+      "polinex-src/src",
+      "polinex-src/gradle/wrapper",
+      "polinex-src/gradlew",
+      "polinex-src/gradlew.bat"
+    ],
+    "path_count": 1663,
+    "sha256": "6cd62209819a60fa2931790af37092d7eff0e1086cd93df9b580acf339669d40",
+    "method_file": "polinex-src/src/main/java/me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.java",
+    "method_file_sha256": "a202a273dd4d44796af779b019cd3269a698c454acafdba3696dd80b08334c13",
+    "digest_format": "git ls-files order; UTF-8 path + NUL + raw SHA-256 of worktree bytes per input, actual checkout bytes",
+    "local_build_file_differs_from_commit": false
+  },
+  "original": {
+    "owner": "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+    "method": "b(Ljava/lang/String;)Lme/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;",
+    "jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26"
+  },
+  "static": {
+    "javap": {
+      "original_status": {
+        "cmd": [
+          "javap",
+          "-J-XX:-UsePerfData",
+          "-J-Djava.io.tmpdir=.",
+          "-J-Duser.home=.",
+          "-p",
+          "-s",
+          "-c",
+          "-cp",
+          "..\\..\\cracked.jar",
+          "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+        ],
+        "started_utc": "2026-12-06T21:19:35.396583+00:00",
+        "finished_utc": "2026-12-06T21:19:35.826860+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "bf7a063428428ea00398e34a5b2545ed0c3838fe1ba93ed547ba289f36af0521",
+        "stderr": []
+      },
+      "original_gate": {
+        "cmd": [
+          "javap",
+          "-J-XX:-UsePerfData",
+          "-J-Djava.io.tmpdir=.",
+          "-J-Duser.home=.",
+          "-p",
+          "-s",
+          "-c",
+          "-cp",
+          "..\\..\\cracked.jar",
+          "me.octo.client.utils.IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+        ],
+        "started_utc": "2026-12-06T21:19:35.832430+00:00",
+        "finished_utc": "2026-12-06T21:19:36.206724+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "8905ed2fbcca751034713f2b350d685ec646b8775a52640a2070a6cede1a41ee",
+        "stderr": []
+      },
+      "rebuilt_status": {
+        "cmd": [
+          "javap",
+          "-J-XX:-UsePerfData",
+          "-J-Djava.io.tmpdir=.",
+          "-J-Duser.home=.",
+          "-p",
+          "-s",
+          "-c",
+          "-cp",
+          "..\\..\\fast-out-r2021-status",
+          "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+        ],
+        "started_utc": "2026-12-06T21:19:36.993453+00:00",
+        "finished_utc": "2026-12-06T21:19:37.305443+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "8e9bab7684a9e86b0fe1c389f43c1a8c3a0ef3f6edab0d761165e9d1782bed72",
+        "stderr": []
+      },
+      "rebuilt_gate": {
+        "cmd": [
+          "javap",
+          "-J-XX:-UsePerfData",
+          "-J-Djava.io.tmpdir=.",
+          "-J-Duser.home=.",
+          "-p",
+          "-s",
+          "-c",
+          "-cp",
+          "..\\..\\fast-out-r2021-status",
+          "me.octo.client.utils.IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll$PXEvMid"
+        ],
+        "started_utc": "2026-12-06T21:19:37.305443+00:00",
+        "finished_utc": "2026-12-06T21:19:37.609581+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "e7c05e79660145b71dcf6e2e6ad65e27dd4212a8f4c055436d5a81cc0acaaa2c",
+        "stderr": []
+      }
+    },
+    "original_offsets": {
+      "0-20": "read gate b(); null gate and null input return ordinal 3; only null gate lowercases with the default JVM locale",
+      "21-138": "the non-null gate retains raw hash for the final switch; with null gate require exact equality after hash match",
+      "139-179": "0/1/2 map to SAFE/RISKY/UNSAFE, default UNKNOWN"
+    },
+    "difference_from_prepatch": "discarded/inverted decompiler equals branches were passing recognized status strings to UNKNOWN; rebuilt dispatch follows the original equality and guard paths"
+  },
+  "differential": {
+    "owner": "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+    "method": "b(Ljava/lang/String;)Lme/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;",
+    "cwd": ".analysis/tmp-r2021/probe-bb009972a587",
+    "probe_sha256": "2324332c4c02563640b1667e486602102f8dda764efa6ad005c7d084a607c4fd",
+    "runs": {
+      "original": {
+        "cmd": [
+          "java",
+          "-XX:-UsePerfData",
+          "-Djava.io.tmpdir=.",
+          "-Duser.home=.",
+          "-Xmx192m",
+          "-XX:ErrorFile=./hs_err_pid%p.log",
+          "--enable-native-access=ALL-UNNAMED",
+          "-cp",
+          "..\\..\\cracked.jar;..\\..\\cracked.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+          "..\\..\\tools\\R2021MacroStatusProbe.java",
+          "original"
+        ],
+        "started_utc": "2026-12-06T21:19:36.208049+00:00",
+        "finished_utc": "2026-12-06T21:19:36.993453+00:00",
+        "exit_code": 0,
+        "stdout": [
+          "48 status cases: normal ROOT, Turkish, and non-null guard; includes collision, null, and exact enum ordinals"
+        ],
+        "stderr": []
+      },
+      "rebuilt": {
+        "cmd": [
+          "java",
+          "-XX:-UsePerfData",
+          "-Djava.io.tmpdir=.",
+          "-Duser.home=.",
+          "-Xmx192m",
+          "-XX:ErrorFile=./hs_err_pid%p.log",
+          "--enable-native-access=ALL-UNNAMED",
+          "-cp",
+          "..\\..\\fast-out-r2021-status;..\\..\\cracked.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+          "..\\..\\tools\\R2021MacroStatusProbe.java",
+          "rebuilt"
+        ],
+        "started_utc": "2026-12-06T21:19:37.610583+00:00",
+        "finished_utc": "2026-12-06T21:19:38.405696+00:00",
+        "exit_code": 0,
+        "stdout": [
+          "48 status cases: normal ROOT, Turkish, and non-null guard; includes collision, null, and exact enum ordinals"
+        ],
+        "stderr": []
+      }
+    },
+    "pass": true,
+    "execution": {
+      "cmd": [
+        "python",
+        "-B",
+        ".analysis/tools/verify_r2021_macro_status.py"
+      ],
+      "started_utc": "2026-12-06T21:19:35.293717+00:00",
+      "finished_utc": "2026-12-06T21:19:38.413737+00:00",
+      "exit_code": 0
+    }
+  },
+  "full_javac": {
+    "cmd": [
+      "Git Bash",
+      ".analysis/fastjavac.sh"
+    ],
+    "env": {
+      "FASTJAVAC_TAG": "r2021-status"
+    },
+    "started_utc": "2026-12-06T21:17:59.4331173Z",
+    "finished_utc": "2026-12-06T21:18:26.5208894Z",
+    "exit_code": 0,
+    "errors": 0
+  },
+  "offline_gradle": {
+    "cmd": [
+      "Git Bash",
+      ".analysis/tools/verify_build.sh"
+    ],
+    "started_utc": "2026-12-06T21:18:51.1428863Z",
+    "finished_utc": "2026-12-06T21:19:21.4831296Z",
+    "exit_code": 0,
+    "excerpt": [
+      "> Task :compileJava",
+      "> Task :jar",
+      "BUILD SUCCESSFUL in 29s"
+    ]
+  },
+  "stats": {
+    "cmd": [
+      "python",
+      "-B",
+      ".analysis/stats.py"
+    ],
+    "started_utc": "2026-12-06T21:20:25.606093+00:00",
+    "finished_utc": "2026-12-06T21:20:27.701068+00:00",
+    "exit_code": 0,
+    "stdout": [
+      "java_files=1602",
+      "java_lines=1158403",
+      "pxdyn_lines=354",
+      "pxdyn_occurrences=360",
+      "pxfix_markers=7007",
+      "pxfix_stub_throws=0",
+      "decompiler_artifact_throws=0",
+      "native_declarations=214",
+      "native_files=20",
+      "native_decl_like=192"
+    ]
+  },
+  "acceptance": {
+    "normal_user_path": "not run; f remains unwired",
+    "server": "not run",
+    "live_http": "none",
+    "screenshots": "not applicable",
+    "user_features_closed": []
+  }
+}
