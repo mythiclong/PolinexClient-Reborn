@@ -1,0 +1,166 @@
+{
+  "id": "R2031",
+  "evidence_production_baseline": "a98709c6f04c736b6a1cf8e8d02eb67757bed3d0",
+  "source_content": {
+    "files": [
+      {
+        "path": "polinex-src/src/main/java/me/octo/client/Polinex.java",
+        "baseline_sha256": "5bd5ffcba142a423f3ebc0cd3c07ca9b979c77b29ec1025e39e3e0457798ce80",
+        "final_sha256": "f78666ce3cbe7dc125cafca4e1bde0243da044900dd7d420c559b20bf06f6259"
+      },
+      {
+        "path": "polinex-src/src/main/java/me/octo/client/utils/player/llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.java",
+        "baseline_sha256": "e6d92cc28000361e1f2a53b11c1d54c1c271324ab81967e5bb80a9f3fea5c9bf",
+        "final_sha256": "b9a88672109882d1ac32772cb9a68223cbe92e5a32fd4d252240db897b263a1c"
+      }
+    ],
+    "source_entries": 1728,
+    "source_tree_sha256": "6a4b212a6121e54ca742e97f6b2392701202928453fca2a7a3ac22226e318d92",
+    "pre_overload_fix_source_tree_sha256": "2951ab7b3e0673b7ea17e9bdc6e8361c4c78cc28081561a5bc61deeb581903e1",
+    "digest_format": "sorted paths relative to polinex-src, UTF-8 path + NUL + raw SHA-256 per source or resource file; pre-fix reconstruction reverses the single recorded overload patch",
+    "gradle_build_file_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "local_build_file_uncommitted": true,
+    "jar_sha256": "d8e7cd152c8eae446c12bcf4301614ded364cdec1aa92e00ecf0c08459ac7243"
+  },
+  "static": {
+    "startup": {
+      "start_utc": "2026-12-06T23:38:39.9701580Z",
+      "end_utc": "2026-12-06T23:38:45.8815130Z",
+      "exit_code": 0,
+      "log_sha256": "b6a8f7caa6ea0396d238b7cd8e73cb101ab4b18c1d9ec4ddcfc8ca40b564b3ff",
+      "command": "python -B .analysis/tmp-r2031/compare.py",
+      "method": "me.octo.client.Polinex.d()V",
+      "native_rva": "0x42141",
+      "expected": "decoded JNI managed operations, in order; one call between c/e equivalents",
+      "actual": "all 20 match; prior fallback calls absent; hybrid onInitialize is not fully restored",
+      "compare_source_sha256": "0a8253a55dba3acf5184316afe3825f3e31f7024249748a4c5777a2c063486bd"
+    },
+    "wrong_overload": {
+      "start_utc": "2026-12-06T23:49:54.6010117Z",
+      "end_utc": "2026-12-06T23:49:54.7653286Z",
+      "exit_code": 0,
+      "log_sha256": "2b5f7630c2e9a496d2231fa880cdef5e00a8277123fa2224e797bcd1fae9925f",
+      "command": "python -B .analysis/tmp-r2031/compare-overload.py",
+      "method": "me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.<clinit>()V",
+      "expected": "invokestatic sibling b(Ljava/lang/String;)V at original offset 20; not inherited b(Base[])V",
+      "actual": [
+        "original 20: invokestatic  #933                // Method b:(Ljava/lang/String;)V -> local String field, no inherited array setter",
+        "rebuilt 26: invokestatic  #938                // Method b:(Ljava/lang/String;)V -> local String field, no inherited array setter"
+      ],
+      "outputs": {
+        "original": "7fba336a3b207f2394dcd66353ff04c70db9f34c0dce5cefe2a4902f552418b2",
+        "rebuilt": "131756d5dc78e68840dfd88d2546c8507dcda9e769754d5510e06300f176fc25"
+      }
+    }
+  },
+  "javac": {
+    "command": "FASTJAVAC_TAG=r2031-overload bash .analysis/fastjavac.sh",
+    "exit_code": 0,
+    "errors": 0,
+    "start_utc": "2026-12-06T23:48:44+00:00",
+    "end_utc": "2026-12-06T23:49:25+00:00"
+  },
+  "diagnostic": {
+    "client": {
+      "start_utc": "2026-12-06T23:47:08.2994754Z",
+      "end_utc": "2026-12-06T23:50:45.2977366Z",
+      "exit_code": 0,
+      "log_sha256": "d7ae6a3c17caeec88338013e43e59cf39bcfe0708164dcbff441daef99715d2c"
+    },
+    "watchpoint": {
+      "start_utc": "2026-12-06T23:46:40.8775714Z",
+      "end_utc": "2026-12-06T23:50:44.6474683Z",
+      "exit_code": 0,
+      "log_sha256": "45636112f9b5a924122bdd13668cb66a84817ebcf6ddd585a4c92e28f5afbc22"
+    },
+    "commands": [
+      "gradlew.bat -I ../.analysis/tmp-r2031/r2031-gatewatch.init.gradle runClient --offline --console=plain --no-daemon -Dorg.gradle.jvmargs=<1400m UTF-8> --max-workers=2",
+      "java --add-modules jdk.jdi .analysis/tmp-r2031/GateWatch.java 50331"
+    ],
+    "probe": "read-only JDI modification watchpoints on two fields, no production instrumentation",
+    "watch_source_sha256": "61371e0bd23f3fea9d631f018f726ab078dc92a012ea19f1532958b01340ad22",
+    "observed": [
+      "Base gate null -> length 3 in its own <clinit>.",
+      "Base gate length 3 -> null from utility at registrar b() slot 1.",
+      "Editor/module gate null -> length 1 through registrar d() conditional setter.",
+      "Closed diagnostic client with a window-close request after collecting startup writes; this run does not establish world behavior."
+    ],
+    "void_setup": {
+      "start_utc": "2026-12-06T23:46:22.9304171Z",
+      "end_utc": "2026-12-06T23:46:33.4439555Z",
+      "exit_code": 1,
+      "log_sha256": "af3a63325d5b6585bcd935fda69f009ae2115685c8ebb8d46ec93457b1258ed0",
+      "reason": "Wrapper used Java 17 and rejected Loom configuration; no client started. Retried with Java 25."
+    }
+  },
+  "final_client": {
+    "start_utc": "2026-12-06T23:51:02.0089263Z",
+    "end_utc": "2026-12-06T23:52:15.7904197Z",
+    "exit_code": 0,
+    "log_sha256": "155a2018bf8b5a76a4f4562894f55e853b1217f3fc8651b6e1be69b8f81275a1",
+    "command": [
+      "gradlew.bat",
+      "build",
+      "-I",
+      "../.analysis/tmp-r2031/r2031-final.init.gradle",
+      "runClient",
+      "--offline",
+      "--console=plain",
+      "--no-daemon",
+      "-Dorg.gradle.jvmargs=-Xmx1400m -Dfile.encoding=UTF-8",
+      "--max-workers=2"
+    ],
+    "fixture_sha256": "ab7627a1fadfb4ce903bafbc6cf9cfd75fad90903d3e5a0b8025069bf16a4191",
+    "probe": "external integrated-server observer only; no JDWP or production probes",
+    "inputs": "fresh copied single-player save; server player-list label transitions Area: Hub -> Area: The Park, sidebar removal, outbound swing",
+    "expected": [
+      "full module loader runs to completion",
+      "nonzero editor registrations",
+      "Tab and region listeners registered; both raw and parsed Tab states reflect server updates",
+      "region/cache transitions and no unexpected exceptions (full runtime acceptance)"
+    ],
+    "screenshot_sha256": null,
+    "editor_count": 13,
+    "modules_loaded": 170,
+    "verdict": "hub=true park=true removedSidebar=true observerException=false incoming=2 outgoing=1 serverTicks=299",
+    "tab_samples": [
+      "tick=1 stage=1 tabRegistered=true regionRegistered=true gateNull=true in=1 out=0 rawHub=true rawPark=false sidebar=true tabHub=true tabPark=false region=Hub cached=Unknown ready=true entries=0 hub=null park=null statesSame=false nearSame=false",
+      "tick=2 stage=1 tabRegistered=true regionRegistered=true gateNull=true in=1 out=0 rawHub=true rawPark=false sidebar=true tabHub=true tabPark=false region=Hub cached=Hub ready=true entries=1 hub=7 park=null statesSame=true nearSame=true",
+      "tick=5 stage=1 tabRegistered=true regionRegistered=true gateNull=true in=1 out=1 rawHub=true rawPark=false sidebar=true tabHub=true tabPark=false region=Hub cached=Hub ready=true entries=1 hub=7 park=null statesSame=true nearSame=true",
+      "tick=31 stage=2 tabRegistered=true regionRegistered=true gateNull=true in=2 out=1 rawHub=false rawPark=true sidebar=true tabHub=false tabPark=true region=Hub cached=Hub ready=true entries=1 hub=7 park=null statesSame=true nearSame=true",
+      "tick=41 stage=2 tabRegistered=true regionRegistered=true gateNull=true in=2 out=1 rawHub=false rawPark=true sidebar=true tabHub=false tabPark=true region=The Park cached=Hub ready=true entries=1 hub=7 park=null statesSame=true nearSame=true",
+      "tick=42 stage=2 tabRegistered=true regionRegistered=true gateNull=true in=2 out=1 rawHub=false rawPark=true sidebar=true tabHub=false tabPark=true region=The Park cached=The Park ready=true entries=1 hub=null park=11 statesSame=true nearSame=true",
+      "tick=121 stage=3 tabRegistered=true regionRegistered=true gateNull=true in=2 out=1 rawHub=false rawPark=true sidebar=false tabHub=false tabPark=true region=The Park cached=The Park ready=true entries=1 hub=null park=11 statesSame=true nearSame=true",
+      "tick=123 stage=3 tabRegistered=true regionRegistered=true gateNull=true in=2 out=1 rawHub=false rawPark=true sidebar=false tabHub=false tabPark=true region=Unknown cached=The Park ready=true entries=1 hub=null park=11 statesSame=true nearSame=true"
+    ],
+    "null_predicate_trace_frames": 8,
+    "exception_in_event_handler_lines": 1424,
+    "comparison_against_r2030_fixture": {
+      "loader_modules_before": 170,
+      "loader_modules_after": 170,
+      "pre_overload_fix_loading_module_lines": 1,
+      "newly_observed_blockers": [
+        "Integer to Boolean ClassCastException",
+        "player utility ExceptionInInitializerError followed by NoClassDefFoundError",
+        "String to ArrayList ClassCastException",
+        "null CompoundTag input"
+      ],
+      "reproduced_blockers": [
+        "scoreboard Float bridge",
+        "packet history null predicate",
+        "shutdown ValuesView to PXDyn"
+      ]
+    }
+  },
+  "acceptance": {
+    "static": "startup helper JNI order and player utility overload verified; not all startup methods",
+    "build": "whole-tree javac and offline Gradle with existing local build.gradle changes",
+    "direct_probe": "pre-fix field writer traced by JDI",
+    "normal_path": "see final client assertions; no full Pathfinder parity claim",
+    "original_runtime_comparison": "not run for R2031",
+    "authorized_remote_server": "not run",
+    "nonempty_config_reload": "not run",
+    "clean_empty_cache": "not run"
+  },
+  "status": "region_cache_fixture_passed_startup_source_held_due_to_runtime_regressions"
+}

@@ -1,13 +1,14 @@
 # OpenPolinex 当前交接
 
-- 集成：`codex/handoff-progress-2026-11-15`。R2030 证据产生基线 `f41791b`，入库提交从 Git 查询。仅在指定集成目录内产生文件，包括临时、Gradle/JVM 与游戏目录。保留预存改动，特别是 `polinex-src/build.gradle`。
+- 集成：`codex/handoff-progress-2026-11-15`。R2031 证据产生基线 `a98709c`；候选源文件 `Polinex.java` 和玩家工具初始化器保留于本地工作树，证据提交不包含它们。保留 `polinex-src/build.gradle` 等预存改动。所有新文件限定在 指定集成目录。
 
-## 当前唯一切片：Pathfinder 启动注册 → 玩家列表 → 地区缓存
+## 当前唯一切片：Pathfinder 启动注册与运行回归
 
-- [R2030](../evidence/r2030-packet-dispatch/manifest.json)：恢复连接收发派发，原字节码两个完整方法逐指令匹配。全树编译、离线 Gradle 通过。夹具验证两次入站地区更新和一次出站挥手事件，但同时直接观察到 Tab 与地区监听器均未注册，Tab 原始表没有地区标签、地区缓存未加载。先前三次观察器因自带字段名错误作废。恢复派发还暴露另一监听器 `ArrayList.removeIf` 空谓词异常；原计分板和退出异常仍未解决。
-- [R2029](../evidence/r2029-region-input/manifest.json) 已恢复地区注册表初始状态、空 sidebar 分支和 Tab 包条目读取；[R2028](../evidence/r2028-region-tick/manifest.json)、[R2027](../evidence/r2027-legacy-cache/manifest.json)、[R2026](../evidence/r2026-pathfinder-cache-event/manifest.json) 是下游隔离通过证据，不代表正常入口验收。
-- 下一步：按原 `Polinex.d()V` 完整恢复启动路径。已解码 RVA `0x42141` 前缀：JNI 调用 `0x42241 / 0x42278 / 0x422aa` 依次调用 utility registrar 所在类的 `b()V / d()V / c()V`。原 registrar `b()V` 在索引 0/8 取地区/Tab 单例，然后经总线注册；现启动没有这条调用。核对并恢复其余 native 操作、依赖、副作用和异常顺序，不临时直注册这两个类冒充验收。之后重跑地区和缓存夹具，再检查路线请求→执行→停止。
+- [R2031](../evidence/r2031-startup-registration/manifest.json)：恢复 `Polinex.d()V` 的 JNI 调用次序。JDI 证实玩家工具 `<clinit>` 的错误重载清空共用状态，随后 registrar `d()V` 将模块/编辑器 gate 写为非空；原 `<clinit>` `@20` 调的是本类 `b(Ljava/lang/String;)V`，应仅写入本类字符串字段，不能强改 gate。
+- 改正后全树 javac 与离线 Gradle 成功，13 个编辑器进入注册列表、模块 loader 完成 170 个；无 JDWP 的单人夹具中，正常客户端事件链完成 Tab → Hub/其缓存 → The Park/其缓存 → 移除 sidebar 后地区 Unknown。观察器未写地区或 gate；不是原版同条件运行对照，也不是路线执行通过。
+- 未通过：新达到的回调出现 `Integer→Boolean`、玩家工具 `<clinit>` NPE/后继 `NoClassDefFoundError`、`String→ArrayList`、空 `CompoundTag`；原计分板 Float 桥、包历史 `removeIf` 空谓词及退出 `ValuesView→PXDyn` 仍复现。`BUILD SUCCESSFUL` 不代表运行验收。Java 17 误选的启动未进入客户端，按环境失败剔除。R2030 基线是 [连接包派发恢复](../evidence/r2030-packet-dispatch/manifest.json)。
+- 下一步：按 `final-client.log` 各首发异常的原版描述符及完整方法排查，先处理每 tick 重复的类初始化与 Boolean 强转，再修包历史谓词（两个 `removeIf` 原版各用 Kotlin `Function1` 桥接；先核 `BootstrapMethods` 和谓词分支）。保持原版注册路径，修复后复跑同一单人场景，再继续路线请求→执行→停止。不得用禁用监听器来达成无异常。
 
 ## 仍开放的验收
 
-- 计分板渲染、恢复派发后暴露的空谓词异常、正常退出/配置读写、ClickGUI 设置闭环、Pathfinder 路线、Powder/Commission、空缓存构建、授权真实服务器登录/交互/断开/重连。
+- Pathfinder 路线，正常退出和非空配置读写，ClickGUI 设置闭环，Route editor，Powder/Commission，空缓存构建，授权真实服务器登录/交互/断开/重连。
