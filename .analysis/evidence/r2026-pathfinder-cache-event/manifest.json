@@ -1,0 +1,134 @@
+{
+  "id": "R2026",
+  "evidence_production_baseline": "dbb63daf241e0b7337c3d2cd4fd1abd1daaef550",
+  "production_content": {
+    "file": "polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.java",
+    "baseline_blob_sha256": "32d42031fcfa7129a49a0b156e3ef44e21f64323374391fdbe15218e833408b2",
+    "final_file_sha256": "c075f165d0a1bdf5e7f44a7b0486def5d4c964b72c81f5be4947ce0ac0cc4ae7",
+    "src_tree_entries": 1728,
+    "src_tree_sha256": "6edeef150681cf176c7227afe58c71c8461355d6dc9adc4d1e04282d578692e6",
+    "tree_digest_format": "sorted paths relative to polinex-src, UTF-8 path + NUL + raw SHA-256 per file",
+    "final_jar_sha256": "8a1f7bde518ad062b21f75fd42b08025c44ee79e7d19fd5a7f4a78c19e87e361"
+  },
+  "static": {
+    "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+    "method": "a(Lme/octo/client/events/impl/llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII;)V",
+    "original_jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+    "javap_args": [
+      "javap",
+      "-p",
+      "-s",
+      "-c",
+      "-v",
+      "-cp",
+      "<archive>",
+      "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+    ],
+    "exit_codes": [
+      0,
+      0
+    ],
+    "original_stdout_sha256": "0dcf48fc27550406dcf78bea635243a60b9bc63e2f2b95008b55122b234d13db",
+    "final_stdout_sha256": "3a0d0dfc82b203080dad220e091edc17878438496923fcd14f44d8884a70ad59",
+    "branch_basis": {
+      "zero": "At 27 the zero gate retains current and last on the stack into 56. If unequal, 59 reads readiness; 63 jumps to 94 with that value. No last-region write, even if readiness is false. Next clear, publish and enqueue.",
+      "nonzero": "At 30 equal skips refresh; otherwise repeated registry read compares against the original default sentinel at 46/56. If not default and readiness false, return at 83. Otherwise read the registry a third time, write last, write false, then clear, publish and enqueue.",
+      "tail": "Both paths read player before the null-player gate. For the final tool-status update the original stores then rereads the static boolean; a final Exception is caught, while earlier relay handlers rethrow the same throwable.",
+      "task": "Original invokedynamic bootstrap 0 targets n()Lkotlin/Unit;; rebuilt bootstrap 0 targets lambda$a$0()Lkotlin/Unit;, whose complete body invokes n() and returns. Both enqueue via a(Function0)Future and discard it."
+    }
+  },
+  "checks": {
+    "javac": {
+      "command": "FASTJAVAC_TAG=r2026-final bash .analysis/fastjavac.sh",
+      "end_utc": "2026-12-06T22:19:39Z",
+      "elapsed_s": 32,
+      "exit_code": 0,
+      "error_count": 0
+    },
+    "gradle": {
+      "command": [
+        "gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1500m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-06T22:19:45.3581004Z",
+      "end_utc": "2026-12-06T22:20:24.6627016Z",
+      "exit_code": 0,
+      "raw_log_sha256": "3416c9dba153580ba3bef167b40f5e128ea4056a362c7c775db4db407d89158a"
+    },
+    "direct_probe": {
+      "source": "R2026CacheEvent.java",
+      "sha256": "f615863a8d3b1a72c693dba9c5b412ebb6c9cd5f815838cb11e94c5a9300fee8",
+      "command": [
+        "java",
+        "-cp",
+        "<asm-9.10.1.jar>",
+        ".analysis/tmp-r2026/R2026CacheEvent.java",
+        ".analysis/me-octo-only.jar",
+        "<subject>"
+      ],
+      "subjects": [
+        {
+          "artifact": ".analysis/fast-out-r2025-final",
+          "exit_code": 2,
+          "cases": 2016,
+          "mismatches": 864,
+          "started_utc_lower_bound": "2026-12-06T22:18:47.0834112Z"
+        },
+        {
+          "artifact": "polinex-src/build/libs/polinex-1.0.0.jar",
+          "exit_code": 0,
+          "cases": 2016,
+          "mismatches": 0,
+          "started_utc": "2026-12-06T22:21:05.2895297Z",
+          "finished_utc": "2026-12-06T22:21:07.4149625Z"
+        }
+      ],
+      "fixtures": "ASM executes each extracted JVM handler body, adapting the registry/region, host state fields, map identity, tools, Minecraft player and executor to observable stand-ins. It compares field read/write and call order, exact state, cache clear and publication identity, accepted task, discarded return, invalid event argument and injected failure identity/handling. The enqueue fixture deliberately does not execute the loader; no simulated successful cache data.",
+      "executed_source_sha256": "871f90d7ddf9f21055c14101f994b6621a23914370c057568f9cb7135e2ab4a6"
+    },
+    "normal_client_smoke": {
+      "command": [
+        "gradlew.bat",
+        "-I",
+        "../.analysis/tmp-r2026/client.init.gradle",
+        "runClient",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1200m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-06T22:20:39.8110989Z",
+      "end_utc": "2026-12-06T22:22:00.0127569Z",
+      "exit_code": 0,
+      "raw_log_sha256": "92bfc01df3c494e4faea004024c9750336957f00493b5336be341ab2ed3b02d0",
+      "init_script": "gradle.projectsEvaluated {\n    def p = gradle.rootProject\n    p.tasks.named('runClient').configure {\n        doFirst {\n            def dir = p.file('.gradle/r2026-final')\n            workingDir dir\n            args '--gameDir', dir.absolutePath, '--quickPlaySingleplayer', 'New World'\n        }\n    }\n}",
+      "inputs": "Isolated fresh game directory, identical singleplayer New World fixture and onboarding-complete options, no injected game events or cache payloads; PID/title-verified WM_CLOSE; no screenshots.",
+      "observed": {
+        "joined": 1,
+        "close": 1,
+        "saved_worlds": 1,
+        "render_event_errors": 0,
+        "loaded_cache_diagnostics": 0,
+        "invalid_empty_url_diagnostics": 9,
+        "known_shutdown_cast": 13,
+        "config_saved": false
+      }
+    }
+  },
+  "acceptance": {
+    "event_handler_dependency_isolated_differential": "pass",
+    "normal_offline_launch_join": "observed",
+    "clean_shutdown_or_config": "fail: pre-existing R2024 ValuesView to PXDyn shutdown signature reproduced",
+    "normal_region_transition_and_valid_cache_read": "not verified",
+    "normal_request_execute_stop": "not tested",
+    "authorized_live_server": "not tested"
+  }
+}
