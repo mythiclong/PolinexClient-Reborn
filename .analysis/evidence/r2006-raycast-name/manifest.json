@@ -1,0 +1,62 @@
+{
+  "slice": "R2006",
+  "baseline": "aef2d9da60a0649527601c9f1d57a00b1e6d1b7f",
+  "source": "polinex-src/src/main/java/me/octo/client/mixin/entity/EntityRaycastMixin.java",
+  "source_sha256": "a7eb0f3d809501cb4d50a2c491bc681785a9dbbf5ce0db26ca85f54647865c6f",
+  "source_git_blob": "096866fb4445b8c64f485d2e22684870f96babf3",
+  "method": "me.octo.client.mixin.entity.EntityRaycastMixin#lambda$modifyEntityRaycast$0(Ljava/util/function/Predicate;ZZZZZZLnet/minecraft/world/entity/Entity;)Z",
+  "javap": [
+    {
+      "command": [
+        "javap",
+        "-p",
+        "-c",
+        "-s",
+        "-cp",
+        ".analysis/cracked.jar",
+        "me.octo.client.mixin.entity.EntityRaycastMixin"
+      ],
+      "exit_code": 0,
+      "dump_sha256": "81a6eddfa9240d66bec57cffff56cc0df84003992b7e7b3c6c21464c5fca4510"
+    },
+    {
+      "command": [
+        "javap",
+        "-p",
+        "-c",
+        "-s",
+        "-cp",
+        ".analysis/fast-out-r2006",
+        "me.octo.client.mixin.entity.EntityRaycastMixin"
+      ],
+      "exit_code": 0,
+      "dump_sha256": "6e6c3778f0515cc02b79d22977ad7120e45271716024438f93fd93b0fb195f6c"
+    }
+  ],
+  "static": {
+    "ordered_calls_fields_types_strings_match": true,
+    "scope": "Restore name extraction on RemotePlayer branch; getName then getString, followed by unchanged case-sensitive Golden/Diamond Goblin checks. Tail lowering differs: rebuilt returns true immediately when flag 5 is false; original branches to a terminal true return. Both otherwise require flag 6 and RemotePlayer and return the negation of the same map lookup."
+  },
+  "javac": {
+    "command": "FASTJAVAC_TAG=r2006 bash .analysis/fastjavac.sh",
+    "utc": "2026-12-06T17:55:10Z",
+    "rc": 0,
+    "elapsed_s": 38,
+    "errors": 0,
+    "n_srcs": 1602
+  },
+  "gradle": {
+    "command": "bash .analysis/tools/verify_build.sh",
+    "exit_code": 0,
+    "result": "BUILD SUCCESSFUL in 30s; test NO-SOURCE",
+    "artifact_sha256": "b91f2270e00e14bd6845e7e0ac3f1c5ab38904cf881fc7c26a8ea1864bef75e0"
+  },
+  "stats": {
+    "command": "python -B .analysis/stats.py",
+    "exit_code": 0,
+    "pxdyn_before": 362,
+    "pxdyn_after": 360,
+    "native_declarations": 223
+  },
+  "runtime": "NOT RUN: live raycast/original-world comparison remains open; no probes installed."
+}

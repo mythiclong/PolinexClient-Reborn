@@ -7,6 +7,11 @@ This repository contains the managed-source reconstruction of a Minecraft 26.1.2
   <a href="README_EN.md"><img src="https://img.shields.io/badge/Language-English-blue?style=for-the-badge" alt="English"></a>
 </p>
 
+
+## R2006: Entity names in raycast filtering
+
+Restored original entity-name extraction and removed two `PXDyn` casts. Whole-tree javac and Gradle build passed; live raycasting remains untested. [Evidence](.analysis/evidence/r2006-raycast-name/manifest.json)
+
 ## Current progress (2026-11-23 UTC)
 
 R2001 restores the Pathfinder v2 cache generator's file enumeration, chunk reads, merge, and aggregate write path, and repairs the non-empty chunk-merge loop against complete original JVM descriptors. The forced full-tree compile and both offline probes passed with Temurin JDK 25: isolated original and compiled classes agree on nine-chunk zero and sparse fixtures; the sparse merge digest is `9280978275a7f4584556dee1d876c55ca411312c6bfc47abbaceada7a738f514`. The generator fixture reads 18 files; the zero-state dimension correctly produces no aggregate under the original early-skip behavior, while the sparse dimension writes a 27-byte record containing five states and captures one `Generated` message. The isolated probes use test-only shims for the coordinate-index host's Minecraft-dependent class initializer and chat logging. This is not client, valid-world, or real cache-consumer acceptance. Normal Pathfinder requests/route execution, cache loading/invalidation lifecycle, Powder Macro, and Commission Macro remain open. See the [R2001 machine manifest](.analysis/evidence/mining/r2001-pathfinder-v2-cache-generation/manifest.json), [static review](.analysis/evidence/mining/r2001-pathfinder-v2-cache-generation/static-review.txt), and [actual build/probe output](.analysis/evidence/mining/r2001-pathfinder-v2-cache-generation/run-r2001-combined.log).

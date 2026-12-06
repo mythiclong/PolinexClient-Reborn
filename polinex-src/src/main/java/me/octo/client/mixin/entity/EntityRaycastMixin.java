@@ -81,7 +81,8 @@ public class EntityRaycastMixin {
          return false;
       } else {
          if (var4 && var7 instanceof RemotePlayer) {
-            String var8 = ((me.octo.client.PXDyn)(Object)(((me.octo.client.PXDyn)(Object)var7).getName())).getString();
+            // PX-RESTORE R2006: original Entity.getName() then Component.getString().
+            String var8 = var7.getName().getString();
             if (var8.contains("Golden Goblin") || var8.contains("Diamond Goblin")) {
                return false;
             }

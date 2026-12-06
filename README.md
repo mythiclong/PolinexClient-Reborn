@@ -7,6 +7,11 @@
   <a href="README_EN.md"><img src="https://img.shields.io/badge/Language-English-blue?style=for-the-badge" alt="切换至英文"></a>
 </p>
 
+
+## R2006：实体射线名称
+
+恢复原版实体名称读取并移除两处 `PXDyn`。全树 javac 和 Gradle 构建通过，实机射线未验收。 [R2006](.analysis/evidence/r2006-raycast-name/manifest.json)
+
 ## 当前进度（2026-12-04 UTC）
 
 R2003 对全树 `PXDyn` 伪类型强转做了一轮按原版字节码的批量修正：对每处 `((PXDyn)(Object)(expr)).m(...)` / `((PXDyn)var).m(...)`，在 `javap -p -c` 中原类里定位对应方法，取 `invokevirtual/invokeinterface` 的接收者类型（有紧邻 `checkcast` 时优先），仅在唯一确定时改写；共修正 178 处（`PXDyn` 581→403），无法唯一确定的 172 处保持原样并按文件记录在 `.analysis/reports/R2003-pxdyn-remaining.json`，机械改写后编译失败的文件已回退。Temurin JDK 25 全树 `javac` exit 0；实机 `runClient --quickPlaySingleplayer "New World"` 进入世界并持续运行，日志零 `POLINEX ERROR`。这是静态类型层面的恢复，不代表剩余 403 处已全部等价。
