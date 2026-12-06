@@ -22,6 +22,8 @@ R2014 restored the Pathfinder cache class initializer: the 15 interned strings, 
 
 R2015 restored lazy decoding and reuse of Pathfinder cache strings. Static checks covered all 256 selector branches; isolated comparison against the archived original passed 2,063 cold decodes, 4,126 warm lookups, and three invalid-input cases. Full-tree javac and the local Gradle build passed. Startup integration, cache file lifecycle, in-game pathfinding, and server compatibility remain unverified. See [R2015](.analysis/evidence/r2015-cache-decoder/manifest.json).
 
+R2016 restored Pathfinder cache file hashing. With the original gate at zero, it checks that the file is regular and returns the full SHA-256 digest; with a nonzero gate, it only checks existence and formats at most the first digest byte. Thirty isolated cases matched file access order, returns, exceptions, and diagnostics; full-tree javac and the local offline Gradle build passed. Startup integration, in-game pathfinding, and server compatibility remain unverified. See [R2016](.analysis/evidence/r2016-cache-hash/manifest.json).
+
 ## R2006: Entity names in raycast filtering
 
 Restored original entity-name extraction and removed two `PXDyn` casts. Whole-tree javac and Gradle build passed; live raycasting remains untested. [Evidence](.analysis/evidence/r2006-raycast-name/manifest.json)

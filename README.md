@@ -22,6 +22,8 @@ R2014 恢复了 Pathfinder 缓存类初始化：15 项字符串池、延迟数�
 
 R2015 恢复 Pathfinder 缓存字符串的延迟解码和缓存复用。静态核对全部 256 项分派；隔离原版对照通过 2,063 次冷解码、4,126 次热查询和三种无效输入。全树 javac 与 Gradle 本机构建通过。尚未接入启动，也未验收缓存文件生命周期、游戏内寻路或服务器。见 [R2015](.analysis/evidence/r2015-cache-decoder/manifest.json)。
 
+R2016 恢复 Pathfinder 缓存文件的 SHA-256 计算。原版门控为零时检查普通文件并返回完整摘要；非零时只检查存在性，且最多格式化摘要的第一个字节。30 组隔离用例核对了文件访问顺序、返回、异常和诊断输出；全树 javac 与本地离线 Gradle 通过。尚未接入启动，也未验收游戏内寻路或服务器。见 [R2016](.analysis/evidence/r2016-cache-hash/manifest.json)。
+
 ## R2006：实体射线名称
 
 恢复原版实体名称读取并移除两处 `PXDyn`。全树 javac 和 Gradle 构建通过，实机射线未验收。 [R2006](.analysis/evidence/r2006-raycast-name/manifest.json)

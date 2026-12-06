@@ -1,0 +1,423 @@
+{
+  "id": "R2016",
+  "source_baseline": "d44c5fe54c6c2f3997355e6e1dee18f6eb6cd661",
+  "source_content": {
+    "path_count": 1661,
+    "inputs": [
+      "polinex-src/build.gradle",
+      "polinex-src/settings.gradle",
+      "polinex-src/gradle.properties",
+      "polinex-src/src",
+      "polinex-src/gradle/wrapper"
+    ],
+    "sha256": "f7b1bfd87d2b48dd0001fea14142429f574967618722d9ace2dd618776d4a5a3",
+    "digest_format": "git ls-files order; concatenate UTF-8 path, NUL, raw SHA-256 of worktree bytes for each path",
+    "modified_method_file_sha256": "105e055d26e4ea7b0c5a9f545b95efc3349208ed32c3350396f60b536f866dcd",
+    "build_gradle_lf_normalized_matches_baseline": true,
+    "captured_after_build_and_differential": true
+  },
+  "probe_state": "No production probe. Isolated subprocesses load original native owner with its genuine loader or a rebuilt owner with only its test clinit redirected to the managed initializer. Test Minecraft directory holder and deterministic gate fixture; Trace File and test JCA provider only in selected probe cases.",
+  "original_jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+  "original_owner": "me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII",
+  "method": "a(Ljava/io/File;)Ljava/lang/String;",
+  "native_range": [
+    "0xf8f14",
+    "0xfaecb"
+  ],
+  "pe_sha256": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+  "static": {
+    "cmd": [
+      "python",
+      "-B",
+      ".analysis/tools/verify_r2016_cache_hash_static.py"
+    ],
+    "started_utc": "2026-12-06T19:56:27.367454+00:00",
+    "finished_utc": "2026-12-06T19:56:27.850825+00:00",
+    "exit_code": 0,
+    "stdout": {
+      "commands": [
+        [
+          "llvm-objdump",
+          "-d",
+          "--no-show-raw-insn",
+          "--start-address=0x1800f8f14",
+          "--stop-address=0x1800faecb",
+          ".analysis/artifacts/jnic-windows-x64.static-pe.bin"
+        ],
+        [
+          "llvm-objdump",
+          "-d",
+          "--no-show-raw-insn",
+          "--start-address=0x1800faecb",
+          "--stop-address=0x1800fb52b",
+          ".analysis/artifacts/jnic-windows-x64.static-pe.bin"
+        ],
+        [
+          "javap",
+          "-J-Duser.language=en",
+          "-J-Duser.country=US",
+          "-p",
+          "-c",
+          "-s",
+          "-cp",
+          ".analysis/fast-out-r2016-final",
+          "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+        ]
+      ],
+      "native_instructions": 1817,
+      "native_assembly_sha256": "b0b18bed412753881c90c24337b573689305283563a1b551581b14a4a073a95c",
+      "states": [
+        {
+          "path": "entry",
+          "key_offset": "0x25b11",
+          "state": 6,
+          "rva": "0xf9379"
+        },
+        {
+          "path": "nonzero to exists",
+          "key_offset": "0x25b15",
+          "state": 46,
+          "rva": "0xf905c"
+        },
+        {
+          "path": "zero to null guard",
+          "key_offset": "0x25b19",
+          "state": -10,
+          "rva": "0xf944f"
+        },
+        {
+          "path": "zero nonnull after opaque branch",
+          "key_offset": "0x25b29",
+          "state": -40,
+          "rva": "0xf9055"
+        },
+        {
+          "path": "nonzero after exists",
+          "key_offset": "0x25b35",
+          "state": -18,
+          "rva": "0xf9437"
+        },
+        {
+          "path": "zero after exists",
+          "key_offset": "0x25b39",
+          "state": -25,
+          "rva": "0xf941f"
+        },
+        {
+          "path": "zero exists true via opaque branch",
+          "key_offset": "0x25b65",
+          "state": 9,
+          "rva": "0xf9256"
+        },
+        {
+          "path": "zero after isFile",
+          "key_offset": "0x25b7d",
+          "state": -18,
+          "rva": "0xf9437"
+        },
+        {
+          "path": "eligible File to toPath",
+          "key_offset": "0x25b85",
+          "state": -16,
+          "rva": "0xf9468"
+        },
+        {
+          "path": "exists Exception",
+          "key_offset": "0x25b31",
+          "state": 18,
+          "rva": "0xf9130"
+        },
+        {
+          "path": "isFile Exception",
+          "key_offset": "0x25b75",
+          "state": -30,
+          "rva": "0xfa858"
+        },
+        {
+          "path": "toPath Exception",
+          "key_offset": "0x25b8d",
+          "state": 2,
+          "rva": "0xfa8b5"
+        },
+        {
+          "path": "loop before end",
+          "key_offset": "0x25bc3",
+          "state": 37,
+          "rva": "0xf954e"
+        },
+        {
+          "path": "loop end",
+          "key_offset": "0x25bbf",
+          "state": -8,
+          "rva": "0xf91c7"
+        },
+        {
+          "path": "nonzero after append",
+          "key_offset": "0x25c03",
+          "state": 13,
+          "rva": "0xf91ce"
+        },
+        {
+          "path": "zero after append",
+          "key_offset": "0x25c07",
+          "state": 33,
+          "rva": "0xf9605"
+        },
+        {
+          "path": "zero loop continuation",
+          "key_offset": "0x25c0b",
+          "state": -4,
+          "rva": "0xf9505"
+        }
+      ],
+      "native_calls": [
+        {
+          "rva": "0xf939f",
+          "operand": "me/octo/client/utils/llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d()I"
+        },
+        {
+          "rva": "0xf9077",
+          "operand": "java/io/File.exists()Z"
+        },
+        {
+          "rva": "0xf9276",
+          "operand": "java/io/File.isFile()Z"
+        },
+        {
+          "rva": "0xf9492",
+          "operand": "java/io/File.toPath()Ljava/nio/file/Path;"
+        },
+        {
+          "rva": "0xf9665",
+          "operand": "java/nio/file/Files.readAllBytes(Ljava/nio/file/Path;)[B"
+        },
+        {
+          "rva": "0xf9d1b",
+          "operand": "java/security/MessageDigest.getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;"
+        },
+        {
+          "rva": "0xf9e78",
+          "operand": "java/security/MessageDigest.digest([B)[B"
+        },
+        {
+          "rva": "0xfa257",
+          "operand": "java/lang/StringBuilder.<init>(I)V"
+        },
+        {
+          "rva": "0xf9aea",
+          "operand": "java/lang/Byte.valueOf(B)Ljava/lang/Byte;"
+        },
+        {
+          "rva": "0xf9f25",
+          "operand": "java/lang/String.format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;"
+        },
+        {
+          "rva": "0xfa084",
+          "operand": "java/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+        },
+        {
+          "rva": "0xf91e9",
+          "operand": "java/lang/StringBuilder.toString()Ljava/lang/String;"
+        }
+      ],
+      "exception_class": "java/lang/Exception",
+      "algorithm": "SHA-256",
+      "formatter": "%02x",
+      "log_prefix": "Error hashing local pathfinder file: ",
+      "managed_calls": [
+        "me/octo/client/utils/llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d:()I",
+        "java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;",
+        "java/io/File.exists:()Z",
+        "java/io/File.isFile:()Z",
+        "a:(Ljava/lang/Throwable;)Ljava/lang/Throwable;",
+        "java/io/File.toPath:()Ljava/nio/file/Path;",
+        "java/nio/file/Files.readAllBytes:(Ljava/nio/file/Path;)[B",
+        "java/security/MessageDigest.getInstance:(Ljava/lang/String;)Ljava/security/MessageDigest;",
+        "java/security/MessageDigest.digest:([B)[B",
+        "java/lang/StringBuilder.<init>:(I)V",
+        "java/lang/Byte.valueOf:(B)Ljava/lang/Byte;",
+        "java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;",
+        "java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+        "java/lang/StringBuilder.toString:()Ljava/lang/String;",
+        "java/lang/Exception.getMessage:()Ljava/lang/String;",
+        "java/io/PrintStream.println:(Ljava/lang/String;)V"
+      ]
+    },
+    "stderr": []
+  },
+  "isolated_differential": {
+    "cmd": [
+      "python",
+      "-B",
+      ".analysis/tools/verify_r2016_cache_hash.py"
+    ],
+    "exit_code": 0,
+    "fixture_compile": {
+      "cmd": [
+        "javac",
+        "-J-Djava.io.tmpdir=.",
+        "-cp",
+        "..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+        "-d",
+        "fixture-classes",
+        "../tools/R2016CacheHashProbe.java",
+        "fixture/Minecraft.java",
+        "fixture/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.java",
+        "fixture/llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.java"
+      ],
+      "cwd": ".analysis/tmp-r2016",
+      "started_utc": "2026-12-06T19:53:19.908588+00:00",
+      "finished_utc": "2026-12-06T19:53:20.960910+00:00",
+      "exit_code": 0,
+      "stdout": [],
+      "stderr": []
+    },
+    "javap": [
+      [
+        "javap",
+        "-J-Duser.language=en",
+        "-J-Duser.country=US",
+        "-p",
+        "-c",
+        "-s",
+        "-cp",
+        ".analysis/cracked.jar",
+        "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+      ],
+      [
+        "javap",
+        "-J-Duser.language=en",
+        "-J-Duser.country=US",
+        "-p",
+        "-c",
+        "-s",
+        "-cp",
+        ".analysis/fast-out-r2016-final",
+        "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+      ]
+    ],
+    "java_original_cmd_template": [
+      "java",
+      "--enable-native-access=ALL-UNNAMED",
+      "-Xmx192m",
+      "-XX:ActiveProcessorCount=2",
+      "-Djava.io.tmpdir=.",
+      "-Dstdout.encoding=UTF-8",
+      "-Dstderr.encoding=UTF-8",
+      "-Dr2016.gate={gate}",
+      "-cp",
+      "fixture-classes;../cracked.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar;..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+      "R2016CacheHashProbe",
+      "{case}"
+    ],
+    "java_rebuilt_appends": [
+      "../fast-out-r2016-final"
+    ],
+    "cwd": ".analysis/tmp-r2016",
+    "per_process_record": "[started_utc, finished_utc, exit_code]; stdout/stderr shown once because equal",
+    "outcomes": [
+      {"gate":62,"case":"bytes","original":["2026-12-06T19:53:21.718538+00:00","2026-12-06T19:53:22.124102+00:00",0],"rebuilt":["2026-12-06T19:53:22.124102+00:00","2026-12-06T19:53:22.381871+00:00",0],"stdout":"bytes gate=62 calls=1 ops=[exists, toPath] result=base64:M2Y=","stderr":[]},
+      {"gate":62,"case":"empty","original":["2026-12-06T19:53:22.381871+00:00","2026-12-06T19:53:22.922349+00:00",0],"rebuilt":["2026-12-06T19:53:22.922349+00:00","2026-12-06T19:53:23.230728+00:00",0],"stdout":"empty gate=62 calls=1 ops=[exists, toPath] result=base64:ZTM=","stderr":[]},
+      {"gate":62,"case":"unicode-\u03a9.txt","original":["2026-12-06T19:53:23.230728+00:00","2026-12-06T19:53:23.662242+00:00",0],"rebuilt":["2026-12-06T19:53:23.662242+00:00","2026-12-06T19:53:23.947400+00:00",0],"stdout":"unicode-\u03a9.txt gate=62 calls=1 ops=[exists, toPath] result=base64:ODM=","stderr":[]},
+      {"gate":62,"case":"missing","original":["2026-12-06T19:53:23.947400+00:00","2026-12-06T19:53:24.371548+00:00",0],"rebuilt":["2026-12-06T19:53:24.371548+00:00","2026-12-06T19:53:24.637428+00:00",0],"stdout":"missing gate=62 calls=1 ops=[exists] result=null","stderr":[]},
+      {"gate":62,"case":"directory","original":["2026-12-06T19:53:24.637428+00:00","2026-12-06T19:53:25.093385+00:00",0],"rebuilt":["2026-12-06T19:53:25.093385+00:00","2026-12-06T19:53:25.411461+00:00",0],"stdout":"directory gate=62 calls=1 ops=[exists, toPath] result=null","stderr":["Error hashing local pathfinder file: fixtures\\directory"]},
+      {"gate":62,"case":"exists-throw","original":["2026-12-06T19:53:25.411461+00:00","2026-12-06T19:53:25.962142+00:00",0],"rebuilt":["2026-12-06T19:53:25.962142+00:00","2026-12-06T19:53:26.247564+00:00",0],"stdout":"exists-throw gate=62 calls=1 ops=[exists] result=throws:java.lang.IllegalStateException:fixture-exists","stderr":[]},
+      {"gate":62,"case":"path-throw","original":["2026-12-06T19:53:26.247564+00:00","2026-12-06T19:53:26.687970+00:00",0],"rebuilt":["2026-12-06T19:53:26.687970+00:00","2026-12-06T19:53:26.958876+00:00",0],"stdout":"path-throw gate=62 calls=1 ops=[exists, toPath] result=null","stderr":["Error hashing local pathfinder file: fixture-path"]},
+      {"gate":62,"case":"null","original":["2026-12-06T19:53:26.958876+00:00","2026-12-06T19:53:27.364725+00:00",0],"rebuilt":["2026-12-06T19:53:27.365733+00:00","2026-12-06T19:53:27.643083+00:00",0],"stdout":"null gate=62 calls=1 ops=[] result=throws:java.lang.NullPointerException:null","stderr":[]},
+      {"gate":62,"case":"isfile-throw","original":["2026-12-06T19:53:27.643083+00:00","2026-12-06T19:53:28.064726+00:00",0],"rebuilt":["2026-12-06T19:53:28.064726+00:00","2026-12-06T19:53:28.379047+00:00",0],"stdout":"isfile-throw gate=62 calls=1 ops=[exists, toPath] result=base64:M2Y=","stderr":[]},
+      {"gate":62,"case":"error","original":["2026-12-06T19:53:28.379047+00:00","2026-12-06T19:53:28.862032+00:00",0],"rebuilt":["2026-12-06T19:53:28.862032+00:00","2026-12-06T19:53:29.173798+00:00",0],"stdout":"error gate=62 calls=1 ops=[exists, toPath] result=throws:java.lang.AssertionError:fixture-error","stderr":[]},
+      {"gate":62,"case":"null-message","original":["2026-12-06T19:53:29.173798+00:00","2026-12-06T19:53:29.566243+00:00",0],"rebuilt":["2026-12-06T19:53:29.566243+00:00","2026-12-06T19:53:29.808277+00:00",0],"stdout":"null-message gate=62 calls=1 ops=[exists, toPath] result=null","stderr":["Error hashing local pathfinder file: null"]},
+      {"gate":62,"case":"fake-not-file","original":["2026-12-06T19:53:29.808277+00:00","2026-12-06T19:53:30.250557+00:00",0],"rebuilt":["2026-12-06T19:53:30.250557+00:00","2026-12-06T19:53:30.691302+00:00",0],"stdout":"fake-not-file gate=62 calls=1 ops=[exists, toPath] result=base64:M2Y=","stderr":[]},
+      {"gate":62,"case":"provider-empty","original":["2026-12-06T19:53:30.691302+00:00","2026-12-06T19:53:31.224698+00:00",0],"rebuilt":["2026-12-06T19:53:31.224698+00:00","2026-12-06T19:53:31.550215+00:00",0],"stdout":"provider-empty gate=62 calls=1 ops=[exists, toPath, digest-init, digest-update:6, digest-finish] result=base64:","stderr":[]},
+      {"gate":62,"case":"provider-signed","original":["2026-12-06T19:53:31.550215+00:00","2026-12-06T19:53:32.009955+00:00",0],"rebuilt":["2026-12-06T19:53:32.009955+00:00","2026-12-06T19:53:32.337874+00:00",0],"stdout":"provider-signed gate=62 calls=1 ops=[exists, toPath, digest-init, digest-update:6, digest-finish] result=base64:ODA=","stderr":[]},
+      {"gate":62,"case":"provider-fail","original":["2026-12-06T19:53:32.337874+00:00","2026-12-06T19:53:32.788048+00:00",0],"rebuilt":["2026-12-06T19:53:32.788048+00:00","2026-12-06T19:53:33.129948+00:00",0],"stdout":"provider-fail gate=62 calls=1 ops=[exists, toPath, digest-init, digest-update:6, digest-finish] result=null","stderr":["Error hashing local pathfinder file: fixture-digest"]},
+      {"gate":0,"case":"bytes","original":["2026-12-06T19:53:33.129948+00:00","2026-12-06T19:53:33.659796+00:00",0],"rebuilt":["2026-12-06T19:53:33.659796+00:00","2026-12-06T19:53:33.999952+00:00",0],"stdout":"bytes gate=0 calls=1 ops=[exists, isFile, toPath] result=base64:M2YyZDE1NTJjZGM3NDgzZjQwZGQ3MjBjODBiOTAwMjI1ZGZlY2ZkNWNhZTdjZDE2OGQ3OWFiNmVlNTk1OTg4NQ==","stderr":[]},
+      {"gate":0,"case":"empty","original":["2026-12-06T19:53:33.999952+00:00","2026-12-06T19:53:34.407974+00:00",0],"rebuilt":["2026-12-06T19:53:34.407974+00:00","2026-12-06T19:53:34.669375+00:00",0],"stdout":"empty gate=0 calls=1 ops=[exists, isFile, toPath] result=base64:ZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NQ==","stderr":[]},
+      {"gate":0,"case":"unicode-\u03a9.txt","original":["2026-12-06T19:53:34.669375+00:00","2026-12-06T19:53:35.111936+00:00",0],"rebuilt":["2026-12-06T19:53:35.111936+00:00","2026-12-06T19:53:35.378156+00:00",0],"stdout":"unicode-\u03a9.txt gate=0 calls=1 ops=[exists, isFile, toPath] result=base64:ODM2YzlmNDI5NzJiYzRiYjY4ZDNjOWZmNjdhOWY3MDg4NjNiY2NkOTI5YTQ5Mjc4MWJkZmVhYjZlYTQ4NGRjMw==","stderr":[]},
+      {"gate":0,"case":"missing","original":["2026-12-06T19:53:35.378156+00:00","2026-12-06T19:53:35.788463+00:00",0],"rebuilt":["2026-12-06T19:53:35.788463+00:00","2026-12-06T19:53:36.052337+00:00",0],"stdout":"missing gate=0 calls=1 ops=[exists] result=null","stderr":[]},
+      {"gate":0,"case":"directory","original":["2026-12-06T19:53:36.052337+00:00","2026-12-06T19:53:36.597467+00:00",0],"rebuilt":["2026-12-06T19:53:36.597467+00:00","2026-12-06T19:53:36.875533+00:00",0],"stdout":"directory gate=0 calls=1 ops=[exists, isFile] result=null","stderr":[]},
+      {"gate":0,"case":"exists-throw","original":["2026-12-06T19:53:36.875533+00:00","2026-12-06T19:53:37.283952+00:00",0],"rebuilt":["2026-12-06T19:53:37.283952+00:00","2026-12-06T19:53:37.543464+00:00",0],"stdout":"exists-throw gate=0 calls=1 ops=[exists] result=throws:java.lang.IllegalStateException:fixture-exists","stderr":[]},
+      {"gate":0,"case":"path-throw","original":["2026-12-06T19:53:37.543464+00:00","2026-12-06T19:53:37.942983+00:00",0],"rebuilt":["2026-12-06T19:53:37.942983+00:00","2026-12-06T19:53:38.257095+00:00",0],"stdout":"path-throw gate=0 calls=1 ops=[exists, isFile, toPath] result=null","stderr":["Error hashing local pathfinder file: fixture-path"]},
+      {"gate":0,"case":"null","original":["2026-12-06T19:53:38.257095+00:00","2026-12-06T19:53:38.616002+00:00",0],"rebuilt":["2026-12-06T19:53:38.616002+00:00","2026-12-06T19:53:38.840900+00:00",0],"stdout":"null gate=0 calls=1 ops=[] result=null","stderr":[]},
+      {"gate":0,"case":"isfile-throw","original":["2026-12-06T19:53:38.840900+00:00","2026-12-06T19:53:39.224733+00:00",0],"rebuilt":["2026-12-06T19:53:39.224733+00:00","2026-12-06T19:53:39.494496+00:00",0],"stdout":"isfile-throw gate=0 calls=1 ops=[exists, isFile] result=throws:java.lang.IllegalStateException:fixture-isFile","stderr":[]},
+      {"gate":0,"case":"error","original":["2026-12-06T19:53:39.494496+00:00","2026-12-06T19:53:39.899127+00:00",0],"rebuilt":["2026-12-06T19:53:39.899127+00:00","2026-12-06T19:53:40.139982+00:00",0],"stdout":"error gate=0 calls=1 ops=[exists, isFile, toPath] result=throws:java.lang.AssertionError:fixture-error","stderr":[]},
+      {"gate":0,"case":"null-message","original":["2026-12-06T19:53:40.139982+00:00","2026-12-06T19:53:40.527592+00:00",0],"rebuilt":["2026-12-06T19:53:40.527592+00:00","2026-12-06T19:53:40.791913+00:00",0],"stdout":"null-message gate=0 calls=1 ops=[exists, isFile, toPath] result=null","stderr":["Error hashing local pathfinder file: null"]},
+      {"gate":0,"case":"fake-not-file","original":["2026-12-06T19:53:40.791913+00:00","2026-12-06T19:53:41.169767+00:00",0],"rebuilt":["2026-12-06T19:53:41.169767+00:00","2026-12-06T19:53:41.406619+00:00",0],"stdout":"fake-not-file gate=0 calls=1 ops=[exists, isFile] result=null","stderr":[]},
+      {"gate":0,"case":"provider-empty","original":["2026-12-06T19:53:41.406619+00:00","2026-12-06T19:53:41.829709+00:00",0],"rebuilt":["2026-12-06T19:53:41.829709+00:00","2026-12-06T19:53:42.106645+00:00",0],"stdout":"provider-empty gate=0 calls=1 ops=[exists, isFile, toPath, digest-init, digest-update:6, digest-finish] result=base64:","stderr":[]},
+      {"gate":0,"case":"provider-signed","original":["2026-12-06T19:53:42.106645+00:00","2026-12-06T19:53:42.545117+00:00",0],"rebuilt":["2026-12-06T19:53:42.545117+00:00","2026-12-06T19:53:42.837237+00:00",0],"stdout":"provider-signed gate=0 calls=1 ops=[exists, isFile, toPath, digest-init, digest-update:6, digest-finish] result=base64:ODBmZjAwMDEwZjEwN2Y=","stderr":[]},
+      {"gate":0,"case":"provider-fail","original":["2026-12-06T19:53:42.837237+00:00","2026-12-06T19:53:43.250659+00:00",0],"rebuilt":["2026-12-06T19:53:43.250659+00:00","2026-12-06T19:53:43.512991+00:00",0],"stdout":"provider-fail gate=0 calls=1 ops=[exists, isFile, toPath, digest-init, digest-update:6, digest-finish] result=null","stderr":["Error hashing local pathfinder file: fixture-digest"]}
+    ],
+    "independent_sha256_checks": [
+      "bytes",
+      "empty",
+      "unicode-\u03a9.txt"
+    ]
+  },
+  "stats": {
+    "cmd": [
+      "python",
+      "-B",
+      ".analysis/stats.py"
+    ],
+    "started_utc": "2026-12-06T19:56:27.850825+00:00",
+    "finished_utc": "2026-12-06T19:56:30.116548+00:00",
+    "exit_code": 0,
+    "stdout": [
+      "java_files=1602",
+      "java_lines=1158276",
+      "pxdyn_lines=354",
+      "pxdyn_occurrences=360",
+      "pxfix_markers=7010",
+      "pxfix_stub_throws=0",
+      "decompiler_artifact_throws=0",
+      "native_declarations=218",
+      "native_files=20",
+      "native_decl_like=198"
+    ],
+    "stderr": []
+  },
+  "javac": {
+    "cmd": [
+      "bash",
+      ".analysis/fastjavac.sh"
+    ],
+    "env": {
+      "FASTJAVAC_TAG": "r2016-final"
+    },
+    "started_utc": "2026-12-06T19:52:08.6124783Z",
+    "finished_utc": "2026-12-06T19:52:34.7549106Z",
+    "exit_code": 0,
+    "stdout": [
+      "javac exit=0 elapsed=25s errors=0"
+    ]
+  },
+  "gradle": {
+    "cmd": [
+      "bash",
+      ".analysis/tools/verify_build.sh"
+    ],
+    "mode": "workspace-local cache, offline",
+    "started_utc": "2026-12-06T19:52:31.0279013Z",
+    "finished_utc": "2026-12-06T19:52:54.4664528Z",
+    "exit_code": 0,
+    "stdout": [
+      ":compileJava",
+      ":test NO-SOURCE",
+      ":jar",
+      ":build",
+      "BUILD SUCCESSFUL in 22s"
+    ],
+    "known_nonblocking_notice": "Fabric Loom javadoc metadata for fabric-content-registries-v0",
+    "jar": "polinex-src/build/libs/polinex-1.0.0.jar",
+    "jar_sha256": "a4f2c4dce020c9a5086e433f9aac1c8d74f38420d49a539ee1e643cd396d24fb"
+  },
+  "screenshot_sha256": null,
+  "acceptance": {
+    "static_restore": "original d() receiver, null/File guard, array read, SHA-256 provider, builder capacity, per-byte formatting, gate-specific loop continuation and Exception routing reviewed; replay checked native states and selected operand addresses against full compiled method invokes",
+    "build": "full javac and Gradle wrapper build pass, using an existing local cache; empty-cache not tested",
+    "direct_probe": "30 original/rebuilt fixture scenarios; exact return/Exception/operation sequence/diagnostic comparisons; error and custom provider cases, independently hashed actual file bytes",
+    "normal_user_path": "not tested; f() stays unwired",
+    "original_comparison": "isolated file hash, not resolver/cache lifecycle; no client or server"
+  },
+  "next": "Finish the enum resolver remaining -164, -80, and Throwable flow, then independently recover the second startup target before integrating f()."
+}

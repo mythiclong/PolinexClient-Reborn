@@ -26,7 +26,39 @@ public class IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllI
       return IllIIIIIIIllIlIlIllIlIlllllllIlIIlIllIlIlIIIIlIlIllllIIIIIllIllIIlIIIllllIIlllllIIllI.d(a(var0, var1));
    }
 
-   private static native String a(File var0);
+   private static String a(File var0) {
+      // PX-RESTORE R2016: JNIC RVA 0xf8f14. Capture d() once; its zero branch null-checks and also tests isFile().
+      int var1 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d();
+      if (var1 == 0 && var0 == null) {
+         return null;
+      }
+      try {
+         if (!java.util.Objects.requireNonNull(var0).exists() || (var1 == 0 && !var0.isFile())) {
+            return null;
+         }
+      } catch (Exception var8) {
+         // The native handler passes the exception through a(Throwable), which returns the same object, then rethrows it.
+         a(var8);
+         throw var8;
+      }
+
+      try {
+         byte[] var2 = java.nio.file.Files.readAllBytes(var0.toPath());
+         byte[] var3 = java.security.MessageDigest.getInstance("SHA-256").digest(var2);
+         StringBuilder var4 = new StringBuilder(var3.length * 2);
+         for (int var5 = 0; var5 < var3.length; var5++) {
+            var4.append(String.format("%02x", Byte.valueOf(var3[var5])));
+            // Nonzero gate returns after the first formatted byte; zero runs the full digest.
+            if (var1 != 0) {
+               break;
+            }
+         }
+         return var4.toString();
+      } catch (Exception var7) {
+         System.err.println("Error hashing local pathfinder file: " + var7.getMessage());
+         return null;
+      }
+   }
 
    public static native File a(
       IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0
