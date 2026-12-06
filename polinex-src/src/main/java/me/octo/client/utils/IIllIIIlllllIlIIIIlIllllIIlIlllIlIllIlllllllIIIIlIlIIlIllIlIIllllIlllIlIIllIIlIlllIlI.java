@@ -34,9 +34,20 @@ public class IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIl
       IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.remove(var0);
    }
 
-   public static native void a();
+   public static void a() {
+      // PX-RESTORE R2018: 0xaa135; store each new executor before scheduling its original runnable.
+      lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll =
+         java.util.concurrent.Executors.newSingleThreadScheduledExecutor(IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI::lambda$init$0);
+      lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.scheduleAtFixedRate(
+         IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI::b, 0L, 5L, java.util.concurrent.TimeUnit.MINUTES
+      );
+      // The final native call-site instantiates the Function1 but discards it, without registering it.
+      kotlin.jvm.functions.Function1<JsonObject, Unit> var0 = IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI::lambda$init$1;
+   }
 
-   private static native void b();
+   private static void b() {
+      // PX-RESTORE R2018: original 0xab4c8 has only a prologue, epilogue and return.
+   }
 
    public static native void a(JsonObject var0);
 
@@ -80,8 +91,12 @@ public class IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIl
 
    private static native String a(int var0, int var1);
 
-   // PX-FIX W7-6: lambdas declared native in the reference jar (JNIC-nativized class)
-   private static native Thread lambda$init$0(Runnable var0);
+   private static Thread lambda$init$0(Runnable var0) {
+      // PX-RESTORE R2018: 0xb1e0b; the constructor accepts a null runnable and never starts the thread.
+      Thread var1 = new Thread(var0, "polinex-macro-safety");
+      var1.setDaemon(true);
+      return var1;
+   }
 
    private static native Unit lambda$init$1(JsonObject var0);
 

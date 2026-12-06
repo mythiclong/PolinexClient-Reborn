@@ -26,6 +26,8 @@ R2016 restored Pathfinder cache file hashing. With the original gate at zero, it
 
 R2017 restores the Pathfinder cache file resolver, preserving the original gate-specific paths, JSON/Base64 writes, and exception handling. The original and rebuilt methods matched in 86 file/response fixtures and nine injected parse, write, and close failures. Full-tree javac and the local offline Gradle build passed. No live HTTP or Minecraft client was used; startup integration, in-game path execution, and server acceptance remain open. See [R2017](.analysis/evidence/r2017-cache-resolver/manifest.json).
 
+R2018 restores the second static startup call from `Polinex.f()`: it creates a single daemon worker and schedules the original no-op task immediately and every five minutes. Two isolated invocations matched the original thread, scheduling, and executor replacement behavior. Full-tree javac and the local offline Gradle build passed. `f()` is still unwired; this does not establish macro, in-game pathfinding, or server acceptance. See [R2018](.analysis/evidence/r2018-macro-scheduler/manifest.json).
+
 ## R2006: Entity names in raycast filtering
 
 Restored original entity-name extraction and removed two `PXDyn` casts. Whole-tree javac and Gradle build passed; live raycasting remains untested. [Evidence](.analysis/evidence/r2006-raycast-name/manifest.json)

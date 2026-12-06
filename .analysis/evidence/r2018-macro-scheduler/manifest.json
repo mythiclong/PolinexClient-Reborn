@@ -1,0 +1,237 @@
+{
+  "id": "R2018",
+  "source_baseline": "38a79671a82293c05b5c50737dfa68963dd78395",
+  "source_content": {
+    "inputs": [
+      "polinex-src/build.gradle",
+      "polinex-src/settings.gradle",
+      "polinex-src/gradle.properties",
+      "polinex-src/src",
+      "polinex-src/gradle/wrapper",
+      "polinex-src/gradlew",
+      "polinex-src/gradlew.bat"
+    ],
+    "path_count": 1663,
+    "sha256": "9c28abbd559fd5fab1a31aa459f820b5fc25b9bd2bfbff9238590f52dbf6b01f",
+    "method_file": "polinex-src/src/main/java/me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.java",
+    "method_file_sha256": "673fe33ac62984e2c7b3ae0d1d101fabb6750a5e8a72dc55b5727d4422727af4",
+    "digest_format": "git ls-files order; UTF-8 path + NUL + raw SHA-256 of worktree bytes per input, actual checkout bytes"
+  },
+  "original": {
+    "owner": "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI",
+    "jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+    "pe_sha256": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b",
+    "native_methods": [
+      {
+        "method": "a()V",
+        "rva": [
+          "0xaa135",
+          "0xab163"
+        ],
+        "sha256": "da870ad9ae1f3f14f8c2e8a498572ff9565875fdf3aeb530c828e79035a74877",
+        "notes": "0xaa615 creates single-thread executor; 0xaa65b writes field; 0xaa67e reads it; 0xaabfa calls scheduleAtFixedRate with 0L, 5L, MINUTES; 0xab096 instantiates Function1 and drops return; no listener registration; pending exceptions exit."
+      },
+      {
+        "method": "b()V",
+        "rva": [
+          "0xab4c8",
+          "0xab4ce"
+        ],
+        "sha256": "5a96d1fb661d55552184ea24023ae8190bd1523ae1f855a8d671b07143e8b1df",
+        "notes": "No business operations, original machine-native prologue then return."
+      },
+      {
+        "method": "lambda$init$0(Ljava/lang/Runnable;)Ljava/lang/Thread;",
+        "rva": [
+          "0xb1e0b",
+          "0xb1fd9"
+        ],
+        "sha256": "4da88ce45b4fe9722359e4fa6032ae561abeb97139cd866821b018fea86b05a3",
+        "notes": "0xb1ef3 calls Thread constructor with supplied runnable and polinex-macro-safety; 0xb1f27 setDaemon(true); return same unstarted thread."
+      }
+    ],
+    "scheduler_helpers": {
+      "0xab163": "Executors owner",
+      "0xab205": "ScheduledExecutorService field ID",
+      "0xab2c8": "TimeUnit owner",
+      "0xab36a": "TimeUnit.MINUTES field ID",
+      "0xab412": "ScheduledExecutorService.scheduleAtFixedRate method ID"
+    }
+  },
+  "static": {
+    "javap": [
+      {
+        "cmd": [
+          "javap",
+          "-J-Duser.language=en",
+          "-J-Duser.country=US",
+          "-p",
+          "-c",
+          "-s",
+          "-v",
+          "-cp",
+          ".analysis/cracked.jar",
+          "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+        ],
+        "started_utc": "2026-12-06T20:34:46.789617+00:00",
+        "finished_utc": "2026-12-06T20:34:47.309672+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "d0c8cba00ea0bdbddeb832896196bd613b68a3e59a5801377c672f083b60a849"
+      },
+      {
+        "cmd": [
+          "javap",
+          "-J-Duser.language=en",
+          "-J-Duser.country=US",
+          "-p",
+          "-c",
+          "-s",
+          "-v",
+          "-cp",
+          ".analysis/fast-out-r2018-final",
+          "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+        ],
+        "started_utc": "2026-12-06T20:34:47.312223+00:00",
+        "finished_utc": "2026-12-06T20:34:47.778201+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "1406ceda341272ace847f4f571269c8472152b1da6a77241cf1f2d6d7edfdefa"
+      }
+    ],
+    "asserted": "Original descriptors are native. Rebuilt auxiliary body is return only, thread ctor/name/daemon match and a() stores then reads the executor, schedules fixed-rate with exact timing, instantiates unused Function1, and all three method references preserve owner/name."
+  },
+  "direct_probe": {
+    "owner": "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI",
+    "probe_state": "Unmodified original/rebuilt classes; separate JVMs. Probe only shuts down the executors it created.",
+    "source_probe_sha256": "7361368ed2ad18da79937c684d8b4d3b060620a59c181bed43054095b4723ed4",
+    "cwd": ".analysis/tmp-r2018/probe-ed1c93810fd7",
+    "compile": {
+      "cmd": [
+        "javac",
+        "-J-XX:-UsePerfData",
+        "-J-Djava.io.tmpdir=.",
+        "-d",
+        ".",
+        "..\\..\\tools\\R2018MacroSchedulerProbe.java"
+      ],
+      "started_utc": "2026-12-06T20:33:48.515382+00:00",
+      "finished_utc": "2026-12-06T20:33:49.439819+00:00",
+      "exit_code": 0,
+      "stdout": [],
+      "stderr": []
+    },
+    "runs": {
+      "original": {
+        "cmd": [
+          "java",
+          "-XX:-UsePerfData",
+          "-Djava.io.tmpdir=.",
+          "-Xmx192m",
+          "-XX:ActiveProcessorCount=2",
+          "-Duser.home=.",
+          "-XX:ErrorFile=./hs_err_pid%p.log",
+          "--enable-native-access=ALL-UNNAMED",
+          "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED",
+          "-cp",
+          ".;..\\..\\cracked.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+          "R2018MacroSchedulerProbe"
+        ],
+        "started_utc": "2026-12-06T20:33:49.439819+00:00",
+        "finished_utc": "2026-12-06T20:33:49.861748+00:00",
+        "exit_code": 0,
+        "stdout": [
+          "factory null: NEW; daemon; exact name; expected target count",
+          "factory supplied: NEW; daemon; exact name; expected target count",
+          "startup 1: fresh executor; one daemon worker; initial tick completed; fixed rate 5 min; previous executor untouched",
+          "startup 2: fresh executor; one daemon worker; initial tick completed; fixed rate 5 min; previous executor untouched"
+        ],
+        "stderr": []
+      },
+      "rebuilt": {
+        "cmd": [
+          "java",
+          "-XX:-UsePerfData",
+          "-Djava.io.tmpdir=.",
+          "-Xmx192m",
+          "-XX:ActiveProcessorCount=2",
+          "-Duser.home=.",
+          "-XX:ErrorFile=./hs_err_pid%p.log",
+          "--enable-native-access=ALL-UNNAMED",
+          "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED",
+          "-cp",
+          ".;..\\..\\fast-out-r2018-final;..\\..\\cracked.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+          "R2018MacroSchedulerProbe"
+        ],
+        "started_utc": "2026-12-06T20:33:49.861748+00:00",
+        "finished_utc": "2026-12-06T20:33:50.257919+00:00",
+        "exit_code": 0,
+        "stdout": [
+          "factory null: NEW; daemon; exact name; expected target count",
+          "factory supplied: NEW; daemon; exact name; expected target count",
+          "startup 1: fresh executor; one daemon worker; initial tick completed; fixed rate 5 min; previous executor untouched",
+          "startup 2: fresh executor; one daemon worker; initial tick completed; fixed rate 5 min; previous executor untouched"
+        ],
+        "stderr": []
+      }
+    },
+    "pass": true
+  },
+  "full_javac": {
+    "cmd": [
+      "Git Bash",
+      ".analysis/fastjavac.sh"
+    ],
+    "env": {
+      "FASTJAVAC_TAG": "r2018-final"
+    },
+    "started_utc": "2026-12-06T20:31:48.2306584Z",
+    "finished_utc": "2026-12-06T20:32:20.3115675Z",
+    "exit_code": 0,
+    "errors": 0
+  },
+  "offline_gradle": {
+    "cmd": [
+      "Git Bash",
+      ".analysis/tools/verify_build.sh"
+    ],
+    "started_utc": "2026-12-06T20:32:53.3935151Z",
+    "finished_utc": "2026-12-06T20:33:24.1553789Z",
+    "exit_code": 0,
+    "excerpt": [
+      "> Task :compileJava",
+      "> Task :jar",
+      "> Task :test NO-SOURCE",
+      "BUILD SUCCESSFUL in 30s"
+    ]
+  },
+  "stats": {
+    "cmd": [
+      "python",
+      "-B",
+      ".analysis/stats.py"
+    ],
+    "started_utc": "2026-12-06T20:34:48.207612+00:00",
+    "finished_utc": "2026-12-06T20:34:50.780069+00:00",
+    "exit_code": 0,
+    "stdout_sha256": "1537e729e40ccaf174d2f34a03d4cbff0a44efbbc863ef899ce100dd85e3c770",
+    "stdout": [
+      "java_files=1602",
+      "java_lines=1158332",
+      "pxdyn_lines=354",
+      "pxdyn_occurrences=360",
+      "pxfix_markers=7009",
+      "pxfix_stub_throws=0",
+      "decompiler_artifact_throws=0",
+      "native_declarations=214",
+      "native_files=20",
+      "native_decl_like=193"
+    ]
+  },
+  "acceptance": {
+    "static": "three native bodies mapped to compiled descriptors",
+    "direct_original_contrast": "same factory and scheduling assertions; repeated invocation verified; fixture shutdown is not product shutdown",
+    "normal_user_path": "not tested; f not wired; class native initializer and other macro APIs unresolved",
+    "server": "not tested",
+    "screenshots": "not applicable to isolated scheduler probe",
+    "live_http": "none"
+  }
+}
