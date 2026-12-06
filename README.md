@@ -36,6 +36,8 @@ R2021 修复宏状态字符串到枚举的分派。隔离原版对照通过 48 �
 
 R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔离原版对照匹配合法／无效输入、顺序部分写入、状态迁移矩阵、回调顺序和异常传播；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，游戏内宏和寻路未验收。见 [R2022](.analysis/evidence/r2022-macro-json/manifest.json)。
 
+R2023 对齐启动时 ItemParser 的事件注册分支。隔离原版对照使用真实事件总线，验证首次注册两个监听器、重复调用不重复注册、关闭守卫时回写原值，以及注册抛异常后的重试。全树 javac 与本地离线 Gradle 通过。完整客户端启动链仍待接入验收。见 [R2023](.analysis/evidence/r2023-startup-registration/manifest.json)。
+
 ## R2006：实体射线名称
 
 恢复原版实体名称读取并移除两处 `PXDyn`。全树 javac 和 Gradle 构建通过，实机射线未验收。 [R2006](.analysis/evidence/r2006-raycast-name/manifest.json)

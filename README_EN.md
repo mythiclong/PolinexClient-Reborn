@@ -36,6 +36,8 @@ R2021 restores macro status string-to-enum dispatch. Isolated comparison matched
 
 R2022 restores the macro-status JSON entry point, state updates, and notification formatting in Java. Isolated comparison matched the original for valid and invalid input, partial order writes, state transitions, callback ordering, and exception propagation. Full-tree javac and the local offline Gradle build passed. Startup is still unwired, and in-game macros and pathfinding are unverified. See [R2022](.analysis/evidence/r2022-macro-json/manifest.json).
 
+R2023 aligns the ItemParser startup registration branches with the original. Isolated tests used the real event bus to verify two first-call listeners, no duplicate registration, the closed-guard flag write, and retry after a registration exception. Full-tree javac and the local offline Gradle build passed. Full client startup integration remains unverified. See [R2023](.analysis/evidence/r2023-startup-registration/manifest.json).
+
 ## R2006: Entity names in raycast filtering
 
 Restored original entity-name extraction and removed two `PXDyn` casts. Whole-tree javac and Gradle build passed; live raycasting remains untested. [Evidence](.analysis/evidence/r2006-raycast-name/manifest.json)

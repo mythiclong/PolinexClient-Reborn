@@ -1,0 +1,316 @@
+{
+  "id": "R2023",
+  "source_baseline": "229beb48eec433ad025225d9931d1fa46b52ec94",
+  "source_content": {
+    "inputs": [
+      "polinex-src/build.gradle",
+      "polinex-src/settings.gradle",
+      "polinex-src/gradle.properties",
+      "polinex-src/src",
+      "polinex-src/gradle/wrapper",
+      "polinex-src/gradlew",
+      "polinex-src/gradlew.bat"
+    ],
+    "path_count": 1663,
+    "sha256": "28ead43bbb54c68cdcefe03b2ffe773b579e58a5022c384024fac59cc6f72d46",
+    "method_file": "polinex-src/src/main/java/me/octo/client/IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII.java",
+    "method_file_sha256": "8b1c6c34cd12c85df40cc069f71a6ddfed2a37d0f23f1a43a89efb68c345ede6",
+    "digest_format": "git ls-files order; UTF-8 path + NUL + raw SHA-256 of worktree bytes per input, actual checkout bytes",
+    "local_build_file_differs_from_commit": false
+  },
+  "original": {
+    "owner": "me.octo.client.IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII",
+    "method": "d()V",
+    "jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26"
+  },
+  "static": {
+    "prepatch": {
+      "source_baseline": "229beb48eec433ad025225d9931d1fa46b52ec94",
+      "source_path": "polinex-src/src/main/java/me/octo/client/IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII.java",
+      "source_sha256": "a64c217ed28b18882bec88da8bbb3bf00215135ed231e4a5643cbabefc991ccd",
+      "methods": [
+        "d()V",
+        "guard.e()Z",
+        "a(Ljava/lang/Exception;)Ljava/lang/Exception;"
+      ],
+      "probe_state": "none; static kickoff only",
+      "javap": {
+        "singleton_original": {
+          "cmd": [
+            "javap",
+            "-J-XX:-UsePerfData",
+            "-p",
+            "-s",
+            "-c",
+            "-cp",
+            ".analysis/cracked.jar",
+            "me.octo.client.IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII"
+          ],
+          "started_utc": "2026-12-06T21:32:18.143136+00:00",
+          "finished_utc": "2026-12-06T21:32:18.723271+00:00",
+          "exit_code": 0,
+          "stdout_sha256": "a0b19dd355b04e075e0aa19c061f2a8d52d431de7978ba82d7711280e1ae42d2"
+        },
+        "guard_original": {
+          "cmd": [
+            "javap",
+            "-J-XX:-UsePerfData",
+            "-p",
+            "-s",
+            "-c",
+            "-cp",
+            ".analysis/cracked.jar",
+            "me.octo.client.IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+          ],
+          "started_utc": "2026-12-06T21:32:18.733702+00:00",
+          "finished_utc": "2026-12-06T21:32:19.249273+00:00",
+          "exit_code": 0,
+          "stdout_sha256": "9c4595f14a39d5c8819eca37ac7975de90810756405e841bb6e4dc7c7ae38060"
+        },
+        "singleton_rebuilt": {
+          "cmd": [
+            "javap",
+            "-J-XX:-UsePerfData",
+            "-p",
+            "-s",
+            "-c",
+            "-cp",
+            ".analysis/fast-out-r2022-macro-json",
+            "me.octo.client.IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII"
+          ],
+          "started_utc": "2026-12-06T21:32:19.253295+00:00",
+          "finished_utc": "2026-12-06T21:32:19.631973+00:00",
+          "exit_code": 0,
+          "stdout_sha256": "e976bf10898229185eb747231b80c4234c40b74b83ca18dc1d6de7f4862fdfc5"
+        },
+        "guard_rebuilt": {
+          "cmd": [
+            "javap",
+            "-J-XX:-UsePerfData",
+            "-p",
+            "-s",
+            "-c",
+            "-cp",
+            ".analysis/fast-out-r2022-macro-json",
+            "me.octo.client.IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+          ],
+          "started_utc": "2026-12-06T21:32:19.636500+00:00",
+          "finished_utc": "2026-12-06T21:32:19.952898+00:00",
+          "exit_code": 0,
+          "stdout_sha256": "70e99f6990b4da80d6dccf61109c7a1767811fb3a27018219f86c0aa06b9d96e"
+        }
+      }
+    },
+    "final_javap": {
+      "original": {
+        "cmd": [
+          "javap",
+          "-J-XX:-UsePerfData",
+          "-J-Djava.io.tmpdir=.",
+          "-J-Duser.home=.",
+          "-p",
+          "-s",
+          "-c",
+          "-cp",
+          "../../cracked.jar",
+          "me.octo.client.IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII"
+        ],
+        "started_utc": "2026-12-06T21:36:55.460326+00:00",
+        "finished_utc": "2026-12-06T21:36:55.922666+00:00",
+        "exit_code": 0,
+        "stderr": [],
+        "stdout_sha256": "a0b19dd355b04e075e0aa19c061f2a8d52d431de7978ba82d7711280e1ae42d2"
+      },
+      "rebuilt": {
+        "cmd": [
+          "javap",
+          "-J-XX:-UsePerfData",
+          "-J-Djava.io.tmpdir=.",
+          "-J-Duser.home=.",
+          "-p",
+          "-s",
+          "-c",
+          "-cp",
+          "../../fast-out-r2023-startup-d",
+          "me.octo.client.IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII"
+        ],
+        "started_utc": "2026-12-06T21:37:00.253361+00:00",
+        "finished_utc": "2026-12-06T21:37:00.588365+00:00",
+        "exit_code": 0,
+        "stderr": [],
+        "stdout_sha256": "ce46641f9a486badbe5fb90a989437db110d09803020e64cbe6384a3012447e5"
+      }
+    },
+    "original_offsets": {
+      "0-8": "Call guard e(), read registration flag even when guard is closed. Closed goes directly to same-value putstatic at 39.",
+      "11-28": "Open and already set returns without writing; open and clear calls the actual singleton event bus a(Object)V with this.",
+      "31-42": "Store true after successful registration; NoWhenBranchMatchedException identity helper then rethrow. First exception table range only wraps own already-initialized primitive field check and branches."
+    }
+  },
+  "differential": {
+    "owner": "me.octo.client.IlIIlIllIlIIlIIIIIlllIlIIllllIlllIlIIllllIlIIlIlIlIIIIIIIlIllIlIllIIIllIIIIllllIllIII",
+    "method": "d()V",
+    "cwd": ".analysis/tmp-r2023/probe-5899ef528fa0",
+    "agent_source_sha256": "fdedb45f630082ab293812fa1e69038fd61b1752f48d17baf02d3e431a3861c3",
+    "probe_sha256": "9b18e4a7e3b97aa039426e53d84e74ff86af7a69112bddb94542c69178bab178",
+    "agent_compile": {
+      "cmd": [
+        "clang",
+        "-shared",
+        "-O2",
+        "-I${R2023_JDK_INCLUDE}",
+        "-I${R2023_JDK_INCLUDE}/win32",
+        "-o",
+        "watch.dll",
+        "../../tools/r2023_registration_watch.c"
+      ],
+      "started_utc": "2026-12-06T21:36:55.220803+00:00",
+      "finished_utc": "2026-12-06T21:36:55.451120+00:00",
+      "exit_code": 0,
+      "stderr": [],
+      "stdout": []
+    },
+    "runs": {
+      "original": {
+        "cmd": [
+          "java",
+          "@original.args"
+        ],
+        "started_utc": "2026-12-06T21:36:55.928859+00:00",
+        "finished_utc": "2026-12-06T21:37:00.253361+00:00",
+        "exit_code": 0,
+        "stderr": [],
+        "stdout": [
+          "WATCH flag=false",
+          "closed-cold flag=false listeners=0",
+          "WATCH flag=true",
+          "open-cold flag=true listeners=2",
+          "open-repeat flag=true listeners=2",
+          "WATCH flag=true",
+          "closed-after-registration flag=true listeners=2",
+          "guard-open bus exception propagated by identity; flag=false",
+          "WATCH flag=true",
+          "retry-after-failure flag=true listeners=2"
+        ],
+        "argfile_sha256": "d9c10d37869c10bfcc4547d52667b71e52960340269a5e6a950130d2109faf4d",
+        "arg_template": [
+          "-XX:-UsePerfData",
+          "-Djava.io.tmpdir=.",
+          "-Duser.home=.",
+          "-Xmx512m",
+          "-XX:ActiveProcessorCount=2",
+          "--enable-native-access=ALL-UNNAMED",
+          "-XX:ErrorFile=./hs_err_pid%p.log",
+          "-agentpath:./watch.dll",
+          "-cp",
+          "<repository original/rebuilt classes and local Minecraft classpath>",
+          "../../tools/R2023StartupRegistrationProbe.java"
+        ]
+      },
+      "rebuilt": {
+        "cmd": [
+          "java",
+          "@rebuilt.args"
+        ],
+        "started_utc": "2026-12-06T21:37:00.593364+00:00",
+        "finished_utc": "2026-12-06T21:37:04.892155+00:00",
+        "exit_code": 0,
+        "stderr": [],
+        "stdout": [
+          "WATCH flag=false",
+          "closed-cold flag=false listeners=0",
+          "WATCH flag=true",
+          "open-cold flag=true listeners=2",
+          "open-repeat flag=true listeners=2",
+          "WATCH flag=true",
+          "closed-after-registration flag=true listeners=2",
+          "guard-open bus exception propagated by identity; flag=false",
+          "WATCH flag=true",
+          "retry-after-failure flag=true listeners=2"
+        ],
+        "argfile_sha256": "af9a8006829802bc4cdf87c3f2ffd90e900ab66a273862bb466bc4293548abb5",
+        "arg_template": [
+          "-XX:-UsePerfData",
+          "-Djava.io.tmpdir=.",
+          "-Duser.home=.",
+          "-Xmx512m",
+          "-XX:ActiveProcessorCount=2",
+          "--enable-native-access=ALL-UNNAMED",
+          "-XX:ErrorFile=./hs_err_pid%p.log",
+          "-agentpath:./watch.dll",
+          "-cp",
+          "<repository original/rebuilt classes and local Minecraft classpath>",
+          "../../tools/R2023StartupRegistrationProbe.java"
+        ]
+      }
+    },
+    "pass": true,
+    "execution": {
+      "cmd": [
+        "python",
+        "-B",
+        ".analysis/tools/verify_r2023_startup_registration.py"
+      ],
+      "started_utc": "2026-12-06T21:36:55.109740+00:00",
+      "finished_utc": "2026-12-06T21:37:04.901195+00:00",
+      "exit_code": 0
+    }
+  },
+  "full_javac": {
+    "cmd": [
+      "Git Bash",
+      ".analysis/fastjavac.sh"
+    ],
+    "env": {
+      "FASTJAVAC_TAG": "r2023-startup-d"
+    },
+    "started_utc": "2026-12-06T21:34:04.1948028Z",
+    "finished_utc": "2026-12-06T21:34:30.4977648Z",
+    "exit_code": 0,
+    "errors": 0
+  },
+  "offline_gradle": {
+    "cmd": [
+      "Git Bash",
+      ".analysis/tools/verify_build.sh"
+    ],
+    "started_utc": "2026-12-06T21:35:40.2136833Z",
+    "finished_utc": "2026-12-06T21:36:02.4433292Z",
+    "exit_code": 0,
+    "excerpt": [
+      "> Task :compileJava",
+      "> Task :jar",
+      "BUILD SUCCESSFUL in 21s"
+    ]
+  },
+  "stats": {
+    "cmd": [
+      "python",
+      "-B",
+      ".analysis/stats.py"
+    ],
+    "started_utc": "2026-12-06T21:39:23.925389+00:00",
+    "finished_utc": "2026-12-06T21:39:25.993519+00:00",
+    "exit_code": 0,
+    "stdout": [
+      "java_files=1602",
+      "java_lines=1158482",
+      "pxdyn_lines=354",
+      "pxdyn_occurrences=360",
+      "pxfix_markers=7007",
+      "pxfix_stub_throws=0",
+      "decompiler_artifact_throws=0",
+      "native_declarations=211",
+      "native_files=20",
+      "native_decl_like=189"
+    ]
+  },
+  "acceptance": {
+    "probe_state": "No production instrumentation. JVMTI watches only registration flag writes inside d(); fixture uses real singleton and event bus registrations, injects only one synthetic failure and restores the map before retry.",
+    "normal_user_path": "not run; f remains unwired",
+    "server": "not run",
+    "live_http": "none",
+    "screenshots": "not applicable",
+    "user_features_closed": []
+  }
+}
