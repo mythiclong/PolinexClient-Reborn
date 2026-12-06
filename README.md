@@ -28,6 +28,8 @@ R2017 恢复 Pathfinder 缓存文件解析器：保留原版两个门控分支�
 
 R2018 恢复 `Polinex.f()` 的第二个静态启动调用：创建单线程 daemon 执行器，立即执行首轮任务，之后每 5 分钟执行一次；原版周期任务本身不做操作。隔离测试中，两次启动的线程、任务周期和执行器替换行为与原版一致；全树 javac 与本地离线 Gradle 通过。尚未接入 `f()`，这不代表宏、游戏内寻路或服务器功能已验收。见 [R2018](.analysis/evidence/r2018-macro-scheduler/manifest.json)。
 
+R2019 恢复宏状态类的初始化：按原版解出 46 个驻留字符串、分配 46 个惰性缓存槽，并按原顺序填入 15 项宏名映射。隔离冷启动和再次初始化均与原版一致，包括对象身份、状态重置，以及不改写现有执行器和超时值。全树 javac 与本地离线 Gradle 通过。未启动客户端或请求真实网络；宏、寻路与服务器仍未验收。见 [R2019](.analysis/evidence/r2019-macro-initializer/manifest.json)。
+
 ## R2006：实体射线名称
 
 恢复原版实体名称读取并移除两处 `PXDyn`。全树 javac 和 Gradle 构建通过，实机射线未验收。 [R2006](.analysis/evidence/r2006-raycast-name/manifest.json)

@@ -9,13 +9,13 @@ import java.util.concurrent.ScheduledExecutorService;
 import java.util.function.BiConsumer;
 
 public class IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI {
-   private static String IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = "https://api.polinexclient.net/api/macro-status";
+   private static String IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private static long lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = 600000L;
-   private static Map<String, String> IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = new java.util.HashMap<>();
-   private static Map<String, IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = new java.util.concurrent.ConcurrentHashMap<>();
-   private static List<String> IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = new java.util.concurrent.CopyOnWriteArrayList<>();
-   private static Map<String, BiConsumer<IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI, String>> IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = new java.util.concurrent.ConcurrentHashMap<>();
-   private static List<BiConsumer<IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll, IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>> IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = new java.util.concurrent.CopyOnWriteArrayList<>();
+   private static Map<String, String> IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+   private static Map<String, IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+   private static List<String> IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+   private static Map<String, BiConsumer<IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI, String>> IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+   private static List<BiConsumer<IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll, IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>> IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
    private static ScheduledExecutorService lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
    private static volatile boolean IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
    private static volatile long llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
@@ -550,8 +550,96 @@ public class IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIl
       }
    }
 
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
     private static void $jnicClinit() {
+        // PX-RESTORE R2019: [0xb1fd9,0xb487f), two UTF-16 segments, then the native field stores.
+        String[] var0 = new String[46];
+        String[] var1 = {
+         "\350\346\146\131\177\362\024\076\102\370\113\015\015\233\043\203\151\116" +
+         "\340\344\022\016\057\144\212\005\211\174\334\366\220\006\035\362\013\101" +
+         "\220\053\024\315\233\240\270\012\172\303\141\357\316\176\167\343\246\107" +
+         "\260\230\036\134\077\022\277\107\077\344\343\370\276\074\103\332\363\223" +
+         "\333\257\364\377\252\277\014\153\371\052\232\150\222\377\034\067\017\371" +
+         "\020\024\201\157\365\117\013\336\031\313\063\043\366\100\124\236\372\237" +
+         "\031\236\206\274\004\156\054\114\226\013\067\035\055\225\302\303\266\367" +
+         "\334\312\333\016\321\245\363\056\133\373\246\122\332\305\076\256\264\354" +
+         "\021\317\263\216\330\170\336\311\151\013\214\056\146\305\245\145\254\215" +
+         "\014\226\261\364\360\363\310\316\242\021\330\075\352\015\142\311\205\243" +
+         "\225\112\177\144\341\036\121\146\105\013\224\261\325\223\227\263\000\045" +
+         "\300\233\033\014\070\250\274\200\300\223\250\024\325\003\273\040\013\110" +
+         "\143\057\252\210\203\241\326\364\345\235\014\035\246\070\330\036\133\312" +
+         "\305\145\376\270\155\030\323\157\277\117\102\336\060\313\001\071\106\131" +
+         "\055\301\130\301\162\062\175\344\263\321\304\121\013\173\010\377\025\037" +
+         "\361\042\367\376\037\327\006\173\166\030\140\252\311\005\143\120\164\u206d" +
+         "\356\027\040\210\301\263\215\101\311\070\076\107\241\226\321\070\307\376" +
+         "\201\325\003\005\164\136\040\011\005\344\150\240\030\035\335\126\126\015" +
+         "\223\036\001\110\350\031\344\246\165\222\303\367\027\014\165\040\325\201" +
+         "\011\351\332\100\223\204\155\141\016\277\121\051\115\315\310\151\371\315" +
+         "\332\334\115\350\220\002\203\367\020\272\134\361\100\224\035\035\200\302" +
+         "\115\273\044\242\220\252\274\016\164\132\375\300\167\010\027\204\013\313" +
+         "\004\157\363\324\006\371\032\227\134\003\210\021\027\006\052\314\101\375" +
+         "\352\234\311\316\242\021\361\342\271\345\037\025\243\156\370\322\356\012" +
+         "\125\316\170\372\361\176\250\223\217\247\164\354\226\060\266\056\170\037" +
+         "\025\111\272\041\074\274\241\046\060\005\176\175\027\311\146\070\206\341" +
+         "\222\220\133\063\366\172\006\230\335\170\053\225\320\257\152\224\143\246" +
+         "\054\124\070\057\261\346\005\165\005\175\021\102\133\103\005\050\041\255" +
+         "\073\104\012\143\214\037\012\067\021\271\245\216\234\013\110\113\172\362" +
+         "\233\016\061\116\054\375\305\012\240\256\337\343\234\015\140\046\265\354" +
+         "\027\065\154\000\106\252\335\332\230\066\123\240\024\361\150\303\364\001" +
+         "\224\023\055\166\133\140\023\232\247\373\353\216\122\171\125\331\211\305" +
+         "\020\121\170\044\075\220\033\253\030\206\002\166\213\144\144\003\257\015" +
+         "\265\307\310\035\363\136\207\262\372\145\375\260\362\244\065\015\275\053" +
+         "\054\151\234\155\232\003\162\056\351\153\021\015\367\072\040\040\354\145" +
+         "\115\114\111\161\104\213\347",
+         "\222\002\277\214\262\342\066\155\303\112\263\362\322\127\237\056\340\326" +
+         "\151\037\132\204\117\147\240\062\177\350\370\257\250\374\376\361\372\267" +
+         "\162\065\050\350\367\156\111\165\133\252\224\240\110\146\026\302\203\003" +
+         "\137\217\071\073\376\013\203\247"
+        };
+        int[] var2 = {125, 92, 88, 87, 102, 90, 105};
+        int var3 = 0;
+        for (int var4 = 0; var4 < var1.length; var4++) {
+            String var5 = var1[var4];
+            int var6 = var4 == 0 ? 11 : 15;
+            int var7 = var4 == 0 ? 31 : 53;
+            int var8 = 0;
+            while (true) {
+                char[] var9 = var5.substring(var8, var8 + var6).toCharArray();
+                for (int var10 = 0; var10 < var9.length; var10++) {
+                    var9[var10] = (char)(var9[var10] ^ var2[var10 % 7] ^ var7);
+                }
+                var0[var3++] = new String(var9).intern();
+                var8 += var6;
+                if (var8 >= var5.length()) {
+                    break;
+                }
+                var6 = var5.charAt(var8++);
+            }
+        }
+        a = var0;
+        b = new String[46];
+        IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new String("https://api.polinexclient.net/api/macro-status");
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = new java.util.HashMap<>();
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Dwarven Commission Macro"), new String("Dwarven Commission Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Glacite Commission Macro"), new String("Glacite Commission Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Powder Macro"), new String("Powder Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Sludge Macro"), new String("Sludge Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Tunnel Miner"), new String("Glacite Tunnels Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Gemstone Macro"), new String("Gemstone Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Mithril Macro"), new String("Mithril Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Obsidian Macro"), new String("Obsidian Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Ore Macro"), new String("Dwarven Ore Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("End Stone Macro"), new String("Endstone Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Galatea Tree Macro"), new String("Galatea Tree Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Berry Macro"), new String("Berry Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Berberis Macro"), new String("Berberis Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Ghost Macro"), new String("Ghost Ping"));
+        IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(new String("Zealot Macro"), new String("Zealot Ping"));
+        lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = new java.util.concurrent.ConcurrentHashMap<>();
+        IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = new java.util.concurrent.CopyOnWriteArrayList<>();
+        IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = new java.util.concurrent.ConcurrentHashMap<>();
+        IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = new java.util.concurrent.CopyOnWriteArrayList<>();
+        IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = false;
+        llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = 0L;
     }
 
     // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)

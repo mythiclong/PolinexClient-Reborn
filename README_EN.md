@@ -28,6 +28,8 @@ R2017 restores the Pathfinder cache file resolver, preserving the original gate-
 
 R2018 restores the second static startup call from `Polinex.f()`: it creates a single daemon worker and schedules the original no-op task immediately and every five minutes. Two isolated invocations matched the original thread, scheduling, and executor replacement behavior. Full-tree javac and the local offline Gradle build passed. `f()` is still unwired; this does not establish macro, in-game pathfinding, or server acceptance. See [R2018](.analysis/evidence/r2018-macro-scheduler/manifest.json).
 
+R2019 restores the macro-status class initializer: it decodes 46 interned strings, allocates a 46-slot lazy cache, and installs 15 macro aliases in the original order. Isolated cold initialization and reflective re-entry matched the original, including object identity, state resets, and preservation of the executor and timeout. Full-tree javac and the local offline Gradle build passed. No client or live network was used; macro, pathfinding, and server acceptance remain open. See [R2019](.analysis/evidence/r2019-macro-initializer/manifest.json).
+
 ## R2006: Entity names in raycast filtering
 
 Restored original entity-name extraction and removed two `PXDyn` casts. Whole-tree javac and Gradle build passed; live raycasting remains untested. [Evidence](.analysis/evidence/r2006-raycast-name/manifest.json)
