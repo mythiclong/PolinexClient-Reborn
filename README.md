@@ -34,6 +34,8 @@ R2020 将宏状态的 JNI 字符串解码器重建为 Java。静态核对覆盖�
 
 R2021 修复宏状态字符串到枚举的分派。隔离原版对照通过 48 个用例，覆盖状态枚举、土耳其语大小写、哈希碰撞及守卫分支；全树 javac 与本地离线 Gradle 通过。JSON 状态更新和游戏内功能仍未验收。见 [R2021](.analysis/evidence/r2021-macro-status-parser/manifest.json)。
 
+R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔离原版对照匹配合法／无效输入、顺序部分写入、状态迁移矩阵、回调顺序和异常传播；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，游戏内宏和寻路未验收。见 [R2022](.analysis/evidence/r2022-macro-json/manifest.json)。
+
 ## R2006：实体射线名称
 
 恢复原版实体名称读取并移除两处 `PXDyn`。全树 javac 和 Gradle 构建通过，实机射线未验收。 [R2006](.analysis/evidence/r2006-raycast-name/manifest.json)

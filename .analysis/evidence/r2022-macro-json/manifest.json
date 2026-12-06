@@ -1,0 +1,435 @@
+{
+  "id": "R2022",
+  "source_baseline": "0e1b544bdddb7ee7d1a54dcaf5d14a4ef90f881f",
+  "source_content": {
+    "inputs": [
+      "polinex-src/build.gradle",
+      "polinex-src/settings.gradle",
+      "polinex-src/gradle.properties",
+      "polinex-src/src",
+      "polinex-src/gradle/wrapper",
+      "polinex-src/gradlew",
+      "polinex-src/gradlew.bat"
+    ],
+    "path_count": 1663,
+    "sha256": "d1407547056febaef4bab4f880c658efdb4cb8742f52984af309ca29fefcee50",
+    "method_file": "polinex-src/src/main/java/me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.java",
+    "method_file_sha256": "6deee1f38bd50a01bc6c809d58593ceaae490488d646141bfdcc3cb884579f82",
+    "digest_format": "git ls-files order; UTF-8 path + NUL + raw SHA-256 of worktree bytes per input, actual checkout bytes",
+    "local_build_file_differs_from_commit": false
+  },
+  "original": {
+    "owner": "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI",
+    "descriptors": [
+      "(Lcom/google/gson/JsonObject;)V",
+      "(Lcom/google/gson/JsonObject;)Lkotlin/Unit;",
+      "(Lme/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Ljava/lang/String;"
+    ],
+    "jar_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+    "pe_sha256": "0319c4f2c967e3c9c4bcc13863947b07797fd4dc1b3dd046d6eeeafef09db42b"
+  },
+  "static": {
+    "javap": {
+      "original": {
+        "cmd": [
+          "javap",
+          "-J-XX:-UsePerfData",
+          "-J-Djava.io.tmpdir=.",
+          "-J-Duser.home=.",
+          "-p",
+          "-s",
+          "-c",
+          "-cp",
+          "..\\..\\cracked.jar",
+          "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+        ],
+        "started_utc": "2026-12-06T21:29:16.606214+00:00",
+        "finished_utc": "2026-12-06T21:29:16.992502+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "7861d705ab34291ce05b282d0864ce2d76caa0b7ca8b3b108d8fe092ecd1ddc2",
+        "stderr": [],
+        "descriptor_native_flags": {
+          "(Lcom/google/gson/JsonObject;)V": true,
+          "(Lcom/google/gson/JsonObject;)Lkotlin/Unit;": true,
+          "(Lme/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Ljava/lang/String;": true
+        }
+      },
+      "rebuilt": {
+        "cmd": [
+          "javap",
+          "-J-XX:-UsePerfData",
+          "-J-Djava.io.tmpdir=.",
+          "-J-Duser.home=.",
+          "-p",
+          "-s",
+          "-c",
+          "-cp",
+          "..\\..\\fast-out-r2022-macro-json",
+          "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+        ],
+        "started_utc": "2026-12-06T21:29:19.262699+00:00",
+        "finished_utc": "2026-12-06T21:29:19.613001+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "a9cf1ebfb19d9a784a1fbc74559e253f6a5f5b8d06e95202bacce61ce7018ce2",
+        "stderr": [],
+        "descriptor_native_flags": {
+          "(Lcom/google/gson/JsonObject;)V": false,
+          "(Lcom/google/gson/JsonObject;)Lkotlin/Unit;": false,
+          "(Lme/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Ljava/lang/String;": false
+        }
+      }
+    },
+    "native": {
+      "a(JsonObject)": {
+        "rva_start": "0xab4ce",
+        "rva_stop_exclusive": "0xad94c",
+        "routine_bytes_sha256": "96544b52e2c827dfdeacea41a5be3f56d4d760d3aacce3564ab3491a859e5947",
+        "cmd": [
+          "llvm-objdump",
+          "-d",
+          "--no-show-raw-insn",
+          "--start-address=0x1800ab4ce",
+          "--stop-address=0x1800ad94c",
+          ".analysis/artifacts/jnic-windows-x64.static-pe.bin"
+        ],
+        "started_utc": "2026-12-06T21:29:46.660297+00:00",
+        "finished_utc": "2026-12-06T21:29:46.706435+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "41accc25796f0e22095946fcde5af562e805143827ee5749263ea15e4cce8b91",
+        "instructions": 2169
+      },
+      "a(record)": {
+        "rva_start": "0xb11d2",
+        "rva_stop_exclusive": "0xb1a4c",
+        "routine_bytes_sha256": "c6323803e873b5ef091ad20d2910b20982fbd45194a647a4550b53aedae7027a",
+        "cmd": [
+          "llvm-objdump",
+          "-d",
+          "--no-show-raw-insn",
+          "--start-address=0x1800b11d2",
+          "--stop-address=0x1800b1a4c",
+          ".analysis/artifacts/jnic-windows-x64.static-pe.bin"
+        ],
+        "started_utc": "2026-12-06T21:29:46.706435+00:00",
+        "finished_utc": "2026-12-06T21:29:46.743590+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "9768a54effb589262527aab05bd84b0af45c482a5a0b4ad89309ed52f4bb9255",
+        "instructions": 485
+      },
+      "lambda$init$1": {
+        "rva_start": "0xb1a4c",
+        "rva_stop_exclusive": "0xb1e0b",
+        "routine_bytes_sha256": "affa0bcc40bdc64f1dedc3a7cfd9b19b286cde8ec49fd40bc22c49596c2352a4",
+        "cmd": [
+          "llvm-objdump",
+          "-d",
+          "--no-show-raw-insn",
+          "--start-address=0x1800b1a4c",
+          "--stop-address=0x1800b1e0b",
+          ".analysis/artifacts/jnic-windows-x64.static-pe.bin"
+        ],
+        "started_utc": "2026-12-06T21:29:46.743590+00:00",
+        "finished_utc": "2026-12-06T21:29:46.783284+00:00",
+        "exit_code": 0,
+        "stdout_sha256": "3004017a6f5a3bf6531322221c6c1a8692b61cc639d0c2ff1008b24cd551a064",
+        "instructions": 258
+      },
+      "formatter_literals": {
+        "member_b": "b",
+        "member_name": "name",
+        "separator": " \u00a77\u2014 ",
+        "concat_recipe": "\u0001\u0001\u0001\u0001",
+        "description_field": "lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI"
+      }
+    },
+    "observations": {
+      "lambda$init$1": "JsonObject.get(\"type\"); missing returns Unit; compare coerced string by exact UTF-16 contents; matching calls a(JsonObject). Pending exceptions exit immediately.",
+      "a(JsonObject)": "Guard missing macros; optional order copied before data parsing; stage into a HashMap after Gson reads id/displayName/status/statusDescription in order. Set clock; first merge putAll before setting initialized; later merge per staged HashMap entry and publish before notifications. Existing changed non-SAFE statuses trigger global listeners and then callbacks whose alias value matches the ID. No catch/rollback.",
+      "a(record)": "Read status, invoke b() color followed by name(), then the fixed separator and description field. Managed output explicitly uses original labels because original enum constructor names differ from the rebuilt obfuscated Java identifiers; no global Enum.name change."
+    },
+    "static_and_dynamic_split": "Native range/selector anchors plus original JVMTI Java call trace and differential state probes; not exhaustive verification of native flattening states or concurrent interference."
+  },
+  "differential": {
+    "owner": "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI",
+    "methods": [
+      "(Lcom/google/gson/JsonObject;)V",
+      "(Lcom/google/gson/JsonObject;)Lkotlin/Unit;",
+      "(Lme/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Ljava/lang/String;"
+    ],
+    "cwd": ".analysis/tmp-r2022/probe-63acbe61f59c",
+    "cases": {
+      "R2022MacroNotificationProbe.java": {
+        "probe_sha256": "df9673d7f9fbaee838e9342268666635a21baf1a218949f9ab6548b77f5066a8",
+        "runs": {
+          "original": {
+            "cmd": [
+              "java",
+              "-XX:-UsePerfData",
+              "-Djava.io.tmpdir=.",
+              "-Duser.home=.",
+              "-Xmx192m",
+              "-XX:ErrorFile=./hs_err_pid%p.log",
+              "--enable-native-access=ALL-UNNAMED",
+              "-cp",
+              "..\\..\\cracked.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+              "..\\..\\tools\\R2022MacroNotificationProbe.java",
+              "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+            ],
+            "started_utc": "2026-12-06T21:29:16.993505+00:00",
+            "finished_utc": "2026-12-06T21:29:18.217202+00:00",
+            "exit_code": 0,
+            "stdout": [
+              "fresh -> safe result=ok events=[] time=true",
+              "fresh -> risky result=ok events=[] time=true",
+              "fresh -> unsafe result=ok events=[] time=true",
+              "fresh -> unknown result=ok events=[] time=true",
+              "safe -> safe result=ok events=[] time=true",
+              "safe -> risky result=ok events=[all:0:published=true:init=true:clock=true, all2:0, alias:1:\\u00a7eRISKY \\u00a77\\u2014 now] time=true",
+              "safe -> unsafe result=ok events=[all:0:published=true:init=true:clock=true, all2:0, alias:2:\\u00a7cUNSAFE \\u00a77\\u2014 now] time=true",
+              "safe -> unknown result=ok events=[all:0:published=true:init=true:clock=true, all2:0, alias:3:\\u00a77UNKNOWN \\u00a77\\u2014 now] time=true",
+              "risky -> safe result=ok events=[] time=true",
+              "risky -> risky result=ok events=[] time=true",
+              "risky -> unsafe result=ok events=[all:1:published=true:init=true:clock=true, all2:1, alias:2:\\u00a7cUNSAFE \\u00a77\\u2014 now] time=true",
+              "risky -> unknown result=ok events=[all:1:published=true:init=true:clock=true, all2:1, alias:3:\\u00a77UNKNOWN \\u00a77\\u2014 now] time=true",
+              "unsafe -> safe result=ok events=[] time=true",
+              "unsafe -> risky result=ok events=[all:2:published=true:init=true:clock=true, all2:2, alias:1:\\u00a7eRISKY \\u00a77\\u2014 now] time=true",
+              "unsafe -> unsafe result=ok events=[] time=true",
+              "unsafe -> unknown result=ok events=[all:2:published=true:init=true:clock=true, all2:2, alias:3:\\u00a77UNKNOWN \\u00a77\\u2014 now] time=true",
+              "unknown -> safe result=ok events=[] time=true",
+              "unknown -> risky result=ok events=[all:3:published=true:init=true:clock=true, all2:3, alias:1:\\u00a7eRISKY \\u00a77\\u2014 now] time=true",
+              "unknown -> unsafe result=ok events=[all:3:published=true:init=true:clock=true, all2:3, alias:2:\\u00a7cUNSAFE \\u00a77\\u2014 now] time=true",
+              "unknown -> unknown result=ok events=[] time=true",
+              "absent -> safe result=ok events=[] time=true",
+              "absent -> risky result=ok events=[] time=true",
+              "absent -> unsafe result=ok events=[] time=true",
+              "absent -> unknown result=ok events=[] time=true",
+              "listener throw result=java.lang.IllegalStateException:global fixture events=[all:0:published=true:init=true:clock=true] time=true",
+              "alias throw result=java.lang.IllegalArgumentException:alias fixture events=[all:0:published=true:init=true:clock=true, all2:0, alias:1:\\u00a7eRISKY \\u00a77\\u2014 new] time=true",
+              "desc= result=ok events=[all:0:published=true:init=true:clock=true, all2:0, alias:2:\\u00a7cUNSAFE \\u00a77\\u2014 ]",
+              "desc=  result=ok events=[all:0:published=true:init=true:clock=true, all2:0, alias:2:\\u00a7cUNSAFE \\u00a77\\u2014  ]",
+              "desc=  tabs\\u0009 result=ok events=[all:0:published=true:init=true:clock=true, all2:0, alias:2:\\u00a7cUNSAFE \\u00a77\\u2014   tabs\\u0009]",
+              "desc=\\u00a7cX result=ok events=[all:0:published=true:init=true:clock=true, all2:0, alias:2:\\u00a7cUNSAFE \\u00a77\\u2014 \\u00a7cX]",
+              "desc=\\u2014 result=ok events=[all:0:published=true:init=true:clock=true, all2:0, alias:2:\\u00a7cUNSAFE \\u00a77\\u2014 \\u2014]",
+              "case-insensitive-id=ok events=[]",
+              "duplicate-alias=ok events=[all:0:published=true:init=true:clock=true, all2:0, alias:2:\\u00a7cUNSAFE \\u00a77\\u2014 new, alternate:2] alias-order=[Powder Macro, Alternate]",
+              "first-putAll=ok events=[putAll-init=false:clock=true] final-init=true",
+              "formatter:0:\\u00a7aSAFE \\u00a77\\u2014 null",
+              "formatter:0:\\u00a7aSAFE \\u00a77\\u2014 ",
+              "formatter:0:\\u00a7aSAFE \\u00a77\\u2014 unicode \\u03b1",
+              "formatter:1:\\u00a7eRISKY \\u00a77\\u2014 null",
+              "formatter:1:\\u00a7eRISKY \\u00a77\\u2014 ",
+              "formatter:1:\\u00a7eRISKY \\u00a77\\u2014 unicode \\u03b1",
+              "formatter:2:\\u00a7cUNSAFE \\u00a77\\u2014 null",
+              "formatter:2:\\u00a7cUNSAFE \\u00a77\\u2014 ",
+              "formatter:2:\\u00a7cUNSAFE \\u00a77\\u2014 unicode \\u03b1",
+              "formatter:3:\\u00a77UNKNOWN \\u00a77\\u2014 null",
+              "formatter:3:\\u00a77UNKNOWN \\u00a77\\u2014 ",
+              "formatter:3:\\u00a77UNKNOWN \\u00a77\\u2014 unicode \\u03b1"
+            ],
+            "stderr": []
+          },
+          "rebuilt": {
+            "cmd": [
+              "java",
+              "-XX:-UsePerfData",
+              "-Djava.io.tmpdir=.",
+              "-Duser.home=.",
+              "-Xmx192m",
+              "-XX:ErrorFile=./hs_err_pid%p.log",
+              "--enable-native-access=ALL-UNNAMED",
+              "-cp",
+              "..\\..\\fast-out-r2022-macro-json;..\\..\\cracked.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+              "..\\..\\tools\\R2022MacroNotificationProbe.java",
+              "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+            ],
+            "started_utc": "2026-12-06T21:29:19.616038+00:00",
+            "finished_utc": "2026-12-06T21:29:20.771099+00:00",
+            "exit_code": 0,
+            "stderr": [],
+            "stdout_sha256_of_lf_joined_lines": "736344e06703112182d13606a5398b1ef22966c4f1ca6a6d02891043b9ba2064"
+          }
+        },
+        "differences": []
+      },
+      "R2022MacroJsonProbe.java": {
+        "probe_sha256": "e2c6aa8a5ff2e3a008b05a712c578319333c55fd925a338108b9f9252afe5452",
+        "runs": {
+          "original": {
+            "cmd": [
+              "java",
+              "-XX:-UsePerfData",
+              "-Djava.io.tmpdir=.",
+              "-Duser.home=.",
+              "-Xmx192m",
+              "-XX:ErrorFile=./hs_err_pid%p.log",
+              "--enable-native-access=ALL-UNNAMED",
+              "-cp",
+              "..\\..\\cracked.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+              "..\\..\\tools\\R2022MacroJsonProbe.java",
+              "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+            ],
+            "started_utc": "2026-12-06T21:29:18.217202+00:00",
+            "finished_utc": "2026-12-06T21:29:19.262699+00:00",
+            "exit_code": 0,
+            "stdout": [
+              "missing => kotlin.Unit",
+              "null => java.lang.ClassCastException: class com.google.gson.JsonNull cannot be cast to class com.google.gson.JsonArray (com.google.gson.JsonNull and com.google.gson.JsonArray are in unnamed module of loader 'app')",
+              "wrong-container => java.lang.ClassCastException: class com.google.gson.JsonPrimitive cannot be cast to class com.google.gson.JsonArray (com.google.gson.JsonPrimitive and com.google.gson.JsonArray are in unnamed module of loader 'app')",
+              "empty => kotlin.Unit",
+              "  IlIIlllIllII true",
+              "  llIllIllIlll timestamp-within-call",
+              "object-empty => java.lang.ClassCastException: class com.google.gson.JsonObject cannot be cast to class com.google.gson.JsonArray (com.google.gson.JsonObject and com.google.gson.JsonArray are in unnamed module of loader 'app')",
+              "item-empty => java.lang.NullPointerException: null",
+              "item-scalar => java.lang.IllegalStateException: Not a JSON Object: 7",
+              "item-id => java.lang.NullPointerException: null",
+              "item-status => java.lang.IllegalStateException: Not a JSON Object: \"one\"",
+              "item-order => java.lang.IllegalStateException: Not a JSON Object: \"two\"",
+              "valid-alone => kotlin.Unit",
+              "  lIIIlIIlIIIl {one=(one,One,enum/3,Info)}",
+              "  IlIIlllIllII true",
+              "  llIllIllIlll timestamp-within-call",
+              "valid-empty-order => kotlin.Unit",
+              "  lIIIlIIlIIIl {one=(one,One,enum/3,Info)}",
+              "  IlIIlllIllII true",
+              "  llIllIllIlll timestamp-within-call",
+              "valid-object-order => kotlin.Unit",
+              "  lIIIlIIlIIIl {one=(one,One,enum/3,Info)}",
+              "  IIIlIlIIlIII [one]",
+              "  IlIIlllIllII true",
+              "  llIllIllIlll timestamp-within-call",
+              "duplicate-order => kotlin.Unit",
+              "  lIIIlIIlIIIl {one=(one,One,enum/3,Info)}",
+              "  IIIlIlIIlIII [one,one,missing]",
+              "  IlIIlllIllII true",
+              "  llIllIllIlll timestamp-within-call",
+              "description-absent => java.lang.NullPointerException: null",
+              "description-null => java.lang.UnsupportedOperationException: JsonNull",
+              "order-missing-macro => java.lang.NullPointerException: null",
+              "mixed-items => java.lang.NullPointerException: null",
+              "macro-alias => kotlin.Unit",
+              "order-only => kotlin.Unit",
+              "wrong-type => kotlin.Unit",
+              "callback-no-type => kotlin.Unit",
+              "callback-null-type => java.lang.UnsupportedOperationException: JsonNull",
+              "callback-array-type => kotlin.Unit",
+              "  lIIIlIIlIIIl {one=(one,One,enum/0,Info)}",
+              "  IlIIlllIllII true",
+              "  llIllIllIlll timestamp-within-call",
+              "callback-empty-array-type => java.lang.IllegalStateException: Array must have size 1, but has size 0",
+              "callback-object-type => java.lang.UnsupportedOperationException: JsonObject",
+              "callback-numeric-type => kotlin.Unit",
+              "duplicate-id => kotlin.Unit",
+              "  lIIIlIIlIIIl {one=(one,Second,enum/1,Y)}",
+              "  IlIIlllIllII true",
+              "  llIllIllIlll timestamp-within-call",
+              "gson-coercions => kotlin.Unit",
+              "  lIIIlIIlIIIl {7=(7,4,enum/2,false)}",
+              "  IIIlIlIIlIII [true]",
+              "  IlIIlllIllII true",
+              "  llIllIllIlll timestamp-within-call",
+              "order-null => java.lang.ClassCastException: class com.google.gson.JsonNull cannot be cast to class com.google.gson.JsonArray (com.google.gson.JsonNull and com.google.gson.JsonArray are in unnamed module of loader 'app')",
+              "order-valid-then-malformed => java.lang.NullPointerException: null",
+              "order-published-before-macros-fault => java.lang.ClassCastException: class com.google.gson.JsonNull cannot be cast to class com.google.gson.JsonArray (com.google.gson.JsonNull and com.google.gson.JsonArray are in unnamed module of loader 'app')",
+              "  IIIlIlIIlIII [one]",
+              "direct-null => java.lang.NullPointerException: null"
+            ],
+            "stderr": []
+          },
+          "rebuilt": {
+            "cmd": [
+              "java",
+              "-XX:-UsePerfData",
+              "-Djava.io.tmpdir=.",
+              "-Duser.home=.",
+              "-Xmx192m",
+              "-XX:ErrorFile=./hs_err_pid%p.log",
+              "--enable-native-access=ALL-UNNAMED",
+              "-cp",
+              "..\\..\\fast-out-r2022-macro-json;..\\..\\cracked.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.3.20\\ed866de74ad3d49086a27bbd75952cd186479436\\kotlin-stdlib-2.3.20.jar;..\\..\\..\\.gradle-home\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.13.2\\48b8230771e573b54ce6e867a9001e75977fe78e\\gson-2.13.2.jar",
+              "..\\..\\tools\\R2022MacroJsonProbe.java",
+              "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+            ],
+            "started_utc": "2026-12-06T21:29:20.772097+00:00",
+            "finished_utc": "2026-12-06T21:29:21.914461+00:00",
+            "exit_code": 0,
+            "stderr": [],
+            "stdout_sha256_of_lf_joined_lines": "1069226132ef99089cbe3a573736312830e59bdc9e3d1b6499d39b473ee92f00"
+          }
+        },
+        "differences": []
+      }
+    },
+    "pass": true,
+    "execution": {
+      "cmd": [
+        "python",
+        "-B",
+        ".analysis/tools/verify_r2022_macro_json.py"
+      ],
+      "started_utc": "2026-12-06T21:29:16.482717+00:00",
+      "finished_utc": "2026-12-06T21:29:21.921794+00:00",
+      "exit_code": 0
+    }
+  },
+  "void": [
+    "JDI sessions produced no usable events and are superseded by local JVMTI and direct fixtures.",
+    "First tracked runners omitted the required fixture owner argument; rerun fixed it. Formatter fixture initially called getEnumConstants, which is not supported by the original obfuscated enum; rerun used ACC_ENUM fields and ordinal order."
+  ],
+  "full_javac": {
+    "cmd": [
+      "Git Bash",
+      ".analysis/fastjavac.sh"
+    ],
+    "env": {
+      "FASTJAVAC_TAG": "r2022-macro-json"
+    },
+    "started_utc": "2026-12-06T21:25:30.7799946Z",
+    "finished_utc": "2026-12-06T21:25:57.8853973Z",
+    "exit_code": 0,
+    "errors": 0
+  },
+  "offline_gradle": {
+    "cmd": [
+      "Git Bash",
+      ".analysis/tools/verify_build.sh"
+    ],
+    "started_utc": "2026-12-06T21:26:52.2022740Z",
+    "finished_utc": "2026-12-06T21:27:15.6685163Z",
+    "exit_code": 0,
+    "excerpt": [
+      "> Task :compileJava",
+      "> Task :jar",
+      "BUILD SUCCESSFUL in 23s"
+    ]
+  },
+  "stats": {
+    "cmd": [
+      "python",
+      "-B",
+      ".analysis/stats.py"
+    ],
+    "started_utc": "2026-12-06T21:30:22.544676+00:00",
+    "finished_utc": "2026-12-06T21:30:25.503486+00:00",
+    "exit_code": 0,
+    "stdout": [
+      "java_files=1602",
+      "java_lines=1158472",
+      "pxdyn_lines=354",
+      "pxdyn_occurrences=360",
+      "pxfix_markers=7007",
+      "pxfix_stub_throws=0",
+      "decompiler_artifact_throws=0",
+      "native_declarations=211",
+      "native_files=20",
+      "native_decl_like=189"
+    ]
+  },
+  "acceptance": {
+    "probe_state": "No probes in production source. Isolated Java probes on original and rebuilt JVMs; reflectively replace/reset only fixture-local maps/listeners and observe exact call order and state.",
+    "normal_user_path": "not run; f remains unwired, discarded Function1 preserved",
+    "server": "not run",
+    "live_http": "none",
+    "screenshots": "not applicable",
+    "user_features_closed": []
+  }
+}

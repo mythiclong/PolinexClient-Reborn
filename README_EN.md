@@ -34,6 +34,8 @@ R2020 replaces the macro-status JNI string decoder with Java. Static replay chec
 
 R2021 restores macro status string-to-enum dispatch. Isolated comparison matched the original in 48 cases covering status values, Turkish case conversion, a hash collision, and the guard branch. Full-tree javac and the local offline Gradle build passed. JSON status updates and in-game features are still unverified. See [R2021](.analysis/evidence/r2021-macro-status-parser/manifest.json).
 
+R2022 restores the macro-status JSON entry point, state updates, and notification formatting in Java. Isolated comparison matched the original for valid and invalid input, partial order writes, state transitions, callback ordering, and exception propagation. Full-tree javac and the local offline Gradle build passed. Startup is still unwired, and in-game macros and pathfinding are unverified. See [R2022](.analysis/evidence/r2022-macro-json/manifest.json).
+
 ## R2006: Entity names in raycast filtering
 
 Restored original entity-name extraction and removed two `PXDyn` casts. Whole-tree javac and Gradle build passed; live raycasting remains untested. [Evidence](.analysis/evidence/r2006-raycast-name/manifest.json)

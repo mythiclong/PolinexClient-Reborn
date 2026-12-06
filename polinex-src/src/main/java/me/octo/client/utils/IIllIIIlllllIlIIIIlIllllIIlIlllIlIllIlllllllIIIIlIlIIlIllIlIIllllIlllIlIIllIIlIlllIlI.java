@@ -49,7 +49,60 @@ public class IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIl
       // PX-RESTORE R2018: original 0xab4c8 has only a prologue, epilogue and return.
    }
 
-   public static native void a(JsonObject var0);
+   public static void a(JsonObject var0) {
+      // PX-RESTORE R2022: 0xab4ce. An order update is committed before record parsing.
+      if (!java.util.Objects.requireNonNull(var0).has("macros")) {
+         return;
+      }
+      if (var0.has("order")) {
+         java.util.ArrayList<String> var1 = new java.util.ArrayList<>();
+         for (com.google.gson.JsonElement var2 : var0.getAsJsonArray("order")) {
+            var1.add(java.util.Objects.requireNonNull(var2.getAsJsonObject().get("macro")).getAsString());
+         }
+         IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.clear();
+         IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.addAll(var1);
+      }
+      java.util.HashMap<String, llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var3 = new java.util.HashMap<>();
+      for (com.google.gson.JsonElement var4 : var0.getAsJsonArray("macros")) {
+         JsonObject var5 = var4.getAsJsonObject();
+         String var6 = java.util.Objects.requireNonNull(var5.get("id")).getAsString();
+         String var7 = java.util.Objects.requireNonNull(var5.get("displayName")).getAsString();
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var8 = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b(java.util.Objects.requireNonNull(var5.get("status")).getAsString());
+         String var9 = java.util.Objects.requireNonNull(var5.get("statusDescription")).getAsString();
+         var3.put(var6, new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(var6, var7, var8, var9));
+      }
+      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = System.currentTimeMillis();
+      if (!IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII) {
+         lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.putAll(var3);
+         IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = true;
+         return;
+      }
+      for (Map.Entry<String, llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var10 : var3.entrySet()) {
+         String var11 = var10.getKey();
+         llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var12 = var10.getValue();
+         llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var13 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.get(var11);
+         lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.put(var11, var12);
+         if (var13 == null) {
+            continue;
+         }
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var14 = var13.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var15 = var12.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         if (var15 == var14 || var15 == IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+            continue;
+         }
+         for (BiConsumer<llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> var16 : IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) {
+            java.util.Objects.requireNonNull(var16).accept(var12, var14);
+         }
+         for (Map.Entry<String, String> var17 : IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.entrySet()) {
+            if (var11.equals(var17.getValue())) {
+               BiConsumer<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI, String> var18 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.get(var17.getKey());
+               if (var18 != null) {
+                  var18.accept(var15, a(var12));
+               }
+            }
+         }
+      }
+   }
 
    public static native void a(String var0);
 
@@ -81,9 +134,18 @@ public class IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIl
 
    public static native boolean e();
 
-   private static native String a(
-      IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0
-   );
+   private static String a(llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0) {
+      // PX-RESTORE R2022: 0xb11d2. The original enum names are independent of obfuscated field names.
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var1 = java.util.Objects.requireNonNull(var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
+      String var2 = var1.b();
+      String var3 = switch (var1.ordinal()) {
+         case 0 -> "SAFE";
+         case 1 -> "RISKY";
+         case 2 -> "UNSAFE";
+         default -> "UNKNOWN";
+      };
+      return var2 + var3 + " \u00a77\u2014 " + var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+   }
 
    private static Exception a(Exception var0) {
       return var0;
@@ -135,7 +197,14 @@ public class IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIl
       return var1;
    }
 
-   private static native Unit lambda$init$1(JsonObject var0);
+   private static Unit lambda$init$1(JsonObject var0) {
+      // PX-RESTORE R2022: 0xb1a4c. Missing is distinct from an explicit Gson JsonNull.
+      com.google.gson.JsonElement var1 = java.util.Objects.requireNonNull(var0).get("type");
+      if (var1 != null && "macro_safety_update".equals(var1.getAsString())) {
+         a(var0);
+      }
+      return Unit.INSTANCE;
+   }
 
    static {
       JNICLoader.init();
