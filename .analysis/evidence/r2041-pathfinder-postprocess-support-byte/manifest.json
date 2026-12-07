@@ -1,0 +1,224 @@
+{
+  "id": "R2041",
+  "baseline": {
+    "git_head": "3123e25937f1ddfa07a73c69cf80c4e3cc060452",
+    "src_tree_sha256": "eab54e21ca54bc61664fb25e3e35eb52ec97aa08efef42799a2f216f8b517a84",
+    "src_fingerprint_format": "Sorted src paths relative to polinex-src, UTF-8 path + NUL + binary SHA-256 per file",
+    "tested_final_solver_sha256": "3759a013bb1c14b4eb26deb495bf3e714119a4e55f40dc7a77a35c851026b234",
+    "intermediate_solver_sha256": "f5043821bb09e6d83457ea8d9753352f6700874a90dc1d7beb415d8185da717b",
+    "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "built_jar_sha256": "5d7ea4aca6a727b1f4a6395173ce1c822e6856c4a45b75940b9c77828567f23d",
+    "uncommitted_r2031_to_r2034_source_present": true
+  },
+  "static": {
+    "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+    "descriptor": "a(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Z",
+    "basis": "Reviewed full original offsets 0–275. Original scans y offsets 0, -1, -2, -3 at simulated position after distance/collision gates; e(J)B feeds ifeq, not Boolean casting. First nonzero state returns whether its packed key equals the requested destination support key; exhaustion returns false. Final reads the original packing singleton on each iteration. Earlier movement-simulation mask 16, constants, gates, and loop remain unchanged.",
+    "original_method_sha256": "0623be9e6d643854537a1097d29ed73f9831e2a53681b5ecbb1f3c8d460c3ab9",
+    "rebuilt_disassembly_sha256": "b33df8df7c2f8a69459e45f28c95596f4d5c38277244a9557b9555118b588112"
+  },
+  "probe": {
+    "production_instrumentation": false,
+    "same_fixture_jar_as_R2040": true,
+    "fixture_jar_sha256": "15e3d3aef4e82f06e6491c2405f2b6b1c2e08fdf126d3f0fb340339d83f3af4e",
+    "final_init_sha256": "bf2c298141edd42b6184d4d4f1657a86332539c370444c7c6d00355c2b07c4d1",
+    "screenshot_sha256": null
+  },
+  "verify": {
+    "javac": {
+      "start_utc": "2026-12-07T02:29:02.9171173Z",
+      "end_utc": "2026-12-07T02:29:33.7008737Z",
+      "exit_code": 0,
+      "command": "FASTJAVAC_TAG=r2041-support-byte-final <Git for Windows>/bin/bash.exe .analysis/fastjavac.sh",
+      "log_sha256": "59d3a7571068cfbc4cb8180ee72bccfcca47cb0ea8829eafdceec00c1fbc4049"
+    },
+    "focus_void": {
+      "start_utc": "2026-12-07T02:25:12.4050573Z",
+      "end_utc": "2026-12-07T02:26:48.2464613Z",
+      "exit_code": 0,
+      "command": {
+        "gradleHome": ".gradle-home",
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2041 -Duser.home=<WORKSPACE>/.analysis/tmp-r2041 -XX:ErrorFile=<WORKSPACE>/.analysis/tmp-r2041/hs_err_pid%p.log",
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2041/r2041-worldflow.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx950m"
+        ],
+        "cwd": "polinex-src"
+      },
+      "log_sha256": "d18a3f72798f8cb89135f68c23912854ca91612f83fed0075329d130f7d86cc6"
+    },
+    "focus_void_reason": "Integrated server paused; no solver request despite Gradle exit zero. Subsequent runs set pauseOnLostFocus:false only in isolated fixture options.",
+    "intermediate": {
+      "start_utc": "2026-12-07T02:27:44.0827482Z",
+      "end_utc": "2026-12-07T02:28:38.5853134Z",
+      "exit_code": 0,
+      "command": {
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2041 -Duser.home=<WORKSPACE>/.analysis/tmp-r2041 -XX:ErrorFile=<WORKSPACE>/.analysis/tmp-r2041/hs_err_pid%p.log",
+        "gradleHome": ".gradle-home",
+        "cwd": "polinex-src",
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2041/r2041-unpaused.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx950m"
+        ]
+      },
+      "log_sha256": "33043436a25011347ea50502b78e8fea4f5828496478d87ff2a55beb9e984c81"
+    },
+    "final": {
+      "start_utc": "2026-12-07T02:29:33.7312454Z",
+      "end_utc": "2026-12-07T02:30:56.0069914Z",
+      "exit_code": 0,
+      "command": {
+        "cwd": "polinex-src",
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2041 -Duser.home=<WORKSPACE>/.analysis/tmp-r2041 -XX:ErrorFile=<WORKSPACE>/.analysis/tmp-r2041/hs_err_pid%p.log",
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2041/r2041-final.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx950m"
+        ],
+        "gradleHome": ".gradle-home"
+      },
+      "log_sha256": "b40d1ad0a5557998180200e5fef19d77d8605e00757401373cfefdb50b708fd3"
+    },
+    "cases": {
+      "focus_void": {
+        "verdict": {
+          "hub": "true",
+          "park": "false",
+          "removedSidebar": "false",
+          "observerException": "false",
+          "incoming": "1",
+          "outgoing": "1",
+          "firstBalance": "true",
+          "secondBalance": "false",
+          "heldWithoutMatch": "false",
+          "firstLayout": "true",
+          "secondLayout": "false",
+          "oneRowLayout": "false",
+          "solverThrew": "false",
+          "terrain": "false",
+          "sentTick": "0",
+          "nodes": "-1",
+          "visitedGoal": "false",
+          "firstIsStart": "false",
+          "lastIsGoal": "false",
+          "positionInHistory": "true",
+          "chatEvents": "1",
+          "serverTicks": "61"
+        },
+        "observations": [],
+        "log_counts": {
+          "POLINEX ERROR": 0,
+          "Exception in event handler": 0,
+          "Unreported exception": 0,
+          "MalformedURLException:no protocol:": 9,
+          "All dimensions are saved": 2
+        }
+      },
+      "intermediate": {
+        "verdict": {
+          "hub": "true",
+          "park": "true",
+          "removedSidebar": "true",
+          "observerException": "false",
+          "incoming": "2",
+          "outgoing": "1",
+          "firstBalance": "true",
+          "secondBalance": "true",
+          "heldWithoutMatch": "true",
+          "firstLayout": "true",
+          "secondLayout": "true",
+          "oneRowLayout": "true",
+          "solverThrew": "false",
+          "terrain": "true",
+          "sentTick": "27",
+          "nodes": "2",
+          "visitedGoal": "true",
+          "firstIsStart": "true",
+          "lastIsGoal": "true",
+          "positionInHistory": "true",
+          "chatEvents": "1",
+          "serverTicks": "267"
+        },
+        "observations": [
+          "solver support start=BlockPos{x=-6, y=149, z=8} expected=BlockPos{x=-6, y=149, z=8} goal=BlockPos{x=-1, y=149, z=8}",
+          "direct solver request start=-6, 150, 8 goal=-1, 150, 8 terrain=true",
+          "direct solver result nodes=2 firstIsStart=true lastIsGoal=true coords=[BlockPos{x=-6, y=149, z=8}, BlockPos{x=-1, y=149, z=8}]"
+        ],
+        "log_counts": {
+          "POLINEX ERROR": 0,
+          "Exception in event handler": 0,
+          "Unreported exception": 0,
+          "MalformedURLException:no protocol:": 9,
+          "All dimensions are saved": 2
+        }
+      },
+      "final": {
+        "verdict": {
+          "hub": "true",
+          "park": "true",
+          "removedSidebar": "true",
+          "observerException": "false",
+          "incoming": "2",
+          "outgoing": "2",
+          "firstBalance": "true",
+          "secondBalance": "true",
+          "heldWithoutMatch": "true",
+          "firstLayout": "true",
+          "secondLayout": "true",
+          "oneRowLayout": "true",
+          "solverThrew": "false",
+          "terrain": "true",
+          "sentTick": "27",
+          "nodes": "2",
+          "visitedGoal": "true",
+          "firstIsStart": "true",
+          "lastIsGoal": "true",
+          "positionInHistory": "true",
+          "chatEvents": "1",
+          "serverTicks": "304"
+        },
+        "observations": [
+          "solver support start=BlockPos{x=-5, y=149, z=-9} expected=BlockPos{x=-5, y=149, z=-9} goal=BlockPos{x=0, y=149, z=-9}",
+          "direct solver request start=-5, 150, -9 goal=0, 150, -9 terrain=true",
+          "direct solver result nodes=2 firstIsStart=true lastIsGoal=true coords=[BlockPos{x=-5, y=149, z=-9}, BlockPos{x=0, y=149, z=-9}]"
+        ],
+        "log_counts": {
+          "POLINEX ERROR": 0,
+          "Exception in event handler": 0,
+          "Unreported exception": 0,
+          "MalformedURLException:no protocol:": 9,
+          "All dimensions are saved": 2
+        }
+      }
+    }
+  },
+  "acceptance": {
+    "direct": "Same exterior fixture as R2040; real player support origin and five-block horizontal stone floor. The production solver returned a shortened path preserving both endpoints. Not a route execution test.",
+    "normal_module_entry": "Not exercised.",
+    "original_runtime": "Not exercised.",
+    "real_server": "Not exercised."
+  }
+}

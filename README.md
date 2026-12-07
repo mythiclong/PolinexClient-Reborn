@@ -36,6 +36,8 @@ R2021 修复宏状态字符串到枚举的分派。隔离原版对照通过 48 �
 
 R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔离原版对照匹配合法／无效输入、顺序部分写入、状态迁移矩阵、回调顺序和异常传播；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，游戏内宏和寻路未验收。见 [R2022](.analysis/evidence/r2022-macro-json/manifest.json)。
 
+**R2041：** 按原版修复路径后处理中支撑块的字节判断。相同单人夹具在五格平坦石面返回两个节点，起终点均匹配；全树编译和离线 Gradle 通过。尚未验证模块入口、移动和取消。见 [R2041 证据](.analysis/evidence/r2041-pathfinder-postprocess-support-byte/manifest.json)。
+
 **R2040：** 修复系统聊天事件发布；单人服务器发出三条测试消息，客户端只发布一条匹配事件，未再出现事件类型转换错误。寻路以真实支撑方块为目标后进入路径后处理，但仍在 `Byte → Boolean` 转换处失败。见 [R2040 证据](.analysis/evidence/r2040-pathfinder-support-target-and-chat-event/manifest.json)。
 
 **R2039：** 按原 jar 恢复 Pathfinder 搜索的邻居展开回调，移除已复现的空回调崩溃。全树编译和离线 Gradle 构建通过。修复后同一单人夹具请求不再抛出异常，但仍返回空值，未验证可达路线。夹具还暴露了既有的系统聊天事件类型转换错误。正常模块入口、移动和取消未验收。见 [R2039 证据](.analysis/evidence/r2039-pathfinder-expansion-callback/manifest.json)。

@@ -860,7 +860,6 @@ public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIII
    }
 
    private final boolean a(Vec3 var1, Vec3 var2) {
-      Object var19 = null; // PX-FIX
       lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var4 = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
          .a(var1, var2);
       IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII var10000 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
@@ -923,41 +922,14 @@ public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIII
                   var10004 = -1790;
                   Intrinsics.checkNotNullExpressionValue(var10001, "containing(...)");
                   long var9 = var10000.a(var10001);
-                  int var11 = 0;
-
-                  while (true) {
-                     if (-4 < var11) {
-                        long var12 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                           .a(var9, 0, var11, 0);
-                        if (var3 != 0) {
-                           var19 = this.e(var12);
-                           if (var3 == 0) {
-                              break;
-                           }
-
-                           if (!((Boolean)var19)) {
-                              long var25;
-                              int var20 = (var25 = var12 - var5) == 0L ? 0 : (var25 < 0L ? -1 : 1);
-                              if (var3 != 0) {
-                                 var20 = (((var20 == 0) ? 1 : 0));
-                              }
-
-                              return (var20 != 0);
-                           }
-
-                           var11--;
-                        }
-
-                        if (var3 != 0) {
-                           continue;
-                        }
+                  // PX-RESTORE R2041: offsets 209-275 scan for the first nonzero block-state byte.
+                  for (int var11 = 0; var11 > -4; var11--) {
+                     long var12 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var9, 0, var11, 0);
+                     if (this.e(var12) != 0) {
+                        return var12 == var5;
                      }
-
-                     var19 = 0;
-                     break;
                   }
-
-                  return (boolean)var19;
+                  return false;
                }
                continue label66;
             }

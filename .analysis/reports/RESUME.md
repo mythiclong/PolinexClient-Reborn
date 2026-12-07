@@ -14,7 +14,8 @@
 - [R2038](../evidence/r2038-pathfind-entry/manifest.json)（证据产生基线 `68029d9`）：单人地形、地区缓存及停机断言通过，活跃命令树无 `/pathfind`，没有发出请求。两个原版归档的调试 provider 均无自动扫描所需的标记，不强行注册。首次夹具编译因 Fabric API 名称错误作废，已重编。
 - [R2039](../evidence/r2039-pathfinder-expansion-callback/manifest.json)（证据产生基线 `f762931`）：恢复原版 `Function3` 邻居展开回调，全树编译与离线 Gradle 通过。修复后同一单人夹具请求不再抛出异常，但仍返回空值，未验证可达路线。首次修后运行因 Windows 内存提交失败作废；Quick Play 两次未进入世界后改用独立夹具调用 vanilla WorldOpenFlows；真请求移除了原异常，同时暴露系统聊天事件→String 的既有错误，不算零错误通过。
 - [R2040](../evidence/r2040-pathfinder-support-target-and-chat-event/manifest.json)（证据产生基线 `de1dab1`）：恢复系统聊天事件发布；三条真实包经正常接收链只发布一个匹配载荷。寻路起点支撑块 y=149、同高度目标距五格，实际进入路径后处理，复现 `Byte→Boolean`（solver `a` 第 938 行，由 `b` 第 540 行调用）。
-- 下一步：读取路径后处理出错方法的完整原版描述符及调用者，按原版修复 primitive 分支，用 R2040 支撑块夹具复测；接着验证真实执行入口、移动和取消。
+- [R2041](../evidence/r2041-pathfinder-postprocess-support-byte/manifest.json)（证据产生基线 `3123e25`）：原版 primitive 支撑块判断恢复，直接夹具返回两个节点且起终点匹配；首次因失焦暂停、没有请求而作废。
+- 下一步：沿生产调用方验证 executor 接收路线、移动、完成或取消及按键释放；单人直接求路结果不算正常模块入口或服务器验收。
 
 ## 仍开放的验收
 
