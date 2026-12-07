@@ -1,0 +1,106 @@
+{
+  "id": "R2038",
+  "baseline": {
+    "git_head": "68029d910e3ce1d62476b659392ce44865b76dc7",
+    "src_tree_sha256": "591cd3a775da15004fb6101b85c9d92ed4a5df031d56beeab095ab60a647981e",
+    "src_fingerprint_format": "Sorted workspace-relative src file paths (relative to polinex-src), UTF-8 path + NUL + binary SHA-256 per file",
+    "uncommitted_r2031_to_r2034_source_present": true,
+    "local_build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "built_jar_sha256": "e654973134f55f23c07fd8a58de575faf2b61ed53fbb649659a345f72bc981ae"
+  },
+  "probe": {
+    "production_source_instrumented": false,
+    "fixture_source_sha256": "57aafc08c4b72ed9aaea8e8fe9ca177157dc9f8c61a0552e1aeeb442fdf9e9ff",
+    "fixture_jar_sha256": "dc56d6f7a7698d4486d9ac213bd3b0eeb0185439a0d5b7e5639410300b63a0dc",
+    "fixture_init_sha256": "e8708e66faf939831eea3676918f70b3332f9c7c5516298345fbe4201e2e687a",
+    "screenshot_sha256": null
+  },
+  "verify": {
+    "first_fixture_compile_void": {
+      "start_utc": "2026-12-07T00:57:22.4257272Z",
+      "end_utc": "2026-12-07T00:57:30.3370143Z",
+      "exit_code": 1,
+      "command": "javac (Java 25) R2038World.java with obsolete ClientCommandManager import; workspace dependency classpath",
+      "log_sha256": "6d771e0abfced6a063285bdc7a202778f3d375a1bcdb7fd64e49f38d797fe948"
+    },
+    "fixture_compile": {
+      "start_utc": "2026-12-07T00:58:30.3708103Z",
+      "end_utc": "2026-12-07T00:58:43.5505539Z",
+      "exit_code": 0,
+      "command": "javac (Java 25) R2038World.java with ClientCommands import; workspace dependency classpath",
+      "log_sha256": "fa6e01f21307f4b463d06216b2a915203c916a2cd159cfaaa23af887e635936b"
+    },
+    "client": {
+      "start_utc": "2026-12-07T00:58:51.6471744Z",
+      "end_utc": "2026-12-07T01:01:01.3962235Z",
+      "exit_code": 0,
+      "command": "gradlew.bat build -I ../.analysis/tmp-r2038/r2038-fixture.init.gradle runClient (offline; runtime logs preserve tasks and JVM options; exact remaining wrapper flags were not retained)",
+      "log_sha256": "ca351f09a40cddca3591aaa5e9c0655c92a9598f333a603bb514a9b050fd2b0d"
+    },
+    "verdict": {
+      "hub": "true",
+      "park": "true",
+      "removedSidebar": "true",
+      "observerException": "false",
+      "incoming": "2",
+      "outgoing": "1",
+      "firstBalance": "true",
+      "secondBalance": "true",
+      "heldWithoutMatch": "true",
+      "firstLayout": "true",
+      "secondLayout": "true",
+      "oneRowLayout": "true",
+      "commandRegistered": "false",
+      "terrain": "true",
+      "sentTick": "0",
+      "nodes": "-1",
+      "visitedGoal": "false",
+      "movementObserved": "false",
+      "positionInHistory": "true",
+      "serverTicks": "362"
+    },
+    "log_counts": {
+      "POLINEX ERROR": 0,
+      "Exception in event handler": 0,
+      "Unreported exception": 0,
+      "MalformedURLException:no protocol:": 9,
+      "All dimensions are saved": 2
+    }
+  },
+  "static": {
+    "provider": "me.octo.client.IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll",
+    "registry": "me.octo.client.IIIlIlIIlIIIlIIIIIllIIllIIllllIIIIIIIIIlIIIlIIlIlIllIIIIIIIllllIlIlllIIlIlIlIIlIlIlIl",
+    "registry_paths": [
+      "c()V, complete bytecode incl exception table: scan results must be annotated and implement the provider interface on the ordinary branch before construction/registration.",
+      "e()Ljava/util/List;, offsets 0–49: Reflections.getTypesAnnotatedWith selects the registry marker before c() sees a class."
+    ],
+    "oracle": [
+      {
+        "archive": "me-octo-only.jar",
+        "archive_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "provider_class_sha256": "07b93e5de3d54f97ef5dbfd40417f125861b108f1233518ab0d784278f4c5feb",
+        "marker_present": false,
+        "other_class_name_references": []
+      },
+      {
+        "archive": "cracked.jar",
+        "archive_sha256": "d85398cfd774781e888a3f36cfbfa87a4cf04235f8459bb6a00437a5d3c48a26",
+        "provider_class_sha256": "07b93e5de3d54f97ef5dbfd40417f125861b108f1233518ab0d784278f4c5feb",
+        "marker_present": false,
+        "other_class_name_references": []
+      }
+    ],
+    "disassembly_sha256": {
+      "provider-original.javap": "03783b59e16dfbacbaa2e32f88bad0da20bac3a2940126b124e14f076c0d179c",
+      "registry-original.javap": "d4f44e579bc38fae3436e7a6cba56d1d703454900e53ec0d24d298ee3831739b",
+      "annotation-original.javap": "8037c9608de4a14215c7f756cc76d9663573affb3b05451dc871af7329544fba"
+    },
+    "interpretation": "The debug provider implements the interface but lacks the registry marker in both local originals. No other Java class has a literal reference to this owner in the inspected archives. This excludes the automatic scan route; it does not rule out an independently proven dynamic/native route."
+  },
+  "acceptance": {
+    "normal_entry": "Active Fabric dispatcher did not contain pathfind; no dispatch or path computation took place. Terrain and other fixture assertions passed. No source was changed.",
+    "direct": "Not exercised; no synthetic root was registered.",
+    "original_runtime": "Not exercised.",
+    "next": "Verify actual live-world path computation and route lifecycle via the existing executor/caller. Keep direct fixture results separate from a normal module-user path and real-server validation."
+  }
+}
