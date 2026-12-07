@@ -417,12 +417,17 @@ public final class IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllI
          throw (RuntimeException)a(var12);
       }
 
-      int var4 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.intValue();
+      // PX-RESTORE R2042: original offsets 69-148 retain nullable target ID and level.
+      Integer var4 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
+      if (var4 == null) {
+         return false;
+      }
 
       Entity var3;
 
       try {
-         var3 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.level.getEntity(var4);
+         net.minecraft.client.multiplayer.ClientLevel level = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.level;
+         var3 = level == null ? null : level.getEntity(var4.intValue());
          if (var3 == null) {
             return false;
          }
@@ -431,7 +436,9 @@ public final class IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllI
       }
 
       try {
-         if (me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var3.getEyePosition(), true) > 7.0) {
+         Vec3 eye = var3.getEyePosition();
+         Intrinsics.checkNotNullExpressionValue(eye, "getEyePosition(...)");
+         if (me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(eye, true) > 7.0) {
             return false;
          }
       } catch (NoWhenBranchMatchedException var10) {
@@ -772,7 +779,7 @@ return true;
 
    private final boolean d(Vec3 var1, Vec3 var2, Vec3 var3) {
       return a(
-         this, var1, var2, var3, 0, 0.85, 2.0, false, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
+         this, var1, var2, var3, 0, 0.85, 2.0, false, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII, 72, null); // PX-RESTORE R2042: original typed default bridge.
    }
 
    private final boolean a(Vec3 param1, Vec3 param2, Vec3 param3, int param4, double param5, double param7, boolean param9, double param10) {
@@ -2054,7 +2061,8 @@ return true;
          }
       }
 
-      return param0.a(param1, param2, param3, param4, param5, param6, param7, param8);
+      // PX-RESTORE R2042: null gate returns the low bit of (mask & 8), without invoking the body.
+      return var11 != null && param0.a(param1, param2, param3, param4, param5, param6, param7, param8);
    }
 
    static boolean a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll param0, int param1, double param2, int param3, Object param4) {

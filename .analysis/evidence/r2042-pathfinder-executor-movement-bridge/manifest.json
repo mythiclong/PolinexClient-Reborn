@@ -1,0 +1,262 @@
+{
+  "id": "R2042",
+  "baseline": {
+    "git_head": "4a32117272e6b225a08273d1ce29d514be264a19",
+    "src_tree_sha256": "7ce35df83360fea9f0483d5d9f4fe97b8de5f65e142ef84503250ded5b550c68",
+    "src_fingerprint_format": "Sorted src paths relative to polinex-src, UTF-8 path + NUL + binary SHA-256 per file",
+    "tracked_parent_executor_sha256": "92ce44439be95a75c1b0ebb624bffbc231d4beeb1dac7db16b54014541cd4cee",
+    "built_executor_sha256": "db705ff4e9224dfe7814ba933697dbef42ba688be2f12da772139f5901ae8c62",
+    "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "built_jar_sha256": "1dc52ab3b4c9dfcf85976257ebfc747b4a18a8e4d7026b6b963431c24b1eab66",
+    "uncommitted_r2031_to_r2034_source_present": true
+  },
+  "static": {
+    "owner": "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll",
+    "caller": "d(Vec3,Vec3,Vec3):Z, complete original offsets 0-22",
+    "bridge": "a(Self,Vec3,Vec3,Vec3,IDDZDILjava/lang/Object;):Z, complete original offsets 0-145 and exception table",
+    "basis": "Caller passes mask 72, null marker, literal 0.85 and 2.0, receiver-owned last double. The bridge replaces the step count with the original field (bit 8) and the flag with false (bit 64). On null gate it returns the integer mask bit 8 directly through boolean ireturn, which keeps only the low bit, without invoking the simulation. The rebuilt call no longer chooses the all-Object stub.",
+    "original_sha256": "238759bfa93671b5716c05ba4a471ab30bff39b0289e5b38e67a705fb40ddf44",
+    "rebuilt_sha256": "25b4055d85cacad09fa1677758eadb9031255fdc5d8baf0c80c5dcd5fbfcc02c",
+    "final_rebuilt_sha256": "1bd31f4ab1f9606f6091861795dcb58069c2ccf4295b4a65e5a425f3a4221b8e",
+    "nullable_target": "Reviewed original e()Z offsets 0-265 and exception table. Missing boxed entity ID returns false; level lookup is conditional. Restored getEyePosition expression check."
+  },
+  "probe": {
+    "production_instrumentation": false,
+    "external_source_sha256": "9a4c5ebd9857cc51ab9367861c2fa2c3fa13698202c29b20d9f0e52cc1f27342",
+    "same_fixture_jar_sha256": "c1e5165ff17fa784b880c8fc83a62940a8c90a77625d6f0554a8b695c22f831e",
+    "screenshot_sha256": null
+  },
+  "verify": {
+    "javac": {
+      "start_utc": "2026-12-07T02:38:07.5383098Z",
+      "end_utc": "2026-12-07T02:38:45.1543740Z",
+      "exit_code": 0,
+      "command": "FASTJAVAC_TAG=r2042-exec-bridge <Git for Windows>/bin/bash.exe .analysis/fastjavac.sh",
+      "log_sha256": "de24468b61a06f04ff34ab1e403ab3c5b09d2d49e9a5fabab8663986dca5e3f1"
+    },
+    "before": {
+      "start_utc": "2026-12-07T02:34:52.1890063Z",
+      "end_utc": "2026-12-07T02:35:49.7691571Z",
+      "exit_code": 0,
+      "command": {
+        "gradleHome": ".gradle-home",
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2042 -Duser.home=<WORKSPACE>/.analysis/tmp-r2042 -XX:ErrorFile=<WORKSPACE>/.analysis/tmp-r2042/hs_err_pid%p.log",
+        "cwd": "polinex-src",
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2042/executor.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx950m"
+        ]
+      },
+      "log_sha256": "6856742348c0758d37bdb4bc5261b3ec6f0ac967741b265a9dc69fa485458a70"
+    },
+    "after": {
+      "start_utc": "2026-12-07T02:38:45.1895272Z",
+      "end_utc": "2026-12-07T02:40:02.8427560Z",
+      "exit_code": 0,
+      "command": {
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2042/after.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx950m"
+        ],
+        "cwd": "polinex-src",
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2042 -Duser.home=<WORKSPACE>/.analysis/tmp-r2042 -XX:ErrorFile=<WORKSPACE>/.analysis/tmp-r2042/hs_err_pid%p.log",
+        "gradleHome": ".gradle-home"
+      },
+      "log_sha256": "64358326c209c0df4f81dfb6cc15804593638c5cf570a9aee9606aea39ca485b"
+    },
+    "cases": {
+      "before": {
+        "verdict": {
+          "hub": "true",
+          "park": "true",
+          "removedSidebar": "true",
+          "observerException": "false",
+          "incoming": "2",
+          "outgoing": "1",
+          "firstBalance": "true",
+          "secondBalance": "true",
+          "heldWithoutMatch": "true",
+          "firstLayout": "true",
+          "secondLayout": "true",
+          "oneRowLayout": "true",
+          "solverThrew": "false",
+          "terrain": "true",
+          "sentTick": "25",
+          "nodes": "2",
+          "visitedGoal": "true",
+          "firstIsStart": "true",
+          "lastIsGoal": "true",
+          "positionInHistory": "true",
+          "execAccepted": "true",
+          "execCompute": "true",
+          "routeHeld": "true",
+          "moved": "false",
+          "reached": "false",
+          "stopped": "true",
+          "released": "true",
+          "chatEvents": "1",
+          "serverTicks": "276"
+        },
+        "observations": [
+          "executor requested accepted=true gateNull=false active=true",
+          "executor stop reached=false movement=false route=true computing=true"
+        ],
+        "log_counts": {
+          "POLINEX ERROR": 198,
+          "Exception in event handler": 198,
+          "Unreported exception": 0,
+          "MalformedURLException:no protocol:": 9,
+          "All dimensions are saved": 2
+        },
+        "exception_causes": {
+          "java.lang.NullPointerException: Cannot invoke \"java.lang.Boolean.booleanValue()\" because the return value of \"me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll.a(Object, Object, Object, Object, Object, Object, Object, Object, Object)\" is null": 198
+        }
+      },
+      "after": {
+        "verdict": {
+          "hub": "true",
+          "park": "true",
+          "removedSidebar": "true",
+          "observerException": "false",
+          "incoming": "2",
+          "outgoing": "3",
+          "firstBalance": "true",
+          "secondBalance": "true",
+          "heldWithoutMatch": "true",
+          "firstLayout": "true",
+          "secondLayout": "true",
+          "oneRowLayout": "true",
+          "solverThrew": "false",
+          "terrain": "true",
+          "sentTick": "25",
+          "nodes": "2",
+          "visitedGoal": "true",
+          "firstIsStart": "true",
+          "lastIsGoal": "true",
+          "positionInHistory": "true",
+          "execAccepted": "true",
+          "execCompute": "true",
+          "routeHeld": "true",
+          "moved": "true",
+          "reached": "false",
+          "stopped": "true",
+          "released": "true",
+          "chatEvents": "1",
+          "serverTicks": "274"
+        },
+        "observations": [
+          "executor requested accepted=true gateNull=false active=true",
+          "executor stop reached=false movement=true route=true computing=true"
+        ],
+        "log_counts": {
+          "POLINEX ERROR": 84,
+          "Exception in event handler": 84,
+          "Unreported exception": 0,
+          "MalformedURLException:no protocol:": 9,
+          "All dimensions are saved": 2
+        },
+        "exception_causes": {
+          "java.lang.NullPointerException: Cannot invoke \"java.lang.Integer.intValue()\" because \"this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII\" is null": 84
+        }
+      },
+      "final": {
+        "verdict": {
+          "hub": "true",
+          "park": "true",
+          "removedSidebar": "true",
+          "observerException": "false",
+          "incoming": "2",
+          "outgoing": "1",
+          "firstBalance": "true",
+          "secondBalance": "true",
+          "heldWithoutMatch": "true",
+          "firstLayout": "true",
+          "secondLayout": "true",
+          "oneRowLayout": "true",
+          "solverThrew": "false",
+          "terrain": "true",
+          "sentTick": "30",
+          "nodes": "2",
+          "visitedGoal": "true",
+          "firstIsStart": "true",
+          "lastIsGoal": "true",
+          "positionInHistory": "true",
+          "execAccepted": "true",
+          "execCompute": "true",
+          "routeHeld": "true",
+          "moved": "true",
+          "reached": "false",
+          "stopped": "true",
+          "released": "true",
+          "chatEvents": "1",
+          "serverTicks": "355"
+        },
+        "observations": [
+          "executor requested accepted=true gateNull=false active=true",
+          "executor stop reached=false movement=true route=true computing=true"
+        ],
+        "log_counts": {
+          "POLINEX ERROR": 0,
+          "Exception in event handler": 0,
+          "Unreported exception": 0,
+          "MalformedURLException:no protocol:": 9,
+          "All dimensions are saved": 2
+        },
+        "exception_causes": {}
+      }
+    },
+    "final": {
+      "start_utc": "2026-12-07T02:41:48.2925999Z",
+      "end_utc": "2026-12-07T02:43:19.2195600Z",
+      "exit_code": 0,
+      "command": {
+        "gradleHome": ".gradle-home",
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2042 -Duser.home=<WORKSPACE>/.analysis/tmp-r2042 -XX:ErrorFile=<WORKSPACE>/.analysis/tmp-r2042/hs_err_pid%p.log",
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2042/final.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx950m"
+        ],
+        "cwd": "polinex-src"
+      },
+      "log_sha256": "f5f23f5638af33da5676124b0b2a980a1d98e426449cb1aaf9f4475a5b5fb1b5"
+    },
+    "final_javac": {
+      "start_utc": "2026-12-07T02:41:09.6808324Z",
+      "end_utc": "2026-12-07T02:41:48.2387384Z",
+      "exit_code": 0,
+      "command": "FASTJAVAC_TAG=r2042-exec-final <Git for Windows>/bin/bash.exe .analysis/fastjavac.sh",
+      "log_sha256": "727aa01a7f37ac2d3c332c92c9b1330fe6da730a6d710558f63aa353044006b9"
+    }
+  },
+  "acceptance": {
+    "direct": "The fixture obtains the Ghost module executor and calls its real enable and request bridge (mask 14) against integrated-world supporting terrain. It observes route, position and input and invokes v() for bounded cleanup. It does not activate the Ghost module or force its normal conditions.",
+    "normal_module_entry": "Not exercised.",
+    "original_runtime": "Not exercised.",
+    "real_server": "Not exercised.",
+    "movement": "Real displacement; bounded fixture stop cleared route and left keys up. Target not reached. Prior Boolean and Integer unboxing exceptions not observed in final run. Automatic completion and release of previously held keys not verified."
+  }
+}
