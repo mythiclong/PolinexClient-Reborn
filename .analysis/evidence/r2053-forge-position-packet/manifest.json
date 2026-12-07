@@ -1,0 +1,78 @@
+{
+  "slice": "R2053",
+  "evidence_head": "e69c6318aa22593cbc6f81d3f6a50aff7be75e0d",
+  "tested_source": {
+    "src_tree_sha256": "1f37c76d54e9de95b678de7489567a57388bb7ebc5fc5c88c97990bf9dc38fea",
+    "files": 1728,
+    "gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "fixture_source_sha256": "57e9afc557c9d2792f6838a141553e91d9c135989c90416c0541e0ce1d31235f",
+    "fixture_jar_sha256": "2a8d5930a4566801b48bdfeba55cc56bf1f63f303a2adeb6570c4d260e751579"
+  },
+  "fingerprint_algorithm": "sorted src-relative paths, UTF-8 path + NUL + 32-byte file SHA-256 per entry",
+  "original_method": "a(Lme/octo/client/events/impl/IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll;)V",
+  "static_comparison": "Original dcmpl compares raw double operands. Preserve primitive int over offsets 137-210 and primitive boolean to putstatic at 287; existing gates retained.",
+  "baseline": {
+    "timing": "start=2026-12-07T03:29:20.8990414Z end=2026-12-07T03:30:49.1483596Z exit=0",
+    "log_sha256": "b9de85170be514319d17ccef27402b2c165688bb381059a945998acb60467267",
+    "accepted_warps": 8,
+    "integer_to_boolean_causes": 14,
+    "last_macro_sample": "R2053 macro warps=8 pos=(0.5, 149.0, -68.5) state=IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl compute=false route=0",
+    "regions": [
+      "Dwarven Camp",
+      "Hub"
+    ],
+    "all_dimensions_saved": true
+  },
+  "baseline_source_fingerprint": "not recorded prospectively",
+  "regression": {
+    "timing": "start=2026-12-07T03:39:14.6008457Z end=2026-12-07T03:40:48.9382510Z exit=0",
+    "log_sha256": "0c86e49d5705ee0ff1393e57b9e5cd84eb7a3ef198db2799ee20f5d5d2e90713",
+    "accepted_warps": 7,
+    "integer_to_boolean_causes": 0,
+    "last_macro_sample": "R2053 macro warps=7 pos=(0.5, 149.0, -68.5) state=IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl compute=false route=0",
+    "regions": [
+      "Dwarven Camp",
+      "Hub"
+    ],
+    "all_dimensions_saved": true
+  },
+  "command": [
+    "gradlew.bat",
+    "build",
+    "-I",
+    "../.analysis/tmp-r2053/run-controlled.init.gradle",
+    "runClient",
+    "--offline",
+    "--console=plain",
+    "--no-daemon",
+    "--max-workers=2",
+    "-Dorg.gradle.jvmargs=-Xmx950m"
+  ],
+  "jdk": 25,
+  "probe": "External Fabric fixture; pauseOnLostFocus=false, fresh integrated save, registered macro E() called reflectively. Local server accepts /warp forge, teleports player and sends player-info display name. No production probe.",
+  "voids": {
+    "jdk17": "start=2026-12-07T03:34:28.0984295Z end=2026-12-07T03:34:35.2623128Z exit=1",
+    "lost_focus_before_toggle": {
+      "timing": "start=2026-12-07T03:36:52.2043398Z end=2026-12-07T03:38:30.5019784Z exit=0",
+      "log_sha256": "6350de104a98743df9a90bc775987c9e873f9eb288d35fcd3227037b7853daa1",
+      "accepted_warps": 0,
+      "integer_to_boolean_causes": 0,
+      "last_macro_sample": null,
+      "regions": [
+        "Hub"
+      ],
+      "all_dimensions_saved": true
+    }
+  },
+  "capture": "No screenshot; packet, client position and state log assertions only.",
+  "limitations": [
+    "Final build compiled synchronously in the preceding lost-focus run; controlled runtime reused the same compiled source.",
+    "Exact position observed; client region Dwarven Camp, not confirmation of Forge recognition. Macro still retries and no route starts.",
+    "No UI activation, original runtime comparison, empty-cache build or compatible real server."
+  ],
+  "known_noise": [
+    "optional Essential class absent",
+    "cache URLs empty",
+    "offline fixture Realms JWT"
+  ]
+}

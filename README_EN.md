@@ -38,6 +38,8 @@ R2022 restores the macro-status JSON entry point, state updates, and notificatio
 
 **R2052:** Restored Ghost Macro dispatch, the shared toggle and travel target construction, and fixed three exceptions seen during activation. The registered module issued `/warp forge` after its toggle was invoked; the vanilla integrated server rejected it. Forge arrival, UI activation, macro path execution and cancellation remain unverified. See [R2052 evidence](.analysis/evidence/r2052-ghost-macro-start-travel/manifest.json).
 
+**R2053:** Restored primitive comparisons and state writes in the position-packet handler. The baseline `Integer→Boolean` exception did not recur in the integrated fixture after `/warp forge` was accepted. The client reached the specified coordinates but still reported Dwarven Camp, retried travel, and did not start a route. See [R2053 evidence](.analysis/evidence/r2053-forge-position-packet/manifest.json).
+
 **R2046:** Restored the movement simulation used by the near-target check. A direct integrated-world request entered the near-target stop branch, cleared the route, and released the held forward key without entering the exact target block. Normal module activation, original-client runtime parity, and real servers remain unverified. See [R2046 evidence](.analysis/evidence/r2046-pathfinder-target-simulation/manifest.json).
 
 **R2044:** Restored the rotation subscriber's use of the timer result. The integrated-world fixture observed turning and movement. The route and keys cleared at tick 20, before the fixture stopped at tick 100, but the goal block was not reached. The internal stop reason remains unverified. See [R2044 evidence](.analysis/evidence/r2044-pathfinder-rotation-timer/manifest.json).
