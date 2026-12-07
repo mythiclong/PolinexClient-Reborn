@@ -1,0 +1,79 @@
+{
+  "id": "R2034",
+  "status": "sidebar_parser_candidate_pass_other_runtime_paths_open",
+  "evidence_production_baseline": "40361a544ab16015ca48a386a6d7f0cd51de0cb7",
+  "evidence_source_is_local_candidate": true,
+  "source_content": {
+    "path": "polinex-src/src/main/java/me/octo/client/utils/IlllIIlIIlIllIIIIIIllIIllIlIllllIIIIlIIlIlIlIIlllIlIIIlIIIIIlIlIIllllIlllIlllIllIlIIl.java",
+    "before_dirty_workspace_sha256": "3f2fd565097faf1bba02b8d1a8718cc30add02cc36350935c7c42ea65ddd55fa",
+    "after_sha256": "b57deef1f2718b33c3b3d508e912d3b4db35378d3f0c52693f2e0bae2dfe515f",
+    "source_entries": 1728,
+    "source_tree_sha256": "ffb34ddf906191e854032422eabb5ee230ad0328becc34b79d0ae456141c6d13",
+    "digest_format": "all polinex-src/src files, sorted by path relative to polinex-src; UTF-8 path + NUL + binary SHA-256 per file",
+    "gradle_build_file_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "local_build_file_uncommitted": true,
+    "prior_r2031_to_r2033_candidate_changes_present": true,
+    "jar_sha256": "e1aa740b11770d164c6cbea6a377959cab7e6320c8bbc71b0c65b149f8f1f180"
+  },
+  "static": {
+    "method": "me.octo.client.utils.IlllIIlIIlIllIIIIIIllIIllIlIllllIIIIlIIlIlIlIIlllIlIIIlIIIIIlIlIIllllIlllIlllIllIlIIl.b()Ljava/lang/Double;",
+    "original_offsets": "0–132",
+    "disassembly_sha256": {
+      "original": "f56fc6e78c5abdd9209623bba28bc41397cf6b8cb4c2fc1f5055a3d0a28ca691",
+      "before": "6364a614d728a1e9756dcbd3bc9207e710b52f498a9c6c697dac263ee95e2813",
+      "after": "31dbe709621f30c87fb2d3f55d441231bbcbdcebd016bfa62890a1a2717e46db"
+    },
+    "kotlin_defaults_sha256": "af0c1782ff52933f45320cedb612b8b8fe0aea6110d0e9c009177de9bc615d51",
+    "review": [
+      "Original exits on absent sidebar title/row list, iterates rows, null-checks next() before String cast, and returns conversion of the first matching capture; exhaustion returns null.",
+      "Removed the extra ArrayList cast of Iterator.next() only; before/after emitted methods differ in that cast, local slots and corresponding offset adjustments.",
+      "Original Regex.find default mask 2 → start 0; String replace mask 4 → ignoreCase false. Rebuilt explicit arguments match. First-match and toDoubleOrNull returns unchanged."
+    ]
+  },
+  "javac": {
+    "start_utc": "2026-12-07T00:16:54.7984892Z",
+    "end_utc": "2026-12-07T00:17:18.0440178Z",
+    "exit_code": 0,
+    "command": "FASTJAVAC_TAG=r2034-sidebar-parser bash .analysis/fastjavac.sh",
+    "log_sha256": "9b4ee9d2309cf6632373420cb4fe9e4917a83e1865752058eff2d70a9faa8314"
+  },
+  "client": {
+    "start_utc": "2026-12-07T00:17:20.4430431Z",
+    "end_utc": "2026-12-07T00:18:26.1520021Z",
+    "exit_code": 0,
+    "command": [
+      "gradlew.bat",
+      "build",
+      "-I",
+      "../.analysis/tmp-r2034/r2034-fixture.init.gradle",
+      "runClient",
+      "--offline",
+      "--console=plain",
+      "--no-daemon",
+      "-Dorg.gradle.jvmargs=-Xmx1400m -Dfile.encoding=UTF-8",
+      "--max-workers=2"
+    ],
+    "log_sha256": "f7b0fc3ab9d560106e90e1cda5c094665b8726ab8e74883547717afbeb28023f",
+    "fixture_sha256": "561c8fb8fcb118491beb77a4f15be4806f1059f065537428ae0ba680b04e49be",
+    "fixture_init_sha256": "9991958bad453b8cfd39d3783645020d6e53bb208cafd1102d871f777d0e6ba6",
+    "probe": "external integrated-server fixture; production code was not instrumented",
+    "input": "Hub/Park/sidebar removal and outbound swing; Unrelated line with Purse: 1,234 -> Piggy: 1,334 -> only Unrelated line while sidebar remains",
+    "expected": "balance 1234 -> 1334 -> retained 1334; existing cache and region gates continue; target cast absent",
+    "verdict": "hub=true park=true removedSidebar=true observerException=false incoming=2 outgoing=1 firstBalance=true secondBalance=true heldWithoutMatch=true serverTicks=290",
+    "screenshot_sha256": null,
+    "log_counts": {
+      "string_to_arraylist": 0,
+      "integer_to_boolean": 0,
+      "packet_history_removeif_frames": 8,
+      "scoreboard_float_causes": 340,
+      "shutdown_valuesview_messages": 14
+    }
+  },
+  "acceptance": {
+    "static": "complete parser reviewed",
+    "build": "whole-tree javac and Gradle offline using local build.gradle differences",
+    "normal_path": "integrated-server scoreboard and client tick exercised; no manual UI, route or purse-event payload assertion",
+    "original_runtime_comparison": "not run",
+    "real_server": "not run"
+  }
+}
