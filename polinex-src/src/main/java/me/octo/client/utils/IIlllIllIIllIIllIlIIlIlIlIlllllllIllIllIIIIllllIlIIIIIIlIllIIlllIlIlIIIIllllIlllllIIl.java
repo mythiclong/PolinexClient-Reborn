@@ -28,8 +28,78 @@ public final class IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllII
       return var0.a(var1, var2);
    }
    // PX-FIX ovld (replaced in place by phaseA TOPd: real Kotlin default-args bridge; jar descriptor (Lme/octo/client/utils/IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl;Lme/octo/client/IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;IILjava/lang/Object;)Lme/octo/client/lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI;)
-   public me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI a(me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var1, int var2) {
-      return null; // PX-FIX PHASE-A-DEVIATION: jar body is a ~440-instruction obfuscated tableswitch (1..30) over the enum with opaque string-decryptor guards; signature restored, body left as a placeholder
+   public final me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI a(@NotNull IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var1, int var2) {
+      String gate = lIIIllIIIllllIIllIlIlIlIllIIlIlllIIlIllIllIIlIlIIlIIIIlIIlIlIIlllIIlIIlIIlllIIlIllllI.c();
+      Intrinsics.checkNotNullParameter(var1, "location");
+      if (gate != null) {
+         switch (var1) {
+            case lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(0.5d, 77.0d, -0.5d), "/warp hub");
+            }
+            case IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(29.5d, 72.0d, 1.5d), "/warp museum");
+            }
+            case IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-547.0d, 109.0d, -22.5d), "/warp galatea");
+            }
+            case IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI, var2, new net.minecraft.world.phys.Vec3(0.5d, 149.0d, -68.5d), "/warp forge");
+            }
+            case IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-503.0d, 101.0d, -275.0d), "/warp end");
+            }
+            case lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-569.9d, 7.0d, -318.0d), "/warp void");
+            }
+            case IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(0.5d, 128.0d, 200.5d), "/warp camp");
+            }
+            case llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-360.0d, 80.0d, -430.5d), "/warp isle");
+            }
+            case lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl -> {
+               Intrinsics.checkNotNullExpressionValue(net.minecraft.world.phys.Vec3.ZERO, "ZERO");
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, net.minecraft.world.phys.Vec3.ZERO, "/warp ch");
+            }
+            case IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-50.0d, 78.0d, 0), "/warp jerry");
+            }
+            case IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-200.0d, 84.0d, -200.0d), "/warp spider");
+            }
+            case lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-266.0d, 78.0d, -18.0d), "/warp park");
+            }
+            case IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-49.0d, 122.0d, 69.0d), "/warp rift");
+            }
+            case IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII -> {
+               Intrinsics.checkNotNullExpressionValue(net.minecraft.world.phys.Vec3.ZERO, "ZERO");
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, net.minecraft.world.phys.Vec3.ZERO, "/skyblock");
+            }
+            case IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-12.5d, 74.0d, -10.5d), "/warp bayou");
+            }
+            case lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(113.5d, 71.0d, -207.5d), "/warp barn");
+            }
+            case lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(513.5d, 106.0d, 526.5d), "/warp cn");
+            }
+            case llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(160.5d, 77.0d, -370.0d), "/warp desert");
+            }
+            case llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(281.5d, 104.0d, -547.5d), "/warp trapper");
+            }
+            case lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII -> {
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-15.5d, 71.0d, 1.5d), "/warp atoll");
+            }
+         }
+      }
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("The location:" + var1.name() + " isn't registered!");
+      Intrinsics.checkNotNullExpressionValue(net.minecraft.world.phys.Vec3.ZERO, "ZERO");
+      return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, Integer.MAX_VALUE, net.minecraft.world.phys.Vec3.ZERO, "/warp hub");
    }
    public java.lang.String b(me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var1) {
       return null; // PX-FIX PHASE-A-DEVIATION: jar body is an enum->String obfuscated tableswitch (1..14) of decrypted string constants; signature restored, body left as a placeholder

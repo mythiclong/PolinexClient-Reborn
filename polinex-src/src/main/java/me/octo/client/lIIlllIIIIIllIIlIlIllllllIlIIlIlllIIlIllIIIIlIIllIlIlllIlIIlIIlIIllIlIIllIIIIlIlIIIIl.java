@@ -745,82 +745,25 @@ public final class lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlI
       return this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
    }
 
-   public final double h() { lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl var14 = null; // PX-FIX hoist
-        
-      int[] var10000 = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
-      long var2 = System.currentTimeMillis();
-      int[] var1 = var10000;
-       var14 = this;
-      if (var1 == null) {
-         if (this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.size() >= 2) {
-            long var4 = var2 - 900000L;
-            Iterable var8 = this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
-            boolean var9 = false;
-            Iterator var10 = var8.iterator();
-
-            label53:
-            while (true) {
-               if (var10.hasNext()) {
-                  Object var11 = var10.next();
-                  Pair var12 = (Pair)var11;
-                  boolean var13 = false;
-                  var10000 = (int[])var12.getFirst();
-
-                  while (true) {
-                     long var20;
-                     int var16 = (var20 = ((Number)(Object)var10000).longValue() - var4) == 0L ? 0 : (var20 < 0L ? -1 : 1);
-                     if (var1 == null) {
-                        var16 = var16 >= 0 ? 1 : 0;
-                     }
-
-                     if (var16 == 0) {
-                        continue label53;
-                     }
-
-                     var10000 = (int[])var11;
-                     if (var1 == null) {
-                        break label53;
-                     }
-                  }
-               }
-
-               var10000 = null;
-               break;
-            }
-
-            label42: {
-               var10000 = (int[])(Object)(((Pair)(Object)var10000));
-               if (var1 == null) {
-                  if (var10000 != null) {
-                     break label42;
-                  }
-
-                  var10000 = (int[])(Object)(CollectionsKt.first(this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl));
-               }
-
-               var10000 = (int[])(Object)(((Pair)(Object)var10000));
-            }
-
-            Object var6 = var10000;
-            double var7 = (var2 - ((Number)((me.octo.client.PXDyn)var6).getFirst()).longValue()) / 3600000.0;
-            double var18 = var7;
-            double var10001 = 0.0;
-            if (var1 == null) {
-               if (!(var7 > 0.0)) {
-                  return this.d();
-               }
-
-               var18 = this.c() - ((Number)((me.octo.client.PXDyn)var6).getSecond()).doubleValue();
-               var10001 = var7;
-            }
-
-            return var18 / var10001;
-         }
-
-         var14 = this;
+   public final double h() {
+      int[] gate = me.octo.client.IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
+      long now = System.currentTimeMillis();
+      if (gate != null || this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.size() < 2) {
+         return this.d();
       }
-
-      return var14.d();
+      long cutoff = now - 900000L;
+      Pair<? extends Number, ? extends Number> sample = null;
+      for (Pair<? extends Number, ? extends Number> point : this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl) {
+         if (point.getFirst().longValue() >= cutoff) {
+            sample = point;
+            break;
+         }
+      }
+      if (sample == null) {
+         sample = CollectionsKt.first(this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl);
+      }
+      double hours = (now - sample.getFirst().longValue()) / 3600000.0;
+      return hours > 0.0 ? (this.c() - sample.getSecond().doubleValue()) / hours : this.d();
    }
 
    @NotNull

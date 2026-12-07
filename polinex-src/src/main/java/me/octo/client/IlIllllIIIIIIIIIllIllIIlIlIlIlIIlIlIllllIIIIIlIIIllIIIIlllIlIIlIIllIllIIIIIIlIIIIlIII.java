@@ -111,11 +111,11 @@ public final class IlIllllIIIIIIIIIllIllIIlIlIlIlIIlIlIllllIIIIIlIIIllIIIIlllIlI
                            int var25 = var21.size();
 
                            while (var24 < var25) {
-                              var10000 = (String)var21.get(var24);
+                              Object candidate = var21.get(var24);
                               var10002 = -20686;
                               var10003 = -31463;
-                              Intrinsics.checkNotNullExpressionValue(var10000, "get(...)");
-                              AbstractClientPlayer var26 = (AbstractClientPlayer)(Object)var10000;
+                              Intrinsics.checkNotNullExpressionValue(candidate, "get(...)");
+                              AbstractClientPlayer var26 = (AbstractClientPlayer)candidate;
                               if (var2 != null) {
                                  UUID var33;
                                  label180: {
