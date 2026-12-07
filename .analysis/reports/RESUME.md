@@ -1,6 +1,6 @@
 # OpenPolinex 当前交接
 
-- 集成：`codex/handoff-progress-2026-11-15`。R2036 证据基线 `9379a31`；R2035 证据基线 `7773f53`，包历史源码独立提交；R2034 基线 `40361a5`；R2032–R2033 证据产生基线 `a7019eb`，R2031 基线 `a98709c`；R2031–R2034 候选源码仍在本地工作树。保留 `polinex-src/build.gradle` 等预存改动；所有新文件限定在指定集成目录。
+- 集成：`codex/handoff-progress-2026-11-15`。R2037 证据基线 `6cca9dd`；R2036 证据基线 `9379a31`；R2035 证据基线 `7773f53`，包历史源码独立提交；R2034 基线 `40361a5`；R2032–R2033 证据产生基线 `a7019eb`，R2031 基线 `a98709c`；R2031–R2034 候选源码仍在本地工作树。保留 `polinex-src/build.gradle` 等预存改动；所有新文件限定在指定集成目录。
 
 ## 当前唯一切片：Pathfinder 启动注册与运行回归
 
@@ -10,7 +10,8 @@
 - [R2034](../evidence/r2034-sidebar-balance/manifest.json) 按原版先空值检查再转 `String`，去掉错误的 `ArrayList` 转换；原版 Kotlin 默认参数已核对。全树编译、离线 Gradle 及单人夹具的余额 1234 → 1334 → 不匹配仍保留 1334 和地区缓存通过。未比较原版实机或验证余额事件载荷；候选源码未合入。
 - [R2035](../evidence/r2035-packet-history/manifest.json) 恢复两个 `removeIf` 的原版谓词与不溢出的 signed compare。隔离原版通过，旧版本分别复现溢出与空谓词。单人正常位置包进入真实历史列表，目标异常不再出现，先前地区与余额断言通过。
 - [R2036](../evidence/r2036-sidebar-width-draw/manifest.json) 恢复计分板的类型化宽度桥；第一次实机暴露 HUD 的三处 List→段数组错误，按原版迭代后复测通过双行和单行布局、余额、地区及包历史。没有原版实机画面对照。启动缓存下载仍有空 URL，测试命中的是本地缓存。
-- 当前判定点：文件监听器退出 `G()V`。原版按顺序取消两个 Job/Scope，迭代取消 WatchKey，清映射并关闭 WatchService；现有 `ValuesView→PXDyn` 误转阻断后半段。下一步按完整异常表和 Kotlin 默认桥恢复取消、关闭与失败报告，再验证实际退出资源。随后走 Pathfinder 正常路线请求、执行及停止。
+- [R2037](../evidence/r2037-watcher-shutdown/manifest.json) 恢复退出 `G()V`。隔离原版与重建通过正常/非空门控、单键取消失败和关闭失败日志四组；使用真实 WatchService。单人正常退出无 `ValuesView→PXDyn`，世界保存通过；非空配置重载未验收。
+- 当前判定点：用正常客户端命令注册和调用路径验证 `/pathfind x y z option` 的活世界请求，先断言目标、实际计算与结果，不能把调试命令的路径列表等同于移动执行。接下来沿真实用户入口验证执行接管、停止和按键释放；关闭异常已经不是这一步的阻塞。
 
 ## 仍开放的验收
 

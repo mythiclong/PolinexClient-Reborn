@@ -459,81 +459,44 @@ extends lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllII
      * Loose catch block
      */
     public final void G() {
-        block18: {
-            Object object;
-            Object object2;
-            block16: {
-                String[] stringArray;
-                block15: {
-                    stringArray = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
-                    if (stringArray != null) break block15;
-                    try {
-                        Job job;
-                        block17: {
-                            job = this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
-                            if (job == null) break block15;
-                            break block17;
-                            // PX-FIX removed bogus catch
-                        }
-                        ((Job)job).cancel((java.util.concurrent.CancellationException)null);
-                    }
-                    catch (Throwable throwable) {
-                        throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(throwable);
-                    }
-                }
-                try {
-                    Job job = this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
-                    if (job != null) {
-                        ((Job)job).cancel((java.util.concurrent.CancellationException)null);
-                    }
-                }
-                catch (Throwable throwable) {
-                    throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(throwable);
-                }
-                CoroutineScopeKt.cancel((CoroutineScope)this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI, (java.util.concurrent.CancellationException)null);
-                Collection<WatchKey> collection = this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.values();
-                Intrinsics.checkNotNullExpressionValue(collection, (String)"<get-values>(...)");
-                object2 = collection;
-                boolean bl = false;
-                Iterator iterator = ((me.octo.client.PXDyn)object2).iterator();
-                while (iterator.hasNext()) {
-                    Object t = iterator.next();
-                    WatchKey watchKey = (WatchKey)t;
-                    boolean bl2 = false;
-                    lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2 = this;
-                    Object object3 = lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2;
-                    boolean bl3 = false;
-                    watchKey.cancel();
-                    object3 = (kotlin.Result)null /* PX-FIX constructor-impl */;
-                    try {
-                        if (stringArray == null) {
-                        }
-                        break block16;
-                    }
-                    catch (Throwable throwable) {
-                        object3 = (kotlin.Result)null /* PX-FIX constructor-impl */;
-                    }
-                    if (stringArray == null) continue;
-                    break;
-                }
-                this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.clear();
+        String[] gate = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+        if (gate == null) {
+            Job first = this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
+            if (first != null) {
+                first.cancel((java.util.concurrent.CancellationException)null);
             }
-            object2 = this;
+        }
+        Job second = this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
+        if (second != null) {
+            second.cancel((java.util.concurrent.CancellationException)null);
+        }
+        CoroutineScopeKt.cancel(this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
+            (java.util.concurrent.CancellationException)null);
+
+        Collection<WatchKey> keys = this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.values();
+        Intrinsics.checkNotNullExpressionValue(keys, "<get-values>(...)");
+        boolean clear = true;
+        for (WatchKey key : (Iterable<WatchKey>)keys) {
             try {
-                object = (lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII)object2;
-                boolean bl = false;
-                ((lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII)object).lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.close();
-                object = (kotlin.Result)null /* PX-FIX constructor-impl */;
+                key.cancel();
+            } catch (Throwable ignored) {
+                // Original inlined runCatching discards the per-key result but still attempts closure.
+                if (gate != null) break;
+                continue;
             }
-            catch (Throwable throwable) {
-                object = (kotlin.Result)null /* PX-FIX constructor-impl */;
+            if (gate != null) {
+                clear = false;
+                break;
             }
-            object2 = object;
-            Throwable throwable = object2 instanceof Result.Failure ? ((Result.Failure)object2).exception : null;
-            if (throwable == null) break block18;
-            Object object4 = object = throwable;
-            boolean bl = false;
-            System.out.println((Object)("[WatchDrivenDropdownSetting] Failed to close WatchService: " + ((Throwable)object4).getMessage()));
+        }
+        if (clear) {
+            this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.clear();
+        }
+        try {
+            this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.close();
+        } catch (Throwable failure) {
+            String message = "[WatchDrivenDropdownSetting] Failed to close WatchService: " + failure.getMessage();
+            System.out.println(message);
         }
     }
 
