@@ -36,6 +36,8 @@ R2021 修复宏状态字符串到枚举的分派。隔离原版对照通过 48 �
 
 R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔离原版对照匹配合法／无效输入、顺序部分写入、状态迁移矩阵、回调顺序和异常传播；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，游戏内宏和寻路未验收。见 [R2022](.analysis/evidence/r2022-macro-json/manifest.json)。
 
+**R2039：** 按原 jar 恢复 Pathfinder 搜索的邻居展开回调，移除已复现的空回调崩溃。全树编译和离线 Gradle 构建通过。修复后同一单人夹具请求不再抛出异常，但仍返回空值，未验证可达路线。夹具还暴露了既有的系统聊天事件类型转换错误。正常模块入口、移动和取消未验收。见 [R2039 证据](.analysis/evidence/r2039-pathfinder-expansion-callback/manifest.json)。
+
 **R2038：** 单人世界中，测试地形与地区缓存已就绪，但 Fabric 客户端命令树没有注册 `/pathfind`。原 jar 的调试命令也没有自动发现所需的注解，因此没有强行注册它。本轮没有发出寻路请求，未验证计算、移动或停止。见 [R2038 证据](.analysis/evidence/r2038-pathfind-entry/manifest.json)。
 
 **R2037：** 恢复退出时文件监听器的取消与关闭。隔离原版对照通过正常退出、非空门控、单个 WatchKey 失败和关闭失败报告；全树编译、离线 Gradle 及单人世界正常退出也通过，未再出现监听器类型转换异常。非空配置保存/重载、完整路线和真实服务器仍未验收。见 [R2037](.analysis/evidence/r2037-watcher-shutdown/manifest.json)。

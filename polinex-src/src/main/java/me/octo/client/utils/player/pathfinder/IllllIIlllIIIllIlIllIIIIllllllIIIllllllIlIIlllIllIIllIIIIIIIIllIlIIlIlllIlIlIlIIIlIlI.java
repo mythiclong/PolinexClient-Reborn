@@ -1144,7 +1144,7 @@ public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIII
                   return var29;
                }
 
-               this.a(var24, null);
+               this.a(var24, (node, cost, grounded) -> a(var24, node, cost, grounded));
             }
 
             if (var4 != 0) {

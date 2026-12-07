@@ -1,0 +1,310 @@
+{
+  "id": "R2039",
+  "baseline": {
+    "git_head": "f76293124aa468a32932df14aaba6134c7110629",
+    "before": {
+      "git_head": "f76293124aa468a32932df14aaba6134c7110629",
+      "src_tree_sha256": "591cd3a775da15004fb6101b85c9d92ed4a5df031d56beeab095ab60a647981e",
+      "solver_sha256": "c075f165d0a1bdf5e7f44a7b0486def5d4c964b72c81f5be4947ce0ac0cc4ae7",
+      "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+      "jar_sha256": "e654973134f55f23c07fd8a58de575faf2b61ed53fbb649659a345f72bc981ae"
+    },
+    "after": {
+      "src_tree_sha256": "e6124798a8c211e71c99017705bb5ec2ee74f084eaea906a1f2802117c795512",
+      "solver_sha256": "14e795a7ca5d9f87f14f8276ac710b0eb11e6fef996a42726c9700e2c2eeed0c",
+      "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+      "jar_sha256": "cbef968af7eba34be21d74e8299266614b6af9cdfe8ea8050636e5672d3fdbd7"
+    },
+    "src_fingerprint_format": "Sorted src file paths relative to polinex-src; UTF-8 path + NUL + binary SHA-256 per file",
+    "uncommitted_r2031_to_r2034_source_present": true
+  },
+  "static": {
+    "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+    "descriptor": "a(Ljava/lang/Object;Lnet/minecraft/core/BlockPos;Z)Ljava/util/List;",
+    "oracle": "Full original explicit-start body reviewed (offsets 0–594), with BootstrapMethods entry 1. At 565–575 it passes the popped search node both as first argument and as captured current node, creating a Function3 that calls static a(current,node,D,Z):Unit. Rebuilt lambda has same capture and calls the same static body with Double/Boolean primitive unboxing. The original source candidate passed null. No other branch was altered; this is not parity evidence for the unchanged scorer or neighbors.",
+    "oracle_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+    "disassembly_sha256": {
+      "solver-verbose-original.javap": "0dcf48fc27550406dcf78bea635243a60b9bc63e2f2b95008b55122b234d13db",
+      "solver-verbose-rebuilt.javap": "b4e95398fc4d12662c336ab60e47d3b6ecaf757469e69fd88776c8db5f0d1399",
+      "solver-explicit-start-original.javap": "e454bfffed04f5d8f99e69e67cb7b5c808092f0000a3a500d0fb276dfa0403cd"
+    },
+    "compiled_check": "PASS original owner, capture @568, bootstrap #1 and Function3 consumer @575; rebuilt capture and primitive unboxing forward to the same static body."
+  },
+  "probe": {
+    "production_instrumentation": false,
+    "fixture_source_sha256": "1a66f5d521febefb0b8d6354ba8673bc50ebcb98a4a1bac3590ea550106f80a8",
+    "fixture_jar_sha256": "76c389781ded71cc855a6e04a8b0bbb135b1703a77a4b7414b332b22014ed1ee",
+    "after_fixture_source_sha256": "8d03f5bc3100302ef78af846840c924a8a5b477e89651bb18d4b510396af7df4",
+    "after_fixture_jar_sha256": "c40d4017116c49116fae3662e4b4f5eb0a9dc1caffbf0fbcebdaf9d2fb1ff915",
+    "init_scripts_sha256": {
+      "r2039-fixture.init.gradle": "085534858a59293bb9ca62d40ee595f922e819c4be9230a86e05ea8c821c6eb1",
+      "r2039-solver-after.init.gradle": "ec2c2639d9d1a84f04d3e1c617f5169612b6cafcc845bdfc9238a379268a826a",
+      "r2039-solver-retry.init.gradle": "bb8ddba56e80079861b4205348c8c306466443516c946a54d51e300e37284737",
+      "r2039-solver-fresh.init.gradle": "1821206a12ee0958473ba943034b8f9ace466b960849e308b96637f5badaa04b",
+      "r2039-solver-worldflow.init.gradle": "0d175ed8a1c99cb1c051f5e53c59ffe9cd71081029de75b06dd6a40030bef402"
+    },
+    "screenshot_sha256": null
+  },
+  "verify": {
+    "jdk17_void": {
+      "start_utc": "2026-12-07T01:06:16.5328726Z",
+      "end_utc": "2026-12-07T01:06:25.8805856Z",
+      "exit_code": 1,
+      "command": {
+        "cwd": "polinex-src",
+        "gradleHome": ".gradle-home",
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2039 -Duser.home=<WORKSPACE>/.analysis/tmp-r2039",
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2039/r2039-fixture.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2"
+        ]
+      },
+      "log_sha256": "7b7b00b20f23dbcda14063f4b1b00414a651270fb911051f563d10a7e171c7e7"
+    },
+    "windows_memory_void": {
+      "start_utc": "2026-12-07T01:33:38.8970111Z",
+      "end_utc": "2026-12-07T01:35:59.1489412Z",
+      "exit_code": 1,
+      "command": {
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2039 -Duser.home=<WORKSPACE>/.analysis/tmp-r2039",
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2039/r2039-solver-after.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2"
+        ],
+        "jdk": "Temurin 25.0.4.1+1",
+        "cwd": "polinex-src",
+        "gradleHome": ".gradle-home"
+      },
+      "log_sha256": "8c6b9d106faa316fef675440735a28056ad27c1f7ea8087f9d188c4f9929b56e"
+    },
+    "windows_memory_void_reason": "Windows commit limit errno 1455; JVM native G1 allocation failed before joining, no solver observation. Retried with a lower Gradle heap cap and fresh runtime directory seeded from the world before fixture setup.",
+    "quickplay_void": {
+      "start_utc": "2026-12-07T01:36:44.9005208Z",
+      "end_utc": "2026-12-07T01:39:56.7008239Z",
+      "exit_code": 1,
+      "command": {
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2039/r2039-solver-retry.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx950m"
+        ],
+        "gradleHome": ".gradle-home",
+        "jdk": "Temurin 25.0.4.1+1",
+        "cwd": "polinex-src",
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2039 -Duser.home=<WORKSPACE>/.analysis/tmp-r2039 -XX:ErrorFile=<WORKSPACE>/.analysis/tmp-r2039/hs_err_pid%p.log"
+      },
+      "log_sha256": "b882212b439183949ee49d41d6146bcd07070825a29694229c3eb9f2b95aa39d"
+    },
+    "quickplay_void_reason": "Copy of a save from the memory-aborted run did not start an integrated server. Render-thread dump showed the normal frame loop but no Server thread. Verified fixture client was stopped; fresh-world run avoids this setup issue.",
+    "quickplay_fresh_void": {
+      "start_utc": "2026-12-07T01:40:22.6369133Z",
+      "end_utc": "2026-12-07T01:42:26.4903064Z",
+      "exit_code": 1,
+      "command": {
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2039 -Duser.home=<WORKSPACE>/.analysis/tmp-r2039 -XX:ErrorFile=<WORKSPACE>/.analysis/tmp-r2039/hs_err_pid%p.log",
+        "gradleHome": ".gradle-home",
+        "cwd": "polinex-src",
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2039/r2039-solver-fresh.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx950m"
+        ],
+        "jdk": "Temurin 25.0.4.1+1"
+      },
+      "log_sha256": "127cd3531bfa5d6aa861273c3e2fef4faa2fff32ea6d68744f511a259bde860d"
+    },
+    "worldflow_fixture_rename_void": {
+      "start_utc": "2026-12-07T01:43:27.3880759Z",
+      "end_utc": "2026-12-07T01:43:28.8230720Z",
+      "exit_code": 1,
+      "command": "javac R2039WorldFlow.java; two stale class-name method references prevented compilation",
+      "log_sha256": "dc8d795e31c25469db4dde7b548568ea93b9807166e341b19dba9a686ba9e597"
+    },
+    "worldflow_fixture_compile": {
+      "start_utc": "2026-12-07T01:43:55.4518212Z",
+      "end_utc": "2026-12-07T01:43:56.7245926Z",
+      "exit_code": 0,
+      "command": "javac -encoding UTF-8 -cp .analysis/fast-out-r2039-solver-callback;<workspace classpath> -d .analysis/tmp-r2039/classes-worldflow .analysis/tmp-r2039/R2039WorldFlow.java",
+      "log_sha256": "c751c7c1460249bd8f1a5461ac71af195b06ba4abe99db02da0ef119010dbbdf"
+    },
+    "wsl_void": {
+      "start_utc": "2026-12-07T01:10:10.8927791Z",
+      "end_utc": "2026-12-07T01:10:11.2215088Z",
+      "exit_code": 1,
+      "command": "bash .analysis/fastjavac.sh (resolved to WSL launcher, no installed distro)",
+      "log_sha256": "87263ce0772d1c59bdb2d212ce11597ade536ced923be1fc3ed382e65f7307d6"
+    },
+    "full_javac": {
+      "start_utc": "2026-12-07T01:10:26.9563597Z",
+      "end_utc": "2026-12-07T01:11:17.9409433Z",
+      "exit_code": 0,
+      "command": "FASTJAVAC_TAG=r2039-solver-callback <Git for Windows>/bin/bash.exe .analysis/fastjavac.sh",
+      "log_sha256": "e077c4e8d1d21e04cfa7e1814f6efbb943a93cb9436e27d03da0449e291e0ea0"
+    },
+    "before": {
+      "start_utc": "2026-12-07T01:07:05.4086502Z",
+      "end_utc": "2026-12-07T01:09:02.6884533Z",
+      "exit_code": 0,
+      "command": {
+        "jdk": "Temurin 25.0.4.1+1",
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2039/r2039-fixture.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2"
+        ],
+        "gradleHome": ".gradle-home",
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2039 -Duser.home=<WORKSPACE>/.analysis/tmp-r2039",
+        "cwd": "polinex-src"
+      },
+      "log_sha256": "f20f6cc6f68c3101c366aa73d4f73e36cf25d4b1cd28254841e52b02ea9e16ea"
+    },
+    "after": {
+      "start_utc": "2026-12-07T01:43:56.8964058Z",
+      "end_utc": "2026-12-07T01:44:45.3660374Z",
+      "exit_code": 0,
+      "command": {
+        "gradleHome": ".gradle-home",
+        "cwd": "polinex-src",
+        "jdk": "Temurin 25.0.4.1+1",
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2039 -Duser.home=<WORKSPACE>/.analysis/tmp-r2039 -XX:ErrorFile=<WORKSPACE>/.analysis/tmp-r2039/hs_err_pid%p.log",
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2039/r2039-solver-worldflow.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx950m"
+        ]
+      },
+      "log_sha256": "d476763b8bd3131b308edafab2018e43a5eb75a1830acfa795ceaf38798e13b2"
+    },
+    "fixture_compile": {
+      "start_utc": "2026-12-07T01:06:13.6115355Z",
+      "end_utc": "2026-12-07T01:06:16.1434940Z",
+      "exit_code": 0,
+      "command": "javac -encoding UTF-8 -cp .analysis/fast-out-r2037-watcher-final;<workspace classpath> -d .analysis/tmp-r2039/classes .analysis/tmp-r2039/R2039World.java",
+      "log_sha256": "c769be80b623d244377ccb56092262a8ca49f074ae0e24b3f01ea110f0547138"
+    },
+    "cases": {
+      "before": {
+        "verdict": {
+          "hub": "true",
+          "park": "true",
+          "removedSidebar": "true",
+          "observerException": "false",
+          "incoming": "2",
+          "outgoing": "1",
+          "firstBalance": "true",
+          "secondBalance": "true",
+          "heldWithoutMatch": "true",
+          "firstLayout": "true",
+          "secondLayout": "true",
+          "oneRowLayout": "true",
+          "solverThrew": "true",
+          "terrain": "true",
+          "sentTick": "207",
+          "nodes": "-1",
+          "visitedGoal": "false",
+          "firstIsStart": "false",
+          "lastIsGoal": "false",
+          "positionInHistory": "true",
+          "serverTicks": "177"
+        },
+        "observations": [
+          "request start=-15, 150, 11 goal=-10, 150, 11 terrain=true",
+          "cause=java.lang.NullPointerException: Cannot invoke \"kotlin.jvm.functions.Function3.invoke(Object, Object, Object)\" because \"var2\" is null"
+        ],
+        "log_counts": {
+          "POLINEX ERROR": 0,
+          "Exception in event handler": 0,
+          "Unreported exception": 0,
+          "MalformedURLException:no protocol:": 9,
+          "All dimensions are saved": 2
+        }
+      },
+      "after": {
+        "verdict": {
+          "hub": "true",
+          "park": "true",
+          "removedSidebar": "true",
+          "observerException": "false",
+          "incoming": "2",
+          "outgoing": "1",
+          "firstBalance": "true",
+          "secondBalance": "true",
+          "heldWithoutMatch": "true",
+          "firstLayout": "true",
+          "secondLayout": "true",
+          "oneRowLayout": "true",
+          "solverThrew": "false",
+          "terrain": "true",
+          "sentTick": "25",
+          "nodes": "-1",
+          "visitedGoal": "false",
+          "firstIsStart": "false",
+          "lastIsGoal": "false",
+          "positionInHistory": "true",
+          "serverTicks": "279"
+        },
+        "observations": [
+          "request start=6, 150, 1 goal=11, 150, 1 terrain=true",
+          "result null=true"
+        ],
+        "log_counts": {
+          "POLINEX ERROR": 2,
+          "Exception in event handler": 2,
+          "Unreported exception": 0,
+          "MalformedURLException:no protocol:": 9,
+          "All dimensions are saved": 2
+        },
+        "unexpected_signature": "System-chat listener a(InboundPacket)V: IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll cannot be cast to java.lang.String at event publication."
+      }
+    }
+  },
+  "acceptance": {
+    "direct": "Same request body and terrain/cache assertions in an external fixture, not the same fixture JAR. After two non-joining Quick Play attempts, the fixture explicitly starts a deterministic flat world via vanilla WorldOpenFlows. Before/after generated worlds differ in absolute coordinates. The fixture makes one direct solver call with an actual BlockPos.",
+    "normal_user_path": "Not exercised; no synthetic command registered and no movement executor invoked.",
+    "original_runtime": "Not exercised.",
+    "real_server": "Not exercised.",
+    "worldflow_setup_observation": "Initial screen was AccessibilityOnboardingScreen. WorldOpenFlows fixture cold-started a fresh deterministic world without input injection.",
+    "runtime_incomplete": "The null callback signature is gone and the direct request returned null. A separate inbound system-chat listener threw event-to-String ClassCastException before the solver request; two log labels describe the same error. Its bad cast is present in the unchanged parent source. No zero-error or reachable route claim."
+  }
+}

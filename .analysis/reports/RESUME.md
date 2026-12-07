@@ -12,7 +12,8 @@
 - [R2036](../evidence/r2036-sidebar-width-draw/manifest.json) 恢复计分板的类型化宽度桥；第一次实机暴露 HUD 的三处 List→段数组错误，按原版迭代后复测通过双行和单行布局、余额、地区及包历史。没有原版实机画面对照。启动缓存下载仍有空 URL，测试命中的是本地缓存。
 - [R2037](../evidence/r2037-watcher-shutdown/manifest.json) 恢复退出 `G()V`。隔离原版与重建通过正常/非空门控、单键取消失败和关闭失败日志四组；使用真实 WatchService。单人正常退出无 `ValuesView→PXDyn`，世界保存通过；非空配置重载未验收。
 - [R2038](../evidence/r2038-pathfind-entry/manifest.json)（证据产生基线 `68029d9`）：单人地形、地区缓存及停机断言通过，活跃命令树无 `/pathfind`，没有发出请求。两个原版归档的调试 provider 均无自动扫描所需的标记，不强行注册。首次夹具编译因 Fabric API 名称错误作废，已重编。
-- 下一步：从实际 executor 和生产调用方验证活世界计算、路线接管、停止和按键释放。先把直接夹具与用户正常入口分开；不再重复尝试 `/pathfind` 自动发现。
+- [R2039](../evidence/r2039-pathfinder-expansion-callback/manifest.json)（证据产生基线 `f762931`）：恢复原版 `Function3` 邻居展开回调，全树编译与离线 Gradle 通过。修复后同一单人夹具请求不再抛出异常，但仍返回空值，未验证可达路线。首次修后运行因 Windows 内存提交失败作废；Quick Play 两次未进入世界后改用独立夹具调用 vanilla WorldOpenFlows；真请求移除了原异常，同时暴露系统聊天事件→String 的既有错误，不算零错误通过。
+- 下一步：先按原版修复已定位的系统聊天事件发布错误；然后用原版的 Entity→支撑节点坐标做明确对照，先区分夹具目标高度与实际搜索故障，然后从实际 executor 和生产调用方验证接管、停止和按键释放。 不再重复尝试 `/pathfind` 自动发现。
 
 ## 仍开放的验收
 
