@@ -1,0 +1,153 @@
+{
+  "id": "R2032",
+  "evidence_production_baseline": "a7019ebf880a640954b8b6d0dd152c3dbfdc7c83",
+  "status": "targeted_initialization_regression_resolved_other_runtime_regressions_open",
+  "source_content": {
+    "path": "polinex-src/src/main/java/me/octo/client/utils/player/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java",
+    "before_sha256": "26795090423737faf0cbd11901ac7c0c6f3eb682c9d7eb8ea72c2f99c4206f13",
+    "after_sha256": "fee9e0b8ed399113ce18c9f575f4f5b26ca0f0c2ac57f0ce04f8c7f9af2c2931",
+    "source_entries": 1728,
+    "source_tree_sha256": "0fa7a9fcad34b0a36044670d0211c8a0465e68c308691f8967d22bccc0558a48",
+    "digest_format": "sorted paths relative to polinex-src, UTF-8 path + NUL + raw SHA-256 per source or resource file",
+    "gradle_build_file_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "local_build_file_uncommitted": true,
+    "prior_r2031_candidate_changes_present": true,
+    "jar_sha256": "cd449ce8fce3a32a47f751e5f09b05dabcce6d77847b7665852e50ae3f16a9ed"
+  },
+  "static": {
+    "start_utc": "2026-12-06T23:59:31.7129129Z",
+    "end_utc": "2026-12-06T23:59:31.9010629Z",
+    "exit_code": 0,
+    "log_sha256": "de39f434fecacea440cac608a1222e874ac578111bf24dbbda95a4f692fe0a72",
+    "command": "python -B .analysis/tmp-r2032/compare.py",
+    "target": "me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.<clinit>()V",
+    "original": "aconst_null precedes b([I)V @24; local setter writes only its int[] field",
+    "before": "wrong b(CompoundTag)Optional @31 calls parser with null then discards result",
+    "after": "correct b([I)V @31; whole rebuilt instruction stream matches before except typed null, target, removed pop, and relocated branch targets",
+    "javap_sha256": {
+      "original": "4d125a9c669482fa718bee22bc3db72fa8ffb8ee177a2e6150482542668f33ce",
+      "before": "9aa79c146b20b968925454ca2a9ba77f6801c524ddfb8884b1e75dbe0398319f",
+      "after": "ad9ceaab229eb108aa82fb6fc63b86158fd5e8459b00c66ee5b8ec85d003ca64"
+    }
+  },
+  "static_default_join": {
+    "start_utc": "2026-12-07T00:04:40.1262884Z",
+    "end_utc": "2026-12-07T00:04:40.4629360Z",
+    "exit_code": 0,
+    "log_sha256": "f200562ed65dc2650f5af0ecf63817c88d99dc07a3f7fee831a8fabd58d13d6c",
+    "command": "python -B .analysis/tmp-r2032/compare-default.py",
+    "original": "joinToString$default @3406 uses mask 30 and bootstrap #2 local a(Enum):CharSequence",
+    "after": "explicit empty prefix/postfix, -1 limit, ... truncation, same separator and local enum transform/regex",
+    "javap_sha256": {
+      "player-cache-verbose.javap": "1cd5d67a716a767f53f38006626ec9c84e3c3fee9759604cfdc36ee9053e71c8",
+      "player-cache-final.verbose": "cfdeb6a99e505bc3d406a1fc55a8aa5daa35a14eccc99651ab193b9ebe499a11",
+      "kotlin-collections.javap": "81c0147b28edea0817eaa0aee77dce450dc6dd8d536cac3a16851469331cfd14"
+    }
+  },
+  "javac": {
+    "start_utc": "2026-12-07T00:03:11.0247673Z",
+    "end_utc": "2026-12-07T00:03:37.1764696Z",
+    "exit_code": 0,
+    "log_sha256": "9eb4a7db725573f3baf89b372b9b30a228d1e25130203127760d01395bf64e8f",
+    "command": "FASTJAVAC_TAG=r2032-final2 bash .analysis/fastjavac.sh",
+    "errors": 0
+  },
+  "intermediate": {
+    "start_utc": "2026-12-06T23:58:34.3020135Z",
+    "end_utc": "2026-12-07T00:00:02.4701001Z",
+    "exit_code": 0,
+    "log_sha256": "c86861f22fc3fb69d140f3443c006c7aaef1a770b390e8049795666972f26c29",
+    "command": [
+      "gradlew.bat",
+      "build",
+      "-I",
+      "../.analysis/tmp-r2032/r2032-fixture.init.gradle",
+      "runClient",
+      "--offline",
+      "--console=plain",
+      "--no-daemon",
+      "-Dorg.gradle.jvmargs=-Xmx1400m -Dfile.encoding=UTF-8",
+      "--max-workers=2"
+    ],
+    "jar_sha256": "f0a11b06ba76f4a98f87ab84446bf74ed32d00cb42ddd80724a3d5f304b3bcf7",
+    "javac": {
+      "start_utc": "2026-12-06T23:58:03.4150405Z",
+      "end_utc": "2026-12-06T23:58:30.8516304Z",
+      "exit_code": 0,
+      "log_sha256": "7d68ed6ea8c338975a9633975e7d5329407c04df335586951edbcefe7b48efbb"
+    },
+    "counts": {
+      "cache_init_nbt_null_trace": 0,
+      "join_default_prefix_errors": 490,
+      "owner_no_class_def": 976,
+      "owner_clinit_frames": 490,
+      "integer_to_boolean_causes": 490,
+      "string_to_list_causes": 252,
+      "packet_history_removeif_frames": 8,
+      "scoreboard_float_causes": 194,
+      "shutdown_valuesview": 13
+    },
+    "conclusion": "overload failure disappeared; class advanced to the bad joinToString prefix"
+  },
+  "failed_compile": {
+    "start_utc": "2026-12-07T00:02:20.3157658Z",
+    "end_utc": "2026-12-07T00:02:38.8761129Z",
+    "exit_code": 1,
+    "log_sha256": "a18cfad7007fd583f493559db64ad1774b61e06d57c1b73bd91be33c64af48e0",
+    "reason": "raw Iterable erased the local typed method reference; kept the actual parameterized EnumEntries type on final compile"
+  },
+  "client": {
+    "start_utc": "2026-12-07T00:03:39.7610766Z",
+    "end_utc": "2026-12-07T00:04:55.7709872Z",
+    "exit_code": 0,
+    "log_sha256": "53541269ce3b3d4bd7e15341c42085af91e2a27819289c1ac54b30715566d5f1",
+    "command": [
+      "gradlew.bat",
+      "build",
+      "-I",
+      "../.analysis/tmp-r2032/r2032-final.init.gradle",
+      "runClient",
+      "--offline",
+      "--console=plain",
+      "--no-daemon",
+      "-Dorg.gradle.jvmargs=-Xmx1400m -Dfile.encoding=UTF-8",
+      "--max-workers=2"
+    ],
+    "fixture_sha256": "ab7627a1fadfb4ce903bafbc6cf9cfd75fad90903d3e5a0b8025069bf16a4191",
+    "probe": "same external integrated-server fixture as R2031, fresh copy of the same save/options; no JDWP or production probes",
+    "input": "Area: Hub -> Area: The Park, sidebar removal, outbound swing",
+    "expected": "no tick exception from cache class initialization; both region transitions still load their caches; evaluate residual noise independently",
+    "actual_verdict": "hub=true park=true removedSidebar=true observerException=false incoming=2 outgoing=1 serverTicks=294",
+    "baseline_counts": {
+      "cache_init_nbt_null_trace": 2,
+      "join_default_prefix_errors": 0,
+      "owner_no_class_def": 976,
+      "owner_clinit_frames": 490,
+      "integer_to_boolean_causes": 490,
+      "string_to_list_causes": 240,
+      "packet_history_removeif_frames": 8,
+      "scoreboard_float_causes": 200,
+      "shutdown_valuesview": 7
+    },
+    "current_counts": {
+      "cache_init_nbt_null_trace": 0,
+      "join_default_prefix_errors": 0,
+      "owner_no_class_def": 0,
+      "owner_clinit_frames": 0,
+      "integer_to_boolean_causes": 490,
+      "string_to_list_causes": 250,
+      "packet_history_removeif_frames": 8,
+      "scoreboard_float_causes": 268,
+      "shutdown_valuesview": 14
+    },
+    "screenshot_sha256": null
+  },
+  "acceptance": {
+    "static": "specific overload, local setter and original Kotlin defaults and transform verified; not whole initializer parity",
+    "build": "whole-tree javac and cached offline Gradle on modified workspace build file",
+    "direct_probe": "not run independently",
+    "normal_path": "target exception removed on integrated fixture; cache transitions reverified; no full route request/execute/stop",
+    "original_runtime_comparison": "not run",
+    "real_server": "not run"
+  }
+}

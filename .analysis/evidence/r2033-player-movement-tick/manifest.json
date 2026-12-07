@@ -1,0 +1,106 @@
+{
+  "id": "R2033",
+  "status": "movement_tick_type_regression_fixed_candidate_full_runtime_not_accepted",
+  "evidence_production_baseline": "a7019ebf880a640954b8b6d0dd152c3dbfdc7c83",
+  "evidence_source_is_local_candidate": true,
+  "source_content": {
+    "path": "polinex-src/src/main/java/me/octo/client/utils/player/llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.java",
+    "before_dirty_workspace_sha256": "b9a88672109882d1ac32772cb9a68223cbe92e5a32fd4d252240db897b263a1c",
+    "after_sha256": "ad0cd521fe37976ddb289a0d31df29309de11c3310ade2284ade35a20dd6191b",
+    "source_entries": 1728,
+    "source_tree_sha256": "b867893351c671ed8428bb021ffffb762897539c486f6f6335c9caf7205345c3",
+    "digest_format": "sorted paths relative to polinex-src, UTF-8 path + NUL + raw SHA-256 per file",
+    "gradle_build_file_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "local_build_file_uncommitted": true,
+    "prior_r2031_r2032_candidate_changes_present": true,
+    "jar_sha256": "011e9b3e5fb6ae7aa73d17dbc567b6e73177714955469a484ea5df9c99f84b60"
+  },
+  "static": {
+    "method": "me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.a(Lme/octo/client/events/impl/llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII;)V",
+    "original_offsets": "0–1119",
+    "original_class_disassembly_sha256": "7fba336a3b207f2394dcd66353ff04c70db9f34c0dce5cefe2a4902f552418b2",
+    "rebuilt_class_disassembly_sha256": "b353e012eb0da3b996213195a28d51fdabb5995c4777d0e92b5d159e9a9be9d5",
+    "review": [
+      "@0–75: snapshot gate, call runtime active predicate; null gate writes the primitive predicate result into counter, non-null inactive branch resets timer and input state.",
+      "@76–264: original >=0 counter update with >500 sentinel, and grounded/vertical motion state transitions; @134 skips increment for the reset branch.",
+      "@267–529: preserve false w() cleanup, null target cleanup, and user key priority plus all original yaw constants.",
+      "@529–1119: original 7 forward samples, center/side offsets, air and height gate, all-non-air lookahead, and real Number timer receiver. Original range checks only heights 2 through 7; no inverted air default."
+    ]
+  },
+  "modeled_differential": {
+    "start_utc": "2026-12-07T00:11:22.8694190Z",
+    "end_utc": "2026-12-07T00:11:27.2783787Z",
+    "exit_code": 0,
+    "log_sha256": "b23d0da1de1e9f4fbc36690a0cd93013a54f77a98d3b24d7af8c28ba51d83ac3",
+    "command": [
+      "python",
+      "-B",
+      ".analysis/evidence/r2033-player-movement-tick/differential.py",
+      ".analysis/tmp-r2031/player-util-original.javap",
+      ".analysis/tmp-r2033/move-rebuilt.javap"
+    ],
+    "script_sha256": "318264877c31664146bc5ea34ffd3e9330a6ad49c6e459bf6f059a077e4e42e6",
+    "inputs": "Both actual instruction streams; deterministic stand-ins for level, player, Vec3, keys and timer; switches/counter boundaries including negative sentinel/500/overflow, air at offsets 2 and 7, height threshold, vertical motion including NaN, missing target and null event/player.",
+    "actual": [
+      "PASS: 3227 deterministic abstract cases; original/rebuilt invocation and write traces match; visited 496/504 original and 373/373 rebuilt instruction offsets.",
+      "Assumptions: deterministic external methods; IntRange is not a Collection; modeled casts use valid JVM types. Not an original client or route-execution test."
+    ]
+  },
+  "javac": {
+    "start_utc": "2026-12-07T00:08:41.6080952Z",
+    "end_utc": "2026-12-07T00:09:09.1723844Z",
+    "exit_code": 0,
+    "log_sha256": "b6fe3853141520eece8ba2590d990fb0f66ecb66a635ce562a62b94613fb1644",
+    "command": "FASTJAVAC_TAG=r2033-movement-tick bash .analysis/fastjavac.sh",
+    "errors": 0
+  },
+  "client": {
+    "start_utc": "2026-12-07T00:09:11.8363662Z",
+    "end_utc": "2026-12-07T00:10:31.6857308Z",
+    "exit_code": 0,
+    "log_sha256": "86a68630a00a9842d9178fccfe3432a5a3776e720fb516227fb2fcdaebd699bf",
+    "command": [
+      "gradlew.bat",
+      "build",
+      "-I",
+      "../.analysis/tmp-r2033/r2033-fixture.init.gradle",
+      "runClient",
+      "--offline",
+      "--console=plain",
+      "--no-daemon",
+      "-Dorg.gradle.jvmargs=-Xmx1400m -Dfile.encoding=UTF-8",
+      "--max-workers=2"
+    ],
+    "fixture_sha256": "ab7627a1fadfb4ce903bafbc6cf9cfd75fad90903d3e5a0b8025069bf16a4191",
+    "probe": "same external integrated-server fixture as R2032 and no production instrumentation",
+    "input": "Area: Hub -> Area: The Park, sidebar removal, outbound swing",
+    "expected": "region transitions still load their caches and the movement tick Integer -> Boolean failure no longer occurs",
+    "verdict": "hub=true park=true removedSidebar=true observerException=false incoming=2 outgoing=1 serverTicks=297",
+    "baseline_counts": {
+      "integer_to_boolean_causes": 490,
+      "string_to_list_causes": 250,
+      "packet_history_removeif_frames": 8,
+      "scoreboard_float_causes": 268,
+      "shutdown_valuesview": 14,
+      "owner_init_exceptions": 0
+    },
+    "current_counts": {
+      "integer_to_boolean_causes": 0,
+      "string_to_list_causes": 244,
+      "packet_history_removeif_frames": 8,
+      "scoreboard_float_causes": 182,
+      "shutdown_valuesview": 11,
+      "owner_init_exceptions": 0
+    },
+    "screenshot_sha256": null
+  },
+  "acceptance": {
+    "static": "complete method reviewed, typed rewrite",
+    "modeled_differential": "3227 cases match calls and writes; no whole-product semantic claim",
+    "build": "whole-tree javac and Gradle offline with local build.gradle differences",
+    "normal_path": "target exception removed on integrated fixture; full route request/execute/stop not exercised",
+    "original_runtime_comparison": "not run",
+    "real_server": "not run",
+    "other_runtime_errors": "String to ArrayList, Float bridge, packet history removeIf, and shutdown cast remain"
+  }
+}

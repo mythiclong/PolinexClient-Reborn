@@ -36,6 +36,8 @@ R2021 修复宏状态字符串到枚举的分派。隔离原版对照通过 48 �
 
 R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔离原版对照匹配合法／无效输入、顺序部分写入、状态迁移矩阵、回调顺序和异常传播；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，游戏内宏和寻路未验收。见 [R2022](.analysis/evidence/r2022-macro-json/manifest.json)。
 
+**R2032–R2033（本地候选）：** 修复 Pathfinder 缓存类初始化错误，并恢复移动 tick 的原版计数、按键优先级、方向采样和计时调用。原版与重建字节码在 3,227 个抽象用例中产生相同调用与字段写入；这不是实机路线对照。全树编译、离线 Gradle 及同一单人地区缓存夹具通过，目标初始化异常和 `Integer→Boolean` 未再复现。其他回调和退出异常仍在；本次同步证据而非候选源码。见 [R2032](.analysis/evidence/r2032-player-cache-init/manifest.json) 和 [R2033](.analysis/evidence/r2033-player-movement-tick/manifest.json)。
+
 **R2031（本地候选，源码尚未合入）：** 恢复原版启动注册顺序并纠正玩家工具静态初始化的错误重载。全树编译及离线 Gradle 通过。单人夹具走正常包处理与客户端 tick，验证 Hub → The Park 两次缓存切换与移除计分板后的地区回退；注册列表有 13 个编辑器，加载了 170 个模块。重新接通监听器后出现类型转换、类初始化等运行异常，故只同步证据，不合入候选源码。路线执行、停止清理及真实服务器未验收。见 [R2031](.analysis/evidence/r2031-startup-registration/manifest.json)。
 
 **R2030：** 按原版恢复连接收发钩子的事件派发；此前误调用了注销监听器的方法。完整方法字节码对照一致；单人夹具在总线上观察到两次入站地区包和一次出站挥手包。Tab 与地区监听器未注册，地区缓存仍未加载；恢复派发后还暴露了另一监听器的空谓词异常。见 [R2030](.analysis/evidence/r2030-packet-dispatch/manifest.json)。
