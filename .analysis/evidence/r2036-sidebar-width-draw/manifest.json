@@ -1,0 +1,136 @@
+{
+  "id": "R2036",
+  "evidence_production_baseline": "9379a311a52213db7cd9ae921a0978874c9193ff",
+  "source": {
+    "after": {
+      "polinex-src/src/main/java/me/octo/client/llIllllIllllIllIlIIIIIIllIIIlIIIlllIlllIIIlIllIIIlIlllIIlIIlIIIIlIIllIlIllIllIlllIIll.java": "1fd5fc37c9186682a10b2393ff6abad7c189c469ce107e8d6e46d567d15c2c54",
+      "polinex-src/src/main/java/me/octo/client/IIIIlIllIIllllIlIllllIllIIIIIIllIllIIIIllIlIlIIlIlIllIllIIlllIlllIIlllIIlIllIIIllIlIl.java": "00dcf0a80554e954f0e943112d23c8300361d837e29934aefe53aef16b90adb5"
+    },
+    "before": {
+      "polinex-src/src/main/java/me/octo/client/llIllllIllllIllIlIIIIIIllIIIlIIIlllIlllIIIlIllIIIlIlllIIlIIlIIIIlIIllIlIllIllIlllIIll.java": "3ae7dee8ba77a505b452b612d7cbb267497e1272e95940a7115d15a70a028cd3",
+      "polinex-src/src/main/java/me/octo/client/IIIIlIllIIllllIlIllllIllIIIIIIllIllIIIIllIlIlIIlIlIllIllIIlllIlllIIlllIIlIllIIIllIlIl.java": "662e3f73dc0ecf35fe260fd761eade8c1ed1d264a2aad0d06e7f9da14f25c308"
+    },
+    "src_entries": 1728,
+    "src_tree_sha256": "aa299aa79db2147153d28a669c7072284a03141b36b42b7dd90e97eef0d1616b",
+    "digest_format": "sorted paths relative to polinex-src; UTF-8 path + NUL + binary SHA-256 per file under src/",
+    "gradle_build_file_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "local_build_file_uncommitted": true,
+    "prior_r2031_to_r2034_candidate_changes_present": true,
+    "jar_sha256": "0fb9b718599f29ad083cd79a0fb05fb92ff7dfccae80a1fe175e9d45c0b55479"
+  },
+  "static": {
+    "methods": {
+      "me.octo.client.llIllllIllllIllIlIIIIIIllIIIlIIIlllIlllIIIlIllIIIlIlllIIlIIlIIIIlIIllIlIllIllIlllIIll.a(Lme/octo/client/events/impl/lIIIlllIIlIlIllllIllIIIllIIlIllIlllIIllllIIlIlIIIIIIlllllllIlIlllllIlIIlIIlIIIIlIIlII;)V": "0–391",
+      "me.octo.client.llIllllIllllIllIlIIIIIIllIIIlIIIlllIlllIIIlIllIIIlIlllIIlIIlIIIIlIIllIlIllIllIlllIIll.a(Scoreboard,NumberFormat,self,PlayerScoreEntry)ScoreRow": "0–351",
+      "me.octo.client.IIIIlIllIIllllIlIllllIllIIIIIIllIllIIIIllIlIlIIlIlIllIllIIlllIlllIIlllIIlIllIIIllIlIl.a([Lme/octo/client/llIllllIllllIllIlIIIIIIllIIIlIIIlllIlllIIIlIllIIIlIlllIIlIIlIIIIlIIllIlIllIllIlllIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;Ljava/lang/String;F)V": "0–704"
+    },
+    "disassembly_sha256": {
+      "scoreboard-original.javap": "8a4aec834972d71971db0a709b35ac6fb349486d2a86f18a4034aa8413f05124",
+      "scoreboard-after.javap": "03abe55ef3d3097b6210bce7f7d5c01fd436654a3fa8d694d1be6e272da69109",
+      "font-original.javap": "7bdaf4e94188f9fecced3582e88d6a987b02b6f4aa3416e51d53426d6088c3eb",
+      "hud-original.javap": "57f3dabbad4addd50005f7e18ff39aeee120f05b56bc365e332818aa84441fbc",
+      "hud-after.javap": "95ad9c17975a5d871c022b4f9cfa7e9076af938b1bf128357983c6df18643542"
+    },
+    "review": [
+      "Width callsites @255/@281/@326 and row-number @332 use typed (Font,String,Z,I,Object)D, then d2f. Distinct title and row font singleton fields preserved. Constant pool #268 confirms colon plus space. Font bridge calls f(), mask 2 supplies !f(); keep the bridge rather than hardcoding a boolean.",
+      "HUD @236/@461/@607 uses List.iterator then checks each element type, never casts the List to a segment array. Preserve draw settings and coordinates, including @542 false gate skipping the value path after the first name segment.",
+      "Targeted restoration only; no proof of full behavior for nonstandard gates, formatting, image parity or all drawing branches."
+    ]
+  },
+  "compiles": [
+    {
+      "start_utc": "2026-12-07T00:32:05.4073121Z",
+      "end_utc": "2026-12-07T00:32:34.6794132Z",
+      "exit_code": 0,
+      "command": "FASTJAVAC_TAG=r2036-sidebar-width bash .analysis/fastjavac.sh",
+      "log_sha256": "609c450f5bc2434cb8251986c1fe6509c1d5c8d7b1f305d09e649a8e95ff165e"
+    },
+    {
+      "start_utc": "2026-12-07T00:35:33.1752270Z",
+      "end_utc": "2026-12-07T00:36:02.9140222Z",
+      "exit_code": 0,
+      "command": "FASTJAVAC_TAG=r2036-sidebar-draw bash .analysis/fastjavac.sh",
+      "log_sha256": "dde3451fc8b2594b6b4b479065f4608638b2daf0369eb789e828208cff453111"
+    }
+  ],
+  "fixture_compile": {
+    "start_utc": "2026-12-07T00:33:19.9056981Z",
+    "end_utc": "2026-12-07T00:33:21.5407703Z",
+    "exit_code": 0,
+    "command": "Java 25 javac -encoding UTF-8 -cp .analysis/fast-out-r2036-sidebar-width;<workspace compile classpath> -d .analysis/tmp-r2036/fixture-classes .analysis/tmp-r2036/R2036World.java",
+    "log_sha256": "6ffeaa45864c7ce198f026091afc0733d21e16badb3288e22457fc438a4ec6b5"
+  },
+  "fixture": {
+    "probe": "Read-only layout observer; external integrated server changes actual sidebar rows. No production instrumentation.",
+    "sha256": {
+      "R2036World.java": "b5f9edcf9eb43e7a6af23d5336ffba3b895bc4cf1080567deee5d0da04f32eaf",
+      "r2036-fixture.init.gradle": "ff8c6c85b6ea723c4c5ad9bddd63f98ddad1b0ecea1935705e2dbbe29f3832ab",
+      "r2036-draw-fixture.init.gradle": "b39bc53fc00bbd4994c6d7792240e47cafa152967b01634111fd903986c66c63",
+      "fabric.mod.json": "319081c646b29a02fa37a3cc2d26f13285f8f69b511811929a94c99abd2d7d0c"
+    },
+    "expected": "SKYBLOCK title, expected row names and per-row measured values, same positive finite aggregate width across normal two-row and one-row scenarios; no draw failure; prior balance/region/packet checks hold"
+  },
+  "runs": {
+    "width_only": {
+      "start_utc": "2026-12-07T00:33:23.1087297Z",
+      "end_utc": "2026-12-07T00:34:20.4167899Z",
+      "exit_code": 1,
+      "command": [
+        "gradlew.bat",
+        "build",
+        "-I",
+        "../.analysis/tmp-r2036/r2036-fixture.init.gradle",
+        "runClient",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1400m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "log_sha256": "98d77462321bda484823b1c298280903beafde3199329d4f8d1b2082976f2af5",
+      "failed_assertion": "Client crashed in HUD segment ArrayList to array cast after width bridge repair; full crash retained locally only."
+    },
+    "both": {
+      "start_utc": "2026-12-07T00:36:02.7917946Z",
+      "end_utc": "2026-12-07T00:37:15.3848013Z",
+      "exit_code": 0,
+      "command": [
+        "gradlew.bat",
+        "build",
+        "-I",
+        "../.analysis/tmp-r2036/r2036-draw-fixture.init.gradle",
+        "runClient",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "-Dorg.gradle.jvmargs=-Xmx1400m -Dfile.encoding=UTF-8",
+        "--max-workers=2"
+      ],
+      "log_sha256": "e83808560eda5b5f07ae3ec929dde1f1b68b2cc890ff8995da23b4b3d91567bc"
+    },
+    "log_counts": {
+      "client-first": {
+        "float_unboxing": 0,
+        "list_to_segment_array": 2,
+        "crash": 1,
+        "watcher_shutdown": 0,
+        "cache_startup_download": 9
+      },
+      "client-draw": {
+        "float_unboxing": 0,
+        "list_to_segment_array": 0,
+        "crash": 0,
+        "watcher_shutdown": 7,
+        "cache_startup_download": 9
+      }
+    },
+    "actual": "hub=true park=true removedSidebar=true observerException=false incoming=2 outgoing=1 firstBalance=true secondBalance=true heldWithoutMatch=true firstLayout=true secondLayout=true oneRowLayout=true positionInHistory=true serverTicks=278",
+    "screenshot_sha256": null
+  },
+  "acceptance": {
+    "normal_path": "integrated sidebar render loop and read-only state assertions passed",
+    "original_runtime_comparison": "not run",
+    "real_server": "not run",
+    "remaining": "Watcher shutdown and cache startup downloads; route execution and stop; original/live visual match"
+  }
+}
