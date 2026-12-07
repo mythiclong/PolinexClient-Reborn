@@ -109,7 +109,7 @@ public final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIl
             return;
          }
 
-         var10000 = ((java.util.function.Supplier<Integer>)(() -> { lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.a(10); return 0; })).get();
+         var10000 = (lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.a(Integer.valueOf(10)) ? 1 : 0);
       }
 
       if (var10000 != 0) {
