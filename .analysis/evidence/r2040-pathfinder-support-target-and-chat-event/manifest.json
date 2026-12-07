@@ -1,0 +1,103 @@
+{
+  "id": "R2040",
+  "baseline": {
+    "git_head": "de1dab1329bed96d680c8d4e1d99dbd3b30ae594",
+    "src_tree_sha256": "1ad37bb319c64236612d10641e5cf9dbe16d2feace1cb924825aa532369ff6b4",
+    "src_fingerprint_format": "Sorted src paths relative to polinex-src, UTF-8 path + NUL + binary SHA-256 per file",
+    "tracked_parent_listener_sha256": "9292acf1181f079e042cd71fe9efca268e4cba7135ab21336b9294d109e6a057",
+    "built_listener_sha256": "27e95af04af0ec179ce3b388bae47197c1527952c9ef3e52075771b13a838a21",
+    "build_gradle_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "built_jar_sha256": "d7b8607bd443226f9911a579af974df43c6f6a7da945a8ca44584183b5555ad7",
+    "uncommitted_r2031_to_r2034_source_present": true
+  },
+  "static": {
+    "owner": "me.octo.client.IlllIIIlIlIIIIIIlIllIIlllllIIllIlIllIlllIIllllIlIllIIlllIIlIIlIIIIIIIllIlIlllIlIIlIII",
+    "descriptor": "a(Lme/octo/client/events/impl/IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll;)V",
+    "basis": "Reviewed original offsets 0–256. On the publish branch (237–255), inbound listener constructs event(String), invokes eventBus.a(Event):boolean immediately, and discards the result. Rebuilt now has the same construction→post sequence (400–414); the remaining cast adapts the string constructor input, not the event. Filters and gates unchanged.",
+    "original_disassembly_sha256": "0bff3c9a2425804140051fd6513f1ab1fb2f2f9749678ae78954a10bf3ac7738",
+    "rebuilt_disassembly_sha256": "34ae94ecb7722cf732a304a210eae5d140ae661948f5b71c577abf3d8e48770a"
+  },
+  "probe": {
+    "production_instrumentation": false,
+    "fixture_source_sha256": "ebba98830f8879398f8a81099135f9ea1709e0a53e99046b072cb36cf15119f4",
+    "fixture_jar_sha256": "15e3d3aef4e82f06e6491c2405f2b6b1c2e08fdf126d3f0fb340339d83f3af4e",
+    "fixture_init_sha256": "48cf1bcb99c8d5dd9a58b1dac1c0921434e90d611d6e1c0a985aded738f043b3",
+    "screenshot_sha256": null
+  },
+  "verify": {
+    "javac": {
+      "start_utc": "2026-12-07T01:52:38.8675847Z",
+      "end_utc": "2026-12-07T01:53:02.7788013Z",
+      "exit_code": 0,
+      "command": "FASTJAVAC_TAG=r2040-system-chat-event <Git for Windows>/bin/bash.exe .analysis/fastjavac.sh",
+      "log_sha256": "a0c5c209a1202ae9f4286dfaab2afe73d62333ff5973d83732f01fc963432ba4"
+    },
+    "fixture_compile": {
+      "start_utc": "2026-12-07T01:54:17.9014530Z",
+      "end_utc": "2026-12-07T01:54:19.3891697Z",
+      "exit_code": 0,
+      "command": "javac -encoding UTF-8 -cp .analysis/fast-out-r2040-system-chat-event;<workspace classpath> -d .analysis/tmp-r2040/classes .analysis/tmp-r2040/R2040WorldFlow.java",
+      "log_sha256": "dc734aab1d4623fc4e8b74881b4dfb0e1b20baca1f34f4164fc4212abb04c951"
+    },
+    "client": {
+      "start_utc": "2026-12-07T01:54:19.5471733Z",
+      "end_utc": "2026-12-07T01:55:12.9943171Z",
+      "exit_code": 0,
+      "command": {
+        "jdk": "Temurin 25.0.4.1+1",
+        "gradleHome": ".gradle-home",
+        "cwd": "polinex-src",
+        "command": [
+          "gradlew.bat",
+          "build",
+          "-I",
+          "../.analysis/tmp-r2040/r2040-worldflow.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx950m"
+        ],
+        "javaOptions": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Djava.io.tmpdir=<WORKSPACE>/.analysis/tmp-r2040 -Duser.home=<WORKSPACE>/.analysis/tmp-r2040 -XX:ErrorFile=<WORKSPACE>/.analysis/tmp-r2040/hs_err_pid%p.log"
+      },
+      "log_sha256": "2fd5b0bf7cff074425913b35ccf6bdd30f0c455c5da19bd5f93509b086159724"
+    },
+    "verdict": {
+      "hub": "true",
+      "park": "true",
+      "removedSidebar": "true",
+      "observerException": "false",
+      "incoming": "2",
+      "outgoing": "1",
+      "firstBalance": "true",
+      "secondBalance": "true",
+      "heldWithoutMatch": "true",
+      "firstLayout": "true",
+      "secondLayout": "true",
+      "oneRowLayout": "true",
+      "solverThrew": "true",
+      "terrain": "true",
+      "sentTick": "23",
+      "nodes": "-1",
+      "visitedGoal": "false",
+      "firstIsStart": "false",
+      "lastIsGoal": "false",
+      "positionInHistory": "true",
+      "chatEvents": "1",
+      "serverTicks": "260"
+    },
+    "log_counts": {
+      "POLINEX ERROR": 0,
+      "Exception in event handler": 0,
+      "Unreported exception": 0,
+      "MalformedURLException:no protocol:": 9
+    }
+  },
+  "acceptance": {
+    "normal_packet_path": "Integrated server sent a matching message whose body names the player, and two negative messages (no matching name, and the name before the colon). The client received all three; the listener published the matching event payload exactly once. Target class-cast and event-bus error logs absent. Source path 0–256 has other branches not covered by this test.",
+    "solver": "Separate direct production solver call uses the actual Entity→support BlockPos result; verified start y=149. Target five blocks away at the same support height reached route postprocessing, then threw Byte→Boolean at solver a():938, called by b():540 and explicit-start solver a():1134. No route returned; movement and cancel remain unverified.",
+    "original_runtime": "Not exercised.",
+    "real_server": "Not exercised."
+  }
+}
