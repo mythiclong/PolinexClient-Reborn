@@ -794,7 +794,13 @@ return true;
       for (int var14 = 0; var14 < param4; var14++) {
          double var17 = param2.x - var13.a().x;
          double var19 = param2.z - var13.a().z;
-         if (var17 * var17 + var19 * var19 < param5 * param5 || Math.abs(param2.y - var13.a().y) < param7) {
+         double horizontalSquared = var17 * var17 + var19 * var19;
+         double radiusSquared = param5 * param5;
+         if (var12 == null) {
+            // Original dcmpg result goes directly through boolean ireturn.
+            return horizontalSquared != radiusSquared;
+         }
+         if (horizontalSquared < radiusSquared && (param9 || Math.abs(param2.y - var13.a().y) < param7)) {
             return true;
          }
 
@@ -805,7 +811,7 @@ return true;
          }
 
          var13 = var24;
-         if (!me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k() || Math.abs(var13.a().y - var23) <= 0.05) {
+         if (!me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k() || var13.a().y - var23 > 0.05) {
             continue;
          }
 

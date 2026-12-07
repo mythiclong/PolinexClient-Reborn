@@ -36,6 +36,8 @@ R2021 修复宏状态字符串到枚举的分派。隔离原版对照通过 48 �
 
 R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔离原版对照匹配合法／无效输入、顺序部分写入、状态迁移矩阵、回调顺序和异常传播；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，游戏内宏和寻路未验收。见 [R2022](.analysis/evidence/r2022-macro-json/manifest.json)。
 
+**R2046：** 按原版恢复近距完成使用的移动模拟判断。单人直接请求中，已确认执行器自行进入近距完成分支、清空路线并释放此前按住的前进键；角色未踏入目标方块。正常模块入口、原版实机及真实服务器仍未验收。见 [R2046 证据](.analysis/evidence/r2046-pathfinder-target-simulation/manifest.json)。
+
 **R2044：** 按原版恢复转向事件对计时器返回值的判断。单人测试恢复转向及移动；路线与按键在第 20 tick 自行清空，早于第 100 tick 的夹具停止，但未进入目标方块，停止原因仍待核对。见 [R2044 证据](.analysis/evidence/r2044-pathfinder-rotation-timer/manifest.json)。
 
 **R2042：** 恢复寻路执行器的类型化移动调用和可空实体目标处理。单人夹具观察到实际位移；显式停止后路线清空、方向和跳跃按键均未按下。100 tick 内未到达目标，尚未验证模块入口、自动完成或真实服务器。见 [R2042 证据](.analysis/evidence/r2042-pathfinder-executor-movement-bridge/manifest.json)。
