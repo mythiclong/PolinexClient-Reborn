@@ -1,0 +1,154 @@
+{
+  "id": "R2035",
+  "evidence_production_baseline": "7773f53348fa1ae14bee3174d71cc6d8d743342f",
+  "source_content": {
+    "path": "polinex-src/src/main/java/me/octo/client/utils/lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl.java",
+    "before_dirty_workspace_sha256": "6a90f3b1dda74940f688deb881ebe4c51088eb92001e5e30b6b63893178693ae",
+    "after_sha256": "b85d1e7bc26a90c6a513835510f355ac6a568af576aff7d0f7ca8fef27f25e3a",
+    "source_entries": 1728,
+    "source_tree_sha256": "b9af98979d3791a599f9a75d7ecf19b34445be58e880c9612baee2f5f09d0398",
+    "digest_format": "sorted paths relative to polinex-src; UTF-8 path + NUL + binary SHA-256 per file under src/",
+    "gradle_build_file_sha256": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "local_build_file_uncommitted": true,
+    "prior_r2031_to_r2034_candidate_changes_present": true,
+    "jar_sha256": "50f29369a3086ad1cff5ba017977db229260b02108fa2f4194267f75a1af2e48"
+  },
+  "static": {
+    "owner": "me.octo.client.utils.lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl",
+    "full_methods": {
+      "a(Lme/octo/client/utils/lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)V": "0–49",
+      "a()Ljava/util/List;": "0–27",
+      "b(Lme/octo/client/utils/lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Z": "0–41",
+      "c(Lme/octo/client/utils/lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Z": "0–41",
+      "a(Lkotlin/jvm/functions/Function1;Ljava/lang/Object;)Z": "0–13",
+      "b(Lkotlin/jvm/functions/Function1;Ljava/lang/Object;)Z": "0–13"
+    },
+    "review": [
+      "Append: null check then add to shared list, then bootstrap #0 b(entry) -> #1 a(Function1,Object). Read: bootstrap #2 c(entry) -> #3 b(Function1,Object), return same list.",
+      "Adapters unchanged: invoke boxed Boolean then unbox. Rebuilt javac emits forwarding lambda wrappers.",
+      "Each predicate reads i() before checking entry, reads timestamp before sampling time, subtracts 300000 from clock then performs signed compare. True gate means compare < 0; false gate means compare != 0. Original i()Z is iconst_1/ireturn; getter not edited."
+    ],
+    "original_class_disassembly_sha256": "5bb2e6ea7ae7f25bd0e55adc72a3f8ba1959c981bfa8f2e05a4454a4ec462aad",
+    "rebuilt_disassembly_sha256": "d9a43f806f6cdca195d638db24ad67bad85a7baa0e03725b74aaf0a9663dbf01",
+    "gate_disassembly_sha256": "5fe0ff27b5c8ba32e05c233ab388aa7df8422d5bddd49405ff68539b7d4a2e78"
+  },
+  "direct": {
+    "probe_sha256": "4e1c62322d35dc9fc4fc7d032b32ce46b5454871d4e63b4749c06c3b6bf2dc8e",
+    "isolation": "Original outer and nested class precede rebuilt dependencies; original gate bytecode is checked separately, no original client run.",
+    "oracle": {
+      "start_utc": "2026-12-07T00:26:31.2640209Z",
+      "end_utc": "2026-12-07T00:26:33.1930651Z",
+      "exit_code": 0,
+      "command": [
+        "Java 25 java",
+        "-cp",
+        ".analysis/tmp-r2035/oracle;.analysis/fast-out-r2034-sidebar-parser;<local workspace compile classpath>",
+        ".analysis/tmp-r2035/PacketProbe.java",
+        "me.octo.client.utils.lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl"
+      ],
+      "log_sha256": "db1b789c54cc2c6b67e6e5bfe299df8f62a8eff99e050f867f053947defcdda2"
+    },
+    "before": {
+      "start_utc": "2026-12-07T00:26:34.9288807Z",
+      "end_utc": "2026-12-07T00:26:36.7089852Z",
+      "exit_code": 1,
+      "command": [
+        "Java 25 java",
+        "-cp",
+        ".analysis/fast-out-r2034-sidebar-parser;<local workspace compile classpath>",
+        ".analysis/tmp-r2035/PacketProbe.java",
+        "me.octo.client.utils.lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl"
+      ],
+      "log_sha256": "ef4e7be3488a31660d880aa2d70d1949924a3ce09fd7ef7c9c2d76bff43374f4"
+    },
+    "before_append": {
+      "start_utc": "2026-12-07T00:26:36.7130045Z",
+      "end_utc": "2026-12-07T00:26:38.0534302Z",
+      "exit_code": 1,
+      "command": [
+        "Java 25 java",
+        "-cp",
+        ".analysis/fast-out-r2034-sidebar-parser;<local workspace compile classpath>",
+        ".analysis/tmp-r2035/PacketProbe.java",
+        "me.octo.client.utils.lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl",
+        "list-first"
+      ],
+      "log_sha256": "5b87d9f9775e90b8ebf66a56c6965668b98b4399c24ef1881889f6748fef75fb"
+    },
+    "after": {
+      "start_utc": "2026-12-07T00:26:33.2309422Z",
+      "end_utc": "2026-12-07T00:26:34.9178731Z",
+      "exit_code": 0,
+      "command": [
+        "Java 25 java",
+        "-cp",
+        ".analysis/fast-out-r2035-packet-history-capped;<local workspace compile classpath>",
+        ".analysis/tmp-r2035/PacketProbe.java",
+        "me.octo.client.utils.lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl"
+      ],
+      "log_sha256": "db1b789c54cc2c6b67e6e5bfe299df8f62a8eff99e050f867f053947defcdda2"
+    },
+    "assertions": "Both predicates: MIN expires, MAX and fresh retained. Append/read: same list identity and retained order; null append fails before mutation. No dynamic claim for unreachable false gate or exact clock equality."
+  },
+  "javac": [
+    {
+      "start_utc": "2026-12-07T00:24:39.9575245Z",
+      "end_utc": "2026-12-07T00:24:55.4878450Z",
+      "exit_code": 1,
+      "command": "FASTJAVAC_TAG=r2035-packet-history bash .analysis/fastjavac.sh",
+      "log_sha256": "b984aa7c4294fee2f8ce19378d81885e27d8715a89f7e10d148934b2581dde30",
+      "diagnosis": "JVM native malloc exhaustion, no Java compiler diagnostic",
+      "compiler_log_sha256": "0ce57e9d5e8e247f1dad823af61aaa6e024709300b247dd09ff2082e720c66db"
+    },
+    {
+      "start_utc": "2026-12-07T00:25:21.9824548Z",
+      "end_utc": "2026-12-07T00:26:02.0102254Z",
+      "exit_code": 0,
+      "command": "FASTJAVAC_TAG=r2035-packet-history-capped bash .analysis/fastjavac.sh",
+      "log_sha256": "6e3636d5b282dbfc5a0ed83c7acb21b85689fe5b1f2c0232be84d9e141291b2e",
+      "java_vm_flags": "-Xmx1500m -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 plus workspace-local home and temp",
+      "compiler_log_sha256": "4db2616f0fbf98e0a786e746dac9e9368478aee3214f9788ab2b799195958ae0",
+      "errors": 0
+    }
+  ],
+  "client": {
+    "start_utc": "2026-12-07T00:27:07.7455146Z",
+    "end_utc": "2026-12-07T00:28:25.1824954Z",
+    "exit_code": 0,
+    "command": [
+      "gradlew.bat",
+      "build",
+      "-I",
+      "../.analysis/tmp-r2035/r2035-fixture.init.gradle",
+      "runClient",
+      "--offline",
+      "--console=plain",
+      "--no-daemon",
+      "-Dorg.gradle.jvmargs=-Xmx1400m -Dfile.encoding=UTF-8",
+      "--max-workers=2"
+    ],
+    "log_sha256": "f33c41bb9c940bd3aa8b940f048044d8b1ad4f82a29a94234466cad26c7f8383",
+    "probe": "External integrated-server fixture; no production instrumentation",
+    "fixtures": {
+      "R2035World.java": "649e39d5cdc1e5e823ce8f2c5a772a212b0064398deb09c2539f2c141c5c3b79",
+      "r2035-fixture.init.gradle": "6bc807dcc2fd16e91f6393cd38075b530f2ff72e3a0bc83f51dc6d6c8c523114",
+      "fabric.mod.json": "1cab36b990d8af680bed69f890554856a727c3cd8aae03c18fcb21ae41880e8f"
+    },
+    "input": "Normal integrated-server spawn/position packet, Hub and Park tab labels, sidebar balance changes/removal and outgoing swing",
+    "expected": "Spawn position packet persisted in production history with zero target removeIf frames; prior fixture assertions hold",
+    "verdict": "hub=true park=true removedSidebar=true observerException=false incoming=2 outgoing=1 firstBalance=true secondBalance=true heldWithoutMatch=true positionInHistory=true serverTicks=266",
+    "screenshot_sha256": null,
+    "log_counts": {
+      "packet_history_removeif_frames": 0,
+      "string_to_list": 0,
+      "scoreboard_float_causes": 494,
+      "shutdown_valuesview_messages": 12
+    }
+  },
+  "acceptance": {
+    "normal_path": "integrated spawn position history verified",
+    "original_runtime_comparison": "isolated original class only",
+    "real_server": "not run",
+    "still_open": "scoreboard renderer Float null, shutdown ValuesView cast, Pathfinder route execution and stop"
+  }
+}

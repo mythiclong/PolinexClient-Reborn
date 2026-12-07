@@ -127,14 +127,16 @@ public final class lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIII
       List var2 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
       boolean var4 = false;
       var2.add(var1);
-      var2.removeIf(null);
+      Function1<llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll, Boolean> expires = lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl::b;
+      var2.removeIf(entry -> a(expires, entry));
    }
 
    @NotNull
    public final List<lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> a() {
       List var1 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
       boolean var3 = false;
-      var1.removeIf(null);
+      Function1<llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll, Boolean> expires = lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIIIIIlIIIIIllIllllIIllIllIl::c;
+      var1.removeIf(entry -> b(expires, entry));
       return var1;
    }
 
@@ -145,14 +147,8 @@ public final class lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIII
       short var10002 = -21061;
       short var10003 = -15417;
       Intrinsics.checkNotNullParameter(var0, "it");
-      boolean var1 = (var10000 != 0);
-      long var3;
-      var10000 = (var3 = var0.a() - (System.currentTimeMillis() - 300000L)) == 0L ? 0 : (var3 < 0L ? -1 : 1);
-      if (var1) {
-         var10000 = var10000 < 0 ? 1 : 0;
-      }
-
-      return (var10000 != 0);
+      int comparison = Long.compare(var0.a(), System.currentTimeMillis() - 300000L);
+      return var10000 != 0 ? comparison < 0 : comparison != 0;
    }
 
    private static final boolean a(Function1 var0, Object var1) {
@@ -166,14 +162,8 @@ public final class lIlIIIIIIlllIllIlIlIlIIIIIlIlllllllIIIIIIlIlIIllIlIllIllIIIII
       short var10002 = -21069;
       short var10003 = 11299;
       Intrinsics.checkNotNullParameter(var0, "it");
-      boolean var1 = (var10000 != 0);
-      long var3;
-      var10000 = (var3 = var0.a() - (System.currentTimeMillis() - 300000L)) == 0L ? 0 : (var3 < 0L ? -1 : 1);
-      if (var1) {
-         var10000 = var10000 < 0 ? 1 : 0;
-      }
-
-      return (var10000 != 0);
+      int comparison = Long.compare(var0.a(), System.currentTimeMillis() - 300000L);
+      return var10000 != 0 ? comparison < 0 : comparison != 0;
    }
 
    private static final boolean b(Function1 var0, Object var1) {
