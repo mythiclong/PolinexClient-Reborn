@@ -36,6 +36,10 @@ R2021 restores macro status string-to-enum dispatch. Isolated comparison matched
 
 R2022 restores the macro-status JSON entry point, state updates, and notification formatting in Java. Isolated comparison matched the original for valid and invalid input, partial order writes, state transitions, callback ordering, and exception propagation. Full-tree javac and the local offline Gradle build passed. Startup is still unwired, and in-game macros and pathfinding are unverified. See [R2022](.analysis/evidence/r2022-macro-json/manifest.json).
 
+**Pathfinder WALK worker · [R2056](.analysis/evidence/r2056-walk-worker/manifest.json)**
+
+Restored the WALK executor's task launch, stale request handling, route publication, and cursor advancement during prefetch. The original and rebuilt worker bytecode pass eight cases using shared test doubles. Two movement event handlers still need implementation. In-game WALK and live server checks remain open.
+
 **Pathfinder progress · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 
 Ghost Macro still fails during initialization. The [R2052](.analysis/evidence/r2052-ghost-macro-start-travel/manifest.json) and [R2053](.analysis/evidence/r2053-forge-position-packet/manifest.json) logs show that the toggle reported enabled even though a missing macro status method raised `UnsatisfiedLinkError` in `onEnable`. The observed `/warp forge` commands do not establish successful activation. The position packet fix still holds. The client reached the specified coordinates and reported Dwarven Camp.

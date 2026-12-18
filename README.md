@@ -36,6 +36,10 @@ R2021 修复宏状态字符串到枚举的分派。隔离原版对照通过 48 �
 
 R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔离原版对照匹配合法／无效输入、顺序部分写入、状态迁移矩阵、回调顺序和异常传播；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，游戏内宏和寻路未验收。见 [R2022](.analysis/evidence/r2022-macro-json/manifest.json)。
 
+**Pathfinder WALK 异步计算 · [R2056](.analysis/evidence/r2056-walk-worker/manifest.json)**
+
+恢复 WALK 执行器的任务启动、过期请求处理、路线发布和预计算推进。原版与重建的 worker 字节码在共用测试替身上通过 8 个用例。两个移动事件入口仍缺少实现，游戏内 WALK 与真实服务器待验收。
+
 **Pathfinder 当前进度 · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 
 Ghost Macro 仍在初始化时失败。复查 [R2052](.analysis/evidence/r2052-ghost-macro-start-travel/manifest.json) 和 [R2053](.analysis/evidence/r2053-forge-position-packet/manifest.json) 日志发现，开关变为启用时，`onEnable` 已因宏状态方法缺失抛出 `UnsatisfiedLinkError`。此前观察到的 `/warp forge` 不能证明模块正常启动。位置包修复仍有效，客户端到达了指定坐标，地区显示为 Dwarven Camp。

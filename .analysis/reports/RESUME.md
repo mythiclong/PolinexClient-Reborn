@@ -1,18 +1,13 @@
 # OpenPolinex 当前交接
 
-## 当前唯一切片 · Pathfinder 的 Ghost Macro 启动
+## Pathfinder 的 WALK 执行器
 
-集成分支为 `codex/handoff-progress-2026-11-15`。[R2054–R2055 记录](../evidence/r2055-ghost-recovery-gate/manifest.json) 产生于 `d1fdf6c` 加工作树。入库提交由该文件的 Git 历史定位。R2031–R2034 的本地候选源码及预存的 `polinex-src/build.gradle` 参与了实测，未随本批提交。内容摘要见记录中的 `tested_r2055`。所有工作和缓存留在集成目录，恢复归档仅限本地。
+集成分支 `codex/handoff-progress-2026-11-15`。[R2056](../evidence/r2056-walk-worker/manifest.json) 产生于 `01adb82` 和工作树，入库提交以 Git 历史为准。工作目录固定在项目仓库。保留预存的 `build.gradle` 与 R2031–R2034 本地候选源码。
 
-- 纠正 [R2052](../evidence/r2052-ghost-macro-start-travel/manifest.json) 至 [R2053](../evidence/r2053-forge-position-packet/manifest.json) 的启用结论。反射调用已注册模块的 `E()V` 后开关为 true，但四次日志均记录 `Ghost Macro.onEnable threw`。首次失败位于宏基类 `aM` 调用宏状态工具 `a(Ljava/lang/String;)V`，抛出 `UnsatisfiedLinkError`。全限定名见 R2055 的 `regression.excerpts`。
-- 本次恢复 `be()V` 的就绪条件、区域映射数组类型、状态写入、事件和大厅恢复计时逻辑。R2054 服务器接受 7 次传送。R2055 在 Hub → The Park → Unknown 的观察期内无传送，仍有 1 次启用错误。全树 javac 和离线 Gradle 退出码为 0，世界已保存。未验证实际到达分支或从大厅恢复成功。
-- 位置包基本类型修复仍有效。到达指定坐标时地区为 Dwarven Camp。旧夹具读的是 `bO()`，WALK 用的是另一个执行器，不能用旧样本断言没有步行。[R2046](../evidence/r2046-pathfinder-target-simulation/manifest.json) 只证明直接请求下的近距停止及前进键释放。原版调试命令未自动注册，不强行添加。
-
-## 下一步
-
-1. 从 [R2022 宏状态更新](../evidence/r2022-macro-json/manifest.json) 继续，依据原版方法、原生体和隔离探针对照恢复报错的状态方法。复测同一单人场景，要求启用异常消失，核对缺少路线时的原版行为。
-2. 用真实编辑器路线和正常入口检查 WALK 的实际执行器、请求、自然完成、持键时取消及松键。分别记录直接夹具、用户路径和原版实机对照。
+- 原版 Ghost Macro 的 WALK 使用单独的执行器，通过默认参数桥发出请求。[R2056 测试](../evidence/r2056-walk-worker/WalkWorkerRegression.java) 提取原版和重建的 worker 方法，在同一组替身上对照 8 个场景。异步任务启动、过期结果处理、路线复制、已加载范围和预计算推进已恢复。全树 javac 和本地离线 Gradle 通过。
+- WALK 的两个订阅方法仍只有反编译注释。下一步先还原移动 tick 的完整字节码，随后处理另一事件入口，补充映射和隔离对照。任务启动、客户端碰撞、移动、停止和按键释放仍需实机验证。
+- [R2046](../evidence/r2046-pathfinder-target-simulation/manifest.json) 对另一个执行器的直接请求验证了近距停止和前进键释放。[R2055](../evidence/r2055-ghost-recovery-gate/manifest.json) 纠正了 Ghost Macro 启用解读，`onEnable` 仍有状态工具原生方法缺失。此问题待单独恢复，当前可推进 WALK 核心。
 
 ## 仍开放
 
-ClickGUI 页面与设置保存重载、Route editor 导入、Powder 和 Commission、原生逻辑与构建依赖、空缓存构建和授权真实服务器全流程仍待验收。公开仓历史树含原始归档、DLL 和日志，尚未通过发布检查。
+完整 Pathfinder 调用图、可读版本的构建回归、ClickGUI、Route Editor、Powder、Commission、空缓存构建以及授权真实服务器测试。公开仓历史树仍有旧归档、DLL 和日志，发布检查尚未完成。
