@@ -2522,73 +2522,30 @@ public final class llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIII
       this.bv();
    }
 
-   // $VF: Handled exception range with multiple entry points by splitting it
-   // $VF: Duplicated exception handlers to handle obfuscated exceptions
    private final void be() {
-      Object var10000 = null; // PX-FIX
-      Object llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl = null; // PX-FIX
-      String var1 = llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.d();
-
-      label45: {
-         llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl var6;
-         label44: {
-            label43: {
-               try {
-                  var10000 = this.aK();
-                  if (var1 == null) {
-                     break label43;
-                  }
-
-                  if (((Boolean)(var10000))) {
-                     return;
-                  }
-               } catch (NoWhenBranchMatchedException var5) {
-                  throw (RuntimeException)a(var5);
-               }
-
-               try {
-                  var6 = this;
-                  if (var1 == null) {
-                     break label44;
-                  }
-
-                  var10000 = ((Object[])llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII)[this.aJ()
-                     .a()
-                     .ordinal()];
-               } catch (NoWhenBranchMatchedException var4) {
-                  throw (RuntimeException)a(var4);
-               }
-            }
-
-            switch ((Integer)(var10000)) {
-               case 1:
-                  var6 = this;
-                  break;
-               case 2:
-                  break label45;
-               default:
-                  return;
-            }
-         }
-
-         try {
-            var6.a(
-               me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI,
-               2000
-            );
-            if (var1 != null) {
-               return;
-            }
-         } catch (NoWhenBranchMatchedException var3) {
-            throw (RuntimeException)a(var3);
-         }
-      }
-
+      // PX-RESTORE R2054: be()V 4-101, including the region read before the switch map.
+      String gate = llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.d();
       try {
-         this.bC();
-         this.bB();
-      } catch (NoWhenBranchMatchedException var2) {
-         throw (RuntimeException)a(var2);
+         boolean ready = this.aK();
+         int stage;
+         if (gate == null) {
+            stage = ready ? 1 : 0;
+         } else {
+            if (!ready) return;
+            var location = this.aJ().a();
+            stage = llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII[location.ordinal()];
+         }
+         switch (stage) {
+            case 1:
+               this.a(me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI, 2000);
+               if (gate != null) return;
+               // The null-gate path falls through in the original bytecode.
+            case 2:
+               this.bC();
+               this.bB();
+         }
+      } catch (NoWhenBranchMatchedException exception) {
+         throw a(exception);
       }
    }
 

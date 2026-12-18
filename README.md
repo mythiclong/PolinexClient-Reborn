@@ -36,9 +36,11 @@ R2021 修复宏状态字符串到枚举的分派。隔离原版对照通过 48 �
 
 R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔离原版对照匹配合法／无效输入、顺序部分写入、状态迁移矩阵、回调顺序和异常传播；全树 javac 与本地离线 Gradle 通过。启动链仍未接入，游戏内宏和寻路未验收。见 [R2022](.analysis/evidence/r2022-macro-json/manifest.json)。
 
-**R2052：** 恢复 Ghost Macro 启用分发、共用开关和传送目标构造，修复启用后的三类事件异常。单人夹具调用已注册模块的开关后，真实发出 `/warp forge`；vanilla 单人服务器拒绝该指令。尚未验证到达 Forge、UI 启用、模块路线或取消。见 [R2052 证据](.analysis/evidence/r2052-ghost-macro-start-travel/manifest.json)。
+**Pathfinder 当前进度 · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 
-**R2053：** 按原字节码修复位置包的基本类型比较和状态写入。单人夹具接受 `/warp forge` 后，基线的 `Integer→Boolean` 异常未再出现；客户端到达指定坐标，但仍识别为 Dwarven Camp、重试传送，没有启动寻路。见 [R2053 证据](.analysis/evidence/r2053-forge-position-packet/manifest.json)。
+Ghost Macro 仍在初始化时失败。复查 [R2052](.analysis/evidence/r2052-ghost-macro-start-travel/manifest.json) 和 [R2053](.analysis/evidence/r2053-forge-position-packet/manifest.json) 日志发现，开关变为启用时，`onEnable` 已因宏状态方法缺失抛出 `UnsatisfiedLinkError`。此前观察到的 `/warp forge` 不能证明模块正常启动。位置包修复仍有效，客户端到达了指定坐标，地区显示为 Dwarven Camp。
+
+本次修正了状态写入、大厅恢复重试和到达判断。单人测试中，修复前服务器接受了 7 次传送，修复后在观察期内为 0 次。两次运行时长不同。全树编译、离线 Gradle 构建和世界保存通过。旧测试观察了另一个执行器，尚需用真实 WALK 路线验证模块请求、移动和取消。
 
 **R2046：** 按原版恢复近距完成使用的移动模拟判断。单人直接请求中，已确认执行器自行进入近距完成分支、清空路线并释放此前按住的前进键；角色未踏入目标方块。正常模块入口、原版实机及真实服务器仍未验收。见 [R2046 证据](.analysis/evidence/r2046-pathfinder-target-simulation/manifest.json)。
 

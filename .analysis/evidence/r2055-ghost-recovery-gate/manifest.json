@@ -1,0 +1,242 @@
+{
+  "slice": "R2054-R2055",
+  "evidence_head": "d1fdf6cf31f9d17eb73d9d7c08b76baf8fa19509",
+  "scope": "Travel state, arrival dispatch and recovery retry. Activation failed. This supersedes the activation interpretation in R2052 and R2053.",
+  "original_jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "original_javap": [
+    "javap",
+    "-p",
+    "-c",
+    "-s",
+    "-cp",
+    ".analysis/me-octo-only.jar",
+    "<owner>"
+  ],
+  "static_comparison": [
+    {
+      "owner": "me.octo.client.llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl",
+      "methods": {
+        "be()V": "4-22 aK()Z false exits on non-null gate. 28-41 read travel region before int[] and ordinal. 49-101 case 1 requests Forge with 2000, case 2 calls bC then bB. Preserve null-gate fallthrough."
+      },
+      "javap_sha256": "4e24fd048585190de9aad641d2cb96ce862438aef80f6b4b02b266972b54aec0"
+    },
+    {
+      "owner": "me.octo.client.llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl",
+      "methods": {
+        "<clinit>()V": "The region field has descriptor [I. Only its type changed. Existing literal map and interface modifiers are not a reconstruction of the full synthetic initializer."
+      },
+      "javap_sha256": "641829b4f4e720ad6bbaa821e5148d585ac4684ac6eaae11bebc31a6acd003c9"
+    },
+    {
+      "owner": "me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI",
+      "methods": {
+        "a(Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;)V": "0-212 guard, null contract, CAST diagnostic with caller 2 and substringAfterLast mask 2 before state write.",
+        "a(Lme/octo/client/events/impl/IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllllIlIlIIllllIllIllIlIIlIIl;)V": "18-134 exclude the three travel states on ordinary gate, then 200 ms timer.",
+        "b(Lme/octo/client/events/impl/llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII;)V": "18-365 player gate, region reads, timer reset, 10000 ms check, 5000 ms only in recovery on ordinary gate, region dispatch and timer reset.",
+        "aA()V": "Set recovery state and reset timer before handing the captured instance to the b(macro) callback (invokedynamic #511), then notify."
+      },
+      "javap_sha256": "c5c4038d4f9c6779b6374d5b1cd68b845cc5adf509736f49ec81780a3023ebd6"
+    }
+  ],
+  "bootstrap_dump_sha256": "fd8b095e3426ea433b30dce757d33fd1995149b0035f81b69215836f12a95b42",
+  "tested_r2055": {
+    "source": "649a1b16e6c0a2c28eef89acf321849ba71f42d043b321eb8317cd143e8bc25d",
+    "files": 1728,
+    "build": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "fixture": "2a8d5930a4566801b48bdfeba55cc56bf1f63f303a2adeb6570c4d260e751579",
+    "head": "d1fdf6cf31f9d17eb73d9d7c08b76baf8fa19509",
+    "dirty": {
+      "polinex-src/src/main/java/me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.java": "157fc4f0401239c0259ea71f968b007eff8b66e9f631882309ef48e06ed74558",
+      "polinex-src/src/main/java/me/octo/client/Polinex.java": "f78666ce3cbe7dc125cafca4e1bde0243da044900dd7d420c559b20bf06f6259",
+      "polinex-src/src/main/java/me/octo/client/llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.java": "3f221bdc8c052e784af9dcd959dc854fa3437afc0fc082c55fe7c512fe562216",
+      "polinex-src/src/main/java/me/octo/client/llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl.java": "7eff1c56f00610bbf827f4a2d9326ac334b8051f3c31293210f373e144a77219",
+      "polinex-src/src/main/java/me/octo/client/utils/IlllIIlIIlIllIIIIIIllIIllIlIllllIIIIlIIlIlIlIIlllIlIIIlIIIIIlIlIIllllIlllIlllIllIlIIl.java": "b57deef1f2718b33c3b3d508e912d3b4db35378d3f0c52693f2e0bae2dfe515f",
+      "polinex-src/src/main/java/me/octo/client/utils/player/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java": "fee9e0b8ed399113ce18c9f575f4f5b26ca0f0c2ac57f0ce04f8c7f9af2c2931",
+      "polinex-src/src/main/java/me/octo/client/utils/player/llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.java": "ad0cd521fe37976ddb289a0d31df29309de11c3310ade2284ade35a20dd6191b"
+    }
+  },
+  "fingerprint": "SHA-256 over paths sorted as Windows Path objects under polinex-src/src, each relative to polinex-src, UTF-8/slashes + NUL + raw file SHA-256. Dirty file hashes include earlier uncommitted inputs. Only the three owners above ship in this slice.",
+  "jdk": 25,
+  "probe": "External Fabric fixture only. Fresh integrated worlds, pauseOnLostFocus=false, reflective E() on registered Ghost Macro. Local server accepts warp forge, teleports and sends a display-name update if invoked. No production instrumentation. No screenshots.",
+  "fixture_source_sha256": "57e9afc557c9d2792f6838a141553e91d9c135989c90416c0541e0ce1d31235f",
+  "compile": [
+    {
+      "start": "2026-12-07T03:44:26.8079961Z",
+      "end": "2026-12-07T03:45:06.7391907Z",
+      "exit": 1,
+      "command": "FASTJAVAC_TAG=r2054-ghost-arrival bash .analysis/fastjavac.sh",
+      "errors": 1,
+      "log_sha256": "862b37920471bf6f492ce56e19132812622b8b0e2492a70bf4bce05754e5694a"
+    },
+    {
+      "start": "2026-12-18T17:01:48.1070987Z",
+      "end": "2026-12-18T17:02:27.1925856Z",
+      "exit": 0,
+      "command": "FASTJAVAC_TAG=r2055-travel bash .analysis/fastjavac.sh",
+      "errors": 0,
+      "log_sha256": "34300dc61b62d3d19b82a74997a1a38f6929643419120028f3c4deced5179af3"
+    }
+  ],
+  "initial_r2054_gradle": {
+    "start": "2026-12-07T03:44:52.3097286Z",
+    "end": "2026-12-07T03:45:20.7621279Z",
+    "exit": 1,
+    "log_sha256": "44e7ce86891fce7bca308a701110ddf25fac786111994b4fdeedf0defc04e43d",
+    "failure": "Unqualified region owner resolved to wrong class. Qualified before retry. No world.",
+    "command_in_polinex_src": [
+      "gradlew.bat",
+      "build",
+      "-I",
+      "../.analysis/tmp-r2054/run.init.gradle",
+      "runClient",
+      "--offline",
+      "--console=plain",
+      "--no-daemon",
+      "--max-workers=2",
+      "-Dorg.gradle.jvmargs=-Xmx950m"
+    ]
+  },
+  "earlier_log_review": [
+    {
+      "id": "R2052",
+      "start": "2026-12-07T03:24:58.8900871Z",
+      "end": "2026-12-07T03:26:30.6537294Z",
+      "exit": 0,
+      "log_sha256": "38270e1ecdaf74aa3e8dd7bf98b8bff196ad28099f34d428e4a58a738dac9e70",
+      "build_success": true,
+      "joined": true,
+      "all_dimensions_saved": true,
+      "polinex_errors": 1,
+      "event_errors": 0,
+      "unreported": 0,
+      "on_enable_threw": 1,
+      "status_link_error": 1,
+      "accepted_warps": null
+    },
+    {
+      "id": "R2053",
+      "start": "2026-12-07T03:39:14.6008457Z",
+      "end": "2026-12-07T03:40:48.9382510Z",
+      "exit": 0,
+      "log_sha256": "0c86e49d5705ee0ff1393e57b9e5cd84eb7a3ef198db2799ee20f5d5d2e90713",
+      "build_success": true,
+      "joined": true,
+      "all_dimensions_saved": true,
+      "polinex_errors": 1,
+      "event_errors": 0,
+      "unreported": 0,
+      "on_enable_threw": 1,
+      "status_link_error": 1,
+      "accepted_warps": 7
+    },
+    {
+      "id": "R2054",
+      "start": "2026-12-07T03:45:42.5738035Z",
+      "end": "2026-12-07T03:47:38.9328720Z",
+      "exit": 0,
+      "log_sha256": "e0015c9b6f21a48abb2dab8196563fd34bede8ab0ed7472d12da1381d990da0b",
+      "build_success": true,
+      "joined": true,
+      "all_dimensions_saved": true,
+      "polinex_errors": 1,
+      "event_errors": 0,
+      "unreported": 0,
+      "on_enable_threw": 1,
+      "status_link_error": 1,
+      "accepted_warps": 7,
+      "command_in_polinex_src": [
+        "gradlew.bat",
+        "build",
+        "-I",
+        "../.analysis/tmp-r2054/run.init.gradle",
+        "runClient",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx950m"
+      ],
+      "init_sha256": "85a37e266e3df463fd37c398dbd3bf7d1af68454f94db11b6e1ab22ff5872433",
+      "fixture_jar_sha256": "2a8d5930a4566801b48bdfeba55cc56bf1f63f303a2adeb6570c4d260e751579",
+      "sampled_regions": [
+        "Hub",
+        "Dwarven Camp"
+      ],
+      "excerpts": [
+        "R2053 toggle before name=Ghost Macro enabled=false",
+        "[POLINEX ERROR] [MacroSession]Ghost Macro.onEnable threw",
+        "java.lang.UnsatisfiedLinkError: 'void me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.a(java.lang.String)'",
+        "R2053 toggle after enabled=true"
+      ]
+    }
+  ],
+  "earlier_fingerprints": "R2052/R2053 see their manifests. R2054 lacked a prospective source hash. Use only as supporting observation.",
+  "regression": {
+    "id": "R2055",
+    "start": "2026-12-18T17:02:27.5095286Z",
+    "end": "2026-12-18T17:03:46.1342208Z",
+    "exit": 0,
+    "log_sha256": "d6bd8ddd119dc597dedcaca880d4b85f6d640d2cc007bf4ba2cf9a368d9f560c",
+    "build_success": true,
+    "joined": true,
+    "all_dimensions_saved": true,
+    "polinex_errors": 1,
+    "event_errors": 0,
+    "unreported": 0,
+    "on_enable_threw": 1,
+    "status_link_error": 1,
+    "accepted_warps": 0,
+    "command_in_polinex_src": [
+      "gradlew.bat",
+      "build",
+      "-I",
+      "../.analysis/tmp-r2055/run.init.gradle",
+      "runClient",
+      "--offline",
+      "--console=plain",
+      "--no-daemon",
+      "--max-workers=2",
+      "-Dorg.gradle.jvmargs=-Xmx950m"
+    ],
+    "init_sha256": "d036c80459ec9c592d274e52d240c221bafd8f7c49c0c500a743fb3412698fe9",
+    "fixture_jar_sha256": "2a8d5930a4566801b48bdfeba55cc56bf1f63f303a2adeb6570c4d260e751579",
+    "sampled_regions": [
+      "Hub",
+      "The Park",
+      "Unknown"
+    ],
+    "excerpts": [
+      "R2053 toggle before name=Ghost Macro enabled=false",
+      "[POLINEX ERROR] [MacroSession]Ghost Macro.onEnable threw",
+      "java.lang.UnsatisfiedLinkError: 'void me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.a(java.lang.String)'",
+      "R2053 toggle after enabled=true"
+    ]
+  },
+  "assertions": [
+    {
+      "expected": "No recovery retry outside recovery state",
+      "observed": "No accepted warp and no warp forge log text in R2055. Seven accepts in R2054. Observation windows differ, with the unwarped fixture ending after its ordinary region sequence.",
+      "result": "PASS for this negative case only"
+    },
+    {
+      "expected": "onEnable returns without throwing",
+      "observed": "Flag true despite link error from me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.a(Ljava/lang/String;)V via aM, aM, M, a, E in every reviewed run.",
+      "result": "FAIL"
+    },
+    {
+      "expected": "Integrated region and save regression",
+      "observed": "Hub -> The Park -> Unknown, all dimensions saved.",
+      "result": "PASS"
+    }
+  ],
+  "limits": [
+    "No positive test of Forge arrival, CAST diagnostics, or actual lobby recovery. Existing bO() observer tracks a different executor from the WALK branch. Zero route samples cannot exclude walking.",
+    "No UI, original-runtime parity, clean checkout, moving cancellation or real server test. Offline caches and preexisting local changes in use."
+  ],
+  "environment": [
+    "MalformedURLException for empty pathfinder cache URLs",
+    "Realms SignedJWT in dev login",
+    "Optional gg.essential.gui.menu.AccountManager absent",
+    "OpenAL context creation failed, sounds disabled in R2055"
+  ]
+}
