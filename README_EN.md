@@ -38,7 +38,11 @@ R2022 restores the macro-status JSON entry point, state updates, and notificatio
 
 **Pathfinder WALK worker · [R2056](.analysis/evidence/r2056-walk-worker/manifest.json)**
 
-Restored the WALK executor's task launch, stale request handling, route publication, and cursor advancement during prefetch. The original and rebuilt worker bytecode pass eight cases using shared test doubles. Two movement event handlers still need implementation. In-game WALK and live server checks remain open.
+Restored the WALK executor's task launch, stale request handling, route publication, and cursor advancement during prefetch. The original and rebuilt worker bytecode pass eight cases using shared test doubles. In-game WALK and live server checks remain open.
+
+**WALK route rendering · [R2057](.analysis/evidence/r2057-walk-render/manifest.json)**
+
+Restored node boxes, lines between adjacent nodes, and renderer cleanup. The original and rebuilt event handlers produced identical ordered traces in eight cases with shared test doubles. The movement tick and its helpers still need restoration. In-game visuals remain unverified.
 
 **Pathfinder progress · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 

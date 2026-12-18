@@ -38,7 +38,11 @@ R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔
 
 **Pathfinder WALK 异步计算 · [R2056](.analysis/evidence/r2056-walk-worker/manifest.json)**
 
-恢复 WALK 执行器的任务启动、过期请求处理、路线发布和预计算推进。原版与重建的 worker 字节码在共用测试替身上通过 8 个用例。两个移动事件入口仍缺少实现，游戏内 WALK 与真实服务器待验收。
+恢复 WALK 执行器的任务启动、过期请求处理、路线发布和预计算推进。原版与重建的 worker 字节码在共用测试替身上通过 8 个用例。游戏内 WALK 与真实服务器待验收。
+
+**WALK 路线渲染 · [R2057](.analysis/evidence/r2057-walk-render/manifest.json)**
+
+恢复节点方框、相邻节点连线及绘制状态清理。原版与重建的渲染事件方法在同一组替身上通过 8 个场景，绘制参数和调用顺序一致。移动 tick 及其辅助方法仍待恢复，尚未验证游戏内画面。
 
 **Pathfinder 当前进度 · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 

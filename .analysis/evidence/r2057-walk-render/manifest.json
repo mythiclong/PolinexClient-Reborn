@@ -1,0 +1,89 @@
+{
+  "slice": "R2057",
+  "tested_source": {
+    "head": "2ad23a9dc15ed1516cd505c74de9658799e9eff2",
+    "tree_sha256": "a009de01a5d4dafef81b0f10416ab639ac81f0e3d039051d9aa3487182bbaabd",
+    "files": 1728,
+    "build": "fd2efa67c1c0fc89a84f869ecd854f23d191fce3be049ac76531c620a056d9ed",
+    "dirty": {
+      "polinex-src/src/main/java/me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.java": "3bd97f88696fb5b64e41978c825d1810adaa6450576fd81e25cf87cfdd8b9654",
+      "polinex-src/src/main/java/me/octo/client/Polinex.java": "f78666ce3cbe7dc125cafca4e1bde0243da044900dd7d420c559b20bf06f6259",
+      "polinex-src/src/main/java/me/octo/client/utils/IlllIIlIIlIllIIIIIIllIIllIlIllllIIIIlIIlIlIlIIlllIlIIIlIIIIIlIlIIllllIlllIlllIllIlIIl.java": "b57deef1f2718b33c3b3d508e912d3b4db35378d3f0c52693f2e0bae2dfe515f",
+      "polinex-src/src/main/java/me/octo/client/utils/player/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java": "fee9e0b8ed399113ce18c9f575f4f5b26ca0f0c2ac57f0ce04f8c7f9af2c2931",
+      "polinex-src/src/main/java/me/octo/client/utils/player/llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.java": "ad0cd521fe37976ddb289a0d31df29309de11c3310ade2284ade35a20dd6191b"
+    }
+  },
+  "tree_fingerprint": "SHA-256 over sorted Windows source paths relative to polinex-src using POSIX separators, each UTF-8 path followed by NUL and the file SHA-256 bytes.",
+  "original": {
+    "archive_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+    "class_sha256": "7138bfb881516451383b8360853b3a17bbeb614079c101829c9a2210f27ea2cd",
+    "owner": "me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll",
+    "name": "a",
+    "descriptor": "(Lme/octo/client/events/impl/IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl;)V",
+    "commands": [
+      "javap -p -c -s -cp .analysis/me-octo-only.jar me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll",
+      "javap -p -c -s -cp .analysis/me-octo-only.jar me.octo.client.IIIIIlIllIlllIlllIIIIlIIIIlIllllIIllIIIIIlllIllIllllIIllllIllllllIIIIIlIlIlIIlIlIIIll"
+    ],
+    "owner_dump_sha256": "142d3f16e7b6eb279e25d93fb94cb461fd3bbf2cadb695f21bd99abe31be51de",
+    "box_dump_sha256": "5b454c289cc034c25db094ea887d57c6d158f54cb87efa56ac5b23ac24e083a0",
+    "notes": [
+      "0–45: event contract, guard and null route exit.",
+      "46–184: RGB 35/110/145, 0.3 fill alpha, 1.5 outline and per-node box default mask 496. The renderer guard affects 18.0, true defaults. The final width defaults to 1.5 regardless.",
+      "185–643: preserve target and camera reads, mode switch, consecutive pair traversal, 5.0 line width and true flag. Restore previous mode before flush and disable; preserve original cleanup precedence."
+    ]
+  },
+  "candidate": {
+    "path": "polinex-src/src/main/java/me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.java",
+    "semantic_method": "renderWalkRoute",
+    "compiled_sha256": "d8551f2647520d368aaff320782816f4833a40cca8c14eb7d9fe8d72e3091db0"
+  },
+  "compile_void": {
+    "start_utc": "2026-12-18T17:44:29.1456931Z",
+    "end_utc": "2026-12-18T17:44:52.9580606Z",
+    "exit": 1,
+    "command": "FASTJAVAC_TAG=r2057-walk-render bash .analysis/fastjavac.sh",
+    "log_sha256": "41e265a24d9423056cdadc86f4941e857ae4327a4479c6e5362b01d8dd31e7d6",
+    "reason": "Rebuilt render factory uses PXEvMid for original nested type. Resolved the matching owner before retry."
+  },
+  "javac": {
+    "start_utc": "2026-12-18T17:45:33.4828950Z",
+    "end_utc": "2026-12-18T17:46:09.0141850Z",
+    "exit": 0,
+    "command": "FASTJAVAC_TAG=r2057-walk-render bash .analysis/fastjavac.sh",
+    "log_sha256": "e3b0f40ff72e0070082351064a0f4165e0ce50b82d99a836d4bd9c340da7bb0f"
+  },
+  "gradle": {
+    "start_utc": "2026-12-18T17:46:09.0547901Z",
+    "end_utc": "2026-12-18T17:46:44.9347930Z",
+    "exit": 0,
+    "command": "gradlew.bat build --offline --console=plain --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx950m",
+    "log_sha256": "a096d2cc98681af037444e45d78447002bd32f4c54abf217b0ef6807d802e0d7"
+  },
+  "regression": {
+    "start_utc": "2026-12-18T17:46:44.5637731Z",
+    "end_utc": "2026-12-18T17:46:45.9329241Z",
+    "exit": 0,
+    "command": "java -cp \"<probe output>;asm-9.10.1.jar;asm-commons-9.10.1.jar;kotlin-stdlib-2.3.20.jar\" WalkRenderRegression .analysis/me-octo-only.jar .analysis/fast-out-r2057-walk-render",
+    "log_sha256": "e5cd29ffc5b1d1678012bf8984960d393a428b0ac24b9d51b084fb3ffbea0bd1",
+    "compile": "javac -encoding UTF-8 -cp \"<ASM and Kotlin jars>\" -d \"<probe output>\" WalkRenderRegression.java",
+    "source_sha256": "c0026df58ffbb1f8d2c65f5dc52013df2634b8f04bef9c863ac9d5118dbf4cc1",
+    "expected": "Eight passing cases and identical traces",
+    "actual": [
+      "null event",
+      "null gate",
+      "null route",
+      "empty route",
+      "single node",
+      "three nodes",
+      "renderer defaults off",
+      "draw throws"
+    ],
+    "matched": true,
+    "probe": "Isolated exact event bytecode with shared typed doubles, no production instrumentation."
+  },
+  "open": [
+    "Live renderer and client visuals",
+    "WALK movement tick and missing helper methods",
+    "Clean checkout and compatible server"
+  ]
+}
