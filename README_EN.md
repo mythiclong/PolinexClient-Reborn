@@ -42,7 +42,11 @@ Restored the WALK executor's task launch, stale request handling, route publicat
 
 **WALK route rendering · [R2057](.analysis/evidence/r2057-walk-render/manifest.json)**
 
-Restored node boxes, lines between adjacent nodes, and renderer cleanup. The original and rebuilt event handlers produced identical ordered traces in eight cases with shared test doubles. The movement tick and its helpers still need restoration. In-game visuals remain unverified.
+Restored node boxes, lines between adjacent nodes, and renderer cleanup. The original and rebuilt event handlers produced identical ordered traces in eight cases with shared test doubles. In-game visuals remain unverified.
+
+**WALK movement · [R2062](.analysis/evidence/r2062-walk-tick/manifest.json)**
+
+Restored the movement tick, retry timers, node advancement, directional scoring, jumping, and aim lookahead. Full-tree javac, offline Gradle, and the existing worker and render regressions passed. Movement, cancellation, and key release still need client verification.
 
 **Pathfinder progress · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 

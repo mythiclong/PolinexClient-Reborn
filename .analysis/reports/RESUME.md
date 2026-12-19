@@ -6,7 +6,7 @@
 
 - 原版 Ghost Macro 的 WALK 使用单独的执行器，通过默认参数桥发出请求。[R2056 测试](../evidence/r2056-walk-worker/WalkWorkerRegression.java) 提取原版和重建的 worker 方法，在同一组替身上对照 8 个场景。异步任务启动、过期结果处理、路线复制、已加载范围和预计算推进已恢复。全树 javac 和本地离线 Gradle 通过。
 - R2057 恢复 WALK 路线渲染事件。方框、连线和状态清理的调用顺序在 8 个隔离场景与原版一致，游戏内画面仍待验证。
-- 移动 tick 仍只有反编译注释。完整原版方法已读，确认缺少 `i()V`（刷新 3D 与水平移动计时）、`h()Z`、`b(Vec3)Vec3` 和 `a(路线节点)boolean[]`。下一个切片优先恢复这些依赖和移动 tick。任务启动、实际移动、碰撞、停止和按键释放仍需实机验证。
+- [R2062](../evidence/r2062-walk-tick/manifest.json) 接通移动 tick 和四个辅助方法。全树编译、离线构建、既有路线计算及渲染对照通过。下一步用单人夹具直接请求 WALK 执行器，验证位移、自然结束、取消和松键，之后再走 Ghost Macro 正常入口。
 - [R2046](../evidence/r2046-pathfinder-target-simulation/manifest.json) 对另一个执行器的直接请求验证了近距停止和前进键释放。[R2055](../evidence/r2055-ghost-recovery-gate/manifest.json) 纠正了 Ghost Macro 启用解读，`onEnable` 仍有状态工具原生方法缺失。此问题待单独恢复，当前可推进 WALK 核心。
 
 ## 仍开放

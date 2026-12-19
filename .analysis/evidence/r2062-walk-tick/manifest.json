@@ -1,0 +1,86 @@
+{
+  "slice": "R2058–R2062",
+  "baseline": "5c79344750f8ff88e9aff48b01553be4244edb04",
+  "owner": "me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll",
+  "source": "polinex-src/src/main/java/me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.java",
+  "source_sha256": "6b11134656c83045030050582e3124ef00a8ed34ba53c24fafb4a9bbd8a4c2fd",
+  "original_archive_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "methods": [
+    [
+      "i",
+      "()V",
+      "Separate 3D and horizontal progress clocks"
+    ],
+    [
+      "b",
+      "(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;",
+      "Route lookahead and aim height"
+    ],
+    [
+      "h",
+      "()Z",
+      "Jump prediction and input timers"
+    ],
+    [
+      "a",
+      "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;)[Z",
+      "Directional scoring"
+    ],
+    [
+      "a",
+      "(Lme/octo/client/events/impl/llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII;)V",
+      "Retry, advancement and input dispatch"
+    ]
+  ],
+  "javac": {
+    "command": "FASTJAVAC_TAG=r2062-walk-tick bash .analysis/fastjavac.sh",
+    "exit": 0,
+    "errors": 0,
+    "utc": "2026-12-19T07:28:34Z"
+  },
+  "gradle": {
+    "command": "gradlew.bat build --offline --console=plain --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx950m",
+    "record": "start=2026-12-19T07:29:30.6217531Z end=2026-12-19T07:30:03.1749901Z exit=0 source_sha256=6B11134656C83045030050582E3124EF00A8ED34BA53C24FAFB4A9BBD8A4C2FD",
+    "log_sha256": "3556e2ee790b4a6e5b66e197b394f7c05c211c4f83e44e211eb31f12192813b9"
+  },
+  "regression": {
+    "command": "javac -encoding UTF-8 -cp <ASM and Kotlin> -d <probe output> <probe.java>; java -cp <probe output and dependencies> <probe> .analysis/me-octo-only.jar .analysis/fast-out-r2062-walk-tick",
+    "tests": {
+      "WalkWorkerRegression": {
+        "exit": 0,
+        "cases": [
+          "PASS null gate",
+          "PASS stale",
+          "PASS no path",
+          "PASS unloaded",
+          "PASS no level",
+          "PASS empty",
+          "PASS prefetch special step",
+          "PASS prefetch exhausted"
+        ],
+        "log_sha256": "bf115ab2a01699fddf1e595de391084254c71df55124c321f8173c89ee833bde",
+        "scope": "Original and rebuilt bytecode with shared test doubles"
+      },
+      "WalkRenderRegression": {
+        "exit": 0,
+        "cases": [
+          "PASS null event",
+          "PASS null gate",
+          "PASS null route",
+          "PASS empty route",
+          "PASS single node",
+          "PASS three nodes",
+          "PASS renderer defaults off",
+          "PASS draw throws"
+        ],
+        "log_sha256": "6d9562380be4b8f81db9282486a1a1fcc82d3c980bc8c06be3e650c2f3362e1d",
+        "scope": "Original and rebuilt bytecode with shared test doubles"
+      }
+    }
+  },
+  "limits": [
+    "New movement methods were reviewed against original bytecode. The worker and render suites exercise earlier functionality only.",
+    "No client execution or server validation in this slice.",
+    "Offline build used historical local worktree inputs and cached dependencies."
+  ]
+}

@@ -42,7 +42,11 @@ R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔
 
 **WALK 路线渲染 · [R2057](.analysis/evidence/r2057-walk-render/manifest.json)**
 
-恢复节点方框、相邻节点连线及绘制状态清理。原版与重建的渲染事件方法在同一组替身上通过 8 个场景，绘制参数和调用顺序一致。移动 tick 及其辅助方法仍待恢复，尚未验证游戏内画面。
+恢复节点方框、相邻节点连线及绘制状态清理。原版与重建的渲染事件方法在同一组替身上通过 8 个场景，绘制参数和调用顺序一致。游戏内画面待验证。
+
+**WALK 移动执行 · [R2062](.analysis/evidence/r2062-walk-tick/manifest.json)**
+
+已恢复移动 tick、重算计时、节点推进、方向键评分、跳跃和朝向前瞻。全树 javac、离线 Gradle 与既有路线计算和渲染回归通过。实际位移、取消和松键仍需客户端验证。
 
 **Pathfinder 当前进度 · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 
