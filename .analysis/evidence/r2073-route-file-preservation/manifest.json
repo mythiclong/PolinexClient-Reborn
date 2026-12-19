@@ -1,0 +1,43 @@
+{
+  "baseline": "6158b93a81efd2effb34dca8e160e4d1113e38fa",
+  "source": "polinex-src/src/main/java/me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.java",
+  "source_sha256": "685252e6e273d81bfaadc5ae6ea10b14035ebfe534cdad52f9f08f47ae4553ab",
+  "original_archive_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "original_method": {
+    "owner": "me.octo.client.llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII",
+    "name": "g",
+    "descriptor": "(Ljava/lang/String;)V",
+    "basis": "Offsets 37–57 test existence and jump to return at 187. Offsets 67–130 create missing parent directories before serialization. Original exception table has no IOException handler."
+  },
+  "runs": {
+    "2072": {
+      "timing": "start=2026-12-19T08:16:51.0227628Z end=2026-12-19T08:17:54.4703418Z exit=0",
+      "command": "gradlew.bat -I ../.analysis/tmp-r2072/run.init.gradle runClient --offline --console=plain --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx950m",
+      "log_sha256": "040724a0539f443c32cdc61122507656d0f09c124c573c0a1b28828806cdffeb",
+      "assertions": [
+        "route valid size=1 supportUnchanged=true walk=true",
+        "route invalid size=0 fileUnchanged=false"
+      ]
+    },
+    "2073": {
+      "timing": "start=2026-12-19T08:21:32.9870029Z end=2026-12-19T08:22:59.2788658Z exit=0",
+      "command": "gradlew.bat build -I ../.analysis/tmp-r2073/run.init.gradle runClient --offline --console=plain --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx950m",
+      "log_sha256": "bff636eace9d6602fe9769a00087249cbbf8ed18af3ca4692ebb9dbfeb625052",
+      "assertions": [
+        "route valid size=1 supportUnchanged=true walk=true",
+        "route invalid size=0 fileUnchanged=true"
+      ]
+    }
+  },
+  "fixture_jar_sha256": "6a99d49ebb510f1cd595193c4d46287323a7c03633628806d2015c35bc0deb32",
+  "fixture_source_sha256": "533e1a19ca3b1194bff94b24cd70ce260f919193d44f1cad23fcea19c36c5098",
+  "javac": {
+    "command": "FASTJAVAC_TAG=r2073-route-file-preservation bash .analysis/fastjavac.sh",
+    "exit": 0,
+    "errors": 0
+  },
+  "limits": [
+    "Public route-loading method tested through a local client fixture. ClickGUI import and normal Ghost Macro activation are unverified.",
+    "Original bytecode checked statically. No original-runtime or clean checkout comparison."
+  ]
+}

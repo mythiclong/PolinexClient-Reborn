@@ -48,7 +48,9 @@ Restored node boxes, lines between adjacent nodes, and renderer cleanup. The ori
 
 Restored the movement tick, retry timers, node advancement, directional scoring, jumping, and aim lookahead. Full-tree javac, offline Gradle, and the existing worker and render regressions passed. [R2068–R2069](.analysis/evidence/r2069-walk-local-lifecycle/manifest.json) verified movement, natural completion, and cancellation while moving for a two-node WALK route in an integrated-world fixture. Direction and jump keys cleared on stop. The original cleanup leaves the sprint key unchanged. Normal Ghost Macro activation and live server verification remain open.
 
-[R2070–R2071](.analysis/evidence/r2071-ghost-route-dispatch/manifest.json) restores Ghost Macro route dispatch and clarifies Ghost Editor route selection in the order used by the original. Full-tree javac and offline Gradle passed. Route files and normal activation still need client verification.
+[R2070–R2071](.analysis/evidence/r2071-ghost-route-dispatch/manifest.json) restores Ghost Macro route dispatch and clarifies Ghost Editor route selection in the order used by the original. Full-tree javac and offline Gradle passed. Normal activation still needs client verification.
+
+[R2073](.analysis/evidence/r2073-route-file-preservation/manifest.json) restores the route-file existence check. In an integrated-world fixture, valid WALK JSON retained its type and support-block coordinates. Malformed JSON returned an empty route and kept the file intact. ClickGUI import remains unverified.
 
 **Pathfinder progress · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 

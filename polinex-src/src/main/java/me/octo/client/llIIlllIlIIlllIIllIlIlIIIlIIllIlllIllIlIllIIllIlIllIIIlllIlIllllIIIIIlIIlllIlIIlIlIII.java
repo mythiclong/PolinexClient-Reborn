@@ -1176,13 +1176,18 @@ public class llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIII
       boolean var2 = R();
       java.nio.file.Path var3 = this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.b().resolve(param1 + ".json");
       Intrinsics.checkNotNull(var3);
-      if (!java.nio.file.Files.exists(var3, new java.nio.file.LinkOption[0])) {
-         java.nio.file.Path var4 = var3.getParent();
-         if (var4 != null) {
+      // PX-RESTORE R2073: existing route files return at original offset 57.
+      if (!var2) {
+         if (java.nio.file.Files.exists(var3)) {
+            return;
+         }
+         var parent = var3.getParent();
+         if (parent != null) {
             try {
-               java.nio.file.Path var5 = java.nio.file.Files.createDirectories(var4, new java.nio.file.attribute.FileAttribute[0]);
-               Intrinsics.checkNotNullExpressionValue(var5, "createDirectories(...)");
-            } catch (java.io.IOException var7) {
+               var created = java.nio.file.Files.createDirectories(parent);
+               Intrinsics.checkNotNullExpressionValue(created, "createDirectories(...)");
+            } catch (java.io.IOException exception) {
+               throw sneakyThrow(exception);
             }
          }
       }

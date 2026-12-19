@@ -48,7 +48,9 @@ R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔
 
 已恢复移动 tick、重算计时、节点推进、方向键评分、跳跃和朝向前瞻。全树 javac、离线 Gradle 与既有路线计算和渲染回归通过。[R2068–R2069](.analysis/evidence/r2069-walk-local-lifecycle/manifest.json) 在单人夹具中确认了两节点 WALK 的实际移动、自然结束和移动中主动取消。停止后方向键与跳跃键抬起，冲刺键保留原清理方法的行为。Ghost Macro 正常入口与真实服务器仍待验证。
 
-[R2070–R2071](.analysis/evidence/r2071-ghost-route-dispatch/manifest.json) 按原版恢复 Ghost Macro 路线派发，并明确 Ghost Editor 的路线选择顺序。全树 javac 和离线 Gradle 通过。路线文件和正常启用仍待实机验证。
+[R2070–R2071](.analysis/evidence/r2071-ghost-route-dispatch/manifest.json) 按原版恢复 Ghost Macro 路线派发，并明确 Ghost Editor 的路线选择顺序。全树 javac 和离线 Gradle 通过。正常启用仍待实机验证。
+
+[R2073](.analysis/evidence/r2073-route-file-preservation/manifest.json) 恢复路线文件存在性检查。单人夹具确认有效 WALK JSON 保留类型和支撑块坐标，损坏 JSON 返回空路线且保留原文。ClickGUI 导入仍待验证。
 
 **Pathfinder 当前进度 · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 
