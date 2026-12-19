@@ -521,83 +521,29 @@ public final class IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIl
       return new AABB(var12, var6 - 0.5, var14, var16, var6 + 0.5, var18);
    }
 
-   public final boolean a(@NotNull Vec3 var1, @NotNull Vec3 var2, @NotNull Vec3 var3, @NotNull Vec3 var4) {
-      Object var28 = null; // PX-FIX
-      Intrinsics.checkNotNullParameter(var1, "a");
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = b();
-      Intrinsics.checkNotNullParameter(var2, "b");
-      Intrinsics.checkNotNullParameter(var3, "d");
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var5 = var10000;
-      Intrinsics.checkNotNullParameter(var4, "e");
-      double var6 = var2.x - var1.x;
-      double var8 = var2.z - var1.z;
-      double var10 = var3.x - var1.x;
-      double var12 = var3.z - var1.z;
-      double var14 = var4.x - var1.x;
-      double var16 = var4.z - var1.z;
-      double var18 = var6 * var6 + var8 * var8;
-      double var20 = var10 * var10 + var12 * var12;
-      double var30;
-      int var26 = (var30 = var18 - 0.0) == 0.0 ? 0 : (var30 < 0.0 ? -1 : 1);
-      if (var5 == null) {
-         var26 = (((var26 == 0) ? 1 : 0));
+   public final boolean a(@NotNull Vec3 a, @NotNull Vec3 b, @NotNull Vec3 d, @NotNull Vec3 e) {
+      // PX-RESTORE R2066: primitive XZ projections, original offsets 0–267.
+      Intrinsics.checkNotNullParameter(a, "a");
+      var gate = b();
+      Intrinsics.checkNotNullParameter(b, "b");
+      Intrinsics.checkNotNullParameter(d, "d");
+      Intrinsics.checkNotNullParameter(e, "e");
+      double bx = b.x - a.x, bz = b.z - a.z;
+      double dx = d.x - a.x, dz = d.z - a.z;
+      double ex = e.x - a.x, ez = e.z - a.z;
+      double firstLengthSquared = bx * bx + bz * bz;
+      double secondLengthSquared = dx * dx + dz * dz;
+      if (gate == null
+            ? firstLengthSquared == 0.0 || secondLengthSquared == 0.0
+            : firstLengthSquared != 0.0 || secondLengthSquared != 0.0) {
+         return false;
       }
-
-      if ((var26 == 0)) {
-         double var31;
-         int var27 = (var31 = var20 - 0.0) == 0.0 ? 0 : (var31 < 0.0 ? -1 : 1);
-         if (var5 == null) {
-            var27 = (((var27 == 0) ? 1 : 0));
-         }
-
-         if ((var27 == 0)) {
-            double var24;
-            label58: {
-               double var22 = (var14 * var6 + var16 * var8) / var18;
-               var24 = (var14 * var10 + var16 * var12) / var20;
-               double var32;
-               var28 = (var32 = 0.0 - var22) == 0.0 ? 0 : (var32 < 0.0 ? -1 : 1);
-               if (var5 == null) {
-                  if (((Boolean)var28)) {
-                     var28 = 0;
-                     break label58;
-                  }
-
-                  double var33;
-                  var28 = (var33 = var22 - 1.0) == 0.0 ? 0 : (var33 < 0.0 ? -1 : 1);
-               }
-
-               if (var5 == null) {
-                  var28 = ((Boolean)var28) ? 1 : 0;
-               }
-            }
-
-            if (!((Boolean)var28)) {
-               double var34;
-               int var29 = (var34 = var24 - 0.0) == 0.0 ? 0 : (var34 < 0.0 ? -1 : 1);
-               if (var5 == null) {
-                  if (var29 < 0) {
-                     return (0 != 0);
-                  }
-
-                  double var35;
-                  var29 = (var35 = var24 - 1.0) == 0.0 ? 0 : (var35 < 0.0 ? -1 : 1);
-               }
-
-               if (var5 != null) {
-                  return (var29 != 0);
-               }
-
-               if (var29 <= 0) {
-                  return (1 != 0);
-               }
-            }
-
-            return (0 != 0);
-         }
+      double first = (ex * bx + ez * bz) / firstLengthSquared;
+      double second = (ex * dx + ez * dz) / secondLengthSquared;
+      if (gate != null) {
+         return first != 0.0 && second != 0.0;
       }
-
-      return false;
+      return first >= 0.0 && first <= 1.0 && second >= 0.0 && second <= 1.0;
    }
 
    public final float d(float var1, float var2) {

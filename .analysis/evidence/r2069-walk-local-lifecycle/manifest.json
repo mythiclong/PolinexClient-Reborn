@@ -1,0 +1,88 @@
+{
+  "slice": "R2064–R2069",
+  "baseline": "9be8e286629c2ca635c5c234055816905a9f6d12",
+  "source_sha256": {
+    "polinex-src/src/main/java/me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.java": "cc19261644398e1e9fa0b3887a62e0f0a0be328f111c1133e1b0bf27ba10f0b6",
+    "polinex-src/src/main/java/me/octo/client/utils/IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.java": "a6e7b63f17248b49df50fc327b3cabbf31d9108e032f77257de3251d2756b263",
+    "polinex-src/src/main/java/me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.java": "da63fd0cd9386d60275a5fc42ed72fe316587fdb1c214e6792f3a8b625d67667"
+  },
+  "original_archive_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "restored": [
+    "g(Ljava/lang/String;)V: keep Adventure component and preserve original debug dispatch",
+    "a(Vec3,Vec3,Vec3,Vec3)Z: original primitive horizontal projection and comparison",
+    "a(PathNode,Vec3)Z: original arrival bounds and final fallback"
+  ],
+  "runs": {
+    "2064": {
+      "timing": "start=2026-12-19T07:41:26.6030806Z end=2026-12-19T07:43:14.1959700Z exit=0",
+      "log_sha256": "3464053d00c30f45fd8f62a7d56178551ca5ccf2f0613bb1b5612212a3fa6bf0",
+      "event_errors": 0,
+      "saved": true,
+      "assertions": [
+        "request accepted=false"
+      ],
+      "command": "gradlew.bat build -I ../.analysis/tmp-r2064/run.init.gradle runClient --offline --console=plain --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx950m",
+      "fixture_sha256": null
+    },
+    "2065": {
+      "timing": "start=2026-12-19T07:43:57.7580665Z end=2026-12-19T07:45:01.3377901Z exit=0",
+      "log_sha256": "6b640bace93cef590468941aa1473e418c24e012d0f7150e38bc537a862f0c88",
+      "event_errors": 238,
+      "saved": true,
+      "assertions": [
+        "request accepted=true support=3, 149, 3",
+        "walk outcome natural=false moved=false exact=false priorInput=true heldBeforeTimeoutStop=true released=false"
+      ],
+      "command": "gradlew.bat -I ../.analysis/tmp-r2065/run.init.gradle runClient --offline --console=plain --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx950m",
+      "fixture_sha256": "055ba13ab518339e8c9e531f7783694f7db8a41a0f6a973984bc6a27276bcc45"
+    },
+    "2066": {
+      "timing": "start=2026-12-19T07:48:21.1687797Z end=2026-12-19T07:50:20.7456974Z exit=0",
+      "log_sha256": "585cf1dfa4644dc92194dc3950fa0e04668ffba34901ea10065fde72cb3986ab",
+      "event_errors": 0,
+      "saved": true,
+      "assertions": [
+        "request accepted=true support=12, 149, -6",
+        "walk outcome natural=false moved=false exact=false priorInput=true heldBeforeTimeoutStop=true released=false"
+      ],
+      "command": "gradlew.bat build -I ../.analysis/tmp-r2066/run.init.gradle runClient --offline --console=plain --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx950m",
+      "fixture_sha256": null
+    },
+    "2068": {
+      "timing": "start=2026-12-19T07:55:35.3941439Z end=2026-12-19T07:57:22.9491535Z exit=0",
+      "log_sha256": "2326104a9c8ca2a6e69b2ba79c2c8d7a6aa5765b77bd1ce6ef31974893f29ef9",
+      "event_errors": 0,
+      "saved": true,
+      "assertions": [
+        "request accepted=true support=7, 149, 7",
+        "walk outcome natural=true moved=true exact=true priorInput=true heldBeforeTimeoutStop=false released=false"
+      ],
+      "command": "gradlew.bat build -I ../.analysis/tmp-r2068/run.init.gradle runClient --offline --console=plain --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx950m",
+      "fixture_sha256": "7589a67f32268de4eba06947b025a0b39e3e2c8bfa2f077d3a0013fe28ed62f3"
+    },
+    "2069": {
+      "timing": "start=2026-12-19T08:00:14.0524710Z end=2026-12-19T08:02:11.7197631Z exit=0",
+      "log_sha256": "d882148149a88cb112a95794c1547ef21e594ec783c8a3d950079f2f6bd79ea4",
+      "event_errors": 0,
+      "saved": true,
+      "assertions": [
+        "request accepted=true support=-1, 149, 10",
+        "cancel sent tick=9 moved=true forward=true route=true exact=false",
+        "walk outcome natural=false moved=true exact=false priorInput=true heldBeforeTimeoutStop=false released=true"
+      ],
+      "command": "gradlew.bat -I ../.analysis/tmp-r2069/run.init.gradle runClient --offline --console=plain --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx950m",
+      "fixture_sha256": "406a6005edb7949ada247673ad9d125cac74e6a8fd14554ddfe15968c8093315"
+    }
+  },
+  "results": [
+    "R2064: feet-air target rejected without prior type exception.",
+    "R2065: support block accepted and two nodes published, then primitive cast prevented movement.",
+    "R2066: primitive cast absent; cursor remained at zero.",
+    "R2068: natural completion at tick 26, goal block entered, route cleared, forward released. Only sprint remained down. Original cleanup p()V/r()V explicitly releases direction and jump without writing sprint.",
+    "R2069: explicit stop at tick 9 with forward held and player displaced. Next tick route cleared and direction/jump released."
+  ],
+  "limits": [
+    "Direct request through the registered WALK executor via a local test fixture. Ghost Macro normal activation, original runtime comparison, server and clean checkout remain open.",
+    "Earlier runs used earlier source revisions. Source hashes above describe final R2068/R2069 changes, with preexisting local build and candidate inputs."
+  ]
+}

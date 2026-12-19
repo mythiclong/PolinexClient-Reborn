@@ -46,7 +46,7 @@ Restored node boxes, lines between adjacent nodes, and renderer cleanup. The ori
 
 **WALK movement · [R2062](.analysis/evidence/r2062-walk-tick/manifest.json)**
 
-Restored the movement tick, retry timers, node advancement, directional scoring, jumping, and aim lookahead. Full-tree javac, offline Gradle, and the existing worker and render regressions passed. Movement, cancellation, and key release still need client verification.
+Restored the movement tick, retry timers, node advancement, directional scoring, jumping, and aim lookahead. Full-tree javac, offline Gradle, and the existing worker and render regressions passed. [R2068–R2069](.analysis/evidence/r2069-walk-local-lifecycle/manifest.json) verified movement, natural completion, and cancellation while moving for a two-node WALK route in an integrated-world fixture. Direction and jump keys cleared on stop. The original cleanup leaves the sprint key unchanged. Normal Ghost Macro activation and live server verification remain open.
 
 **Pathfinder progress · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 

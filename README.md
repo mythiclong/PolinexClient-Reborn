@@ -46,7 +46,7 @@ R2022 将宏状态 JSON 入口、状态更新和通知格式迁移到 Java。隔
 
 **WALK 移动执行 · [R2062](.analysis/evidence/r2062-walk-tick/manifest.json)**
 
-已恢复移动 tick、重算计时、节点推进、方向键评分、跳跃和朝向前瞻。全树 javac、离线 Gradle 与既有路线计算和渲染回归通过。实际位移、取消和松键仍需客户端验证。
+已恢复移动 tick、重算计时、节点推进、方向键评分、跳跃和朝向前瞻。全树 javac、离线 Gradle 与既有路线计算和渲染回归通过。[R2068–R2069](.analysis/evidence/r2069-walk-local-lifecycle/manifest.json) 在单人夹具中确认了两节点 WALK 的实际移动、自然结束和移动中主动取消。停止后方向键与跳跃键抬起，冲刺键保留原清理方法的行为。Ghost Macro 正常入口与真实服务器仍待验证。
 
 **Pathfinder 当前进度 · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 

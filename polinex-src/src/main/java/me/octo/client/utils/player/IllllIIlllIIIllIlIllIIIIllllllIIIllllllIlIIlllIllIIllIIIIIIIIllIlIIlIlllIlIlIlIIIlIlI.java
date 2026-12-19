@@ -206,23 +206,20 @@ public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIII
    }
 
    @JvmStatic
-   public static final void g(@NotNull String param0) {
-      kotlin.jvm.internal.Intrinsics.checkNotNullParameter(param0, "message");
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var1 = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      String var2 = "<bold><yellow>[PNX DEBUG]</yellow></bold> <dark_gray>? <white>";
-      net.minecraft.network.chat.Component var3 = (net.minecraft.network.chat.Component)lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.deserialize(var2 + param0);
-      kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(var3, "deserialize(...)");
-      if (var1 == null) {
-         System.out.println("[PNX DEBUG] ? " + param0);
-      } else {
-         if (kotlin.jvm.internal.Intrinsics.areEqual(me.octo.client.lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIIIIIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.a(), "vdev-private")) {
-            IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var3);
-            return;
-         }
-         System.out.println("[PNX DEBUG] ? " + param0);
+   public static final void g(@NotNull String message) {
+      // PX-RESTORE R2064: the MiniMessage result stays an Adventure component.
+      Intrinsics.checkNotNullParameter(message, "message");
+      var gate = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      Component component = lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.deserialize("<bold><yellow>[PNX DEBUG]</yellow></bold> <dark_gray>? <white>" + message);
+      Intrinsics.checkNotNullExpressionValue(component, "deserialize(...)");
+      String version = me.octo.client.lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIIIIIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.a();
+      if (gate == null) {
+         System.out.println((Object) version);
+      } else if (!Intrinsics.areEqual(version, "vdev-private")) {
+         System.out.println((Object) ("[PNX DEBUG] ? " + message));
          return;
       }
-      IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var3);
+      IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(component);
    }
 
    @JvmStatic

@@ -306,12 +306,12 @@ public final class IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlII
    ) {
       int[] guard = l();
       net.minecraft.client.player.LocalPlayer player = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.player;
-      if (guard == null && player == null) {
+      if (guard == null || player == null) {
          return false;
       }
 
       java.util.List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> list = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-      if (guard == null && list == null) {
+      if (list == null) {
          return false;
       }
 
@@ -399,20 +399,21 @@ public final class IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlII
 
       Vec3 waypoint = param1.b();
       double radius = this.c();
-      boolean v21 = param2.x >= waypoint.x - radius && param2.x <= waypoint.x + radius
-         && param2.z >= waypoint.z - radius && param2.z <= waypoint.z + radius;
-      boolean v24 = param2.x >= waypoint.x - 1.0 && param2.x <= waypoint.x + 1.0
-         && param2.z >= waypoint.z - 1.0 && param2.z <= waypoint.z + 1.0;
+      boolean v21 = param2.x >= waypoint.x - radius && param2.x < waypoint.x + radius
+         && param2.z >= waypoint.z - radius && param2.z < waypoint.z + radius;
+      boolean v24 = param2.x >= waypoint.x - 1.0 && param2.x < waypoint.x + 1.0
+         && param2.z >= waypoint.z - 1.0 && param2.z < waypoint.z + 1.0;
 
       if (v24 && v11 && !v12) {
          return true;
       }
 
-      if (v21 && v11 && v12 && !player.onGround() && this.a(4, 4, 2.0)) {
-         return true;
+      if (v21 && v11 && v12) {
+         return !player.onGround() && this.a(4, 4, 2.0);
       }
 
-      return false;
+      // PX-RESTORE R2067: offset 1762 returns the normal arrival bounds.
+      return v21;
    }
    private final boolean a(BlockPos param1, BlockPos param2, BlockPos param3) {
       net.minecraft.client.multiplayer.ClientLevel var5 = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.level;
