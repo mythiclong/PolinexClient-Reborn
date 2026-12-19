@@ -48,6 +48,8 @@ Restored node boxes, lines between adjacent nodes, and renderer cleanup. The ori
 
 Restored the movement tick, retry timers, node advancement, directional scoring, jumping, and aim lookahead. Full-tree javac, offline Gradle, and the existing worker and render regressions passed. [R2068–R2069](.analysis/evidence/r2069-walk-local-lifecycle/manifest.json) verified movement, natural completion, and cancellation while moving for a two-node WALK route in an integrated-world fixture. Direction and jump keys cleared on stop. The original cleanup leaves the sprint key unchanged. Normal Ghost Macro activation and live server verification remain open.
 
+[R2070–R2071](.analysis/evidence/r2071-ghost-route-dispatch/manifest.json) restores Ghost Macro route dispatch and clarifies Ghost Editor route selection in the order used by the original. Full-tree javac and offline Gradle passed. Route files and normal activation still need client verification.
+
 **Pathfinder progress · [R2054–R2055](.analysis/evidence/r2055-ghost-recovery-gate/manifest.json)**
 
 Ghost Macro still fails during initialization. The [R2052](.analysis/evidence/r2052-ghost-macro-start-travel/manifest.json) and [R2053](.analysis/evidence/r2053-forge-position-packet/manifest.json) logs show that the toggle reported enabled even though a missing macro status method raised `UnsatisfiedLinkError` in `onEnable`. The observed `/warp forge` commands do not establish successful activation. The position packet fix still holds. The client reached the specified coordinates and reported Dwarven Camp.

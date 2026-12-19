@@ -1,0 +1,38 @@
+{
+  "baseline": "49d0515d3afe096870017b81c409239feb4454d6",
+  "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "methods": [
+    {
+      "owner": "me.octo.client.llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl",
+      "name": "bf",
+      "descriptor": "()V",
+      "path": "polinex-src/src/main/java/me/octo/client/llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl.java",
+      "sha256": "4ea0b394f352f5a49a9ce55d749611d2bce359a8db18562fb9f33712cbce56db",
+      "static": "Original offsets 0–359. Route-action map, WARP conditional advance, two WALK idle reads and default bridge mask 6."
+    },
+    {
+      "owner": "me.octo.client.IIlIIIIIllIlIIIlIllIIlIlIIIIIllIllllllllIIIIlIlIlIIIIIllIlIIlIIIIlIllIlIIllIIIIIllIlI",
+      "name": "S",
+      "descriptor": "()Ljava/util/ArrayList;",
+      "path": "polinex-src/src/main/java/me/octo/client/IIlIIIIIllIlIIIlIllIIlIlIIIIIllIllllllllIIIIlIlIlIIIIIllIlIIlIIIIlIllIlIIllIIIIIllIlI.java",
+      "sha256": "896f4d47a44872603479c95285fed3ff6377258268a77786a13b8f8839b94449",
+      "static": "Original offsets 0–220. Current or last route when unselected, edited list copy on matching selection, external route precedence, then saved route copy or fallback."
+    }
+  ],
+  "javac": {
+    "command": "FASTJAVAC_TAG=r2071-ghost-route-selection-final bash .analysis/fastjavac.sh",
+    "utc": "2026-12-19T08:10:21Z",
+    "exit": 0,
+    "errors": 0,
+    "log_sha256": "446b5e8a537c7b65c1742cb13c62f0b66602713857b836f664796f17992af476"
+  },
+  "gradle": {
+    "command": "gradlew.bat build --offline --console=plain --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx950m",
+    "exit": 0,
+    "log_sha256": "2406c65bf8b9fc1e30677b9f1463f88f417b42478f1f390ae9526a002cfc8dc0"
+  },
+  "limits": [
+    "Static original-bytecode review and local cached build. No Ghost Macro activation, editor disk or UI test, or real server in this slice.",
+    "Preexisting local build and candidate sources participated in compilation."
+  ]
+}

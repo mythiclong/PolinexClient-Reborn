@@ -60,82 +60,29 @@ public final class IIlIIIIIllIlIIIlIllIIlIlIIIIIllIllllllllIIIIlIlIlIIIIIllIlIIl
 
    @NotNull
    public final ArrayList<IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll> S() {
-      String var10000 = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.z();
-      String var2 = lIIlllIllIIlIlIllIIIIIIllIlllIllIIIllIlllIllllIllIIIIllIIlllllIIIIIIIIIIllIIllIIIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+      // PX-RESTORE R2071: keep the editor, external route, and saved-route precedence.
+      String gate = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.z();
+      String selected = lIIlllIllIIlIlIllIIIIIIllIlllIllIIIllIlllIllllIllIIIIllIIlllllIIIIIIIIIIllIIllIIIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .l()
          .T();
-      String var1 = var10000;
-      var10000 = var2;
-      if (var1 == null) {
-         if (var2 == null) {
-            boolean var11 = this.o().isEmpty();
-            if (var1 == null) {
-               var11 = !var11;
-            }
-
-            if (var11) {
-               return new ArrayList<>(this.o());
-            }
-
-            ArrayList var12 = this.B();
-            if (var1 != null) {
-               me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(
-                  new me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[1]
-               );
-            }
-
-            return var12;
-         }
-
-         var10000 = this.r();
+      if (gate != null) {
+         return new ArrayList<>(this.o());
+      }
+      if (selected == null) {
+         return this.o().isEmpty() ? this.B() : new ArrayList<>(this.o());
       }
 
-      label73: {
-         boolean var8 = Intrinsics.areEqual(var10000, var2);
-         if (var1 == null) {
-            if (!var8) {
-               break label73;
-            }
-
-            var8 = this.o().isEmpty();
-         }
-
-         if (var1 == null) {
-            var8 = !var8;
-         }
-
-         if (var8) {
-            return new ArrayList<>(this.o());
+      if (Intrinsics.areEqual(this.r(), selected) && !this.o().isEmpty()) {
+         return new ArrayList<>(this.o());
+      }
+      if (lIIlllIllIIlIlIllIIIIIIllIlllIllIIIllIlllIllllIllIIIIllIIlllllIIIIIIIIIIllIIllIIIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.l().g(selected) != null) {
+         var external = this.n(selected);
+         if (!external.isEmpty()) {
+            return external;
          }
       }
-
-      if (lIIlllIllIIlIlIllIIIIIIllIlllIllIIIllIlllIllllIllIIIIllIIlllllIIIIIIIIIIllIIllIIIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .l()
-            .g(var2)
-         != null) {
-         ArrayList var3 = this.n(var2);
-         boolean var9 = var3.isEmpty();
-         if (var1 == null) {
-            var9 = !var9;
-         }
-
-         if (var9) {
-            return var3;
-         }
-      }
-
-      ArrayList var6 = this.k(var2);
-      ArrayList var10 = var6;
-      if (var1 == null) {
-         if (var6 != null) {
-            boolean var5 = false;
-            return new ArrayList<>(var6);
-         }
-
-         var10 = this.n(var2);
-      }
-
-      return var10;
+      var saved = this.k(selected);
+      return saved == null ? this.n(selected) : new ArrayList<>(saved);
    }
 
    @Override
