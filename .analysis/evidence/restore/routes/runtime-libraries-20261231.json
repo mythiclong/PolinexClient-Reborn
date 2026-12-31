@@ -1,0 +1,893 @@
+{
+  "id": "R2154",
+  "generated_from": {
+    "private_head": "a108ca5b7fdb1a4c4f16a2ad5acef38307680bba",
+    "public_parent": "410379df2edc9a4d15e38c6bb77e61630c628ab3",
+    "recorded_by": "git log --diff-filter=A -- .analysis/evidence/restore/routes/runtime-libraries-20261231.json"
+  },
+  "oracle_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "procedure": "Absolute executable and workspace prefixes use $JDK, $GIT, $PYTHON and $ROOT. Hashes identify the original logs and command-line argument files. Both repositories share the same tested build inputs.",
+  "integration": {
+    "integration_sha256": "41f4fba9eac709aa678436832236d1c8043f4f6861b79587c19c6d2c38adb63c",
+    "started": "2026-12-31T14:56:04+00:00",
+    "head": "a108ca5b7fdb1a4c4f16a2ad5acef38307680bba",
+    "edits": {
+      "polinex-src/gradle/from-source.gradle": {
+        "before": "de97a82a2982adc0e982b451d30598d5e1cc5bfa57fab7642e7d18f88a14783a",
+        "after": "8d2ffed1105bf611e4a05db9024245a95cf49b05a67a45fea462e91623c21219"
+      },
+      "polinex-src/gradle/runtime-libraries.gradle": {
+        "before": null,
+        "after": "f08c0afb2f2666472395584886ca942fcef96a62c1c92dfd38e628d10ce75b8d"
+      },
+      "polinex-src/gradle/runtime-libraries.tsv": {
+        "before": null,
+        "after": "7fdf84a91686971ef98ca56f257c92a3714748dd3cf24d66eea9d573fc22ef71"
+      },
+      "polinex-src/tools/tests/DistributionRegression.java": {
+        "before": null,
+        "after": "795a70c3b0d55861dcd94b5ca27fe5a6c75a9dc978f08b72117cfa2b9a2f5e52"
+      }
+    },
+    "probes": [],
+    "completed": "2026-12-31T14:56:05+00:00"
+  },
+  "build": {
+    "gate_sha256": "d346f4db32d8c46fcdd4ddf822b7b7779c3ad9db370f767ea8bdb74ae6086b7d",
+    "baseline": {
+      "head": "a108ca5b7fdb1a4c4f16a2ad5acef38307680bba",
+      "source_files": 1524,
+      "java_files": 1398,
+      "source_sha256": "c9c12fb3ce68530e056effb7f2096303e771e96ca0fab7ddc33fcedb20eba179",
+      "classpath_sha256": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+      "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+      "modified_sources": {}
+    },
+    "javac": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T14:56:42+00:00",
+      "end_utc": "2026-12-31T14:57:56+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "338bab30327341ac9a9cf1e1a85d31f78456f2b62f373e0a66184923c82af787",
+      "env": {
+        "FASTJAVAC_TAG": "r2154-libraries-gate"
+      },
+      "errors": 0,
+      "source_count": 1398,
+      "compiler_log_sha256": "3e6654419e059d3886a735ba64f9b23d5192d8894ec27a5c34f7c89a97127920",
+      "command": [
+        "$GIT/bin/bash.EXE",
+        ".analysis/fastjavac.sh"
+      ]
+    },
+    "gradle": {
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-31T14:57:58+00:00",
+      "end_utc": "2026-12-31T14:58:28+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "1a7a46f41c3ea5a1e917f130ab687e80b750f44b6683017c90d569f48a385ed0",
+      "jar_sha256": "b863a072514d53d0d8899e63b7fe414571f392a92657da97f7155c641837e23d",
+      "excerpts": [
+        "> Task :compileJava UP-TO-DATE",
+        "> Task :jar UP-TO-DATE",
+        "> Task :test NO-SOURCE",
+        "BUILD SUCCESSFUL in 29s"
+      ],
+      "command": [
+        "$ROOT/polinex-src/gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ]
+    },
+    "classes": {
+      "pass": true,
+      "jar": {
+        "classes": 2599,
+        "sha256": "099ec420a24f425f97e662857cb743de431dedaf21de9760436461c942c0bd97"
+      },
+      "gradle": {
+        "classes": 2599,
+        "sha256": "099ec420a24f425f97e662857cb743de431dedaf21de9760436461c942c0bd97"
+      },
+      "javac": {
+        "classes": 2599,
+        "sha256": "099ec420a24f425f97e662857cb743de431dedaf21de9760436461c942c0bd97"
+      },
+      "differences": 0
+    },
+    "driver": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T14:56:40+00:00",
+      "end_utc": "2026-12-31T15:08:14+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "0a859259a84dfef51bf2b01ea8c2f9b03a7d2b5a6d424bfd20bd3dba70044343",
+      "command": [
+        "$PYTHON/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        ".analysis/verify_suite.py",
+        "r2154-libraries-gate",
+        "--jobs",
+        "3",
+        "--require-overlap",
+        "3",
+        "--cache-probes"
+      ]
+    },
+    "suite": {
+      "start": "2026-12-31T14:58:52+00:00",
+      "end": "2026-12-31T15:08:14+00:00",
+      "workers": 3,
+      "stable_inputs": true,
+      "script_sha256": "cf04ecb32cbf9fa09f36913ce636c48252d3b8c78b0f25be9a41617ffdc219aa",
+      "pass": true,
+      "failures": [],
+      "count": 682,
+      "sha256": "776fcad17a870755a3fd5313c839f7ad31a895a4acee62f0a3d8ac9995b55a5c"
+    }
+  },
+  "distribution": {
+    "cwd": ".analysis/q54/polinex-src",
+    "start_utc": "2026-12-31T14:56:34+00:00",
+    "end_utc": "2026-12-31T15:00:40+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "d6cd90bb6fe3313e17670228bfb26b7bb0a70218536b2d8b4552f99294917c67",
+    "jar_sha256": "5cc19142cbe6c5d5820a4a611784a7c14e4af751c93b1b66f428ba8eed3d232c",
+    "before": {
+      "sha256": "7b53ee3d2f38e72eae5b3877107860d75e469d587396c2eca05215dfc4e895a4",
+      "count": 1515
+    },
+    "after": {
+      "sha256": "7b53ee3d2f38e72eae5b3877107860d75e469d587396c2eca05215dfc4e895a4",
+      "count": 1515
+    },
+    "command": [
+      "$ROOT/.analysis/q54/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "build",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "CommissionRoute cases=14827 sha256=3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a",
+      "Strafe cases=20470 sha256=55771c465ac9b3491f476fa4d0cadb81fb7d601a5ba8d2e7364e12e360fcc728",
+      "RotationRead cases=7681 sha256=298f6faf74c7d8fd13dca291a0eb5c65efc7a5cabdf35e1807d858535caba1e2",
+      "PASS runtime artifacts=15 commands=12 invocations=92 MiniMessage=true provider=true httpConstructor=true",
+      "BUILD SUCCESSFUL in 4m 5s"
+    ]
+  },
+  "readable_grid_and_packed": {
+    "cwd": ".analysis/q54/polinex-src",
+    "start_utc": "2026-12-31T15:00:48+00:00",
+    "end_utc": "2026-12-31T15:05:34+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "342e20bb6708ca51cc58f303a5ec0d87a9f75b26e78a6b117569756bbcd0e121",
+    "jar_sha256": "5cc19142cbe6c5d5820a4a611784a7c14e4af751c93b1b66f428ba8eed3d232c",
+    "before": {
+      "sha256": "7b53ee3d2f38e72eae5b3877107860d75e469d587396c2eca05215dfc4e895a4",
+      "count": 1515
+    },
+    "after": {
+      "sha256": "7b53ee3d2f38e72eae5b3877107860d75e469d587396c2eca05215dfc4e895a4",
+      "count": 1515
+    },
+    "command": [
+      "$ROOT/.analysis/q54/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "-PreadableGrid",
+      "-PreadablePacked",
+      "build",
+      "--rerun-tasks",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "CommissionRoute cases=14827 sha256=3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a",
+      "Strafe cases=20470 sha256=55771c465ac9b3491f476fa4d0cadb81fb7d601a5ba8d2e7364e12e360fcc728",
+      "RotationRead cases=7681 sha256=298f6faf74c7d8fd13dca291a0eb5c65efc7a5cabdf35e1807d858535caba1e2",
+      "PASS runtime artifacts=15 commands=12 invocations=92 MiniMessage=true provider=true httpConstructor=true",
+      "BUILD SUCCESSFUL in 4m 45s"
+    ]
+  },
+  "jar": {
+    "classes": 2599,
+    "equal_main_class_entries": true,
+    "different": [],
+    "jar": "5cc19142cbe6c5d5820a4a611784a7c14e4af751c93b1b66f428ba8eed3d232c",
+    "vendor": "07979d856121f9cd1d5cf0626f2f60510693fa63b82296830bbcc4f8643cad07",
+    "jnic_payload": false
+  },
+  "staging": {
+    "inputs": 1515,
+    "entries_sha256": "121f81139a5809ff60f947f6f7e6939d23dc4b92c08e5ef84713c631419438cb",
+    "files": {
+      "polinex-src/gradle/from-source.gradle": "8d2ffed1105bf611e4a05db9024245a95cf49b05a67a45fea462e91623c21219",
+      "polinex-src/gradle/runtime-libraries.gradle": "f08c0afb2f2666472395584886ca942fcef96a62c1c92dfd38e628d10ce75b8d",
+      "polinex-src/gradle/runtime-libraries.tsv": "7fdf84a91686971ef98ca56f257c92a3714748dd3cf24d66eea9d573fc22ef71",
+      "polinex-src/tools/tests/DistributionRegression.java": "795a70c3b0d55861dcd94b5ca27fe5a6c75a9dc978f08b72117cfa2b9a2f5e52"
+    }
+  },
+  "invocation_index": {
+    "cwd": ".",
+    "start_utc": "2026-12-31T14:56:29+00:00",
+    "end_utc": "2026-12-31T14:56:33+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "449955f408d0300cac5de3b456d1c4991a8279ff9c25376b10f4c2bcc1e3cdd6",
+    "command": [
+      "$JDK/bin/java.exe",
+      "-Dstdout.encoding=UTF-8",
+      "-Xmx352m",
+      "$ROOT/polinex-src/tools/RecoveryIndex.java",
+      "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+      "$ROOT/.analysis/tmp-r2154-sync/index"
+    ]
+  },
+  "originals": [
+    {
+      "owner": "me.octo.client.IIIlIlIIlIIIlIIIIIllIIllIIllllIIIIIIIIIlIIIlIIlIlIllIIIIIIIllllIlIlllIIlIlIlIIlIlIlIl",
+      "methods": [
+        {
+          "name": "c",
+          "descriptor": "()V",
+          "method_sha256": "f4f8f03cb7fb9cc2423e80ac5fb3f57abb6fa0d5a171b250a1f8d7103ec3dbab"
+        },
+        {
+          "name": "e",
+          "descriptor": "()Ljava/util/List;",
+          "method_sha256": "116258df55d81bcabbaaed399ac31d79159dfc0499ea668a40496def88c72fbe"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T15:06:12+00:00",
+        "end_utc": "2026-12-31T15:06:13+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "578024b58022d8d9021df8f8f0ff7dc8eca867bb56358d1b30aa4c9ed15476f7",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IIIlIlIIlIIIlIIIIIllIIllIIllllIIIIIIIIIlIIIlIIlIlIllIIIIIIIllllIlIlllIIlIlIlIIlIlIlIl"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+      "methods": [
+        {
+          "name": "b",
+          "descriptor": "(Lnet/kyori/adventure/text/Component;)Lnet/minecraft/network/chat/Component;",
+          "method_sha256": "9dd48b786f69c2b02601ea0cc5a813d3c4b688daa335d17b0698e8394cc00794"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T14:55:34+00:00",
+        "end_utc": "2026-12-31T14:55:35+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "3ac4024d47e4627a23766df1652c2bdaf78c0283381fee743ff355bf32d5a833",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+        ]
+      }
+    }
+  ],
+  "expected": "Without the development bundle at runtime, read the jar-in-jar metadata, load one representative class from each nested artifact and resolve the invoked library methods. Check MiniMessage conversion, JSON service loading, an annotation scan on the actual mod and offline client construction. The same run with MiniMessage removed must fail at that class.",
+  "actual": "The two public archives match byte for byte. All 2,599 top-level class entries match the prior publication. All 15 Maven libraries were found in the finished mod, alongside the source-built occlusion library. The direct JVM test loaded the nested copies and found 12 annotated classes. The negative control failed with ClassNotFoundException as expected.",
+  "development_bundle_sha256": "084bea27b909d9ee0165916fade7873650111d0683c557eb8b366f505dd6ea62",
+  "dependency_note": "These are compatible Maven candidates. Class-name overlap with the legacy compile bundle does not imply identical library versions. Non-metadata class bytes differed in all 15 comparisons. Netty and NanoVG versions follow the game. The distribution uses the declared Fabric Language Kotlin dependency for coroutines. The compiler and source mapper still need the legacy bundle to resolve five loader references. No loader or legacy bundle is redistributed in the mod.",
+  "pin_file": "polinex-src/gradle/runtime-libraries.tsv",
+  "pins": [
+    {
+      "source": {
+        "start": "2026-12-31T14:13:04+00:00",
+        "end": "2026-12-31T14:13:09+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "15c8c2eb1a69d8b1bc914f554353da8ee7cf074c05c8074da9898aee5c70d0d8",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/net/kyori/adventure-api/4.17.0/adventure-api-4.17.0.jar"
+      },
+      "module": "net.kyori:adventure-api:4.17.0",
+      "legacy_compared": 286,
+      "legacy_class_names": 286,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "2f8418611ac9a19d68557f637711b2290d10ec38c3f533881742d687eca09393",
+      "fabric_id": "net_kyori_adventure-api",
+      "files_retained": 314
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:34:51+00:00",
+        "end": "2026-12-31T14:34:56+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "8e5cf570612d6ccedf943ac1716a449de2dd5a90207b7de6f73c0236935b766e",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/net/kyori/adventure-key/4.17.0/adventure-key-4.17.0.jar"
+      },
+      "module": "net.kyori:adventure-key:4.17.0",
+      "legacy_compared": 10,
+      "legacy_class_names": 10,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "f334e2bb285248c1abf1d81d72cd0d2596fdafa14dcc51ae77166ac8aa8db020",
+      "fabric_id": "net_kyori_adventure-key",
+      "files_retained": 16
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:12:54+00:00",
+        "end": "2026-12-31T14:12:59+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "8372a9e9bc0c0ae21d60e6ce6e284a81c6c96d1ec398f808825015c6f60252f5",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/net/kyori/adventure-text-minimessage/4.17.0/adventure-text-minimessage-4.17.0.jar"
+      },
+      "module": "net.kyori:adventure-text-minimessage:4.17.0",
+      "legacy_compared": 101,
+      "legacy_class_names": 101,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "f8fd094a51fefd628f7fe0b09118737166be22b56f415c79e7634817f8bc3d1f",
+      "fabric_id": "net_kyori_adventure-text-minimessage",
+      "files_retained": 117
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:34:51+00:00",
+        "end": "2026-12-31T14:34:57+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "6227d6bfd2d6ae6d121d3dcda590d33ff8373cea6589485df3f7b75b09e7d210",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/net/kyori/adventure-text-serializer-gson/4.17.0/adventure-text-serializer-gson-4.17.0.jar"
+      },
+      "module": "net.kyori:adventure-text-serializer-gson:4.17.0",
+      "legacy_compared": 33,
+      "legacy_class_names": 33,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "d6b9cc0b16ff1e0804ff528a864a72bbfba58783506b603adb2ffc957b2a1cc6",
+      "fabric_id": "net_kyori_adventure-text-serializer-gson",
+      "files_retained": 45
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:34:51+00:00",
+        "end": "2026-12-31T14:34:57+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "6c91d3e23b064d76ab7c154ebe940f552232ae178b95d21b50dfdcfec2925d96",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/net/kyori/adventure-text-serializer-json/4.17.0/adventure-text-serializer-json-4.17.0.jar"
+      },
+      "module": "net.kyori:adventure-text-serializer-json:4.17.0",
+      "legacy_compared": 12,
+      "legacy_class_names": 12,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "b4966d8a85b4573f8e0039f6ee87bdbed8dfa17c2d4089e83ee5a44d819193fa",
+      "fabric_id": "net_kyori_adventure-text-serializer-json",
+      "files_retained": 20
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:34:51+00:00",
+        "end": "2026-12-31T14:34:56+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar"
+      },
+      "module": "net.kyori:examination-api:1.3.0",
+      "legacy_compared": 22,
+      "legacy_class_names": 22,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "a059115a97e4df97fb6b2cba5ae0f649ffd87c50b902f4e45f759cd6c3dd7299",
+      "fabric_id": "net_kyori_examination-api",
+      "files_retained": 30
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:35:01+00:00",
+        "end": "2026-12-31T14:35:06+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "7d01fc25a4bb3af0e1662685455f4541fbf4626216ea5846e455c1491e156b8c",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar"
+      },
+      "module": "net.kyori:examination-string:1.3.0",
+      "legacy_compared": 5,
+      "legacy_class_names": 5,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "95babeb1abfe5fbc4de2810f3d0404cc87330a5957f398d9c5a353bd41ee1335",
+      "fabric_id": "net_kyori_examination-string",
+      "files_retained": 14
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:35:01+00:00",
+        "end": "2026-12-31T14:35:06+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "2bde5a7a2d73fa1166a0f1663a22c3af7d2768ffc4fea331774c3c0f62225d11",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/net/kyori/option/1.0.0/option-1.0.0.jar"
+      },
+      "module": "net.kyori:option:1.0.0",
+      "legacy_compared": 10,
+      "legacy_class_names": 10,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "59573e8db53dd1a69052b5c578999517d8a1905f87cf76fe62cca219bd353ba7",
+      "fabric_id": "net_kyori_option",
+      "files_retained": 18
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:10:33+00:00",
+        "end": "2026-12-31T14:10:38+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "938a2d08fe54050d7610b944d8ddc3a09355710d9e6be0aac838dbc04e9a2825",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/org/reflections/reflections/0.10.2/reflections-0.10.2.jar"
+      },
+      "module": "org.reflections:reflections:0.10.2",
+      "legacy_compared": 74,
+      "legacy_class_names": 74,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "b6ae17336b8995ea5f265e7184e1e13b2053b4a7af3c94b5e0e833b13a379996",
+      "fabric_id": "org_reflections_reflections",
+      "files_retained": 87
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:10:34+00:00",
+        "end": "2026-12-31T14:10:39+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "a90ddb25135df9e57ea9bd4e224e219554929758f9bae9965f29f81d60a3293f",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/org/javassist/javassist/3.29.2-GA/javassist-3.29.2-GA.jar"
+      },
+      "module": "org.javassist:javassist:3.29.2-GA",
+      "legacy_compared": 426,
+      "legacy_class_names": 426,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "8ca39ce70d6e8dadf7b8e2691c395b700cb62daa9b9ee0d8fbcc270d6d62c327",
+      "fabric_id": "org_javassist_javassist",
+      "files_retained": 450
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:10:33+00:00",
+        "end": "2026-12-31T14:10:38+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/com/squareup/okhttp3/okhttp/4.12.0/okhttp-4.12.0.jar"
+      },
+      "module": "com.squareup.okhttp3:okhttp:4.12.0",
+      "legacy_compared": 317,
+      "legacy_class_names": 317,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "5bb8c90585971a170662fc80aa4196642f34dfbe24b86a3befef48f9d651c0fc",
+      "fabric_id": "com_squareup_okhttp3_okhttp",
+      "files_retained": 341
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:13:14+00:00",
+        "end": "2026-12-31T14:13:19+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/com/squareup/okio/okio-jvm/3.6.0/okio-jvm-3.6.0.jar"
+      },
+      "module": "com.squareup.okio:okio-jvm:3.6.0",
+      "legacy_compared": 107,
+      "legacy_class_names": 107,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "2730b50b06f35bb59a2984c0a2336c613f6e961f14759777545a552e209a338b",
+      "fabric_id": "com_squareup_okio_okio-jvm",
+      "files_retained": 112
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:10:43+00:00",
+        "end": "2026-12-31T14:10:48+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "8a31f546099256a5b9365213a1a950cc7fd2ceb9827ac63e0506216df6fa72f6",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/io/netty/netty-handler-proxy/4.2.7.Final/netty-handler-proxy-4.2.7.Final.jar"
+      },
+      "module": "io.netty:netty-handler-proxy:4.2.7.Final",
+      "legacy_compared": 12,
+      "legacy_class_names": 12,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "85627356c91424bb7582d912c241bfcdef97afdbd7ae7465b093d0c307567b9c",
+      "fabric_id": "io_netty_netty-handler-proxy",
+      "files_retained": 34
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:35:01+00:00",
+        "end": "2026-12-31T14:35:07+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "a5e245fb9038544d2a9bc8db86efd819aa6adb3be3257a879dafbe1bf78eff33",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/io/netty/netty-codec-socks/4.2.7.Final/netty-codec-socks-4.2.7.Final.jar"
+      },
+      "module": "io.netty:netty-codec-socks:4.2.7.Final",
+      "legacy_compared": 116,
+      "legacy_class_names": 107,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "264464f6d92b0e08a5fbd710add9749b5c40adaf4758db33ca13a80aa4326695",
+      "fabric_id": "io_netty_netty-codec-socks",
+      "files_retained": 142
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:10:43+00:00",
+        "end": "2026-12-31T14:10:48+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "afdb36a2d747332c80a8feb33e165b5d781dea562723ad6425101cf026b9c26e",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/org/lwjgl/lwjgl-nanovg/3.4.1/lwjgl-nanovg-3.4.1.jar"
+      },
+      "module": "org.lwjgl:lwjgl-nanovg:3.4.1",
+      "legacy_compared": 36,
+      "legacy_class_names": 36,
+      "legacy_class_bytes": 0,
+      "nested_sha256": "d8b83f2790ea3d1e199d7817e53be4e622f23bd3f0cab765b2ba1e2028e9c07b",
+      "fabric_id": "org_lwjgl_lwjgl-nanovg",
+      "files_retained": 104
+    }
+  ],
+  "existing_windows_resources": [
+    {
+      "source": {
+        "start": "2026-12-31T14:35:11+00:00",
+        "end": "2026-12-31T14:35:17+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "880ae03ccdf9dbc0b3883002a423655ddc77480a2f7841cd2a62be8a5a340e25",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/org/lwjgl/lwjgl-nanovg/3.4.1/lwjgl-nanovg-3.4.1-natives-windows.jar"
+      },
+      "resource": "windows/x64/org/lwjgl/nanovg/lwjgl_nanovg.dll",
+      "sha256": "6918303b9ad0bbd3fdd4b0d643e72b526027db4748a4aab6c5324bb0cdb26977"
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:35:22+00:00",
+        "end": "2026-12-31T14:35:30+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "d1449f6e4969797230545ec77c2f7478862379e586b35530c3d3651c926cc9ca",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/org/lwjgl/lwjgl-shaderc/3.4.1/lwjgl-shaderc-3.4.1-natives-windows.jar"
+      },
+      "resource": "windows/x64/org/lwjgl/shaderc/shaderc.dll",
+      "sha256": "36ca29c50b0878841abb5a0aef030fc18e5023915dd3452e6e199e7743669155"
+    },
+    {
+      "source": {
+        "start": "2026-12-31T14:35:35+00:00",
+        "end": "2026-12-31T14:35:40+00:00",
+        "status": 200,
+        "method": "GET",
+        "sha256": "4ed243f8895a5bf026461b2534b48290d2c06ffd1ad6398cb59368eb76ea1146",
+        "repository": "repo.maven.apache.org",
+        "path": "maven2/org/lwjgl/lwjgl-spvc/3.4.1/lwjgl-spvc-3.4.1-natives-windows.jar"
+      },
+      "resource": "windows/x64/org/lwjgl/spvc/spirv-cross.dll",
+      "sha256": "e5d7b499c6b8322e4ff0e131164df1bfd4d4b9ee4586ea315c3bdb6242ab2173"
+    }
+  ],
+  "previous_jar": "632d3afc41692b98dd7bde578c84517448e00102156a2b17f1126fad05f25b4e",
+  "typed_calls": {
+    "original": {
+      "sites": 465,
+      "signatures": 91
+    },
+    "rebuilt": {
+      "sites": 466,
+      "signatures": 92
+    },
+    "difference": [
+      {
+        "opcode": "INVOKEINTERFACE",
+        "owner": "net/kyori/adventure/text/Component",
+        "name": "toString",
+        "descriptor": "()Ljava/lang/String;",
+        "original": 0,
+        "rebuilt": 1
+      }
+    ],
+    "scope": "Only direct instructions to the eight package families in DistributionRegression. The original no-player fallback in method 45370 uses invokevirtual java/lang/Object.toString at offset 138. The current source calls toString on the Adventure Component interface. Both resolve. This does not test game registry serialization or error handling."
+  },
+  "direct": {
+    "probe": "795a70c3b0d55861dcd94b5ca27fe5a6c75a9dc978f08b72117cfa2b9a2f5e52",
+    "original_call_reader": "1893889d01ae33bb4b44bf1453b3b874525904a4b465b0e2e5806de16969d6dc",
+    "notes": "The reference is only a bytecode input for the test reader. No reference classes are defined. The direct test reads extracted jars from a scratch build whose hash equals both releases. The negative control removes just the MiniMessage jar from that JVM classpath.",
+    "compile": {
+      "cwd": ".analysis/tmp-r2152-deps/check-v2",
+      "start_utc": "2026-12-31T14:54:26+00:00",
+      "end_utc": "2026-12-31T14:54:35+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+      "argfile_sha256": "e903dfb4f538de6aa37f8b2007f1b1e9027f0958fd7ab4c7e9df0e3e25b55815",
+      "command": [
+        "$JDK/bin/javac.exe",
+        "@$ROOT/.analysis/tmp-r2152-deps/check-v2/compile.args"
+      ],
+      "observation": []
+    },
+    "original": {
+      "cwd": ".analysis/tmp-r2152-deps/check-v2",
+      "start_utc": "2026-12-31T14:54:35+00:00",
+      "end_utc": "2026-12-31T14:54:39+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "75b39a2416e931cb726a8b4a16411d4f09ad784c25a2026e99e1c0c2a4112d96",
+      "argfile_sha256": "6c59f4b3f076fae53005e7854412ae13bfd105b4bd076e9b6575cb756d697b2b",
+      "command": [
+        "$JDK/bin/java.exe",
+        "@$ROOT/.analysis/tmp-r2152-deps/check-v2/original.args"
+      ],
+      "observation": [
+        "PASS original invocations=91"
+      ]
+    },
+    "rebuilt": {
+      "cwd": ".analysis/tmp-r2152-deps/check-v2",
+      "start_utc": "2026-12-31T14:54:39+00:00",
+      "end_utc": "2026-12-31T14:54:50+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "1925430382b61c8ce2519d4d35e3ee57d4feb16486e8f82d7fafeb61627749cc",
+      "argfile_sha256": "afcf7970c675d8ae5f0c78cf15b32e74208d424feab69f5b0837a7e15cb6e7d1",
+      "command": [
+        "$JDK/bin/java.exe",
+        "@$ROOT/.analysis/tmp-r2152-deps/check-v2/rebuilt.args"
+      ],
+      "observation": [
+        "PASS runtime artifacts=15 commands=12 invocations=92 MiniMessage=true provider=true httpConstructor=true"
+      ]
+    },
+    "absent": {
+      "cwd": ".analysis/tmp-r2152-deps/check-v2",
+      "start_utc": "2026-12-31T14:54:50+00:00",
+      "end_utc": "2026-12-31T14:54:52+00:00",
+      "exit": 1,
+      "expected_exit": 1,
+      "log_sha256": "e2cdbe3e5d9fee604d6a6462e2ebab3f015bec017cd71a8b6f6a0a56dbbe58ad",
+      "argfile_sha256": "f29d7e32d318be75e7dcc8e12c146d6a060cc2c1794482ebf68e62c284c39a69",
+      "command": [
+        "$JDK/bin/java.exe",
+        "@$ROOT/.analysis/tmp-r2152-deps/check-v2/absent.args"
+      ],
+      "observation": [
+        "Exception in thread \"main\" java.lang.ClassNotFoundException: net.kyori.adventure.text.minimessage.MiniMessage"
+      ]
+    }
+  },
+  "development": {
+    "resolve": {
+      "cwd": ".analysis/tmp-r2152-deps/resolved",
+      "start_utc": "2026-12-31T14:36:50+00:00",
+      "end_utc": "2026-12-31T14:37:24+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "bcdd4fc2c5af7b6eeb21d16922e9d03f3e39fd5e35d6e0ca747f125177181de5",
+      "command": [
+        "$ROOT/.analysis/q54dev/polinex-src/gradlew.bat",
+        "resolveLibraries",
+        "--max-workers=1",
+        "--no-daemon",
+        "--console=plain",
+        "-Dorg.gradle.jvmargs=-Xmx980m"
+      ]
+    },
+    "resolvegame": {
+      "cwd": ".analysis/q54dev/polinex-src",
+      "start_utc": "2026-12-31T14:39:58+00:00",
+      "end_utc": "2026-12-31T14:40:49+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "f5f88251f5a229bc4814e85e13141fdbe0a1d075abeb00d8f309781b02142e6b",
+      "command": [
+        "$ROOT/.analysis/q54dev/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "verifyRuntimeLibraries",
+        "processIncludeJars",
+        "--offline",
+        "--no-build-cache",
+        "--max-workers=1",
+        "--no-daemon",
+        "--console=plain",
+        "-Dorg.gradle.jvmargs=-Xmx980m"
+      ]
+    },
+    "scratchBuild": {
+      "cwd": ".analysis/q54dev/polinex-src",
+      "start_utc": "2026-12-31T14:45:43+00:00",
+      "end_utc": "2026-12-31T14:48:55+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "5122df9aef28b8f4ed509a55284416e33ae8d21b69ee2b61511e911df0cb588e",
+      "command": [
+        "$ROOT/.analysis/q54dev/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "build",
+        "--offline",
+        "--no-build-cache",
+        "--max-workers=1",
+        "--no-daemon",
+        "--console=plain",
+        "-Dorg.gradle.jvmargs=-Xmx980m"
+      ]
+    },
+    "runtimecheck": {
+      "cwd": ".analysis/q54dev/polinex-src",
+      "start_utc": "2026-12-31T14:49:13+00:00",
+      "end_utc": "2026-12-31T14:49:41+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "d6c06a8d194d6ee51007374b8424897e5f92a69bc3c8baf4a6e9024fe222b378",
+      "command": [
+        "$ROOT/.analysis/q54dev/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "runtimeLibraryRegression",
+        "--offline",
+        "--no-build-cache",
+        "--max-workers=1",
+        "--no-daemon",
+        "--console=plain",
+        "-Dorg.gradle.jvmargs=-Xmx980m"
+      ]
+    },
+    "runtimeReadable": {
+      "cwd": ".analysis/q54dev/polinex-src",
+      "start_utc": "2026-12-31T14:49:50+00:00",
+      "end_utc": "2026-12-31T14:50:30+00:00",
+      "exit": 1,
+      "expected_exit": 0,
+      "log_sha256": "757cf00c53a0e7fd08ebc1ab4749157a7fe6e3fcb3b60a55a7feed91e2b8abb8",
+      "command": [
+        "$ROOT/.analysis/q54dev/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "verifyReadableSources",
+        "--offline",
+        "--no-build-cache",
+        "--max-workers=1",
+        "--no-daemon",
+        "--console=plain",
+        "-Dorg.gradle.jvmargs=-Xmx980m"
+      ]
+    },
+    "runtimeReadable2": {
+      "cwd": ".analysis/q54dev/polinex-src",
+      "start_utc": "2026-12-31T14:52:19+00:00",
+      "end_utc": "2026-12-31T14:55:37+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "56fe724563d54c7ca7139149c64041def26ae6430ad63acd47bf0e8c20b8540b",
+      "command": [
+        "$ROOT/.analysis/q54dev/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "verifyReadableSources",
+        "--offline",
+        "--no-build-cache",
+        "--max-workers=1",
+        "--no-daemon",
+        "--console=plain",
+        "-Dorg.gradle.jvmargs=-Xmx980m"
+      ]
+    },
+    "resolution_script": "43de8219d1dc898fba04ca0d3a9b2362ab3a734f4cf13b1bd06e09e71eaa8499",
+    "legacy_compile_only_test": "The first mapper run failed because the compile-only declaration archive was missing from its symbol path. It passed in both directions after taking the actual compileJava classpath. The runtime check does not use this symbol path.",
+    "pre_fix_mapping": "59874761965718749ba66a74d935127c42cd167a506279f9dbb05d08e3646e2f"
+  },
+  "acceptance": {
+    "production_methods_changed": false,
+    "public_gradle": true,
+    "isolated_packaging": true,
+    "normal_user": null,
+    "standalone_game": null,
+    "server": null,
+    "screenshots": null,
+    "scope": "JDK 25, offline full builds with previously fetched Maven artifacts. Services and signatures were exercised on an isolated test classpath, not in Fabric Loader. No graphics context, HTTP request, command execution, server login or live client. The fresh-cache network build in the older record is specific to its own commit."
+  }
+}

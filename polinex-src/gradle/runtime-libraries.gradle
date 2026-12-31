@@ -1,0 +1,96 @@
+import java.security.MessageDigest
+
+// The historical classpath bundle has stripped service resources and also contains
+// an obsolete loader. Only javac needs its declarations while five classes still
+// reference that loader. Never place this file on the game or test runtime path.
+def legacyBundle = file('libs/polinex-deps.jar')
+configurations.implementation.dependencies.removeAll { dep ->
+    dep instanceof FileCollectionDependency && dep.files.files == ([legacyBundle] as Set)
+}
+tasks.named('compileJava', JavaCompile) {
+    classpath = classpath.plus(files(legacyBundle))
+}
+
+def manifest = file('gradle/runtime-libraries.tsv')
+def rows = manifest.readLines('UTF-8')
+if (rows.size() < 2 || rows.first() != 'module\tsha256') {
+    throw new GradleException('Expected a module and SHA-256 table')
+}
+def pins = [:]
+rows.drop(1).each { line ->
+    def columns = line.split('\t', -1)
+    if (columns.size() != 2 || !(columns[0] ==~ /[\w.-]+:[\w.-]+:[\w.-]+/) ||
+            !(columns[1] ==~ /[0-9a-f]{64}/) || pins.put(columns[0], columns[1]) != null) {
+        throw new GradleException('Invalid or duplicate runtime library declaration')
+    }
+}
+
+// Loom's include configuration is non-transitive. List each runtime module
+// explicitly. Fabric Language Kotlin supplies the game's coroutine implementation.
+def distribution = configurations.create('distributionLibraries') {
+    canBeResolved = true
+    canBeConsumed = false
+    transitive = false
+}
+dependencies {
+    compileOnly('org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.10.2') { transitive = false }
+    pins.keySet().each { coordinate ->
+        add('distributionLibraries', coordinate) { transitive = false }
+        add('implementation', coordinate) { transitive = false }
+        add('include', coordinate) { transitive = false }
+    }
+}
+
+def verify = tasks.register('verifyRuntimeLibraries') {
+    group = 'verification'
+    inputs.file(manifest).withPathSensitivity(PathSensitivity.RELATIVE)
+    inputs.files(distribution).withPathSensitivity(PathSensitivity.NONE)
+    doLast {
+        def artifacts = distribution.resolvedConfiguration.resolvedArtifacts
+        def actual = artifacts.collectEntries { artifact ->
+            def digest = MessageDigest.getInstance('SHA-256').digest(artifact.file.bytes)
+            [artifact.moduleVersion.id.toString(), digest.encodeHex().toString()]
+        }
+        if (pins != actual || artifacts.size() != pins.size()) {
+            def names = (pins.keySet() + actual.keySet()).findAll { pins[it] != actual[it] }
+            throw new GradleException('Unexpected distribution artifacts ' + names)
+        }
+        logger.lifecycle('Verified Maven artifacts ' + actual.size())
+    }
+}
+tasks.named('compileJava') { dependsOn(verify) }
+tasks.named('processIncludeJars') { dependsOn(verify) }
+
+// Run with the nested JARs from the finished mod, never a second copy from Maven.
+def archive = tasks.named('jar', Jar).flatMap { it.archiveFile }
+def extracted = layout.buildDirectory.dir('checks/runtime-libraries')
+def unpack = tasks.register('extractRuntimeLibraries', Sync) {
+    dependsOn(tasks.named('jar'))
+    from(archive.map { zipTree(it) }) { include 'META-INF/jars/*.jar' }
+    into(extracted)
+}
+def checks = tasks.register('compileRuntimeChecks', JavaCompile) {
+    javaCompiler.set(javaToolchains.compilerFor { languageVersion = JavaLanguageVersion.of(25) })
+    source(file('tools/tests/DistributionRegression.java'))
+    classpath = configurations.compileClasspath
+    destinationDirectory = layout.buildDirectory.dir('classes/java/distributionChecks')
+    options.encoding = 'UTF-8'
+    options.compilerArgs.add('-proc:none')
+}
+def runtimeChecks = tasks.register('runtimeLibraryRegression', JavaExec) { task ->
+    group = 'verification'
+    description = 'Check the finished mod with its own nested libraries on the classpath.'
+    dependsOn(unpack, checks, verify)
+    javaLauncher.set(javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(25) })
+    classpath = files(checks.flatMap { it.destinationDirectory }, archive,
+                      fileTree(extracted) { include 'META-INF/jars/*.jar' },
+                      configurations.compileClasspath.minus(distribution))
+    mainClass.set('DistributionRegression')
+    jvmArgs('-Xmx320m', '-XX:-UsePerfData', '-Djava.awt.headless=true')
+    doFirst {
+        workingDir(task.temporaryDir)
+        args(archive.get().asFile, extracted.get().asFile)
+        args(distribution.files.sort { it.name })
+    }
+}
+tasks.named('check') { dependsOn(runtimeChecks) }

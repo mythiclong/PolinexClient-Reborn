@@ -17,6 +17,7 @@ if (!mainCompiler.get().outputs.files.files.contains(overflow.get().asFile)) {
 def compiler = javaToolchains.compilerFor { languageVersion = JavaLanguageVersion.of(25) }
 def launcher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(25) }
 def mapper = file('tools/SourceNames.java')
+apply from: 'gradle/runtime-libraries.gradle'
 def vendor = file('vendor/occlusionculling')
 def vendorSource = new File(vendor, 'src/main/java')
 def libraryName = 'occlusionculling-0.0.8-SNAPSHOT.jar'
@@ -34,7 +35,8 @@ def registerMapping = { String taskName, File table, File sourceRoot, String dir
                         String outputName, boolean useProjectTypes ->
     def destination = layout.buildDirectory.dir('generated/sources/' + outputName)
     def supporting = file('src/main/java')
-    def deps = configurations.compileClasspath
+    // Resolve the same symbols as javac, including compile-only declarations.
+    def deps = mainCompiler.get().classpath
     def action = tasks.register(taskName) { task ->
         inputs.file(mapper).withPathSensitivity(PathSensitivity.RELATIVE)
         inputs.file(table).withPathSensitivity(PathSensitivity.RELATIVE)
