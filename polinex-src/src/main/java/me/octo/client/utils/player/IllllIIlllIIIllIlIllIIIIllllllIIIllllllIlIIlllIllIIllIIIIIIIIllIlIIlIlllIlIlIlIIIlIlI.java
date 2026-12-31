@@ -32,7 +32,6 @@ import org.jetbrains.annotations.Nullable;
 
 public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
    extends me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll {
-   public static <T> T a(Object p0, Object p1, Object p2) { return null; } // PX-FIX ovld
 
    @NotNull
    public static IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
@@ -67,7 +66,7 @@ public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIII
          throw (RuntimeException)a(var2);
       }
 
-      this.a().execute(IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI::b);
+      this.a().execute(() -> b(var1));
    }
 
    @NotNull
@@ -80,7 +79,7 @@ public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIII
    }
 
    private final void a(String var1) {
-      this.a((kotlin.jvm.functions.Function1)null);
+      this.a(() -> q(var1));
    }
 
    @JvmStatic
@@ -1807,29 +1806,39 @@ public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIII
       return kotlin.Unit.INSTANCE;
    }
 
-   private static final Unit b(String param0, MutableComponent param1) {
-      if (IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().player == null) return kotlin.Unit.INSTANCE;
-      String var2 = "<bold><gradient:#55AAFF:#0066FF>[Polinex]</gradient></bold> <dark_gray>? <white>";
-      net.minecraft.network.chat.Component var3 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.deserialize(var2 + param0));
-      net.minecraft.network.chat.MutableComponent var4 = net.minecraft.network.chat.Component.empty().append(var3).append(param1);
-      net.minecraft.client.gui.Gui var5 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().gui;
-      if (var5 != null) {
-         net.minecraft.client.gui.components.ChatComponent var6 = var5.getChat();
-         if (var6 != null) {
-            var6.addClientSystemMessage((net.minecraft.network.chat.Component) var4);
+   private static final Unit b(String message, MutableComponent append) {
+      if (IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().player == null) {
+         return Unit.INSTANCE;
+      }
+      String prefix = "<bold><gradient:#55AAFF:#0066FF>[Polinex]</gradient></bold> <dark_gray>» <white>";
+      var sender = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      Component parsed = lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.deserialize(prefix + message);
+      Intrinsics.checkNotNullExpressionValue(parsed, "deserialize(...)");
+      net.minecraft.network.chat.Component lead = sender.b(parsed);
+      MutableComponent combined = net.minecraft.network.chat.Component.empty().append(lead).append(append);
+      Intrinsics.checkNotNullExpressionValue(combined, "append(...)");
+      var gui = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().gui;
+      if (gui != null) {
+         var chat = gui.getChat();
+         if (chat != null) {
+            chat.addClientSystemMessage(combined);
          }
       }
-      return kotlin.Unit.INSTANCE;
+      return Unit.INSTANCE;
    }
 
-   private static final Unit c(Component param0) {
-      if (IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().player == null) {
-         return kotlin.Unit.INSTANCE;
+   private static final Unit c(Component message) {
+      var guard = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      var sender = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      if (guard != null) {
+         if (sender.a().player == null) {
+            return Unit.INSTANCE;
+         }
+         sender = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
       }
-
-      net.minecraft.network.chat.Component var2 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(param0);
-      IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().gui.getChat().addClientSystemMessage(var2);
-      return kotlin.Unit.INSTANCE;
+      net.minecraft.network.chat.Component converted = sender.b(message);
+      IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().gui.getChat().addClientSystemMessage(converted);
+      return Unit.INSTANCE;
    }
 
    private static final JsonParseException r(String var0) {

@@ -16,6 +16,7 @@ public final class RouteRegression {
     private static final String POWDER_REGION = "31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38";
     private static final String GLACITE = "3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961";
     private static final String REACHABILITY = "d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756";
+    private static final String NOTIFICATIONS = "54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -136,6 +137,10 @@ public final class RouteRegression {
         OUTPUT.println("Reachability cases=" + reach.cases() + " sha256=" + reach.sha256());
         boolean reachability = reach.cases() == 3697 && reach.searches() == 2200 && reach.messages() == 918
                 && reach.links() == 16 && reach.propagated() == 80 && REACHABILITY.equals(reach.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var messages = RouteMessageProbe.compare(archive, null);
+        OUTPUT.println("RouteMessages cases=" + messages.cases() + " sha256=" + messages.sha256());
+        boolean notifications = messages.cases() == 2196 && messages.queued() == 1430 && messages.deliveries() == 272
+                && messages.exceptions() == 1024 && NOTIFICATIONS.equals(messages.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
