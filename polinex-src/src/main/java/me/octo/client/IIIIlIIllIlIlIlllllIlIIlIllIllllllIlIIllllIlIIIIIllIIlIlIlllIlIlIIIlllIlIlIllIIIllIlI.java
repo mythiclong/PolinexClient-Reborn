@@ -888,8 +888,18 @@ while (true) {
 
       return c[var2];
    }
-   public IIIIlIIllIlIlIlllllIlIIlIllIllllllIlIIllllIlIIIIIllIIlIlIlllIlIlIIIlllIlIlIllIIIllIlI(java.util.List var1, java.util.List var2, java.util.List var3, java.util.List var4, net.minecraft.world.phys.Vec3 var5, me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var6, me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var7, java.util.List var8, java.util.List var9, java.util.List var10, me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var11, int var12, kotlin.jvm.internal.DefaultConstructorMarker var13) { /* flags 0x1001 */
-      this(var1, var2, var3, var4, var5, var6, var7, var8, (((var12 & 256) != 0) ? kotlin.collections.CollectionsKt.emptyList() : var9), (((var12 & 512) != 0) ? kotlin.collections.CollectionsKt.emptyList() : var10), (((var12 & 1024) != 0) ? null : var11));
+   // Kotlin defaults for priority predicates, idle boxes and the shared pathfinder bounds.
+   public IIIIlIIllIlIlIlllllIlIIlIllIllllllIlIIllllIlIIIIIllIIlIlIlllIlIlIIIlllIlIlIllIIIllIlI(
+      java.util.List targetClasses, java.util.List targetNames,
+      java.util.List targetBoxes, java.util.List ignoreBoxes,
+      net.minecraft.world.phys.Vec3 hotZone, me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI warpLocation, me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI location,
+      java.util.List route, java.util.List targetPriority, java.util.List idleBoxes,
+      me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll bounds, int mask, kotlin.jvm.internal.DefaultConstructorMarker marker
+   ) {
+      this(targetClasses, targetNames, targetBoxes, ignoreBoxes, hotZone, warpLocation, location, route,
+         (mask & 256) != 0 ? kotlin.collections.CollectionsKt.emptyList() : targetPriority,
+         (mask & 512) != 0 ? kotlin.collections.CollectionsKt.emptyList() : idleBoxes,
+         (mask & 1024) != 0 ? me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() : bounds);
    }
 
    public static me.octo.client.IIIIlIIllIlIlIlllllIlIIlIllIllllllIlIIllllIlIIIIIllIIlIlIlllIlIlIIIlllIlIlIllIIIllIlI a(me.octo.client.IIIIlIIllIlIlIlllllIlIIlIllIllllllIlIIllllIlIIIIIllIIlIlIlllIlIlIIIlllIlIlIllIIIllIlI var0, java.util.List var1, java.util.List var2, java.util.List var3, java.util.List var4, net.minecraft.world.phys.Vec3 var5, me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var6, me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var7, java.util.List var8, java.util.List var9, java.util.List var10, me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var11, int var12, java.lang.Object var13) { /* flags 0x1009 */

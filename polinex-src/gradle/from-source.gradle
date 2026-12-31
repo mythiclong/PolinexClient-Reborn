@@ -112,7 +112,11 @@ if (project.hasProperty('readableGrid')) {
 // Keep all fixtures outside the mod. Load the solver only from the archive under test.
 def gridTests = tasks.register('compileGridChecks', JavaCompile) {
     javaCompiler.set(compiler)
-    source(file('../.analysis/evidence/restore/routes/GridSolverProbe.java'), file('tools/tests/GridRegression.java'))
+    source(file('../.analysis/evidence/restore/routes/GridSolverProbe.java'),
+           file('../.analysis/evidence/restore/ore/MinerRouteCallbackProbe.java'),
+           file('../.analysis/evidence/restore/ore/WalkArrivalProbe.java'),
+           file('../.analysis/evidence/restore/routes/RouteBoundsProbe.java'),
+           file('tools/tests/GridRegression.java'), file('tools/tests/RouteRegression.java'))
     classpath = configurations.compileClasspath
     destinationDirectory = layout.buildDirectory.dir('classes/java/gridChecks')
     options.release = 25
@@ -120,18 +124,22 @@ def gridTests = tasks.register('compileGridChecks', JavaCompile) {
     options.compilerArgs.add('-proc:none')
 }
 def mod = tasks.named('jar', Jar)
-def checkGrid = tasks.register('gridRegression', JavaExec) { task ->
-    group = 'verification'
-    dependsOn(mod, gridTests)
-    javaLauncher.set(launcher)
-    classpath = files(gridTests.flatMap { it.destinationDirectory }, configurations.compileClasspath)
-    mainClass.set('GridRegression')
-    jvmArgs('-Xmx512m', '-XX:-UsePerfData', '-Djava.awt.headless=true', '--enable-native-access=ALL-UNNAMED')
-    doFirst {
-        workingDir(task.temporaryDir)
-        args(mod.get().archiveFile.get().asFile)
+def regression = { String name, String entryPoint ->
+    tasks.register(name, JavaExec) { task ->
+        group = 'verification'
+        dependsOn(mod, gridTests)
+        javaLauncher.set(launcher)
+        classpath = files(gridTests.flatMap { it.destinationDirectory }, configurations.compileClasspath)
+        mainClass.set(entryPoint)
+        jvmArgs('-Xmx512m', '-XX:-UsePerfData', '-Djava.awt.headless=true', '--enable-native-access=ALL-UNNAMED')
+        doFirst {
+            workingDir(task.temporaryDir)
+            args(mod.get().archiveFile.get().asFile)
+        }
     }
 }
+def checkGrid = regression('gridRegression', 'GridRegression')
+def checkRoute = regression('routeRegression', 'RouteRegression')
 def checkOcclusion = tasks.register('occlusionRegression') {
     group = 'verification'
     dependsOn(library)
@@ -142,4 +150,4 @@ def checkOcclusion = tasks.register('occlusionRegression') {
         }
     }
 }
-tasks.named('check') { dependsOn(checkGrid,checkOcclusion) }
+tasks.named('check') { dependsOn(checkGrid,checkRoute,checkOcclusion) }

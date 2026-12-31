@@ -296,121 +296,101 @@ public final class IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlII
       }
    }
 
-   private final boolean a(
-      me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll param1,
-      Vec3 param2
-   ) {
+   private final boolean a(me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll node, Vec3 position) {
       int[] guard = l();
+      if (guard == null) return false;
       net.minecraft.client.player.LocalPlayer player = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.player;
-      if (guard == null || player == null) {
-         return false;
-      }
+      if (player == null) return false;
+      List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> route = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
+      if (route == null) return false;
 
-      java.util.List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> list = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-      if (list == null) {
-         return false;
-      }
+      int previous = Math.max(0, this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl - 1);
+      int next = Math.min(kotlin.collections.CollectionsKt.getLastIndex(route), this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl + 1);
 
-      int n4 = Math.max(0, this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl - 1);
-      int n3 = Math.min(kotlin.collections.CollectionsKt.getLastIndex(list), this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl + 1);
-      Vec3 v33 = param1.b();
-      Vec3 delta = player.getDeltaMovement();
-      boolean bl5 = me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.a(
-         me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
-         param2, v33, delta, 0, false, 0.0, false, false, 0.0, 504, null
+      // The forward simulations sample velocity independently. The reverse pair defaults it to zero.
+      var firstSolver = me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      Vec3 currentPoint = node.b();
+      Vec3 firstMotion = player.getDeltaMovement();
+      Intrinsics.checkNotNullExpressionValue(firstMotion, "getDeltaMovement(...)");
+      boolean toCurrent = me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.a(
+         firstSolver, position, currentPoint, firstMotion, 0, false, 0.0, false, false, 0.0, 504, null
       );
-      Vec3 v35 = list.get(n3).b();
-      Vec3 delta2 = player.getDeltaMovement();
-      boolean bl4 = me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.a(
-         me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
-         param2, v35, delta2, 0, false, 0.0, false, false, 0.0, 504, null
+      var secondSolver = me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      Vec3 nextPoint = route.get(next).b();
+      Vec3 secondMotion = player.getDeltaMovement();
+      Intrinsics.checkNotNullExpressionValue(secondMotion, "getDeltaMovement(...)");
+      boolean toNext = me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.a(
+         secondSolver, position, nextPoint, secondMotion, 0, false, 0.0, false, false, 0.0, 504, null
       );
 
-      if (
-         param1.c() == me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-      ) {
-         return me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1.b(), param2, 1.5)
-            && Math.abs(param1.b().y - param2.y) <= 0.51;
+      if (node.c() == me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+         return me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(node.b(), position, 1.5)
+            && Math.abs(node.b().y - position.y) <= 0.51;
       }
-
-      if (
-         n3 != kotlin.collections.CollectionsKt.getLastIndex(list)
+      if (next != kotlin.collections.CollectionsKt.getLastIndex(route)
             && me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.a(
                me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
-               param1.b(), param2, null, 0, false, 0.0, false, false, 0.0, 508, null
-            )
+               node.b(), position, null, 0, false, 0.0, false, false, 0.0, 508, null)
             && me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.a(
                me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
-               list.get(this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl).b(), param2, null, 0, false, 0.0, false, false, 0.0, 508, null
-            )
-            && bl5
-            && bl4
-      ) {
+               route.get(next).b(), position, null, 0, false, 0.0, false, false, 0.0, 508, null)
+            && toCurrent && toNext) {
+         return true;
+      }
+      if (next != kotlin.collections.CollectionsKt.getLastIndex(route)
+            && toCurrent && toNext
+            && me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(node.b(), position, 0.8)) {
          return true;
       }
 
-      if (
-         n3 != kotlin.collections.CollectionsKt.getLastIndex(list)
-            && bl5
-            && bl4
-            && me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1.b(), param2, 0.8)
-      ) {
+      boolean heightAllowed = this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl != kotlin.collections.CollectionsKt.getLastIndex(route)
+         || player.onGround() && Math.abs(player.getY() - node.b().y) < 0.5;
+      // A projection of one reaches the end of the segment. Lateral distance has a different meaning.
+      if (this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl != 0
+            && me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(route.get(previous).b(), node.b(), position) >= 1.0
+            && me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(node.b(), position, 2.0)
+            && heightAllowed) {
+         return true;
+      }
+      if (this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll
+            && this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl != kotlin.collections.CollectionsKt.getLastIndex(route)
+            && node.c() == me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
+            && me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(node.b(), position, 0.7)
+            && heightAllowed) {
          return true;
       }
 
-      boolean v10 = this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl != kotlin.collections.CollectionsKt.getLastIndex(list)
-         || player.onGround() && Math.abs(player.getY() - param1.b().y) < 0.5;
-
-      if (
-         this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl != 0
-            && me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(list.get(n4).b(), param1.b(), param2) >= 1.0
-            && me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1.b(), param2, 2.0)
-            && v10
-      ) {
+      boolean drop = this.a(node.b(), route.get(previous).b());
+      boolean checkTerrain = this.a(node.a(), route.get(previous).a(), route.get(next).a());
+      var basis = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(player.getYRot());
+      Vec3 across = basis.c().normalize().scale(3.0);
+      Intrinsics.checkNotNullExpressionValue(across, "scale(...)");
+      Vec3 along = basis.e().normalize().scale(3.0);
+      Intrinsics.checkNotNullExpressionValue(along, "scale(...)");
+      double dy = node.b().y - position.y;
+      var geometry = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      Vec3 origin = position.subtract(across);
+      Intrinsics.checkNotNullExpressionValue(origin, "subtract(...)");
+      Vec3 end = position.add(across);
+      Intrinsics.checkNotNullExpressionValue(end, "add(...)");
+      Vec3 corner = position.subtract(across).subtract(along);
+      Intrinsics.checkNotNullExpressionValue(corner, "subtract(...)");
+      if (geometry.a(origin, end, corner, node.b())
+            && (dy > 0.5 || dy < -6.0) && this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl >= 2 && !player.onGround() && !checkTerrain) {
          return true;
       }
 
-      if (
-         this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll
-            && this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl != kotlin.collections.CollectionsKt.getLastIndex(list)
-            && param1.c() == me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-            && me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1.b(), param2, 0.7)
-            && v10
-      ) {
-         return true;
-      }
-
-      boolean v11 = this.a(param1.b(), list.get(n4).b());
-      boolean v12 = this.a(param1.a(), list.get(n4).a(), list.get(n3).a());
-      me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll rot = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(player.getYRot());
-      Vec3 side = rot.c().normalize().scale(3.0);
-      Vec3 up = rot.e().normalize().scale(3.0);
-      double dy = param1.b().y - param2.y;
-      boolean x3 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(
-         param2, param2.subtract(side), param2.add(side), param2.subtract(side).subtract(up)
-      );
-      if (x3 && (dy > 0.5 || dy < -6.0) && this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl >= 2 && !player.onGround() && !v12) {
-         return true;
-      }
-
-      Vec3 waypoint = param1.b();
+      Vec3 waypoint = node.b();
       double radius = this.c();
-      boolean v21 = param2.x >= waypoint.x - radius && param2.x < waypoint.x + radius
-         && param2.z >= waypoint.z - radius && param2.z < waypoint.z + radius;
-      boolean v24 = param2.x >= waypoint.x - 1.0 && param2.x < waypoint.x + 1.0
-         && param2.z >= waypoint.z - 1.0 && param2.z < waypoint.z + 1.0;
-
-      if (v24 && v11 && !v12) {
-         return true;
-      }
-
-      if (v21 && v11 && v12) {
-         return !player.onGround() && this.a(4, 4, 2.0);
-      }
-
-      // PX-RESTORE R2067: offset 1762 returns the normal arrival bounds.
-      return v21;
+      boolean withinRadius = position.x >= waypoint.x - radius && position.x < waypoint.x + radius
+         && position.z >= waypoint.z - radius && position.z < waypoint.z + radius;
+      boolean withinBlock = position.x >= waypoint.x - 1.0 && position.x < waypoint.x + 1.0
+         && position.z >= waypoint.z - 1.0 && position.z < waypoint.z + 1.0;
+      if (withinBlock && drop && !checkTerrain) return true;
+      if (withinRadius && drop && checkTerrain) return !player.onGround() && this.a(4, 4, 2.0);
+      return withinRadius;
    }
+
    private final boolean a(BlockPos param1, BlockPos param2, BlockPos param3) {
       if (l() == null) {
          return false;
