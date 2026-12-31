@@ -1,0 +1,664 @@
+{
+  "id": "R2142",
+  "generated_from": {
+    "private_head": "b8eb85ed644885085f5e0f75a4bd492b84b1c939",
+    "public_parent": "b6fe4d56cdc082cdfae83ba50b054f440c669c72",
+    "recorded_by": "git log --diff-filter=A -- .analysis/evidence/restore/routes/glacite-dispatch-20261231.json"
+  },
+  "oracle_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "procedure": "Absolute executable and workspace prefixes use $JDK, $GIT, $PYTHON and $ROOT. Hashes identify the original logs and command-line argument files. Both repositories share the same tested build inputs.",
+  "integration": {
+    "integration_sha256": "db1913d7d8db63cad53702c5af8c5ae42254c2dee68dec1b3deb4a1ec217a4c9",
+    "started": "2026-12-31T11:53:30+00:00",
+    "head": "b8eb85ed644885085f5e0f75a4bd492b84b1c939",
+    "edits": {
+      "polinex-src/src/main/java/me/octo/client/IIIlllIlIIlIlllIIIIIIIllIIlllIIlllIIIlIlIlIIlIllIIIlIlIIllIlIIllIIIllIIIIlIllIIIlIlll.java": {
+        "before": "342eb628fe0495498201d1fd07d44864831241104767ac37705f09a20abff087",
+        "after": "86bb009e7c816e94cde422a70491f44934f9bcd8badaeb2046f6a6d9a7b17c93"
+      }
+    },
+    "probes": {
+      "ore/GlaciteDispatchProbe.java": "d9f95da0926fa0c6a9dfa424e71a411dc0f3e527cb6166a34ea579eadda697e5"
+    },
+    "completed": "2026-12-31T11:53:30+00:00",
+    "preview": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T11:53:30+00:00",
+      "end_utc": "2026-12-31T11:53:30+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "f168f35acb4bdec6984acc2f87a57648557b064ae7e9f08e395c0d824768ef11",
+      "command": [
+        "$PYTHON/python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        ".analysis/integrate_candidates.py",
+        "r2142-integrated",
+        ".analysis/tmp-r2142-commission/plan.json"
+      ]
+    },
+    "install": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T11:53:30+00:00",
+      "end_utc": "2026-12-31T11:53:30+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "8f4f546961e767163bbc9429a3640016194570bb17881e1a8312dd49fd68246d",
+      "command": [
+        "$PYTHON/python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        ".analysis/integrate_candidates.py",
+        "r2142-integrated",
+        ".analysis/tmp-r2142-commission/plan.json",
+        "--apply"
+      ]
+    },
+    "test_inputs": {
+      "after": {
+        "polinex-src/gradle/from-source.gradle": "c063887540c418e421ed05f829c9b4b9b6288ca5b2b9b6a097bee9a0e55af26e",
+        "polinex-src/tools/tests/RouteRegression.java": "e232eb30409ddc4b12d303044265fc383f6b033bfdad30401f024c5a5bd99ba5"
+      },
+      "before": {
+        "polinex-src/tools/tests/RouteRegression.java": "b796388078e33369775d53e7275f5ee6ceea7f966786ac7d95b001a164c106f9",
+        "polinex-src/gradle/from-source.gradle": "b81be0d09c05d3a69a838314d26fbeff94cef4e0e484f47733e294069e64d97a"
+      }
+    }
+  },
+  "build": {
+    "gate_sha256": "909abece9436045168b5f0e3e53286b3b7b0acb3bbcdb8383bbce3aae50ef991",
+    "baseline": {
+      "head": "b8eb85ed644885085f5e0f75a4bd492b84b1c939",
+      "source_files": 1524,
+      "java_files": 1398,
+      "source_sha256": "6ef199b9fbc2faee6c3206aac7071843e57ef3deb4735e3271a483f2d7312e42",
+      "classpath_sha256": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+      "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+      "modified_sources": {
+        "polinex-src/src/main/java/me/octo/client/IIIlllIlIIlIlllIIIIIIIllIIlllIIlllIIIlIlIlIIlIllIIIlIlIIllIlIIllIIIllIIIIlIllIIIlIlll.java": "86bb009e7c816e94cde422a70491f44934f9bcd8badaeb2046f6a6d9a7b17c93"
+      }
+    },
+    "javac": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T11:53:44+00:00",
+      "end_utc": "2026-12-31T11:54:09+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "bf5ffc89d562b69b0124db05a62f278c64b6e31b54dfa00a9c28070833374f24",
+      "env": {
+        "FASTJAVAC_TAG": "r2142-glacite-gate"
+      },
+      "errors": 0,
+      "source_count": 1398,
+      "compiler_log_sha256": "49c6b49f283643fd7e41e18b088abefdf7edd21317c12ec01a32eac176452696",
+      "command": [
+        "$GIT/bin/bash.EXE",
+        ".analysis/fastjavac.sh"
+      ]
+    },
+    "gradle": {
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-31T11:54:10+00:00",
+      "end_utc": "2026-12-31T11:54:57+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "81ddda500d2048ac61af37a5b643fc5414a754257c7741a7f75687847503f96a",
+      "jar_sha256": "51b8d1f73c56267e86c06e5b633f69e90d53545f8f3f12f29d5742181d011099",
+      "excerpts": [
+        "> Task :compileJava",
+        "> Task :test NO-SOURCE",
+        "> Task :jar",
+        "BUILD SUCCESSFUL in 46s"
+      ],
+      "command": [
+        "$ROOT/polinex-src/gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ]
+    },
+    "classes": {
+      "pass": true,
+      "jar": {
+        "classes": 2601,
+        "sha256": "66ae74e8cd6f357ba38910b8d45b41060bc1ef50ac246c81f1a44b536d97aa98"
+      },
+      "gradle": {
+        "classes": 2601,
+        "sha256": "66ae74e8cd6f357ba38910b8d45b41060bc1ef50ac246c81f1a44b536d97aa98"
+      },
+      "javac": {
+        "classes": 2601,
+        "sha256": "66ae74e8cd6f357ba38910b8d45b41060bc1ef50ac246c81f1a44b536d97aa98"
+      },
+      "differences": 0
+    },
+    "driver": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T11:53:43+00:00",
+      "end_utc": "2026-12-31T12:01:09+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "d0d7546ac06a64f457daf9a516f0f0dc638231570775ff853228787abb69fc6d",
+      "command": [
+        "$PYTHON/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        ".analysis/verify_suite.py",
+        "r2142-glacite-gate",
+        "--jobs",
+        "3",
+        "--require-overlap",
+        "3",
+        "--cache-probes"
+      ]
+    },
+    "suite": {
+      "start": "2026-12-31T11:55:08+00:00",
+      "end": "2026-12-31T12:01:09+00:00",
+      "workers": 3,
+      "stable_inputs": true,
+      "script_sha256": "b15c9bae99ee2989adb8a57cea2860cb31598fb52e8a854d5b03143e2a877c7c",
+      "pass": true,
+      "failures": [],
+      "count": 672,
+      "sha256": "cfb1f83c0e04905290c20b47f76dffe107000be7fbc60513cf525876fc1a0aee"
+    }
+  },
+  "distribution": {
+    "cwd": ".analysis/q42/polinex-src",
+    "start_utc": "2026-12-31T11:55:45+00:00",
+    "end_utc": "2026-12-31T11:57:55+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "6579fd8e691e79e1918012623073aa25da6d291f1fa5ffed82fe29b0d9b8ffde",
+    "jar_sha256": "e774b023423c5907382128e479ace424da75db4f8f63273835fcf05f29dce86b",
+    "before": {
+      "sha256": "ddb3b9ae49dac5601815a14318ddae3ad35e06be46c90adc3295e31c204f10df",
+      "count": 1498
+    },
+    "after": {
+      "sha256": "ddb3b9ae49dac5601815a14318ddae3ad35e06be46c90adc3295e31c204f10df",
+      "count": 1498
+    },
+    "command": [
+      "$ROOT/.analysis/q42/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "build",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "BUILD SUCCESSFUL in 2m 9s"
+    ]
+  },
+  "readable_grid": {
+    "cwd": ".analysis/q42/polinex-src",
+    "start_utc": "2026-12-31T11:57:58+00:00",
+    "end_utc": "2026-12-31T12:00:20+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "850f3ad4e81562f0d0b8decf477c6e7893b7b385217f1cfeb4738323b3c19fb0",
+    "jar_sha256": "e774b023423c5907382128e479ace424da75db4f8f63273835fcf05f29dce86b",
+    "before": {
+      "sha256": "ddb3b9ae49dac5601815a14318ddae3ad35e06be46c90adc3295e31c204f10df",
+      "count": 1498
+    },
+    "after": {
+      "sha256": "ddb3b9ae49dac5601815a14318ddae3ad35e06be46c90adc3295e31c204f10df",
+      "count": 1498
+    },
+    "command": [
+      "$ROOT/.analysis/q42/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "-PreadableGrid",
+      "build",
+      "--rerun-tasks",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "BUILD SUCCESSFUL in 2m 21s"
+    ]
+  },
+  "jar": {
+    "classes": 2601,
+    "equal_main_class_entries": true,
+    "different": [],
+    "jar": "e774b023423c5907382128e479ace424da75db4f8f63273835fcf05f29dce86b",
+    "vendor": "07979d856121f9cd1d5cf0626f2f60510693fa63b82296830bbcc4f8643cad07",
+    "jnic_payload": false
+  },
+  "staging": {
+    "inputs": 1498,
+    "entries_sha256": "97d0aacfce86ebdc9b82f0f91b305eda060d9964e87cde0a70620dea43560922",
+    "files": {
+      "polinex-src/gradle/from-source.gradle": "c063887540c418e421ed05f829c9b4b9b6288ca5b2b9b6a097bee9a0e55af26e",
+      "polinex-src/tools/tests/RouteRegression.java": "e232eb30409ddc4b12d303044265fc383f6b033bfdad30401f024c5a5bd99ba5",
+      ".analysis/evidence/restore/ore/GlaciteDispatchProbe.java": "d9f95da0926fa0c6a9dfa424e71a411dc0f3e527cb6166a34ea579eadda697e5",
+      "polinex-src/src/main/java/me/octo/client/IIIlllIlIIlIlllIIIIIIIllIIlllIIlllIIIlIlIlIIlIllIIIlIlIIllIlIIllIIIllIIIIlIllIIIlIlll.java": "86bb009e7c816e94cde422a70491f44934f9bcd8badaeb2046f6a6d9a7b17c93"
+    }
+  },
+  "invocation_index": {
+    "cwd": ".",
+    "start_utc": "2026-12-31T11:55:36+00:00",
+    "end_utc": "2026-12-31T11:55:44+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "83f2af5df169f130710bd004136863e426487ae991c58f151f8bd354fe47470d",
+    "command": [
+      "$JDK/bin/java.exe",
+      "-Dstdout.encoding=UTF-8",
+      "-Xmx352m",
+      "$ROOT/polinex-src/tools/RecoveryIndex.java",
+      "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+      "$ROOT/.analysis/tmp-r2142-sync/index"
+    ]
+  },
+  "originals": [
+    {
+      "owner": "me.octo.client.IIIlllIlIIlIlllIIIIIIIllIIlllIIlllIIIlIlIlIIlIllIIIlIlIIllIlIIllIIIllIIIIlIllIIIlIlll",
+      "methods": [
+        {
+          "name": "aC",
+          "descriptor": "()V",
+          "method_sha256": "148108c2f78454acf47d87a428c12ec9827651f6a7b4a7a3fa3359e5cee54f1f"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/util/NoSuchElementException;)Ljava/util/NoSuchElementException;",
+          "method_sha256": "41ff9313879e3c7124321d2c72cf356974305bac2117212b172a34a3c9c8a4ba"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T11:42:06+00:00",
+        "end_utc": "2026-12-31T11:42:06+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "a2e24947c243156fed52c6af408868833a90185299ab4785bfd5b97f174128c5",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IIIlllIlIIlIlllIIIIIIIllIIlllIIlllIIIlIlIlIIlIllIIIlIlIIllIlIIllIIIllIIIIlIllIIIlIlll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.IIIlllIlIIlIlllIIIIIIIllIIlllIIlllIIIlIlIlIIlIllIIIlIlIIllIlIIllIIIllIIIIlIllIIIlIlll$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll",
+      "methods": [
+        {
+          "name": "<clinit>",
+          "descriptor": "()V",
+          "method_sha256": "273aa4e9eaef4162e2b7500f5cd508f07e63934cf202b2f3b7fcae981a2e5361"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T11:43:52+00:00",
+        "end_utc": "2026-12-31T11:43:52+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "cd90d4d8eed0672a2527a1f85adc2cd9ad5694b269c3c1874448580b4f8a7d9d",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IIIlllIlIIlIlllIIIIIIIllIIlllIIlllIIIlIlIlIIlIllIIIlIlIIllIlIIllIIIllIIIIlIllIIIlIlll$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",
+      "methods": [
+        {
+          "name": "<clinit>",
+          "descriptor": "()V",
+          "method_sha256": "507f76dcf06faecbe4821efb77cee285c0e9ee9d07dd43a7872b40701302ed18"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T11:44:09+00:00",
+        "end_utc": "2026-12-31T11:44:09+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "161547746946df8822c83525845b6ce977dfea82710828eed9c2d5ec207c569e",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI",
+      "methods": [
+        {
+          "name": "<clinit>",
+          "descriptor": "()V",
+          "method_sha256": "ddb8c27d2813a849cd52a225cfb28410aecc9ed97a25cd7886db9c19022d6a24"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T11:34:48+00:00",
+        "end_utc": "2026-12-31T11:34:49+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "83a601620a0722dabb3f718e2a07344450f4bb64dce9a357c7fa208732397af3",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI"
+        ]
+      }
+    }
+  ],
+  "expected": "Load the original state enum and both dispatch arrays from each archive and check all entries. Test 49 states, 31 destination indices, early exits, task/target loss, tool handling, threshold and timeout branches, blacklist writes, caller order, injected faults and original exceptions. Expect the entry request (mask 6) and the targeted request (mask 4).",
+  "actual": "The old tick skipped dispatch in states 6, 22, 23 and 33 (16,494 differences in a matrix focused on these states). Case labels alone left 8,726 differences in states 22 and 23. Read player feet before ground, preserve both strict less-than comparisons including NaN, and load state before the table. All 17,745 cases matched with 7,638 request observations, 1,873 blacklist observations and 840 exception identity checks.",
+  "runs": {
+    "before": {
+      "report_sha256": "c45a0ec4d9f2cae1b39814bbe5252a25ffc5797ed6490b187c4c037cdb37991d",
+      "binary_sha256": "7164b403e3f47343c147cb4332e1cf5a2962aad39e7b9a925d8132ab7a73fada",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "GlaciteDispatchProbe.java": "d9f95da0926fa0c6a9dfa424e71a411dc0f3e527cb6166a34ea579eadda697e5",
+        "MethodFixture.java": "c9ec137dab31052f5e67067f26c9b5f17928bc894fb04743c128b85f3735c567",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2142-commission/before",
+        "start_utc": "2026-12-31T11:48:05+00:00",
+        "end_utc": "2026-12-31T11:48:09+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "106cc49213901cde11950e799b6b8bc6c562fcdf20634f3406003604185c5498",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2142-commission/before/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2142-commission/before",
+        "start_utc": "2026-12-31T11:48:09+00:00",
+        "end_utc": "2026-12-31T11:48:12+00:00",
+        "exit": 1,
+        "expected_exit": 0,
+        "log_sha256": "d5625b46abed6f7f059b097aa80191405fba65697aa1d4cc9b051bee7941d430",
+        "argfile_sha256": "e97fcb511a263c610422f1c3c4d7f7ac055acbb531c7b56e6f5e22b13e27f14a",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2142-commission/before/java.args"
+        ]
+      },
+      "observations": [
+        "state=23 reference=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, count, threshold, max, state, entry, executor, idle, executor, request=6/false, check=1, feet, ground, distance], reset=false, busy=false, use=false, excluded=false, size=0, error=] candidate=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, count, threshold, max, state], reset=false, busy=false, use=false, excluded=false, size=0, error=]",
+        "state=22 reference=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, state, state, count, threshold, max, state, vein, entry, look, timer=true/5000, executor, idle, executor, request=4/true, check=1, feet, eye, ground, distance, reach], reset=false, busy=false, use=false, excluded=false, size=0, error=] candidate=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, state, state, count, threshold, max, state], reset=false, busy=false, use=false, excl",
+        "state=6 reference=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, state, vein, miner, mining, miner, mode=false, miner, options, option=Mining Ability, ability=false, miner, mine], reset=false, busy=false, use=false, excluded=false, size=0, error=] candidate=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, state], reset=false, busy=false, use=false, excluded=false, size=0, error=]",
+        "state=33 reference=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, state, state, state, available, held=attack, check=0, tool, held, slot=2, timer=false/735, activate-tool, reset=false, rearm], reset=false, busy=false, use=true, excluded=false, size=0, error=] candidate=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, state, state, state], reset=false, busy=false, use=false, excluded=false, size=0, error=]",
+        "Trace[cases=17745, sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961, requests=7638, rejected=1873, exceptions=840] differences=16494 states=[6, 22, 23, 33]"
+      ]
+    },
+    "only_labels": {
+      "report_sha256": "1466c59d8d0877ae3f841d8bb5b90aab0c782bd5ea9a345c9194683493d1a149",
+      "binary_sha256": "82aed266dbb51f85c36d09ed93a66cdec14c260b5bc3a76a63471dd6903b9c9b",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "GlaciteDispatchProbe.java": "d9f95da0926fa0c6a9dfa424e71a411dc0f3e527cb6166a34ea579eadda697e5",
+        "MethodFixture.java": "c9ec137dab31052f5e67067f26c9b5f17928bc894fb04743c128b85f3735c567",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2142-commission/table-pair",
+        "start_utc": "2026-12-31T11:48:50+00:00",
+        "end_utc": "2026-12-31T11:48:54+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "b14c5bfa1ad1bfb89e7e1de94bdaaa01e2a75d08c26d9a078f74563dd300f298",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2142-commission/table-pair/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2142-commission/table-pair",
+        "start_utc": "2026-12-31T11:48:54+00:00",
+        "end_utc": "2026-12-31T11:48:57+00:00",
+        "exit": 1,
+        "expected_exit": 0,
+        "log_sha256": "742d5c2c6fc2574533433d4b20a23474eed8fc1befde4ea726e4da2fdf651303",
+        "argfile_sha256": "7ac19ba590f32c7030bee71b03f1dd729c3873340b21d084e6ce457ea084e5d4",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2142-commission/table-pair/java.args"
+        ]
+      },
+      "observations": [
+        "state=23 reference=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, count, threshold, max, state, entry, executor, idle, executor, request=6/false, check=1, feet, ground, distance], reset=false, busy=false, use=false, excluded=false, size=0, error=] candidate=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, count, threshold, max, state, entry, executor, idle, executor, request=6/false, check=1, ground, feet, distance], reset=false, busy=false, ",
+        "state=22 reference=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, state, state, count, threshold, max, state, vein, entry, look, timer=true/5000, executor, idle, executor, request=4/true, check=1, feet, eye, ground, distance, reach], reset=false, busy=false, use=false, excluded=false, size=0, error=] candidate=Result[events=[active=Glacite Commission Macro, client, halted, state, state, state, state, state, count, threshold, max, state, vein, entry, look, timer=true/5000, execu",
+        "Trace[cases=17745, sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961, requests=7638, rejected=1873, exceptions=840] differences=8726 states=[22, 23]"
+      ]
+    },
+    "candidate": {
+      "report_sha256": "ab6f0c7c03921775a26af06f007e3fce43d9f569065d1cc22c64c3c0fb1eacd1",
+      "binary_sha256": "6c1b6bbeb13af62ecca6dc43d1803fc763e717989f790f7f2e054c694968df60",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "GlaciteDispatchProbe.java": "d9f95da0926fa0c6a9dfa424e71a411dc0f3e527cb6166a34ea579eadda697e5",
+        "MethodFixture.java": "c9ec137dab31052f5e67067f26c9b5f17928bc894fb04743c128b85f3735c567",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2142-commission/ready-pair",
+        "start_utc": "2026-12-31T11:49:04+00:00",
+        "end_utc": "2026-12-31T11:49:08+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "639a13f5b7d9aa1839621531b11119e8f959857fc1df0beea34003ca2d80fe04",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2142-commission/ready-pair/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2142-commission/ready-pair",
+        "start_utc": "2026-12-31T11:49:08+00:00",
+        "end_utc": "2026-12-31T11:49:10+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "8506cdf1050badb5682cb6ccc0e182403762846bb07d84775b772db6b923de24",
+        "argfile_sha256": "11abbb0b35b0de47004cd98d78c4a3849abeb11290aed8c9d5e249681d2d2478",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2142-commission/ready-pair/java.args"
+        ]
+      },
+      "observations": [
+        "Trace[cases=17745, sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961, requests=7638, rejected=1873, exceptions=840] differences=0 states=[]",
+        "PASS 17745 Glacite Commission dispatch comparisons"
+      ]
+    },
+    "intermediate_compile": {
+      "cwd": ".analysis/tmp-r2142-commission/table-compile",
+      "start_utc": "2026-12-31T11:48:40+00:00",
+      "end_utc": "2026-12-31T11:48:46+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "7d5f23d497d8f2266051eb17cbc641309fa58cea1c4cdde95d12d99ba838c720",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Duser.language=en",
+        "-Duser.country=US",
+        "-Xmx680m",
+        "$ROOT/polinex-src/tools/ArchiveJavac.java",
+        "$ROOT/.analysis/tmp-r2142-commission/table-compile/sources.txt",
+        "$ROOT/.analysis/tmp-r2142-commission/table-compile/classpath.txt",
+        "$ROOT/.analysis/tmp-r2142-commission/table-compile/classes",
+        "$ROOT/.analysis/tmp-r2142-commission/table-compile/long.jar",
+        "-proc:none",
+        "-g",
+        "--release",
+        "25",
+        "-encoding",
+        "UTF-8"
+      ]
+    },
+    "final_compile": {
+      "cwd": ".analysis/tmp-r2142-commission/ready-compile",
+      "start_utc": "2026-12-31T11:48:57+00:00",
+      "end_utc": "2026-12-31T11:49:01+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "2eb1ef5a4398ea619802023442d1cf06270a588db4e2deefad483a875fc0374d",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Duser.language=en",
+        "-Duser.country=US",
+        "-Xmx680m",
+        "$ROOT/polinex-src/tools/ArchiveJavac.java",
+        "$ROOT/.analysis/tmp-r2142-commission/ready-compile/sources.txt",
+        "$ROOT/.analysis/tmp-r2142-commission/ready-compile/classpath.txt",
+        "$ROOT/.analysis/tmp-r2142-commission/ready-compile/classes",
+        "$ROOT/.analysis/tmp-r2142-commission/ready-compile/long.jar",
+        "-proc:none",
+        "-g",
+        "--release",
+        "25",
+        "-encoding",
+        "UTF-8"
+      ]
+    },
+    "integrated": {
+      "report_sha256": "57234b336f2704ca662d154ac09a2d373604bec8ef93920cf9902700d9dfe142",
+      "binary_sha256": "51b8d1f73c56267e86c06e5b633f69e90d53545f8f3f12f29d5742181d011099",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "GlaciteDispatchProbe.java": "d9f95da0926fa0c6a9dfa424e71a411dc0f3e527cb6166a34ea579eadda697e5",
+        "MethodFixture.java": "c9ec137dab31052f5e67067f26c9b5f17928bc894fb04743c128b85f3735c567",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2142-glacite-gate/suite/glacite-dispatch",
+        "start_utc": "2026-12-31T11:58:48+00:00",
+        "end_utc": "2026-12-31T11:58:51+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "argfile_sha256": "7322f783082e6e0d12e3a096feb9602dfb923061858b9e01143fe42a675f0c05",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2142-glacite-gate/suite/glacite-dispatch/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2142-glacite-gate/suite/glacite-dispatch",
+        "start_utc": "2026-12-31T11:58:51+00:00",
+        "end_utc": "2026-12-31T11:58:53+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "562415d2f1edfd4b8d84eddaeada7f668d61376a2ee40d627389612c465b21a7",
+        "argfile_sha256": "288c9b5c01b2dd4204a21c371acc315af9dc19c19924b89615206fe3377d16dd",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2142-glacite-gate/suite/glacite-dispatch/java.args"
+        ]
+      },
+      "observations": [
+        "Trace[cases=17745, sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961, requests=7638, rejected=1873, exceptions=840] differences=0 states=[]",
+        "PASS 17745 Glacite Commission dispatch comparisons"
+      ]
+    }
+  },
+  "acceptance": {
+    "production_instrumentation": false,
+    "original_methods": true,
+    "isolated_tick": true,
+    "limits": "Tick and switch tables run from each archive with in-memory player, states and actions. A request observation records a call, including a rejected request or injected failure. No movement, real-world mining or task completion is inferred. Other Commission variants are separate.",
+    "normal_user": null,
+    "client": null,
+    "server": null,
+    "screenshots": null
+  }
+}
