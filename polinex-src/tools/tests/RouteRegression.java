@@ -29,6 +29,7 @@ public final class RouteRegression {
     private static final String POWDER_CHOICE = "d819bec3bbdeaa550cf0b7e0cfc682a0ecdf568d736ad65e74e19b700d235eed";
     private static final String COMMISSION_PICK = "141b4979b57f11b6eebbde1c9854d9bb202561ef1d78d9167d2ccc98f1c427fe";
     private static final String COMMISSION_ORE = "8d7e3ddb9145efaf697e3a9bc4a66d92aa16e76f67d0da97518ecfc15d135c7c";
+    private static final String MINING_FEEDBACK = "2a423f0829550baf70c9aa8942da53f26c0cf9004773acedd73736ca22963ed6";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -220,6 +221,11 @@ public final class RouteRegression {
         boolean commissionOre = ores.cases() == 1725 && ores.scans() == 1278 && ores.resets() == 851
                 && ores.accepted() == 68179 && ores.reads() == 176226 && ores.tests() == 1412553
                 && ores.injected() == 405 && ores.invalid() == 42 && COMMISSION_ORE.equals(ores.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var feedback = MiningFeedbackProbe.compare(archive, null);
+        OUTPUT.println("MiningFeedback cases=" + feedback.cases() + " sha256=" + feedback.sha256());
+        boolean miningFeedback = feedback.cases() == 10880 && feedback.sequences() == 570
+                && feedback.launches() == 597 && feedback.aims() == 436 && feedback.injected() == 581
+                && feedback.invalid() == 123 && MINING_FEEDBACK.equals(feedback.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
