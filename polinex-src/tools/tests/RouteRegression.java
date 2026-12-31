@@ -20,6 +20,7 @@ public final class RouteRegression {
     private static final String WALK_TARGET = "5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964";
     private static final String REPATH = "7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9";
     private static final String GHOST_PREFETCH = "54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853";
+    private static final String GHOST_TARGET = "3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -158,6 +159,11 @@ public final class RouteRegression {
         boolean ghostPrefetch = prefetch.cases() == 12136 && prefetch.selected() == 4937 && prefetch.installed() == 2261
                 && prefetch.fallback() == 1123 && prefetch.propagated() == 1862 && prefetch.blacklisted() == 738
                 && GHOST_PREFETCH.equals(prefetch.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var ghostTargets = GhostTargetProbe.compare(archive, null);
+        OUTPUT.println("GhostTarget cases=" + ghostTargets.cases() + " sha256=" + ghostTargets.sha256());
+        boolean ghostTarget = ghostTargets.cases() == 18302 && ghostTargets.valid() == 3444 && ghostTargets.accepted() == 643
+                && ghostTargets.held() == 329 && ghostTargets.routed() == 2530 && ghostTargets.faults() == 998
+                && ghostTargets.alternate() == 6342 && GHOST_TARGET.equals(ghostTargets.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
