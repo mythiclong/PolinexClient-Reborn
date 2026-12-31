@@ -1,0 +1,940 @@
+{
+  "id": "R2146",
+  "generated_from": {
+    "private_head": "5191d59b0aa055ec0b53d27790a18b019547130c",
+    "public_parent": "8f09332ab253009984478846ae09d73abd07b4be",
+    "recorded_by": "git log --diff-filter=A -- .analysis/evidence/restore/routes/ghost-replan-20261231.json"
+  },
+  "oracle_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "procedure": "Absolute executable and workspace prefixes use $JDK, $GIT, $PYTHON and $ROOT. Hashes identify the original logs and command-line argument files. Both repositories share the same tested build inputs.",
+  "integration": {
+    "integration_sha256": "3ef61e463bfa5dc28d94f392fd06580ce3b1715ce146fcd106b3a847824d7977",
+    "started": "2026-12-31T12:38:47+00:00",
+    "head": "5191d59b0aa055ec0b53d27790a18b019547130c",
+    "edits": {
+      "polinex-src/src/main/java/me/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll.java": {
+        "before": "e1e76f080fb5a49567d7fa7ba47ac261a034441db308c970b426c47fbddc8117",
+        "after": "28b74cb5a69292cd01f065f50c65ca428f7834b1326569ad804170c071f4fddc"
+      }
+    },
+    "probes": {
+      "ore/RepathProbe.java": "edf2f0e07d61dffa42774886dfbdc1ea74813b68537d6d1fb7a745c19015b1eb"
+    },
+    "completed": "2026-12-31T12:38:47+00:00",
+    "preview": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T12:38:47+00:00",
+      "end_utc": "2026-12-31T12:38:47+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "f168f35acb4bdec6984acc2f87a57648557b064ae7e9f08e395c0d824768ef11",
+      "command": [
+        "$PYTHON/python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        ".analysis/integrate_candidates.py",
+        "r2146-integrated",
+        ".analysis/tmp-r2146-replan/plan.json"
+      ]
+    },
+    "install": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T12:38:47+00:00",
+      "end_utc": "2026-12-31T12:38:47+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "3712cb5efd1ea2a11259b924e597226ed4c750c362de16d157d406402610ac63",
+      "command": [
+        "$PYTHON/python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        ".analysis/integrate_candidates.py",
+        "r2146-integrated",
+        ".analysis/tmp-r2146-replan/plan.json",
+        "--apply"
+      ]
+    },
+    "test_inputs": {
+      "after": {
+        ".analysis/verify_suite.py": "56107f8ac913fe9aaccad2d7a0c5e05bbc2a2f3f6f184e643948f3428512cb83",
+        "polinex-src/gradle/from-source.gradle": "11adf1d39d163169a66d0a7cba2295a9be429be6f761ca2f6011e1e0305bda1a",
+        "polinex-src/tools/tests/RouteRegression.java": "8d2fd794bd7fc7fa0a2142b409a1a5940cbf20e7feb8a123309d74e7999b2c44"
+      },
+      "before": {
+        "polinex-src/tools/tests/RouteRegression.java": "aaf4a6590ecbeb6b2a095f1e9b041b200c29c5a5375b7f288c59d39e8f1722a2",
+        "polinex-src/gradle/from-source.gradle": "cc9f40874f514de047168b483e0f8a01619099827d5e5675c1735789286a8c49",
+        ".analysis/verify_suite.py": "78df8531aa165d0a5332714a855a6000741041a3c278c4a66e3d911c20163a58"
+      }
+    }
+  },
+  "build": {
+    "gate_sha256": "6ff0f9543e078862d2488814ce47f213f0e8bd8fd5481a64471672b1c93c43cb",
+    "baseline": {
+      "head": "5191d59b0aa055ec0b53d27790a18b019547130c",
+      "source_files": 1524,
+      "java_files": 1398,
+      "source_sha256": "9367bcc31c28145b31cce6eb7f321524ff221d9ccef5131335977a4a1efb31f7",
+      "classpath_sha256": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+      "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+      "modified_sources": {
+        "polinex-src/src/main/java/me/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll.java": "28b74cb5a69292cd01f065f50c65ca428f7834b1326569ad804170c071f4fddc"
+      }
+    },
+    "javac": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T12:38:57+00:00",
+      "end_utc": "2026-12-31T12:39:18+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "a5b5da1708671419772a255a0aeafc85c7da4742254c1f29d068f8740f07a2dd",
+      "env": {
+        "FASTJAVAC_TAG": "r2146-replan-gate"
+      },
+      "errors": 0,
+      "source_count": 1398,
+      "compiler_log_sha256": "ad41ac96a832f5ca129968bdec351750e4e2157b1f7ac17ea16c79eb7950c14f",
+      "command": [
+        "$GIT/bin/bash.EXE",
+        ".analysis/fastjavac.sh"
+      ]
+    },
+    "gradle": {
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-31T12:39:19+00:00",
+      "end_utc": "2026-12-31T12:40:02+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "5598ef67b1e931b135be0f75da7ed9605daaaa2709f667c581af74d6acb7206e",
+      "jar_sha256": "e40c05f87e4f7450ef95919f2f4f0f17436a487ec8647a65192e61ba90d8f348",
+      "excerpts": [
+        "> Task :compileJava",
+        "> Task :test NO-SOURCE",
+        "> Task :jar",
+        "BUILD SUCCESSFUL in 42s"
+      ],
+      "command": [
+        "$ROOT/polinex-src/gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ]
+    },
+    "classes": {
+      "pass": true,
+      "jar": {
+        "classes": 2600,
+        "sha256": "97e9e3e9275cef6a7975067ec52af5c9f242ad2f8865f5f6f323c01ec9f2577b"
+      },
+      "gradle": {
+        "classes": 2600,
+        "sha256": "97e9e3e9275cef6a7975067ec52af5c9f242ad2f8865f5f6f323c01ec9f2577b"
+      },
+      "javac": {
+        "classes": 2600,
+        "sha256": "97e9e3e9275cef6a7975067ec52af5c9f242ad2f8865f5f6f323c01ec9f2577b"
+      },
+      "differences": 0
+    },
+    "driver": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T12:38:56+00:00",
+      "end_utc": "2026-12-31T12:44:59+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "9b2f6b53a06c1465f20e85027dabeef3500bdca22e30e6308a1cb6deee78eec0",
+      "command": [
+        "$PYTHON/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        ".analysis/verify_suite.py",
+        "r2146-replan-gate",
+        "--jobs",
+        "3",
+        "--require-overlap",
+        "3",
+        "--cache-probes"
+      ]
+    },
+    "suite": {
+      "start": "2026-12-31T12:40:13+00:00",
+      "end": "2026-12-31T12:44:59+00:00",
+      "workers": 3,
+      "stable_inputs": true,
+      "script_sha256": "56107f8ac913fe9aaccad2d7a0c5e05bbc2a2f3f6f184e643948f3428512cb83",
+      "pass": true,
+      "failures": [],
+      "count": 676,
+      "sha256": "ec0309892a214424849a0ffd2fdb86707e33874d344be1c9513f6dbe63ffd9ca"
+    }
+  },
+  "distribution": {
+    "cwd": ".analysis/q46/polinex-src",
+    "start_utc": "2026-12-31T12:40:28+00:00",
+    "end_utc": "2026-12-31T12:42:26+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "8ffec2af20d31ac59ebe1c7359e6941a3b8eb1f6d3576b25f5b89e3db78724c1",
+    "jar_sha256": "a7d42f6cb39c8b2a770fe8b1dd84aa5775b92a3a289a2d443912c2617d302e06",
+    "before": {
+      "sha256": "85b80bb8b9af2cdd93827ba244220f45d960404ca89b4a22bded2d94cf454029",
+      "count": 1502
+    },
+    "after": {
+      "sha256": "85b80bb8b9af2cdd93827ba244220f45d960404ca89b4a22bded2d94cf454029",
+      "count": 1502
+    },
+    "command": [
+      "$ROOT/.analysis/q46/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "build",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "BUILD SUCCESSFUL in 1m 57s"
+    ]
+  },
+  "readable_grid": {
+    "cwd": ".analysis/q46/polinex-src",
+    "start_utc": "2026-12-31T12:42:28+00:00",
+    "end_utc": "2026-12-31T12:44:20+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "a580bee692d9c7c6a8b314339a5bb728252ec864ab04ba259d2487f932ce3382",
+    "jar_sha256": "a7d42f6cb39c8b2a770fe8b1dd84aa5775b92a3a289a2d443912c2617d302e06",
+    "before": {
+      "sha256": "85b80bb8b9af2cdd93827ba244220f45d960404ca89b4a22bded2d94cf454029",
+      "count": 1502
+    },
+    "after": {
+      "sha256": "85b80bb8b9af2cdd93827ba244220f45d960404ca89b4a22bded2d94cf454029",
+      "count": 1502
+    },
+    "command": [
+      "$ROOT/.analysis/q46/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "-PreadableGrid",
+      "build",
+      "--rerun-tasks",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "BUILD SUCCESSFUL in 1m 51s"
+    ]
+  },
+  "jar": {
+    "classes": 2600,
+    "equal_main_class_entries": true,
+    "different": [],
+    "jar": "a7d42f6cb39c8b2a770fe8b1dd84aa5775b92a3a289a2d443912c2617d302e06",
+    "vendor": "07979d856121f9cd1d5cf0626f2f60510693fa63b82296830bbcc4f8643cad07",
+    "jnic_payload": false
+  },
+  "staging": {
+    "inputs": 1502,
+    "entries_sha256": "8de8174a7ee0ba5c0462000ce55b069f3f112b923f7eccfe6f5552f9dbf31e68",
+    "files": {
+      "polinex-src/gradle/from-source.gradle": "11adf1d39d163169a66d0a7cba2295a9be429be6f761ca2f6011e1e0305bda1a",
+      "polinex-src/tools/tests/RouteRegression.java": "8d2fd794bd7fc7fa0a2142b409a1a5940cbf20e7feb8a123309d74e7999b2c44",
+      ".analysis/evidence/restore/ore/RepathProbe.java": "edf2f0e07d61dffa42774886dfbdc1ea74813b68537d6d1fb7a745c19015b1eb",
+      "polinex-src/src/main/java/me/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll.java": "28b74cb5a69292cd01f065f50c65ca428f7834b1326569ad804170c071f4fddc"
+    }
+  },
+  "invocation_index": {
+    "cwd": ".",
+    "start_utc": "2026-12-31T12:40:20+00:00",
+    "end_utc": "2026-12-31T12:40:26+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "0dc4c63a0f9c7b7417f5dac4b6680a0a787babe209229dd23568abbf7c03692e",
+    "command": [
+      "$JDK/bin/java.exe",
+      "-Dstdout.encoding=UTF-8",
+      "-Xmx352m",
+      "$ROOT/polinex-src/tools/RecoveryIndex.java",
+      "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+      "$ROOT/.analysis/tmp-r2146-sync/index"
+    ]
+  },
+  "originals": [
+    {
+      "owner": "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "(Ljava/util/List;ILnet/minecraft/world/phys/Vec3;)D",
+          "method_sha256": "5401ecce3e76b23c0af3ba70d47869f10db6a888a943b7a1bbe3f1cc35871f37"
+        },
+        {
+          "name": "d",
+          "descriptor": "(Z)V",
+          "method_sha256": "61a5a449bf4cff3d8e33d0d852cd77f2b3fbc5bd0567e1ad4d6515aa5d308991"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/entity/Entity;Ljava/util/List;Lnet/minecraft/world/phys/Vec3;ZZ)Z",
+          "method_sha256": "ca5684a0a4ca668b1eae08f60528e46487b0888cbe7ea7d88642a84641ecf3f4"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;Lnet/minecraft/world/entity/Entity;Ljava/util/List;Lnet/minecraft/world/phys/Vec3;ZZILjava/lang/Object;)Z",
+          "method_sha256": "51c9ca454913214b97cedc6540c8fff8ee54844ef08e70e9508430741230876e"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/entity/Entity;Ljava/util/List;Lnet/minecraft/world/phys/Vec3;)V",
+          "method_sha256": "e0a74a69929ef33401f33a2db2bc178f0538d0a49b4e4ab4bffe914c77c6696e"
+        },
+        {
+          "name": "a",
+          "descriptor": "(ILme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;DZ)Lkotlin/Unit;",
+          "method_sha256": "ef34325621fc18aab5e09efa25e2f693e0ee2b31d3e392f18ff792babbccd27f"
+        },
+        {
+          "name": "b",
+          "descriptor": "(Ljava/util/List;Lnet/minecraft/world/phys/Vec3;)I",
+          "method_sha256": "35fa0817d4232a62c9110100ea8d29c2f9c96fc3255fba6ba2a170638e04b0de"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)D",
+          "method_sha256": "396a750b1056b0773386d10587302c499d0cd185b2f06733bf06ca94645493e9"
+        },
+        {
+          "name": "b",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)D",
+          "method_sha256": "7c39497f38b9568822caae2a0c8ef11151fd427240482e90d69c29539e51d125"
+        },
+        {
+          "name": "f",
+          "descriptor": "()D",
+          "method_sha256": "018d609f009918a6b64f763f7008047870c5c544bc071fbceefa1c9998e243f0"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/util/List;ILjava/util/List;I)Z",
+          "method_sha256": "a7d79be1a2816cc74ea31dae3d3baf6f334214516dad5b67946863c0a671966e"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;DILjava/lang/Object;)Z",
+          "method_sha256": "eac286e10934c24f882c1a3c98278ddb7fcfc7e55e1b5c10353f8cc55a984ffe"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;D)Z",
+          "method_sha256": "f81025d86f061c3126293e983414add83a27b2833a08d853f09f1056200ea5df"
+        },
+        {
+          "name": "g",
+          "descriptor": "()V",
+          "method_sha256": "0e065d1fd6af4f1ea7bfacc8a2eb7c4eadb1a5973b486b10edb0f1de7e9d62e3"
+        },
+        {
+          "name": "a",
+          "descriptor": "(I)V",
+          "method_sha256": "e3b441b5f52ae18dc670056a495e9fbc9ca56e73cb6c32c6767d9c8acf36e3ed"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/lang/Throwable;)Ljava/lang/Throwable;",
+          "method_sha256": "572e46336c8930255feb02ed389a3d51b8690427f6eb5b3af1658e76501ce0b5"
+        },
+        {
+          "name": "v",
+          "descriptor": "()V",
+          "method_sha256": "f62c4da7a2c55677202af804d45c21ce45d1f0fff04aa66aef536f7e5d2df651"
+        },
+        {
+          "name": "w",
+          "descriptor": "()V",
+          "method_sha256": "e75a2f5eeb7e1ddc0a47e9ac574f867ae8cfa0e1ab3027536690cece406cd846"
+        },
+        {
+          "name": "t",
+          "descriptor": "()V",
+          "method_sha256": "27dae6344fe24529f275027c688010c75717a0a46b199bce6ec2e7bb267dc46a"
+        },
+        {
+          "name": "s",
+          "descriptor": "()V",
+          "method_sha256": "82305e37484bf729bad09824d4ff9e41846bfb776b5a45d523673918596c8ca0"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T12:25:31+00:00",
+        "end_utc": "2026-12-31T12:25:32+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "07c8411e82b9b5569bf1018dc0cc66ad5bec4630c9146d5f4b8a9bf431b6523e",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl",
+      "methods": [
+        {
+          "name": "<clinit>",
+          "descriptor": "()V",
+          "method_sha256": "60bb10ee9cb64211240ee7a0416ccac7f16e0da7ce9e1a5b1179e294829ef5de"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T12:26:19+00:00",
+        "end_utc": "2026-12-31T12:26:19+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "2d460ea07592037e337a5774804b1f6ccad038d121a792e7a3931c44055a7266",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI",
+      "methods": [
+        {
+          "name": "g",
+          "descriptor": "(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/Vec3;",
+          "method_sha256": "695cf097271357dc02a58aa7466c778601f335799b01f212283f3d5e4c43b6aa"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T12:28:47+00:00",
+        "end_utc": "2026-12-31T12:28:48+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "d35ec9c87bb91014b1035fc5473273b0d5aa79449bfb4c93dd7c4be5115647ea",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI"
+        ]
+      }
+    }
+  ],
+  "bootstrap": {
+    "cwd": ".",
+    "start_utc": "2026-12-31T12:27:41+00:00",
+    "end_utc": "2026-12-31T12:27:42+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "21b81596b6808afdb2bd13925463add9862986680023d4e468af4778eb0ba281",
+    "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+    "command": [
+      "$JDK/bin/javap.exe",
+      "-J-Dfile.encoding=UTF-8",
+      "-J-Dstdout.encoding=UTF-8",
+      "-p",
+      "-c",
+      "-s",
+      "-v",
+      "-classpath",
+      "$ROOT/.analysis/me-octo-only.jar",
+      "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll"
+    ]
+  },
+  "expected": "Reproduce the active GhostPath jam detector, both timers, default arguments, worker scheduling, scoring, prefix rejection, candidate adoption and stop/failed-start cleanup. Preserve the six-unit surcharge on the destination action ETHERWARP only. Compare alternate guards, seeded and held-out candidates, generation changes and cancellation before or after calculation.",
+  "counterexample": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "remaining_route": [
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "proposed_route": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    "jam_ticks": 6,
+    "jam_ms": 650,
+    "slack": 3,
+    "forced_limit": 7,
+    "walk": {
+      "reference_cost": 2,
+      "old_cost": 8,
+      "reference_adopted": true,
+      "old_adopted": false
+    },
+    "etherwarp": {
+      "reference_cost": 8,
+      "old_cost": 2,
+      "reference_adopted": false,
+      "old_adopted": true
+    }
+  },
+  "actual": "7,780 cases agreed. The old build differed on 1,630 traces. Across distinct tests there were 2,133 scheduled tasks, 1,046 candidate accepts and 752 adoptions. These are independent counters. Of 694 injected exceptions, 298 propagated. The original worker catches failures, reports when enabled and clears busy. Stop no longer backdates the fourth timer. Two public build modes emit matching main classes after replacing the anonymous repath class with a lambda.",
+  "runs": {
+    "before": {
+      "report_sha256": "922c86ddd1b9d3f596b439a3316ef573e7a5a3b6e7aa03e164f9851fdcf5fa27",
+      "binary_sha256": "0ab3eae416b0d12b31cfee3b3b684540cc640e10a48fc118fa48c4ebad5ee7ff",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "RepathProbe.java": "edf2f0e07d61dffa42774886dfbdc1ea74813b68537d6d1fb7a745c19015b1eb",
+        "WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2146-replan/final-before",
+        "start_utc": "2026-12-31T12:38:27+00:00",
+        "end_utc": "2026-12-31T12:38:28+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "38538d594bc3b544f6c071cd2edbbd074dabb7ab5edcf15099250700073d73bd",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2146-replan/final-before/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2146-replan/final-before",
+        "start_utc": "2026-12-31T12:38:28+00:00",
+        "end_utc": "2026-12-31T12:38:30+00:00",
+        "exit": 1,
+        "expected_exit": 0,
+        "log_sha256": "81062e4fc467d78c92f47b8be6d3f486e5feace248c1e195c7dabbc9e398aaac",
+        "argfile_sha256": "a2eac9eb57a2b0ab709ac4b18edaeabf10cf0952c3702d10b576babf2c2a0ac0",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2146-replan/final-before/java.args"
+        ]
+      },
+      "observations": [
+        "actions=[WALK, ETHERWARP, JUMP, SWIM]",
+        "first two-block SCORE 0x1.0p1/false/false/false vs 0x1.0p3/false/false/false",
+        "first jam JAM null/true/true/true vs null/true/false/false",
+        "jam WALK cost=2 scheduled=true adopted=true",
+        "first two-block SCORE 0x1.0p3/false/false/false vs 0x1.0p1/false/false/false",
+        "jam ETHERWARP cost=8 scheduled=true adopted=false",
+        "jam JUMP cost=2 scheduled=true adopted=true",
+        "jam SWIM cost=2 scheduled=true adopted=true",
+        "Trace[cases=7780, sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9, scheduled=2133, accepted=1046, adopted=752, injected=694, propagated=298] differences=1630 groups={branch/DEFAULT=2, branch/DEFER=1, branch/JAM=1, branch/LAUNCH=2, branch/PREFIX=1, branch/SCORE=1, branch/STOP=1, branch/THRESHOLD=1, branch/WORKER=2, bridge/DEFAULT=548, default/THRESHOLD=148, detector/JAM=12, end/DEFER=1, end/STOP=1, fault/DEFAULT=18, fault/JAM=18, fault/LAUNCH=18, fault/SCORE=6, fault/STOP=4, fault/WORKER=6, h"
+      ]
+    },
+    "candidate": {
+      "report_sha256": "01ea16bba8912a8ef465db90875b4368b5b3186fad2e544e7e53d053ce9d8dcb",
+      "binary_sha256": "23cec4814abb802e193c6e8cc6877f2adfd02f4b779cd657c757306d8763d035",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "RepathProbe.java": "edf2f0e07d61dffa42774886dfbdc1ea74813b68537d6d1fb7a745c19015b1eb",
+        "WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2146-replan/final-after",
+        "start_utc": "2026-12-31T12:38:22+00:00",
+        "end_utc": "2026-12-31T12:38:24+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "b15e0002e8e17482fec031b89d08729a49870f4efa8e6f58b8a9b72282ae685a",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2146-replan/final-after/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2146-replan/final-after",
+        "start_utc": "2026-12-31T12:38:24+00:00",
+        "end_utc": "2026-12-31T12:38:26+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "03dc26a0b89dbdbff87bf169c81074a3cefda4fe81dbac471686693f584b266b",
+        "argfile_sha256": "28ab0078e283ea363c98e30cdb357098f47035a46bf55ce658a25fa6cdc31bdd",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2146-replan/final-after/java.args"
+        ]
+      },
+      "observations": [
+        "actions=[WALK, ETHERWARP, JUMP, SWIM]",
+        "jam WALK cost=2 scheduled=true adopted=true",
+        "jam ETHERWARP cost=8 scheduled=true adopted=false",
+        "jam JUMP cost=2 scheduled=true adopted=true",
+        "jam SWIM cost=2 scheduled=true adopted=true",
+        "Trace[cases=7780, sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9, scheduled=2133, accepted=1046, adopted=752, injected=694, propagated=298] differences=0 groups={}",
+        "PASS 7780 replanning cases"
+      ]
+    },
+    "compile": {
+      "cwd": ".analysis/tmp-r2146-replan/compile",
+      "start_utc": "2026-12-31T12:29:33+00:00",
+      "end_utc": "2026-12-31T12:29:37+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "9f4bbefe6f093405f4b0fc9e856e8121e0842b173e4b28a6eabeacfb78c4e3a6",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Duser.language=en",
+        "-Duser.country=US",
+        "-Xmx680m",
+        "$ROOT/polinex-src/tools/ArchiveJavac.java",
+        "$ROOT/.analysis/tmp-r2146-replan/compile/sources.txt",
+        "$ROOT/.analysis/tmp-r2146-replan/compile/classpath.txt",
+        "$ROOT/.analysis/tmp-r2146-replan/compile/classes",
+        "$ROOT/.analysis/tmp-r2146-replan/compile/long.jar",
+        "-proc:none",
+        "-g",
+        "--release",
+        "25",
+        "-encoding",
+        "UTF-8"
+      ]
+    },
+    "integrated": {
+      "report_sha256": "685a10a208815703c1258aec5c7e4ec56d6f826d1aab5deb07fbccd78128db56",
+      "binary_sha256": "e40c05f87e4f7450ef95919f2f4f0f17436a487ec8647a65192e61ba90d8f348",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "RepathProbe.java": "edf2f0e07d61dffa42774886dfbdc1ea74813b68537d6d1fb7a745c19015b1eb",
+        "WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2146-replan-gate/suite/repath",
+        "start_utc": "2026-12-31T12:43:16+00:00",
+        "end_utc": "2026-12-31T12:43:18+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "argfile_sha256": "c1315b01c2072920784d0f0ddea3fb93ad3ddb0d3fb817908360bfbdd531bc15",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2146-replan-gate/suite/repath/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2146-replan-gate/suite/repath",
+        "start_utc": "2026-12-31T12:43:19+00:00",
+        "end_utc": "2026-12-31T12:43:22+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "128efcfbcb1a7150ec41a5e942c939856ada43e8e43158568fde5930f45c5eee",
+        "argfile_sha256": "af84f0df9687b6494ea3aae53079d6fb31757b4c76edf124c74c28565eb5fae4",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2146-replan-gate/suite/repath/java.args"
+        ]
+      },
+      "observations": [
+        "actions=[WALK, ETHERWARP, JUMP, SWIM]",
+        "jam WALK cost=2 scheduled=true adopted=true",
+        "jam ETHERWARP cost=8 scheduled=true adopted=false",
+        "jam JUMP cost=2 scheduled=true adopted=true",
+        "jam SWIM cost=2 scheduled=true adopted=true",
+        "Trace[cases=7780, sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9, scheduled=2133, accepted=1046, adopted=752, injected=694, propagated=298] differences=0 groups={}",
+        "PASS 7780 replanning cases"
+      ]
+    }
+  },
+  "development": {
+    "diagnostic_only": [
+      {
+        "report_sha256": "5b3cf63c30c23e3aa132c3d707e25830490f26eed49468b3a1a4b5e572d794f8",
+        "binary_sha256": "0ab3eae416b0d12b31cfee3b3b684540cc640e10a48fc118fa48c4ebad5ee7ff",
+        "inputs": {
+          "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          "RepathProbe.java": "52c7cb4d8c367c5d6218a2f3df6e02d78bac3a7d6325a64a34ce6b759db883cb",
+          "WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+          "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "cwd": ".analysis/tmp-r2146-replan/pilot",
+          "start_utc": "2026-12-31T12:34:30+00:00",
+          "end_utc": "2026-12-31T12:34:32+00:00",
+          "exit": 0,
+          "expected_exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "3060f0ba74c2126cfb873cff220b3b4a8c871d6b90c57325dc9f3ea614e2989e",
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2146-replan/pilot/javac.args"
+          ]
+        },
+        "run": {
+          "cwd": ".analysis/tmp-r2146-replan/pilot",
+          "start_utc": "2026-12-31T12:34:32+00:00",
+          "end_utc": "2026-12-31T12:34:33+00:00",
+          "exit": 0,
+          "expected_exit": 0,
+          "log_sha256": "0da68e707d830f640d856f4bc8292cbdaba0a575afb4f9e07f72ab832147f10d",
+          "argfile_sha256": "3d975ee0b26d16ca056b14902aa238efba144bc512b0194320aca03fdab513d0",
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2146-replan/pilot/java.args"
+          ]
+        },
+        "observations": [
+          "actions=[WALK, ETHERWARP, JUMP, SWIM]",
+          "SCORE 0x1.0p1 false/false/false ",
+          "JAM null true/true/true ",
+          "actions=[WALK, ETHERWARP, JUMP, SWIM]",
+          "SCORE 0x1.0p3 false/false/false ",
+          "JAM null true/false/false "
+        ]
+      },
+      {
+        "report_sha256": "4e651cabc0b981e55f75f5397941ccb12553e0ebd5e88ed01e1f07225b2535f6",
+        "binary_sha256": "23cec4814abb802e193c6e8cc6877f2adfd02f4b779cd657c757306d8763d035",
+        "inputs": {
+          "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          "RepathProbe.java": "1e9cac4d8cfcfadecb124a07e111087af6ba45c0bd52e767f729fa1e17b99edc",
+          "WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+          "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "cwd": ".analysis/tmp-r2146-replan/pilot-stop",
+          "start_utc": "2026-12-31T12:38:15+00:00",
+          "end_utc": "2026-12-31T12:38:16+00:00",
+          "exit": 0,
+          "expected_exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "0f543c79eceb53a58d8839a101d5d986d3d2300cfb469bc3df18fda2920fbd27",
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2146-replan/pilot-stop/javac.args"
+          ]
+        },
+        "run": {
+          "cwd": ".analysis/tmp-r2146-replan/pilot-stop",
+          "start_utc": "2026-12-31T12:38:16+00:00",
+          "end_utc": "2026-12-31T12:38:17+00:00",
+          "exit": 0,
+          "expected_exit": 0,
+          "log_sha256": "0e1663a8ee25e1996826ca58825c5c619e99aa6e3251a87efc0d00bd42990188",
+          "argfile_sha256": "eeb43d50c0ed043e749d607d941793c0831f1253092236389bd9780acc1e6140",
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2146-replan/pilot-stop/java.args"
+          ]
+        },
+        "observations": [
+          "actions=[WALK, ETHERWARP, JUMP, SWIM]",
+          "SCORE 0x1.0p1 false/false/false ",
+          "JAM null true/true/true ",
+          "STOP null false/false/false ",
+          "DEFER null false/false/false ",
+          "actions=[WALK, ETHERWARP, JUMP, SWIM]",
+          "SCORE 0x1.0p1 false/false/false ",
+          "JAM null true/true/true ",
+          "STOP null false/false/false ",
+          "DEFER null false/false/false "
+        ]
+      }
+    ],
+    "initial_before": {
+      "report_sha256": "4ca7bab44352f131f6cbdd7c31b2ba224c19af3c9a60f6ad637595578e47c730",
+      "binary_sha256": "0ab3eae416b0d12b31cfee3b3b684540cc640e10a48fc118fa48c4ebad5ee7ff",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "RepathProbe.java": "c9e385e6a011d03c579e03d2c7098bdfd8b66f5ede511164a8654264054e16c9",
+        "WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2146-replan/before",
+        "start_utc": "2026-12-31T12:35:59+00:00",
+        "end_utc": "2026-12-31T12:36:01+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "92854eb68d75407c4d5ff77cb1e51fedc953428c76529083f58436de4e1ec7fa",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2146-replan/before/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2146-replan/before",
+        "start_utc": "2026-12-31T12:36:01+00:00",
+        "end_utc": "2026-12-31T12:36:03+00:00",
+        "exit": 1,
+        "expected_exit": 0,
+        "log_sha256": "7adbe4a461310fc0794304275a449c19aad0fda32805455ab756bde375d342b4",
+        "argfile_sha256": "4e0001a8172334e802c93e49c565f7d8ff12a708ffef16df360aa6fd5f57b011",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2146-replan/before/java.args"
+        ]
+      },
+      "observations": [
+        "actions=[WALK, ETHERWARP, JUMP, SWIM]",
+        "first two-block SCORE 0x1.0p1/false/false/false vs 0x1.0p3/false/false/false",
+        "first jam JAM null/true/true/true vs null/true/false/false",
+        "jam WALK cost=2 scheduled=true adopted=true",
+        "first two-block SCORE 0x1.0p3/false/false/false vs 0x1.0p1/false/false/false",
+        "jam ETHERWARP cost=8 scheduled=true adopted=false",
+        "jam JUMP cost=2 scheduled=true adopted=true",
+        "jam SWIM cost=2 scheduled=true adopted=true",
+        "Trace[cases=7466, sha256=286042d4bb101bf98ec42863e09c63b1027e9f8665813550896f90885ad31d26, scheduled=1973, accepted=1026, adopted=752, injected=642, propagated=246] differences=1462 groups={branch/DEFAULT=2, branch/JAM=1, branch/LAUNCH=2, branch/PREFIX=1, branch/SCORE=1, branch/THRESHOLD=1, branch/WORKER=2, bridge/DEFAULT=548, default/THRESHOLD=148, detector/JAM=12, fault/DEFAULT=18, fault/JAM=18, fault/LAUNCH=18, fault/SCORE=6, fault/WORKER=6, holdout/LAUNCH=57, holdout/WORKER=25, index/SCORE=348, intervening/LAUN"
+      ]
+    },
+    "initial_after": {
+      "report_sha256": "9397610dc33c929d0c6ef49056f4ed14c9fc7817a99674dec7d4091d504f36a5",
+      "binary_sha256": "23cec4814abb802e193c6e8cc6877f2adfd02f4b779cd657c757306d8763d035",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "RepathProbe.java": "c9e385e6a011d03c579e03d2c7098bdfd8b66f5ede511164a8654264054e16c9",
+        "WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2146-replan/after",
+        "start_utc": "2026-12-31T12:35:50+00:00",
+        "end_utc": "2026-12-31T12:35:51+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "625955a7becbe4491e8082e9fb0fd76d6ca5c086feaab8597a943d3ccd989ecf",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2146-replan/after/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2146-replan/after",
+        "start_utc": "2026-12-31T12:35:51+00:00",
+        "end_utc": "2026-12-31T12:35:53+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "6fa83730765c700da8681e7945d6cd5cad9ada24ca3c9bcd4f07ffc3955fcbac",
+        "argfile_sha256": "6d1525a29f0ca580d629e8015aae0c05a37038776233694d1e89ee607801b55f",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2146-replan/after/java.args"
+        ]
+      },
+      "observations": [
+        "actions=[WALK, ETHERWARP, JUMP, SWIM]",
+        "jam WALK cost=2 scheduled=true adopted=true",
+        "jam ETHERWARP cost=8 scheduled=true adopted=false",
+        "jam JUMP cost=2 scheduled=true adopted=true",
+        "jam SWIM cost=2 scheduled=true adopted=true",
+        "Trace[cases=7466, sha256=286042d4bb101bf98ec42863e09c63b1027e9f8665813550896f90885ad31d26, scheduled=1973, accepted=1026, adopted=752, injected=642, propagated=246] differences=0 groups={}",
+        "PASS 7466 replanning cases"
+      ]
+    }
+  },
+  "notes": "The two diagnostic JVMs exit 0 and do not emit a paired PASS. The last matrix adds the actual v/w stop methods, output observations for rotation and key cleanup, and queued work racing with cancellation.",
+  "acceptance": {
+    "production_instrumentation": false,
+    "original_methods": true,
+    "public_gradle": true,
+    "scope": "Real action names from both archives and actual method bodies through worker and adoption. The solver, player, timer values, collision prediction, line of sight, terrain, key and camera sinks are controlled. Stop invokes real v/w with release endpoints observed. No live module entry, physical key events or remote session.",
+    "normal_user": null,
+    "client": null,
+    "server": null,
+    "screenshots": null
+  }
+}

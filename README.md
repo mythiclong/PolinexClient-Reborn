@@ -27,7 +27,7 @@ cd polinex-src
 
 macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前实测平台为 Windows。首次运行会联网获取 Gradle 和 Fabric 依赖。[公开提交 `5246341` 的联网构建](.analysis/evidence/restore/routes/movement-20261231.json)从全新 GitHub 克隆、空 Gradle 目录和空项目缓存开始，约 23 分钟完成。产物与同一提交的离线构建逐字节一致。本批新改动另在干净目录使用已有依赖复测。
 
-产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译仍使用仓库已有的 `libs/polinex-deps.jar`。构建会运行 17 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
+产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译仍使用仓库已有的 `libs/polinex-deps.jar`。构建会运行 18 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
 
 ### 修改寻路源码
 
@@ -51,11 +51,12 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | Glacite Commission Macro | [状态分派对照](.analysis/evidence/restore/routes/glacite-dispatch-20261231.json)覆盖 49 个状态、31 个目的地索引及 17,745 个用例。修复四个分派分支，入口与矿脉两类寻路请求恢复 | 用例记录目标、视角、参数、黑名单和挖矿调用。正常领取任务、实地移动与交付待验 |
 | WALK 可达性与路径列表 | [3,697 个隔离用例](.analysis/evidence/restore/routes/walk-search-20261231.json)覆盖 2,200 次搜索、528 次扩展、768 种净空输入和 201 条前驱链。修复代价类型、前驱缺失时的停止条件与提示开关 | 两条预设传送边均以代价 5 入队，访问上限和消息顺序已对照。实际传送与聊天显示待验 |
 | 寻路消息 | 修正异步任务和纯文本消息调用了错误方法的问题，恢复追加文字的前缀与空值检查。[2,196 个对照用例](.analysis/evidence/restore/routes/route-messages-20261231.json)记录了 1,430 个排队任务和 272 次内存输出 | 已核对线程、回调顺序、提示开关和异常传播。实际文本转换与游戏内显示待验 |
+| GhostPath 卡住重算 | 修正行动代价，只有 ETHERWARP 的目标节点加 6。两格 WALK 的代价由 8 恢复为 2，在上限 7 时能采用新路线。[7,780 个隔离用例](.analysis/evidence/restore/routes/ghost-replan-20261231.json)覆盖异步重算、停止、过期结果与计时器 | 使用受控地图和碰撞结果。实际地形卡住、重新规划及脱困待验 |
 | 路线与配置 | 恢复路线列表读写、伴生对象初始化、资源标识符和[错误 JSON 保留](.analysis/evidence/r2073-route-file-preservation/manifest.json)。原包与重建的列表引用和修改行为通过独立 JVM 对照 | Route Editor 正常导入、编辑、保存、重开，以及 ClickGUI 各页的显示和输入 |
 | 渲染依赖 | 从 6 个上游 Java 文件重建遮挡检测库。3,840 次查询的结果、方块读取、清理和缓存行为与参考库一致 | 游戏内可见性和最终画面 |
 | 其他模块 | [历史测试索引](.analysis/evidence/restore/history-batch.json)保留设置、命令、事件、矿区和馆藏等场景的构建与测试边界 | 其他 Commission 变体、加载屏、航点以及其他用户入口仍有缺口。真实服务器登录、交互、断开和重连尚未验收 |
 
-内部全树回归通过 **675 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的四项 Gradle 回归可独立运行。各阶段的结果只适用于对应源码与测试条件。
+内部全树回归通过 **676 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的四项 Gradle 回归可独立运行。各阶段的结果只适用于对应源码与测试条件。
 
 ## 参与还原
 
