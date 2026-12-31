@@ -31,6 +31,7 @@ public final class RouteRegression {
     private static final String COMMISSION_ORE = "8d7e3ddb9145efaf697e3a9bc4a66d92aa16e76f67d0da97518ecfc15d135c7c";
     private static final String MINING_FEEDBACK = "2a423f0829550baf70c9aa8942da53f26c0cf9004773acedd73736ca22963ed6";
     private static final String COMMISSION_COMPLETION = "b6390998442b04c9f7fb8d71a66cedb9b14d3fd7c1e8a701726d992089071d89";
+    private static final String GHOST_MOVEMENT = "e97c821f98956a435ca3bd7a6bb8c7a3d391b6f341dc8d733b41e606d166ad59";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -233,6 +234,11 @@ public final class RouteRegression {
                 && completion.scheduled() == 98 && completion.consumed() == 110 && completion.returned() == 42
                 && completion.interrupted() == 30 && completion.exceptions() == 190 && completion.threads() == 15
                 && COMMISSION_COMPLETION.equals(completion.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var avoidance = GhostMovementProbe.compare(archive, null);
+        OUTPUT.println("GhostMovement cases=" + avoidance.cases() + " sha256=" + avoidance.sha256());
+        boolean ghostMovement = avoidance.cases() == 9184 && avoidance.evaded() == 1395
+                && avoidance.travels() == 235 && avoidance.refreshed() == 69 && avoidance.injected() == 132
+                && avoidance.nulls() == 366 && GHOST_MOVEMENT.equals(avoidance.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
