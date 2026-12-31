@@ -116,6 +116,9 @@ def gridTests = tasks.register('compileGridChecks', JavaCompile) {
            file('../.analysis/evidence/restore/ore/MinerRouteCallbackProbe.java'),
            file('../.analysis/evidence/restore/ore/WalkArrivalProbe.java'),
            file('../.analysis/evidence/restore/routes/RouteBoundsProbe.java'),
+           file('../.analysis/evidence/restore/ore/WalkLookaheadProbe.java'),
+           file('../.analysis/evidence/restore/ore/WalkTickProbe.java'),
+           file('../.analysis/evidence/restore/ore/SnowRouteProbe.java'),
            file('tools/tests/GridRegression.java'), file('tools/tests/RouteRegression.java'))
     classpath = configurations.compileClasspath
     destinationDirectory = layout.buildDirectory.dir('classes/java/gridChecks')

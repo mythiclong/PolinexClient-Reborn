@@ -14,7 +14,7 @@
 OpenPolinex is a community effort to reconstruct Polinex in maintainable Java. The aim is to let developers read, change and build the behavior originally distributed in obfuscated classes and native methods. Pathfinder is the current priority, followed by Powder Macro, Glacite Commission Macro and ClickGUI.
 
 > **Development snapshot · 31 December 2026**  
-> This checkout builds the mod and runs independent checks for grid paths, miner callbacks, WALK arrival, area profiles and occlusion. Both source profiles produced the same JAR in the tested environment. The client still has unresolved native calls. Full game startup with this artifact and acceptance on a compatible server are open. Treat this as a development build.
+> This checkout builds the mod and runs independent checks for paths, miner callbacks, WALK, snow terrain and occlusion. Both source profiles produced the same JAR in the tested environment. The packaged client stopped in the legacy JNI loader during module initialization, before reaching a world. Full launch and server acceptance remain open. Treat this as a development build.
 
 ## Build from source
 
@@ -25,9 +25,9 @@ cd polinex-src
 .\gradlew.bat -I gradle/source.init.gradle build
 ```
 
-On macOS or Linux use `./gradlew -I gradle/source.init.gradle build`. The tested platform is Windows. Gradle and Fabric dependencies download on first use. Isolated checkout tests ran with Gradle's build cache off and previously downloaded dependencies available. A network build starting with an empty dependency cache is still under review.
+On macOS or Linux use `./gradlew -I gradle/source.init.gradle build`. The tested platform is Windows. Gradle and Fabric dependencies download on first use. A [network build of public commit `5246341`](.analysis/evidence/restore/routes/movement-20261231.json) took about 23 minutes on a fresh GitHub clone with empty Gradle and project caches. The resulting JAR matched the offline build of that commit byte for byte. The latest changes were tested separately in a clean directory with downloaded dependencies available.
 
-The output is `polinex-src/build/libs/polinex-1.0.0.jar`. Keep the `-I` argument. The script handles long nested class names, restores enum names, builds occlusion culling from [MIT sources](polinex-src/vendor/occlusionculling) and excludes the old loader payload. Compilation still uses the existing `libs/polinex-deps.jar`. The build runs five groups of checks without a reference Polinex JAR. To run just the miner, WALK arrival and area profile checks, use `.\gradlew.bat -I gradle/source.init.gradle routeRegression` in `polinex-src`.
+The output is `polinex-src/build/libs/polinex-1.0.0.jar`. Keep the `-I` argument. The script handles long nested class names, restores enum names, builds occlusion culling from [MIT sources](polinex-src/vendor/occlusionculling) and excludes the old loader payload. Compilation still uses the existing `libs/polinex-deps.jar`. The build runs eight groups of checks without a reference Polinex JAR. To run just the miner, WALK arrival and rotation, snow terrain and area profile checks, use `.\gradlew.bat -I gradle/source.init.gradle routeRegression` in `polinex-src`.
 
 ### Edit the grid solver
 
@@ -42,13 +42,14 @@ In an isolated checkout we changed the corner offset in `smoothPath` from `0.2` 
 | Area | Evidence so far | Still open |
 | --- | --- | --- |
 | Grid solver | Repaired node conversion, clipping conditions and corner smoothing. All 603 comparisons matched. Among 384 held-out grids, 297 had paths and 87 were unreachable. | Some world inputs were substituted. Live terrain, entity target selection and caching need separate checks. |
-| Miner routes and WALK arrival | [Paired tests](.analysis/evidence/restore/routes/walk-20261231.json) cover 792 callbacks, 11,966 arrival checks and 490 profile cases. Fixed node types, stale result handling, segment projection and default bounds in nine areas. | The tests control player and terrain inputs. Lookahead selection and rotation after stopping still need comparison. |
+| Miner routes and WALK arrival | [Paired tests](.analysis/evidence/restore/routes/walk-20261231.json) cover 792 callbacks, 11,966 arrival checks and 490 profile cases. Fixed node types, stale result handling, segment projection and default bounds in nine areas. | The tests control some player and terrain inputs. Normal miner activation and asynchronous scheduling remain open. |
+| Lookahead, rotation and terrain | [Paired checks](.analysis/evidence/restore/routes/movement-20261231.json) cover 11,366 lookahead scenes, 13,511 tick checks and 2,213 terrain cases. Fixed aiming after cleanup, fallthrough at special nodes and the inflated height of single-layer snow. | Real block states with controlled chunk storage. In-world checks for snow targets, movement actions and neighbor height limits remain open. |
 | Ghost Macro and WALK | [Direct single-player requests](.analysis/evidence/r2069-walk-local-lifecycle/manifest.json) covered natural completion, cancellation during movement and directional and jump key cleanup. [Route selection and dispatch](.analysis/evidence/r2071-ghost-route-dispatch/manifest.json) have separate evidence. | Activation through the module switch, request, movement and completion in one session. WALK uses a separate executor. |
 | Routes and configuration | Rebuilt catalog access, companion initialization, identifiers and [preservation of invalid JSON](.analysis/evidence/r2073-route-file-preservation/manifest.json). Separate JVMs compared list identity and mutations. | Route Editor import, edit, save and reopen. Visuals and input across ClickGUI pages. |
 | Rendering dependency | Rebuilt occlusion culling from six upstream Java files. Results, provider calls, cleanup and cache behavior matched over 3,840 queries. | In-game visibility and rendered output. |
 | Other modules | The [historical test index](.analysis/evidence/restore/history-batch.json) covers settings, commands, events, mining areas and museum fixtures. | Powder, Commission, loading screen, waypoints and other user flows. Login, interaction, disconnect and reconnect on an authorized server. |
 
-The internal whole-tree suite passed **664 checks**. It uses separate reference samples and fixtures. The three Gradle tasks shipped here compare against recorded outputs. Evidence applies to the indicated source snapshot and test conditions.
+The internal whole-tree suite passed **667 checks**. It uses separate reference samples and fixtures. The three Gradle tasks shipped here compare against recorded outputs. Evidence applies to the indicated source snapshot and test conditions.
 
 ## Contribute
 

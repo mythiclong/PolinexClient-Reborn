@@ -1,0 +1,1716 @@
+{
+  "slice": "R2134-R2136 / WALK lookahead, tick and snow route actions",
+  "inputs": {
+    "private_parent": "b7da2f93f9a49574839892b77ff052523b223d17",
+    "public_parent": "52463419fd781a3fb5a61b75287da1def9ce8ffa",
+    "integration_commit": "See git log --diff-filter=A for this evidence file separately in each repository. Runs predate the commits.",
+    "source_hash_scope": "Working src includes ignored files. Hash UTF-8 relative paths from polinex-src with slash separators, NUL, raw SHA-256 of contents in Windows path order. Isolated release builds measure polinex-src and seven test sources from the repository root.",
+    "reference_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+    "working_files": {
+      "polinex-src/src/main/java/me/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll.java": "e1e76f080fb5a49567d7fa7ba47ac261a034441db308c970b426c47fbddc8117",
+      "polinex-src/src/main/java/me/octo/client/utils/lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.java": "71c8a2bd09becb92925b99317d098b763a188bd0a496121cc8139270211dd5de",
+      ".analysis/evidence/restore/ore/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+      ".analysis/evidence/restore/ore/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+      ".analysis/evidence/restore/ore/SnowRouteProbe.java": "bcf419bd702f09133539e016d51125fd258fd3a7f94b131cdc41d179e1566c6f",
+      "polinex-src/gradle/from-source.gradle": "e15d516ec3330563221b6501316215b902ea3ad9ed892c2a6648eb0c5344cf87",
+      "polinex-src/tools/tests/RouteRegression.java": "01998e669ed114ce023b765769a58c3f80a6f412c8be18d6ed0dee7705ed8fd4"
+    },
+    "production_probe": false,
+    "screenshots": [],
+    "reason": "JVM checks. The release client failed during startup before the world fixture."
+  },
+  "lookahead": {
+    "original": {
+      "owner": "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll",
+      "members": [
+        [
+          "f",
+          "(Ljava/util/List;)Lnet/minecraft/world/phys/Vec3;"
+        ]
+      ],
+      "command": {
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll"
+        ],
+        "cwd": ".",
+        "start_utc": "2026-12-31T07:40:17+00:00",
+        "end_utc": "2026-12-31T07:40:18+00:00",
+        "exit": 0,
+        "log_sha256": "07c8411e82b9b5569bf1018dc0cc66ad5bec4630c9146d5f4b8a9bf431b6523e"
+      }
+    },
+    "expected": "Same-height X=[3,5,6], player X=0. Clear selects 6 and obstructed selects 3. Previous code selected 5 for both. Check missing player, missing level, distance boundaries, 6-step limit, priority of entity over fixed point, cache hit before tick 3, and visibility short circuit.",
+    "scope": "Actual lookahead and five distance methods. Player, target point provider, visibility, node and world supplied by fixtures. Includes two independent 4096-scene batches. The continue and mask controls change the trace without changing the return value.",
+    "comparisons": {
+      "old": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          "polinex-src/build/libs/polinex-1.0.0.jar": "646d10c0cc4664ce06ec3bf466cf28947a1846a30766df34a1edfcecc9e4ce67",
+          ".analysis/tmp-r2134-lookahead/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/old/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/old",
+          "start_utc": "2026-12-31T07:55:29+00:00",
+          "end_utc": "2026-12-31T07:55:31+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "ef4925dc7f2a87afe168f2e6a0b3f4f6c48a0d8a120a1e10f6aea6c92198270a"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/old/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/old",
+          "start_utc": "2026-12-31T07:55:31+00:00",
+          "end_utc": "2026-12-31T07:55:33+00:00",
+          "exit": 1,
+          "log_sha256": "1aa13c0836a32d084277cd46e427bf6e3a00b1cbc9ebf53df2fb7d8975b5f92a",
+          "argfile_sha256": "977dca0da126a3d0f037dcaf848c67c7b824b9957c12528bf0a996d10d4d95a5"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 10010/11366 outcomes=5420 states=5304 events=10008"
+        ]
+      },
+      "paired": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2134-lookahead/compile/candidate.jar": "75c6ad9355fd0376910fab2964bbcf4fab6f8236c6e367b104caf7a2b112e9f1",
+          ".analysis/tmp-r2134-lookahead/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/paired/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/paired",
+          "start_utc": "2026-12-31T07:55:39+00:00",
+          "end_utc": "2026-12-31T07:55:41+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "7a3a5fe653e27edba9320a822684c5d99920ba2490e930470e72eb122bcb59b6"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/paired/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/paired",
+          "start_utc": "2026-12-31T07:55:41+00:00",
+          "end_utc": "2026-12-31T07:55:43+00:00",
+          "exit": 0,
+          "log_sha256": "e9fba0a672ebf1146c6c62c2b0a60ac48ed33bde5e7a632b8344e120c1b51a4a",
+          "argfile_sha256": "097e783c3f25e3f82fa06b2ee5ff5c434f423e31d944f574a2e324639fd63ab5"
+        },
+        "pass": true,
+        "excerpt": [
+          "PASS 11366 lookahead cases with entity, visibility, distance, cache, invalid input and exception traces"
+        ]
+      },
+      "negative-cache/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2134-lookahead/negative-cache/compile/candidate.jar": "21cc443e16f2151a6939ce94117b9d93b6bf10877523c0869b0b0f98bd8b2c22",
+          ".analysis/tmp-r2134-lookahead/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/negative-cache/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/negative-cache/check",
+          "start_utc": "2026-12-31T07:56:25+00:00",
+          "end_utc": "2026-12-31T07:56:27+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "6db0fb937ac07d11a18752fbfd29a067b7d3fccf067c19cbce7899d9b24ecf8a"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/negative-cache/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/negative-cache/check",
+          "start_utc": "2026-12-31T07:56:27+00:00",
+          "end_utc": "2026-12-31T07:56:28+00:00",
+          "exit": 1,
+          "log_sha256": "6a962de8b3f24fb65de2fc98f0abde4b0516a2267f89fcbd7d77313df5290587",
+          "argfile_sha256": "3ee7e3f3f87924aac23cdda7ccf70bb38885817f9961ede52ab49c602601e35d"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 110/11366 outcomes=110 states=110 events=110"
+        ]
+      },
+      "negative-continue/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2134-lookahead/negative-continue/compile/candidate.jar": "044e4a5ad1592884571b357b654f495bc050fe663a6d4cabdd3d3c469c670b4a",
+          ".analysis/tmp-r2134-lookahead/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/negative-continue/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/negative-continue/check",
+          "start_utc": "2026-12-31T07:56:16+00:00",
+          "end_utc": "2026-12-31T07:56:18+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "60c197308e7ef5510a7b13c69994726819612bf6f3fa26b09594308d977e3798"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/negative-continue/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/negative-continue/check",
+          "start_utc": "2026-12-31T07:56:18+00:00",
+          "end_utc": "2026-12-31T07:56:19+00:00",
+          "exit": 1,
+          "log_sha256": "de0c6b29a5c7273a9dcb14912c3b09f2d2a8bc4d7098b214e5d6a1b9ff07c18e",
+          "argfile_sha256": "bdc32fa857b1ba8e3a3368d34b20903f5f0566e8eb967aa8d170407b3e3c49f0"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 6533/11366 outcomes=0 states=0 events=6533"
+        ]
+      },
+      "negative-distance/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2134-lookahead/negative-distance/compile/candidate.jar": "4b3f69267faa960d97b661220e4e67357b4c40be7338ba09b24abd4f4cb5d267",
+          ".analysis/tmp-r2134-lookahead/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/negative-distance/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/negative-distance/check",
+          "start_utc": "2026-12-31T07:56:07+00:00",
+          "end_utc": "2026-12-31T07:56:09+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "c965718915955c93c62c0564129649caf0c6665041a7362907b7581da63eb9b2"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/negative-distance/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/negative-distance/check",
+          "start_utc": "2026-12-31T07:56:09+00:00",
+          "end_utc": "2026-12-31T07:56:10+00:00",
+          "exit": 1,
+          "log_sha256": "a3d34e04ced191289086e0d831564fc855cbe5042c407599cbdd0bfbf96ee090",
+          "argfile_sha256": "2373b80a62ba82f055992a8d5427e446bb9516b5ac7c34c5020060c48e2b1fad"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 33/11366 outcomes=32 states=33 events=33"
+        ]
+      },
+      "negative-entity/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2134-lookahead/negative-entity/compile/candidate.jar": "9e598ef94d575e01839b67718d97bf7130ae3df65834de29607e8f17f8c05032",
+          ".analysis/tmp-r2134-lookahead/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/negative-entity/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/negative-entity/check",
+          "start_utc": "2026-12-31T07:56:33+00:00",
+          "end_utc": "2026-12-31T07:56:36+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "d1ab2aac31d19cb9cd9a7c46fe15d4eff5a631d5ac6ecde002b7f00c54377893"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/negative-entity/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/negative-entity/check",
+          "start_utc": "2026-12-31T07:56:36+00:00",
+          "end_utc": "2026-12-31T07:56:37+00:00",
+          "exit": 1,
+          "log_sha256": "b362bcf6065ea370c8d8e62beabe2076e2f37d0b828fa1ff68eab2f35f9adb9a",
+          "argfile_sha256": "12c62e86e7e1fb1b1fe7fa815a9608120e0992cb8b272c871be4cb7f0f3434f0"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 248/11366 outcomes=0 states=0 events=248"
+        ]
+      },
+      "negative-near/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2134-lookahead/negative-near/compile/candidate.jar": "ded488940cbf08dbe1ca3a951d751b4c5b455ee4dad7bd61795dbc218dfc5f98",
+          ".analysis/tmp-r2134-lookahead/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/negative-near/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/negative-near/check",
+          "start_utc": "2026-12-31T07:55:58+00:00",
+          "end_utc": "2026-12-31T07:56:00+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "69debb48584e7b684b2709b7f5a11da645c767c9872798608ebd4035e8cfc256"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2134-lookahead/negative-near/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead/negative-near/check",
+          "start_utc": "2026-12-31T07:56:00+00:00",
+          "end_utc": "2026-12-31T07:56:02+00:00",
+          "exit": 1,
+          "log_sha256": "9a92181b1e4af73f5341032a1921ef79584399d3fae30bc164a9d3b20ee18a90",
+          "argfile_sha256": "d2e5619a17823333f5eadcc0d8fb2cee6d9423c2e472c3b4b3cf95033a350a8f"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 60/11366 outcomes=12 states=14 events=60"
+        ]
+      }
+    },
+    "gate": {
+      "id": "r2134-lookahead",
+      "edits": {
+        "polinex-src/src/main/java/me/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll.java": {
+          "before": "4f6d0c8d523d5f10c5f810aaf17cfb7f5c06e8fe180845f3baa594d1a64aa81e",
+          "after": "1ac725c76a86265975eae95db48804855122b41e1f3ae8711407b0e689687369"
+        }
+      },
+      "working_src": {
+        "head": "b7da2f93f9a49574839892b77ff052523b223d17",
+        "source_sha256": "d24b4534268581af2dc197ef252e7bec58bdfa47df9f8416bcfce291ee7b13c3",
+        "source_files": 1524,
+        "java_files": 1398
+      },
+      "javac": {
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ],
+        "cwd": ".",
+        "start_utc": "2026-12-31T07:56:55+00:00",
+        "end_utc": "2026-12-31T07:57:30+00:00",
+        "exit": 0,
+        "log_sha256": "036956eb38617fe36db584d2801ed5c6c6b1e3aba4e12e2356dd30745790d94a"
+      },
+      "gradle": {
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "cwd": "polinex-src",
+        "start_utc": "2026-12-31T07:57:31+00:00",
+        "end_utc": "2026-12-31T07:58:37+00:00",
+        "exit": 0,
+        "log_sha256": "f4daf64dceb103048a0ccd27578e547f01176c54bef7b4773eedeb1412ddaf8d",
+        "jar_sha256": "ea082cad377236eb4348fb25af3b459cea87eb042f58724c04c85568e57430aa"
+      },
+      "suite": {
+        "command": [
+          "$PYTHON/python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          ".analysis/verify_suite.py",
+          "r2134-lookahead-gate",
+          "--jobs",
+          "6",
+          "--require-overlap",
+          "6",
+          "--cache-probes"
+        ],
+        "cwd": ".",
+        "start_utc": "2026-12-31T07:56:53+00:00",
+        "end_utc": "2026-12-31T08:03:22+00:00",
+        "exit": 0,
+        "log_sha256": "fec5a43a50f71df1a8c4e62dcae5bd9a8160188cc96857f6ef7065d60bbd93d3"
+      },
+      "suite_record_sha256": "962d02c139e9a2d3487db53193e8fcb190e3f30ee6fe14edba254b61a0f110ae",
+      "passed": 665,
+      "failed": 0,
+      "probe": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          "polinex-src/build/libs/polinex-1.0.0.jar": "ea082cad377236eb4348fb25af3b459cea87eb042f58724c04c85568e57430aa",
+          ".analysis/evidence/restore/ore/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2134-lookahead-gate/suite/walk-lookahead/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead-gate/suite/walk-lookahead",
+          "start_utc": "2026-12-31T08:01:43+00:00",
+          "end_utc": "2026-12-31T08:01:47+00:00",
+          "exit": 0,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "argfile_sha256": "a7dcc245a8d46e9e8a978a8e489a990a6c4613d6275beb77b22bffa5a04a6a1c"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2134-lookahead-gate/suite/walk-lookahead/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2134-lookahead-gate/suite/walk-lookahead",
+          "start_utc": "2026-12-31T08:01:47+00:00",
+          "end_utc": "2026-12-31T08:01:50+00:00",
+          "exit": 0,
+          "log_sha256": "48e8007c1b73b7d6e79c4c4d9169ea32b50ca9743c4f982606d2cc641489346c",
+          "argfile_sha256": "2726704d2280ad47e6ad7b509e94eacaedf03a8bcd85c8f7e6cdc0bd6371fe78"
+        },
+        "pass": true,
+        "excerpt": [
+          "PASS 11366 lookahead cases with entity, visibility, distance, cache, invalid input and exception traces"
+        ]
+      }
+    }
+  },
+  "tick": {
+    "original": {
+      "owner": "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll",
+      "members": [
+        [
+          "a",
+          "(Lme/octo/client/events/impl/llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII;)V"
+        ],
+        [
+          "e",
+          "()Z"
+        ],
+        [
+          "g",
+          "(Ljava/util/List;)Z"
+        ]
+      ],
+      "command": {
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll"
+        ],
+        "cwd": ".",
+        "start_utc": "2026-12-31T07:40:17+00:00",
+        "end_utc": "2026-12-31T07:40:18+00:00",
+        "exit": 0,
+        "log_sha256": "07c8411e82b9b5569bf1018dc0cc66ad5bec4630c9146d5f4b8a9bf431b6523e"
+      }
+    },
+    "expected": "Return after special action, stop when rotation is disabled or tracked entity is visible and eligible. Final horizontal distance 1.99 clears, 2.00 aims. Check pending refresh, entity fallback, exhaustion and emitted actions.",
+    "scope": "Original and rebuilt tick, entity predicate, exhaustion, distances and two default bridges. Controlled player, movement, time, lookahead and rotation actions. Before the fix, 604 scenes aimed again after clearing. Two independent 3072-scene batches.",
+    "voids": [
+      "old test did not compile due to an overload in the test list",
+      "old2 matched lookup as a look action. Renamed fixture marker before comparisons."
+    ],
+    "comparisons": {
+      "old3": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          "polinex-src/build/libs/polinex-1.0.0.jar": "ea082cad377236eb4348fb25af3b459cea87eb042f58724c04c85568e57430aa",
+          ".analysis/tmp-r2135-tick/p3/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2135-tick/old3/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/old3",
+          "start_utc": "2026-12-31T08:09:03+00:00",
+          "end_utc": "2026-12-31T08:09:05+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "d3789d6ef36b0de6cd5ea234ce2bb2257f4fb7d4bcd5210afbb4d4d38d1c42cb"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2135-tick/old3/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/old3",
+          "start_utc": "2026-12-31T08:09:05+00:00",
+          "end_utc": "2026-12-31T08:09:06+00:00",
+          "exit": 1,
+          "log_sha256": "cb4e448f8956b9529b8b75a31d84fd33968c8f6785269e1cec06b3c26f77a27a",
+          "argfile_sha256": "63db1cb366e204ea7ed0b70487869b34d227d69dbc126eb210efb1dd5d418083"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 5352/13511 outcomes=76 states=234 actions=5292 aimAfterClear=604"
+        ]
+      },
+      "paired": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2135-tick/compile/candidate.jar": "2e37ee11cb73f011a4bc5e991999862d6e9901ed214a36109ea6d14eff062479",
+          ".analysis/tmp-r2135-tick/p3/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2135-tick/paired/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/paired",
+          "start_utc": "2026-12-31T08:09:14+00:00",
+          "end_utc": "2026-12-31T08:09:16+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "945396d1da949416d72df1e8bcd385a2c5d6401e8eb3655e551d179444af3ae0"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2135-tick/paired/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/paired",
+          "start_utc": "2026-12-31T08:09:16+00:00",
+          "end_utc": "2026-12-31T08:09:17+00:00",
+          "exit": 0,
+          "log_sha256": "368b35fa4151b2fa8f8f9dc86ee3d46e7d3f9b069c0407bafcc6c7ec6583f68a",
+          "argfile_sha256": "0819539afc4e3975282af5197cb1750d52d4c0b51dc69e69e26f59725de394a1"
+        },
+        "pass": true,
+        "excerpt": [
+          "PASS 13511 WALK tick checks for rotation, special nodes, timeouts, control flow, nulls, entity and cursor predicates"
+        ]
+      },
+      "negative-action/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2135-tick/negative-action/compile/candidate.jar": "63271b5bf2625e8b6340d0c8171f9a05f4df30b5bf903f7d381846bdd06d41f7",
+          ".analysis/tmp-r2135-tick/p3/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-action/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-action/check",
+          "start_utc": "2026-12-31T08:09:48+00:00",
+          "end_utc": "2026-12-31T08:09:49+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "e141f63ef402a4e7e87f5693f54c0cfb0fdd32241483331465328465141a8d04"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-action/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-action/check",
+          "start_utc": "2026-12-31T08:09:49+00:00",
+          "end_utc": "2026-12-31T08:09:50+00:00",
+          "exit": 1,
+          "log_sha256": "b6d7f11120af09457194e3536f9d62c75668f6a9c37327ec13e70e0d4b33fbff",
+          "argfile_sha256": "101d49a17a9671dc1fd8a73c92fe82bbe5b4e24516963e080a3a9c56df2d2e72"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 667/13511 outcomes=0 states=211 actions=667 aimAfterClear=0"
+        ]
+      },
+      "negative-direct/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2135-tick/negative-direct/compile/candidate.jar": "6d819b6d6693196a04d66f47766f7ee90bd332fee656db63c1f524b4543f4651",
+          ".analysis/tmp-r2135-tick/p3/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-direct/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-direct/check",
+          "start_utc": "2026-12-31T08:09:41+00:00",
+          "end_utc": "2026-12-31T08:09:43+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "d2b680558b9199eaa8f91525832d1ba03f68414717eb58c4c5a53f9d952aaaba"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-direct/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-direct/check",
+          "start_utc": "2026-12-31T08:09:43+00:00",
+          "end_utc": "2026-12-31T08:09:44+00:00",
+          "exit": 1,
+          "log_sha256": "c9df89cf0bce8c8b2718d6bf4d7e508847d1565f1339df50424e7565a23d1a69",
+          "argfile_sha256": "47c54cca98abd7533f380bf0e51071b700c3bc24a432e8d01def5c02d1c85fb6"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 148/13511 outcomes=0 states=0 actions=148 aimAfterClear=148"
+        ]
+      },
+      "negative-fallback/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2135-tick/negative-fallback/compile/candidate.jar": "1c6f7fdbacdad912e56167fe3816d38cabc8811c78b0f09a3672e6d1c7b795db",
+          ".analysis/tmp-r2135-tick/p3/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-fallback/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-fallback/check",
+          "start_utc": "2026-12-31T08:09:54+00:00",
+          "end_utc": "2026-12-31T08:09:55+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "2df4265c9036e990bcafb566fe9cd8bbb3fed30a2a7b538a8e6052630b39bf46"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-fallback/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-fallback/check",
+          "start_utc": "2026-12-31T08:09:55+00:00",
+          "end_utc": "2026-12-31T08:09:56+00:00",
+          "exit": 1,
+          "log_sha256": "bac4c1b2e96f8c87f4771f0c70f9d8746c6a96516d893488de36af609437a756",
+          "argfile_sha256": "1af8337a45acd417181427d784833929a4d92991126df6e7169653c458e2e7eb"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 112/13511 outcomes=0 states=21 actions=112 aimAfterClear=0"
+        ]
+      },
+      "negative-guard/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2135-tick/negative-guard/compile/candidate.jar": "f0ff997c90445c050d67b20d8319a135eded41b74f864cdb24a4ccc7a3c9e687",
+          ".analysis/tmp-r2135-tick/p3/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-guard/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-guard/check",
+          "start_utc": "2026-12-31T08:10:00+00:00",
+          "end_utc": "2026-12-31T08:10:01+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "c3dba688d6ae65d43f760e58f150a0f78564695192b28294b5600b0f26702a7e"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-guard/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-guard/check",
+          "start_utc": "2026-12-31T08:10:01+00:00",
+          "end_utc": "2026-12-31T08:10:02+00:00",
+          "exit": 1,
+          "log_sha256": "12512b5a95277cea0eb923a0f4f64b9bb2baecd582d64a2169216569a819ad5f",
+          "argfile_sha256": "6ff395995dcc39fe9f7ae68a09833dcd4c96864e4730776b64e2c00844fd9e09"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 64/13511 outcomes=0 states=0 actions=64 aimAfterClear=0"
+        ]
+      },
+      "negative-last/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2135-tick/negative-last/compile/candidate.jar": "711363962d260463ee86920cc6aa3907b6e2b601bb5581038ded511f8395fab9",
+          ".analysis/tmp-r2135-tick/p3/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-last/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-last/check",
+          "start_utc": "2026-12-31T08:09:30+00:00",
+          "end_utc": "2026-12-31T08:09:31+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "b0108d5e981be5980999d517157b411d3e8aad21e84365734176807093020e6d"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-last/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-last/check",
+          "start_utc": "2026-12-31T08:09:31+00:00",
+          "end_utc": "2026-12-31T08:09:33+00:00",
+          "exit": 1,
+          "log_sha256": "992e42292cf01cf113ca11391b17342337e255897a05fc56f7222f300d27f9dd",
+          "argfile_sha256": "51ca3f6306aba8cf61de5ed7c64f7e89c1e02f8f80bcc50028c407b36860828f"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 313/13511 outcomes=0 states=0 actions=313 aimAfterClear=313"
+        ]
+      },
+      "negative-route/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2135-tick/negative-route/compile/candidate.jar": "f24ca43e2c09f7b41d005ee85c8e75ad8988e9400d0a054af815ac344026b1a4",
+          ".analysis/tmp-r2135-tick/p3/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-route/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-route/check",
+          "start_utc": "2026-12-31T08:09:36+00:00",
+          "end_utc": "2026-12-31T08:09:37+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "88d83344492bcc51de2fd4fa20b752a1a1991d70217a93ba8dd556954aceacb2"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2135-tick/negative-route/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick/negative-route/check",
+          "start_utc": "2026-12-31T08:09:37+00:00",
+          "end_utc": "2026-12-31T08:09:38+00:00",
+          "exit": 1,
+          "log_sha256": "7897c5e2918b2b1aa1779f93cf61b9c2dcb18e8bc6b1434eb49291db5ef76fda",
+          "argfile_sha256": "cb813a84feb3713d905cafb4fc1bddf5f20d17bdfecbee2bc58fb93089db32fd"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" java.lang.AssertionError: differences 132/13511 outcomes=0 states=0 actions=132 aimAfterClear=100"
+        ]
+      }
+    },
+    "gate": {
+      "id": "r2135-tick",
+      "edits": {
+        "polinex-src/src/main/java/me/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll.java": {
+          "before": "1ac725c76a86265975eae95db48804855122b41e1f3ae8711407b0e689687369",
+          "after": "e1e76f080fb5a49567d7fa7ba47ac261a034441db308c970b426c47fbddc8117"
+        }
+      },
+      "working_src": {
+        "head": "b7da2f93f9a49574839892b77ff052523b223d17",
+        "source_sha256": "6f53f9424a618a52b94625e15825911a62d1b6d633f8a89098bedc92fb37f058",
+        "source_files": 1524,
+        "java_files": 1398
+      },
+      "javac": {
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ],
+        "cwd": ".",
+        "start_utc": "2026-12-31T08:10:27+00:00",
+        "end_utc": "2026-12-31T08:10:49+00:00",
+        "exit": 0,
+        "log_sha256": "67091f183c19bef7d52feb38ec7b68d7cb74b2168b76259abed488a46dd7f19a"
+      },
+      "gradle": {
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "cwd": "polinex-src",
+        "start_utc": "2026-12-31T08:10:50+00:00",
+        "end_utc": "2026-12-31T08:11:30+00:00",
+        "exit": 0,
+        "log_sha256": "0d45ff408917bb44ea9c70b5e2b1fb5c5a22b1aafdb49d55bc4595759ae80bcd",
+        "jar_sha256": "2288a22e97aad86a408fd4d9778f7dc173828ac3fd849f2cf0b158b001a7f18f"
+      },
+      "suite": {
+        "command": [
+          "$PYTHON/python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          ".analysis/verify_suite.py",
+          "r2135-tick-gate",
+          "--jobs",
+          "6",
+          "--require-overlap",
+          "6",
+          "--cache-probes"
+        ],
+        "cwd": ".",
+        "start_utc": "2026-12-31T08:10:26+00:00",
+        "end_utc": "2026-12-31T08:14:57+00:00",
+        "exit": 0,
+        "log_sha256": "17ecab008b6921df16ea3a1d4cb2893fb305f1ee97f9af2abc613c9e64bce2ac"
+      },
+      "suite_record_sha256": "f723e777692552cd59cb4aff0dd8ab894ffffcd6f92637618ccd9d511a6bf6de",
+      "passed": 666,
+      "failed": 0,
+      "probe": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          "polinex-src/build/libs/polinex-1.0.0.jar": "2288a22e97aad86a408fd4d9778f7dc173828ac3fd849f2cf0b158b001a7f18f",
+          ".analysis/evidence/restore/ore/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2135-tick-gate/suite/walk-tick-rotation/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick-gate/suite/walk-tick-rotation",
+          "start_utc": "2026-12-31T08:13:45+00:00",
+          "end_utc": "2026-12-31T08:13:48+00:00",
+          "exit": 0,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "argfile_sha256": "3ee99af6c12ed6179471a6ebfe1fe699aef30a346fbf97f7ca81ef076d1699c9"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2135-tick-gate/suite/walk-tick-rotation/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2135-tick-gate/suite/walk-tick-rotation",
+          "start_utc": "2026-12-31T08:13:48+00:00",
+          "end_utc": "2026-12-31T08:13:51+00:00",
+          "exit": 0,
+          "log_sha256": "8df0a80ab7985229dabafde9887318399f5705726103a3d4db926dc6722ddf2b",
+          "argfile_sha256": "c385a4d40039e664eed45dfba0b6d5dd576e6476d4e43dcd2d8b643a530ba0a4"
+        },
+        "pass": true,
+        "excerpt": [
+          "PASS 13511 WALK tick checks for rotation, special nodes, timeouts, control flow, nulls, entity and cursor predicates"
+        ]
+      }
+    }
+  },
+  "snow": {
+    "original": {
+      "owner": "me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI",
+      "name": "g",
+      "descriptor": "(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/Vec3;",
+      "indexMethods": {
+        "49096": [
+          "me/octo/client/utils/player/pathfinder/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll",
+          "a",
+          "([JDDZ)Ljava/util/List;"
+        ],
+        "50017": [
+          "me/octo/client/utils/player/pathfinder/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll",
+          "a",
+          "([JDDLnet/minecraft/client/multiplayer/ClientLevel;)Ljava/util/List;"
+        ],
+        "24736": [
+          "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+          "a",
+          "(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/core/BlockPos;"
+        ],
+        "49461": [
+          "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+          "a",
+          "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;)B"
+        ]
+      }
+    },
+    "expected": "The shape of one snow layer reaches 1/8, but the point is at y+(layers-1)/8. A one-to-six layer rise is 0.625, producing WALK then JUMP. Center on one layer with an overhead stone and two layers east chooses the western stone, not the eastern snow.",
+    "scope": "Real MC 26.1.2 block states, shapes, collisions, eight heights, packed positions, route point constructor and enum, nearest support and path conversion with smoothing disabled. Fixture-backed BlockGetter and chunk storage. Two batches of 256 paths. Old code changed 3 targets and 57 action sequences.",
+    "voids": [
+      "old1 assumed an unobfuscated values() method. Read the enum fields by ordinal for both archives."
+    ],
+    "comparisons": {
+      "old3": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          "polinex-src/build/libs/polinex-1.0.0.jar": "2288a22e97aad86a408fd4d9778f7dc173828ac3fd849f2cf0b158b001a7f18f",
+          ".analysis/tmp-r2136-snow/p3/SnowRouteProbe.java": "bcf419bd702f09133539e016d51125fd258fd3a7f94b131cdc41d179e1566c6f",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2136-snow/old3/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/old3",
+          "start_utc": "2026-12-31T08:19:45+00:00",
+          "end_utc": "2026-12-31T08:19:47+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "a166f034379b51b916e00a94a333f2b1aab0bedbc945a0d47634c1deee6d0d51"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow/old3/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/old3",
+          "start_utc": "2026-12-31T08:19:47+00:00",
+          "end_utc": "2026-12-31T08:19:51+00:00",
+          "exit": 1,
+          "log_sha256": "5def11d0894090ae55b5bef4f3181d95f8387c21b63bc25b960ea6e4f61a51e4",
+          "argfile_sha256": "3b193ac65546bfdf1c07e63ce0a0d53eb465ce4c1e1f241fdbab505eeadbd6a8"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" [16:19:51] [main/INFO]: [STDERR]: java.lang.AssertionError: differences 1824/2213 outcomes=531 changedTargets=3 changedActions=57"
+        ]
+      },
+      "paired3": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2136-snow/compile/candidate.jar": "5eb3f6d5be2e60efdcd4b16b998d801c3a16b8717d9b89d83f80581893d6bcc1",
+          ".analysis/tmp-r2136-snow/p3/SnowRouteProbe.java": "bcf419bd702f09133539e016d51125fd258fd3a7f94b131cdc41d179e1566c6f",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2136-snow/paired3/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/paired3",
+          "start_utc": "2026-12-31T08:19:28+00:00",
+          "end_utc": "2026-12-31T08:19:29+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "295ee2134bea0dd65e3c8b7506854a660b00c7cbb44491ab7a8615487a61fadf"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow/paired3/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/paired3",
+          "start_utc": "2026-12-31T08:19:29+00:00",
+          "end_utc": "2026-12-31T08:19:34+00:00",
+          "exit": 0,
+          "log_sha256": "65b548cb646171383da866eff0d620671ddc2880134d697d528a86604628e4d8",
+          "argfile_sha256": "e659c998220c4eb7c9c0579b82888ca4ad3f076a2da02704d712c2bc3ee56d74"
+        },
+        "pass": true,
+        "excerpt": [
+          "PASS 2213 snow layers, shapes, collision, nearest support and path action comparisons using real block states"
+        ]
+      },
+      "negative-single/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2136-snow/negative-single/compile/candidate.jar": "a034112457d6407c4353dd29e1b186b1f5c7b559e5763e20223f7c67ed7e92b1",
+          ".analysis/tmp-r2136-snow/p3/SnowRouteProbe.java": "bcf419bd702f09133539e016d51125fd258fd3a7f94b131cdc41d179e1566c6f",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2136-snow/negative-single/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/negative-single/check",
+          "start_utc": "2026-12-31T08:19:54+00:00",
+          "end_utc": "2026-12-31T08:19:56+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "b72e57610fa432e099d1c3034042c87b9bfa118342bab7ed341345e262543de7"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow/negative-single/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/negative-single/check",
+          "start_utc": "2026-12-31T08:19:56+00:00",
+          "end_utc": "2026-12-31T08:20:00+00:00",
+          "exit": 1,
+          "log_sha256": "f9c23109e24479d30dc39177f0a59bbe61a96b85d19c711507f325b174a2f997",
+          "argfile_sha256": "41a0dc3e0f35b07a9e43e436233ce28d46d1d2a04516fb959287afcf902fa630"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" [16:20:00] [main/INFO]: [STDERR]: java.lang.AssertionError: differences 1823/2213 outcomes=530 changedTargets=3 changedActions=57"
+        ]
+      },
+      "negative-layer/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2136-snow/negative-layer/compile/candidate.jar": "d06318849f8a03ac38a4bdc00c05d4a7f252b56e33b777b1927c539ee04203f8",
+          ".analysis/tmp-r2136-snow/p3/SnowRouteProbe.java": "bcf419bd702f09133539e016d51125fd258fd3a7f94b131cdc41d179e1566c6f",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2136-snow/negative-layer/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/negative-layer/check",
+          "start_utc": "2026-12-31T08:20:03+00:00",
+          "end_utc": "2026-12-31T08:20:04+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "d8893922581cf2565b7fbdfb7f16bdf64ead0290d8c276b00640573ae12105d8"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow/negative-layer/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/negative-layer/check",
+          "start_utc": "2026-12-31T08:20:04+00:00",
+          "end_utc": "2026-12-31T08:20:09+00:00",
+          "exit": 1,
+          "log_sha256": "757161bc409990aed00617998529b763a3e0432cc0d781965eda9347579b8565",
+          "argfile_sha256": "f07f64970bffb4ee6bce825748085e799fd9dcb2f6d7fc9c159690484b223b20"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" [16:20:09] [main/INFO]: [STDERR]: java.lang.AssertionError: differences 1605/2213 outcomes=1605 changedTargets=9 changedActions=262"
+        ]
+      },
+      "negative-empty/check": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          ".analysis/tmp-r2136-snow/negative-empty/compile/candidate.jar": "944f770064bb8e0a7c27789f1c91fe77401ffcff71691dfab691ac1158a6c4ea",
+          ".analysis/tmp-r2136-snow/p3/SnowRouteProbe.java": "bcf419bd702f09133539e016d51125fd258fd3a7f94b131cdc41d179e1566c6f",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2136-snow/negative-empty/check/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/negative-empty/check",
+          "start_utc": "2026-12-31T08:20:12+00:00",
+          "end_utc": "2026-12-31T08:20:13+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "argfile_sha256": "937874d1b8f6b8cddb766421836df0d2207ccd0aaa94308c631fe70eb1680c6f"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow/negative-empty/check/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/negative-empty/check",
+          "start_utc": "2026-12-31T08:20:13+00:00",
+          "end_utc": "2026-12-31T08:20:18+00:00",
+          "exit": 1,
+          "log_sha256": "298e46cc20adeba9ea33edb5104b3e17020cd817d747b60a9b0bf63ad41ff802",
+          "argfile_sha256": "e03975e7ba90fbf3729ac23ff0b46255863b7639ee38af6c88b7446e8ad8e9ae"
+        },
+        "pass": false,
+        "excerpt": [
+          "Exception in thread \"main\" [16:20:18] [main/INFO]: [STDERR]: java.lang.AssertionError: differences 2/2213 outcomes=2 changedTargets=0 changedActions=0"
+        ]
+      }
+    },
+    "gate": {
+      "id": "r2136-snow",
+      "edits": {
+        "polinex-src/src/main/java/me/octo/client/utils/lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.java": {
+          "before": "2502bd34c67f3d9a836c5723f53f2ca5998c7c1b8a21c370f414ac81704fb6ba",
+          "after": "71c8a2bd09becb92925b99317d098b763a188bd0a496121cc8139270211dd5de"
+        }
+      },
+      "working_src": {
+        "head": "b7da2f93f9a49574839892b77ff052523b223d17",
+        "source_sha256": "cd4b7207fb5dd2c2a5f8aa7e8b6e30fd397effec92e7442ed913356af6a4cd60",
+        "source_files": 1524,
+        "java_files": 1398
+      },
+      "javac": {
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ],
+        "cwd": ".",
+        "start_utc": "2026-12-31T08:22:08+00:00",
+        "end_utc": "2026-12-31T08:22:38+00:00",
+        "exit": 0,
+        "log_sha256": "b3c26954f3cf8adb5ce9c1ab7340039c3ff07a2cddf9f50600fd502f466e9b04"
+      },
+      "gradle": {
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "cwd": "polinex-src",
+        "start_utc": "2026-12-31T08:22:39+00:00",
+        "end_utc": "2026-12-31T08:23:43+00:00",
+        "exit": 0,
+        "log_sha256": "56abedfd3eeafe0e1acc1740fc3ac187eb13fe1b1a81a1daba9553675cde256d",
+        "jar_sha256": "71e3bcab835c71fe71aca92b1522bd1a25c112edb2d8543468ab81f7d33dc237"
+      },
+      "suite": {
+        "command": [
+          "$PYTHON/python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          ".analysis/verify_suite.py",
+          "r2136-snow-gate",
+          "--jobs",
+          "6",
+          "--require-overlap",
+          "6",
+          "--cache-probes"
+        ],
+        "cwd": ".",
+        "start_utc": "2026-12-31T08:22:06+00:00",
+        "end_utc": "2026-12-31T08:30:06+00:00",
+        "exit": 0,
+        "log_sha256": "0dc99b4ed6d8a542de435ae6a2051f02cef57945710550a59901e47739d54a73"
+      },
+      "suite_record_sha256": "e349967fae9fc0913dd5e7cf65d2566e9412990298efb4e3a85f60cbfa3a2322",
+      "passed": 667,
+      "failed": 0,
+      "probe": {
+        "sha256": {
+          ".analysis/me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+          "polinex-src/build/libs/polinex-1.0.0.jar": "71e3bcab835c71fe71aca92b1522bd1a25c112edb2d8543468ab81f7d33dc237",
+          ".analysis/evidence/restore/ore/SnowRouteProbe.java": "bcf419bd702f09133539e016d51125fd258fd3a7f94b131cdc41d179e1566c6f",
+          ".analysis/cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+          ".analysis/verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+        },
+        "compile": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "-J-Duser.language=en",
+            "@$ROOT/.analysis/tmp-r2136-snow-gate/suite/snow-route/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow-gate/suite/snow-route",
+          "start_utc": "2026-12-31T08:27:55+00:00",
+          "end_utc": "2026-12-31T08:28:01+00:00",
+          "exit": 0,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "argfile_sha256": "0c7842c966ec76c46b3e057ef5de08a25b1785f1fc1580006e9577cc5637a6ac"
+        },
+        "compare": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow-gate/suite/snow-route/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow-gate/suite/snow-route",
+          "start_utc": "2026-12-31T08:28:02+00:00",
+          "end_utc": "2026-12-31T08:28:18+00:00",
+          "exit": 0,
+          "log_sha256": "19fa88b542d39d808e9cf91b15a3c558184e09b3009a7e58449fdb6e7e85e1c4",
+          "argfile_sha256": "b8f299071dab23e78582f9ffb98749d82a7b5a91142089b062fb35c6f6963d38"
+        },
+        "pass": true,
+        "excerpt": [
+          "PASS 2213 snow layers, shapes, collision, nearest support and path action comparisons using real block states"
+        ]
+      }
+    }
+  },
+  "graph": {
+    "snapshot": {
+      "original": {
+        "classes": 46,
+        "methods": 615,
+        "invocations": 5072,
+        "internal": 1314,
+        "external_invocation_sites": 384,
+        "external_calling_methods": 127,
+        "grid_family_classes": 6,
+        "grid_external_sites": 0
+      },
+      "rebuilt": {
+        "classes": 46,
+        "methods": 628,
+        "invocations": 4943,
+        "internal": 1164,
+        "external_invocation_sites": 386,
+        "external_calling_methods": 126,
+        "grid_family_classes": 6,
+        "grid_external_sites": 0
+      },
+      "scope": "Owner prefix me/octo/client/utils/player/pathfinder/ only. Bytecode invoke and LambdaMetafactory edges from other packages. No virtual target expansion, reflection, class initialization edges, event registration or native internals.",
+      "missing_exact_sites": 4,
+      "added_exact_sites": 6,
+      "duplicates": {
+        "me/octo/client/Polinex.$jnicClinit()V": [
+          "4360",
+          "4361"
+        ],
+        "me/octo/client/Polinex.$jnicLoader()V": [
+          "4361",
+          "4361"
+        ]
+      }
+    },
+    "index": {
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Dstdout.encoding=UTF-8",
+        "-Xmx512m",
+        "$ROOT/polinex-src/tools/RecoveryIndex.java",
+        "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+        "$ROOT/.analysis/tmp-r2136-sync/index"
+      ],
+      "cwd": ".",
+      "start_utc": "2026-12-31T08:33:35+00:00",
+      "end_utc": "2026-12-31T08:33:42+00:00",
+      "exit": 0,
+      "log_sha256": "90e81201269b82462588050ad9db4a0ca6002f2f959bb4ce0a5496c49bb0447c"
+    },
+    "table_sha256": "c3e96c452a5ec8d07cda761f06bbe6e5198f5ecdedb690c35e1ed06ee2c8e9ee",
+    "prior_table_sha256": "9cb3a804e092ee38467e0e6c0200c0c1b38bb77d0e070ed92e6b33df9a063f49",
+    "limits": "Eight differences in call counts. Alternate control flow and enum initialization require separate evidence."
+  },
+  "client": {
+    "portable_build_check": {
+      "started": "2026-12-31T08:33:11+00:00",
+      "tag": "r2136-snow-release",
+      "source_gate": "r2136-snow-gate",
+      "public_build": "default-r2136",
+      "expected": [
+        "SNOW-WORLD vanilla outline=0.125 emptyCollision=true",
+        "SNOW-WORLD centers=8 heights=8",
+        "SNOW-WORLD nearest=9,126,71 repeated=true",
+        "SNOW-WORLD path=WALK,JUMP delta=0.625",
+        "SNOW-WORLD PASS"
+      ],
+      "archive": "85f92f40b7672a1f4eaf4b21b261cb24f1acaac39b6ade24150ea83e9c51cbb8",
+      "source": "d76002e990f6d628ee3ac96a72ffc87360378f0840babe49b059d8fcd9bfb4e8",
+      "fixture": "86e55f1509a778c30e103ba14ebc2f1b97ae703d5ba07ce8e9409e3a86cf6da4",
+      "command": [
+        "$ROOT/.analysis/q36/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "-I",
+        "$ROOT/.analysis/tmp-r2136-snow-release/public.init.gradle",
+        "runClient",
+        "-x",
+        "compileJava",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ],
+      "init": "a2ada28d114fa9f3c7d7efe223b42c4bf40b2da9dd5936abd363fa10d970a784",
+      "dependencies": true,
+      "ended": "2026-12-31T08:33:35+00:00",
+      "exit": 1,
+      "timed_out": false,
+      "log_sha256": "f436731f93c9c43adc0eb75edac0b001d7f1d6dd9f950a1bbffde81f0462be9a",
+      "stable": true,
+      "lines": [],
+      "null_output": false,
+      "saved": false,
+      "integrated": false,
+      "success": false,
+      "pass": false
+    },
+    "first_attempt": "VOID. Gradle finalized internalClasspath before the fixture could configure it. No client started.",
+    "release_with_declared_dependencies": {
+      "started": "2026-12-31T08:34:16+00:00",
+      "tag": "r2136-snow-release2",
+      "source_gate": "r2136-snow-gate",
+      "public_build": "default-r2136",
+      "expected": [
+        "SNOW-WORLD vanilla outline=0.125 emptyCollision=true",
+        "SNOW-WORLD centers=8 heights=8",
+        "SNOW-WORLD nearest=9,126,71 repeated=true",
+        "SNOW-WORLD path=WALK,JUMP delta=0.625",
+        "SNOW-WORLD PASS"
+      ],
+      "archive": "85f92f40b7672a1f4eaf4b21b261cb24f1acaac39b6ade24150ea83e9c51cbb8",
+      "source": "d76002e990f6d628ee3ac96a72ffc87360378f0840babe49b059d8fcd9bfb4e8",
+      "fixture": "c13168a562d44901d6f4cc7908879906981905cdca6f058375e8aa5edfa30248",
+      "command": [
+        "$ROOT/.analysis/q36/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "-I",
+        "$ROOT/.analysis/tmp-r2136-snow-release2/public.init.gradle",
+        "runClient",
+        "-x",
+        "compileJava",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ],
+      "init": "aee8591d5231639df1080f62d05df25bc80768856f420804a3f69053aa4a9743",
+      "dependencies": true,
+      "ended": "2026-12-31T08:34:57+00:00",
+      "exit": 1,
+      "timed_out": false,
+      "log_sha256": "d3d22046ad2767c7af61ef8eac61cb6eaa2f0cb157e02d64c17ced764b31268b",
+      "stable": true,
+      "cp_sha256": "7b4f909f9f6defc744f2cd1ac1356e5c2fe8ed219f2783de955c9ff6882257bb",
+      "cp_entries": 152,
+      "cp_build_outputs": 0,
+      "dev_deps": true,
+      "lines": [],
+      "null_output": false,
+      "saved": false,
+      "integrated": false,
+      "success": false,
+      "pass": false
+    },
+    "failure": "Polinex.onInitialize -> d -> module initialization -> me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.<clinit> -> dev.jnic.PdfVaZ.JNICLoader.<clinit> -> NullPointerException",
+    "scope": "Fresh local profile, mod loaded from the tested release JAR. No project build outputs in the development classpath. The declared dependency jar was present. No business JNI payload. Integrated world was not reached."
+  },
+  "outstanding": [
+    "Full client startup and runtime original comparison",
+    "Normal activation, live terrain and end-to-end completion",
+    "Authorized server login, interaction, disconnect and reconnect"
+  ],
+  "cold_build": {
+    "public_repository": "github.com/mythiclong/PolinexClient-Reborn",
+    "clone": {
+      "command": [
+        "git",
+        "-c",
+        "credential.helper=",
+        "-c",
+        "core.longpaths=true",
+        "clone",
+        "--quiet",
+        "--depth",
+        "1",
+        "--single-branch",
+        "--no-tags",
+        "--branch",
+        "main",
+        "-c",
+        "core.longpaths=true",
+        "$PUBLIC_REPOSITORY",
+        "$ROOT/.analysis/q35"
+      ],
+      "cwd": ".",
+      "start_utc": "2026-12-31T08:01:49+00:00",
+      "end_utc": "2026-12-31T08:11:20+00:00",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "52463419fd781a3fb5a61b75287da1def9ce8ffa",
+      "tree": "3a5627b23f01253911c77ef3cdfafa99735e10fd",
+      "clean": true,
+      "count": 2032
+    },
+    "fresh": {
+      "utc": "2026-12-31T08:11:22+00:00",
+      "java": "25.0.4",
+      "fresh_user_home": true,
+      "fresh_project_cache": true,
+      "gradle_user_home": "q35/home/gradle",
+      "command_wrapper": "d539676c48b596afda64c963ec8f7ee56c7b3fe7e3b81d1dbe2d1a1e3dd9e9f8"
+    },
+    "build": {
+      "command": [
+        "$ROOT/.analysis/q35/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "build",
+        "--no-build-cache",
+        "--max-workers=2",
+        "--no-daemon",
+        "--console=plain",
+        "-Dorg.gradle.jvmargs=-Xmx1500m"
+      ],
+      "cwd": ".analysis/q35/polinex-src",
+      "start_utc": "2026-12-31T08:11:22+00:00",
+      "end_utc": "2026-12-31T08:34:27+00:00",
+      "exit": 0,
+      "log_sha256": "073e9bfbc110630230b7144014008a8f3cea85bd695555fcd386e6c30ac0f74b",
+      "before": {
+        "sha256": "5291f0ffe5084bf6c88ef8174fc18ea4e1a2fddfe143246c99725231de40c66e",
+        "count": 1499
+      },
+      "after": {
+        "sha256": "5291f0ffe5084bf6c88ef8174fc18ea4e1a2fddfe143246c99725231de40c66e",
+        "count": 1499
+      },
+      "jar_sha256": "a77a9f33570c98d15f34bc5f0821c67c0cc2ba53797819efb33cdf2217d5c21e"
+    },
+    "tracked_changes": 0,
+    "git_head_after": "52463419fd781a3fb5a61b75287da1def9ce8ffa",
+    "offline_same_commit_sha256": "a77a9f33570c98d15f34bc5f0821c67c0cc2ba53797819efb33cdf2217d5c21e",
+    "profile": "Windows, JDK 25.0.4, fresh Gradle user home, JVM home, Maven directory, temp and project cache in the new checkout. No dependency seeding. The tracked libs/polinex-deps.jar remains a required input. Snapshot covers polinex-src excluding build and .gradle plus four fixture files. The server and full launch were not part of this build.",
+    "excerpts": [
+      "Welcome to Gradle 9.7.1!",
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "BUILD SUCCESSFUL in 23m 3s",
+      "11 actionable tasks: 11 executed"
+    ],
+    "prior_experiment": {
+      "driver": {
+        "start": "2026-12-31T06:48:20+00:00",
+        "observed_utc": "2026-12-31T07:19:11+00:00",
+        "driver_exit": 1,
+        "timeout": 1800,
+        "command": [
+          ".analysis/q32/polinex-src/gradlew.bat",
+          "-I",
+          "gradle/source.init.gradle",
+          "build",
+          "--no-build-cache",
+          "--max-workers=2",
+          "--no-daemon",
+          "--console=plain",
+          "-Dorg.gradle.jvmargs=-Xmx1500m"
+        ],
+        "actual": "Python TimeoutExpired after 1799.984s for batch file. Wrapper java.exe PID 50236 still running. No verdict until actual process exits.",
+        "wrapper_pid": 50236
+      },
+      "run": {
+        "utc": "2026-12-31T06:48:20+00:00",
+        "java": "25.0.4",
+        "fresh_user_home": true,
+        "fresh_project_cache": true,
+        "gradle_user_home": "q32/home/gradle",
+        "command_wrapper": "d539676c48b596afda64c963ec8f7ee56c7b3fe7e3b81d1dbe2d1a1e3dd9e9f8"
+      },
+      "wrapper_exit": null,
+      "monitor_exit": 1,
+      "monitor_reason": "WaitForExit monitor lost process properties after exit. No exit code available.",
+      "log_sha256": "efe524a33e38543eaff1723e0945e0bd2799903af79feb4cca341f49c18ce527",
+      "log_end_utc": "2026-12-31T08:03:44.208516+00:00",
+      "archive": "555055c8760036c1901bbcbf4fe955933af5d464da847ec79b95541514bec765",
+      "saved_identity": "555055c8760036c1901bbcbf4fe955933af5d464da847ec79b95541514bec765",
+      "lines": [
+        "Downloading services.gradle.org/distributions/gradle-9.7.1-bin.zip",
+        "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+        "compiled Summary[trace=f804fe20ef6a1f10dbb3296f57f6171c36e0b35a0199872c4c67d439045fe764, queries=3840, visible=1867, hidden=1973, chunks=31252, blocks=29378, cleanups=10656]",
+        "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+        "BUILD SUCCESSFUL in 1h 15m 22s",
+        "10 actionable tasks: 10 executed"
+      ],
+      "verdict": "Indeterminate wrapper exit. Build completion and output confirmed independently. Repeat on GitHub clone."
+    }
+  },
+  "release": {
+    "archive": {
+      "classes": 2601,
+      "equal_main_class_entries": true,
+      "different": [],
+      "jar": "85f92f40b7672a1f4eaf4b21b261cb24f1acaac39b6ade24150ea83e9c51cbb8",
+      "vendor": "07979d856121f9cd1d5cf0626f2f60510693fa63b82296830bbcc4f8643cad07",
+      "jnic_payload": false
+    },
+    "profile_tests": {
+      "reference": {
+        "javac": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow/replay/reference/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/replay/reference",
+          "start_utc": "2026-12-31T08:21:13+00:00",
+          "end_utc": "2026-12-31T08:21:16+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "args_sha256": "74e191a202ae7ae2d2dfac6c88a69541d00ba40dbdf45bcdfc1837e0403c5c2a"
+        },
+        "java": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow/replay/reference/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/replay/reference",
+          "start_utc": "2026-12-31T08:21:16+00:00",
+          "end_utc": "2026-12-31T08:21:23+00:00",
+          "exit": 0,
+          "log_sha256": "40fa20050287a442bc993834c8d6fed147a4655add2f04bca16afeb18d9ff591",
+          "args_sha256": "1f91e8e711de3762df3f5a5b67134792d3b92dec7278587922d1daa805c4357a"
+        },
+        "archive": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "sources": {
+          ".analysis/evidence/restore/ore/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+          ".analysis/evidence/restore/ore/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/evidence/restore/ore/SnowRouteProbe.java": "bcf419bd702f09133539e016d51125fd258fd3a7f94b131cdc41d179e1566c6f",
+          ".analysis/evidence/restore/ore/MinerRouteCallbackProbe.java": "30a27ddc337337453a63d9f0f7746b52ec57f8b3ca39c8acaa8a7bde37a1ad18",
+          ".analysis/evidence/restore/ore/WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+          ".analysis/evidence/restore/routes/RouteBoundsProbe.java": "b1e7164d1f77e2dfae580b7c86ef500dafb6ece4a211c9f97277fd4058ccd745",
+          ".analysis/tmp-r2136-snow/replay/RouteRegression.java": "01998e669ed114ce023b765769a58c3f80a6f412c8be18d6ed0dee7705ed8fd4"
+        },
+        "traces": [
+          "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+          "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+          "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+          "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+          "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+          "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c"
+        ]
+      },
+      "candidate": {
+        "javac": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow/replay/candidate/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/replay/candidate",
+          "start_utc": "2026-12-31T08:21:37+00:00",
+          "end_utc": "2026-12-31T08:21:40+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "args_sha256": "b52f595d4a47c15fc347e825e96e7d00bdbc28f0529d908fb659d3c7f57ba93b"
+        },
+        "java": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow/replay/candidate/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/replay/candidate",
+          "start_utc": "2026-12-31T08:21:40+00:00",
+          "end_utc": "2026-12-31T08:21:49+00:00",
+          "exit": 0,
+          "log_sha256": "40fa20050287a442bc993834c8d6fed147a4655add2f04bca16afeb18d9ff591",
+          "args_sha256": "41ec5871cb868b6203fe30a70abd29d406e8a7bc2c743f31d0b9634823925826"
+        },
+        "archive": "5eb3f6d5be2e60efdcd4b16b998d801c3a16b8717d9b89d83f80581893d6bcc1",
+        "sources": {
+          ".analysis/evidence/restore/ore/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+          ".analysis/evidence/restore/ore/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/evidence/restore/ore/SnowRouteProbe.java": "bcf419bd702f09133539e016d51125fd258fd3a7f94b131cdc41d179e1566c6f",
+          ".analysis/evidence/restore/ore/MinerRouteCallbackProbe.java": "30a27ddc337337453a63d9f0f7746b52ec57f8b3ca39c8acaa8a7bde37a1ad18",
+          ".analysis/evidence/restore/ore/WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+          ".analysis/evidence/restore/routes/RouteBoundsProbe.java": "b1e7164d1f77e2dfae580b7c86ef500dafb6ece4a211c9f97277fd4058ccd745",
+          ".analysis/tmp-r2136-snow/replay/RouteRegression.java": "01998e669ed114ce023b765769a58c3f80a6f412c8be18d6ed0dee7705ed8fd4"
+        },
+        "traces": [
+          "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+          "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+          "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+          "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+          "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+          "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c"
+        ]
+      },
+      "old": {
+        "javac": {
+          "command": [
+            "$JDK/bin/javac.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow/replay/old/javac.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/replay/old",
+          "start_utc": "2026-12-31T08:21:23+00:00",
+          "end_utc": "2026-12-31T08:21:26+00:00",
+          "exit": 0,
+          "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+          "args_sha256": "68346281325d96b524fada24699a9ccbb9bb02d597e0204fe463ff5a7e49d038"
+        },
+        "java": {
+          "command": [
+            "$JDK/bin/java.exe",
+            "@$ROOT/.analysis/tmp-r2136-snow/replay/old/java.args"
+          ],
+          "cwd": ".analysis/tmp-r2136-snow/replay/old",
+          "start_utc": "2026-12-31T08:21:26+00:00",
+          "end_utc": "2026-12-31T08:21:37+00:00",
+          "exit": 1,
+          "log_sha256": "96795978522d6de73ee73b6ff8a1073f11bce73721b21f6fc95cb33bf0f40616",
+          "args_sha256": "f6034d94de6da3c86e168d669f22c68e0e9b9000beacdc95f71a77e961c71213"
+        },
+        "archive": "646d10c0cc4664ce06ec3bf466cf28947a1846a30766df34a1edfcecc9e4ce67",
+        "sources": {
+          ".analysis/evidence/restore/ore/WalkLookaheadProbe.java": "77adc95b68b3add6597e6b3c779935d54ccdbc22140ad9b4c98cca25a2314ad5",
+          ".analysis/evidence/restore/ore/WalkTickProbe.java": "876f059eea630f6a0f763c1536a9bb973df9d7eb20380f7fcfe47fb248b8bc23",
+          ".analysis/evidence/restore/ore/SnowRouteProbe.java": "bcf419bd702f09133539e016d51125fd258fd3a7f94b131cdc41d179e1566c6f",
+          ".analysis/evidence/restore/ore/MinerRouteCallbackProbe.java": "30a27ddc337337453a63d9f0f7746b52ec57f8b3ca39c8acaa8a7bde37a1ad18",
+          ".analysis/evidence/restore/ore/WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+          ".analysis/evidence/restore/routes/RouteBoundsProbe.java": "b1e7164d1f77e2dfae580b7c86ef500dafb6ece4a211c9f97277fd4058ccd745",
+          ".analysis/tmp-r2136-snow/replay/RouteRegression.java": "01998e669ed114ce023b765769a58c3f80a6f412c8be18d6ed0dee7705ed8fd4"
+        },
+        "traces": [
+          "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+          "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+          "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+          "Lookahead cases=11366 sha256=38a723b330cb7b2eb70db94f2199079d168a3ed115c4ba7c51501a146856f648",
+          "WalkTick cases=13511 sha256=06edfa6618cc67b8fefa9eb9d98fceccfba4c91b83153f07de2c86f8cf6bb3e5",
+          "SnowRoute cases=2213 sha256=924f84f633ae2008a8fa3256aabe96dfabda61f77a7f0cc831c6303a9213022d"
+        ]
+      }
+    },
+    "builds": [
+      {
+        "command": [
+          "$ROOT/.analysis/q36/polinex-src/gradlew.bat",
+          "-I",
+          "gradle/source.init.gradle",
+          "-PreadableGrid",
+          "build",
+          "--no-build-cache",
+          "--offline",
+          "--max-workers=2",
+          "--no-daemon",
+          "--console=plain",
+          "-Dorg.gradle.jvmargs=-Xmx1500m"
+        ],
+        "cwd": ".analysis/q36/polinex-src",
+        "start_utc": "2026-12-31T08:22:57+00:00",
+        "end_utc": "2026-12-31T08:26:34+00:00",
+        "exit": 0,
+        "log_sha256": "61a66153a27ddd1ed87f72999e57bcc70d9be339db8dff9d12d032eaf9bd8207",
+        "before": {
+          "sha256": "ec419e85c0609b0ff4a0e617ccf2784ce86925266b7eaf66d73f9b9f4735a95a",
+          "count": 1490
+        },
+        "after": {
+          "sha256": "ec419e85c0609b0ff4a0e617ccf2784ce86925266b7eaf66d73f9b9f4735a95a",
+          "count": 1490
+        },
+        "jar_sha256": "85f92f40b7672a1f4eaf4b21b261cb24f1acaac39b6ade24150ea83e9c51cbb8",
+        "excerpts": [
+          "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+          "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+          "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+          "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+          "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+          "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+          "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+          "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+          "BUILD SUCCESSFUL in 3m 36s"
+        ]
+      },
+      {
+        "command": [
+          "$ROOT/.analysis/q36/polinex-src/gradlew.bat",
+          "-I",
+          "gradle/source.init.gradle",
+          "build",
+          "--no-build-cache",
+          "--rerun-tasks",
+          "--offline",
+          "--max-workers=2",
+          "--no-daemon",
+          "--console=plain",
+          "-Dorg.gradle.jvmargs=-Xmx1500m"
+        ],
+        "cwd": ".analysis/q36/polinex-src",
+        "start_utc": "2026-12-31T08:27:08+00:00",
+        "end_utc": "2026-12-31T08:30:16+00:00",
+        "exit": 0,
+        "log_sha256": "c631d0f1686451ff2d9a6bf21a51add054fda6b3e11762c339634545700d11a1",
+        "before": {
+          "sha256": "ec419e85c0609b0ff4a0e617ccf2784ce86925266b7eaf66d73f9b9f4735a95a",
+          "count": 1490
+        },
+        "after": {
+          "sha256": "ec419e85c0609b0ff4a0e617ccf2784ce86925266b7eaf66d73f9b9f4735a95a",
+          "count": 1490
+        },
+        "jar_sha256": "85f92f40b7672a1f4eaf4b21b261cb24f1acaac39b6ade24150ea83e9c51cbb8",
+        "excerpts": [
+          "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+          "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+          "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+          "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+          "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+          "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+          "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+          "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+          "BUILD SUCCESSFUL in 3m 6s"
+        ]
+      }
+    ],
+    "checkout": "Alternate Git index on public parent, selected tracked build inputs checked out in a fresh directory. Dependencies cached. No original Polinex reference required at build time."
+  }
+}

@@ -3,11 +3,16 @@ import java.nio.file.Path;
 import java.security.MessageDigest;
 import java.util.HexFormat;
 
-/** Single-archive checks against two offline fingerprints captured from the reference. */
+/** Single-archive checks against offline fingerprints captured from the reference. */
 public final class RouteRegression {
+    private static final java.io.PrintStream OUTPUT = System.out;
     private static final String BOUNDS = "b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f";
     private static final String MINER = "a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507";
     private static final String WALK = "04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8";
+
+    private static final String AHEAD = "127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e";
+    private static final String TICK = "54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca";
+    private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
 
     private static final class Trace {
         private final MessageDigest digest;
@@ -23,9 +28,13 @@ public final class RouteRegression {
             field(result);
             count++;
         }
+        void events(java.util.List<String> values) {
+            field(Integer.toString(values.size()));
+            for (String value : values) field(value);
+        }
         boolean verify(String name, int expectedCount, String expected) {
             String fingerprint = HexFormat.of().formatHex(digest.digest());
-            System.out.printf("%s cases=%d sha256=%s%n", name, count, fingerprint);
+            OUTPUT.printf("%s cases=%d sha256=%s%n", name, count, fingerprint);
             return count == expectedCount && expected.equals(fingerprint);
         }
     }
@@ -62,9 +71,43 @@ public final class RouteRegression {
             java.util.Collections.sort(signatures);
             bounds.entry("constructors", signatures.toString());
         }
+
+        Trace lookahead = new Trace();
+        var selector = new WalkLookaheadProbe.Runner(archive);
+        WalkLookaheadProbe.cases((id, scene, expected) -> {
+            var result = selector.run(scene);
+            lookahead.entry(id, result.value());
+            lookahead.field(result.state());
+            lookahead.events(result.events());
+        });
+        Trace tick = new Trace();
+        var walkerTick = new WalkTickProbe.Runner(archive);
+        WalkTickProbe.cases((id, entry, scene, expected) -> {
+            var result = walkerTick.run(scene, entry);
+            tick.entry(id + "/" + entry.name(), result.value());
+            tick.field(result.state());
+            tick.events(result.log());
+        });
+        Trace terrain = new Trace();
+        net.minecraft.SharedConstants.tryDetectVersion();
+        net.minecraft.server.Bootstrap.bootStrap();
+        var ground = new SnowRouteProbe.Runner(archive);
+        SnowRouteProbe.cases((id, sample, mode, expected) -> {
+            var result = ground.run(sample, mode);
+            String value = result.value();
+            // Exception messages can include compiler-specific local variable names.
+            if (value.startsWith("java.") || value.startsWith("kotlin.")) {
+                value = value.substring(0, value.indexOf('/'));
+            }
+            terrain.entry(id + "/" + mode.name(), value);
+            terrain.events(result.events());
+        });
         boolean profiles = bounds.verify("RouteBounds", 490, BOUNDS);
         boolean miner = mining.verify("MinerRoute", 792, MINER);
         boolean walk = arrival.verify("WalkArrival", 11966, WALK);
-        if (!miner || !walk || !profiles) throw new AssertionError("Route behavior diverged from the recorded reference");
+        boolean ahead = lookahead.verify("Lookahead", 11366, AHEAD);
+        boolean ticks = tick.verify("WalkTick", 13511, TICK);
+        boolean heights = terrain.verify("SnowRoute", 2213, SNOW);
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }

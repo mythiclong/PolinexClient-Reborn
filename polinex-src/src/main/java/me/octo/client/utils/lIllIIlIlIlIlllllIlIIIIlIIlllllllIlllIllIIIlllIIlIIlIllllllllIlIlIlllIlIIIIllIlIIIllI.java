@@ -652,30 +652,25 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
    }
 
    @NotNull
-   public final Vec3 g(@NotNull BlockPos param1) {
-      int var7 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d();
-      Intrinsics.checkNotNullParameter(param1, "pos");
-      if (var7 != 0) {
-         return new Vec3((double)param1.getX() + 0.5D, (double)param1.getY() + 1.0D, (double)param1.getZ() + 0.5D);
+   public final Vec3 g(@NotNull BlockPos pos) {
+      int guard = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d();
+      Intrinsics.checkNotNullParameter(pos, "pos");
+      ClientLevel level = guard == 0 ? this.a().level : null;
+      if (level == null) {
+         return new Vec3((double)pos.getX() + 0.5, (double)pos.getY() + 1.0, (double)pos.getZ() + 0.5);
       }
 
-      ClientLevel var2 = this.a().level;
-      if (var2 == null) {
-         return new Vec3((double)param1.getX() + 0.5D, (double)param1.getY() + 1.0D, (double)param1.getZ() + 0.5D);
+      BlockState state = level.getBlockState(pos);
+      Intrinsics.checkNotNullExpressionValue(state, "getBlockState(...)");
+      VoxelShape shape = state.getShape(level, pos);
+      Intrinsics.checkNotNullExpressionValue(shape, "getShape(...)");
+      double height;
+      if (state.getBlock() instanceof SnowLayerBlock) {
+         height = (double)(((Number)state.getValue(SnowLayerBlock.LAYERS)).intValue() - 1) * 0.125;
       } else {
-         BlockState var3 = (BlockState)var2.getBlockState(param1);
-         VoxelShape var4 = var3.getShape((BlockGetter)var2, param1);
-         double var5;
-         if (var3.getBlock() instanceof SnowLayerBlock && (Integer)var3.getValue((Property)SnowLayerBlock.LAYERS) - 1 > 0) {
-            var5 = (double)((Integer)var3.getValue((Property)SnowLayerBlock.LAYERS) - 1) * 0.125D;
-         } else if (var4.isEmpty()) {
-            var5 = 1.0D;
-         } else {
-            var5 = var4.bounds().maxY;
-         }
-
-         return new Vec3((double)param1.getX() + 0.5D, (double)param1.getY() + var5, (double)param1.getZ() + 0.5D);
+         height = shape.isEmpty() ? 1.0 : shape.bounds().maxY;
       }
+      return new Vec3((double)pos.getX() + 0.5, (double)pos.getY() + height, (double)pos.getZ() + 0.5);
    }
 
    @NotNull
