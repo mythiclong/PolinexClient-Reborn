@@ -93,19 +93,51 @@ tasks.named('processResources') {
     from(library.flatMap { it.archiveFile }) { into 'META-INF/jars' }
 }
 
-def gridMap = file('mappings/grid.tiny')
-def gridSource = file('readable')
-def runtimeOwner = gridMap.readLines('UTF-8').find { it.startsWith('c\t') }.split('\t')[1]
-def named = registerMapping('generateReadableGrid', gridMap, file('src/main/java'),
-                            'forward', 'readableGrid', true)
-def runtime = registerMapping('bindReadableGrid', gridMap, gridSource,
-                              'reverse', 'runtimeGrid', true)
-if (project.hasProperty('readableGrid')) {
-    if (project.hasProperty('pxSrc')) throw new GradleException('Use readableGrid and pxSrc in separate builds')
-    def remaining = sourceSets.main.java.matching { exclude runtimeOwner + '.java' }
+// Inspect real source files. A '$' can be part of a top-level filename too.
+def runtimeRoot = file('src/main/java')
+def readableRoot = file('readable')
+def solvers = ['Grid', 'Packed'].collect { label ->
+    def table = file("mappings/" + label.toLowerCase(Locale.ROOT) + ".tiny")
+    def sources = table.readLines('UTF-8').findAll { it.startsWith('c\t') }.collect { line ->
+        def names = line.split('\t')
+        [runtime: names[1] + '.java', readable: names[2] + '.java']
+    }.findAll { pair -> new File(runtimeRoot, pair.runtime).isFile() }
+    if (!sources) throw new GradleException("No top-level runtime sources for " + table.name)
+    def named = registerMapping('generateReadable' + label, table, runtimeRoot,
+                                'forward', 'readable' + label, true)
+    def bound = registerMapping('bindReadable' + label, table, readableRoot,
+                                'reverse', 'runtime' + label, true)
+    [enabled: project.hasProperty('readable' + label), sources: sources, named: named, bound: bound]
+}
+def selected = solvers.findAll { it.enabled }
+if (selected) {
+    if (project.hasProperty('pxSrc')) throw new GradleException('Use readable solver options and pxSrc in separate builds')
+    def replaced = selected.collectMany { it.sources*.runtime }
+    def remaining = sourceSets.main.java.matching { exclude(replaced) }
     mainCompiler.configure {
-        dependsOn(runtime.task)
-        setSource(files(remaining, runtime.dir))
+        dependsOn(selected.collect { it.bound.task })
+        setSource(files(remaining, selected.collect { it.bound.dir }))
+    }
+}
+
+// Optional synchronization check. An intentional edit can still be built before
+// the maintainer has merged it into the other namespace.
+tasks.register('verifyReadableSources') {
+    group = 'verification'
+    description = 'Compare both editable solvers with their runtime sources in both directions.'
+    dependsOn(solvers.collectMany { [it.named.task, it.bound.task] })
+    doLast {
+        def compareSource = { File expected, File generated ->
+            if (expected.getText('UTF-8').replace('\r\n', '\n') != generated.getText('UTF-8').replace('\r\n', '\n'))
+                throw new GradleException("Source mapping differs for " + expected.name)
+        }
+        solvers.each { solver ->
+            solver.sources.each { pair ->
+                compareSource(new File(readableRoot, pair.readable), solver.named.dir.get().file(pair.readable).asFile)
+                compareSource(new File(runtimeRoot, pair.runtime), solver.bound.dir.get().file(pair.runtime).asFile)
+                logger.lifecycle("Verified both source mappings for " + pair.readable)
+            }
+        }
     }
 }
 

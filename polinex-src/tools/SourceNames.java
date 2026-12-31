@@ -26,7 +26,7 @@ public final class SourceNames {
     final Map<Path,String> output = new TreeMap<>();
 
     static String simple(String internal) {
-        return internal.substring(Math.max(internal.lastIndexOf('/'),internal.lastIndexOf('$')) + 1);
+        return internal.substring(internal.lastIndexOf('/') + 1);
     }
     static String binaryName(String path) {
         if (path.contains(".") || path.startsWith("/") || path.contains("\\") || path.contains("//")
@@ -92,6 +92,18 @@ public final class SourceNames {
         int start(Tree tree) { return (int)trees.getSourcePositions().getStartPosition(unit,tree); }
         int end(Tree tree) { return (int)trees.getSourcePositions().getEndPosition(unit,tree); }
         String owner(TypeElement type) { return elements.getBinaryName(type).toString().replace('.','/'); }
+        String mappedName(TypeElement type) {
+            String mapped = classes.get(owner(type));
+            // A '$' in a top-level source identifier is literal. For a member,
+            // remove only the mapped enclosing type, including its package.
+            if (type.getNestingKind() == NestingKind.TOP_LEVEL) return simple(mapped);
+            if (type.getEnclosingElement() instanceof TypeElement outer) {
+                String enclosing = classes.get(owner(outer));
+                if (enclosing != null && mapped.startsWith(enclosing + "$"))
+                    return mapped.substring(enclosing.length() + 1);
+            }
+            throw new IllegalArgumentException("Missing or inconsistent enclosing type for " + mapped);
+        }
         String erased(TypeMirror type) {
             return switch (type.getKind()) {
                 case INT -> "I"; case SHORT -> "S"; case BYTE -> "B"; case CHAR -> "C";
@@ -137,7 +149,7 @@ public final class SourceNames {
             if (e instanceof TypeElement t) {
                 String renamed = classes.get(owner(t));
                 if (renamed == null) return;
-                target = simple(renamed);
+                target = mappedName(t);
             } else target = members.get(member(e));
             if (target != null) edit(end(tree)-old.length(),end(tree),old,target);
         }
@@ -146,7 +158,7 @@ public final class SourceNames {
             if (element != null && classes.containsKey(owner(element))) {
                 String key = owner(element);
                 resolvedTypes.add(key);
-                declaration(node,node.getSimpleName().toString(),simple(classes.get(key)),
+                declaration(node,node.getSimpleName().toString(),mappedName(element),
                     "\\b(?:class|interface|enum|record)\\s+","",start(node));
             }
             return super.visitClass(node,state);
@@ -156,7 +168,7 @@ public final class SourceNames {
             if (e != null && e.getKind()==ElementKind.CONSTRUCTOR && e.getEnclosingElement() instanceof TypeElement t) {
                 String key = owner(t);
                 if (classes.containsKey(key) && end(node)>=0)
-                    declaration(node,simple(key),simple(classes.get(key)),"","\\s*\\(",start(node));
+                    declaration(node,t.getSimpleName().toString(),mappedName(t),"","\\s*\\(",start(node));
             } else {
                 Member key = member(e);
                 if (members.containsKey(key)) {
@@ -213,8 +225,11 @@ public final class SourceNames {
     void apply(Path input, Path target, String classpath, String sourcepath) throws IOException {
         Map<Path,String> files = new LinkedHashMap<>();
         for (String name : classes.keySet()) {
-            if (name.contains("$")) continue;
             Path file = input.resolve(name + ".java").toAbsolutePath().normalize();
+            // Some compiler-generated comparators were recovered as independent
+            // top-level files. A member without a file must resolve in its parent.
+            if (!Files.isRegularFile(file) && name.contains("$")
+                    && classes.keySet().stream().anyMatch(parent -> name.startsWith(parent + "$"))) continue;
             if (!file.startsWith(input.toAbsolutePath().normalize()) || !Files.isRegularFile(file))
                 throw new IOException("Missing input " + file);
             files.put(file,name);

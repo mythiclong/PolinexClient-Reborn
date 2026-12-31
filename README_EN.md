@@ -14,7 +14,7 @@
 OpenPolinex is a community effort to reconstruct Polinex in maintainable Java. The aim is to let developers read, change and build the behavior originally distributed in obfuscated classes and native methods. Pathfinder is the current priority, followed by Powder Macro, Glacite Commission Macro and ClickGUI.
 
 > **Development snapshot · 31 December 2026**  
-> Both source profiles produced the same JAR. The packaged mod now gets past legacy loader initialization, enters a local world under Fabric Loom, verifies snow heights and route actions, saves and exits. **Standalone installation remains blocked.** Removing the development dependency bundle exposes a missing `MiniMessage` class. Real-server testing is pending.
+> All four build combinations of the two editable solvers produced the same JAR. The packaged mod now gets past legacy loader initialization, enters a local world under Fabric Loom, verifies snow heights and route actions, saves and exits. **Standalone installation remains blocked.** Removing the development dependency bundle exposes a missing `MiniMessage` class. Real-server testing is pending.
 
 ## Build from source
 
@@ -29,11 +29,22 @@ On macOS or Linux use `./gradlew -I gradle/source.init.gradle build`. The tested
 
 The output is `polinex-src/build/libs/polinex-1.0.0.jar`. Keep the `-I` argument. The script handles long nested class names, restores enum names, builds occlusion culling from [MIT sources](polinex-src/vendor/occlusionculling) and excludes the old loader payload. Compilation still uses the existing `libs/polinex-deps.jar`. The build runs 22 groups of checks without a reference Polinex JAR. To check pathfinding and mining macro decisions separately, run `.\gradlew.bat -I gradle/source.init.gradle routeRegression` in `polinex-src`.
 
-### Edit the grid solver
+### Edit the pathfinders
 
-1. Open [GridPathfinder.java](polinex-src/readable/me/octo/client/utils/player/pathfinder/GridPathfinder.java). The [mapping notes](polinex-src/mappings/grid.tsv) record the evidence and confidence for each proposed name. Some symbols retain their runtime names.
-2. In `polinex-src`, run `.\gradlew.bat -I gradle/source.init.gradle -PreadableGrid build`. This maps the editable solver back to its runtime names and replaces that single compiler input. The default build reads `src/main/java`.
-3. To regenerate the readable copy from the runtime source, run `.\gradlew.bat -I gradle/source.init.gradle generateReadableGrid`. Compare the output in `build/generated/sources/readableGrid` with your edits before merging.
+| Editable source | Naming evidence | Build option |
+| --- | --- | --- |
+| [PackedPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java) and [SupportAreaComparator](polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java) | [9 types, 67 methods and 50 fields](polinex-src/mappings/packed.tsv) | `-PreadablePacked` |
+| [GridPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/GridPathfinder.java) | [Grid solver mappings](polinex-src/mappings/grid.tsv) | `-PreadableGrid` |
+
+The default build reads `src/main/java`. After editing the files above, run the following command from `polinex-src`. Keep either flag or both to select which source files to replace. Proposed names follow field usage, signatures and observed behavior. Some symbols retain their runtime names.
+
+```powershell
+.\gradlew.bat -I gradle/source.init.gradle -PreadablePacked -PreadableGrid build
+```
+
+Use `generateReadablePacked` or `generateReadableGrid` to generate named copies from runtime sources. Use `bindReadablePacked` or `bindReadableGrid` for the reverse conversion. Each task writes its own directory under `build/generated/sources`. Review the differences before merging. Run `.\gradlew.bat -I gradle/source.init.gradle verifyReadableSources` after merging to check both directions.
+
+In the [primary solver edit test](.analysis/evidence/restore/routes/packed-names-20261231.json), changing the diagonal cost from `1.4` to `1.25` in an isolated copy changed only the primary solver class. The regression check detected differences in 840 neighbor expansion cases and 242 search traces. Restoring the cost reproduced the same JAR across all four source combinations.
 
 In an isolated checkout we changed the corner offset in `smoothPath` from `0.2` to `0.35`. Only the solver class changed. The regression check rejected the build and a paired comparison identified 15 changed results out of 603. Restoring the parameter reproduced the original build hash. [Review the build and mutation evidence](.analysis/evidence/restore/routes/grid-20261231.json).
 

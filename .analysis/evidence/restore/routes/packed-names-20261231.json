@@ -1,0 +1,1287 @@
+{
+  "id": "R2151",
+  "generated_from": {
+    "private_head": "3f7cb6468f2b10888a5aadc82c3369e611441f03",
+    "public_parent": "8166e69962c61a69ce75520b65fde9c6510c3a1b",
+    "recorded_by": "git log --diff-filter=A -- .analysis/evidence/restore/routes/packed-names-20261231.json"
+  },
+  "oracle_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "procedure": "Absolute executable and workspace prefixes use $JDK, $GIT, $PYTHON and $ROOT. Hashes identify the original logs and command-line argument files. Both repositories share the same tested build inputs.",
+  "integration": {
+    "integration_sha256": "d36da53abaa4024deebed09cfb5d5f3ac6613942016021ede1206c79408966b1",
+    "started": "2026-12-31T14:01:34+00:00",
+    "head": "3f7cb6468f2b10888a5aadc82c3369e611441f03",
+    "edits": {
+      "polinex-src/gradle/from-source.gradle": {
+        "before": "086d40fea83d87c86bb67774658735ae838f8e9ff0b204f275697d7209b96c71",
+        "after": "35593a04bb029e8b015fe8e37347f3d04207073070e9007f07522de4a1bf29ef"
+      },
+      "polinex-src/tools/SourceNames.java": {
+        "before": "494da623af9109f58039861e68972e7d5574fec67008f5e9cd28a2a3b085a88d",
+        "after": "d97e8d2908bcbe06a5fad471c2ff3e7a9e1770f7ad0eee7edafc8bd7a9b872e8"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.java": {
+        "before": "d332c22e8df5a50e18ab5f86a0791f8ccc62db95774292c63a05afddbb8394f9",
+        "after": "9bebcc26fd3f64aaf07369b0970d0ec7cb8be295c22a22b9ff362c8962c8fbf4"
+      },
+      "polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java": {
+        "before": null,
+        "after": "6edafa108641b02de53e7dcb0180fe0f9d338887ad8b9879f95aa9244fa02028"
+      },
+      "polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java": {
+        "before": null,
+        "after": "cc3eda2698fa89bd1c091f3f664f5dab8e56cea1b01c7e85c3929be9845d5191"
+      },
+      "polinex-src/mappings/packed.tiny": {
+        "before": null,
+        "after": "218a0d1e3ffaceee6b3d1d34432bfa57e2bd1fad6916a004e6e1882ad3450108"
+      },
+      "polinex-src/mappings/packed.tsv": {
+        "before": null,
+        "after": "a7b00cdae5f3c87438abda4bf18537cd7413621044e6a538f21b99e2098dd7ec"
+      }
+    },
+    "probes": [],
+    "completed": "2026-12-31T14:01:35+00:00"
+  },
+  "build": {
+    "gate_sha256": "2f313f5b93c3c1c9073d578e223190baf4b3754135e019362ef6de117ba4eb08",
+    "baseline": {
+      "head": "3f7cb6468f2b10888a5aadc82c3369e611441f03",
+      "source_files": 1524,
+      "java_files": 1398,
+      "source_sha256": "bf58f62347e6a29432463e27599e8d9fdf5ea257ee7c9319ef075ffe8b8e63b9",
+      "classpath_sha256": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+      "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+      "modified_sources": {
+        "polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.java": "9bebcc26fd3f64aaf07369b0970d0ec7cb8be295c22a22b9ff362c8962c8fbf4"
+      }
+    },
+    "javac": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T14:03:55+00:00",
+      "end_utc": "2026-12-31T14:04:32+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "598c84539e884a4b27dd65c502425f4c6ae233672efe4991087e3a6be06f5468",
+      "env": {
+        "FASTJAVAC_TAG": "r2151-packed-check"
+      },
+      "errors": 0,
+      "source_count": 1398,
+      "compiler_log_sha256": "03dd67315ed34e4d46d93b3f5e24353b1a6243f8a3f39ad65a4cdba8e36c1c04",
+      "command": [
+        "$GIT/bin/bash.EXE",
+        ".analysis/fastjavac.sh"
+      ]
+    },
+    "gradle": {
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-31T14:04:33+00:00",
+      "end_utc": "2026-12-31T14:04:51+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "87fcdacc50d3c61a52425c03dee9c4dda59404315f38ddb78f426fbc19479d4f",
+      "jar_sha256": "304da60435ed58f4182475efe019ea8ae151f451238bf18492344f862b9d0e6c",
+      "excerpts": [
+        "> Task :compileJava UP-TO-DATE",
+        "> Task :jar UP-TO-DATE",
+        "> Task :test NO-SOURCE",
+        "BUILD SUCCESSFUL in 17s"
+      ],
+      "command": [
+        "$ROOT/polinex-src/gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ]
+    },
+    "classes": {
+      "pass": true,
+      "jar": {
+        "classes": 2599,
+        "sha256": "65f370d8686d14649e53a3ec63c6181e8d51261794eea91122d57cd04fb2b53b"
+      },
+      "gradle": {
+        "classes": 2599,
+        "sha256": "65f370d8686d14649e53a3ec63c6181e8d51261794eea91122d57cd04fb2b53b"
+      },
+      "javac": {
+        "classes": 2599,
+        "sha256": "65f370d8686d14649e53a3ec63c6181e8d51261794eea91122d57cd04fb2b53b"
+      },
+      "differences": 0
+    },
+    "driver": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T14:03:53+00:00",
+      "end_utc": "2026-12-31T14:14:59+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "a610222ca688eb9dcd91094e1e31588cf6142169b369bd57e7b32f0ca4e2223b",
+      "command": [
+        "$PYTHON/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        ".analysis/verify_suite.py",
+        "r2151-packed-check",
+        "--jobs",
+        "3",
+        "--require-overlap",
+        "3",
+        "--cache-probes"
+      ]
+    },
+    "suite": {
+      "start": "2026-12-31T14:05:08+00:00",
+      "end": "2026-12-31T14:14:59+00:00",
+      "workers": 3,
+      "stable_inputs": true,
+      "script_sha256": "92e3404a7ee3befff9748a249303e9c7d9eab01d801053f772fcb4901c2cc384",
+      "pass": true,
+      "failures": [],
+      "count": 680,
+      "sha256": "fcb757dea1f76ad5d65f7ec78ee5c3ced3b03ef3a817cc77806af0d2f9cd5528"
+    }
+  },
+  "distribution": {
+    "cwd": ".analysis/q51/polinex-src",
+    "start_utc": "2026-12-31T14:02:08+00:00",
+    "end_utc": "2026-12-31T14:06:21+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "3e87b73459670968be0183c3d21705bb76f01af5b63408ee0612f8530f4f447b",
+    "jar_sha256": "eec26b8d23284c82955c3c722a7a61921d1fc884f0e78670b49225329cb4471a",
+    "before": {
+      "sha256": "bc016a52974df18edbef259cc9b39cc9b50f457ef8fc409b52ffdc440dbe8456",
+      "count": 1510
+    },
+    "after": {
+      "sha256": "bc016a52974df18edbef259cc9b39cc9b50f457ef8fc409b52ffdc440dbe8456",
+      "count": 1510
+    },
+    "command": [
+      "$ROOT/.analysis/q51/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "verifyReadableSources",
+      "build",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "CommissionRoute cases=14827 sha256=3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a",
+      "BUILD SUCCESSFUL in 4m 12s"
+    ]
+  },
+  "jar": {
+    "classes": 2599,
+    "equal_main_class_entries": true,
+    "different": [],
+    "jar": "eec26b8d23284c82955c3c722a7a61921d1fc884f0e78670b49225329cb4471a",
+    "vendor": "07979d856121f9cd1d5cf0626f2f60510693fa63b82296830bbcc4f8643cad07",
+    "jnic_payload": false
+  },
+  "staging": {
+    "inputs": 1510,
+    "entries_sha256": "d85d030c685ace9f5cecefea0cbb6dedfad06b867ea61a3efb7392d5d7e4cc27",
+    "files": {
+      "polinex-src/gradle/from-source.gradle": "35593a04bb029e8b015fe8e37347f3d04207073070e9007f07522de4a1bf29ef",
+      "polinex-src/tools/SourceNames.java": "d97e8d2908bcbe06a5fad471c2ff3e7a9e1770f7ad0eee7edafc8bd7a9b872e8",
+      "polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.java": "9bebcc26fd3f64aaf07369b0970d0ec7cb8be295c22a22b9ff362c8962c8fbf4",
+      "polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java": "6edafa108641b02de53e7dcb0180fe0f9d338887ad8b9879f95aa9244fa02028",
+      "polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java": "cc3eda2698fa89bd1c091f3f664f5dab8e56cea1b01c7e85c3929be9845d5191",
+      "polinex-src/mappings/packed.tiny": "218a0d1e3ffaceee6b3d1d34432bfa57e2bd1fad6916a004e6e1882ad3450108",
+      "polinex-src/mappings/packed.tsv": "a7b00cdae5f3c87438abda4bf18537cd7413621044e6a538f21b99e2098dd7ec"
+    }
+  },
+  "invocation_index": {
+    "cwd": ".",
+    "start_utc": "2026-12-31T14:06:36+00:00",
+    "end_utc": "2026-12-31T14:06:45+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "0782b40453d76439207209e2f6d2a5b301c36a21560fd6d86d7a9bd437c4434b",
+    "command": [
+      "$JDK/bin/java.exe",
+      "-Dstdout.encoding=UTF-8",
+      "-Xmx352m",
+      "$ROOT/polinex-src/tools/RecoveryIndex.java",
+      "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+      "$ROOT/.analysis/tmp-r2151-sync/index"
+    ]
+  },
+  "both_solvers": {
+    "cwd": ".analysis/q51/polinex-src",
+    "start_utc": "2026-12-31T14:16:36+00:00",
+    "end_utc": "2026-12-31T14:19:15+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "029f89dc41b22466bf1058efa1c6ab9b6a6d9fcaa7c4e67f0cf33b76918d7dc6",
+    "jar_sha256": "eec26b8d23284c82955c3c722a7a61921d1fc884f0e78670b49225329cb4471a",
+    "before": {
+      "sha256": "bc016a52974df18edbef259cc9b39cc9b50f457ef8fc409b52ffdc440dbe8456",
+      "count": 1510
+    },
+    "after": {
+      "sha256": "bc016a52974df18edbef259cc9b39cc9b50f457ef8fc409b52ffdc440dbe8456",
+      "count": 1510
+    },
+    "command": [
+      "$ROOT/.analysis/q51/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "-PreadableGrid",
+      "-PreadablePacked",
+      "verifyReadableSources",
+      "build",
+      "--rerun-tasks",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "CommissionRoute cases=14827 sha256=3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a",
+      "BUILD SUCCESSFUL in 2m 38s"
+    ]
+  },
+  "grid_only": {
+    "cwd": ".analysis/q51/polinex-src",
+    "start_utc": "2026-12-31T14:10:42+00:00",
+    "end_utc": "2026-12-31T14:13:23+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "c06c616f12ff48cd02da5939a7f8ca144007c919348bfc0d545f6c214988aae6",
+    "jar_sha256": "eec26b8d23284c82955c3c722a7a61921d1fc884f0e78670b49225329cb4471a",
+    "before": {
+      "sha256": "bc016a52974df18edbef259cc9b39cc9b50f457ef8fc409b52ffdc440dbe8456",
+      "count": 1510
+    },
+    "after": {
+      "sha256": "bc016a52974df18edbef259cc9b39cc9b50f457ef8fc409b52ffdc440dbe8456",
+      "count": 1510
+    },
+    "command": [
+      "$ROOT/.analysis/q51/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "-PreadableGrid",
+      "jar",
+      "--rerun-tasks",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "BUILD SUCCESSFUL in 2m 40s"
+    ]
+  },
+  "packed_only": {
+    "cwd": ".analysis/q51/polinex-src",
+    "start_utc": "2026-12-31T14:06:47+00:00",
+    "end_utc": "2026-12-31T14:10:39+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "a98459c4a961f83797da7d8576b7efa34ee111b8b0b8e714d608aa7705ac86c4",
+    "jar_sha256": "eec26b8d23284c82955c3c722a7a61921d1fc884f0e78670b49225329cb4471a",
+    "before": {
+      "sha256": "bc016a52974df18edbef259cc9b39cc9b50f457ef8fc409b52ffdc440dbe8456",
+      "count": 1510
+    },
+    "after": {
+      "sha256": "bc016a52974df18edbef259cc9b39cc9b50f457ef8fc409b52ffdc440dbe8456",
+      "count": 1510
+    },
+    "command": [
+      "$ROOT/.analysis/q51/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "-PreadablePacked",
+      "build",
+      "--rerun-tasks",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "CommissionRoute cases=14827 sha256=3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a",
+      "BUILD SUCCESSFUL in 3m 50s"
+    ]
+  },
+  "preceding_jar": "eec26b8d23284c82955c3c722a7a61921d1fc884f0e78670b49225329cb4471a",
+  "verified_stage": [
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/GridPathfinder.java",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/PackedPathfinder.java",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/SupportAreaComparator.java"
+  ],
+  "verified_readable": [
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/GridPathfinder.java",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/PackedPathfinder.java",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/SupportAreaComparator.java"
+  ],
+  "references": [
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "()Lnet/minecraft/core/BlockPos;",
+          "method_sha256": "93d9e97ec3ef890d2d329d96108021bb7895a9a757252b7fe43f47936ccd700e"
+        },
+        {
+          "name": "b",
+          "descriptor": "()Lnet/minecraft/world/phys/Vec3;",
+          "method_sha256": "1dd09605394625eaf929c04ed92706aed2c538b11710dc193319d895f13d9889"
+        },
+        {
+          "name": "c",
+          "descriptor": "()Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl;",
+          "method_sha256": "07fdc6d12076be8eb4d400d75ae233672c2288e4ec4f94ba8fc96af1166151f8"
+        },
+        {
+          "name": "<init>",
+          "descriptor": "(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl;)V",
+          "method_sha256": "32fe4dd02f0e1767d31b8797bbbdce4e970130b3947f4dbb8a22fbc3b519e812"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:54:29+00:00",
+        "end_utc": "2026-12-31T13:54:30+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "0428747fee5077d31f76c651597dec016118b17b2b971e4655a091655ea9374b",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "()I",
+          "method_sha256": "566ea3d12ea1db06297eb373342bdf7dc4c21c49a9791397c2c691f01a394222"
+        },
+        {
+          "name": "b",
+          "descriptor": "()I",
+          "method_sha256": "817240345adf945609406207398d8c3b1e658371f07125588cbc311654959e77"
+        },
+        {
+          "name": "c",
+          "descriptor": "()I",
+          "method_sha256": "5094e11303fe3b9ae5a65a4cdd9ed1ca3efda8d67076b1b72306cf27133cb68f"
+        },
+        {
+          "name": "d",
+          "descriptor": "()I",
+          "method_sha256": "bee218146a00829fb9a01f215696aea0b3cc2b90b1bdde718f8d7d0b81e39d2e"
+        },
+        {
+          "name": "i",
+          "descriptor": "()Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;",
+          "method_sha256": "6ed57c9d7ccc349272b8fd0235807fcaf9846cfbc6953c37c98b5e833eb53941"
+        },
+        {
+          "name": "<init>",
+          "descriptor": "(IIII)V",
+          "method_sha256": "17aaebf52e353ac9d4436b74b6c0e39d32fb96e6bb532e5cc7d594a23383767c"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:54:32+00:00",
+        "end_utc": "2026-12-31T13:54:33+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "499fa094f1ece351159f5605e3ecd38d2ebf14a621e945f8a8673e79bb72222a",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "()I",
+          "method_sha256": "0f9a54fc9855bc92018455d7774e33657909dbf3c537cb818e2c5c4b2c8f24bd"
+        },
+        {
+          "name": "b",
+          "descriptor": "()I",
+          "method_sha256": "f03f3a8fd23090f333035ca28ab7ab1a9663fb1f00974a7685fd5ffc0c000bb7"
+        },
+        {
+          "name": "c",
+          "descriptor": "()I",
+          "method_sha256": "25b2262507ea8d5799f65ab88cb48c6d77e6d6bd66367cc28633edad2beb25f9"
+        },
+        {
+          "name": "<init>",
+          "descriptor": "(III)V",
+          "method_sha256": "29977faa717ed8978723c86b1f1fae42fee239c4e33ce79297bd28478d4338f4"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:54:26+00:00",
+        "end_utc": "2026-12-31T13:54:29+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "5d868751587783eb813cef8c75c4f987520c71db567f91c975b0d6aa20931cea",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "(J)Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;",
+          "method_sha256": "0a7a4dc383c8bbf82c60cdd009730533d071efcadb87e86c912376f864c436b4"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;)V",
+          "method_sha256": "ab154c96735f8d671d1f7df7445416e4a6a134018bbfa064649f0792be48ce1e"
+        },
+        {
+          "name": "a",
+          "descriptor": "(I)V",
+          "method_sha256": "7e515aa8babeb68220d42485052f5595f6b52324edd1715832e0d1fce039c9b9"
+        },
+        {
+          "name": "a",
+          "descriptor": "()Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;",
+          "method_sha256": "a8212019d33c1790d941ef52e1d86cdfadce0bfb244e426b2ecb640cc56f9ee4"
+        },
+        {
+          "name": "b",
+          "descriptor": "(I)V",
+          "method_sha256": "e2f24501e146a5c47dcd828523708a3843fe983e130929621c3f9d2974ef9f29"
+        },
+        {
+          "name": "b",
+          "descriptor": "()V",
+          "method_sha256": "ccb86cff1a300787c5b13c468f8982a4d071fcbb8fa74649109f292bb4bcf03a"
+        },
+        {
+          "name": "b",
+          "descriptor": "(J)Z",
+          "method_sha256": "426b6ae66f90234ccebf6631b99b77566c2a364aa27c80a750b979fd28ace7c9"
+        },
+        {
+          "name": "b",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;)V",
+          "method_sha256": "4e59adfe5a5d8c0d06371111a90547f0e993485361b43191340b45dce904c8bc"
+        },
+        {
+          "name": "c",
+          "descriptor": "()I",
+          "method_sha256": "d65081ee60f09d00c78fb55bf933ad36beed3f49a74e27757e15509e1fe1656e"
+        },
+        {
+          "name": "d",
+          "descriptor": "()Z",
+          "method_sha256": "017ed755e728c26f69eff53fb9d70520931b29f270e635d223fef8b3ccafcaac"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:54:34+00:00",
+        "end_utc": "2026-12-31T13:54:35+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "2059ef676dec7253745e829623ed0ee06392e9b5fae5e20b77036e71258c95ca",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "()J",
+          "method_sha256": "95a7e7ff5232dc692d9734c8b40cba3547b038de6013a1303dddfd73e6ffa0ca"
+        },
+        {
+          "name": "b",
+          "descriptor": "()B",
+          "method_sha256": "153052928bb08970ece12cc3a51eb218bca7d70dba24ff1162822b1b5b40b4be"
+        },
+        {
+          "name": "c",
+          "descriptor": "()Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;",
+          "method_sha256": "e58af7b1fdc4f472fc60514d72281e7b31f997e4dc6046928c32c4656c7ef256"
+        },
+        {
+          "name": "d",
+          "descriptor": "()D",
+          "method_sha256": "c18927780a2466fa1770c688ff8503bed335dd24c693c24ae7f1a490166e7d86"
+        },
+        {
+          "name": "e",
+          "descriptor": "()D",
+          "method_sha256": "5ad828afc274087ae723889ccbb1e35206bec6804f40ddf48a82b943f155994d"
+        },
+        {
+          "name": "a",
+          "descriptor": "(D)V",
+          "method_sha256": "c623fa195aeb61ad9393eb2d602e18dc606e8ee59fa0872de4a08863e197842a"
+        },
+        {
+          "name": "f",
+          "descriptor": "()D",
+          "method_sha256": "8622db9a21738fa925c0ba798619627736211552bde8b90d79eb317b6d94f5be"
+        },
+        {
+          "name": "b",
+          "descriptor": "(D)V",
+          "method_sha256": "91970bf3dffeec0850a6f577459fb6fce35326af7851dc8f0ef17f6c0a4ceabb"
+        },
+        {
+          "name": "g",
+          "descriptor": "()D",
+          "method_sha256": "e4ca364fc2f566077bf9541fcb2a795e238003e6510bf43684caeefc473af951"
+        },
+        {
+          "name": "c",
+          "descriptor": "(D)V",
+          "method_sha256": "00f12689dffa12838e7424578d2159ae8a57bba108143ed21d9ca1e8363c151d"
+        },
+        {
+          "name": "h",
+          "descriptor": "()Ljava/lang/Long;",
+          "method_sha256": "54663c0d0263dd985ac3334d9273dcb4f75486a445d0dd234ca406a118863615"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/lang/Long;)V",
+          "method_sha256": "fd1a03f38a76f2e62b3d2148d4281c0b827e16516f615a4abf7a05f2d70e6657"
+        },
+        {
+          "name": "<init>",
+          "descriptor": "(JBLme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;D)V",
+          "method_sha256": "5f05acb3c9f1118b65389394588ca57835e4d9bd372f1fc6b73d95eade98c0b8"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:54:35+00:00",
+        "end_utc": "2026-12-31T13:54:35+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "6d51b390bdc209cea38a0a3931ee6918c31fcad83be773f98c10e6d4b804d2d5",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI",
+      "methods": [
+        {
+          "name": "compare",
+          "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)I",
+          "method_sha256": "e9b9819b1a541b2177c324ee239da7af62c0d7a63dbbbae139e6b90d8fda68d1"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:54:25+00:00",
+        "end_utc": "2026-12-31T13:54:26+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e932aeec0a1406fb46ba6d9131811668f346f84974b99c715aab39ae5ca0796e",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl",
+      "methods": [
+        {
+          "name": "<clinit>",
+          "descriptor": "()V",
+          "method_sha256": "60bb10ee9cb64211240ee7a0416ccac7f16e0da7ce9e1a5b1179e294829ef5de"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:54:30+00:00",
+        "end_utc": "2026-12-31T13:54:32+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "2d460ea07592037e337a5774804b1f6ccad038d121a792e7a3931c44055a7266",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "()Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;",
+          "method_sha256": "6d94070ae3a4533fecc2bc8a3784d6887ff1337ff2f3a1c3550d3aa3946e0ce2"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:54:33+00:00",
+        "end_utc": "2026-12-31T13:54:34+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "97fb9d0e797a08a52b09f54fd1b7dcfc2cba12591d625504f98eb50d5a63febb",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/core/BlockPos;",
+          "method_sha256": "6f07bcc83f485a4c6f93bc5b8fd07c0bc92dc09dd82c72819e5467e09be3ca04"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/core/BlockPos;",
+          "method_sha256": "e744baebddfa2a6b9b2337a3fa3e4b240ce1cb1a492892a42626f2814c731661"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/lang/Object;Z)Ljava/util/List;",
+          "method_sha256": "43baf795bc001b9e89e9324d95569946b9f45605c41c5cd3527efe7def8ba694"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/lang/Object;Lnet/minecraft/core/BlockPos;Z)Ljava/util/List;",
+          "method_sha256": "83e2f039445627c2bbe8f778d86fa7a75e6fe9774c326e2b42718e4523f4bb31"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;Ljava/lang/Object;ZILjava/lang/Object;)Ljava/util/List;",
+          "method_sha256": "db1c60bc277ba60978a50ea3d8a0809c552224bef6772112393d37b8fc997e18"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;Ljava/lang/Object;Lnet/minecraft/core/BlockPos;ZILjava/lang/Object;)Ljava/util/List;",
+          "method_sha256": "ce48033708d11ed679e372b4c2e387cb5730a2fcca2747391917b92c9eb85bf8"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;Lkotlin/jvm/functions/Function3;)V",
+          "method_sha256": "c40fe2c3129e5c53f991779328f80dbe556bfef46b1d3c9751ec81c362d7d435"
+        },
+        {
+          "name": "a",
+          "descriptor": "(JLme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;)Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;",
+          "method_sha256": "9613c733344256d583f869adc8cb011a9b0148c8bdfe299bb25ed20bf335c7ca"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;DZ)Lkotlin/Unit;",
+          "method_sha256": "b899627dfac0e24481f4da5d974e43f9cea26b1fe87f351a2cbbd201b574cc55"
+        },
+        {
+          "name": "b",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;)D",
+          "method_sha256": "162db46d8b02e66c0778b0b34443571b433bd1db2c5ce73808ca9deffbbbfd96"
+        },
+        {
+          "name": "b",
+          "descriptor": "(J)D",
+          "method_sha256": "d8aef17da4bfba1d6ce2d9b2ddd03aa643aea7743f784d76f46fe92f8497a1ad"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;)Ljava/util/List;",
+          "method_sha256": "3c5e2075b018dbc514289e6b194c5c170afcaffd26c96d71f033ca918ecfd7fc"
+        },
+        {
+          "name": "b",
+          "descriptor": "(Ljava/util/List;)Ljava/util/List;",
+          "method_sha256": "c9a2b0a0a246ec8f8537abfd18377009bf3026e8c6011f31ef7e238c204dd23e"
+        },
+        {
+          "name": "c",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;)Lnet/minecraft/world/phys/Vec3;",
+          "method_sha256": "5e6911daafa100e159fc650d64a266d987c0b459d4ca43565821a3b4fae67acb"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Z",
+          "method_sha256": "5742e3d538d54f6f911d72241f4f29d06a5711dead5f81d57f035e3ba986c37a"
+        },
+        {
+          "name": "c",
+          "descriptor": "(Ljava/util/List;)Ljava/util/List;",
+          "method_sha256": "3a8a9bcee5b8ce47af890b46cbb077bbdaf7bb470bff51fc6bd10cfa97691668"
+        },
+        {
+          "name": "e",
+          "descriptor": "(J)B",
+          "method_sha256": "3d308f2c08ecbae7e2200bbfa26a192f2ad8481f22f27036c25f904103a7bd8f"
+        },
+        {
+          "name": "m",
+          "descriptor": "()V",
+          "method_sha256": "3a95ee359770028ccac18500ca5069b0f0eb19eb1854adf82f2b019f1af5f1c7"
+        },
+        {
+          "name": "a",
+          "descriptor": "(ZI)V",
+          "method_sha256": "de97d41d2d242259de61d560857f1718b1d92a491e8dd0eb1590fc4076950027"
+        },
+        {
+          "name": "c",
+          "descriptor": "(J)Z",
+          "method_sha256": "57b72b111a98758d1dd40c4c0387633b71ce8c498c4a4a9be86e9ddebf0d64b6"
+        },
+        {
+          "name": "d",
+          "descriptor": "(J)Z",
+          "method_sha256": "187dd496fd687ee426535076119841c1d54f118fd9b536df9b7a37a5b20721c8"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;)B",
+          "method_sha256": "0e349a4ee81dea00f6b75d086333c2718964980fbe5e867480334c2ce0d081f0"
+        },
+        {
+          "name": "g",
+          "descriptor": "()Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;",
+          "method_sha256": "5683a1d54591f9baf980a55cde2b808567050bb95734897fc8241449d7e1e41c"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)V",
+          "method_sha256": "02698d36b27afa62616b192cfe24ce1b2836ddf02818e8ca21c1d2c83ece7499"
+        },
+        {
+          "name": "h",
+          "descriptor": "()D",
+          "method_sha256": "598dcd1d5a242dd0d05b8960cf6fc7b30273a09b2c935a8309d4781aae896a9b"
+        },
+        {
+          "name": "a",
+          "descriptor": "(D)V",
+          "method_sha256": "a4e060c120182d2956514e8b1f7216865bfbf345fa51296230ae85031ad3b73c"
+        },
+        {
+          "name": "i",
+          "descriptor": "()Lnet/minecraft/client/multiplayer/ClientLevel;",
+          "method_sha256": "18dd67ee4bed9147483af4f291229270a3e33910d7db9a0eefe1ee36140c07d9"
+        },
+        {
+          "name": "j",
+          "descriptor": "()Ljava/util/List;",
+          "method_sha256": "a66f2ccd5c016f4a47486ec710308ce12327745de1b40bad189392aa3c668b08"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/util/List;)V",
+          "method_sha256": "681a130981941d789f59b2b0994877efd3956dfd00dba157d1bbcd46954fc7dd"
+        },
+        {
+          "name": "k",
+          "descriptor": "()Z",
+          "method_sha256": "4bbf30ce7679f49acfea77e69b6bbd26fc0ce153cc6c380e12844ca3d9f36cf0"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Z)V",
+          "method_sha256": "d0b5c521e8bc1ee76f0ba616088aa545019edea1c9ea2fb166ffb958e38d2f9c"
+        },
+        {
+          "name": "l",
+          "descriptor": "()Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;",
+          "method_sha256": "d2a96f05f5135cf280e2928d4066b56ae8d87f6dd14dcc8bf3e391f0cff49191"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/util/HashMap;)V",
+          "method_sha256": "dc65222be09f08f50bc3a2e15f4ec5f5753b5e2f6f82956767fc0362e300bfe2"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:54:24+00:00",
+        "end_utc": "2026-12-31T13:54:25+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "1000fc403562d80011f9081861c71fad098a1d558f8f32a53cfd6a1a05687206",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+        ]
+      }
+    }
+  ],
+  "bindings": {
+    "types": 9,
+    "methods": 67,
+    "fields": 50,
+    "role": "Proposed source aliases, not upstream names. Each member uses its declaring type and JVM descriptor. Unused byte fields and uncertain names remain as they were."
+  },
+  "pilot": {
+    "fixture-forward": {
+      "cwd": ".analysis/tmp-r2151-packed",
+      "start_utc": "2026-12-31T13:55:16+00:00",
+      "end_utc": "2026-12-31T13:55:19+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "18329f2cbb2ab384dda443fe5dc2008db94e4f4d8276a2adfa968da61d3a8a8d",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Xmx1152m",
+        "-Duser.language=en",
+        "-Dfile.encoding=UTF-8",
+        "$ROOT/.analysis/tmp-r2151-packed/SourceNames.java",
+        "forward",
+        "$ROOT/.analysis/tmp-r2151-packed/fixture/mapping.tiny",
+        "$ROOT/.analysis/tmp-r2151-packed/fixture/input",
+        "$ROOT/.analysis/tmp-r2151-packed/fixture/named"
+      ]
+    },
+    "fixture-reverse": {
+      "cwd": ".analysis/tmp-r2151-packed",
+      "start_utc": "2026-12-31T13:55:19+00:00",
+      "end_utc": "2026-12-31T13:55:23+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "1eae7e63322cfe74d5bf69153d8747abc07d1ad3b59aa69cb785ecb3f41d91b6",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Xmx1152m",
+        "-Duser.language=en",
+        "-Dfile.encoding=UTF-8",
+        "$ROOT/.analysis/tmp-r2151-packed/SourceNames.java",
+        "reverse",
+        "$ROOT/.analysis/tmp-r2151-packed/fixture/mapping.tiny",
+        "$ROOT/.analysis/tmp-r2151-packed/fixture/named",
+        "$ROOT/.analysis/tmp-r2151-packed/fixture/reverse"
+      ]
+    },
+    "pilot-forward": {
+      "cwd": ".analysis/tmp-r2151-packed",
+      "start_utc": "2026-12-31T13:57:10+00:00",
+      "end_utc": "2026-12-31T13:57:51+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "9f2b184b888929f20e2aed4d5aeaa0a3e4d8ebfbfa8f9aa82a74b68ac39bdbaf",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Xmx1152m",
+        "-Duser.language=en",
+        "-Dfile.encoding=UTF-8",
+        "$ROOT/.analysis/tmp-r2151-packed/SourceNames.java",
+        "forward",
+        "$ROOT/.analysis/tmp-r2151-packed/pilot/packed.tiny",
+        "$ROOT/polinex-src/src/main/java",
+        "$ROOT/.analysis/tmp-r2151-packed/pilot/named",
+        "$ROOT/.analysis/q50/polinex-src/build/tmp/bindReadableGrid/map-794349722975246371/classpath.txt",
+        "$ROOT/polinex-src/src/main/java"
+      ]
+    },
+    "pilot-reverse": {
+      "cwd": ".analysis/tmp-r2151-packed",
+      "start_utc": "2026-12-31T13:57:51+00:00",
+      "end_utc": "2026-12-31T13:58:16+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "124e5d815e240df88b67c7fe38dd5d245154b8543e76885a3ea94195c03cc4da",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Xmx1152m",
+        "-Duser.language=en",
+        "-Dfile.encoding=UTF-8",
+        "$ROOT/.analysis/tmp-r2151-packed/SourceNames.java",
+        "reverse",
+        "$ROOT/.analysis/tmp-r2151-packed/pilot/packed.tiny",
+        "$ROOT/.analysis/tmp-r2151-packed/pilot/named",
+        "$ROOT/.analysis/tmp-r2151-packed/pilot/reverse",
+        "$ROOT/.analysis/q50/polinex-src/build/tmp/bindReadableGrid/map-794349722975246371/classpath.txt",
+        "$ROOT/polinex-src/src/main/java"
+      ]
+    },
+    "note": "Synthetic A, A.B and A$Order include an explicit comparator constructor, package-qualified and simple references, a member descriptor, comments and a string. The first Python path check hit the Windows long path limit after both transformations completed. Using extended local paths the two runtime files matched byte for byte. Only spaces on two empty lines were then removed from both sources. The Gradle task repeats the comparisons and normalizes only CRLF."
+  },
+  "round_trip": {
+    "forward": {
+      "me/octo/client/utils/player/pathfinder/PackedPathfinder.java": {
+        "actual": "6edafa108641b02de53e7dcb0180fe0f9d338887ad8b9879f95aa9244fa02028",
+        "generated": "63701d1f7558ed6788ad5652bd7201deb31a31ca30d13f8cd26b12efec31ac6f",
+        "byte_equal": false
+      },
+      "me/octo/client/utils/player/pathfinder/SupportAreaComparator.java": {
+        "actual": "cc3eda2698fa89bd1c091f3f664f5dab8e56cea1b01c7e85c3929be9845d5191",
+        "generated": "0f54dc36602e5c2ff45845a4b30bdff927653c864df6e198924b2e821db4152b",
+        "byte_equal": false
+      }
+    },
+    "reverse": {
+      "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.java": {
+        "actual": "9bebcc26fd3f64aaf07369b0970d0ec7cb8be295c22a22b9ff362c8962c8fbf4",
+        "generated": "8fb31338fb9261c7072221847c8d65c3dedfedd9220091a495c7bc51e4d9445b",
+        "byte_equal": false
+      },
+      "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java": {
+        "actual": "a5af628314ac03737d981469b13d8a095c662a7762dc2db1a5d821a71132d57e",
+        "generated": "f3f3ae680bce41736a49708786d70c0d84bdc6028be5f528e90390f51d3f4b92",
+        "byte_equal": false
+      }
+    }
+  },
+  "expected": "Regenerate and bind each solver with javac attribution. Require identical packaged bytes under the four compiler input combinations. In a staging copy only, lower the diagonal edge cost from 1.4 to 1.25. Expect a changed primary class, a regression failure and the same original JAR hash after reverting.",
+  "mutation": {
+    "changes": {
+      "source": "polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java",
+      "at": "2026-12-31T14:13:45+00:00",
+      "before": "6edafa108641b02de53e7dcb0180fe0f9d338887ad8b9879f95aa9244fa02028",
+      "modified": "90f6e35656053f5c1d6c12b098c2afa76c8cf6c970ce8631648bb151a131e7cf",
+      "original": "visit.invoke(diagonal, 1.4, false);",
+      "trial": "visit.invoke(diagonal, 1.25, false);",
+      "build_exit": 1,
+      "modified_jar": "5ab6d4f2bceeea3c77c522cf8cf1526971df997df554b72ea876e0bfae5000ab",
+      "changed_entries": {
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.class": [
+          "7927e0fc0abcb0ad2cbcce517490c19c486b2febeac5a8d936e8f386f312f353",
+          "128670401cb3332574f884aacbc0d8a2adb6042c6c597bd27969110418a9e938"
+        ]
+      },
+      "after": "6edafa108641b02de53e7dcb0180fe0f9d338887ad8b9879f95aa9244fa02028",
+      "restored_at": "2026-12-31T14:16:25+00:00"
+    },
+    "build": {
+      "cwd": ".analysis/q51/polinex-src",
+      "start_utc": "2026-12-31T14:13:46+00:00",
+      "end_utc": "2026-12-31T14:16:23+00:00",
+      "exit": 1,
+      "expected_exit": 1,
+      "log_sha256": "4fcd475fa2ca90414943894ae22839963dbb7efca593f0a1220c105497548db0",
+      "jar_sha256": null,
+      "before": {
+        "sha256": "77c266710398f00c1b84d2e2ed78479c7fdd488895126c7cefb1e7b96a0ad6ef",
+        "count": 1510
+      },
+      "after": {
+        "sha256": "77c266710398f00c1b84d2e2ed78479c7fdd488895126c7cefb1e7b96a0ad6ef",
+        "count": 1510
+      },
+      "command": [
+        "$ROOT/.analysis/q51/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "-PreadablePacked",
+        "-PreadableGrid",
+        "routeRegression",
+        "--no-build-cache",
+        "--offline",
+        "--max-workers=2",
+        "--no-daemon",
+        "--console=plain",
+        "-Dorg.gradle.jvmargs=-Xmx1216m"
+      ]
+    },
+    "excerpts": [
+      "NeighborScore cases=17421 sha256=e6baee577548d7c6382fda07934eac76945790aea9335d69f21a061d86688598",
+      "PrimarySearch cases=1325 sha256=7451aa1d2638ad0231fc06d3a76c03dda53f954d3a4887ff303b458fb2915744",
+      "Exception in thread \"main\" [22:16:23] [main/INFO]: [STDERR]: java.lang.AssertionError: Route behavior diverged from the recorded reference",
+      "BUILD FAILED in 2m 36s"
+    ],
+    "neighbors": {
+      "report_sha256": "55b7c8ae64026280eef164404325a67310eda9785109b1f32df346e00340683b",
+      "binary_sha256": "5ab6d4f2bceeea3c77c522cf8cf1526971df997df554b72ea876e0bfae5000ab",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "NeighborScoreProbe.java": "65f1616ad18cb1c5a16bb78c8ecc8fe6c6b7a8d94971bf6714ea7c229382140a",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2151-packed/mutated-neighbors",
+        "start_utc": "2026-12-31T14:16:25+00:00",
+        "end_utc": "2026-12-31T14:16:28+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "2ce91336ff49e390cef71cf48bd2be52c9751ad1c01863b2a97be7d8647d46de",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2151-packed/mutated-neighbors/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2151-packed/mutated-neighbors",
+        "start_utc": "2026-12-31T14:16:28+00:00",
+        "end_utc": "2026-12-31T14:16:30+00:00",
+        "exit": 1,
+        "expected_exit": 1,
+        "log_sha256": "eab2fff14afa713d20702fd19e2a31dafeb22c37d78ca7b086a07baae8329227",
+        "argfile_sha256": "7b927c0bc51aacb4145c6ef1e7974552fb44ac61cd2b87e09aca556d75b5feec",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2151-packed/mutated-neighbors/java.args"
+        ]
+      },
+      "observations": [
+        "reference Trace[cases=17421, sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47, groups={signed=3, null=3, preset=5, known-cost=2, ordinary=1872, linked=1872, open=540, closed=540, edge-alt=216, drop=3600, terrain=4800, cost-alt=160, cached=80, expand=1680, edge-random=1024, shape-random=1024}]",
+        "differences {expand=840}",
+        "Exception in thread \"main\" java.lang.AssertionError: changed neighbor decisions or effects"
+      ]
+    },
+    "primary": {
+      "report_sha256": "4ad1a9db7497ee40dd8742b587f53716e5da6f9f574194fd14622ae976832890",
+      "binary_sha256": "5ab6d4f2bceeea3c77c522cf8cf1526971df997df554b72ea876e0bfae5000ab",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "PrimarySearchProbe.java": "8fab7c2648f720e299cb4a986bdedbdf0e7eef8baab1803a05b175ce03f208a2",
+        "NeighborScoreProbe.java": "65f1616ad18cb1c5a16bb78c8ecc8fe6c6b7a8d94971bf6714ea7c229382140a",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2151-packed/mutated-primary",
+        "start_utc": "2026-12-31T14:16:30+00:00",
+        "end_utc": "2026-12-31T14:16:33+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "95df1aeb4ad1bf91ab67b7e06027013ef700e6cbfc6bd29da2879bc145e66b6e",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2151-packed/mutated-primary/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2151-packed/mutated-primary",
+        "start_utc": "2026-12-31T14:16:33+00:00",
+        "end_utc": "2026-12-31T14:16:35+00:00",
+        "exit": 1,
+        "expected_exit": 1,
+        "log_sha256": "26d139d9d7e26a18b44455b8de5e0da0777ab40f7305007a90d54fbb77d2a7a1",
+        "argfile_sha256": "91d0010c142f36f2cdb486003c8dd07b7cf9bc785c93e0d8bfd65a03af47b92b",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2151-packed/mutated-primary/java.args"
+        ]
+      },
+      "observations": [
+        "Trace[cases=1325, sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70, success=227, noPath=240, errors=90] differences=242",
+        "Exception in thread \"main\" java.lang.AssertionError: Trace[cases=1325, sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70, success=227, noPath=240, errors=90]"
+      ]
+    }
+  },
+  "actual": "Only the primary solver class changed in the trial. 840 expansion cases and 242 search or clearance traces differed. These are traces, not counts of changed final routes. Reverting the cost reproduced all JAR bytes. All 680 checks passed on the final source tree.",
+  "void": {
+    "attempt": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T14:01:47+00:00",
+      "end_utc": "2026-12-31T14:03:40+00:00",
+      "exit": 1,
+      "expected_exit": 0,
+      "log_sha256": "44d8b69e1181236c24fe1ac8cfacce41ac0471e6def9d47e0fabaeb6c45302ad",
+      "command": [
+        "$PYTHON/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        ".analysis/verify_suite.py",
+        "r2151-packed-gate",
+        "--jobs",
+        "3",
+        "--require-overlap",
+        "3",
+        "--cache-probes"
+      ]
+    },
+    "reason": "The JVM printed JAVA_TOOL_OPTIONS to the merged inventory stream. The driver stopped at the TSV reader after successful compilation. Its post-build linkage check also could not read a missing recorded jar_sha256. The isolated Gradle run itself succeeded. The clean driver under r2151-packed-check re-ran compilation, inventory and all probes before linking the recorded JAR."
+  },
+  "acceptance": {
+    "solver_behavior_edited": false,
+    "production_probe": false,
+    "editable": true,
+    "build": true,
+    "reversible": true,
+    "client": null,
+    "normal_user": null,
+    "server": null,
+    "screenshots": null,
+    "limitations": "Both Git trees share the tested distribution inputs. Internal compilation also used the preserved local build file. Maven caches were populated. The named layer does not give original names or prove a complete in-game search."
+  }
+}

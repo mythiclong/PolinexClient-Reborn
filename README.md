@@ -14,7 +14,7 @@
 OpenPolinex 是一个社区源码重建工程。我们希望开发者能读懂、修改和构建 Polinex，逐步把原来藏在混淆代码和 native 方法中的行为恢复成可维护的 Java 源码。目前优先处理寻路，再推进 Powder Macro、Glacite Commission Macro 和 ClickGUI。
 
 > **2026-12-31 · 开发快照**  
-> 两种源码入口构建出的 JAR 一致。修复旧 JNI 加载器导致的中止后，公开版 JAR 在 Fabric 开发环境中已进入单人世界，完成雪层与路线检查并存档退出。**暂不适合直接安装游玩**。去掉开发依赖包后仍缺少 `MiniMessage`，真实服务器尚未验收。
+> 两种求解器均可修改，四种源码组合构建出的 JAR 一致。修复旧 JNI 加载器导致的中止后，公开版 JAR 在 Fabric 开发环境中已进入单人世界，完成雪层与路线检查并存档退出。**暂不适合直接安装游玩**。去掉开发依赖包后仍缺少 `MiniMessage`，真实服务器尚未验收。
 
 ## 从源码构建
 
@@ -31,9 +31,20 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 
 ### 修改寻路源码
 
-1. 打开 [GridPathfinder.java](polinex-src/readable/me/octo/client/utils/player/pathfinder/GridPathfinder.java)。[名称对照表](polinex-src/mappings/grid.tsv) 记录了命名依据与置信度，部分符号仍沿用混淆名。
-2. 在 `polinex-src` 下执行 `.\gradlew.bat -I gradle/source.init.gradle -PreadableGrid build`。此选项将可读源码映射回运行时类名，替换这一个求解器的编译输入。默认构建读取 `src/main/java`。
-3. 若需从运行时源码重新生成可读副本，运行 `.\gradlew.bat -I gradle/source.init.gradle generateReadableGrid`。输出在 `build/generated/sources/readableGrid`，先比较差异再合并，避免覆盖手头的修改。
+| 可编辑源码 | 名称依据 | 构建选项 |
+| --- | --- | --- |
+| [主求解器 PackedPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java) 和[落脚面积比较器](polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java) | [9 个类型、67 个方法和 50 个字段](polinex-src/mappings/packed.tsv) | `-PreadablePacked` |
+| [网格求解器 GridPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/GridPathfinder.java) | [网格求解器名称对照表](polinex-src/mappings/grid.tsv) | `-PreadableGrid` |
+
+默认构建读取 `src/main/java`。编辑上表文件后，从 `polinex-src` 运行以下命令。可以只保留要替换的那一组参数。命名依据是原包的字段、签名和调用行为，仍有部分符号沿用混淆名。
+
+```powershell
+.\gradlew.bat -I gradle/source.init.gradle -PreadablePacked -PreadableGrid build
+```
+
+从运行时源码生成副本可用 `generateReadablePacked` 或 `generateReadableGrid`。反向转换用 `bindReadablePacked` 或 `bindReadableGrid`。各任务只写入 `build/generated/sources` 下相应目录。合并两份源码前请先比较差异，合并后运行 `.\gradlew.bat -I gradle/source.init.gradle verifyReadableSources`，检查两个方向是否一致。
+
+[主求解器改参实验](.analysis/evidence/restore/routes/packed-names-20261231.json)把隔离副本中的对角移动代价从 `1.4` 调到 `1.25`。只有主求解器类发生变化，840 个邻点展开用例和 242 个搜索对照用例出现差异，回归检查如期失败。恢复后，默认、单独替换任一求解器及同时替换两者的 JAR 逐字节相同。
 
 我们在隔离副本中把 `smoothPath` 的拐角偏移从 `0.2` 改为 `0.35`。只有目标类变化，603 个用例中有 15 个路径结果改变，回归检查如期失败。恢复参数后，整个 JAR 的 SHA-256 回到原值。[查看构建、改参和还原记录](.analysis/evidence/restore/routes/grid-20261231.json)
 
