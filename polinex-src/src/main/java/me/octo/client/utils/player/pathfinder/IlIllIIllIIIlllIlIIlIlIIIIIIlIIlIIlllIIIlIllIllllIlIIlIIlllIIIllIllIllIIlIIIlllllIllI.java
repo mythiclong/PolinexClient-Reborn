@@ -38,20 +38,22 @@ import org.jetbrains.annotations.Nullable;
 
 public final class IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI
    extends lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll {
-   public static boolean a(IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI var0, BlockPos var1, boolean var2, int var3, Object var4) {
-      if ((var3 & 2) != 0) {
-         var2 = false;
+   public static boolean a(IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI owner, BlockPos goal, boolean report, int mask, Object marker) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      int masked = mask & 2;
+      if (mode == 0) {
+         return (masked & 1) != 0;
       }
-
-      return var0.a(var1, var2);
+      return owner.a(goal, masked == 0 && report);
    }
 
-   public static boolean a(IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI var0, BlockPos var1, BlockPos var2, boolean var3, int var4, Object var5) {
-      if ((var4 & 4) != 0) {
-         var3 = false;
+   public static boolean a(IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI owner, BlockPos start, BlockPos goal, boolean report, int mask, Object marker) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      int masked = mask & 4;
+      if (mode != 0) {
+         return (masked & 1) != 0;
       }
-
-      return var0.a(var1, var2, var3);
+      return owner.a(start, goal, masked == 0 && report);
    }
 
    public static List<BlockPos> b(IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI var0, BlockPos var1, boolean var2, int var3, Object var4) {
@@ -65,12 +67,15 @@ public final class IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllII
       return var0.b(var1, var2);
    }
 
-   public static List<BlockPos> b(IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI var0, BlockPos var1, BlockPos var2, boolean var3, int var4, Object var5) {
-      if ((var4 & 4) != 0) {
-         var3 = false;
+   public static List<BlockPos> b(IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI owner, BlockPos start, BlockPos goal, boolean report, int mask, Object marker) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      int masked = mask & 4;
+      if (mode == 0) {
+         report = masked != 0;
+      } else if (masked != 0) {
+         report = false;
       }
-
-      return var0.b(var1, var2, var3);
+      return owner.b(start, goal, report);
    }
 
 
@@ -198,120 +203,57 @@ public final class IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllII
       return false;
    }
 
-   public final boolean a(@NotNull BlockPos var1, @NotNull BlockPos var2, boolean var3) {
-      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
-      short var10002 = -5607;
-      short var10003 = -18981;
-      Intrinsics.checkNotNullParameter(var1, "start");
-      int var4 = var10000;
-      short var10001 = -5608;
-      var10002 = 29630;
-      Intrinsics.checkNotNullParameter(var2, "goal");
-      int var14 = ((me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-         .k()) ? 1 : 0);
-      if (var4 == 0) {
-         if ((var14 == 0)) {
+   public final boolean a(@NotNull BlockPos start, @NotNull BlockPos goal, boolean report) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      Intrinsics.checkNotNullParameter(start, "start");
+      Intrinsics.checkNotNullParameter(goal, "goal");
+      boolean ready = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k();
+      if (mode != 0 || !ready) {
+         return ready;
+      }
+      if (Intrinsics.areEqual(start, goal)) {
+         return true;
+      }
+
+      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = System.nanoTime();
+      long origin = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(start);
+      long destination = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(goal);
+      IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.b();
+      IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.clear();
+      IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.clear();
+      lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI.clear();
+      lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII = null;
+      IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll = Integer.MAX_VALUE;
+      IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI = Integer.MAX_VALUE;
+      byte block = this.d(origin);
+      double estimate = this.b(origin, destination);
+      IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll first = new IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(origin, block, 0.0, estimate);
+      first.b(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(origin) + IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.get(block));
+      IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a(first);
+      ((Map<Long, Double>)IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII).put(origin, 0.0);
+
+      while (IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.c()) {
+         IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll next = IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a();
+         long position = next.a();
+         if (position == destination) {
+            if (report) {
+               this.b(true);
+            }
+            return true;
+         }
+         if (IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.size() > 20000) {
+            if (report) {
+               this.b(false);
+            }
             return false;
          }
-
-         var14 = ((Intrinsics.areEqual(var1, var2)) ? 1 : 0);
+         IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.add(next.a());
+         this.a(next, destination, false);
       }
-
-      if (var4 == 0) {
-         if ((var14 == 0)) {
-            llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = System.nanoTime();
-            long var5 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .a(var1);
-            long var7 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .a(var2);
-            IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.b();
-            IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.clear();
-            IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.clear();
-            lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI.clear();
-            lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII = null;
-            IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll = Integer.MAX_VALUE;
-            IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI = Integer.MAX_VALUE;
-            byte var9 = this.d(var5);
-            double var10 = this.b(var5, var7);
-            IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var12 = new IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(
-               var5, var9, 0.0, var10
-            );
-            var12.b(
-               IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                     .c(var5)
-                  + IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.get(var9)
-            );
-            IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a(var12);
-            ((Map)IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII).put(var5, 0.0);
-
-            while (true) {
-               if (IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.c()) {
-                  IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var13 = IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a();
-                  long var19;
-                  var14 = (var19 = var13.a() - var7) == 0L ? 0 : (var19 < 0L ? -1 : 1);
-                  if (var4 != 0) {
-                     break;
-                  }
-
-                  if (var4 == 0) {
-                     if (var14 == 0) {
-                        byte var17 =((byte)(( var3) ? 1 : 0));
-                        if (var4 == 0) {
-                           if (!var3) {
-                              this.b(true);
-                           }
-
-                           var17 = 1;
-                        }
-
-                        return (var17 != 0);
-                     }
-
-                     var14 = IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.size();
-                  }
-
-                  if (var4 == 0) {
-                     if (var14 > 20000) {
-                        byte var16 =((byte)(( var3) ? 1 : 0));
-                        if (var4 == 0) {
-                           if (!var3) {
-                              this.b(false);
-                           }
-
-                           var16 = 0;
-                        }
-
-                        return (var16 != 0);
-                     }
-
-                     IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.add(var13.a());
-                  }
-
-                  this.a(var13, var7, false);
-                  if (var4 == 0) {
-                     continue;
-                  }
-               }
-
-               var14 =(( var3) ? 1 : 0);
-               break;
-            }
-
-            if (var4 == 0) {
-               if (var14 != 0) {
-                  this.b(false);
-               }
-
-               var14 = 0;
-            }
-
-            return (var14 != 0);
-         }
-
-         var14 = 1;
+      if (report) {
+         this.b(false);
       }
-
-      return (var14 != 0);
+      return false;
    }
 
    @Nullable
@@ -334,522 +276,210 @@ public final class IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllII
    }
 
    @Nullable
-   public final List<BlockPos> b(@NotNull BlockPos var1, @NotNull BlockPos var2, boolean var3) {
-      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      short var10002 = -5612;
-      short var10003 = -17857;
-      Intrinsics.checkNotNullParameter(var1, "start");
-      int var4 = var10000;
-      short var10001 = -5608;
-      var10002 = 29630;
-      Intrinsics.checkNotNullParameter(var2, "goal");
-      int var14 = ((me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-         .k()) ? 1 : 0);
-      if (var4 != 0) {
-         if ((var14 == 0)) {
+   public final List<BlockPos> b(@NotNull BlockPos start, @NotNull BlockPos goal, boolean report) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      Intrinsics.checkNotNullParameter(start, "start");
+      Intrinsics.checkNotNullParameter(goal, "goal");
+      boolean ready = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k();
+      if (mode != 0) {
+         if (!ready) {
             return null;
          }
-
-         if (var4 == 0) {
-            return CollectionsKt.listOf(var1);
+         if (Intrinsics.areEqual(start, goal)) {
+            return CollectionsKt.listOf(start);
          }
-
-         var14 = ((Intrinsics.areEqual(var1, var2)) ? 1 : 0);
+      } else if (ready) {
+         return CollectionsKt.listOf(start);
       }
 
-      if ((var14 == 0)) {
-         llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = System.nanoTime();
-         long var5 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .a(var1);
-         long var7 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .a(var2);
-         IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.b();
-         IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.clear();
-         IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.clear();
-         lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI.clear();
-         lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII.clear();
-         lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII = null;
-         IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll = Integer.MAX_VALUE;
-         IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI = Integer.MAX_VALUE;
-         byte var9 = this.d(var5);
-         double var10 = this.b(var5, var7);
-         IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var12 = new IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(
-            var5, var9, 0.0, var10
-         );
-         var12.b(
-            IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .c(var5)
-               + IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.get(var9)
-         );
-         IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a(var12);
-         ((Map)IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII).put(var5, 0.0);
+      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = System.nanoTime();
+      long origin = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(start);
+      long destination = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(goal);
+      IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.b();
+      IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.clear();
+      IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.clear();
+      lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI.clear();
+      lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII.clear();
+      lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII = null;
+      IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll = Integer.MAX_VALUE;
+      IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI = Integer.MAX_VALUE;
+      byte block = this.d(origin);
+      double estimate = this.b(origin, destination);
+      IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll first = new IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(origin, block, 0.0, estimate);
+      first.b(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(origin) + IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.get(block));
+      IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a(first);
+      ((Map<Long, Double>)IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII).put(origin, 0.0);
 
-         while (true) {
-            if (IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.c()) {
-               IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var13 = IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a();
-               long var18;
-               var14 = (var18 = var13.a() - var7) == 0L ? 0 : (var18 < 0L ? -1 : 1);
-               if (var4 == 0) {
-                  break;
-               }
-
-               if (var4 != 0) {
-                  if (var14 == 0) {
-                     if (!var3) {
-                        this.b(true);
-                     }
-
-                     return this.a(var5, var7);
-                  }
-
-                  var14 = IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.size();
-               }
-
-               if (var4 != 0) {
-                  if (var14 > 20000) {
-                     if (!var3) {
-                        this.b(false);
-                     }
-
-                     return null;
-                  }
-
-                  IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.add(var13.a());
-               }
-
-               this.a(var13, var7, true);
-               if (var4 != 0) {
-                  continue;
-               }
+      while (IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.c()) {
+         IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll next = IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a();
+         long position = next.a();
+         if (mode == 0) {
+            if (position != destination) {
+               this.b(false);
             }
-
-            var14 =(( var3) ? 1 : 0);
-            break;
+            return null;
          }
-
-         if (var14 != 0) {
-            this.b(false);
+         if (position == destination) {
+            if (report) {
+               this.b(true);
+            }
+            return this.a(origin, destination);
          }
-
-         return null;
-      } else {
-         return CollectionsKt.listOf(var1);
+         if (IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.size() > 20000) {
+            if (report) {
+               this.b(false);
+            }
+            return null;
+         }
+         IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.add(next.a());
+         this.a(next, destination, true);
       }
+      if (report) {
+         this.b(false);
+      }
+      return null;
    }
 
-   private final List<BlockPos> a(long var1, long var3) {
-      Collection var23 = null; // PX-FIX
-      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      List var6 = new ArrayList();
-      long var7 = var3;
-      int var5 = var10000;
+   private final List<BlockPos> a(long start, long end) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      List<Long> chain = new ArrayList<>();
+      long cursor = end;
+      while (cursor != start) {
+         chain.add(cursor);
+         long parent = lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII.get(cursor);
+         if (mode != 0 && parent == -1L) {
+            break;
+         }
+         cursor = parent;
+         if (mode == 0) {
+            break;
+         }
+      }
+      chain.add(start);
+      CollectionsKt.reverse(chain);
+      Iterable<? extends Number> points = chain;
+      Collection<BlockPos> path = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(points, 10));
+      for (Number point : points) {
+         long position = point.longValue();
+         if (mode == 0) {
+            break;
+         }
+         path.add(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(position));
+      }
+      return (List<BlockPos>)path;
+   }
 
-      while (true) {
-         label38:
-         if (var7 != var1) {
-            var6.add(var7);
-            long var9 = lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII.get(var7);
-            long var21 = var9;
-            if (var5 != 0) {
-               long var24;
-               var10000 = (var24 = var9 - -1L) == 0L ? 0 : (var24 < 0L ? -1 : 1);
-               if (var5 == 0) {
-                  break;
-               }
+   private final void a(IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll node, long destination, boolean trackParents) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      long position = node.a();
+      double cost = node.c();
+      double currentHeight = node.e();
 
-               if (((var10000 != 0) && ((var5 != 0 ? 1 : 0)== 0))) {
-                  break label38;
-               }
-
-               var21 = var9;
-            }
-
-            var7 = var21;
-            if (var5 != 0) {
+      for (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll direction : IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll) {
+         long adjacent = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, direction.a(), 0, direction.c());
+         if (mode == 0) {
+            break;
+         }
+         if (!IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.a(adjacent)) {
+            continue;
+         }
+         // The first non-air cell ends this column, even when it cannot be entered.
+         for (int dy = 1; dy > -21; dy--) {
+            long candidate = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(adjacent, 0, dy, 0);
+            byte block = this.d(candidate);
+            if (block == 0) {
                continue;
             }
-         }
-
-         var6.add(var1);
-         break;
-      }
-
-      CollectionsKt.reverse(var6);
-      Iterable var20 = var6;
-      boolean var10 = false;
-      Collection var12 = new ArrayList(CollectionsKt.collectionSizeOrDefault(var20, 10));
-      boolean var13 = false;
-      Iterator var14 = var20.iterator();
-
-      while (true) {
-         if (var14.hasNext()) {
-            Object var15 = var14.next();
-            var23 = var12;
-            long var16 = ((Number)var15).longValue();
-            if (var5 == 0) {
+            double height = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(candidate) + IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.get(block);
+            double rise = height - currentHeight;
+            if (rise > 1.0 || !this.b(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(candidate, 0, 1, 0))
+                  || !this.c(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(candidate, 0, 2, 0))) {
                break;
             }
-
-            boolean var18 = false;
-            var12.add(
-               IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .e(var16)
-            );
-            if (var5 != 0) {
-               continue;
+            if (dy < 0 && !this.c(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(adjacent, 0, 2, 0))) {
+               break;
             }
-         }
-
-         var23 = var12;
-         break;
-      }
-
-      return (List<BlockPos>)var23;
-   }
-
-   private final void a(
-      IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var1,
-      long var2,
-      boolean var4
-   ) {
-      double var42 = 0; // PX-FIX
-      Object var39 = null; // PX-FIX
-      long var35; // PX-FIX: original local is long
-      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      long var6 = var1.a();
-      double var8 = var1.c();
-      double var10 = var1.e();
-      int var5 = var10000;
-      IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll[] var12 = IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll;
-      int var13 = 0;
-      int var14 = var12.length;
-
-      label220:
-      while (true) {
-         var10000 = var13;
-
-         label217:
-         while (var10000 < var14) {
-            IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll var15 = var12[var13];
-            long var16 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .a(var6, var15.a(), 0, var15.c());
-            if (var5 != 0) {
-               var39 = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.a(var16);
-               if (var5 == 0) {
-                  break label220;
-               }
-
-               if (((Boolean)(var39))) {
-                  int var18 = 1;
-
-                  while (-21 < var18) {
-                     long var19 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                        .a(var16, 0, var18, 0);
-                     byte var21 = this.d(var19);
-                     if (var5 != 0) {
-                        var10000 = var21;
-                        if (var5 == 0) {
-                           continue label217;
-                        }
-
-                        if (var21 != 0) {
-                           double var22 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                 .c(var19)
-                              + IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.get(var21);
-                           double var24 = var22 - var10;
-                           double var49;
-                           var10000 = (var49 = var24 - 1.0) == 0.0 ? 0 : (var49 < 0.0 ? -1 : 1);
-                           if (var5 != 0) {
-                              if (var10000 > 0 && var5 != 0) {
-                                 break;
-                              }
-
-                              var10000 = ((this.b(
-                                 IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                    .a(var19, 0, 1, 0)
-                              )) ? 1 : 0);
-                           }
-
-                           label202: {
-                              label201: {
-                                 label231: {
-                                    if (var5 != 0) {
-                                       if (var10000 == 0) {
-                                          break label231;
-                                       }
-
-                                       var10000 = ((this.c(
-                                          IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                             .a(var19, 0, 2, 0)
-                                       )) ? 1 : 0);
-                                    }
-
-                                    if (var5 == 0) {
-                                       break label202;
-                                    }
-
-                                    if (var10000 != 0) {
-                                       break label201;
-                                    }
-                                 }
-
-                                 if (var5 != 0) {
-                                    break;
-                                 }
-                              }
-
-                              var10000 = var18;
-                           }
-
-                           label189:
-                           if (var5 != 0) {
-                              if (var10000 < 0) {
-                                 var10000 = ((this.c(
-                                    IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                       .a(var16, 0, 2, 0)
-                                 )) ? 1 : 0);
-                                 if (var5 == 0) {
-                                    break label189;
-                                 }
-
-                                 if (var10000 == 0 && var5 != 0) {
-                                    break;
-                                 }
-                              }
-
-                              var10000 = var18;
-                           }
-
-                           label182:
-                           if (var5 != 0) {
-                              if (var10000 == 1) {
-                                 var10000 = ((this.c(
-                                    IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                       .a(var6, 0, 3, 0)
-                                 )) ? 1 : 0);
-                                 if (var5 == 0) {
-                                    break label182;
-                                 }
-
-                                 if (var10000 == 0 && var5 != 0) {
-                                    break;
-                                 }
-                              }
-
-                              var10000 = ((IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.contains(var19)) ? 1 : 0);
-                           }
-
-                           if (var10000 != 0) {
-                              break;
-                           }
-
-                           double var10001;
-                           label232: {
-                              double var26 = 1.0;
-                              double var50;
-                              var10000 = (var50 = var24 - 0.5625) == 0.0 ? 0 : (var50 < 0.0 ? -1 : 1);
-                              if (var5 != 0) {
-                                 if (var10000 > 0) {
-                                    var26 += 0.5;
-                                 }
-
-                                 var42 = var24;
-                                 var10001 = 0.0;
-                                 if (var5 == 0) {
-                                    break label232;
-                                 }
-
-                                 double var51;
-                                 var10000 = (var51 = var24 - 0.0) == 0.0 ? 0 : (var51 < 0.0 ? -1 : 1);
-                              }
-
-                              if (var10000 < 0) {
-                                 var26 += 0.1;
-                              }
-
-                              var42 = var8;
-                              var10001 = var26;
-                           }
-
-                           label240: {
-                              double var28;
-                              label235: {
-                                 var28 = var42 + var10001;
-                                 double var52;
-                                 var10000 = (var52 = var28 - IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.get(var19))
-                                       == 0.0
-                                    ? 0
-                                    : (var52 < 0.0 ? -1 : 1);
-                                 if (var5 != 0) {
-                                    if (var10000 >= 0) {
-                                       break label240;
-                                    }
-
-                                    ((Map)IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII).put(var19, var28);
-                                    if (var5 == 0) {
-                                       break label235;
-                                    }
-
-                                    var10000 =(( var4) ? 1 : 0);
-                                 }
-
-                                 if (var10000 != 0) {
-                                    ((Map)lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII).put(var19, var6);
-                                 }
-                              }
-
-                              double var30 = this.b(var19, var2);
-                              IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var32 = new IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(
-                                 var19, var21, var28, var30
-                              );
-                              var32.b(var22);
-                              IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var44 = IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI;
-                              if (var5 != 0) {
-                                 if (IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a(var19)) {
-                                    IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.b(var32);
-                                    if (var5 != 0) {
-                                       break label240;
-                                    }
-                                 }
-
-                                 var44 = IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI;
-                              }
-
-                              var44.a(var32);
-                           }
-
-                           if (var5 != 0) {
-                              break;
-                           }
-                        }
-
-                        var18--;
-                     }
-
-                     if (var5 == 0) {
-                        break;
-                     }
-                  }
-               }
-
-               var13++;
+            if (dy == 1 && !this.c(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, 0, 3, 0))) {
+               break;
             }
-
-            if (var5 != 0) {
-               continue label220;
+            if (IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.contains(candidate)) {
+               break;
+            }
+            double movement = 1.0;
+            if (rise > 0.5625) {
+               movement += 0.5;
+            }
+            if (rise < 0.0) {
+               movement += 0.1;
+            }
+            double updated = cost + movement;
+            if (updated < IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.get(candidate)) {
+               ((Map<Long, Double>)IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII).put(candidate, updated);
+               if (trackParents) {
+                  ((Map<Long, Long>)lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII).put(candidate, position);
+               }
+               double estimate = this.b(candidate, destination);
+               IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll next = new IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(candidate, block, updated, estimate);
+               next.b(height);
+               if (IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a(candidate)) {
+                  IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.b(next);
+               } else {
+                  IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a(next);
+               }
             }
             break;
          }
-
-         var39 = IlllIIllIlIllIIllIIIIlIlIllIlIIlllIIIIlIIIIIIIIIIlIlIIlllIllIlIlIlIllIIllIIlIIlIllllI;
-         break;
       }
 
-      if (((Boolean)(var39))) {
-         List var45 = IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl.get(var6);
-         if (var45 != null) {
-            List var33 = var45;
-            Iterator var34 = var33.iterator();
-
-            while (true) {
-               int var46 = ((var34.hasNext()) ? 1 : 0);
-
-               do {
-                  if ((var46 == 0)) {
-                     return;
-                  }
-
-                  var35 = ((Number)var34.next()).longValue();
-                  var46 = ((IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.contains(var35)) ? 1 : 0);
-               } while (var5 == 0);
-
-               if ((var46 == 0)) {
-                  double var36;
-                  label238: {
-                     var36 = var8 + 5.0;
-                     double var53;
-                     var46 = (var53 = var36 - IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.get(var35)) == 0.0
-                        ? 0
-                        : (var53 < 0.0 ? -1 : 1);
-                     if (var5 != 0) {
-                        if (var46 >= 0) {
-                           continue;
-                        }
-
-                        ((Map)IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII).put(var35, var36);
-                        if (var5 == 0) {
-                           break label238;
-                        }
-
-                        var46 =(( var4) ? 1 : 0);
-                     }
-
-                     if (var46 != 0) {
-                        ((Map)lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII).put(var35, var6);
-                     }
-                  }
-
-                  double var37 = this.b(var35, var2);
-                  IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var20 = new IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(
-                     var35, (byte)1, var36, var37
-                  );
-                  var20.b(
-                     ((Long)(((Long)(Object)(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                           .c(var35)
-                        + IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.get((byte)1)
-                  )))));
-                  IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var48 = IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI;
-                  if (var5 != 0) {
-                     if (IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a((var35))) {
-                        IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.b(var20);
-                        if (var5 != 0) {
-                           continue;
-                        }
-                     }
-
-                     var48 = IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI;
-                  }
-
-                  var48.a(var20);
-                  if (var5 == 0) {
-                     return;
-                  }
-               }
+      if (!IlllIIllIlIllIIllIIIIlIlIllIlIIlllIIIIlIIIIIIIIIIlIlIIlllIllIlIlIlIllIIllIIlIIlIllllI) {
+         return;
+      }
+      List<? extends Number> links = IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl.get(position);
+      if (links == null) {
+         return;
+      }
+      Iterator<? extends Number> cursor = links.iterator();
+      while (cursor.hasNext()) {
+         long target = cursor.next().longValue();
+         boolean visited = IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.contains(target);
+         if (mode == 0) {
+            // Offsets 609–614 reuse the membership result as the loop condition.
+            while (visited) {
+               visited = IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII.contains(cursor.next().longValue());
+            }
+            return;
+         }
+         if (visited) {
+            continue;
+         }
+         double updated = cost + 5.0;
+         if (updated < IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.get(target)) {
+            ((Map<Long, Double>)IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII).put(target, updated);
+            if (trackParents) {
+               ((Map<Long, Long>)lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII).put(target, position);
+            }
+            double estimate = this.b(target, destination);
+            IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll next = new IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(target, (byte)1, updated, estimate);
+            next.b(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(target) + IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.get((byte)1));
+            if (IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a(target)) {
+               IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.b(next);
+            } else {
+               IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a(next);
             }
          }
       }
    }
 
-   private final boolean b(long var1) {
-      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
-      byte var4 = this.d(var1);
-      int var3 = var10000;
-      byte var5 = var4;
-      if (var3 == 0) {
-         if (var4 != 0) {
-            if (var3 != 0) {
-               return (var4 != 0);
-            }
-
-            if (var4 != 4) {
-               return (0 != 0);
-            }
-         }
-
-         var5 = 1;
-      }
-
-      return (var5 != 0);
+   private final boolean b(long position) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      byte block = this.d(position);
+      return mode == 0 ? block == 0 || block == 4 : (block & 1) != 0;
    }
 
-   private final boolean c(long var1) {
-      int var3 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      int var10000 = this.d(var1);
-      if (var3 != 0) {
-         var10000 = var10000 == 0 ? 1 : 0;
-      }
-
-      return (var10000 != 0);
+   private final boolean c(long position) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      byte block = this.d(position);
+      return mode != 0 ? block == 0 : (block & 1) != 0;
    }
 
    private final double b(long var1, long var3) {

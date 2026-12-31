@@ -15,6 +15,7 @@ public final class RouteRegression {
     private static final String PRIMARY = "7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70";
     private static final String POWDER_REGION = "31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38";
     private static final String GLACITE = "3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961";
+    private static final String REACHABILITY = "d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -131,6 +132,10 @@ public final class RouteRegression {
         OUTPUT.println("GlaciteDispatch cases=" + dispatch.cases() + " sha256=" + dispatch.sha256());
         boolean glacite = dispatch.cases() == 17745 && dispatch.requests() == 7638 && dispatch.rejected() == 1873
                 && dispatch.exceptions() == 840 && GLACITE.equals(dispatch.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var reach = ReachabilityProbe.compare(archive, null);
+        OUTPUT.println("Reachability cases=" + reach.cases() + " sha256=" + reach.sha256());
+        boolean reachability = reach.cases() == 3697 && reach.searches() == 2200 && reach.messages() == 918
+                && reach.links() == 16 && reach.propagated() == 80 && REACHABILITY.equals(reach.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
