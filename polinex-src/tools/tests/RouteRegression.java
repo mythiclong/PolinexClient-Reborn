@@ -12,8 +12,9 @@ public final class RouteRegression {
 
     private static final String AHEAD = "127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e";
     private static final String TICK = "54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca";
+    private static final String PRIMARY = "7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
-    private static final String NEIGHBOR = "0133ce4b3811afdf3fe7a869b22b6161bab6bb0621cd2334af789a86b000ed98";
+    private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
 
     private static final class Trace {
@@ -112,10 +113,14 @@ public final class RouteRegression {
         boolean heights = terrain.verify("SnowRoute", 2213, SNOW);
         var neighbor = NeighborScoreProbe.fingerprint(archive);
         OUTPUT.println("NeighborScore cases=" + neighbor.cases() + " sha256=" + neighbor.sha256());
-        boolean neighbors = neighbor.cases() == 17418 && NEIGHBOR.equals(neighbor.sha256());
+        boolean neighbors = neighbor.cases() == 17421 && NEIGHBOR.equals(neighbor.sha256());
         var chain = TracebackProbe.compare(archive, null);
         OUTPUT.println("Traceback cases=" + chain.cases() + " sha256=" + chain.sha256());
         boolean traceback = chain.cases() == 319 && TRACEBACK.equals(chain.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var search = PrimarySearchProbe.compare(archive, null);
+        OUTPUT.println("PrimarySearch cases=" + search.cases() + " sha256=" + search.sha256());
+        boolean primary = search.cases() == 1325 && search.success() == 227 && search.noPath() == 240
+                && search.errors() == 90 && PRIMARY.equals(search.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }

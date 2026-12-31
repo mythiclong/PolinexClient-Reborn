@@ -19,19 +19,41 @@ import static org.objectweb.asm.Opcodes.*;
  * needed for the frozen trace. A separate harness covers physical terrain.
  */
 public final class NeighborScoreProbe {
-    private static final String U="me/octo/client/utils/", G=U+"player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+    static final String U="me/octo/client/utils/", G=U+"player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
             N=G+"$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll", D=G+"$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI", H=G+"$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll", A=G+"$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll", PACK=U+"IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII";
     private static final String NODE="L"+N+";", DIR="L"+D+";";
     private static final String EDGE="("+NODE+NODE+"DZ)Lkotlin/Unit;";
     private static final String ADJ="("+NODE+"Lkotlin/jvm/functions/Function3;)V";
-    private static final String[] names={G,N,D,H,A,A+"$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",PACK};
+    private static final String GUARD=U+"llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll";
+    private static final String[] names={G,N,D,H,A,A+"$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",PACK,GUARD,GUARD+"$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll"};
     static long key(int x,int y,int z) {return ((x&0x3ffffffL)<<38)|((y&4095L)<<26)|(z&0x3ffffffL);}
     private static final long SOURCE=key(0,64,0),TARGET=key(6,65,3);
     private static void require(boolean ok,String reason){if(!ok)throw new AssertionError(reason);}
-    /** The packed coordinate helper reads a shared guard in another utility. */
-    public static final class Coordinates {
-        public static int c(){return 0;}
-        public static int d(){return 1;}
+    /** Leave the guard initializer and its accessors intact in both archives.
+     * Verify signed X/Y/Z independently before comparing two implementations. */
+    static void verifyCoordinates(Loader loader,Class<?> packed)throws Exception{
+        var lookup=java.lang.invoke.MethodHandles.publicLookup();
+        var type=java.lang.invoke.MethodType.methodType(int.class);
+        Class<?> aux=loader.type(GUARD);
+        var positive=lookup.findStatic(aux,"c",type);
+        var zero=lookup.findStatic(aux,"d",type);
+        try {
+            require((int)positive.invokeExact()==104 && (int)zero.invokeExact()==0,"coordinate initialization");
+        } catch(Error|Exception failure) {
+            throw failure;
+        } catch(Throwable failure) {
+            throw new AssertionError(failure);
+        }
+        Object codec=packed.getField("IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI").get(null);
+        Method pack=method(packed,"a",int.class,int.class,int.class);
+        Method x=method(packed,"b",long.class),y=method(packed,"c",long.class),z=method(packed,"d",long.class);
+        for(int i:new int[]{-33554432,-201,-1,0,1,33554431})
+            for(int j:new int[]{-2048,-64,-1,0,1,2047})
+                for(int k:new int[]{-33554432,-33,-1,0,1,33554431}){
+                    long code=(long)pack.invoke(codec,i,j,k);
+                    require(code==key(i,j,k) && (int)x.invoke(codec,code)==i && (int)y.invoke(codec,code)==j
+                            && (int)z.invoke(codec,code)==k,"packed coordinate "+i+","+j+","+k);
+                }
     }
     static final class Loader extends ClassLoader {
         final Map<String,byte[]> definitions=new HashMap<>();
@@ -87,9 +109,7 @@ public final class NeighborScoreProbe {
                 mv.visitInsn(IRETURN);mv.visitMaxs(3,3);mv.visitEnd();
             }
             for(MethodNode m:original.methods)if(keep.remove(m.name+m.desc)){
-                if(!grid)for(var inst:m.instructions)
-                    if(inst instanceof MethodInsnNode call && call.owner.equals(U+"llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll"))
-                        call.owner=Coordinates.class.getName().replace('.','/');
+                // Packed-coordinate reads go to the unmodified guard class in this archive.
                 m.accept(writer);
             }
             require(keep.isEmpty()&&fields.isEmpty(),"missing symbols "+keep+fields);
@@ -122,9 +142,12 @@ public final class NeighborScoreProbe {
             return nodeCtor.newInstance(pos,(byte)type,direction(dx,dy,dz),height);
         }
         Run(Path input,boolean isolatedLookup)throws Exception{
-            Loader loader=new Loader(input,isolatedLookup);
+            this(new Loader(input,isolatedLookup));
+        }
+        Run(Loader loader)throws Exception{
             Class<?> packed=loader.type(PACK);
             packed.getField("IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI").set(null,packed.getConstructor().newInstance());
+            verifyCoordinates(loader,packed);
             Class<?> bounds=loader.type(A);
             require((int)method(bounds,"j").invoke(null)==0&&(int)method(bounds,"k").invoke(null)!=0,"unexpected search guard");
             solver=loader.type(G);node=loader.type(N);delta=loader.type(D);heap=loader.type(H);
@@ -274,6 +297,28 @@ public final class NeighborScoreProbe {
             }
             return visitNeighbors(from,dest);
         }
+        String signedBoundary(int mode)throws Exception{
+            reset();
+            if(mode==0){
+                expand(new Area(1,1,0,true,false,false));
+                long north=key(0,64,-1);
+                Object value=get.invoke(queue,north);
+                require(value!=null && Math.abs((double)h.invoke(value)-7.6)<1e-9,"north "+describe(value));
+                return state(value,north);
+            }
+            int base=mode==1?0:-62;
+            int z=mode==1?0:-33;
+            long origin=key(0,base,z),dest=key(1,base-1,z);
+            Object from=create(origin,1,0,0,0,1);
+            step.invoke(from,0.0);
+            area.put(origin,(byte)1);
+            area.put(dest,(byte)1);
+            String result=visitNeighbors(from,dest);
+            Object value=get.invoke(queue,dest);
+            require(value!=null && (double)altitude.invoke(value)==base && (double)g.invoke(value)==19.0,
+                    "signed descent "+describe(value));
+            return result;
+        }
         String visitNeighbors(Object from,long dest)throws Exception{
             List<String> seen=new ArrayList<>();
             Function3<Object,Double,Boolean,Unit> visitor=(next,distance,special)->{
@@ -335,6 +380,10 @@ public final class NeighborScoreProbe {
         void shape(String group,Shape s)throws Exception{test(group,s,r->r.local(s));}
         void map(Area spec)throws Exception{test("expand",spec,r->r.expand(spec));}
         Trace tests()throws Exception{
+            for(int i=0;i<3;i++){
+                int mode=i;
+                test("signed",mode,r->r.signedBoundary(mode));
+            }
             for(int i=0;i<3;i++){
                 int invalid=i;
                 test("null",i,r->r.exceptional(invalid));
