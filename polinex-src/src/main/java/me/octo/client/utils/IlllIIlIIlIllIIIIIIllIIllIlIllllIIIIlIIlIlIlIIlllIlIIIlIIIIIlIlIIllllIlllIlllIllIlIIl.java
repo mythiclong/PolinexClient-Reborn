@@ -106,11 +106,12 @@ public final class IlllIIlIIlIllIIIIIIllIIllIlIllllIIIIlIIlIlIlIIlllIlIIIlIIIIIl
             Iterator var3 = var6;
 
             while (var3.hasNext()) {
-               var10000 = (ArrayList)var3.next();
+               // PX-RESTORE R2034: b()Ljava/lang/Double; @50-71 checks next() before the String cast.
+               Object line = var3.next();
                var10002 = 28179;
                var10003 = -20137;
-               Intrinsics.checkNotNullExpressionValue(var10000, "next(...)");
-               String var4 = (String)(Object)var10000;
+               Intrinsics.checkNotNullExpressionValue(line, "next(...)");
+               String var4 = (String)line;
                if (var1 != null) {
                   MatchResult var8 = (lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII).find( var4, 0);
                   if (var8 != null) {

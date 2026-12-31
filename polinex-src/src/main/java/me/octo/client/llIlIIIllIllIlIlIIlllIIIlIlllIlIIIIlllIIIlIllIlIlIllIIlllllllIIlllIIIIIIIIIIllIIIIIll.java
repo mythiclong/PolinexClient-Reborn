@@ -26,7 +26,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll {
-   public static <T> T a(Object p0) { return null; } // PX-FIX mr5
    @NotNull
    private final Function1<lIIlIlIIllIlIllIlIllIllIlIlllllllllIIIIIlIIIIllIIIlllIIllllIIlIIIlIIIIIllIlllllIllIII, Unit> IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -51,23 +50,24 @@ public final class llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllll
    }
 
    private final List<llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> a() {
-       List<llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> result = new ArrayList<>();
-       IdentityHashMap<llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII, Boolean> seen = new IdentityHashMap<>();
-       for (llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII var5
-             : llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII) {
-          IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI matched = null;
-          for (IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI var10
-                : lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) {
-             if (llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var10) == var5) {
-                matched = var10;
-                break;
-             }
-          }
-          if (matched != null && seen.put(var5, Boolean.TRUE) == null) {
-             result.add(new llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(matched, var5));
-          }
-       }
-       return result;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      IdentityHashMap<llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII, Boolean> seen = new IdentityHashMap<>();
+      List<llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> tabs = new ArrayList<>();
+      for (llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII editor : llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII) {
+         List<IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI> macros = lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         if (guard == null) {
+            return (List<llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>)(List<?>)macros;
+         }
+         for (IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI macro : macros) {
+            if (llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(macro) == editor) {
+               if (macro != null && seen.put(editor, Boolean.TRUE) == null) {
+                  tabs.add(new llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(macro, editor));
+               }
+               break;
+            }
+         }
+      }
+      return tabs;
    }
 
    @Nullable
@@ -224,1325 +224,280 @@ public final class llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllll
    }
 
    private final IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII a(
-      List<llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var1,
-      float var2,
-      float var3,
-      float var4,
-      float var5,
-      int var6,
-      int var7
-   ) { float var13 = 0.0f; // PX-FIX hoist
-        
-      Object var41 = null; // PX-FIX
-      Object var40 = null; // PX-FIX
-      int var37;
-      float var9 = 38.0F;
-      float var10 = 6.0F;
-      float var11 = 6.0F;
-      float var12 = var2;
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
-       var13 = var3;
-      IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII var14 = null;
-      float var15 = 34.0F;
-      float var16 = 6.0F;
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var8 = var10000;
-      float var17 = 6.0F;
-      float var18 = 12.0F;
-      Iterator var19 = var1.iterator();
-      int var20 = 0;
-
-      while (var19.hasNext()) {
-         int var21;
-         llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var22;
-         String var23;
-         String var24;
-         float var25;
-         float var27;
-         var21 = var20++;
-         var22 = (llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var19.next();
-         var23 = var22.b().a();
-         var24 = String.valueOf(
-            llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .d(var22.a())
-               .size()
-         );
-         var25 = (float)lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, var23, false, 2, null);
-         float var26 = (float)lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, var24, false, 2, null);
-         var27 = var16 + var15 + var17 + var25 + 6.0F + var26 + var18;
-         if (var12 + var27 > var2 + var4) {
-            var12 = var2;
-            var13 += var9 + var11;
-            if (var13 + var9 > var3 + var5) {
+      List<llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> tabs, float x, float y, float width, float height, int mouseX, int mouseY
+   ) {
+      float tabHeight = 38.0F;
+      float gap = 6.0F;
+      float rowGap = 6.0F;
+      float left = x;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      float top = y;
+      IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII action = null;
+      float icon = 34.0F;
+      float pad = 6.0F;
+      float iconGap = 6.0F;
+      float end = 12.0F;
+      int i = 0;
+      for (llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll tab : tabs) {
+         int index = i++;
+         String name = tab.b().a();
+         String count = String.valueOf(llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d(tab.a()).size());
+         float nameWidth = (float)lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, name, false, 2, null);
+         float countWidth = (float)lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, count, false, 2, null);
+         float tabWidth = pad + icon + iconGap + nameWidth + 6.0F + countWidth + end;
+         if (guard != null && left + tabWidth > x + width) {
+            left = x;
+            top += tabHeight + rowGap;
+            if (top + tabHeight > y + height) {
                break;
             }
          }
-
-         var37 = var21 == this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl ? 1 : 0;
-
-         int var28 = var37;
-         int var29 = var6 >= var12 && var6 <= var12 + var27
-            && var7 >= var13 && var7 <= var13 + var9 ? 1 : 0;
-         if (var28 != 0) {
-            var40 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .h();
-         } else {
-            var40 = var29 != 0
-               ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .g()
-               : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .j();
-         }
-
-         float var33;
-         float var34;
-         float var42;
-         List var10001;
-         String var10002;
-         label83: {
-            label82: {
-               llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var30 =((llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll)( var40));
-               llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var31 = var28 != 0
-                  ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .z()
-                     .a(0.75F)
-                  : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .y()
-                     .a(0.35F);
-               lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-                  var12,
-                  var13,
-                  var27,
-                  var9,
-                  var30,
-                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .aq()
-               );
-               lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-                  var12,
-                  var13,
-                  var27,
-                  var9,
-                  1.0F,
-                  var31,
-                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .aq()
-               );
-               me.octo.client.IIIlllllIIllIlIllIIllIlIIllIIlIIlIIlllIlIIlIlIIIllllIllllllIIIIlIllIlllIIIIIIllIllIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var32 = IIIlllllIIllIlIllIIllIlIIllIIlIIlIIlllIlIIlIlIIIllllIllllllIIIIlIllIlllIIIIIIllIllIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .c(var22.b().d());
-               var33 = var12 + var16 - 2.0F;
-               var34 = var13 + (var9 - var15) / 2.0F - 1.0F;
-               var41 = IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-               var10001 = var32.b();
-               var10002 = var32.a();
-               int var10006 = var28;
-               if (var8 != null) {
-                  if (var28 != 0) {
-                     break label82;
-                  }
-
-                  var10006 = var29;
-               }
-
-               if (var10006 == 0) {
-                  var42 = 0.9F;
-                  break label83;
-               }
-            }
-
-            var42 = 1.0F;
-         }
-
-         ((me.octo.client.utils.IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl)var41)
-            .a(var10001, var10002, var33, var34, var15, var42, true);
-         float var35 = var13 + var9 / 2.0F;
-         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(
-            lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll,
-            var23,
-            var12 + var16 + var15 + var17,
-            var35,
-            var28 != 0
-               ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a()
-               : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .b(),
-            false);
-         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(
-            lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII,
-            var24,
-            var12 + var16 + var15 + var17 + var25 + 6.0F,
-            var35,
-            var28 != 0
-               ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .c()
-               : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .c()
-                  .a(0.55F),
-            false);
-         if (var8 != null) {
-            if (var29 != 0 && var14 == null) {
-               var14 = this.a(() -> a(this, var21));
-            }
-
-            var12 += var27 + var10;
-         }
-
-         if (var8 == null) {
+         boolean selected = guard == null ? left + tabWidth != x + width : index == this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         boolean hover = guard == null ? mouseX != left
+            : mouseX >= left && mouseX <= left + tabWidth && mouseY >= top && mouseY <= top + tabHeight;
+         llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll fill = guard != null && selected ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.h()
+            : (guard == null ? selected : hover) ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.j();
+         llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll edge = selected ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.z().a(0.75F) : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.y().a(0.35F);
+         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(left, top, tabWidth, tabHeight, fill, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq());
+         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(left, top, tabWidth, tabHeight, 1.0F, edge, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq());
+         IIIlllllIIllIlIllIIllIlIIllIIlIIlIIlllIlIIlIlIIIllllIllllllIIIIlIllIlllIIIIIIllIllIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll image = IIIlllllIIllIlIllIIllIlIIllIIlIIlIIlllIlIIlIlIIIllllIllllllIIIIlIllIlllIIIIIIllIllIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(tab.b().d());
+         float iconX = left + pad - 2.0F;
+         float iconY = top + (tabHeight - icon) / 2.0F - 1.0F;
+         IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(image.b(), image.a(), iconX, iconY, icon, selected || guard != null && hover ? 1.0F : 0.9F, true);
+         float middle = top + tabHeight / 2.0F;
+         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, name, left + pad + icon + iconGap, middle,
+            selected ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(), false, 16, null);
+         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, count, left + pad + icon + iconGap + nameWidth + 6.0F, middle,
+            selected ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c().a(0.55F), false, 16, null);
+         if (guard == null) {
             break;
          }
+         if (hover && action == null) {
+            action = this.a(() -> a(this, index));
+         }
+         left += tabWidth + gap;
       }
+      return action;
+   }
 
-      return var14;
+   private final IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII a(float x, float y, float width, float height, int mouseX, int mouseY) {
+      IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII action = null;
+      float createWidth = 128.0F;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      float importWidth = 128.0F;
+      float createX = x + width - createWidth;
+      if (guard != null) {
+         boolean hover = mouseX >= createX && mouseX <= createX + createWidth && mouseY >= y && mouseY <= y + height;
+         this.a(createX, y, createWidth, height, "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"19\"/>\n        <line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n    </svg>\n", "New route", hover, true);
+         if (hover) {
+            action = this.a(() -> a(this));
+         }
+      } else {
+         action = this.a(() -> a(this));
+      }
+      float importX = createX - importWidth - 8.0F;
+      boolean hover = guard == null ? mouseX != importX
+         : mouseX >= importX && mouseX <= importX + importWidth && mouseY >= y && mouseY <= y + height;
+      this.a(importX, y, importWidth, height, "\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n            <path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/>\n            <polyline points=\"7,10 12,15 17,10\"/>\n            <line x1=\"12\" y1=\"15\" x2=\"12\" y2=\"3\"/>\n        </svg>\n    ", "Import", hover, false);
+      if (hover && guard != null && action == null) {
+         action = this.a(() -> b(this));
+      }
+      return action;
+   }
+
+   private final void a(float x, float y, float width, float height, String icon, String title, boolean hover, boolean primary) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      float pulse = lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, "editortab:btn:" + title, hover, 0.0F, 4, null);
+      if (guard != null && pulse > 0.01F) {
+         lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, x, y, width, height, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq(), IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.ah(),
+            pulse * (primary ? 0.6F : 0.45F), 4.0F, 0, 256, null);
+      }
+      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll fill;
+      if (guard != null && primary) {
+         fill = hover ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g().b(6.0F, 6.0F, 6.0F) : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.h();
+      } else {
+         fill = (guard == null ? pulse != 0.01F : hover) ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.j();
+      }
+      boolean active = primary || guard != null && hover;
+      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll edge = active ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.z().a(0.7F) : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.y().a(0.4F);
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, width, height, fill, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq());
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, width, height, 1.0F, edge, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq());
+      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll text = active ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b();
+      float size = 16.0F;
+      float labelWidth = (float)lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, title, false, 2, null);
+      float total = size + 10.0F + labelWidth;
+      float left = x + (width - total) / 2.0F;
+      float middle = y + height / 2.0F;
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(icon, left, middle - size / 2.0F + 0.5F, size, text, 1.0F);
+      lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, title, left + size + 10.0F, middle, text, false, 16, null);
    }
 
    private final IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII a(
-      float var1, float var2, float var3, float var4, int var5, int var6
+      llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll tab, float x, float y, float width, float height, int mouseX, int mouseY, float delta
    ) {
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var7;
-      IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII var8;
-      float var9;
-      float var10;
-      float var11;
-      int var15;
-      label95: {
-         label98: {
-            var8 = null;
-            var9 = 128.0F;
-            lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
-            var10 = 128.0F;
-            var7 = var10000;
-            var11 = var1 + var3 - var9;
-            float var24;
-            var15 = (var24 = var5 - var11) == 0.0F ? 0 : (var24 < 0.0F ? -1 : 1);
-            if (var7 != null) {
-               if (var15 < 0) {
-                  break label98;
-               }
-
-               float var25;
-               var15 = (var25 = var5 - (var11 + var9)) == 0.0F ? 0 : (var25 < 0.0F ? -1 : 1);
-            }
-
-            if (var7 != null) {
-               if (var15 > 0) {
-                  break label98;
-               }
-
-               float var26;
-               var15 = (var26 = var6 - var2) == 0.0F ? 0 : (var26 < 0.0F ? -1 : 1);
-            }
-
-            if (var7 != null) {
-               if (var15 < 0) {
-                  break label98;
-               }
-
-               float var27;
-               var15 = (var27 = var6 - (var2 + var4)) == 0.0F ? 0 : (var27 < 0.0F ? -1 : 1);
-            }
-
-            if (var7 == null) {
-               break label95;
-            }
-
-            if (var15 <= 0) {
-               var15 = 1;
-               break label95;
-            }
-         }
-
-         var15 = 0;
+      List<String> routes = llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d(tab.a());
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      float cardWidth = (width - 10.0F) / 2;
+      float cardHeight = 70.0F;
+      IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII action = null;
+      boolean create = guard == null || mouseX >= x && mouseX <= x + cardWidth && mouseY >= y && mouseY <= y + cardHeight;
+      if (guard != null) {
+         this.a(x, y, cardWidth, cardHeight, create);
       }
-
-      label74: {
-         int var12 = var15;
-         llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll var16 = this;
-         if (var7 != null) {
-            short var10005 = 32468;
-            short var10006 = -7447;
-            var10006 = 32469;
-            short var10007 = -2093;
-            this.a(
-               var11,
-               var2,
-               var9,
-               var4,
-               "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"19\"/>\n        <line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n    </svg>\n",
-               "New route",
-               (var12 != 0),
-               true
-            );
-            if (var12 == 0) {
-               break label74;
-            }
-
-            var16 = this;
-         }
-
-         var8 = var16.a(() -> {
-            this.d();
-            return Unit.INSTANCE;
-         });
+      if (create) {
+         action = this.a(() -> c(this));
       }
-
-      float var13;
-      label68: {
-         label99: {
-            var13 = var11 - var10 - 8.0F;
-            float var28;
-            var15 = (var28 = var5 - var13) == 0.0F ? 0 : (var28 < 0.0F ? -1 : 1);
-            if (var7 != null) {
-               if (var15 < 0) {
-                  break label99;
-               }
-
-               float var29;
-               var15 = (var29 = var5 - (var13 + var10)) == 0.0F ? 0 : (var29 < 0.0F ? -1 : 1);
-            }
-
-            if (var7 != null) {
-               if (var15 > 0) {
-                  break label99;
-               }
-
-               float var30;
-               var15 = (var30 = var6 - var2) == 0.0F ? 0 : (var30 < 0.0F ? -1 : 1);
-            }
-
-            if (var7 != null) {
-               if (var15 < 0) {
-                  break label99;
-               }
-
-               float var31;
-               var15 = (var31 = var6 - (var2 + var4)) == 0.0F ? 0 : (var31 < 0.0F ? -1 : 1);
-            }
-
-            if (var7 == null) {
-               break label68;
-            }
-
-            if (var15 <= 0) {
-               var15 = 1;
-               break label68;
-            }
+      String selected = llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(tab.a());
+      int index = 0;
+      for (Object entry : routes) {
+         int current = index++;
+         if (guard == null) {
+            break;
          }
-
-         var15 = 0;
-      }
-
-      int var14 = var15;
-      short var19 = 32461;
-      short var21 = 21469;
-      var21 = 32481;
-      short var23 = 22290;
-      this.a(
-         var13,
-         var2,
-         var10,
-         var4,
-         "\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n            <path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/>\n            <polyline points=\"7,10 12,15 17,10\"/>\n            <line x1=\"12\" y1=\"15\" x2=\"12\" y2=\"3\"/>\n        </svg>\n    ",
-         "Import",
-         (var14 != 0),
-         false
-      );
-      if (var14 != 0) {
-         if (var7 == null) {
-            return var8;
+         if (current < 0) {
+            CollectionsKt.throwIndexOverflow();
          }
-
-         if (var8 == null) {
-            var8 = this.a(() -> {
-               this.e();
-               return Unit.INSTANCE;
-            });
+         String name = (String)entry;
+         int slot = current + 1;
+         int col = slot % 2;
+         int row = slot / 2;
+         float left = x + col * (cardWidth + 10.0F);
+         float top = y + row * (cardHeight + 10.0F);
+         if (top + cardHeight > y + height) {
+            continue;
+         }
+         int count = llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(tab.a(), name);
+         boolean hover = mouseX >= left && mouseX <= left + cardWidth && mouseY >= top && mouseY <= top + cardHeight;
+         boolean preset = llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(tab.b(), name);
+         boolean active = Intrinsics.areEqual(name, selected);
+         int button = this.a(left, top, cardWidth, cardHeight, name, count, hover, mouseX, mouseY, preset, active);
+         if (hover && action == null) {
+            IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI macro = tab.a();
+            llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII editor = tab.b();
+            if (preset) {
+               action = this.a(() -> b(macro, name));
+            } else {
+               action = switch (button) {
+                  case 0 -> this.a(() -> c(macro, name));
+                  case 1 -> this.a(() -> a(this, editor, name));
+                  case 2 -> this.a(() -> b(this, editor, name));
+                  default -> this.a(() -> d(macro, name));
+               };
+            }
          }
       }
-
-      return var8;
-   }
-
-   private final void a(float var1, float var2, float var3, float var4, String var5, String var6, boolean var7, boolean var8) { llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var13 = null; // PX-FIX hoist
-        
-      Object var24 = null; // PX-FIX
-      Object var22 = null; // PX-FIX
-      Object var20 = null; // PX-FIX
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
-      short var10003 = 32467;
-      short var10004 = -1660;
-      float var10 = lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
-         lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-         "editortab:btn:" + var6,
-         var7,
-         0.0F,
-         4,
-         null
-      );
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var9 = var10000;
-      float var25;
-      int var19 = (var25 = var10 - 0.01F) == 0.0F ? 0 : (var25 < 0.0F ? -1 : 1);
-      if (var9 != null) {
-         if (var19 > 0) {
-            lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
-               lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-               var1,
-               var2,
-               var3,
-               var4,
-               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .aq(),
-               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .ah(),
-               var10 * (!var8 ? 0.6F : 0.45F),
-               4.0F);
-         }
-
-         var19 =(( var8) ? 1 : 0);
-      }
-
-      label78: {
-         label73:
-         if (var9 != null) {
-            if (var19 != 0) {
-               var19 =(( var7) ? 1 : 0);
-               if (var9 == null) {
-                  break label73;
-               }
-
-               if (!var7) {
-                  var20 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .g()
-                     .b(6.0F, 6.0F, 6.0F);
-                  break label78;
-               }
-            }
-
-            var19 =(( var8) ? 1 : 0);
-         }
-
-         if (var9 != null) {
-            if (var19 != 0) {
-               var20 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .h();
-               break label78;
-            }
-
-            var19 =(( var7) ? 1 : 0);
-         }
-
-         var20 = var19 != 0
-            ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .g()
-            : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .j();
-      }
-
-      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var11;
-      label59: {
-         label58: {
-            var11 =((llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll)( var20));
-            byte var21 =((byte)(( var8) ? 1 : 0));
-            if (var9 != null) {
-               if (!var8) {
-                  break label58;
-               }
-
-               var21 =((byte)(( var7) ? 1 : 0));
-            }
-
-            if (var21 == 0) {
-               var22 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .y()
-                  .a(0.4F);
-               break label59;
-            }
-         }
-
-         var22 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .z()
-            .a(0.7F);
-      }
-
-      label50: {
-         label49: {
-            llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var12 =((llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll)( var22));
-            lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-               var1,
-               var2,
-               var3,
-               var4,
-               var11,
-               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .aq()
-            );
-            lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-               var1,
-               var2,
-               var3,
-               var4,
-               1.0F,
-               var12,
-               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .aq()
-            );
-            byte var23 =((byte)(( var8) ? 1 : 0));
-            if (var9 != null) {
-               if (!var8) {
-                  break label49;
-               }
-
-               var23 =((byte)(( var7) ? 1 : 0));
-            }
-
-            if (var23 == 0) {
-               var24 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .b();
-               break label50;
-            }
-         }
-
-         var24 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .a();
-      }
-
-       var13 =((llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll)( var24));
-      float var14 = 16.0F;
-      float var15 = (float)lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, var6, false, 2, null);
-      float var16 = var14 + 10.0F + var15;
-      float var17 = var1 + (var3 - var16) / 2.0F;
-      float var18 = var2 + var4 / 2.0F;
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .b(var5, var17, var18 - var14 / 2.0F + 0.5F, var14, var13, 1.0F);
-      lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(
-         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll,
-         var6,
-         var17 + var14 + 10.0F,
-         var18,
-         var13,
-         false);
-   }
-
-   private final IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII a(
-      llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var1,
-      float var2,
-      float var3,
-      float var4,
-      float var5,
-      int var6,
-      int var7,
-      float var8
-   ) {
-      Object var48 = null; // PX-FIX
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var9;
-      List var10;
-      byte var11;
-      float var12;
-      float var13;
-      float var14;
-      float var15;
-      IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII var16;
-      int var42;
-      label140: {
-         label143: {
-            var10 = llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .d(var1.a());
-            lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
-            var11 = 2;
-            var9 = var10000;
-            var12 = 10.0F;
-            var13 = 10.0F;
-            var14 = (var4 - var12) / var11;
-            var15 = 70.0F;
-            var16 = null;
-            float var49;
-            var42 = (var49 = var6 - var2) == 0.0F ? 0 : (var49 < 0.0F ? -1 : 1);
-            if (var9 != null) {
-               if (var42 < 0) {
-                  break label143;
-               }
-
-               float var50;
-               var42 = (var50 = var6 - (var2 + var14)) == 0.0F ? 0 : (var50 < 0.0F ? -1 : 1);
-            }
-
-            if (var9 != null) {
-               if (var42 > 0) {
-                  break label143;
-               }
-
-               float var51;
-               var42 = (var51 = var7 - var3) == 0.0F ? 0 : (var51 < 0.0F ? -1 : 1);
-            }
-
-            if (var9 != null) {
-               if (var42 < 0) {
-                  break label143;
-               }
-
-               float var52;
-               var42 = (var52 = var7 - (var3 + var15)) == 0.0F ? 0 : (var52 < 0.0F ? -1 : 1);
-            }
-
-            if (var9 == null) {
-               break label140;
-            }
-
-            if (var42 <= 0) {
-               var42 = 1;
-               break label140;
-            }
-         }
-
-         var42 = 0;
-      }
-
-      label119: {
-         int var19 = var42;
-         llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll var43 = this;
-         if (var9 != null) {
-            this.a(var2, var3, var14, var15, (var19 != 0));
-            if (var19 == 0) {
-               break label119;
-            }
-
-            var43 = this;
-         }
-
-         var16 = this.a(() -> c(this));
-      }
-
-      String var20 = llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .c(var1.a());
-      Iterable var21 = var10;
-      boolean var22 = false;
-      int var23 = 0;
-
-      for (Object var25 : var21) {
-         int var26 = var23++;
-         if (var9 != null) {
-            var42 = var26;
-            if (var9 != null) {
-               if (var26 < 0) {
-                  CollectionsKt.throwIndexOverflow();
-               }
-
-               var42 = var26;
-            }
-
-            String var27 = (String)var25;
-            int var28 = var42;
-            boolean var29 = false;
-            int var30 = var28 + 1;
-            int var31 = var30 % var11;
-            int var32 = var30 / var11;
-            float var33 = var2 + var31 * (var14 + var12);
-            float var34 = var3 + var32 * (var15 + var13);
-            if (var9 != null && !(var34 + var15 > var3 + var5)) {
-               int var35;
-               label103: {
-                  label147: {
-                     var35 = llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .b(var1.a(), var27);
-                     float var53;
-                     var42 = (var53 = var6 - var33) == 0.0F ? 0 : (var53 < 0.0F ? -1 : 1);
-                     if (var9 != null) {
-                        if (var42 < 0) {
-                           break label147;
-                        }
-
-                        float var54;
-                        var42 = (var54 = var6 - (var33 + var14)) == 0.0F ? 0 : (var54 < 0.0F ? -1 : 1);
-                     }
-
-                     if (var9 != null) {
-                        if (var42 > 0) {
-                           break label147;
-                        }
-
-                        float var55;
-                        var42 = (var55 = var7 - var34) == 0.0F ? 0 : (var55 < 0.0F ? -1 : 1);
-                     }
-
-                     if (var9 != null) {
-                        if (var42 < 0) {
-                           break label147;
-                        }
-
-                        float var56;
-                        var42 = (var56 = var7 - (var34 + var15)) == 0.0F ? 0 : (var56 < 0.0F ? -1 : 1);
-                     }
-
-                     if (var9 == null) {
-                        break label103;
-                     }
-
-                     if (var42 <= 0) {
-                        var42 = 1;
-                        break label103;
-                     }
-                  }
-
-                  var42 = 0;
-               }
-
-               int var36 = var42;
-               byte var37 = ((byte)((llIlIlIllIIIllllIIIlIIlIlIIlIIllIllIlIlIIlIlIlIIlllIlIIlIllIIllIIIIlIIIllIIIllllllIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .b(var1.b(), var27)) ? 1 : 0));
-               boolean var38 = Intrinsics.areEqual(var27, var20);
-               int var39 = this.a(var33, var34, var14, var15, var27, var35, (var36 != 0), var6, var7, (var37 != 0), var38);
-               if (var36 != 0 && var16 == null) {
-                  label80: {
-                     IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI var40 = var1.a();
-                     llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII var41 = var1.b();
-                     var42 = var37;
-                     if (var9 != null) {
-                        if (var37 != 0) {
-                           var48 = this.a(() -> c(var40, var27));
-                           break label80;
-                        }
-
-                        var42 = var39;
-                     }
-
-                     switch (var42) {
-                        case 0:
-                           var48 = this.a(() -> c(var40, var27));
-                           break;
-                        case 1:
-                           var48 = this.a(() -> a(this, var41, var27));
-                           break;
-                        case 2:
-                           var48 = this.a(() -> b(this, var41, var27));
-                           break;
-                        default:
-                           var48 = this.a(() -> d(var40, var27));
-                     }
-                  }
-
-                  var16 =((IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII)( var48));
-               }
-            }
-
-            if (var9 != null) {
-               continue;
-            }
-         }
-         break;
-      }
-
-      return var16;
+      return action;
    }
 
    private final IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII a(final Function0<Unit> var1) {
-      return new IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII() {
-         public void e() {
-            var1.invoke();
-         }
-
-         public void a(char var1x, int var2) {
-         }
-      };
+      return new llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(var1);
    }
 
-   private final void a(float var1, float var2, float var3, float var4, boolean var5) { float var13 = 0.0f; // PX-FIX hoist
-        
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
-      short var10002 = 32475;
-      short var10003 = -17321;
-      float var7 = lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
-         lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-         "editortab:createcard",
-         var5,
-         0.0F,
-         4,
-         null
-      );
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var6 = var10000;
-      float var19;
-      int var15 = (var19 = var7 - 0.01F) == 0.0F ? 0 : (var19 < 0.0F ? -1 : 1);
-      if (var6 != null) {
-         if (var15 > 0) {
-            lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
-               lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-               var1,
-               var2,
-               var3,
-               var4,
-               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .aq(),
-               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .ah(),
-               var7 * 0.4F,
-               4.0F);
-         }
-
-         var15 =(( var5) ? 1 : 0);
+   private final void a(float x, float y, float width, float height, boolean hover) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      float pulse = lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, "editortab:createcard", hover, 0.0F, 4, null);
+      if (guard != null && pulse > 0.01F) {
+         lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, x, y, width, height, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq(), IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.ah(), pulse * 0.4F, 4.0F, 0, 256, null);
       }
-
-      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var8 = var15 != 0
-         ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .g()
-         : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .e()
-            .a(0.6F);
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         var1,
-         var2,
-         var3,
-         var4,
-         var8,
-         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .aq()
-      );
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         var1,
-         var2,
-         var3,
-         var4,
-         1.0F,
-         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .y()
-            .a(!var5 ? 0.8F : 0.35F),
-         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .aq()
-      );
-      short var16 = 32501;
-      short var10001 = -32671;
-      String var9 = "Create new route";
-      float var10 = (float)lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, var9, false, 2, null);
-      float var11 = 12.0F;
-      float var12 = var11 + 8.0F + var10;
-       var13 = var1 + (var3 - var12) / 2.0F;
-      float var14 = var2 + var4 / 2.0F;
-      var10001 = 32509;
-      var10002 = -20693;
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .b(
-            "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"19\"/>\n        <line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n    </svg>\n",
-            var13,
-            var14 - var11 / 2.0F,
-            var11,
-            !var5
-               ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a()
-               : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .c(),
-            1.0F
-         );
-      lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(
-         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll,
-         var9,
-         var13 + var11 + 8.0F,
-         var14,
-         !var5
-            ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .a()
-            : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .c(),
-         false);
+      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll fill = (guard == null ? pulse != 0.01F : hover) ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e().a(0.6F);
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, width, height, fill, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq());
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, width, height, 1.0F, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.y().a(hover ? 0.8F : 0.35F), IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq());
+      String label = "Create new route";
+      float labelWidth = (float)lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, label, false, 2, null);
+      float size = 12.0F;
+      float total = size + 8.0F + labelWidth;
+      float left = x + (width - total) / 2.0F;
+      float middle = y + height / 2.0F;
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b("\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"19\"/>\n        <line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n    </svg>\n", left, middle - size / 2.0F, size, hover ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(), 1.0F);
+      lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, label, left + size + 8.0F, middle, hover ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(), false, 16, null);
    }
 
-   private final int a(float var1, float var2, float var3, float var4, String var5, int var6, boolean var7, int var8, int var9, boolean var10, boolean var11) { float var13 = 0.0f; // PX-FIX hoist
-        
-      float var48 = 0; // PX-FIX
-      Object var41 = null; // PX-FIX
-      Object var39 = null; // PX-FIX
-      Object var36 = null; // PX-FIX
-      Object var34 = null; // PX-FIX
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var12;
-      short var46;
-      String var10001;
-      label139: {
-         label142: {
-            var12 = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
-            var46 = 32489;
-            short var10003 = 27274;
-            var10001 = "editortab:routecard:" + var5;
-            var46 =((short)(( var7) ? 1 : 0));
-            if (var12 != null) {
-               if (var7) {
-                  break label142;
-               }
-
-               var46 =((short)(( var11) ? 1 : 0));
-            }
-
-            if (var12 == null) {
-               break label139;
-            }
-
-            if (var46 == 0) {
-               var46 = 1;
-               break label139;
-            }
-         }
-
-         var46 = 0;
+   private final int a(float x, float y, float width, float height, String name, int count, boolean hover,
+      int mouseX, int mouseY, boolean preset, boolean selected) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      float pulse = lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, "editortab:routecard:" + name, hover && (guard == null || !selected), 0.0F, 4, null);
+      if (guard == null || pulse > 0.01F || selected) {
+         float alpha = (guard == null ? pulse != 0.01F : selected) ? 0.55F : pulse * 0.4F;
+         lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, x, y, width, height, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq(), IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.ah(), alpha, 4.0F, 0, 256, null);
       }
-
-      int var33;
-      label128: {
-         label143: {
-             var13 = lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
-                lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-                var10001,
-                (var46 != 0),
-                0.0F,
-                4,
-                null
-             );
-            float var58;
-            var33 = (var58 = var13 - 0.01F) == 0.0F ? 0 : (var58 < 0.0F ? -1 : 1);
-            if (var12 != null) {
-               if (var33 <= 0) {
-                  var33 =(( var11) ? 1 : 0);
-                  if (var12 == null) {
-                     break label128;
-                  }
-
-                  if (var11) {
-                     break label143;
-                  }
-               }
-
-               var33 =(( var11) ? 1 : 0);
-            }
-
-            float var14 = var33 != 0 ? 0.55F : var13 * 0.4F;
-            lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
-               lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-               var1,
-               var2,
-               var3,
-               var4,
-               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .aq(),
-               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .ah(),
-               var14,
-               4.0F);
-         }
-
-         var33 =(( var11) ? 1 : 0);
+      boolean highlighted = guard == null ? selected : hover;
+      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll fill = guard != null && selected ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.h().a(0.35F)
+         : highlighted ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g().b(3.0F, 3.0F, 3.0F) : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.j();
+      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll edge = guard != null && selected ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.z().a(0.9F)
+         : highlighted ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.z().a(0.7F) : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.y().a(0.35F);
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, width, height, fill, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq());
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, width, height, 1.0F, edge, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq());
+      float left = x + 16.0F;
+      float middle = y + height / 2.0F;
+      String label = name;
+      if (guard != null && name.length() > 22) {
+         String prefix = name.substring(0, 21);
+         Intrinsics.checkNotNullExpressionValue(prefix, "substring(...)");
+         label = prefix + "…";
       }
-
-      label117: {
-         if (var12 != null) {
-            if (var33 != 0) {
-               var34 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .h()
-                  .a(0.35F);
-               break label117;
-            }
-
-            var33 =(( var7) ? 1 : 0);
-         }
-
-         var34 = var33 != 0
-            ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .g()
-               .b(3.0F, 3.0F, 3.0F)
-            : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .j();
+      lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll, label, left, middle - 9.0F,
+         hover || guard != null && selected ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a().a(0.92F), false, 16, null);
+      String detail = guard != null && preset ? count + " waypoints · preset"
+         : (guard == null ? (preset ? 1 : 0) : count) + " waypoints";
+      lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, detail, left, middle + 10.0F, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(), false, 16, null);
+      if (guard == null) {
+         return preset ? 1 : 0;
       }
-
-      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var31;
-      label111: {
-         var31 =((llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll)( var34));
-         byte var35 =((byte)(( var11) ? 1 : 0));
-         if (var12 != null) {
-            if (!var11) {
-               var36 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .z()
-                  .a(0.9F);
-               break label111;
-            }
-
-            var35 =((byte)(( var7) ? 1 : 0));
-         }
-
-         var36 = var35 != 0
-            ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .z()
-               .a(0.7F)
-            : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .y()
-               .a(0.35F);
+      if (preset) {
+         return -1;
       }
-
-      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var15 =((llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll)( var36));
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         var1,
-         var2,
-         var3,
-         var4,
-         var31,
-         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .aq()
-      );
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         var1,
-         var2,
-         var3,
-         var4,
-         1.0F,
-         var15,
-         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .aq()
-      );
-      float var16 = var1 + 16.0F;
-      float var17 = var2 + var4 / 2.0F;
-      String var37 = var5;
-      if (var12 != null) {
-         if (var5.length() > 22) {
-            String var38 = var5.substring(0, 21);
-            var46 = 32455;
-            short var51 = 18694;
-            Intrinsics.checkNotNullExpressionValue(var38, "substring(...)");
-            var37 = var38 + "…";
-         } else {
-            var37 = var5;
-         }
+      float buttonWidth = 54.0F;
+      float buttonHeight = 40.0F;
+      float size = 28.0F;
+      float gap = 8.0F;
+      float right = x + width - 16.0F;
+      float editX = right - buttonWidth;
+      float editY = y + (height - buttonHeight) / 2.0F;
+      float uploadX = editX - size - gap;
+      float deleteX = uploadX - size - gap;
+      float iconY = y + (height - size) / 2.0F;
+      int result = -1;
+      if (this.a(deleteX, iconY, size, "\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n            <line x1=\"18\" y1=\"6\" x2=\"6\" y2=\"18\"/>\n            <line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/>\n        </svg>\n    ", mouseX, mouseY)) {
+         result = 2;
       }
-
-      String var18;
-      double var52;
-      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var53;
-      label104: {
-         label103: {
-            var18 = var37;
-            var39 = lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll;
-            var48 = var16;
-            var52 = var17 - 9.0F;
-            byte var10004 =((byte)(( var7) ? 1 : 0));
-            if (var12 != null) {
-               if (!var7) {
-                  break label103;
-               }
-
-               var10004 =((byte)(( var11) ? 1 : 0));
-            }
-
-            if (var10004 == 0) {
-               var53 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a()
-                  .a(0.92F);
-               break label104;
-            }
-         }
-
-         var53 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .a();
+      if (this.a(uploadX, iconY, size, "\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n            <path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/>\n            <polyline points=\"17,8 12,3 7,8\"/>\n            <line x1=\"12\" y1=\"3\" x2=\"12\" y2=\"15\"/>\n        </svg>\n    ", mouseX, mouseY)) {
+         result = 1;
       }
-
-      label95: {
-         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(var39, var18, var48, var52, var53, false);
-         var33 =(( var10) ? 1 : 0);
-         if (var12 != null) {
-            if (!var10) {
-               short var45 = 32494;
-               var46 = 14613;
-               var41 = var6 + " waypoints · preset";
-               break label95;
-            }
-
-            var33 = var6;
-         }
-
-         short var44 = 32450;
-         var46 = -18924;
-         var41 = var33 + " waypoints";
+      if (this.a(editX, editY, buttonWidth, buttonHeight, "\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n            <path d=\"M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7\"/>\n            <path d=\"m18.5 2.5 3 3L12 15l-4 1 1-4 9.5-9.5z\"/>\n        </svg>\n    ", mouseX, mouseY)) {
+         result = 0;
       }
-
-      String var19 =((String)( var41));
-      lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(
-         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll,
-         var19,
-         var16,
-         var17 + 10.0F,
-         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .c(),
-         false);
-      byte var42 =((byte)(( var10) ? 1 : 0));
-      if (var12 != null) {
-         if (var10) {
-            float var20 = 54.0F;
-            float var21 = 40.0F;
-            float var22 = 28.0F;
-            float var23 = 8.0F;
-            float var24 = var1 + var3 - 16.0F;
-            float var25 = var24 - var20;
-            float var26 = var2 + (var4 - var21) / 2.0F;
-            float var27 = var25 - var22 - var23;
-            float var28 = var27 - var22 - var23;
-            float var29 = var2 + (var4 - var22) / 2.0F;
-            byte var30 = -1;
-            short var54 = 32487;
-            short var10005 = -1600;
-            var42 = ((byte)((this.a(
-               var28,
-               var29,
-               var22,
-               "\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n            <line x1=\"18\" y1=\"6\" x2=\"6\" y2=\"18\"/>\n            <line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/>\n        </svg>\n    ",
-               var8,
-               var9
-            )) ? 1 : 0));
-            if (var12 != null) {
-               if (var42 != 0) {
-                  var30 = 2;
-               }
-
-               short var55 = 32465;
-               var10005 = 18409;
-               var42 = ((byte)((this.a(
-                  var27,
-                  var29,
-                  var22,
-                  "\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n            <path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/>\n            <polyline points=\"17,8 12,3 7,8\"/>\n            <line x1=\"12\" y1=\"3\" x2=\"12\" y2=\"15\"/>\n        </svg>\n    ",
-                  var8,
-                  var9
-               )) ? 1 : 0));
-            }
-
-            if (var12 != null) {
-               if (var42 != 0) {
-                  var30 = 1;
-               }
-
-               var10005 = 32511;
-               short var10006 = -3936;
-               var42 = ((byte)((this.a(
-                  var25,
-                  var26,
-                  var20,
-                  var21,
-                  "\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n            <path d=\"M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7\"/>\n            <path d=\"m18.5 2.5 3 3L12 15l-4 1 1-4 9.5-9.5z\"/>\n        </svg>\n    ",
-                  var8,
-                  var9
-               )) ? 1 : 0));
-            }
-
-            if (var12 != null) {
-               if (var42 != 0) {
-                  var30 = 0;
-               }
-
-               var42 = var30;
-            }
-
-            return var42;
-         }
-
-         var42 = -1;
-      }
-
-      return var42;
+      return result;
    }
 
-   private final boolean a(float var1, float var2, float var3, float var4, String var5, int var6, int var7) { float var13 = 0.0f; // PX-FIX hoist
-        
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var8;
-      int var10000;
-      label61: {
-         label64: {
-            var8 = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
-            float var15;
-            var10000 = (var15 = var6 - var1) == 0.0F ? 0 : (var15 < 0.0F ? -1 : 1);
-            if (var8 != null) {
-               if (var10000 < 0) {
-                  break label64;
-               }
-
-               float var16;
-               var10000 = (var16 = var6 - (var1 + var3)) == 0.0F ? 0 : (var16 < 0.0F ? -1 : 1);
-            }
-
-            if (var8 != null) {
-               if (var10000 > 0) {
-                  break label64;
-               }
-
-               float var17;
-               var10000 = (var17 = var7 - var2) == 0.0F ? 0 : (var17 < 0.0F ? -1 : 1);
-            }
-
-            if (var8 != null) {
-               if (var10000 < 0) {
-                  break label64;
-               }
-
-               float var18;
-               var10000 = (var18 = var7 - (var2 + var4)) == 0.0F ? 0 : (var18 < 0.0F ? -1 : 1);
-            }
-
-            if (var8 == null) {
-               break label61;
-            }
-
-            if (var10000 <= 0) {
-               var10000 = 1;
-               break label61;
-            }
-         }
-
-         var10000 = 0;
+   private final boolean a(float x, float y, float width, float height, String icon, int mouseX, int mouseY) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      boolean hover = guard == null ? mouseX != x
+         : mouseX >= x && mouseX <= x + width && mouseY >= y && mouseY <= y + height;
+      float pulse = lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, "editortab:primaryicon:" + x + "_" + y, hover, 0.0F, 4, null);
+      if (guard != null && pulse > 0.01F) {
+         lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, x, y, width, height, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq(), IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.ah(), pulse * 0.55F, 4.0F, 0, 256, null);
       }
-
-      int var9 = var10000;
-      short var10003 = 32506;
-      short var10004 = -20446;
-      float var10 = var9 != 0 ? 1.0F : 0.0F;
-      float var19;
-      var10000 = (var19 = var10 - 0.01F) == 0.0F ? 0 : (var19 < 0.0F ? -1 : 1);
-      if (var8 != null) {
-         if (var10000 > 0) {
-            lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
-               lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-               var1,
-               var2,
-               var3,
-               var4,
-               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .aq(),
-               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .ah(),
-               var10 * 0.55F,
-               4.0F);
-         }
-
-         var10000 = var9;
-      }
-
-      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var11 = var10000 != 0
-         ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .h()
-            .b(8.0F, 8.0F, 8.0F)
-         : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .h();
-      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var12 = var9 != 0
-         ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .z()
-            .a(0.8F)
-         : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .y()
-            .a(0.5F);
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         var1,
-         var2,
-         var3,
-         var4,
-         var11,
-         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .aq()
-      );
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         var1,
-         var2,
-         var3,
-         var4,
-         1.0F,
-         var12,
-         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .aq()
-      );
-       var13 = 20.0F;
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .b(
-            var5,
-            var1 + (var3 - var13) / 2.0F,
-            var2 + (var4 - var13) / 2.0F,
-            var13,
-            var9 != 0
-               ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a()
-               : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a()
-                  .a(0.9F),
-            1.0F
-         );
-      return (var9 != 0);
+      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll fill = (guard == null ? pulse != 0.01F : hover) ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.h().b(8.0F, 8.0F, 8.0F) : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.h();
+      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll edge = hover ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.z().a(0.8F) : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.y().a(0.5F);
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, width, height, fill, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq());
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, width, height, 1.0F, edge, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.aq());
+      float size = 20.0F;
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(icon, x + (width - size) / 2.0F, y + (height - size) / 2.0F, size,
+         hover ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a().a(0.9F), 1.0F);
+      return hover;
    }
 
-   private final boolean a(float var1, float var2, float var3, String var4, int var5, int var6) {
-      int var10000;
-      label53: {
-         label56: {
-            lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var7 = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
-            float var11;
-            var10000 = (var11 = var5 - var1) == 0.0F ? 0 : (var11 < 0.0F ? -1 : 1);
-            if (var7 != null) {
-               if (var10000 < 0) {
-                  break label56;
-               }
-
-               float var12;
-               var10000 = (var12 = var5 - (var1 + var3)) == 0.0F ? 0 : (var12 < 0.0F ? -1 : 1);
-            }
-
-            if (var7 != null) {
-               if (var10000 > 0) {
-                  break label56;
-               }
-
-               float var13;
-               var10000 = (var13 = var6 - var2) == 0.0F ? 0 : (var13 < 0.0F ? -1 : 1);
-            }
-
-            if (var7 != null) {
-               if (var10000 < 0) {
-                  break label56;
-               }
-
-               float var14;
-               var10000 = (var14 = var6 - (var2 + var3)) == 0.0F ? 0 : (var14 < 0.0F ? -1 : 1);
-            }
-
-            if (var7 == null) {
-               break label53;
-            }
-
-            if (var10000 <= 0) {
-               var10000 = 1;
-               break label53;
-            }
-         }
-
-         var10000 = 0;
-      }
-
-      int var8 = var10000;
-      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var9 = var8 != 0
-         ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .g()
-         : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .e()
-            .a(0.3F);
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var1, var2, var3, var3, var9, 6.0F);
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         var1,
-         var2,
-         var3,
-         var3,
-         1.0F,
-         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .y()
-            .a(var8 != 0 ? 0.5F : 0.2F),
-         6.0F
-      );
-      float var10 = var3 - 14.0F;
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .b(
-            var4,
-            var1 + (var3 - var10) / 2.0F,
-            var2 + (var3 - var10) / 2.0F,
-            var10,
-            var8 != 0
-               ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a()
-               : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .b(),
-            1.0F
-         );
-      return (var8 != 0);
+   private final boolean a(float x, float y, float size, String icon, int mouseX, int mouseY) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      boolean hover = guard == null ? mouseX != x
+         : mouseX >= x && mouseX <= x + size && mouseY >= y && mouseY <= y + size;
+      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll fill = hover ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e().a(0.3F);
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, size, size, fill, 6.0F);
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, size, size, 1.0F, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.y().a(hover ? 0.5F : 0.2F), 6.0F);
+      float iconSize = size - 14.0F;
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(icon, x + (size - iconSize) / 2.0F, y + (size - iconSize) / 2.0F, iconSize,
+         hover ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(), 1.0F);
+      return hover;
    }
 
    private final void d() {
@@ -1843,435 +798,115 @@ public final class llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllll
       }
    }
 
-   private final void a(llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII param1, String param2) {
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var3 = me.octo.client.IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
-      me.octo.client.llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI var4 = new me.octo.client.llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI(param1.b());
-      if (param2.contains("/") && param1.i().isEmpty()) {
-         char[] var7c = new char[]{'/'};
-         java.util.List var6 = java.util.Arrays.asList(param2.split("/"));
-         java.nio.file.Path var7 = me.octo.client.lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param1.b(), (String)var6.get(0), (String)var6.get(1));
-         if (var7.toFile().exists()) {
-         boolean var8;
+   private final void a(llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII editor, String name) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI files = new llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI(editor.b());
+      boolean deleted;
+      if (StringsKt.contains(name, '/', false) && (guard == null || editor.i().isEmpty())) {
+         List<String> parts = StringsKt.split(name, new char[]{'/'}, false, 2);
+         java.nio.file.Path path = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(editor.b(), parts.get(0), parts.get(1));
          try {
-            var8 = var7.toFile().delete();
-         } catch (Exception var9) {
-            var8 = false;
+            deleted = path.toFile().exists() && (guard == null || path.toFile().delete());
+         } catch (Exception failure) {
+            deleted = false;
          }
-         boolean var5 = param1.g() == me.octo.client.llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl ? var4.d(param2) : var4.c(param2);
-         if (var5) {
-            me.octo.client.utils.IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(2500L, "Route editor", "Deleted " + param2, me.octo.client.utils.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
-         } else {
-            me.octo.client.utils.IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(3000L, "Route editor", "Delete failed", me.octo.client.utils.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
-         }
-         }
+      } else {
+         deleted = editor.g() == llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl ? files.d(name) : files.c(name);
+      }
+      if (guard != null && deleted) {
+         IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(2500L, "Route editor", "Deleted " + name, IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
+      } else {
+         IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(3000L, "Route editor", "Delete failed", IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
       }
    }
 
    private final void b(llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII param1, String param2) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i ()[Lme/octo/client/utils/lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;
-      // 003: new me/octo/client/llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI
-      // 006: dup
-      // 007: aload 1
-      // 008: invokevirtual me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.b ()Ljava/lang/String;
-      // 00b: invokespecial me/octo/client/llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI.<init> (Ljava/lang/String;)V
-      // 00e: astore 4
-      // 010: astore 3
-      // 011: nop
-      // 012: nop
-      // 013: aload 2
-      // 014: checkcast java/lang/CharSequence
-      // 017: bipush 47
-      // 019: bipush 0
-      // 01a: bipush 2
-      // 01b: aconst_null
-      // 01c: invokestatic kotlin/text/StringsKt.contains$default (Ljava/lang/CharSequence;CZILjava/lang/Object;)Z
-      // 01f: aload 3
-      // 020: ifnull 048
-      // 023: ifeq 0a4
-      // 026: goto 02d
-      // 029: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 02c: athrow
-      // 02d: aload 1
-      // 02e: aload 3
-      // 02f: ifnull 0a5
-      // 032: goto 039
-      // 035: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 038: athrow
-      // 039: invokevirtual me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.i ()Ljava/util/List;
-      // 03c: invokeinterface java/util/List.isEmpty ()Z 1
-      // 041: goto 048
-      // 044: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 047: athrow
-      // 048: ifeq 0a4
-      // 04b: aload 2
-      // 04c: checkcast java/lang/CharSequence
-      // 04f: bipush 1
-      // 050: newarray 5
-      // 052: astore 7
-      // 054: aload 7
-      // 056: bipush 0
-      // 057: bipush 47
-      // 059: castore
-      // 05a: aload 7
-      // 05c: bipush 0
-      // 05d: bipush 2
-      // 05e: bipush 2
-      // 05f: aconst_null
-      // 060: invokestatic kotlin/text/StringsKt.split$default (Ljava/lang/CharSequence;[CZIILjava/lang/Object;)Ljava/util/List;
-      // 063: astore 6
-      // 065: aload 3
-      // 066: ifnull 0a0
-      // 069: aload 4
-      // 06b: aload 6
-      // 06d: bipush 0
-      // 06e: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 073: checkcast java/lang/String
-      // 076: aload 6
-      // 078: bipush 1
-      // 079: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 07e: checkcast java/lang/String
-      // 081: invokevirtual me/octo/client/llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI.a (Ljava/lang/String;Ljava/lang/String;)Lme/octo/client/IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll;
-      // 084: dup
-      // 085: ifnull 09f
-      // 088: goto 08f
-      // 08b: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 08e: athrow
-      // 08f: astore 9
-      // 091: bipush 0
-      // 092: istore 10
-      // 094: getstatic me/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII;
-      // 097: aload 9
-      // 099: invokevirtual me/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.a (Ljava/lang/Object;)Ljava/lang/String;
-      // 09c: goto 1ef
-      // 09f: pop
-      // 0a0: aconst_null
-      // 0a1: goto 1ef
-      // 0a4: aload 1
-      // 0a5: invokevirtual me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.g ()Lme/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;
-      // 0a8: getstatic me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lme/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;
-      // 0ab: aload 3
-      // 0ac: ifnull 0e6
-      // 0af: if_acmpne 0df
-      // 0b2: goto 0b9
-      // 0b5: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0b8: athrow
-      // 0b9: aload 4
-      // 0bb: aload 2
-      // 0bc: invokevirtual me/octo/client/llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI.a (Ljava/lang/String;)Lme/octo/client/IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll;
-      // 0bf: dup
-      // 0c0: ifnull 0da
-      // 0c3: goto 0ca
-      // 0c6: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0c9: athrow
-      // 0ca: astore 8
-      // 0cc: bipush 0
-      // 0cd: istore 9
-      // 0cf: getstatic me/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII;
-      // 0d2: aload 8
-      // 0d4: invokevirtual me/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.a (Ljava/lang/Object;)Ljava/lang/String;
-      // 0d7: goto 1ef
-      // 0da: pop
-      // 0db: aconst_null
-      // 0dc: goto 1ef
-      // 0df: aload 1
-      // 0e0: invokevirtual me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.g ()Lme/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;
-      // 0e3: getstatic me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;
-      // 0e6: aload 3
-      // 0e7: ifnull 1a2
-      // 0ea: if_acmpne 190
-      // 0ed: goto 0f4
-      // 0f0: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0f3: athrow
-      // 0f4: aload 1
-      // 0f5: aload 3
-      // 0f6: ifnull 191
-      // 0f9: goto 100
-      // 0fc: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0ff: athrow
-      // 100: invokevirtual me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.i ()Ljava/util/List;
-      // 103: invokeinterface java/util/List.size ()I 1
-      // 108: bipush 1
-      // 109: if_icmple 190
-      // 10c: goto 113
-      // 10f: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 112: athrow
-      // 113: new com/google/gson/JsonObject
-      // 116: dup
-      // 117: invokespecial com/google/gson/JsonObject.<init> ()V
-      // 11a: astore 6
-      // 11c: aload 1
-      // 11d: invokevirtual me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.i ()Ljava/util/List;
-      // 120: invokeinterface java/util/List.iterator ()Ljava/util/Iterator; 1
-      // 125: astore 7
-      // 127: aload 7
-      // 129: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 12e: ifeq 185
-      // 131: aload 7
-      // 133: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 138: checkcast java/lang/String
-      // 13b: aload 3
-      // 13c: ifnull 18d
-      // 13f: astore 8
-      // 141: aload 3
-      // 142: ifnull 160
-      // 145: aload 4
-      // 147: aload 2
-      // 148: aload 8
-      // 14a: invokevirtual me/octo/client/llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI.a (Ljava/lang/String;Ljava/lang/String;)Lme/octo/client/IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll;
-      // 14d: dup
-      // 14e: ifnonnull 170
-      // 151: goto 158
-      // 154: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 157: athrow
-      // 158: pop
-      // 159: goto 160
-      // 15c: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 15f: athrow
-      // 160: new me/octo/client/IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll
-      // 163: dup
-      // 164: invokestatic kotlin/collections/CollectionsKt.emptyList ()Ljava/util/List;
-      // 167: aconst_null
-      // 168: aconst_null
-      // 169: aconst_null
-      // 16a: bipush 14
-      // 16c: aconst_null
-      // 16d: invokespecial me/octo/client/IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll.<init> (Ljava/util/List;Ljava/lang/String;Lme/octo/client/IIIllIlIIlIllIlIlllIlIllIIllIIlIlIllIlIlllIlIlIllIIIIIlIlIllllIlIlIIIIIIlIIIIllllIllI;Lme/octo/client/lIIIllIlllIlIIIlIIlIIlIIlIlIlIIllIlIlllIIlIlllllIllllIIIllllllIIllllIIIIIIIlIlIllIlll;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-      // 170: astore 9
-      // 172: aload 6
-      // 174: aload 8
-      // 176: getstatic me/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII;
-      // 179: aload 9
-      // 17b: invokevirtual me/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.c (Ljava/lang/Object;)Lcom/google/gson/JsonElement;
-      // 17e: invokevirtual com/google/gson/JsonObject.add (Ljava/lang/String;Lcom/google/gson/JsonElement;)V
-      // 181: aload 3
-      // 182: ifnonnull 127
-      // 185: getstatic me/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII;
-      // 188: aload 6
-      // 18a: invokevirtual me/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.a (Ljava/lang/Object;)Ljava/lang/String;
-      // 18d: goto 1ef
-      // 190: aload 1
-      // 191: invokevirtual me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.g ()Lme/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;
-      // 194: aload 3
-      // 195: ifnull 1b3
-      // 198: getstatic me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;
-      // 19b: goto 1a2
-      // 19e: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1a1: athrow
-      // 1a2: if_acmpne 1ee
-      // 1a5: aload 1
-      // 1a6: invokevirtual me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.i ()Ljava/util/List;
-      // 1a9: invokestatic kotlin/collections/CollectionsKt.firstOrNull (Ljava/util/List;)Ljava/lang/Object;
-      // 1ac: goto 1b3
-      // 1af: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1b2: athrow
-      // 1b3: checkcast java/lang/String
-      // 1b6: dup
-      // 1b7: ifnonnull 1c0
-      // 1ba: pop
-      // 1bb: return
-      // 1bc: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1bf: athrow
-      // 1c0: astore 6
-      // 1c2: aload 3
-      // 1c3: ifnull 1ea
-      // 1c6: aload 4
-      // 1c8: aload 2
-      // 1c9: aload 6
-      // 1cb: invokevirtual me/octo/client/llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI.a (Ljava/lang/String;Ljava/lang/String;)Lme/octo/client/IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll;
-      // 1ce: dup
-      // 1cf: ifnull 1e9
-      // 1d2: goto 1d9
-      // 1d5: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1d8: athrow
-      // 1d9: astore 9
-      // 1db: bipush 0
-      // 1dc: istore 10
-      // 1de: getstatic me/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII;
-      // 1e1: aload 9
-      // 1e3: invokevirtual me/octo/client/utils/llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.a (Ljava/lang/Object;)Ljava/lang/String;
-      // 1e6: goto 1ef
-      // 1e9: pop
-      // 1ea: aconst_null
-      // 1eb: goto 1ef
-      // 1ee: aconst_null
-      // 1ef: astore 6
-      // 1f1: goto 1f9
-      // 1f4: astore 7
-      // 1f6: aconst_null
-      // 1f7: astore 6
-      // 1f9: aload 6
-      // 1fb: astore 5
-      // 1fd: aload 5
-      // 1ff: aload 3
-      // 200: ifnull 253
-      // 203: ifnonnull 232
-      // 206: goto 20d
-      // 209: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 20c: athrow
-      // 20d: getstatic me/octo/client/utils/IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/utils/IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII;
-      // 210: ldc2_w 3000
-      // 213: sipush 32451
-      // 216: sipush 26054
-      // 219: pop2
-      // 21a: ldc_w "Route editor"
-      // 21d: sipush 32505
-      // 220: sipush 27730
-      // 223: pop2
-      // 224: ldc_w "Couldn't read route"
-      // 227: getstatic me/octo/client/utils/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/utils/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 22a: invokevirtual me/octo/client/utils/IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.b (JLjava/lang/String;Ljava/lang/String;Lme/octo/client/utils/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;)V
-      // 22d: return
-      // 22e: invokestatic me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 231: athrow
-      // 232: aload 2
-      // 233: aload 1
-      // 234: invokevirtual me/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.d ()Ljava/lang/String;
-      // 237: sipush 32485
-      // 23a: sipush 5139
-      // 23d: pop2
-      // 23e: ldc_w "[Routes/Editor] uploading '"
-      // 241: dup_x2
-      // 242: pop
-      // 243: sipush 32508
-      // 246: sipush 16480
-      // 249: pop2
-      // 24a: ldc_w "' type="
-      // 24d: swap
-      // 24e: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001\u0001" ]
-      // 253: invokestatic me/octo/client/utils/lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.e (Ljava/lang/String;)V
-      // 256: new java/lang/Thread
-      // 259: dup
-      // 25a: aload 2
-      // 25b: aload 1
-      // 25c: aload 5
-      // 25e: aload 0
-      // 25f: invokedynamic run (Ljava/lang/String;Lme/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII;Ljava/lang/String;Lme/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll;)Ljava/lang/Runnable; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ ()V, me/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.a (Ljava/lang/String;Lme/octo/client/llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII;Ljava/lang/String;Lme/octo/client/llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll;)V, ()V ]
-      // 264: invokespecial java/lang/Thread.<init> (Ljava/lang/Runnable;)V
-      // 267: invokevirtual java/lang/Thread.start ()V
-      // 26a: getstatic me/octo/client/utils/IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/utils/IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII;
-      // 26d: ldc2_w 2000
-      // 270: sipush 32451
-      // 273: sipush 26054
-      // 276: pop2
-      // 277: ldc_w "Route editor"
-      // 27a: sipush 32490
-      // 27d: sipush 8655
-      // 280: pop2
-      // 281: ldc_w "Uploading…"
-      // 284: getstatic me/octo/client/utils/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/utils/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 287: invokevirtual me/octo/client/utils/IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.b (JLjava/lang/String;Ljava/lang/String;Lme/octo/client/utils/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;)V
-      // 28a: return
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var3 = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI var4 = new llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI(param1.b());
+      String var6;
+      try {
+         if (StringsKt.contains(param2, '/', false) && (var3 == null || param1.i().isEmpty())) {
+            List<String> parts = StringsKt.split(param2, new char[]{'/'}, false, 2);
+            IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll route = var3 == null ? null : var4.a(parts.get(0), parts.get(1));
+            var6 = route == null ? null : me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(route);
+         } else if (param1.g() == llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) {
+            if (var3 == null) {
+               String part = CollectionsKt.firstOrNull(param1.i());
+               if (part == null) {
+                  return;
+               }
+               var6 = null;
+            } else {
+               IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll route = var4.a(param2);
+               var6 = route == null ? null : me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(route);
+            }
+         } else if (var3 == null) {
+            var6 = null;
+         } else if (param1.g() == llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII && param1.i().size() > 1) {
+            com.google.gson.JsonObject routes = new com.google.gson.JsonObject();
+            for (String part : param1.i()) {
+               IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll route = var4.a(param2, part);
+               if (route == null) {
+                  route = new IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll(CollectionsKt.emptyList(), null, null, null, 14, null);
+               }
+               routes.add(part, me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(route));
+            }
+            var6 = me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a((Object)routes);
+         } else if (param1.g() == llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+            String part = CollectionsKt.firstOrNull(param1.i());
+            if (part == null) {
+               return;
+            }
+            IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll route = var4.a(param2, part);
+            var6 = route == null ? null : me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(route);
+         } else {
+            var6 = null;
+         }
+      } catch (Exception var7) {
+         // The original handler at 500 joins the failed-read branch at 505.
+         var6 = null;
+      }
+      String var5 = var6;
+      if (var3 == null) {
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.e(var5);
+      } else {
+         if (var5 == null) {
+            IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(3000L, "Route editor", "Couldn't read route", IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
+            return;
+         }
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.e("[Routes/Editor] uploading '" + param2 + "' type=" + param1.d());
+      }
+      new Thread(() -> a(param2, param1, var5, this)).start();
+      IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(2000L, "Route editor", "Uploading…", IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
    }
 
-   private final void a(
-      lIIllIIIIlIIlIIllIIlIllIIllIllIlIIlllIllIIIlIIllIlIIllIIlIIIlllIllIlIlIllIIlllIlIlllI var1,
-      llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII var2,
-      String var3,
-      String var4
-   ) { short var13 = (short)0; // PX-FIX hoist
-        
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var5 = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
-      lIIllIIIIlIIlIIllIIlIllIIllIllIlIIlllIllIIIlIIllIlIIllIIlIIIlllIllIlIlIllIIlllIlIlllI var10000 = var1;
-      if (var5 != null) {
-         if (var1 == null) {
-            llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .a(var4);
-            short var9 = 32451;
-            short var14 = 26054;
-            var14 = 32452;
-            short var19 = 21593;
-            IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .b(
-                  4000L,
-                  "Route editor",
-                  "Upload failed · copied JSON to clipboard",
-                  IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-               );
-            return;
-         }
-
-         var10000 = var1;
+   private final void a(lIIllIIIIlIIlIIllIIlIllIIllIllIlIIlllIllIIIlIIllIlIIllIIlIIIlllIllIlIlIllIIlllIlIlllI result, llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII editor, String name, String json) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      if (guard != null && result == null) {
+         llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(json);
+         IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(4000L, "Route editor", "Upload failed · copied JSON to clipboard", IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
+         return;
       }
-
-      boolean var6 = var10000.a();
-      if (var5 != null) {
-         if (var6) {
-            short var8 = 32451;
-             var13 = 26054;
-            short var18 = 32466;
-            short var10005 = 23438;
-            IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .b(
-                  3500L,
-                  "Route editor",
-                  "Uploaded " + var3,
-                  IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-               );
-            return;
-         }
-
-         if (var5 == null) {
-            return;
-         }
-
-         var6 = var1.b();
+      boolean success = result.a();
+      if (guard != null && success) {
+         IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(3500L, "Route editor", "Uploaded " + name, IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
+         return;
       }
-
-      if (!var6) {
-         String var11;
-         label29: {
-            short var10002 = 32451;
-            short var10 = 26054;
-            if (var5 != null) {
-               var11 = var1.c();
-               if (var11 != null) {
-                  break label29;
-               }
-            }
-
-            short var12 = 32484;
-            short var17 = -13969;
-            var11 = "Upload failed";
-         }
-
-         IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .b(
-               3500L,
-               "Route editor",
-               var11,
-               IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-            );
-      } else {
-         short var10003 = 32474;
-         short var10004 = -31071;
-         short var10006 = 32488;
-         short var10007 = -30889;
-         String var16 = "'" + var3 + "' exists on the browser. Update it, rename, or cancel.";
-         var10006 = 32454;
-         var10007 = 8381;
-         var10007 = 32460;
-         short var10008 = 2418;
-         this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .invoke(
-               new lIIlIlIIllIlIllIlIllIllIlIlllllllllIIIIIlIIIIllIIIlllIIllllIIlIIIlIIIIIllIlllllIllIII(
-                  "Route already uploaded",
-                  var16,
-                  var3,
-                  "Rename & upload",
-                  "Update existing",
-                  null,
-                  null,
-                  this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               )
-            );
+      if (guard == null ? success : result.b()) {
+         this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.invoke(new lIIlIlIIllIlIllIlIllIllIlIlllllllllIIIIIlIIIIllIIIlllIIllllIIlIIIlIIIIIllIlllllIllIII(
+            "Route already uploaded",
+            "'" + name + "' exists on the browser. Update it, rename, or cancel.",
+            name,
+            "Rename & upload",
+            "Update existing",
+            newName -> a(this, editor, json, newName),
+            () -> b(result, json, this, editor, name),
+            this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
+         ));
+         return;
       }
+      String message = guard == null ? null : result.c();
+      IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(3500L, "Route editor", message == null ? "Upload failed" : message, IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
    }
 
    private final String a(String var1) {
@@ -2351,70 +986,33 @@ public final class llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllll
       return Unit.INSTANCE;
    }
 
-   private static final Unit a(
-      llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll var0,
-      llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var1,
-      String var2,
-      String var3
-   ) {
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var4 = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
-      Intrinsics.checkNotNullParameter(var3, "rawName");
-      String var5 = var0.a(var3);
-      llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI var6 = new llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI(
-         var1.b().b()
-      );
-
+   private static final Unit a(llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll page, llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll tab, String json, String rawName) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIIlIIIIlIlllIlIlIllIlIlIlIIIIIlIlIIlIIlllllIlIllIlIIllIIllIIIIllIIlIIIIllIlIIIIlIIll.i();
+      Intrinsics.checkNotNullParameter(rawName, "rawName");
+      String name = page.a(rawName);
+      llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI files = new llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI(tab.b().b());
       try {
-         IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll var7;
-         me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII var8 = me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-         String var9 = var2;
-         {
-            int var10 = 0;
-         }
-         var7 = (IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll)me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .fromJson(var9, IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll.class);
-         if (var4 != null) {
-            switch (var1.b().g()) {
-               case IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl:
-                  var6.a(var5, var7);
+         me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII codec = me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll route = me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.fromJson(json, IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll.class);
+         if (guard != null) {
+            llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI type = tab.b().g();
+            switch (llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllllIIlllIIIIIIIIIIllIIIIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[type.ordinal()]) {
+               case 1:
+                  files.a(name, route);
                   break;
-               case lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII:
-                  Iterable var10 = (Iterable)(Object)var1.b().i();
-                  int var11 = 0;
-                  Iterator var12 = var10.iterator();
-
-                  while (var12.hasNext()) {
-                     Object var13 = var12.next();
-                     String var14 = (String)var13;
-                     int var15 = 0;
-                     var6.a(var5, var14, var7);
+               case 2:
+                  for (String part : tab.b().i()) {
+                     files.a(name, part, route);
                   }
                   break;
-               default:
-                  break;
             }
-
-            IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .b(
-                  2500L,
-                  "Route editor",
-                  "Imported" + var5,
-                  IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-               );
+            IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(2500L, "Route editor", "Imported " + name, IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
          }
-      } catch (Exception var7) {
-         IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .b(
-               3500L,
-               "Route editor",
-               "Invalid route JSON",
-               IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-            );
+      } catch (Exception failure) {
+         IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(3500L, "Route editor", "Invalid route JSON", IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
       }
-
       return Unit.INSTANCE;
    }
-
 
    private static final void a(
       lIIllIIIIlIIlIIllIIlIllIIllIllIlIIlllIllIIIlIIllIlIIllIIlIIIlllIllIlIlIllIIlllIlIlllI var0,
@@ -2445,8 +1043,8 @@ public final class llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllll
 
          short var11 = ((short)((var0.a()) ? 1 : 0));
          short var14 = ((short)((var0.b()) ? 1 : 0));
-         String var6 = var0.c();
          String var7 = var0.d();
+         String var6 = var0.c();
          boolean var8 = (var14 != 0);
          boolean var9 = (var11 != 0);
          short var10000 = 32476;
@@ -2475,7 +1073,7 @@ public final class llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllll
    ) {
       lIIllIIIIlIIlIIllIIlIllIIllIllIlIIlllIllIIIlIIllIlIIllIIlIIIlllIllIlIlIllIIlllIlIlllI var4 = IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .a(var0, var1.d(), var2);
-      Minecraft.getInstance().execute(null);
+      Minecraft.getInstance().execute(() -> a(var4, var0, var3, var1, var2));
    }
 
    private static final void a(
@@ -2496,7 +1094,7 @@ public final class llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllll
    ) {
       lIIllIIIIlIIlIIllIIlIllIIllIllIlIIlllIllIIIlIIllIlIIllIIlIIIlllIllIlIlIllIIlllIlIlllI var4 = IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .a(var0, var1.d(), var2);
-      Minecraft.getInstance().execute(null);
+      Minecraft.getInstance().execute(() -> a(var3, var4, var1, var0, var2));
    }
 
    private static final void b(
@@ -2519,7 +1117,7 @@ public final class llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllll
       IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII var10000 = IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       Intrinsics.checkNotNull(var0);
       lIIllIIIIlIIlIIllIIlIllIIllIllIlIIlllIllIIIlIIllIlIIllIIlIIIlllIllIlIlIllIIlllIlIlllI var5 = var10000.a(var0, var1);
-      Minecraft.getInstance().execute(null);
+      Minecraft.getInstance().execute(() -> b(var2, var5, var3, var4, var1));
    }
 
    private static final Unit a(
@@ -2532,7 +1130,7 @@ public final class llIlIIIllIllIlIlIIlllIIIlIlllIlIIIIlllIIIlIllIlIlIllIIlllllll
       short var10002 = 2291;
       Intrinsics.checkNotNullParameter(var3, "newName");
       String var4 = var0.a(var3);
-      new Thread(() -> b(var2, var1, var4, var0)).start();
+      new Thread(() -> b(var4, var1, var2, var0)).start();
       return Unit.INSTANCE;
    }
 

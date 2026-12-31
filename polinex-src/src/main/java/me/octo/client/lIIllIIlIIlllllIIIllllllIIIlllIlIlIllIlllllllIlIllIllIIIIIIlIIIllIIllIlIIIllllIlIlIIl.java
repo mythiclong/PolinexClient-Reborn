@@ -123,9 +123,19 @@ public class lIIllIIlIIlllllIIIllllllIIIlllIlIlIllIlllllllIlIllIllIIIIIIlIIIllII
    }
 
    public final boolean a8() {
-      if (this.ac().isEmpty()) { return false; }
-      for (me.octo.client.IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var6 : this.ac()) {
-         if (a(this, var6, 3.0, (Vec3)null, 4, (Object)null)) { return true; }
+      Iterable<IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll> route = this.ac();
+      boolean guard = me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
+      if (!guard && route instanceof Collection<?> collection && collection.isEmpty()) {
+         return false;
+      }
+      for (IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var6 : route) {
+         boolean matched = a(this, var6, 3.0, (Vec3)null, 4, (Object)null);
+         // 119..124 reuses the result if the guard changes during the bridge call.
+         while (matched) {
+            if (!guard) {
+               return true;
+            }
+         }
       }
       return false;
    }
@@ -138,25 +148,12 @@ public class lIIllIIlIIlllllIIIllllllIIIlllIlIlIllIlllllllIlIllIllIIIIIIlIIIllII
       Intrinsics.checkNotNullParameter(param4, "playerPos");
       Vec3 var6 = lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(param1.a());
       if (!var5) {
-         return true;
-      } else {
-         if (param4.x < var6.x - param2) {
-            return false;
-         } else if (param4.x >= var6.x + param2) {
-            return false;
-         } else if (param4.z < var6.z - param2) {
-            return false;
-         } else if (param4.z >= var6.z + param2) {
-            return false;
-         } else {
-            return Math.abs(var6.y - param4.y) < 0.6D;
-         }
+         // The first dcmpl reaches ireturn directly via 92, 127, 162, 202 and 218.
+         return param4.x != var6.x - param2;
       }
-      // 原 jar 字节码（101 条指令 + 9 条 UnsupportedOperationException 透明 try/catch 壳）语义：
-      //   if (Nested.e()) { 逐项检查 } else return true;   其中 e() = !d()
-      //   x ∈ [center.x - radius, center.x + radius) ∧ z ∈ [center.z - radius, center.z + radius) ∧ |center.y - playerPos.y| < 0.6
-      // 与 lIllIIIIIlIIll… 同签名方法的关系：那处调 d() 用 ifne 跳过检查，此处调 e() 用 ifeq 跳过检查，
-      // 是同一判定的互补写法；形状差异来自混淆器守卫重复，javac 无法复现同形状。
+      return param4.x >= var6.x - param2 && param4.x < var6.x + param2
+         && param4.z >= var6.z - param2 && param4.z < var6.z + param2
+         && Math.abs(var6.y - param4.y) < 0.6D;
    }
 
    @Override
@@ -643,10 +640,16 @@ public class lIIllIIlIIlllllIIIllllllIIIlllIlIlIllIlllllllIlIllIllIIIIIIlIIIllII
     }
 
     public static boolean a(me.octo.client.lIIllIIlIIlllllIIIllllllIIIlllIlIlIllIlllllllIlIllIllIIIIIIlIIIllIIllIlIIIllllIlIlIIl var0, me.octo.client.IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var1, double var2, net.minecraft.world.phys.Vec3 var3, int var4, java.lang.Object var5) {
+        boolean guard = me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
         if (var5 != null) {
             throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: isOnWaypoint");
         }
-        if ((var4 & 2) != 0) {
+        int radiusMask = var4 & 2;
+        if (guard) {
+            // 37 -> 56 -> 84 returns the low bit of the masked integer.
+            return (radiusMask & 1) != 0;
+        }
+        if (radiusMask != 0) {
             var2 = 1.0;
         }
         if ((var4 & 4) != 0) {

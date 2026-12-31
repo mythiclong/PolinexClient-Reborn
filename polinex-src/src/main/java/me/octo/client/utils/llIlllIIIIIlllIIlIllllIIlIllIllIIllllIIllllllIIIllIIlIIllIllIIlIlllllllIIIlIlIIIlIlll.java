@@ -525,10 +525,6 @@ public final class llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllI
    }
 
    public final void a(@NotNull LevelRenderContext var1, @NotNull FormattedCharSequence var2, @NotNull Vec3 var3, float var4, float var5, boolean var6) {
-      float var32 = 0.0F; // PX-FIX
-      float var28 = 0; // PX-FIX
-      Object var21 = null; // PX-FIX
-      Font var18 = null; // PX-FIX
       short var10001 = 1457;
       short var10002 = -2480;
       Intrinsics.checkNotNullParameter(var1, "context");
@@ -552,7 +548,7 @@ public final class llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllI
       Font var16 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.font;
       var10002 = 1454;
       var10003 = -16438;
-      Intrinsics.checkNotNullExpressionValue(lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.font, "font");
+      Intrinsics.checkNotNullExpressionValue(var16, "font");
       Font var10 = var16;
       float var11 = var4 * 0.025F;
       var7.translate((float)(var3.x - var9.x), (float)(var3.y - var9.y), (float)(var3.z - var9.z))
@@ -565,40 +561,41 @@ public final class llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllI
       Intrinsics.checkNotNullExpressionValue(var17, "immediate(...)");
       BufferSource var13 = var17;
 
-      byte var10004;
-      boolean var10005;
       Matrix4fc var10006;
       MultiBufferSource var10007;
       DisplayMode var10008;
       label17: {
          try {
-            var18 = var10;
-            var21 = var2;
-            var28 = var12;
-            var32 = var5;
-            var10004 = -1;
-            var10005 = false;
             var10006 = (Matrix4fc)var7;
-            var10007 = var13;
+            var10007 = (MultiBufferSource)var13;
             if (var6) {
                var10008 = DisplayMode.SEE_THROUGH;
                break label17;
             }
          } catch (UnsupportedOperationException var14) {
-            throw (RuntimeException)a(var14);
+            throw a(var14);
          }
 
          var10008 = DisplayMode.NORMAL;
       }
 
-      var18.drawInBatch(String.valueOf(var21), var28, var32, var10004, var10005, var10006, var10007, var10008, 0, 15728880);
+      var10.drawInBatch(var2, var12, var5, -1, false, var10006, var10007, var10008, 0, 15728880);
       var13.endBatch();
    }
 
    public final void a(@NotNull LevelRenderContext param1, @NotNull Vec3 param2, float param3, float param4, int param5, int param6) {
+      int[] guard = llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.c();
       Intrinsics.checkNotNullParameter(param1, "context");
-      Intrinsics.checkNotNullParameter(param2, "centre");
-      PoseStack var7 = param1.poseStack();
+      PoseStack var7;
+      try {
+         Intrinsics.checkNotNullParameter(param2, "centre");
+         if (guard != null) {
+            return;
+         }
+         var7 = param1.poseStack();
+      } catch (UnsupportedOperationException failure) {
+         throw a(failure);
+      }
       if (var7 == null) {
          return;
       }
@@ -614,9 +611,14 @@ public final class llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllI
       float var21 = (float)(param6 & 255) / 255.0F;
       float var22 = (float)((float)(param6 >> 24 & 255) / 255.0F * var17);
       int var23 = ARGB.colorFromFloat(var22, var19, var20, var21);
-      var7.pushPose();
-      var7.translate(-var8.x, -var8.y, -var8.z);
-      MultiBufferSource.BufferSource var24 = param1.bufferSource();
+      MultiBufferSource.BufferSource var24;
+      try {
+         var7.pushPose();
+         var7.translate(-var8.x, -var8.y, -var8.z);
+         var24 = param1.bufferSource();
+      } catch (UnsupportedOperationException failure) {
+         throw a(failure);
+      }
       if (var24 == null) {
          return;
       }
@@ -631,29 +633,40 @@ public final class llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllI
          float var31 = (float)(Math.sin(var29) * (double)param3);
          var25.addVertex(var26, (float)param2.x + var30, (float)param2.y + var27, (float)param2.z + var31).setColor(var23);
          var25.addVertex(var26, (float)param2.x + var30, (float)param2.y - var27, (float)param2.z + var31).setColor(var23);
+         if (var28 == param5) {
+            break;
+         }
       }
       var7.popPose();
    }
 
    private final void a(LevelRenderContext param1) {
+      int[] guard = llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.c();
       ProfilerFiller var2 = Profiler.get();
       Intrinsics.checkNotNullExpressionValue(var2, "get(...)");
       var2.push("skyblockerTranslucentDraw");
       MultiBufferSource.BufferSource var3 = param1.bufferSource();
+      if (guard == null && !(var3 instanceof MultiBufferSource.BufferSource)) {
+         var3 = null;
+      }
       if (var3 == null) {
          return;
-      } else {
-         var3.endBatch();
-         var2.pop();
       }
+      var3.endBatch();
+      var2.pop();
    }
 
    public final void a(@NotNull Runnable param1) {
+      int[] guard = llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.c();
       Intrinsics.checkNotNullParameter(param1, "runnable");
-      if (RenderSystem.isOnRenderThread()) {
-         param1.run();
-      } else {
-         lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.execute(param1);
+      try {
+         if (guard == null && RenderSystem.isOnRenderThread()) {
+            param1.run();
+         } else {
+            lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.execute(param1);
+         }
+      } catch (UnsupportedOperationException failure) {
+         throw a(failure);
       }
    }
 

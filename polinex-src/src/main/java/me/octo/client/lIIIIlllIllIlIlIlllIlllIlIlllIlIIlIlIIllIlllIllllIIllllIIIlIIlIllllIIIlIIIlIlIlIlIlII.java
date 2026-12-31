@@ -16,18 +16,12 @@ public final class lIIIIlllIllIlIlIlllIlllIlIlllIlIIlIlIIllIlllIllllIIllllIIIlII
       return this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
    }
 
-   public final void a(@NotNull String var1) {
-      int var10000 = llIIlIlIlIIIlIIIIlIllIlIllIllIIlIlIIllllIllIlllIlIIIllllllllllIlIllIIlllIlIIlIIIlllIl.aj();
-      short var10002 = 21232;
-      short var10003 = -7138;
-      Intrinsics.checkNotNullParameter(var1, "text");
-      int var2 = var10000;
-      int var10001 = var1.length();
-      if (var2 != 0) {
-         var10001 = var10001 > 0 ? 1 : 0;
-      }
-
-      this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = (var10001 != 0);
+   public final void a(@NotNull String text) {
+      int guard = llIIlIlIlIIIlIIIIlIllIlIllIllIIlIlIIllllIllIlllIlIIIllllllllllIlIllIIlllIlIIlIIIlllIl.aj();
+      Intrinsics.checkNotNullParameter(text, "text");
+      int length = text.length();
+      // Offset 39 writes the raw length to a boolean field on the zero-guard branch.
+      this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = guard == 0 ? (length & 1) != 0 : length > 0;
    }
 
    public final void b() {
@@ -539,10 +533,6 @@ public final class lIIIIlllIllIlIlIlllIlllIlIlllIlIIlIlIIllIlllIllllIIllllIIIlII
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
       private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
       }
 

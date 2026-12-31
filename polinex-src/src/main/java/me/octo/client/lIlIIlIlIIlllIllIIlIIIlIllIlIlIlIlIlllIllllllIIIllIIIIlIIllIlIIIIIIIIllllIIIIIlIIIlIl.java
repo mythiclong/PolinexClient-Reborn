@@ -1,8 +1,10 @@
 package me.octo.client;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 import kotlin.NoWhenBranchMatchedException;
+import kotlin.collections.CollectionsKt;
 import kotlin.jvm.internal.Intrinsics;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.phys.Vec3;
@@ -38,26 +40,105 @@ public final class lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIl
       boolean param4,
       boolean param5
    ) {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [10[TRYBLOCK]], but top level block is 21[SWITCH]
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.processEndingBlocks(Op04StructuredStatement.java:435)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.buildNestedBlocks(Op04StructuredStatement.java:484)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op03SimpleStatement.createInitialStructuredBlock(Op03SimpleStatement.java:736)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:850)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
+      String guard = b();
+      Intrinsics.checkNotNullParameter(param1, "veins");
+      Intrinsics.checkNotNullParameter(param2, "blacklist");
+      Intrinsics.checkNotNullParameter(param3, "otherPlayers");
+      Vec3 player = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.w();
+      boolean hasWarp = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.n() != null;
+      Vec3 origin = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k();
+
+      List<lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll> eligible = new ArrayList<>();
+      candidates:
+      for (lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll vein : param1) {
+         if (guard == null) {
+            eligible = (List<lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll>)(Object)param2;
+            break;
+         }
+         if (param2.contains(vein.a()) || (vein.b() != IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl && !hasWarp)) {
+            continue;
+         }
+         if (!param3.isEmpty()) {
+            for (Vec3 other : param3) {
+               if (IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(other, vein.a())) {
+                  continue candidates;
+               }
+            }
+         }
+         eligible.add(vein);
+      }
+
+      List<lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll> nearest = CollectionsKt.take(
+         CollectionsKt.sortedWith(eligible, new lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll<>(player)), 5
+      );
+      List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> scored = new ArrayList<>();
+      for (lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll vein : nearest) {
+         var metric = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         Vec3 center = vein.a().getCenter();
+         Intrinsics.checkNotNullExpressionValue(center, "getCenter(...)");
+         double distance = metric.a(center, player);
+         int reach = vein.b().ordinal();
+         if (guard == null) {
+            scored = (List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>)(List<?>)nearest;
+            break;
+         }
+         switch (reach) {
+            case 0 -> {
+               BlockPos goal = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(vein.a());
+               if (goal == null) {
+                  continue;
+               }
+               List<BlockPos> path = me.octo.client.utils.player.pathfinder.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.b(
+                  me.octo.client.utils.player.pathfinder.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, goal, false, 2, null
+               );
+               if (path == null) {
+                  continue;
+               }
+               int length = path.size();
+               scored.add(new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(vein, goal, 1.0D * length + 0.5D * distance - IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param4, vein)));
+            }
+            case 1 -> {
+               if (me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(vein.a(), origin) == null) {
+                  continue;
+               }
+               scored.add(new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(vein, vein.a(), 0.5D * distance - IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param4, vein)));
+            }
+            default -> throw new NoWhenBranchMatchedException();
+         }
+      }
+
+      List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> best = CollectionsKt.take(
+         CollectionsKt.sortedWith(scored, new lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll<>()), 3
+      );
+      if (guard != null && param5) {
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI chosen = CollectionsKt.firstOrNull(best);
+         int total = param1.size();
+         int allowed = eligible.size();
+         int checked = nearest.size();
+         int kept = best.size();
+         String pick;
+         if (chosen == null) {
+            pick = "\u00a7cNONE";
+         } else {
+            int x = chosen.a().a().getX();
+            int y = chosen.a().a().getY();
+            int z = chosen.a().a().getZ();
+            IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll reach = chosen.a().b();
+            Object[] args = {chosen.c()};
+            String value = String.format("%.1f", java.util.Arrays.copyOf(args, args.length));
+            Intrinsics.checkNotNullExpressionValue(value, "format(...)");
+            pick = "pick " + x + "," + y + "," + z + " " + reach + " s=" + value;
+         }
+         String message = "funnel " + total + ">" + allowed + ">" + checked + ">" + kept + " " + pick;
+         if (!Intrinsics.areEqual(message, IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII)) {
+            IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = message;
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("\u00a77[DCv2] " + message);
+         }
+      }
+      if (guard == null ? param5 : best.isEmpty()) {
+         return null;
+      }
+      return new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(CollectionsKt.first(best), CollectionsKt.drop(best, 1));
    }
 
    private final double a(boolean var1, lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll var2) {
@@ -75,21 +156,12 @@ public final class lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIl
    }
 
    private final boolean a(Vec3 param1, BlockPos param2) {
-      String var3 = b();
-      net.minecraft.world.phys.Vec3 var4 = param2.getCenter();
-      kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(var4, "getCenter(...)");
-      boolean var1 = me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var4, param1, 5.0D);;
-      if (var3 == null) {
-         return true;
-      }
-      if (!var1) {
-         return false;
-      }
-      boolean var2 = java.lang.Math.abs(param1.y - (double)param2.getY()) < 3.0D;
-      if (var3 == null) {
-         return true;
-      }
-      return var2;
+      String guard = b();
+      var area = me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      Vec3 center = param2.getCenter();
+      Intrinsics.checkNotNullExpressionValue(center, "getCenter(...)");
+      boolean inside = area.a(center, param1, 5.0D);
+      return inside && (guard == null || Math.abs(param1.y - (double)param2.getY()) < 3.0D);
    }
 
    public final boolean a(@NotNull BlockPos param1, @NotNull List<? extends Vec3> param2) {
@@ -1597,7 +1669,11 @@ public final class lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIl
 
   // PX-FIX synth restored from jar bytecode
   public static me.octo.client.lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(me.octo.client.lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl p0, java.util.List p1, java.util.Set p2, java.util.List p3, boolean p4, boolean p5, int p6, java.lang.Object p7) {
-    if ((p6 & 16) != 0) { p5 = false; }
+    if (b() == null) {
+       p5 = (p6 & 16) != 0;
+    } else if ((p6 & 16) != 0) {
+       p5 = false;
+    }
     return p0.a(p1, p2, p3, p4, p5);
   }
 }

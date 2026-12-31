@@ -52,67 +52,35 @@ public final class IlIIlllIllIlIIIlIIllIIlllllllIIlIIlIIlIIlllIIllIllIIllIlllIlI
       IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = this.f();
    }
 
+   @SuppressWarnings("unchecked")
    private final List<String> f() {
-       List var14 = null; // PX-FIX decl var14 (raw: c(int) 返回 Pair 列表 / :111 赋 ArrayList)
-      Object constructor = null; // PX-FIX
-      int[] var10000 = lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIIIIlIIIlIIIlllIIlllllIIllI.o();
-      ArrayList var2 = new ArrayList();
-      int[] var1 = var10000;
-      int var3 = 0;
-      int var4 = llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .a()
-         .size();
+      int[] var1 = lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIIIIlIIIlIIIlllIIlllllIIllI.o();
+      ArrayList<Object> var2 = new ArrayList<>();
+      int var4 = ((java.util.Collection<?>)llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a()).size();
 
-      while (true) {
-         if (var3 < var4) {
-            var14 = llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .c(var3);
-            if (var1 != null) {
-               break;
-            }
-
-            Iterator var5 = var14.iterator();
-
-            label37: {
-               while (var5.hasNext()) {
-                  llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var6 = (llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)((Pair)var5.next())
-                     .component2();
-                  IlIIlllIllIlIIIlIIllIIlllllllIIlIIlIIlIIlllIIllIllIIllIlllIlIIIIIlIlllIIlllIIIllllllI var7 = this;
-
-                  try {
-                     IlIIlllIllIlIIIlIIllIIlllllllIIlIIlIIlIIlllIIllIllIIllIlllIlIIIIIlIlllIIlllIIIllllllI var12 = var7;
-                     boolean var9 = false;
-                     var12 = (IlIIlllIllIlIIIlIIllIIlllllllIIlIIlIIlIIlllIIllIllIIllIlllIlIIIIIlIlllIIlllIIIllllllI)(Object)(kotlin.Result)null /* PX-FIX constructor-impl */;
-                  } catch (Throwable var11) {
-                     Object var8 = (kotlin.Result)null /* PX-FIX constructor-impl */;
-                     if (var1 != null) {
-                        break;
-                     }
-                     continue;
-                  }
-
-                  try {
-                     if (var1 != null) {
-                        break label37;
-                     }
-                  } catch (Throwable var10) {
-                     throw (RuntimeException)a(var10);
-                  }
-               }
-
-               var3++;
-            }
-
-            if (var1 == null) {
-               continue;
-            }
+      for (int var3 = 0; var3 < var4; var3++) {
+         List<?> var14 = llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(var3);
+         if (var1 != null) {
+            return (List<String>)var14;
          }
 
-         var14 = var2;
-         break;
+         Iterator<?> var5 = var14.iterator();
+         while (var5.hasNext()) {
+            llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var6 = (llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)((Pair<?, ?>)var5.next()).component2();
+
+            // Kotlin runCatching covers this provider and the append, not traversal of the rows.
+            Object var8;
+            try {
+               Result.Companion var7 = Result.Companion;
+               var8 = Boolean.valueOf(var2.add(var6.a().invoke()));
+            } catch (Throwable var11) {
+               Result.Companion var7 = Result.Companion;
+               var8 = ResultKt.createFailure(var11);
+            }
+         }
       }
 
-      return var14;
+      return (List<String>)(List<?>)var2;
    }
 
    private static Throwable a(Throwable var0) {

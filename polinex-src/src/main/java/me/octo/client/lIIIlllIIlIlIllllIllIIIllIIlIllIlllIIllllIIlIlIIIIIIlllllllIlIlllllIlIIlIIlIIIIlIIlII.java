@@ -264,7 +264,7 @@ public class lIIIlllIIlIlIllllIllIIIllIIlIllIlllIIllllIIlIlIIIIIIlllllllIlIlllll
                      if (!((Boolean)var15)) {
                         String var6 = ((net.minecraft.network.chat.Component)(((net.minecraft.world.item.ItemStack)(var8)).getHoverName())).getString();
                         label110:
-                        if (((me.octo.client.PXDyn)var8).getItem() != Items.DIAMOND_SHOVEL) {
+                        if (((ItemStack)var8).getItem() != Items.DIAMOND_SHOVEL) {
                            short var22 = -13523;
                            short var10002 = -6338;
                            var15 = var6.contains("Etherwarp Conduit");

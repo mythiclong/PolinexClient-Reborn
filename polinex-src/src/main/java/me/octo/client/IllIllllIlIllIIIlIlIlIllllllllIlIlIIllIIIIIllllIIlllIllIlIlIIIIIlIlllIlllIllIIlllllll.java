@@ -262,11 +262,7 @@ public final class IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlII
       var fill = new llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(color.a(0.3F).o());
       var outline = new llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(color.o());
       for (var node : route) {
-         BlockPos position = node.a();
-         // The original mask 496 uses the renderer's boolean gate for bits 64 and 128.
-         boolean useDefaults = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b();
-         IIIIIlIllIlllIlllIIIIlIIIIlIllllIIllIIIIIlllIllIllllIIllllIllllllIIIIIlIlIlIIlIlIIIll.a(position, fill, outline, 1.5F, null, null, useDefaults ? 18.0F : 0.0F,
-            useDefaults, 1.5F);
+         IIIIIlIllIlllIlllIIIIlIIIIlIllllIIllIIIIIlllIllIllllIIllllIllllllIIIIIlIlIlIIlIlIIIll.a(node.a(), fill, outline, 1.5F, null, null, 0.0F, false, 0.0F, 496, null);
       }
 
       int lineColor = color.o();
@@ -416,253 +412,39 @@ public final class IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlII
       return v21;
    }
    private final boolean a(BlockPos param1, BlockPos param2, BlockPos param3) {
-      net.minecraft.client.multiplayer.ClientLevel var5 = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.level;
-      if (var5 == null) {
+      if (l() == null) {
          return false;
       }
-      Vec3 var6 = param2.getCenter();
-      int var7 = param2.getY();
-      java.util.ArrayList var8 = new java.util.ArrayList();
-      for (int var9 = -1; var9 < 2; var9++) {
-         for (int var10 = -1; var10 < 2; var10++) {
-            var8.add(new BlockPos(param1.getX() + var9, var7, param1.getZ() + var10));
+      var level = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.level;
+      if (level == null) {
+         return false;
+      }
+      Vec3 center = param2.getCenter();
+      Intrinsics.checkNotNullExpressionValue(center, "getCenter(...)");
+      int y = param2.getY();
+      var positions = new java.util.ArrayList<BlockPos>();
+      for (int dx = -1; dx < 2; dx++) {
+         for (int dz = -1; dz < 2; dz++) {
+            positions.add(new BlockPos(param1.getX() + dx, y, param1.getZ() + dz));
          }
       }
-      java.util.List var12 = CollectionsKt.sortedWith((Iterable) var8, new me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var6));
-      java.util.ArrayList var13 = new java.util.ArrayList();
-      for (Object var16 : var12) {
-         BlockPos var17 = (BlockPos) var16;
-         net.minecraft.world.level.block.state.BlockState var19 = var5.getBlockState(var17);
-         if (!var19.isAir() && var19.getFluidState().isEmpty()) {
-            var13.add(var16);
+      Iterable<BlockPos> ordered = CollectionsKt.sortedWith(positions, new me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI<BlockPos>(center));
+      java.util.Collection<BlockPos> solid = new java.util.ArrayList<>();
+      for (BlockPos pos : ordered) {
+         var state = level.getBlockState(pos);
+         Intrinsics.checkNotNullExpressionValue(state, "getBlockState(...)");
+         if (!state.isAir() && state.getFluidState().isEmpty()) {
+            solid.add(pos);
          }
       }
-      boolean var10b = var13.size() > 3;
-      double var11 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var6, param1.getCenter(), param3.getCenter());
-      return Math.abs(var11) > 90.0 || var10b;
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l ()[I
-      // 003: astore 4
-      // 005: aload 4
-      // 007: ifnull 024
-      // 00a: aload 0
-      // 00b: getfield me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll Lnet/minecraft/client/Minecraft;
-      // 00e: getfield net/minecraft/client/Minecraft.level Lnet/minecraft/client/multiplayer/ClientLevel;
-      // 011: dup
-      // 012: ifnonnull 026
-      // 015: goto 01c
-      // 018: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 01b: athrow
-      // 01c: pop
-      // 01d: goto 024
-      // 020: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 023: athrow
-      // 024: bipush 0
-      // 025: ireturn
-      // 026: astore 5
-      // 028: aload 2
-      // 029: invokevirtual net/minecraft/core/BlockPos.getCenter ()Lnet/minecraft/world/phys/Vec3;
-      // 02c: dup
-      // 02d: sipush -28447
-      // 030: sipush 13011
-      // 033: pop2
-      // 034: ldc_w "getCenter(...)"
-      // 037: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 03a: astore 6
-      // 03c: aload 2
-      // 03d: invokevirtual net/minecraft/core/BlockPos.getY ()I
-      // 040: istore 7
-      // 042: new java/util/ArrayList
-      // 045: dup
-      // 046: invokespecial java/util/ArrayList.<init> ()V
-      // 049: astore 8
-      // 04b: bipush -1
-      // 04c: istore 9
-      // 04e: iload 9
-      // 050: bipush 2
-      // 051: if_icmpge 096
-      // 054: bipush -1
-      // 055: istore 10
-      // 057: iload 10
-      // 059: bipush 2
-      // 05a: if_icmpge 08e
-      // 05d: aload 8
-      // 05f: new net/minecraft/core/BlockPos
-      // 062: dup
-      // 063: aload 1
-      // 064: invokevirtual net/minecraft/core/BlockPos.getX ()I
-      // 067: iload 9
-      // 069: iadd
-      // 06a: iload 7
-      // 06c: aload 1
-      // 06d: invokevirtual net/minecraft/core/BlockPos.getZ ()I
-      // 070: iload 10
-      // 072: iadd
-      // 073: invokespecial net/minecraft/core/BlockPos.<init> (III)V
-      // 076: invokevirtual java/util/ArrayList.add (Ljava/lang/Object;)Z
-      // 079: pop
-      // 07a: iinc 10 1
-      // 07d: aload 4
-      // 07f: ifnull 091
-      // 082: aload 4
-      // 084: ifnonnull 057
-      // 087: goto 08e
-      // 08a: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 08d: athrow
-      // 08e: iinc 9 1
-      // 091: aload 4
-      // 093: ifnonnull 04e
-      // 096: aload 8
-      // 098: checkcast java/lang/Iterable
-      // 09b: astore 10
-      // 09d: nop
-      // 09e: bipush 0
-      // 09f: istore 11
-      // 0a1: aload 10
-      // 0a3: new me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
-      // 0a6: dup
-      // 0a7: aload 6
-      // 0a9: invokespecial me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.<init> (Lnet/minecraft/world/phys/Vec3;)V
-      // 0ac: checkcast java/util/Comparator
-      // 0af: invokestatic kotlin/collections/CollectionsKt.sortedWith (Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
-      // 0b2: checkcast java/lang/Iterable
-      // 0b5: astore 10
-      // 0b7: nop
-      // 0b8: bipush 0
-      // 0b9: istore 11
-      // 0bb: aload 10
-      // 0bd: astore 12
-      // 0bf: new java/util/ArrayList
-      // 0c2: dup
-      // 0c3: invokespecial java/util/ArrayList.<init> ()V
-      // 0c6: checkcast java/util/Collection
-      // 0c9: astore 13
-      // 0cb: bipush 0
-      // 0cc: istore 14
-      // 0ce: aload 12
-      // 0d0: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-      // 0d5: astore 15
-      // 0d7: aload 15
-      // 0d9: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 0de: ifeq 154
-      // 0e1: aload 15
-      // 0e3: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 0e8: astore 16
-      // 0ea: aload 16
-      // 0ec: checkcast net/minecraft/core/BlockPos
-      // 0ef: astore 17
-      // 0f1: bipush 0
-      // 0f2: istore 18
-      // 0f4: aload 5
-      // 0f6: aload 17
-      // 0f8: invokevirtual net/minecraft/client/multiplayer/ClientLevel.getBlockState (Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;
-      // 0fb: dup
-      // 0fc: sipush -28438
-      // 0ff: sipush 6675
-      // 102: pop2
-      // 103: ldc_w "getBlockState(...)"
-      // 106: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 109: astore 19
-      // 10b: aload 19
-      // 10d: invokevirtual net/minecraft/world/level/block/state/BlockState.isAir ()Z
-      // 110: aload 4
-      // 112: ifnull 12e
-      // 115: ifne 141
-      // 118: goto 11f
-      // 11b: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 11e: athrow
-      // 11f: aload 19
-      // 121: invokevirtual net/minecraft/world/level/block/state/BlockState.getFluidState ()Lnet/minecraft/world/level/material/FluidState;
-      // 124: invokevirtual net/minecraft/world/level/material/FluidState.isEmpty ()Z
-      // 127: goto 12e
-      // 12a: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 12d: athrow
-      // 12e: aload 4
-      // 130: ifnull 13e
-      // 133: ifeq 141
-      // 136: goto 13d
-      // 139: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 13c: athrow
-      // 13d: bipush 1
-      // 13e: goto 142
-      // 141: bipush 0
-      // 142: ifeq 0d7
-      // 145: aload 13
-      // 147: aload 16
-      // 149: invokeinterface java/util/Collection.add (Ljava/lang/Object;)Z 2
-      // 14e: pop
-      // 14f: aload 4
-      // 151: ifnonnull 0d7
-      // 154: aload 13
-      // 156: checkcast java/util/List
-      // 159: nop
-      // 15a: astore 9
-      // 15c: aload 9
-      // 15e: invokeinterface java/util/List.size ()I 1
-      // 163: aload 4
-      // 165: ifnull 17b
-      // 168: bipush 3
-      // 169: if_icmple 17e
-      // 16c: goto 173
-      // 16f: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 172: athrow
-      // 173: bipush 1
-      // 174: goto 17b
-      // 177: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 17a: athrow
-      // 17b: goto 17f
-      // 17e: bipush 0
-      // 17f: istore 10
-      // 181: getstatic me/octo/client/utils/IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/utils/IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl;
-      // 184: aload 6
-      // 186: aload 1
-      // 187: invokevirtual net/minecraft/core/BlockPos.getCenter ()Lnet/minecraft/world/phys/Vec3;
-      // 18a: dup
-      // 18b: sipush -28439
-      // 18e: sipush -5495
-      // 191: pop2
-      // 192: ldc_w "getCenter(...)"
-      // 195: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 198: aload 3
-      // 199: invokevirtual net/minecraft/core/BlockPos.getCenter ()Lnet/minecraft/world/phys/Vec3;
-      // 19c: dup
-      // 19d: sipush -28439
-      // 1a0: sipush -5495
-      // 1a3: pop2
-      // 1a4: ldc_w "getCenter(...)"
-      // 1a7: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 1aa: invokevirtual me/octo/client/utils/IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.b (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)D
-      // 1ad: dstore 11
-      // 1af: dload 11
-      // 1b1: invokestatic java/lang/Math.abs (D)D
-      // 1b4: ldc2_w 90.0
-      // 1b7: dcmpl
-      // 1b8: aload 4
-      // 1ba: ifnull 1e0
-      // 1bd: ifgt 1df
-      // 1c0: goto 1c7
-      // 1c3: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 1c6: athrow
-      // 1c7: iload 10
-      // 1c9: aload 4
-      // 1cb: ifnull 1e0
-      // 1ce: goto 1d5
-      // 1d1: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 1d4: athrow
-      // 1d5: ifeq 1e3
-      // 1d8: goto 1df
-      // 1db: invokestatic me/octo/client/IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 1de: athrow
-      // 1df: bipush 1
-      // 1e0: goto 1e4
-      // 1e3: bipush 0
-      // 1e4: ireturn
+      boolean crowded = ((List<BlockPos>)solid).size() > 3;
+      var geometry = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      Vec3 first = param1.getCenter();
+      Intrinsics.checkNotNullExpressionValue(first, "getCenter(...)");
+      Vec3 last = param3.getCenter();
+      Intrinsics.checkNotNullExpressionValue(last, "getCenter(...)");
+      double angle = geometry.b(center, first, last);
+      return Math.abs(angle) > 90.0 || crowded;
    }
 
    private final boolean a(Vec3 param1, Vec3 param2) {

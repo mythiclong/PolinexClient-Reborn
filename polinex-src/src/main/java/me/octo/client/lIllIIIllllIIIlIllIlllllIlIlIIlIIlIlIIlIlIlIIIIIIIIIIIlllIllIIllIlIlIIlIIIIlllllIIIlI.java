@@ -435,7 +435,7 @@ public final class lIllIIIllllIIIlIllIlllllIlIlIIlIIlIlIIlIlIlIIIIIIIIIIIlllIllI
                return false;
             }
 
-            var10000 = ((me.octo.client.PXDyn)(Object)(llIlllIIlIIlIllllIllIIlIlIIIIlIlIIIlIllIlIlIIIIlIlIIIlllIIIllIlllIllIIIlIllIIlllIlIlI.a())).ae();
+            var10000 = llIlllIIlIIlIllllIllIIlIlIIIIlIlIIIlIllIlIlIIIIlIlIIIlllIIIllIlllIllIIIlIllIIlllIlIlI.a().ae();
          }
 
          return var1 == 0 ? var10000 : var10000;
@@ -451,7 +451,7 @@ public final class lIllIIIllllIIIlIllIlllllIlIlIIlIIlIlIIlIlIlIIIIIIIIIIIlllIllI
                return false;
             }
 
-            var10000 = ((me.octo.client.PXDyn)(Object)(llIlllIIlIIlIllllIllIIlIlIIIIlIlIIIlIllIlIlIIIIlIlIIIlllIIIllIlllIllIIIlIllIIlllIlIlI.b())).ae();
+            var10000 = llIlllIIlIIlIllllIllIIlIlIIIIlIlIIIlIllIlIlIIIIlIlIIIlllIIIllIlllIllIIIlIllIIlllIlIlI.b().ae();
          }
 
          return var1 != 0 ? var10000 : var10000;

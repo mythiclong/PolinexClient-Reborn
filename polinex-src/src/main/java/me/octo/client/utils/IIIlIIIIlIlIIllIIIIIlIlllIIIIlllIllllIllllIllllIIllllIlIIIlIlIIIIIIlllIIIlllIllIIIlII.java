@@ -17,7 +17,6 @@ import kotlin.jvm.internal.Intrinsics;
 import org.jetbrains.annotations.NotNull;
 
 public final class IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII {
-    public static <T> T a(Object p0, Object p1) { return null; } // PX-FIX ovld2
    @NotNull
    public static IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -37,101 +36,52 @@ public final class IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIl
 
    @NotNull
    public final Future<?> a(@NotNull Function0<Unit> var1) {
-      short var10001 = 1388;
-      short var10002 = 22291;
       Intrinsics.checkNotNullParameter(var1, "block");
-      Future var10000 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.submit(
-         (java.lang.Runnable)(() -> { var1.invoke(); })   // PX-FIX: jar indy #63 run:(Function0)Runnable
-      );
-      var10002 = 1385;
-      short var10003 = 11236;
-      Intrinsics.checkNotNullExpressionValue(var10000, "submit(...)");
-      return var10000;
+      Future<?> result = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.submit(() -> b(var1));
+      Intrinsics.checkNotNullExpressionValue(result, "submit(...)");
+      return result;
    }
 
    @NotNull
    public final ScheduledFuture<?> a(long var1, @NotNull Function0<Unit> var3) {
       b();
-      short var10002 = 1391;
-      short var10003 = -16493;
       Intrinsics.checkNotNullParameter(var3, "block");
-      ScheduledFuture var10000 = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.schedule(
-         (java.lang.Runnable)(() -> { var3.invoke(); }),  var1,  TimeUnit.MILLISECONDS
-      );;
-
-      var10002 = 1380;
-      var10003 = -11886;
-      Intrinsics.checkNotNullExpressionValue(var10000, "schedule(...)");
+      ScheduledFuture<?> result = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.schedule(() -> c(var3), var1, TimeUnit.MILLISECONDS);
+      Intrinsics.checkNotNullExpressionValue(result, "schedule(...)");
       if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
          b("R4iBkc");
       }
-
-      return var10000;
+      return result;
    }
 
    @NotNull
    public final ScheduledFuture<?> a(long var1, long var3, @NotNull Function0<Unit> var5) {
-      String var10000 = b();
-      short var10002 = 1391;
-      short var10003 = -16493;
+      String guard = b();
       Intrinsics.checkNotNullParameter(var5, "block");
-      String var6 = var10000;
-      ScheduledFuture var7 = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.scheduleAtFixedRate(
-         null, var1, var3, TimeUnit.MILLISECONDS
-      );
-      var10002 = 1384;
-      var10003 = -19866;
-      Intrinsics.checkNotNullExpressionValue(var7, "scheduleAtFixedRate(...)");
-      if (var6 == null) {
-         lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(
-            new lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[5]
-         );
+      ScheduledFuture<?> result = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.scheduleAtFixedRate(() -> d(var5), var1, var3, TimeUnit.MILLISECONDS);
+      Intrinsics.checkNotNullExpressionValue(result, "scheduleAtFixedRate(...)");
+      if (guard == null) {
+         lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(new lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[5]);
       }
-
-      return var7;
+      return result;
    }
 
    public final void a() {
-      Object var7 = null; // PX-FIX
-      String var10000 = b();
+      String guard = b();
       lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.shutdown();
-      String var1 = var10000;
       IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.shutdown();
-
       try {
-         label41: {
-            boolean var6 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.awaitTermination(5L, TimeUnit.SECONDS);
-            if (var1 != null) {
-               try {
-                  pxInterruptedReach();
-                  if (!var6) {
-                     lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.shutdownNow();
-                  }
-               } catch (InterruptedException var3) {
-                  throw a(var3);
-               }
-
-               try {
-                  var7 = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-                  if (var1 == null) {
-                     break label41;
-                  }
-
-                  var6 = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.awaitTermination(5L, TimeUnit.SECONDS);
-               } catch (InterruptedException var4) {
-                  throw a(var4);
-               }
+         boolean finished = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.awaitTermination(5L, TimeUnit.SECONDS);
+         if (guard != null) {
+            if (!finished) {
+               lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.shutdownNow();
             }
-
-            if (var6) {
-               return;
-            }
-
-            var7 = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+            finished = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.awaitTermination(5L, TimeUnit.SECONDS);
          }
-
-         ((me.octo.client.PXDyn)var7).shutdownNow();
-      } catch (InterruptedException var5) {
+         if (!finished) {
+            IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.shutdownNow();
+         }
+      } catch (InterruptedException interrupted) {
          lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.shutdownNow();
          IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.shutdownNow();
          Thread.currentThread().interrupt();
@@ -159,43 +109,40 @@ public final class IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIl
 
    private static final void b(Function0 var0) {
       try {
-         pxInterruptedReach();
          var0.invoke();
-      } catch (InterruptedException var2) {
-         Thread.currentThread().interrupt();
-      } catch (Exception var3) {
-         short var10000 = 1386;
-         short var10001 = -19294;
-         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Exception in thread execution:");
-         var3.printStackTrace();
+      } catch (Exception problem) {
+         if (problem instanceof InterruptedException) {
+            Thread.currentThread().interrupt();
+         } else {
+            lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Exception in thread execution:");
+            problem.printStackTrace();
+         }
       }
    }
 
    private static final void c(Function0 var0) {
       try {
-         pxInterruptedReach();
          var0.invoke();
-      } catch (InterruptedException var2) {
-         Thread.currentThread().interrupt();
-      } catch (Exception var3) {
-         short var10000 = 1390;
-         short var10001 = 30053;
-         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Exception in scheduled execution:");
-         var3.printStackTrace();
+      } catch (Exception problem) {
+         if (problem instanceof InterruptedException) {
+            Thread.currentThread().interrupt();
+         } else {
+            lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Exception in scheduled execution:");
+            problem.printStackTrace();
+         }
       }
    }
 
    private static final void d(Function0 var0) {
       try {
-         pxInterruptedReach();
          var0.invoke();
-      } catch (InterruptedException var2) {
-         Thread.currentThread().interrupt();
-      } catch (Exception var3) {
-         short var10000 = 1387;
-         short var10001 = 16536;
-         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Exception in repeating scheduled execution:");
-         var3.printStackTrace();
+      } catch (Exception problem) {
+         if (problem instanceof InterruptedException) {
+            Thread.currentThread().interrupt();
+         } else {
+            lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Exception in repeating scheduled execution:");
+            problem.printStackTrace();
+         }
       }
    }
 
@@ -334,11 +281,6 @@ public final class IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIl
 
    private static InterruptedException a(InterruptedException var0) {
       return var0;
-   }
-
-   // PX-FIX: jar 异常表对“无抛出点”的 try 区域也登记了 InterruptedException handler（Kotlin 不校验受检异常）。
-   // Java 源码要求 try 体可抛该异常才能保留 catch —— 借永不抛出的空桩维持异常表形状（运行时行为不变）。
-   private static void pxInterruptedReach() throws InterruptedException {
    }
 
    private static String a(int var0, int var1) {

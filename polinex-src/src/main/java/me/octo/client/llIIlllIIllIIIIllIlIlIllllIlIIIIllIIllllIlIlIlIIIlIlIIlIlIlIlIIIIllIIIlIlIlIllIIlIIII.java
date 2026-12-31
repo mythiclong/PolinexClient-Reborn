@@ -189,202 +189,71 @@ public final class llIIlllIIllIIIIllIlIlIllllIlIIIIllIIllllIlIlIlIIIlIlIIlIlIlIl
       priority = EventPriority.HIGH
    )
    public final void a(@NotNull me.octo.client.events.impl.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl var1) {
-      Object var28 = null; // PX-FIX
-      Object var27 = null; // PX-FIX
-      String var10000 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
-      short var10002 = 15937;
-      short var10003 = 12102;
+      String var2 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
       Intrinsics.checkNotNullParameter(var1, "event");
-      String var2 = var10000;
-      llIIlllIIllIIIIllIlIlIllllIlIIIIllIIllllIlIlIlIIIlIlIIlIlIlIlIIIIllIIIlIlIlIllIIlIIII var23 = this;
-      if (var2 == null) {
-         if (!this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI) {
-            return;
-         }
-
-         var23 = this;
+      if (var2 == null && !this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI) {
+         return;
       }
 
-      LocalPlayer var24 = var23.ap().player;
-      if (var24 != null) {
-         LocalPlayer var3 = var24;
-         if (var2 == null) {
-            ClientLevel var25 = this.ap().level;
-            if (var25 != null) {
-               ClientLevel var4 = var25;
-               BlockPos var5 = a(this, var3, 0.0, 2, null);
-               BlockPos var26 = var5;
-               if (var2 == null) {
-                  if (var5 == null) {
-                     this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = null;
-                     return;
-                  }
+      LocalPlayer var3 = this.ap().player;
+      if (var3 == null || var2 != null) {
+         return;
+      }
 
-                  var26 = var5;
-               }
+      ClientLevel var4 = this.ap().level;
+      if (var4 == null) {
+         return;
+      }
 
-               var27 = Intrinsics.areEqual(var26, this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl);
-               label150:
-               if (var2 == null) {
-                  if (((Boolean)(var27))) {
-                     label146: {
-                        this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = var5;
-                        this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.clear();
-                        Block var7 = var4.getBlockState(var5).getBlock();
-                        var28 = Intrinsics.areEqual(var7, Blocks.STRIPPED_SPRUCE_WOOD);
-                        if (var2 == null) {
-                           if ((Boolean)var28) {
-                              var28 = 7;
-                              break label146;
-                           }
+      BlockPos var5 = a(this, var3, 0.0, 2, null);
+      if (var5 == null) {
+         this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = null;
+         return;
+      }
 
-                           var28 = Intrinsics.areEqual(var7, Blocks.MANGROVE_WOOD);
-                        }
+      if (!Intrinsics.areEqual(var5, this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl)) {
+         this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = var5;
+         this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.clear();
+         Block var7 = var4.getBlockState(var5).getBlock();
+         int var6 = Intrinsics.areEqual(var7, Blocks.STRIPPED_SPRUCE_WOOD)
+            ? 7
+            : (Intrinsics.areEqual(var7, Blocks.MANGROVE_WOOD) ? 50 : 0);
+         int var20 = this.a(this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, var6);
+         HashSet<BlockPos> var8 = new HashSet<>();
+         ArrayDeque<BlockPos> var9 = new ArrayDeque<>();
+         int var10 = 0;
+         var9.add(var5);
+         var8.add(var5);
 
-                        if (var2 == null) {
-                           var28 = ((Boolean)var28 ? 50 : 0);
-                        }
-                     }
-
-                     int var6 =((Integer)( var28));
-                     int var20 = this.a(this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, var6);
-                     HashSet var8 = new HashSet();
-                     ArrayDeque var9 = new ArrayDeque();
-                     int var10 = 0;
-                     var9.add(var5);
-                     var8.add(var5);
-
-                     label140:
-                     while (true) {
-                        var27 = var10;
-
-                        label138:
-                        while (true) {
-                           if (((Integer)var27) >= (((var20 != 0) ? 1 : 0))) {
-                              break label140;
-                           }
-
-                           var27 = var9.isEmpty();
-
-                           while (true) {
-                              if (var2 != null) {
-                                 break label150;
-                              }
-
-                              if (!((Boolean)var27)) {
-                                 break label140;
-                              }
-
-                              BlockPos var11;
-                              var11 = (BlockPos)var9.removeFirst();
-                              BlockState var29 = var4.getBlockState(var11);
-                              var10002 = 15944;
-                              var10003 = -28202;
-                              Intrinsics.checkNotNullExpressionValue(var29, "getBlockState(...)");
-                              BlockState var12 = var29;
-                              boolean var30 = var12.is(Blocks.STRIPPED_SPRUCE_WOOD);
-                              label106:
-                              if (var2 == null) {
-                                 if (!var30) {
-                                    boolean var31 = var12.is(Blocks.MANGROVE_WOOD);
-                                    if (var2 != null) {
-                                       break label106;
-                                    }
-
-                                    if (!var31) {
-                                       continue label140;
-                                    }
-                                 }
-
-                                 var10++;
-                                 this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.add(var11);
-                              }
-
-                              BlockPos[] var13 = me.octo.client.utils.lIIllllIIlIIIIllIlIIIIIllIllllllIIIlIlIlIlIllIIlIlIllIlIIIIIIllIIIIlIlllIlIlllIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                 .h();
-                              int var14 = 0;
-                              int var15 = var13.length;
-
-                              while (true) {
-                                 if (var14 >= var15) {
-                                    continue label140;
-                                 }
-
-                                 BlockPos var16 = var13[var14];
-                                 BlockPos var32 = var11.offset(var16);
-                                 var10002 = 15945;
-                                 var10003 = -7432;
-                                 Intrinsics.checkNotNullExpressionValue(var32, "offset(...)");
-                                 BlockPos var17 = var32;
-                                 BlockState var33 = var4.getBlockState(var17);
-                                 var10002 = 15947;
-                                 var10003 = 19102;
-                                 Intrinsics.checkNotNullExpressionValue(var33, "getBlockState(...)");
-                                 BlockState var18 = var33;
-                                 if (var2 == null) {
-                                    var27 = var8.contains(var17);
-                                    if (var2 != null) {
-                                       break;
-                                    }
-
-                                    if (var2 != null) {
-                                       continue label138;
-                                    }
-
-                                    label119:
-                                    if (((Boolean)(var27))) {
-                                       boolean var34 = var9.contains(var17);
-                                       if (var2 == null) {
-                                          if (var34) {
-                                             break label119;
-                                          }
-
-                                          var34 = var18.is(Blocks.STRIPPED_SPRUCE_WOOD);
-                                       }
-
-                                       if (var2 == null && (var34 || var2 == null && var18.is(Blocks.MANGROVE_WOOD))) {
-                                          var9.add(var17);
-                                          var8.add(var17);
-                                       }
-                                    }
-
-                                    var14++;
-                                 }
-
-                                 if (var2 != null) {
-                                    break label140;
-                                 }
-                              }
-                           }
-                        }
-                     }
-                  }
-
-                  var27 = this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.isEmpty();
-               }
-
-               if (var2 == null) {
-                  var27 =((Boolean)(Object)( (Boolean)var27 ? 1 : 0));
-               }
-
-               if (!((Boolean)var27)) {
-                  llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var19 = new llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(
-                     me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll
-                        .a(0.7F)
-                        .o()
-                  );
-
-                  for (BlockPos var22 : this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll) {
-                     IIIIIlIllIlllIlllIIIIlIIIIlIllllIIllIIIIIlllIllIllllIIllllIllllllIIIIIlIlIlIIlIlIIIll.a(
-                        var22, null, var19, 2.0F, null, null, 0.0F, false, 0.0F);
-                     if (var2 != null) {
-                        break;
-                     }
-                  }
-               }
-
-               return;
+         while (var10 < var20 && !var9.isEmpty()) {
+            BlockPos var11 = var9.removeFirst();
+            BlockState var12 = var4.getBlockState(var11);
+            Intrinsics.checkNotNullExpressionValue(var12, "getBlockState(...)");
+            if (!var12.is(Blocks.STRIPPED_SPRUCE_WOOD) && !var12.is(Blocks.MANGROVE_WOOD)) {
+               continue;
             }
+
+            var10++;
+            this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.add(var11);
+            BlockPos[] var13 = me.octo.client.utils.lIIllllIIlIIIIllIlIIIIIllIllllllIIIlIlIlIlIllIIlIlIllIlIIIIIIllIIIIlIlllIlIlllIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.h();
+            for (BlockPos var16 : var13) {
+               BlockPos var17 = var11.offset(var16);
+               Intrinsics.checkNotNullExpressionValue(var17, "offset(...)");
+               BlockState var18 = var4.getBlockState(var17);
+               Intrinsics.checkNotNullExpressionValue(var18, "getBlockState(...)");
+               if (!var8.contains(var17) && !var9.contains(var17)
+                  && (var18.is(Blocks.STRIPPED_SPRUCE_WOOD) || var18.is(Blocks.MANGROVE_WOOD))) {
+                  var9.add(var17);
+                  var8.add(var17);
+               }
+            }
+         }
+      }
+
+      if (!((java.util.Collection<?>)this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll).isEmpty()) {
+         llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var19 = new llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll.a(0.7F).o());
+         for (BlockPos var22 : this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll) {
+            IIIIIlIllIlllIlllIIIIlIIIIlIllllIIllIIIIIlllIllIllllIIllllIllllllIIIIIlIlIlIIlIlIIIll.a(var22, null, var19, 2.0F, null, null, 0.0F, false, 0.0F, 498, null);
          }
       }
    }

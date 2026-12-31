@@ -12,7 +12,6 @@ import java.nio.file.Files;
 import org.lwjgl.system.MemoryUtil;
 
 public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII {
-    public static <T> T listFiles(Object... args) { return null; } // PX-FIX ovld-var
    @NotNull
    public static llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -92,7 +91,8 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
    @NotNull
    public final ByteBuffer d() {
       String var1 = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j();
-      if (this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII == null) {
+      ByteBuffer var5 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+      if (var1 != null && var5 == null) {
          boolean var2 = StringsKt.contains((CharSequence)this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, (CharSequence)"avatar.png", false);
          byte[] var3 = ByteStreamsKt.readBytes(this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
          if (var2) {
@@ -105,10 +105,13 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
          try {
             this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.close();
          } catch (java.io.IOException var6) {
+            kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(var6));
          }
       }
 
-      ByteBuffer var5 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+      if (var1 != null) {
+         var5 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+      }
       if (var5 == null) {
          throw new IllegalStateException("Image has no data");
       }
@@ -573,10 +576,6 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
       public static final java.io.InputStream a(llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0, String var1) { return var0.a(var1); }
 
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
       private static String[] a;
       private static String[] b;
 
@@ -600,8 +599,7 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
 
       File var5 = new File(var3);
       boolean var13 = var5.exists();
-      boolean var14 = var5.isFile();
-      if (var2 != null && var13 && var14) {
+      if (var2 != null && var13 && var5.isFile()) {
          if (var4) {
             String var15 = "[PFP] Image.getStream: local file branch, size=";
             long var16 = var5.length();
@@ -614,7 +612,7 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
             Intrinsics.checkNotNullExpressionValue((Object)var18, "newInputStream(...)");
             return var18;
          } catch (java.io.IOException var19) {
-            throw new RuntimeException(var19);
+            kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(var19));
          }
       }
 
@@ -622,7 +620,7 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
          boolean var20 = var5.exists();
          boolean var21 = var5.isFile();
          String var22 = var3;
-         String var23 = "[PFP] Image.getStream: avatar.png path didn't resolve to http or existing file:";
+         String var23 = "[PFP] Image.getStream: avatar.png path didn't resolve to http or existing file: ";
          String var24 = " (exists=";
          String var25 = ", isFile=";
          String var26 = ")";
@@ -634,11 +632,11 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
          String var6 = StringsKt.removePrefix(var3, (CharSequence)"/assets/");
          int var7 = StringsKt.indexOf((CharSequence)var6, '/', 0, false);
          if (var7 > 0) {
+            String var8 = var6.substring(0, var7);
+            Intrinsics.checkNotNullExpressionValue((Object)var8, "substring(...)");
+            String var9 = var6.substring(var7 + 1);
+            Intrinsics.checkNotNullExpressionValue((Object)var9, "substring(...)");
             try {
-               String var8 = var6.substring(0, var7);
-               Intrinsics.checkNotNullExpressionValue((Object)var8, "substring(...)");
-               String var9 = var6.substring(var7 + 1);
-               Intrinsics.checkNotNullExpressionValue((Object)var9, "substring(...)");
                InputStream var10 = lIlIlIlIIIlIIIIIllIlIIIIllllIIIlllIIlllIllIlllllIIIllIIlllIllIlIlllIllIlIIlIIllllIlll.a(var8, var9);
                Intrinsics.checkNotNullExpressionValue((Object)var10, "get(...)");
                return var10;
@@ -649,7 +647,7 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
 
       InputStream var29 = this.getClass().getResourceAsStream(var3);
       if (var29 == null) {
-         throw new RuntimeException(new java.io.FileNotFoundException(var3));
+         kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(new java.io.FileNotFoundException(var3)));
       }
 
       return var29;

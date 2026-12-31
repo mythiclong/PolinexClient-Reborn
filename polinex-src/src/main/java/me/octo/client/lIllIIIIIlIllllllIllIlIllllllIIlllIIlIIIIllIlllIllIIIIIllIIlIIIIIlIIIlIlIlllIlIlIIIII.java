@@ -43,9 +43,8 @@ public final class lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlI
       IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = 0.001F;
       lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = 7;
       IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = new float[]{1.25F, 1.333F, 1.5F, 1.6F, 1.778F, 1.889F, 2.333F, 1.333F};
-      IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = false;
-      IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = new IllIIIIlIlIllllIIIllIllIIIIIlIIllIIIlIIIIllIlIIlIIIIIIIllIIIIIllIlIllIIIIIIlIlllllIII("Aspect Ratio", "Target horizontal aspect ratio.", 0.5F, 3.0F, 1.333F, 0.001F, 3);
-      lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = new lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII("Preset", "Pick a common aspect ratio.", "5:4", "4:3", "3:2", "16:10", "16:9", "17:9", "21:9", "Custom");
-      lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.d(1);
+      IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = new lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI();
+      String[] var7 = new String[]{"5:4", "4:3", "3:2", "16:10", "16:9", "17:9", "21:9", "Custom"};
+      lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = new lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(var7);
    }
 }

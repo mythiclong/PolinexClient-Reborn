@@ -291,12 +291,11 @@ public final class IllllIlIIIIllIllllIIIIIlIlllllllIIIIIlIIllIIllIlIllIlllllIIll
          boolean var6 = false;
          int var14 = ((this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl) ? 1 : 0);
          if (var3 != null) {
-            if (!this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl) {
+            if (var14 == 0) {
                try {
                   this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.await(var1, TimeUnit.MILLISECONDS);
-               }
-               catch (InterruptedException exception) {
-                  throw new RuntimeException(exception);
+               } catch (InterruptedException exception) {
+                  kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(exception));
                }
             }
 

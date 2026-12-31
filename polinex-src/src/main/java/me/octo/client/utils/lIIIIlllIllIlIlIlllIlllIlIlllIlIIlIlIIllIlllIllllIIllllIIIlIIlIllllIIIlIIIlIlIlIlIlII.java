@@ -1,5 +1,6 @@
 package me.octo.client.utils;
 
+import java.nio.ByteBuffer;
 import kotlin.jvm.internal.Intrinsics;
 import org.jetbrains.annotations.NotNull;
 import org.lwjgl.opengl.GL11;
@@ -206,7 +207,7 @@ public final class lIIIIlllIllIlIlIlllIlllIlIlllIlIIlIlIIllIlllIllllIIllllIIIlII
          IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = var2;
          IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = GL11.glGenTextures();
          GL11.glBindTexture(3553, IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI);
-         GL11.glTexImage2D(3553,  0,  6408,  var1,  var2,  0,  6408,  5121, (float [])null);;
+         GL11.glTexImage2D(3553, 0, 6408, var1, var2, 0, 6408, 5121, (ByteBuffer)null);
          GL11.glTexParameteri(3553, 10241, 9729);
          GL11.glTexParameteri(3553, 10240, 9729);
          GL11.glTexParameteri(3553, 10242, 33071);
@@ -267,7 +268,7 @@ public final class lIIIIlllIllIlIlIlllIlllIlIlllIlIIlIlIIllIlllIllllIIllllIIIlII
                this.a(var1, var2);
                var13 = GL11.glGenTextures();
                GL11.glBindTexture(3553, var13);
-               GL11.glTexImage2D(3553,  0,  6408,  var1,  var2,  0,  6408,  5121, (float [])null);;
+               GL11.glTexImage2D(3553, 0, 6408, var1, var2, 0, 6408, 5121, (ByteBuffer)null);
                GL11.glTexParameteri(3553, 10241, 9729);
                GL11.glTexParameteri(3553, 10240, 9729);
                GL11.glTexParameteri(3553, 10242, 33071);
@@ -809,10 +810,14 @@ public final class lIIIIlllIllIlIlIlllIlllIlIlllIlIIlIlIIllIlllIllllIIllllIIIlII
       return b[var2];
    }
 
-   // PX-FIX synth restored from jar bytecode
-  public static int a(me.octo.client.utils.lIIIIlllIllIlIlIlllIlllIlIlllIlIIlIlIIllIlllIllllIIllllIIIlIIlIllllIIIlIIIlIlIlIlIlII p0, int p1, int p2, float p3, int p4, java.lang.Object p5) {
+   public static int a(me.octo.client.utils.lIIIIlllIllIlIlIlllIlllIlIlllIlIIlIlIIllIlllIllllIIllllIIIlIIlIllllIIIlIIIlIlIlIlIlII p0, int p1, int p2, float p3, int p4, java.lang.Object p5) {
       me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] pxmask = IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllIIIIIIlIIllIllIIlIllIllIll.d();
-      if ((pxmask != null) || (p4 & 4) != 0) { p3 = 8.0f; }
+      if (pxmask != null) {
+         return p4 & 4;
+      }
+      if ((p4 & 4) != 0) {
+         p3 = 8.0F;
+      }
       return p0.a(p1, p2, p3);
    }
 }

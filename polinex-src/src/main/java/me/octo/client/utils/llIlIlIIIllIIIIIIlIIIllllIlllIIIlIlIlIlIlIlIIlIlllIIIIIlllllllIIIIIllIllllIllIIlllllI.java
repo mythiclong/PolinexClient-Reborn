@@ -105,15 +105,15 @@ public final class llIlIlIIIllIIIIIIlIIIllllIlllIIIlIlIlIlIlIlIIlIlllIIIIIllllll
 
    private static final void a(Thread var0, Throwable var1) {
       Thread var2 = var0 == null ? Thread.currentThread() : var0;
-      Object var3 = var1 == null ? new NullPointerException("Uncaught throwable was null") : var1;
+      Throwable var3 = var1 == null ? new NullPointerException("Uncaught throwable was null") : var1;
       StringBuilder var4 = new StringBuilder(256);
       var4.append("Uncaught exception in ").append(var2.getName()).append(": ").append(var3.getClass().getName());
-      if (((me.octo.client.PXDyn)var3).getMessage() != null) {
-         var4.append(": ").append(((String)((me.octo.client.PXDyn)var3).getMessage()));
+      if (var3.getMessage() != null) {
+         var4.append(": ").append(var3.getMessage());
       }
 
       IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a("UncaughtException", var4.toString());
-      ((me.octo.client.PXDyn)var3).printStackTrace(System.err);
+      var3.printStackTrace(System.err);
    }
 
    private static final llIlIlIIIllIIIIIIlIIIllllIlllIIIlIlIlIlIlIlIIlIlllIIIIIlllllllIIIIIllIllllIllIIlllllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(

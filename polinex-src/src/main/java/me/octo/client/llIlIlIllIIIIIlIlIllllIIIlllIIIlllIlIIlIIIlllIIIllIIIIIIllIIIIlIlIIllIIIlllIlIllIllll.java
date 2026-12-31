@@ -151,7 +151,10 @@ public final class llIlIlIllIIIIIlIlIllllIIIlllIIIlllIlIIlIIIlllIIIllIIIIIIllIII
          "Pause Macro",
          -1,
          "Polinex Client Misc",
-         false);
+         false,
+         8,
+         null
+      );
       me.octo.client.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
          .a(this);

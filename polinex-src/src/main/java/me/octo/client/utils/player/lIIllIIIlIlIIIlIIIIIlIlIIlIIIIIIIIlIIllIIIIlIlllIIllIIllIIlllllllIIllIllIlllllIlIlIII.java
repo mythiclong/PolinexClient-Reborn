@@ -101,8 +101,6 @@ public final class lIIllIIIlIlIIIlIIIIIlIlIIlIIIIIIIIlIIllIIIIlIlllIIllIIllIIlll
       float var54 = 0; // PX-FIX
       Object var51 = null; // PX-FIX
       float var47 = 0; // PX-FIX
-      Object var43 = null; // PX-FIX
-      Object var42 = null; // PX-FIX
       me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2;
       lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI var40;
       label208: {
@@ -120,7 +118,7 @@ public final class lIIllIIIlIlIIIlIIIIIlIlIIlIIIIIIIIlIIllIIIIlIlllIIllIIllIIlll
                break label208;
             }
 
-            var39 = ((java.util.function.Supplier<Boolean>)(() -> { lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.a(10); return false; })).get();
+            var39 = var40.a(Integer.valueOf(10));
          }
 
          if (!var39) {
@@ -134,68 +132,19 @@ public final class lIIllIIIlIlIIIlIIIIIlIlIIlIIIIIIIIlIIllIIIIlIlllIIllIIllIIlll
       if (var2 == null) {
          LocalPlayer var41 = this.a().player;
          if (var41 != null) {
-            LocalPlayer var3;
-            label194: {
-               label211: {
-                  var3 = var41;
-                  var42 = IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII;
-                  label192:
-                  if (var2 == null) {
-                     if (IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII) {
-                        float var62;
-                        var42 = (var62 = IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll - 1.0F) == 0.0F
-                           ? 0
-                           : (var62 < 0.0F ? -1 : 1);
-                        if (var2 != null) {
-                           break label192;
-                        }
-
-                        if (((Boolean)var42)) {
-                           IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = Math.min(
-                              1.0F, IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll + 0.08F
-                           );
-                           if (var2 == null) {
-                              break label211;
-                           }
-                        }
-                     }
-
-                     var42 = IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII;
-                  }
-
-                  if (var2 == null) {
-                     if (!((Boolean)var42)) {
-                        break label211;
-                     }
-
-                     var43 = IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll;
-                     if (var2 != null) {
-                        break label194;
-                     }
-
-                     float var63;
-                     var42 = (var63 = IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll - 0.0F) == 0.0F
-                        ? 0
-                        : (var63 < 0.0F ? -1 : 1);
-                  }
-
-                  if (((Boolean)var42)) {
-                     IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = Math.max(
-                        0.0F, IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll - 0.06F
-                     );
-                  }
-               }
-
-               var43 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .c(Mth.wrapDegrees(lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll) - Mth.wrapDegrees(var3.getYRot()));
+            LocalPlayer var3 = var41;
+            if (IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII && IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll < 1.0F) {
+               IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = Math.min(1.0F, IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll + 0.08F);
+            } else if (!IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII && IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll > 0.0F) {
+               IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = Math.max(0.0F, IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll - 0.06F);
             }
+            float var4 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(Mth.wrapDegrees(lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll) - Mth.wrapDegrees(var3.getYRot()));
 
             float var8;
             float var9;
             float var10;
             label213: {
                label214: {
-                  float var4 =((Float)( var43));
                   float var5 = IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII - var3.getXRot();
                   float var6 = Math.abs(var4);
                   float var7 = Math.abs(var5);

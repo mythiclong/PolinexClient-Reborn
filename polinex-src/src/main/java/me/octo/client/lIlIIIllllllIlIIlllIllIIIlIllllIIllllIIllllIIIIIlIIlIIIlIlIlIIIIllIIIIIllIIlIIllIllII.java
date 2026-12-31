@@ -101,11 +101,25 @@ public final class lIlIIIllllllIlIIlllIllIIIlIllllIIllllIIllllIIIIIlIIlIIIlIlIlI
       me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a(var4.intValue());
    }
 
-   private static final boolean a(String param0, File param1) {
-      kotlin.jvm.internal.Intrinsics.checkNotNull(param1);
-      boolean var2 = kotlin.io.FilesKt.getExtension(param1).equals("mp4");
-      boolean var3 = kotlin.text.StringsKt.startsWith(param1.getName(), param0, true);
-      return var2 && var3;
+   private static final boolean a(String var0, File var1) {
+      String[] var2 = IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.c();
+      Intrinsics.checkNotNull(var1);
+      try {
+         boolean var3 = Intrinsics.areEqual(kotlin.io.FilesKt.getExtension(var1), "mp4");
+         if (var2 == null || !var3) {
+            return var3;
+         }
+      } catch (NoWhenBranchMatchedException var4) {
+         throw a(var4);
+      }
+
+      try {
+         String var3 = var1.getName();
+         Intrinsics.checkNotNullExpressionValue(var3, "getName(...)");
+         return StringsKt.startsWith(var3, var0, true);
+      } catch (NoWhenBranchMatchedException var5) {
+         throw a(var5);
+      }
    }
 
    private static final Unit a(
@@ -127,7 +141,7 @@ public final class lIlIIIllllllIlIIlllIllIIIlIllllIIllllIIllllIIIIIlIIlIIIlIlIlI
       String[] var10000 = IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.c();
       File[] var2 = lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI
          .ah()
-         .listFiles((java.io.FileFilter)null);
+         .listFiles((java.io.FileFilter)(file -> a(var0, file)));
       String[] var1 = var10000;
 
       label38: {

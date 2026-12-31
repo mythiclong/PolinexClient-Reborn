@@ -5,7 +5,6 @@
  * Declared as a TOP-LEVEL class whose simple name contains the dollar sign (repo convention (a)).
  * javac therefore does NOT emit InnerClasses/EnclosingMethod/NestHost attributes, but the
  * BINARY NAME (and hence the method signature set) is identical to the jar class.
- * BODY FIDELITY: SIGNATURE-ONLY STUB - compare() returns 0 and does NOT reproduce the Kotlin compareBy selector chain.
  */
 package me.octo.client;
 
@@ -36,7 +35,7 @@ public final class IlIIllIlIllIlIlllIIIIIllIIlIlllIlIIlllllIlIlIIlIIllIIIIIIlIll
       }
       java.lang.Comparable var12 = (java.lang.Comparable) var11;
       me.octo.client.IIIlIIlIIlIIlllllIIIIlllIllllllllIIIIlllIIlIIIllIlIIIIIlllIllIIllIlIlIlIIlIIIlIllIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var7 = (me.octo.client.IIIlIIlIIlIIlllllIIIIlllIllllllllIIIIlllIIlIIIllIlIIIIIlllIllIIllIlIlIlIIlIIIlIllIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI) var2;
-      Object var13 = var6.get(var7);
+      Object var13 = var3 == null ? null : var6.get(var7);
       java.lang.Double var14;
       if (var13 == null) {
          var14 = java.lang.Double.valueOf(me.octo.client.IlIIllIlIllIlIlllIIIIIllIIlIlllIlIIlllllIlIlIIlIIllIIIIIIlIlllIlIlIllIIlIlIlIlIlIIlII.a(this.this$0, var7));

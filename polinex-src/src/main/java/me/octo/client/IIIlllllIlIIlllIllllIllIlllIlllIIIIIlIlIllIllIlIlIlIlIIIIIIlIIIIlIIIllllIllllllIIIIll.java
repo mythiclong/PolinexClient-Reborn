@@ -53,223 +53,1085 @@ public class IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlII
       return a(this, var1);
    }
 
-   static Object a(@NotNull IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll var0, @NotNull Continuation<? super Map<String, ? extends IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>> var1) {
-      return IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.a(var0, var1);
+   static Object a(@NotNull IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll owner, @NotNull Continuation<? super Map<String, ? extends IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>> completion) {
+      boolean alternate = ac();
+      llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll frame;
+      if (alternate) {
+         frame = (llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)(Object)completion;
+      } else if (completion instanceof llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll previous && (previous.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll & Integer.MIN_VALUE) != 0) {
+         previous.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll -= Integer.MIN_VALUE;
+         frame = previous;
+      } else {
+         frame = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(owner, completion);
+      }
+      Object result = frame.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      Object suspended = kotlin.coroutines.intrinsics.IntrinsicsKt.getCOROUTINE_SUSPENDED();
+      String group;
+      int changed;
+      if (alternate || frame.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll == 0) {
+         kotlin.ResultKt.throwOnFailure(alternate ? frame : result);
+         me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI location = IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g();
+         group = llIIIIllllIIIIlIIIlIlllllIllllIlIlIlIlIlIlIIlIIIllllIIlIllllIIlIlllIlIlIlIIIlllllIlll.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI.b(location);
+         if (!alternate && group == null) {
+            owner.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI = null;
+            owner.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll = null;
+            return new java.util.LinkedHashMap<String, IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>();
+         }
+         boolean same = Intrinsics.areEqual(alternate ? group : owner.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll, group);
+         changed = (alternate ? same : !same) ? 1 : 0;
+         owner.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll = group;
+         Path path = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(owner.R(), group);
+         owner.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI = path;
+         kotlin.coroutines.CoroutineContext io = kotlinx.coroutines.Dispatchers.getIO();
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI reader = new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(path, null);
+         frame.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = owner;
+         frame.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(location);
+         frame.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = group;
+         frame.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(path);
+         frame.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = changed;
+         frame.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = 1;
+         result = kotlinx.coroutines.BuildersKt.withContext(io, reader, frame);
+         if (alternate || result == suspended) return result;
+      } else if (frame.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll == 1) {
+         changed = frame.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+         Path path = (Path)frame.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+         group = (String)frame.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI location = (me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI)frame.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         owner = (IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll)frame.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         kotlin.ResultKt.throwOnFailure(result);
+      } else {
+         throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+      }
+      java.util.LinkedHashMap<String, IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> items = (java.util.LinkedHashMap<String, IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>)result;
+      if (changed != 0 && !items.isEmpty()) {
+         String saved = owner.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.get(group);
+         if (saved != null && items.containsKey(saved)) owner.a(group, saved, items);
+      }
+      return items;
    }
 
-   // $VF: Handled exception range with multiple entry points by splitting it
-   // $VF: Duplicated exception handlers to handle obfuscated exceptions
-   private final void a(
-      String var1,
-      String var2,
-      Map<String, IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var3
-   ) {
-      List var5 = CollectionsKt.toList(var3.keySet());
-      boolean var10000 = Y();
-      int var6 = var5.indexOf(var2);
-      boolean var4 = var10000;
+   static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll extends kotlin.coroutines.jvm.internal.ContinuationImpl {
+      Object IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      Object lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      Object IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+      Object lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+      int IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+      Object IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      final IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll this$0;
+      int IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
 
-      label26: {
-         try {
-            if (!var4) {
-               break label26;
-            }
-
-            if (var6 < 0) {
-               return;
-            }
-         } catch (Exception var10) {
-            throw (RuntimeException)a(var10);
-         }
-
-         try {
-            ;
-         } catch (Exception var9) {
-            return;
-         }
+      llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll owner, Continuation<?> completion) {
+         this.this$0 = owner;
+         super((Continuation<Object>)completion);
       }
 
+      @Override
+      public final Object invokeSuspend(Object result) {
+         this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = result;
+         this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll |= Integer.MIN_VALUE;
+         return IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll.a(this.this$0, this);
+      }
+   }
+
+   static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI extends kotlin.coroutines.jvm.internal.SuspendLambda
+         implements kotlin.jvm.functions.Function2<Object, Object, Object> {
+      int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      final Path lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      private static String[] a;
+      private static String[] b;
+
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(Path directory, Continuation<?> completion) {
+         this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = directory;
+         super(2, (Continuation<Object>)completion);
+      }
+
+      @Override
+      public final Object invokeSuspend(Object result) {
+         boolean active = IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll.Y();
+         kotlin.coroutines.intrinsics.IntrinsicsKt.getCOROUTINE_SUSPENDED();
+         if (active && this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl != 0) {
+            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+         }
+         kotlin.ResultKt.throwOnFailure(active ? result : this);
+         java.util.LinkedHashMap<String, IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> items = new java.util.LinkedHashMap<>();
+         if (!java.nio.file.Files.exists(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) || active && !java.nio.file.Files.isDirectory(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII)) {
+            return items;
+         }
+         try {
+            java.nio.file.DirectoryStream<Path> stream = java.nio.file.Files.newDirectoryStream(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, "*.json");
+            Throwable failure = null;
+            try {
+               Intrinsics.checkNotNull(stream);
+               for (Path entry : stream) {
+                  Intrinsics.checkNotNull(entry);
+                  if (!active) break;
+                  if (!java.nio.file.Files.isRegularFile(entry) || kotlin.io.path.PathsKt.getName(entry).startsWith(".")) {
+                     continue;
+                  }
+                  String name = kotlin.text.StringsKt.removeSuffix(kotlin.io.path.PathsKt.getName(entry), ".json");
+                  items.put(name, new IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(name, java.nio.file.Files.getLastModifiedTime(entry).toMillis(), true));
+               }
+            } catch (Throwable error) {
+               failure = error;
+               throw error;
+            } finally {
+               kotlin.io.CloseableKt.closeFinally(stream, failure);
+            }
+         } catch (Exception failure) {
+            // The original directory loop returns entries collected before this exception.
+            return items;
+         }
+         return items;
+      }
+
+      @Override
+      public final Continuation<kotlin.Unit> create(Object scope, Continuation<?> completion) {
+         return (Continuation)new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, completion);
+      }
+
+      public final Object a(kotlinx.coroutines.CoroutineScope scope,
+            Continuation<? super java.util.LinkedHashMap<String, IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>> completion) {
+         return ((IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)(Object)this.create(scope, completion)).invokeSuspend(kotlin.Unit.INSTANCE);
+      }
+
+      @Override
+      public Object invoke(Object scope, Object completion) {
+         return this.a((kotlinx.coroutines.CoroutineScope)scope, (Continuation)completion);
+      }
+
+      private static Throwable a(Throwable error) {
+         return error;
+      }
+
+    private static java.lang.String a(int param0, int param1) {
+        int var2 = (param0 ^ -13861) & 65535;
+        if (b[var2] != null) {
+            return b[var2];
+        }
+        char[] var3 = a[var2].toCharArray();
+        int var4;
+        switch (var3[0] & 255) {
+            case 0:
+                var4 = 36;
+                break;
+            case 1:
+                var4 = 237;
+                break;
+            case 2:
+                var4 = 130;
+                break;
+            case 3:
+                var4 = 152;
+                break;
+            case 4:
+                var4 = 53;
+                break;
+            case 5:
+                var4 = 218;
+                break;
+            case 6:
+                var4 = 209;
+                break;
+            case 7:
+                var4 = 41;
+                break;
+            case 8:
+                var4 = 87;
+                break;
+            case 9:
+                var4 = 171;
+                break;
+            case 10:
+                var4 = 3;
+                break;
+            case 11:
+                var4 = 72;
+                break;
+            case 12:
+                var4 = 71;
+                break;
+            case 13:
+                var4 = 77;
+                break;
+            case 14:
+                var4 = 115;
+                break;
+            case 15:
+                var4 = 94;
+                break;
+            case 16:
+                var4 = 75;
+                break;
+            case 17:
+                var4 = 155;
+                break;
+            case 18:
+                var4 = 153;
+                break;
+            case 19:
+                var4 = 19;
+                break;
+            case 20:
+                var4 = 179;
+                break;
+            case 21:
+                var4 = 216;
+                break;
+            case 22:
+                var4 = 43;
+                break;
+            case 23:
+                var4 = 201;
+                break;
+            case 24:
+                var4 = 117;
+                break;
+            case 25:
+                var4 = 61;
+                break;
+            case 26:
+                var4 = 63;
+                break;
+            case 27:
+                var4 = 170;
+                break;
+            case 28:
+                var4 = 186;
+                break;
+            case 29:
+                var4 = 23;
+                break;
+            case 30:
+                var4 = 64;
+                break;
+            case 31:
+                var4 = 238;
+                break;
+            case 32:
+                var4 = 177;
+                break;
+            case 33:
+                var4 = 172;
+                break;
+            case 34:
+                var4 = 24;
+                break;
+            case 35:
+                var4 = 44;
+                break;
+            case 36:
+                var4 = 133;
+                break;
+            case 37:
+                var4 = 124;
+                break;
+            case 38:
+                var4 = 20;
+                break;
+            case 39:
+                var4 = 22;
+                break;
+            case 40:
+                var4 = 66;
+                break;
+            case 41:
+                var4 = 175;
+                break;
+            case 42:
+                var4 = 55;
+                break;
+            case 43:
+                var4 = 219;
+                break;
+            case 44:
+                var4 = 56;
+                break;
+            case 45:
+                var4 = 191;
+                break;
+            case 46:
+                var4 = 93;
+                break;
+            case 47:
+                var4 = 139;
+                break;
+            case 48:
+                var4 = 31;
+                break;
+            case 49:
+                var4 = 232;
+                break;
+            case 50:
+                var4 = 165;
+                break;
+            case 51:
+                var4 = 129;
+                break;
+            case 52:
+                var4 = 145;
+                break;
+            case 53:
+                var4 = 239;
+                break;
+            case 54:
+                var4 = 91;
+                break;
+            case 55:
+                var4 = 141;
+                break;
+            case 56:
+                var4 = 214;
+                break;
+            case 57:
+                var4 = 167;
+                break;
+            case 58:
+                var4 = 108;
+                break;
+            case 59:
+                var4 = 114;
+                break;
+            case 60:
+                var4 = 8;
+                break;
+            case 61:
+                var4 = 90;
+                break;
+            case 62:
+                var4 = 204;
+                break;
+            case 63:
+                var4 = 230;
+                break;
+            case 64:
+                var4 = 249;
+                break;
+            case 65:
+                var4 = 227;
+                break;
+            case 66:
+                var4 = 80;
+                break;
+            case 67:
+                var4 = 199;
+                break;
+            case 68:
+                var4 = 248;
+                break;
+            case 69:
+                var4 = 25;
+                break;
+            case 70:
+                var4 = 47;
+                break;
+            case 71:
+                var4 = 252;
+                break;
+            case 72:
+                var4 = 39;
+                break;
+            case 73:
+                var4 = 220;
+                break;
+            case 74:
+                var4 = 10;
+                break;
+            case 75:
+                var4 = 116;
+                break;
+            case 76:
+                var4 = 156;
+                break;
+            case 77:
+                var4 = 33;
+                break;
+            case 78:
+                var4 = 30;
+                break;
+            case 79:
+                var4 = 254;
+                break;
+            case 80:
+                var4 = 189;
+                break;
+            case 81:
+                var4 = 166;
+                break;
+            case 82:
+                var4 = 103;
+                break;
+            case 83:
+                var4 = 4;
+                break;
+            case 84:
+                var4 = 78;
+                break;
+            case 85:
+                var4 = 2;
+                break;
+            case 86:
+                var4 = 28;
+                break;
+            case 87:
+                var4 = 158;
+                break;
+            case 88:
+                var4 = 18;
+                break;
+            case 89:
+                var4 = 50;
+                break;
+            case 90:
+                var4 = 251;
+                break;
+            case 91:
+                var4 = 231;
+                break;
+            case 92:
+                var4 = 123;
+                break;
+            case 93:
+                var4 = 5;
+                break;
+            case 94:
+                var4 = 14;
+                break;
+            case 95:
+                var4 = 15;
+                break;
+            case 96:
+                var4 = 100;
+                break;
+            case 97:
+                var4 = 250;
+                break;
+            case 98:
+                var4 = 168;
+                break;
+            case 99:
+                var4 = 187;
+                break;
+            case 100:
+                var4 = 110;
+                break;
+            case 101:
+                var4 = 32;
+                break;
+            case 102:
+                var4 = 198;
+                break;
+            case 103:
+                var4 = 210;
+                break;
+            case 104:
+                var4 = 67;
+                break;
+            case 105:
+                var4 = 88;
+                break;
+            case 106:
+                var4 = 134;
+                break;
+            case 107:
+                var4 = 70;
+                break;
+            case 108:
+                var4 = 104;
+                break;
+            case 109:
+                var4 = 84;
+                break;
+            case 110:
+                var4 = 62;
+                break;
+            case 111:
+                var4 = 79;
+                break;
+            case 112:
+                var4 = 65;
+                break;
+            case 113:
+                var4 = 211;
+                break;
+            case 114:
+                var4 = 149;
+                break;
+            case 115:
+                var4 = 97;
+                break;
+            case 116:
+                var4 = 183;
+                break;
+            case 117:
+                var4 = 226;
+                break;
+            case 118:
+                var4 = 127;
+                break;
+            case 119:
+                var4 = 81;
+                break;
+            case 120:
+                var4 = 95;
+                break;
+            case 121:
+                var4 = 52;
+                break;
+            case 122:
+                var4 = 224;
+                break;
+            case 123:
+                var4 = 253;
+                break;
+            case 124:
+                var4 = 174;
+                break;
+            case 125:
+                var4 = 208;
+                break;
+            case 126:
+                var4 = 57;
+                break;
+            case 127:
+                var4 = 105;
+                break;
+            case 128:
+                var4 = 215;
+                break;
+            case 129:
+                var4 = 240;
+                break;
+            case 130:
+                var4 = 99;
+                break;
+            case 131:
+                var4 = 137;
+                break;
+            case 132:
+                var4 = 102;
+                break;
+            case 133:
+                var4 = 142;
+                break;
+            case 134:
+                var4 = 143;
+                break;
+            case 135:
+                var4 = 212;
+                break;
+            case 136:
+                var4 = 241;
+                break;
+            case 137:
+                var4 = 217;
+                break;
+            case 138:
+                var4 = 161;
+                break;
+            case 139:
+                var4 = 49;
+                break;
+            case 140:
+                var4 = 151;
+                break;
+            case 141:
+                var4 = 109;
+                break;
+            case 142:
+                var4 = 169;
+                break;
+            case 143:
+                var4 = 146;
+                break;
+            case 144:
+                var4 = 163;
+                break;
+            case 145:
+                var4 = 233;
+                break;
+            case 146:
+                var4 = 96;
+                break;
+            case 147:
+                var4 = 35;
+                break;
+            case 148:
+                var4 = 190;
+                break;
+            case 149:
+                var4 = 205;
+                break;
+            case 150:
+                var4 = 203;
+                break;
+            case 151:
+                var4 = 7;
+                break;
+            case 152:
+                var4 = 34;
+                break;
+            case 153:
+                var4 = 38;
+                break;
+            case 154:
+                var4 = 113;
+                break;
+            case 155:
+                var4 = 126;
+                break;
+            case 156:
+                var4 = 29;
+                break;
+            case 157:
+                var4 = 247;
+                break;
+            case 158:
+                var4 = 195;
+                break;
+            case 159:
+                var4 = 101;
+                break;
+            case 160:
+                var4 = 6;
+                break;
+            case 161:
+                var4 = 120;
+                break;
+            case 162:
+                var4 = 206;
+                break;
+            case 163:
+                var4 = 176;
+                break;
+            case 164:
+                var4 = 193;
+                break;
+            case 165:
+                var4 = 11;
+                break;
+            case 166:
+                var4 = 213;
+                break;
+            case 167:
+                var4 = 12;
+                break;
+            case 168:
+                var4 = 118;
+                break;
+            case 169:
+                var4 = 221;
+                break;
+            case 170:
+                var4 = 60;
+                break;
+            case 171:
+                var4 = 1;
+                break;
+            case 172:
+                var4 = 150;
+                break;
+            case 173:
+                var4 = 69;
+                break;
+            case 174:
+                var4 = 181;
+                break;
+            case 175:
+                var4 = 147;
+                break;
+            case 176:
+                var4 = 121;
+                break;
+            case 177:
+                var4 = 51;
+                break;
+            case 178:
+                var4 = 135;
+                break;
+            case 179:
+                var4 = 225;
+                break;
+            case 180:
+                var4 = 54;
+                break;
+            case 181:
+                var4 = 222;
+                break;
+            case 182:
+                var4 = 140;
+                break;
+            case 183:
+                var4 = 40;
+                break;
+            case 184:
+                var4 = 46;
+                break;
+            case 185:
+                var4 = 234;
+                break;
+            case 186:
+                var4 = 16;
+                break;
+            case 187:
+                var4 = 243;
+                break;
+            case 188:
+                var4 = 173;
+                break;
+            case 189:
+                var4 = 112;
+                break;
+            case 190:
+                var4 = 122;
+                break;
+            case 191:
+                var4 = 106;
+                break;
+            case 192:
+                var4 = 157;
+                break;
+            case 193:
+                var4 = 255;
+                break;
+            case 194:
+                var4 = 154;
+                break;
+            case 195:
+                var4 = 98;
+                break;
+            case 196:
+                var4 = 59;
+                break;
+            case 197:
+                var4 = 188;
+                break;
+            case 198:
+                var4 = 74;
+                break;
+            case 199:
+                var4 = 68;
+                break;
+            case 200:
+                var4 = 160;
+                break;
+            case 201:
+                var4 = 119;
+                break;
+            case 202:
+                var4 = 184;
+                break;
+            case 203:
+                var4 = 76;
+                break;
+            case 204:
+                var4 = 48;
+                break;
+            case 205:
+                var4 = 246;
+                break;
+            case 206:
+                var4 = 182;
+                break;
+            case 207:
+                var4 = 107;
+                break;
+            case 208:
+                var4 = 242;
+                break;
+            case 209:
+                var4 = 180;
+                break;
+            case 210:
+                var4 = 245;
+                break;
+            case 211:
+                var4 = 136;
+                break;
+            case 212:
+                var4 = 0;
+                break;
+            case 213:
+                var4 = 21;
+                break;
+            case 214:
+                var4 = 223;
+                break;
+            case 215:
+                var4 = 244;
+                break;
+            case 216:
+                var4 = 164;
+                break;
+            case 217:
+                var4 = 207;
+                break;
+            case 218:
+                var4 = 148;
+                break;
+            case 219:
+                var4 = 144;
+                break;
+            case 220:
+                var4 = 178;
+                break;
+            case 221:
+                var4 = 92;
+                break;
+            case 222:
+                var4 = 85;
+                break;
+            case 223:
+                var4 = 228;
+                break;
+            case 224:
+                var4 = 236;
+                break;
+            case 225:
+                var4 = 83;
+                break;
+            case 226:
+                var4 = 200;
+                break;
+            case 227:
+                var4 = 45;
+                break;
+            case 228:
+                var4 = 192;
+                break;
+            case 229:
+                var4 = 132;
+                break;
+            case 230:
+                var4 = 138;
+                break;
+            case 231:
+                var4 = 196;
+                break;
+            case 232:
+                var4 = 42;
+                break;
+            case 233:
+                var4 = 73;
+                break;
+            case 234:
+                var4 = 194;
+                break;
+            case 235:
+                var4 = 128;
+                break;
+            case 236:
+                var4 = 197;
+                break;
+            case 237:
+                var4 = 229;
+                break;
+            case 238:
+                var4 = 17;
+                break;
+            case 239:
+                var4 = 125;
+                break;
+            case 240:
+                var4 = 13;
+                break;
+            case 241:
+                var4 = 26;
+                break;
+            case 242:
+                var4 = 86;
+                break;
+            case 243:
+                var4 = 162;
+                break;
+            case 244:
+                var4 = 82;
+                break;
+            case 245:
+                var4 = 131;
+                break;
+            case 246:
+                var4 = 37;
+                break;
+            case 247:
+                var4 = 27;
+                break;
+            case 248:
+                var4 = 9;
+                break;
+            case 249:
+                var4 = 185;
+                break;
+            case 250:
+                var4 = 89;
+                break;
+            case 251:
+                var4 = 159;
+                break;
+            case 252:
+                var4 = 58;
+                break;
+            case 253:
+                var4 = 202;
+                break;
+            case 254:
+                var4 = 235;
+                break;
+            default:
+                var4 = 111;
+        }
+        int var5 = (param1 & 255) - var4;
+        if (var5 < 0) {
+            var5 += 256;
+        }
+        int var6 = ((param1 & 65535) >>> 8) - var4;
+        if (var6 < 0) {
+            var6 += 256;
+        }
+        for (int var7 = 0; var7 < var3.length; var7++) {
+            if (var7 % 2 == 0) {
+                var3[var7] = (char)(var3[var7] ^ var5);
+                var5 = (((var5 >>> 3) | (var5 << 5)) ^ var3[var7]) & 255;
+            } else {
+                var3[var7] = (char)(var3[var7] ^ var6);
+                var6 = (((var6 >>> 3) | (var6 << 5)) ^ var3[var7]) & 255;
+            }
+        }
+        b[var2] = new java.lang.String(var3).intern();
+        return b[var2];
+    }
+
+    static {
+        java.lang.String[] var5 = new java.lang.String[3];
+        int var3 = 0;
+        java.lang.String var2 = "\267\220G'\203/~\236\205\217iN\325s(\021\336uMmw}.s\234\014\2069\000\022\223\027\365c\022\210\214M`7\362kE\236\323\200-N\214\010\012\350x\006\030\274/r\265\027";
+        int var4 = var2.length();
+        int var1 = 5;
+        int var0 = -1;
+        while (true) {
+            var0++;
+            char[] var6 = var2.substring(var0, var0 + var1).toCharArray();
+            for (int var7 = 0; var7 < var6.length; var7++) {
+                int var8;
+                switch (var7 % 7) {
+                    case 0:
+                        var8 = 43;
+                        break;
+                    case 1:
+                        var8 = 82;
+                        break;
+                    case 2:
+                        var8 = 67;
+                        break;
+                    case 3:
+                        var8 = 56;
+                        break;
+                    case 4:
+                        var8 = 127;
+                        break;
+                    case 5:
+                        var8 = 34;
+                        break;
+                    default:
+                        var8 = 83;
+                }
+                var6[var7] = (char)(var6[var7] ^ var8 ^ 99);
+            }
+            var5[var3++] = new java.lang.String(var6).intern();
+            var0 = var0 + var1;
+            if (var0 >= var4) {
+                break;
+            }
+            var1 = var2.charAt(var0);
+        }
+        a = var5;
+        b = new java.lang.String[3];
+    }
+}
+
+   private final void a(String group, String selected, Map<String, IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> items) {
+      List<String> order = CollectionsKt.toList(items.keySet());
+      boolean active = Y();
+      int index = order.indexOf(selected);
+      if (active && index < 0) return;
       try {
-         Minecraft var11 = Minecraft.getInstance();
-         short var10002 = -18605;
-         short var10003 = 11931;
-         Intrinsics.checkNotNullExpressionValue(var11, "getInstance(...)");
-         Minecraft var7 = var11;
-         var7.execute(null);
-      } catch (Exception var8) {
+         Minecraft client = Minecraft.getInstance();
+         Intrinsics.checkNotNullExpressionValue(client, "getInstance(...)");
+         client.execute(() -> b(client, this, group, index));
+      } catch (Exception failure) {
+         // The original skips the pending selection if scheduling failed.
+         return;
       }
    }
 
    @NotNull
    @Override
-   protected Set<Path> a(
-      @NotNull Map<String, ? extends IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> param1
-   ) {
-      Intrinsics.checkNotNullParameter(param1, "items");
-      boolean var2 = ac();
-      Path var3 = this.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI;
-      if (!var2 && var3 != null && java.nio.file.Files.exists(var3)) {
-         return SetsKt.setOf(var3);
-      } else {
-         return SetsKt.emptySet();
-      }
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 00: aload 1
-      // 01: sipush -18610
-      // 04: sipush -10690
-      // 07: pop2
-      // 08: ldc_w "items"
-      // 0b: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 0e: invokestatic me/octo/client/IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll.ac ()Z
-      // 11: aload 0
-      // 12: getfield me/octo/client/IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI Ljava/nio/file/Path;
-      // 15: astore 3
-      // 16: istore 2
-      // 17: aload 3
-      // 18: iload 2
-      // 19: ifne 27
-      // 1c: ifnull 52
-      // 1f: goto 26
-      // 22: invokestatic me/octo/client/IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 25: athrow
-      // 26: aload 3
-      // 27: iload 2
-      // 28: ifne 4c
-      // 2b: bipush 0
-      // 2c: anewarray 273
-      // 2f: dup
-      // 30: arraylength
-      // 31: invokestatic java/util/Arrays.copyOf ([Ljava/lang/Object;I)[Ljava/lang/Object;
-      // 34: checkcast [Ljava/nio/file/LinkOption;
-      // 37: invokestatic java/nio/file/Files.exists (Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
-      // 3a: ifeq 52
-      // 3d: goto 44
-      // 40: invokestatic me/octo/client/IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 43: athrow
-      // 44: aload 3
-      // 45: goto 4c
-      // 48: invokestatic me/octo/client/IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 4b: athrow
-      // 4c: invokestatic kotlin/collections/SetsKt.setOf (Ljava/lang/Object;)Ljava/util/Set;
-      // 4f: goto 55
-      // 52: invokestatic kotlin/collections/SetsKt.emptySet ()Ljava/util/Set;
-      // 55: areturn
+   protected Set<Path> a(@NotNull Map<String, ? extends IlllllIlIlllllIIlIIlIllIIIlllIIlllIlIlIIIIllllIIIIlIIllllIIlllIllllIIlllIlllIIIIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> items) {
+      Intrinsics.checkNotNullParameter(items, "items");
+      boolean alternate = ac();
+      Path path = this.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI;
+      return alternate || path != null && java.nio.file.Files.exists(path)
+            ? SetsKt.setOf(path) : SetsKt.emptySet();
    }
 
-   public void c(int param1) {
-      boolean var2 = ac();
-      String var3 = this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll;
-      try {
-         if (!var2 && var3 != null) {
-            try {
-               if (param1 >= 0) {
-                  String[] var4 = this.w();
-                  if (!var2 && param1 < var4.length) {
-                     String var5 = this.H();
-                     try {
-                        if (!var2 && var5 != null) {
-                           ((Map)this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII).put(var3, var5);
-                        }
-                     } catch (Exception var8) {
-                        throw (RuntimeException)a(var8);
-                     }
-                  }
-               }
-            } catch (Exception var7) {
-               throw (RuntimeException)a(var7);
+   @Override
+   public void c(int index) {
+      boolean alternate = ac();
+      String group = this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll;
+      if (alternate) return;
+      if (group != null && index >= 0) {
+         try {
+            if (index < this.w().length) {
+               String current = this.H();
+               if (current != null) this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.put(group, current);
             }
+         } catch (Exception failure) {
+            // Keep the original parent selection even when remembering the prior selection fails.
          }
-      } catch (Exception var6) {
       }
-      super.c(param1);
+      super.c(index);
    }
 
    @Override
-   public void a(@NotNull llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll param1) {
-      short var10001 = -18621;
-      short var10002 = 25774;
-      Intrinsics.checkNotNullParameter(param1, "data");
-      var10001 = -18619;
-      var10002 = 21103;
-      param1.a("index", Integer.valueOf(this.z()));
-      boolean var2 = Y();
-      llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll var3 = new llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll();
-      Map var4 = (Map)this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII;
-      int var5 = 0;
-
-      for (Object var7 : var4.entrySet()) {
-         String var10 = (String)((Map.Entry)var7).getKey();
-         String var11 = (String)((Map.Entry)var7).getValue();
-         var3.a(var10, var11);
+   public void a(@NotNull llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll data) {
+      Intrinsics.checkNotNullParameter(data, "data");
+      data.a("index", Integer.valueOf(this.z()));
+      boolean active = Y();
+      llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll routes = new llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll();
+      boolean attach = true;
+      for (Map.Entry<String,String> entry : this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.entrySet()) {
+         routes.a(entry.getKey(), (Object)entry.getValue());
+         if (!active) {
+            attach = false;
+            break;
+         }
       }
-
-      var10001 = -18607;
-      var10002 = -23964;
-      param1.a("locationRoutes", var3);
-      if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
-         b(!var2);
-      }
+      if (attach) data.a("locationRoutes", routes);
+      if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) b(!active);
    }
 
    @Override
-   public void b(@NotNull llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll param1) {
-      boolean var2 = ac();
-      short var10001 = -18615;
-      short var10002 = -22596;
-      if (!var2) {
-         Intrinsics.checkNotNullParameter(param1, "data");
+   public void b(@NotNull llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll data) {
+      boolean alternate = ac();
+      if (!alternate) {
+         Intrinsics.checkNotNullParameter(data, "data");
+         this.d(llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll.a(data, "index", 0, 2, null));
+         if (this.z() >= this.w().length) this.d(0);
       }
-      var10001 = -18609;
-      var10002 = 8771;
-      this.d(llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll.a(param1, "index", 0, 2, (Object)null));
-      if (this.z() >= this.w().length) {
-         this.d(0);
-      }
-      var10001 = -18617;
-      var10002 = 27428;
-      llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll var3 = param1.a("locationRoutes");
-      if (var3 != null) {
+      llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll routes = data.a(alternate ? "data" : "locationRoutes");
+      if (routes != null) {
          this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.clear();
-         String[] var5 = new String[7];
-         var10001 = -18614;
-         var10002 = 26687;
-         var5[0] = "hub";
-         var10001 = -18606;
-         var10002 = -21744;
-         var5[1] = "crimson_isle";
-         var10001 = -18616;
-         var10002 = 16026;
-         var5[2] = "winter_island";
-         var10001 = -18612;
-         var10002 = 12802;
-         var5[3] = "crystal_hollows";
-         var10001 = -18623;
-         var10002 = 28734;
-         var5[4] = "spider_den";
-         var10001 = -18608;
-         var10002 = -28069;
-         var5[5] = "end";
-         var10001 = -18622;
-         var10002 = 7735;
-         var5[6] = "park";
-         for (String var9 : CollectionsKt.listOf(var5)) {
-            String var11 = var3.aString(var9, "");
-            if (((CharSequence)var11).length() > 0) {
-               ((Map)this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII).put(var9, var11);
-            }
+         for (String group : CollectionsKt.listOf("hub", "crimson_isle", "winter_island",
+               "crystal_hollows", "spider_den", "end", "park")) {
+            String saved = routes.a(group, "");
+            if (alternate) break;
+            if (!saved.isEmpty()) this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.put(group, saved);
          }
       }
       this.C();
    }
 
    @NotNull
-   public final IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI W() {
+   public final me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI W() {
       return IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
          .g();
    }
@@ -280,47 +1142,31 @@ public class IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlII
          .b(this.W());
    }
 
-   private static final void a(IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll var0, String var1, int var2) {
-      boolean var3 = Y();
-
+   private static final void a(IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll owner, String group, int index) {
+      boolean active = Y();
       try {
-         int var10000;
-         label25: {
-   pxClinit: {
-            try {
-               var10000 = ((Intrinsics.areEqual(var0.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll, var1)) ? 1 : 0);
-               if (!var3) {
-                  break label25;
-               }
-
-               if (var10000 == 0) {
-                  break pxClinit;
-               }
-            } catch (Exception var5) {
-               throw (RuntimeException)a(var5);
-            }
-
-            var10000 = var2;
-         }
-}
-
-         if (var10000 < var0.w().length) {
-            var0.d(var2);
-         }
-      } catch (Exception var6) {
+         boolean matches = Intrinsics.areEqual(owner.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll, group);
+         if (active && !matches) return;
+         int test = active ? index : matches ? 1 : 0;
+         if (test < owner.w().length) owner.d(index);
+      } catch (Exception failure) {
+         // Delayed selection is best effort in the original, including index lookup.
+         return;
       }
    }
 
-   private static final void a(
-      Minecraft var0, IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll var1, String var2, int var3
-   ) {
+   private static final void a(Minecraft client, IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll owner, String group, int index) {
       try {
          Thread.sleep(100L);
+      } catch (InterruptedException interruption) {
+         throw IIIlllllIlIIlllIllllIllIlllIlllIIIIIlIlIllIllIlIlIlIlIIIIIIlIIIIlIIIllllIllllllIIIIll.sneakyThrow(interruption);
       }
-      catch (InterruptedException interruptedException) {
-         throw new RuntimeException(interruptedException);
-      }
-      var0.execute(null);
+      client.execute(() -> a(owner, group, index));
+   }
+
+   @SuppressWarnings("unchecked")
+   private static <E extends Throwable> RuntimeException sneakyThrow(Throwable error) throws E {
+      throw (E)error;
    }
 
    private static final void b(

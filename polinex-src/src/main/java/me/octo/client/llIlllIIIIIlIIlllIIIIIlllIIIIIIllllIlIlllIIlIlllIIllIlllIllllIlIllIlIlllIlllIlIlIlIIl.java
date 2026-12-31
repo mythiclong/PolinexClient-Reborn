@@ -68,7 +68,7 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
       int var4,
       int var5
    ) {
-      Object var25 = null; // PX-FIX
+      int var25;
       String[] var6;
       IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII var7;
       int var8;
@@ -154,7 +154,7 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
             var29 = this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
          }
 
-         if ((Boolean)var25 != ((var29 == 0))) {
+         if (var25 != var29) {
             this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = var18;
             me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
                me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
@@ -169,20 +169,20 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
             );
          }
 
-         var25 = this.a(var1, var4, var5, var11, var17 - 7.0F, var22);
+         var25 = this.a(var1, var4, var5, var11, var17 - 7.0F, var22) ? 1 : 0;
       }
 
       label83: {
          if (var6 != null) {
-            if (((Boolean)(var25))) {
+            if (var25 == 0) {
                break label83;
             }
 
             float var32;
-            var25 = (var32 = var5 - (var2.d() + 5)) == 0.0F ? 0 : (var32 < 0.0F ? -1 : 1);
+            var25 = (var32 = var5 - (var2.d() + 5)) == 0.0F ? 0 : (var32 > 0.0F ? 1 : -1);
          }
 
-         if (((Boolean)var25)) {
+         if (var25 > 0) {
             llIIlIlllllIllIllllIlllIllIIlllllIllllllIlIIllIIIIlllIIIlllllIIIlIllllIllIIlllIlIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                .a(true);
             var7 = this;
@@ -240,7 +240,7 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
                }
 
                float var33;
-               var26 = (var33 = var24 - var30) == 0.0F ? 0 : (var33 < 0.0F ? -1 : 1);
+               var26 = (var33 = var24 - var30) == 0.0F ? 0 : (var33 > 0.0F ? 1 : -1);
             }
 
             if (var26 <= 0) {
@@ -262,7 +262,7 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
             }
 
             float var35;
-            var28 = (var35 = var21 - var20) == 0.0F ? 0 : (var35 < 0.0F ? -1 : 1);
+            var28 = (var35 = var21 - var20) == 0.0F ? 0 : (var35 > 0.0F ? 1 : -1);
          }
 
          label58: {
@@ -290,7 +290,7 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
 
    private final boolean a(GuiGraphicsExtractor var1, int var2, int var3, float var4, float var5, float var6) {
       float var26 = 0; // PX-FIX
-      Object var24 = null; // PX-FIX
+      float var24;
       String[] var7;
       float var8;
       float var10;
@@ -315,14 +315,14 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
             float var28;
             var22 = (var28 = var2 - (var4 - this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl - 5)) == 0.0F
                ? 0
-               : (var28 < 0.0F ? -1 : 1);
+               : (var28 > 0.0F ? 1 : -1);
             if (var7 != null) {
                if (var22 < 0) {
                   break label85;
                }
 
                float var29;
-               var22 = (var29 = var3 - (var5 - 6)) == 0.0F ? 0 : (var29 < 0.0F ? -1 : 1);
+               var22 = (var29 = var3 - (var5 - 6)) == 0.0F ? 0 : (var29 > 0.0F ? 1 : -1);
             }
 
             if (var7 != null) {
@@ -379,7 +379,7 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
 
       float var15;
       label55: {
-         var15 =((Float)( var24));
+         var15 = var24;
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
             var8,
             var5 + 1.0F,
@@ -423,7 +423,7 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
       float var20 = var26;
       float var17 = (var10 - var8) / this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       float var32;
-      var22 = (var32 = var17 - 0.0F) == 0.0F ? 0 : (var32 < 0.0F ? -1 : 1);
+      var22 = (var32 = var17 - 0.0F) == 0.0F ? 0 : (var32 > 0.0F ? 1 : -1);
       if (var7 != null) {
          if (var22 > 0) {
             float var21 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII * var17;
@@ -454,7 +454,7 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
          me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .b(this.f(), var8, var5, this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, var11, var13);
          float var33;
-         var22 = (var33 = var20 - 0.0F) == 0.0F ? 0 : (var33 < 0.0F ? -1 : 1);
+         var22 = (var33 = var20 - 0.0F) == 0.0F ? 0 : (var33 > 0.0F ? 1 : -1);
       }
 
       if (var7 != null) {
@@ -484,7 +484,7 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
          var22 = var14;
       }
 
-      return (var22 != 0);
+      return (var22 & 1) != 0;
    }
 
    @NotNull
@@ -541,7 +541,7 @@ public final class llIlllIIIIIlIIlllIIIIIlllIIIIIIllllIlIlllIIlIlllIIllIlllIllll
             .ah()
             .a(160),
          28.0F,
-         0L);
+         0L, 32, null);
    }
    @Override
    public float a() {

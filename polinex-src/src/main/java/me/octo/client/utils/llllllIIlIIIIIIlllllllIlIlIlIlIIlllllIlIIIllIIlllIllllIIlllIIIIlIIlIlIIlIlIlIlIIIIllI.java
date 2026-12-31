@@ -50,133 +50,63 @@ public final class llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllII
       super(var1);
    }
 
-   // $VF: Could not verify finally blocks. A semaphore variable has been added to preserve control flow.
-   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
    protected void a(
       @NotNull llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var1,
       @NotNull PoseStack var2
    ) {
-      short var10001 = -30195;
-      short var10002 = 11241;
       Intrinsics.checkNotNullParameter(var1, "state");
-      String var10000 = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j();
-      var10002 = -30194;
-      short var10003 = -20597;
+      String guard = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j();
       Intrinsics.checkNotNullParameter(var2, "poseStack");
-      String var3 = var10000;
-      if (var3 != null && RenderSystem.outputColorTextureOverride != null) {
-         GpuTextureView var4 = RenderSystem.outputColorTextureOverride;
-         if (var3 != null) {
-            DirectStateAccess var23 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
-            if (var23 != null) {
-               DirectStateAccess var5 = var23;
-               if (var3 != null && RenderSystem.outputDepthTextureOverride != null) {
-                  GpuTexture var24 = RenderSystem.outputDepthTextureOverride.texture();
-                  if (var24 != null) {
-                     GpuTexture var6;
-                     int var7;
-                     int var8;
-                     GpuTexture var25;
-                     label128: {
-                        var6 = var24;
-                        var7 = var4.getWidth(0);
-                        var8 = var4.getHeight(0);
-                        GpuTexture var11 = var4.texture();
-                        var25 = var11;
-                        if (var3 != null) {
-                           if (!(var11 instanceof GlTexture)) {
-                              var25 = null;
-                              break label128;
-                           }
-
-                           var25 = var11;
-                        }
-
-                        var25 = (GlTexture)var25;
-                     }
-
-                     if (var25 == null) {
-                        return;
-                     }
-
-                     GlTexture var9 = ((GlTexture)(Object)(var25));
-                     llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid var10 = llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.a(
-                        false, false);
-                     boolean var16 = false /* VF: Semaphore variable */;
-
-                     label119: {
-                        try {
-                           var16 = true;
-                           int var27 = ((var1.a()) ? 1 : 0);
-                           if (var3 != null) {
-                              var27 = var27 != 0
-                                 ? lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .a(var9.glId(), var7, var8)
-                                 : 0;
-                           }
-
-                           int var18 = var27;
-                           int var28 = var18;
-                           if (var3 != null) {
-                              var28 = var18 != 0 ? 1 : 0;
-                           }
-
-                           int var12 = var28;
-                           int var29 = var12;
-                           if (var3 != null) {
-                              if (var12 == 0) {
-                                 lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = false;
-                                 int var13 = var9.getFbo(var5, var6);
-                                 boolean var14 = false;
-                                 GlStateManager._glBindFramebuffer(36160, var13);
-                                 GlStateManager._viewport(0, 0, var7, var8);
-                              }
-
-                              GL33C.glBindSampler(0, 0);
-                              lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-                                 (float)var7,
-                                 (float)var8,
-                                 lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .e()
-                              );
-                              var1.b().invoke();
-                              lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.f();
-                              if (var3 == null) {
-                                 var16 = false;
-                                 break label119;
-                              }
-
-                              var29 = var12;
-                           }
-
-                           if (var29 != 0) {
-                              lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                 .b(var9.glId(), var7, var8);
-                              var16 = false;
-                           } else {
-                              var16 = false;
-                           }
-                        } finally {
-                           if (var16) {
-                              var10.a();
-                           }
-                        }
-
-                        var10.a();
-                     }
-
-                     GlStateManager._disableDepthTest();
-                     GlStateManager._disableCull();
-                     GlStateManager._enableBlend();
-                     GlStateManager._blendFuncSeparate(770, 771, 1, 0);
-                     return;
-                  }
-               }
-
-               return;
-            }
-         }
+      if (guard == null) {
+         return;
       }
+
+      GpuTextureView color = RenderSystem.outputColorTextureOverride;
+      if (color == null) {
+         return;
+      }
+      DirectStateAccess access = llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a(IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl);
+      if (access == null) {
+         return;
+      }
+      GpuTextureView depthView = RenderSystem.outputDepthTextureOverride;
+      if (depthView == null) {
+         return;
+      }
+      GpuTexture depth = depthView.texture();
+      if (depth == null) {
+         return;
+      }
+
+      int width = color.getWidth(0);
+      int height = color.getHeight(0);
+      if (!(color.texture() instanceof GlTexture texture)) {
+         return;
+      }
+      llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll saved = llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.a(false, false, 3, null);
+      try {
+         boolean special = var1.a() && lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(texture.glId(), width, height) != 0;
+         if (!special) {
+            lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = false;
+            int framebuffer = texture.getFbo(access, depth);
+            GlStateManager._glBindFramebuffer(36160, framebuffer);
+            GlStateManager._viewport(0, 0, width, height);
+         }
+         GL33C.glBindSampler(0, 0);
+         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a((float)width, (float)height, lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e());
+         var1.b().invoke();
+         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.f();
+         if (special) {
+            lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(texture.glId(), width, height);
+         }
+      } finally {
+         saved.a();
+      }
+
+      GlStateManager._disableDepthTest();
+      GlStateManager._disableCull();
+      GlStateManager._enableBlend();
+      GlStateManager._blendFuncSeparate(770, 771, 1, 0);
    }
 
    @Override
@@ -948,7 +878,7 @@ public final class llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllII
          }
 
          if (var2 != null) {
-            if (var4 !=( (!var3.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll) ? 1 : 0)) {
+            if (var4 != (var3.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll ? 1 : 0)) {
                return false;
             }
 
@@ -1365,14 +1295,28 @@ public final class llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllII
 
          return b[var2];
       }
-      public static IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI p0, int p1, int p2, int p3, int p4, org.joml.Matrix3x2f p5, net.minecraft.client.gui.navigation.ScreenRectangle p6, net.minecraft.client.gui.navigation.ScreenRectangle p7, boolean p8, kotlin.jvm.functions.Function0 p9, int p10, java.lang.Object p11) { return null; }
+      public static IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI p0, int p1, int p2, int p3, int p4,
+         Matrix3x2f p5, ScreenRectangle p6, ScreenRectangle p7,
+         boolean p8, Function0<Unit> p9, int p10, Object p11
+      ) {
+         String guard = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j();
+         if (guard != null) {
+            if ((p10 & 1) != 0) p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+            if ((p10 & 2) != 0) p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+            if ((p10 & 4) != 0) p3 = p0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+            if ((p10 & 8) != 0) p4 = p0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+            if ((p10 & 16) != 0) p5 = p0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+            if ((p10 & 32) != 0) p6 = p0.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+            if ((p10 & 64) != 0) p7 = p0.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+            if ((p10 & 128) != 0) p8 = p0.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
+         }
+         if ((p10 & (guard == null ? 1 : 256)) != 0) p9 = p0.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
+         return p0.a(p1, p2, p3, p4, p5, p6, p7, p8, p9);
+      }
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
       private static String[] a;
       private static String[] b;
 
@@ -1380,110 +1324,30 @@ public final class llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllII
       }
 
       private final DirectStateAccess a() {
-         String var1 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j();
-         com.mojang.blaze3d.systems.GpuDevice var2 = RenderSystem.getDevice();
-         Intrinsics.checkNotNull(var2, "null cannot be cast to non-null type me.octo.client.mixin.accessors.GpuDeviceAccessor");
-         com.mojang.blaze3d.systems.GpuDeviceBackend var3 = ((me.octo.client.mixin.accessors.GpuDeviceAccessor)var2).getBackend();
+         String guard = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j();
+         Object backend = RenderSystem.getDevice();
+         Intrinsics.checkNotNull(backend, "null cannot be cast to non-null type me.octo.client.mixin.accessors.GpuDeviceAccessor");
+         backend = ((me.octo.client.mixin.accessors.GpuDeviceAccessor)backend).getBackend();
          try {
-            if (llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.a() == null) {
-               Method var4 = ((Object)var3).getClass().getMethod("directStateAccess", new Class[0]);
-               var4.setAccessible(true);
-               llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.a(var4);
+            Object result = llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.a();
+            if (guard != null) {
+               if (result == null) {
+                  Method method = backend.getClass().getMethod("directStateAccess");
+                  method.setAccessible(true);
+                  llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.a(method);
+               }
+               Method method = llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.a();
+               Intrinsics.checkNotNull(method);
+               result = method.invoke(backend);
+               if (!(result instanceof DirectStateAccess)) {
+                  return null;
+               }
             }
-
-            Method var5 = llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.a();
-            Intrinsics.checkNotNull(var5);
-            Object var6 = var5.invoke(var3, new Object[0]);
-            return var6 instanceof DirectStateAccess ? (DirectStateAccess)var6 : null;
-         } catch (Exception var7) {
-            lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("[NVG-PIP] reflection failed: " + var7);
+            return (DirectStateAccess)result;
+         } catch (Exception ex) {
+            lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("[NVG-PIP] reflection failed: " + ex);
             return null;
          }
-         // $VF: Couldn't be decompiled
-         // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-         // java.lang.RuntimeException: parsing failure!
-         //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-         //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-         //
-         // Bytecode:
-         // 00: invokestatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j ()Ljava/lang/String;
-         // 03: invokestatic com/mojang/blaze3d/systems/RenderSystem.getDevice ()Lcom/mojang/blaze3d/systems/GpuDevice;
-         // 06: dup
-         // 07: sipush 12063
-         // 0a: sipush 20714
-         // 0d: pop2
-         // 0e: ldc "null cannot be cast to non-null type me.octo.client.mixin.accessors.GpuDeviceAccessor"
-         // 10: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNull (Ljava/lang/Object;Ljava/lang/String;)V
-         // 13: checkcast me/octo/client/mixin/accessors/GpuDeviceAccessor
-         // 16: invokeinterface me/octo/client/mixin/accessors/GpuDeviceAccessor.getBackend ()Lcom/mojang/blaze3d/systems/GpuDeviceBackend; 1
-         // 1b: astore 2
-         // 1c: astore 1
-         // 1d: nop
-         // 1e: invokestatic me/octo/client/utils/llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.a ()Ljava/lang/reflect/Method;
-         // 21: aload 1
-         // 22: ifnull 64
-         // 25: ifnonnull 55
-         // 28: goto 2f
-         // 2b: invokestatic me/octo/client/utils/llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-         // 2e: athrow
-         // 2f: aload 2
-         // 30: invokevirtual java/lang/Object.getClass ()Ljava/lang/Class;
-         // 33: sipush 12057
-         // 36: sipush -11129
-         // 39: pop2
-         // 3a: ldc "directStateAccess"
-         // 3c: bipush 0
-         // 3d: anewarray 70
-         // 40: invokevirtual java/lang/Class.getMethod (Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-         // 43: astore 3
-         // 44: aload 3
-         // 45: astore 4
-         // 47: bipush 0
-         // 48: istore 5
-         // 4a: aload 4
-         // 4c: bipush 1
-         // 4d: invokevirtual java/lang/reflect/Method.setAccessible (Z)V
-         // 50: nop
-         // 51: aload 3
-         // 52: invokestatic me/octo/client/utils/llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.a (Ljava/lang/reflect/Method;)V
-         // 55: invokestatic me/octo/client/utils/llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.a ()Ljava/lang/reflect/Method;
-         // 58: dup
-         // 59: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNull (Ljava/lang/Object;)V
-         // 5c: aload 2
-         // 5d: bipush 0
-         // 5e: anewarray 4
-         // 61: invokevirtual java/lang/reflect/Method.invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-         // 64: astore 3
-         // 65: aload 3
-         // 66: aload 1
-         // 67: ifnull 7f
-         // 6a: instanceof com/mojang/blaze3d/opengl/DirectStateAccess
-         // 6d: ifeq 85
-         // 70: goto 77
-         // 73: invokestatic me/octo/client/utils/llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-         // 76: athrow
-         // 77: aload 3
-         // 78: goto 7f
-         // 7b: invokestatic me/octo/client/utils/llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-         // 7e: athrow
-         // 7f: checkcast com/mojang/blaze3d/opengl/DirectStateAccess
-         // 82: goto 86
-         // 85: aconst_null
-         // 86: astore 3
-         // 87: goto a2
-         // 8a: astore 4
-         // 8c: aload 4
-         // 8e: sipush 12056
-         // 91: sipush -10117
-         // 94: pop2
-         // 95: ldc "[NVG-PIP] reflection failed: "
-         // 97: swap
-         // 98: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-         // 9d: invokestatic me/octo/client/utils/lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b (Ljava/lang/String;)V
-         // a0: aconst_null
-         // a1: astore 3
-         // a2: aload 3
-         // a3: areturn
       }
 
       public final boolean a(@NotNull GuiGraphicsExtractor var1, int var2, int var3, int var4, int var5, @NotNull Function0<Unit> var6) {
@@ -1945,8 +1809,13 @@ public final class llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllII
          return b[var2];
       }
       public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker p0) { this(); }
-      public static com.mojang.blaze3d.opengl.DirectStateAccess a(llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll p0) { return null; }
+      public static final DirectStateAccess a(llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll p0) {
+         return p0.a();
+      }
       public static boolean a(llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll p0, net.minecraft.client.gui.GuiGraphicsExtractor p1, int p2, int p3, int p4, int p5, boolean p6, kotlin.jvm.functions.Function0 p7, int p8, java.lang.Object p9) {
+         if (lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j() == null) {
+            return false;
+         }
          if ((p8 & 32) != 0) {
             p6 = false;
          }

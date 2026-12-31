@@ -19,7 +19,6 @@ import org.jetbrains.annotations.Nullable;
 
 public final class IlIIIllIlllIIIIlllIlIIIlIIlllIIIlllIlIllIIIllllllIlIIlIIlIllIlIlIlIlIlllIIllIIIlIIllI
    extends llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIIIIIIIIIIIlIlIl {
-    public static <T> T a(Object p0) { return null; } // PX-FIX ovld2
    @NotNull
    public static IlIIIllIlllIIIIlllIlIIIlIIlllIIIlllIlIllIIIllllllIlIIlIIlIllIlIlIlIlIlllIIllIIIlIIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
    @NotNull
@@ -59,30 +58,13 @@ public final class IlIIIllIlllIIIIlllIlIIIlIIlllIIIlllIlIllIIIllllllIlIIlIIlIllI
    }
 
    public void af() {
-      IlIIIllIlllIIIIlllIlIIIlIIlllIIIlllIlIllIIIllllllIlIIlIIlIllIlIlIlIlIlllIIllIIIlIIllI var2;
-      int[] var10000 = me.octo.client.lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
-      this.a((kotlin.jvm.functions.Function1)null);
-      int[] var1 = var10000;
-      var2 = this;
-      label17:
-      if (var1 != null) {
-         if (this.ap().player != null) {
-            var2 = this;
-            if (var1 == null) {
-               break label17;
-            }
-
-            if (this.ap().level != null) {
-               short var3 = -17463;
-               short var10001 = 15761;
-               me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b("pq extreme");
-            }
-         }
-
-         var2 = this;
+      int[] var1 = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
+      this.a((IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllllIlIlIIllllIllIllIlIIlIIl)null);
+      if (var1 != null && this.ap().player != null && this.ap().level != null) {
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b("pq extreme");
       }
 
-      var2.af();
+      super.af();
    }
 
    @SubscribeEvent
@@ -870,16 +852,13 @@ public final class IlIIIllIlllIIIIlllIlIIIlIIlllIIIlllIlIllIIIllllllIlIIlIIlIllI
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
 
       private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
       }
 
       @NotNull
       public final IlIIIllIlllIIIIlllIlIIIlIIlllIIIlllIlIllIIIllllllIlIIlIIlIllIlIlIlIlIlllIIllIIIlIIllI a() {
-         return IlIIIllIlllIIIIlllIlIIIlIIlllIIIlllIlIllIIIllllllIlIIlIIlIllIlIlIlIlIlllIIllIIIlIIllI.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll;
+         return IlIIIllIlllIIIIlllIlIIIlIIlllIIIlllIlIllIIIllllllIlIIlIIlIllIlIlIlIlIlllIIllIIIlIIllI.ag();
       }
        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker var1) { this(); }
    }

@@ -30,123 +30,51 @@ public final class IIIIIIIIIIIIIlIllllIIllIllIIlllIIlIIlIlIIlIlIIllIIIIlIlIlllll
 
    @Override
    public void g() {
-      Object var4 = null; // PX-FIX
-      Object var2 = null; // PX-FIX
-      int var1 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.p();
-      short var10000 = ((java.util.function.Supplier<Short>)(() -> { this.d().a(250); return 0; })).get();
+      int var1 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
+      boolean var2 = this.d().a((Number)Integer.valueOf(250));
       if (var1 == 0) {
-         if ((var10000 == 0)) {
+         if (!var2) {
             return;
          }
-
-         var10000 = ((short)((lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-            .b()
-            .a()) ? 1 : 0));
+         if (lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.b().a() && lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.b().c()) {
+            return;
+         }
+         var2 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.b().a();
       }
 
-      label73: {
-         label61:
-         if (var1 == 0) {
-            if ((var10000 != 0)) {
-               var10000 = ((short)((lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-                  .b()
-                  .c()) ? 1 : 0));
-               if (var1 != 0) {
-                  break label61;
-               }
-
-               if ((var10000 != 0)) {
-                  return;
-               }
-            }
-
-            var2 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-               .b();
-            if (var1 != 0) {
-               break label73;
-            }
-
-            var10000 = ((me.octo.client.PXDyn)var2).a();
-         }
-
-         label42:
-         if ((var10000 == 0)) {
-            var10000 = ((short)((IlIIIlIIIlIIIlIIlIIllIIIIlIllIllIlIlIIllllIIlIIIIIllIIIlIlllIIIlIIllIllIlIlllIllIllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .b()
-               .ae()) ? 1 : 0));
+      if (!var2) {
+         boolean var3 = IlIIIlIIIlIIIlIIlIIllIIIIlIllIllIlIlIIllllIIlIIIIIllIIIlIlllIIIlIIllIllIlIlllIllIllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b().ae();
+         if (var1 != 0 || var3) {
             if (var1 == 0) {
-               if ((var10000 == 0)) {
-                  break label42;
-               }
-
-               var10000 = ((short)((Intrinsics.areEqual(
-                  lllIllIlIlIIllIlIIIllllIlIlIllIlIlIlIlIIlIllIllIIlIlIIlIlllIlIlIIIIIIlIlllIIIIIIIIIII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                     .g(),
-                  BigDecimal.ZERO
-               )) ? 1 : 0));
-            }
-
-            label70: {
-               if (var1 == 0) {
-                  if ((var10000 != 0)) {
-                     lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-                        .b()
-                        .a(true);
-                     return;
-                  }
-
-                  var4 = this;
-                  if (var1 != 0) {
-                     break label70;
-                  }
-
-                  var10000 = ((short)((this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII) ? 1 : 0));
-               }
-
-               if ((var10000 != 0)) {
+               if (Intrinsics.areEqual(lllIllIlIlIIllIlIIIllllIlIlIllIlIlIlIlIIlIllIllIIlIlIIlIlllIlIlIIIIIIlIlllIIIIIIIIIII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(), BigDecimal.ZERO)) {
+                  lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.b().a(true);
                   return;
                }
-
-               var10000 = 30303;
-               short var10001 = -16897;
-               me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a("/bank");
-               this.d().f();
-               var4 = this;
+               var3 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
+            }
+            if (var3) {
+               return;
             }
 
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a("/bank");
+            this.d().f();
             this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = true;
             if (var1 == 0) {
                return;
             }
          }
-
-         lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-            .b()
-            .a(
-               lllIllIlIlIIllIlIIIllllIlIlIllIlIlIlIlIIlIllIllIIlIlIIlIlllIlIlIIIIIIlIlllIIIIIIIIIII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .h()
-            );
-         lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-            .b()
-            .b(true);
-         var2 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-            .b();
       }
 
-      BigDecimal var6 = ((me.octo.client.PXDyn)var2).b();
-      short var7 = 30302;
-      short var10002 = 25888;
-      var10002 = 30297;
-      short var10003 = -11378;
-      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c(
-         "Successfully retrieved " + var6 + " coins."
-      );
+      lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.b().a(lllIllIlIlIIllIlIIIllllIlIlIllIlIlIlIlIIlIllIllIIlIlIIlIlllIlIlIIIIIIlIlllIIIIIIIIIII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.h());
+      lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.b().b(true);
+      BigDecimal var6 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.b().b();
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Successfully retrieved " + var6 + " coins.");
       this.a(true);
    }
 
    @SubscribeEvent
    public final void c(@NotNull me.octo.client.events.impl.llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI var1) {
-      int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.p();
+      int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
       short var10002 = 30298;
       short var10003 = -18125;
       Intrinsics.checkNotNullParameter(var1, "event");
@@ -165,7 +93,7 @@ public final class IIIIIIIIIIIIIlIllllIIllIllIIlllIIlIIlIlIIlIlIIllIIIIlIlIlllll
             return;
          }
 
-         var4 = ((java.util.function.Supplier<Boolean>)(() -> { this.d().a(500); return false; })).get();
+         var4 = this.d().a((Number)Integer.valueOf(500));
       }
 
       if (var4) {

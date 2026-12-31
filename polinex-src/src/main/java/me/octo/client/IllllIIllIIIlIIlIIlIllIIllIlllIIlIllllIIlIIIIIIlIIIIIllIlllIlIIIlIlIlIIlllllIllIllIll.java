@@ -68,7 +68,6 @@ public final class IllllIIllIIIlIIlIIlIllIIllIlllIIlIllllIIlIIIIIIlIIIIIllIlllIl
    @Override
    public void aB() {
       String var1 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
-      IllllIIllIIIlIIlIIlIllIIllIlllIIlIllllIIlIIIIIIlIIIIIllIlllIlIIIlIlIlIIlllllIllIllIll var10000 = this;
       if (var1 == null) {
          if (this.ap().player == null) {
             return;
@@ -82,30 +81,17 @@ public final class IllllIIllIIIlIIlIIlIllIIllIlllIIlIllllIIlIIIIIIlIIIIIllIlllIl
          this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = var10001.getXRot();
          this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = 4.0F;
          this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = this.ap().options.getCameraType();
-         var10000 = this;
       }
 
-      var10000.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = false;
+      this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = false;
       if (var1 == null) {
-         label24: {
-            if (!((Boolean)((me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl)(IlIlllIllIllIlIlIlllIIIllIIllIIlIlIlIIlIlIlIllllIIIllIllIlllIIlIllIlIIIIIlIIllIIllIIl.a())).al())) {
-               var10000 = this;
-               if (var1 != null) {
-                  break label24;
-               }
-
-               if (this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI != CameraType.THIRD_PERSON_BACK) {
-                  this.ap().options.setCameraType(CameraType.THIRD_PERSON_BACK);
-               }
-            }
-
-            var10000 = this;
+         if (!IlIlllIllIllIlIlIlllIIIllIIllIIlIlIlIIlIlIlIllllIIIllIllIlllIIlIllIlIIIIIlIIllIIllIIl.a().al() && this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI != CameraType.THIRD_PERSON_BACK) {
+            this.ap().options.setCameraType(CameraType.THIRD_PERSON_BACK);
          }
 
-         var10000.aB();
+         super.aB();
       }
    }
-
    @Override
    public void aC() {
       String var1 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();

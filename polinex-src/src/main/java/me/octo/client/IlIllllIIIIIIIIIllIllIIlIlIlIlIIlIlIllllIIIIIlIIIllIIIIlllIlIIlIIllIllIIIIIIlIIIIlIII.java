@@ -206,8 +206,7 @@ public final class IlIllllIIIIIIIIIllIllIIlIlIlIlIIlIlIllllIIIIIlIIIllIIIIlllIlI
                               var24 = IIIllIIlllllIlIlllIIIlllIIlIlIllllIlIIlIIllIllIlllllIIIllllIIIIIlIIlIIlllIIIlIlllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                                  .b()
                                  .M();
-                              final var var24f = var24; // PX-FIX: lambda 捕获 final 副本
-                              var45 = ((java.util.function.Supplier<Boolean>)(() -> { llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.a(var24f * 1000L); return false; })).get();
+                              var45 = llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.a((Number)Long.valueOf(var24 * 1000L));
                            }
 
                            if (var2 != null) {

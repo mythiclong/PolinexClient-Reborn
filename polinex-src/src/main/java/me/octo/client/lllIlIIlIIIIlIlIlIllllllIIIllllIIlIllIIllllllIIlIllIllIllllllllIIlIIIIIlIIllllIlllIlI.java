@@ -32,11 +32,6 @@ import me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllII
 import me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII;
 
 public final class lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI(Object... px) {
-           this(0L); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    public lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI(long var1, int var2, kotlin.jvm.internal.DefaultConstructorMarker var3) {
       if ((var2 & 1) != 0) {
          var1 = System.currentTimeMillis();
@@ -67,131 +62,27 @@ public final class lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllll
    private static String[] a;
    private static String[] b;
 
+   @SuppressWarnings("unchecked")
    public lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI(long var1) {
-      Object var7 = null; // PX-FIX
       this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = var1;
-      String var10000 = r();
-      this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = RandomKt.Random(
-         this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-      );
+      String var3 = r();
+      this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = RandomKt.Random(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl);
       this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = new me.octo.client.utils.lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
-      Vec3 var10002 = Vec3.ZERO;
-      short var10004 = 971;
-      short var10005 = -14807;
-      Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-      this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = var10002;
+      Vec3 var4 = Vec3.ZERO;
+      Intrinsics.checkNotNullExpressionValue(var4, "ZERO");
+      this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = var4;
       this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = Collections.synchronizedList(new ArrayList<>(20));
-      this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = Collections.synchronizedMap(
-         new LinkedHashMap<Float, Long>() {
-            private static String a;
-
-            @Override
-            protected boolean removeEldestEntry(Entry<Float, Long> var1) {
-               String var10000x = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-               Intrinsics.checkNotNullParameter(var1, a);
-               String var2 = var10000x;
-               int var3 = this.size();
-               if (var2 != null) {
-                  var3 = var3 > 50 ? 1 : 0;
-               }
-
-               return (var3 != 0);
-            }
-
-            // $VF: Irreducible bytecode was duplicated to produce valid code
-            static {
-   pxClinit: {
-               char[] var10003 = "p?Z\u00018\\".toCharArray();
-               int var10004x = var10003.length;
-               int var0 = 0;
-               byte var6 = 118;
-               char[] var10002x = var10003;
-               int var1x = var10004x;
-               byte var10;
-               char[] var10005x;
-               int var10006;
-               if (var10004x <= 1) {
-                  var10005x = var10003;
-                  var10 = 118;
-                  var10006 = var0;
-               } else {
-                  var6 = 118;
-                  var1x = var10004x;
-                  if (var10004x <= var0) {
-                     String var9 = new String(var10003).intern();
-                     byte var4 = -1;
-                     a = var9;
-                     break pxClinit;
-                  }
-
-                  var10005x = var10003;
-                  var10 = 118;
-                  var10006 = var0;
-               }
-
-               while (true) {
-                  var10005x[var10006] = (char)(var10005x[var10006] ^ var10 ^ switch (var0 % 7) {
-                     case 0 -> 99;
-                     case 1 -> 37;
-                     case 2 -> 72;
-                     case 3 -> 18;
-                     case 4 -> 61;
-                     case 5 -> 94;
-                     default -> 78;
-                  });
-                  var0++;
-                  if (var6 == 0) {
-                     var10006 = var6;
-                     var10005x = var10002x;
-                     var10 = var6;
-                  } else {
-                     if (var1x <= var0) {
-                        String var8 = new String(var10002x).intern();
-                        byte var3 = -1;
-                        a = var8;
-                        break pxClinit;
-                     }
-
-                     var10005x = var10002x;
-                     var10 = var6;
-                     var10006 = var0;
-                  }
-               }
-            }
-}
-         }
-      );
+      this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = Collections.synchronizedMap(new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll());
       this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = Collections.synchronizedList(new ArrayList<>(10));
-      String var3 = var10000;
-
-      try {
-         label31: {
-   pxClinit: {
-            this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = Collections.synchronizedSet(new LinkedHashSet<>());
-            this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = System.currentTimeMillis();
-            if (var3 != null) {
-               var7 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                  .player;
-               if (me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                     .player
-                  != null) {
-                  break label31;
-               }
-            }
-
-            break pxClinit;
+      this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = Collections.synchronizedSet(new LinkedHashSet<>());
+      this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = System.currentTimeMillis();
+      if (var3 != null) {
+         LocalPlayer var5 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.player;
+         if (var5 != null) {
+            this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = var5.getY();
+            this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)var5);
          }
-}
-      } catch (NoSuchElementException var6) {
-         throw (RuntimeException)a(var6);
       }
-
-      LocalPlayer var4 =((LocalPlayer)( var7));
-      boolean var5 = false;
-      this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = var4.getY();
-      this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(
-         var4
-      );
    }
 
    public final boolean a() {
@@ -216,19 +107,21 @@ public final class lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllll
    }
 
    public final float e() {
-   float elapsed = (float)(System.currentTimeMillis() - this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll);
-   float value;
-   if (elapsed < 3000.0F) {
-      value = 1.0F;
-   } else if (elapsed < 8000.0F) {
-      value = 1.0F - (elapsed - 3000.0F) / 5000.0F * 0.4F;
-   } else if (elapsed < 15000.0F) {
-      value = 0.6F - (elapsed - 8000.0F) / 7000.0F * 0.3F;
-   } else {
-      value = 0.3F;
-   }
-
-   return RangesKt.coerceIn(value, 0.3F, 1.0F);
+      String var1 = r();
+      long var2 = System.currentTimeMillis() - this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
+      float var4;
+      if (var1 == null) {
+         var4 = var2 < 3000L ? 0.6F - (float)(var2 - 8000L) / 7000.0F * 0.3F : 0.3F;
+      } else if (var2 < 3000L) {
+         var4 = 1.0F;
+      } else if (var2 < 8000L) {
+         var4 = 1.0F - (float)(var2 - 3000L) / 5000.0F * 0.4F;
+      } else if (var2 < 15000L) {
+         var4 = 0.6F - (float)(var2 - 8000L) / 7000.0F * 0.3F;
+      } else {
+         var4 = 0.3F;
+      }
+      return RangesKt.coerceIn(var4, 0.3F, 1.0F);
    }
 
    public final float f() {
@@ -237,23 +130,17 @@ public final class lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllll
    }
 
    public final boolean g() {
-   Object player = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.player;
-   if (player == null) {
-      return false;
-   } else {
-      LocalPlayer localPlayer = (LocalPlayer)player;
-      return Math.abs(localPlayer.getY() - this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll) < 1.5;
-   }
+      if (r() == null) {
+         return false;
+      }
+      LocalPlayer var2 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.player;
+      return var2 != null && Math.abs(var2.getY() - this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll) < 1.5;
    }
 
    public final void a(long var1) throws InterruptedException {
-      try {
-         this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.b(var1);
-         if (Thread.currentThread().isInterrupted()) {
-            throw new InterruptedException();
-         }
-      } catch (InterruptedException var3) {
-         throw (RuntimeException)a(var3);
+      this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.b(var1);
+      if (Thread.currentThread().isInterrupted()) {
+         throw new InterruptedException();
       }
    }
 
@@ -280,67 +167,41 @@ public final class lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllll
       return (T)var1.get(this.a(0, var1.size()));
    }
 
-   private final float a(float param1) {
-   float floatValue = param1 % 360.0F;
-   if (floatValue >= 180.0F) {
-      floatValue -= 360.0F;
-   }
-
-   if (floatValue < -180.0F) {
-      floatValue += 360.0F;
-   }
-
-   return floatValue;
+   private final float a(float var1) {
+      String var2 = r();
+      float var3 = var1 % 360.0F;
+      if (var2 == null) {
+         if (!(var3 >= 180.0F)) {
+            var3 += 360.0F;
+         }
+      } else if (var3 >= 180.0F) {
+         var3 -= 360.0F;
+      } else if (var3 < -180.0F) {
+         var3 += 360.0F;
+      }
+      return var3;
    }
 
    public static List a(lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI var0, int var1, int var2, Object var3) {
-      if ((var2 & 1) != 0) {
+      String var4 = r();
+      if (var4 == null) {
+         var1 = var2 & 1;
+      } else if ((var2 & 1) != 0) {
          var1 = 5;
       }
-
       return var0.a(var1);
    }
 
    @NotNull
+   @SuppressWarnings("unchecked")
    public final List<Float> a(int var1) {
-      Object var15 = null; // PX-FIX
-      Iterable var3 = llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .a(var1);
-      boolean var4 = false;
-      var var6 = new ArrayList();
-      String var10000 = r();
-      boolean var7 = false;
-      Iterator var8 = var3.iterator();
-      String var2 = var10000;
-
-      while (var8.hasNext()) {
-         Object var9 = var8.next();
+      Iterable<?> var3 = llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var1);
+      List<Object> var6 = new ArrayList<>();
+      String var2 = r();
+      for (Object var9 : var3) {
          float var10 = ((Number)var9).floatValue();
-         boolean var11 = false;
-
-         label53: {
-            label52: {
-               try {
-                  var15 = this.f(var10);
-                  if (var2 == null) {
-                     break label53;
-                  }
-
-                  if (!((Boolean)var15)) {
-                     break label52;
-                  }
-               } catch (NoSuchElementException var13) {
-                  throw (RuntimeException)a(var13);
-               }
-
-               var15 = false;
-               break label53;
-            }
-
-            var15 = true;
-         }
-
-         if (((Boolean)(var15))) {
+         boolean var11 = this.f(var10);
+         if (var2 == null ? var11 : !var11) {
             var6.add(var9);
             if (var2 == null) {
                break;
@@ -348,209 +209,141 @@ public final class lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllll
          }
       }
 
-      var var14 = CollectionsKt.take(var6, var1);
-
-      try {
-         boolean var16 = var14.isEmpty();
-         if (var2 == null) {
-            return llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .a(var1);
-         }
-
-         if (!var16) {
-            return (List<Float>)var14;
-         }
-      } catch (NoSuchElementException var12) {
-         throw (RuntimeException)a(var12);
+      List<?> var12 = CollectionsKt.take(var6, var1);
+      if (var12.isEmpty() || var2 == null) {
+         return llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var1);
       }
-
-      boolean var17 = false;
-      return llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .a(var1);
+      return (List<Float>)var12;
    }
-
 
    public final boolean k() {
-   synchronized (this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI) {
-      if (this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.size() < 10) {
-         return false;
-      } else {
-         List<Vec3> list = CollectionsKt.takeLast(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI, 10);
-         List<Double> list2 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(list, 10));
-
-         for (Vec3 vec3 : list) {
-            list2.add(vec3.x);
+      List<Vec3> var2 = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
+      Intrinsics.checkNotNullExpressionValue(var2, "positionHistory");
+      String var1 = r();
+      synchronized (var2) {
+         List<Vec3> var4 = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
+         if (var1 != null) {
+            if (var4.size() < 10) {
+               return false;
+            }
+            var4 = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
+            Intrinsics.checkNotNullExpressionValue(var4, "positionHistory");
+            var4 = CollectionsKt.takeLast(var4, 10);
          }
 
-         double d = CollectionsKt.averageOfDouble(list2);
-         List<Double> list3 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(list, 10));
-
-         for (Vec3 vec4 : list) {
-            list3.add(vec4.y);
+         List<Double> var8 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(var4, 10));
+         double var15;
+         Iterator<Vec3> var10 = var4.iterator();
+         if (var1 == null && var10.hasNext()) {
+            var15 = var10.next().x;
+         } else {
+            while (var10.hasNext()) {
+               var8.add(var10.next().x);
+            }
+            var15 = CollectionsKt.averageOfDouble(var8);
          }
 
-         double e = CollectionsKt.averageOfDouble(list3);
-         List<Double> list4 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(list, 10));
-
-         for (Vec3 vec5 : list) {
-            list4.add(vec5.z);
+         List<Double> var11 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(var4, 10));
+         double var19;
+         Iterator<Vec3> var12 = var4.iterator();
+         if (var1 == null && var12.hasNext()) {
+            var19 = var12.next().y;
+         } else {
+            while (var12.hasNext()) {
+               var11.add(var12.next().y);
+            }
+            var19 = CollectionsKt.averageOfDouble(var11);
          }
 
-         double f = CollectionsKt.averageOfDouble(list4);
-         double g = 0.0;
-
-         for (Vec3 vec6 : list) {
-            double h = vec6.x - d;
-            double i = vec6.y - e;
-            double j = vec6.z - f;
-            double dist = Math.sqrt(h * h + i * i + j * j);
-            g = Math.max(g, dist);
+         List<Double> var13 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(var4, 10));
+         double var23;
+         Iterator<Vec3> var17 = var4.iterator();
+         if (var1 == null && var17.hasNext()) {
+            var23 = var17.next().z;
+         } else {
+            while (var17.hasNext()) {
+               var13.add(var17.next().z);
+            }
+            var23 = CollectionsKt.averageOfDouble(var13);
          }
 
-         return g < 2.0;
+         Iterator<Vec3> var18 = var4.iterator();
+         Vec3 var14;
+         if (var1 == null) {
+            // The original 473 -> 510 branch casts the iterator itself.
+            var14 = (Vec3)(Object)var18;
+         } else {
+            if (!var18.hasNext()) {
+               throw new NoSuchElementException();
+            }
+            var14 = var18.next();
+         }
+         double var25 = var14.x - var15;
+         double var27 = var14.y - var19;
+         double var29 = var14.z - var23;
+         double var31 = Math.sqrt(var25 * var25 + var27 * var27 + var29 * var29);
+         while (var18.hasNext()) {
+            Vec3 var33 = var18.next();
+            var25 = var33.x - var15;
+            var27 = var33.y - var19;
+            var29 = var33.z - var23;
+            var31 = Math.max(var31, Math.sqrt(var25 * var25 + var27 * var27 + var29 * var29));
+            if (var1 == null) {
+               break;
+            }
+         }
+         return var1 == null ? var31 != 2.0 : var31 < 2.0;
       }
-   }
    }
 
    public final void d(float var1) {
       float var2 = this.a(var1);
-      Map var10000 = this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
-      short var10002 = 969;
-      short var10003 = -12831;
-      Intrinsics.checkNotNullExpressionValue(this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl, "badWallYaws");
-      Map var3 = var10000;
-      Float var4 = var2;
-      Long var5 = System.currentTimeMillis();
-      var3.put(var4, var5);
+      Map<Float, Long> var3 = this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
+      Intrinsics.checkNotNullExpressionValue(var3, "badWallYaws");
+      var3.put(var2, System.currentTimeMillis());
    }
 
-   public final void e(float param1) {
-   float floatValue = this.a(param1);
-   synchronized (this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI) {
-      this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.add(floatValue);
-      if (this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.size() > 10) {
-         this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.remove(0);
-      }
-   }
-   }
-
-   public final boolean f(float param1) {
-   long longValue = System.currentTimeMillis();
-   float floatValue = this.a(param1);
-   Iterator<Map.Entry<Float, Long>> iterator = this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.entrySet().iterator();
-
-   while (iterator.hasNext()) {
-      Map.Entry<Float, Long> entry = iterator.next();
-      if (longValue - entry.getValue() > 15000L) {
-         iterator.remove();
-      }
-   }
-
-   if (this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.keySet().isEmpty()) {
-      return false;
-   } else {
-      for (Float floatObject : this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.keySet()) {
-         if (Math.abs(this.a(floatValue - floatObject)) < 15.0F) {
-            return true;
+   public final void e(float var1) {
+      String var2 = r();
+      float var3 = this.a(var1);
+      List<Float> var4 = this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+      Intrinsics.checkNotNullExpressionValue(var4, "goodRotationYaws");
+      synchronized (var4) {
+         this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.add(var3);
+         if (var2 != null && this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.size() > 10) {
+            this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.remove(0);
          }
       }
+   }
 
+   public final boolean f(float var1) {
+      long var3 = System.currentTimeMillis();
+      String var2 = r();
+      float var5 = this.a(var1);
+      Set<Entry<Float, Long>> var6 = this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.entrySet();
+      Function1<Entry<Float, Long>, Boolean> var7 = var8 -> a(var3, var8);
+      var6.removeIf((Object var9) -> a(var7, var9));
+      Iterable<Float> var10 = this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.keySet();
+      if (var2 != null && var10 instanceof Collection<?> var11 && var11.isEmpty()) {
+         return false;
+      }
+      for (Float var12 : var10) {
+         Intrinsics.checkNotNull(var12);
+         float var13 = Math.abs(this.a(var5 - var12));
+         if (var2 != null) {
+            if (var13 < 15.0F) {
+               return true;
+            }
+         } else {
+            // With a null guard the JVM jumps 195 -> 178 with iconst_1.
+            int var14 = var13 < 15.0F ? -1 : var13 == 15.0F ? 0 : 1;
+            while (var14 != 0) {
+               var14 = 1;
+            }
+         }
+      }
       return false;
    }
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 00: invokestatic java/lang/System.currentTimeMillis ()J
-      // 03: lstore 3
-      // 04: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r ()Ljava/lang/String;
-      // 07: aload 0
-      // 08: fload 1
-      // 09: invokespecial me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (F)F
-      // 0c: fstore 5
-      // 0e: astore 2
-      // 0f: aload 0
-      // 10: getfield me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl Ljava/util/Map;
-      // 13: invokeinterface java/util/Map.entrySet ()Ljava/util/Set; 1
-      // 18: lload 3
-      // 19: invokedynamic invoke (J)Lkotlin/jvm/functions/Function1; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ (Ljava/lang/Object;)Ljava/lang/Object;, me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (JLjava/util/Map$Entry;)Z, (Ljava/util/Map$Entry;)Ljava/lang/Boolean; ]
-      // 1e: invokedynamic test (Lkotlin/jvm/functions/Function1;)Ljava/util/function/Predicate; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ (Ljava/lang/Object;)Z, me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Lkotlin/jvm/functions/Function1;Ljava/lang/Object;)Z, (Ljava/lang/Object;)Z ]
-      // 23: invokeinterface java/util/Set.removeIf (Ljava/util/function/Predicate;)Z 2
-      // 28: pop
-      // 29: aload 0
-      // 2a: getfield me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl Ljava/util/Map;
-      // 2d: invokeinterface java/util/Map.keySet ()Ljava/util/Set; 1
-      // 32: checkcast java/lang/Iterable
-      // 35: astore 6
-      // 37: bipush 0
-      // 38: istore 7
-      // 3a: aload 6
-      // 3c: aload 2
-      // 3d: ifnull 76
-      // 40: instanceof java/util/Collection
-      // 43: ifeq 74
-      // 46: goto 4d
-      // 49: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 4c: athrow
-      // 4d: aload 6
-      // 4f: checkcast java/util/Collection
-      // 52: aload 2
-      // 53: ifnull 76
-      // 56: goto 5d
-      // 59: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 5c: athrow
-      // 5d: invokeinterface java/util/Collection.isEmpty ()Z 1
-      // 62: ifeq 74
-      // 65: goto 6c
-      // 68: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 6b: athrow
-      // 6c: bipush 0
-      // 6d: goto ca
-      // 70: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 73: athrow
-      // 74: aload 6
-      // 76: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-      // 7b: astore 8
-      // 7d: aload 8
-      // 7f: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 84: ifeq c9
-      // 87: aload 8
-      // 89: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 8e: astore 9
-      // 90: aload 9
-      // 92: checkcast java/lang/Float
-      // 95: astore 10
-      // 97: bipush 0
-      // 98: istore 11
-      // 9a: aload 0
-      // 9b: fload 5
-      // 9d: aload 10
-      // 9f: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNull (Ljava/lang/Object;)V
-      // a2: aload 10
-      // a4: invokevirtual java/lang/Float.floatValue ()F
-      // a7: fsub
-      // a8: invokespecial me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (F)F
-      // ab: invokestatic java/lang/Math.abs (F)F
-      // ae: ldc_w 15.0
-      // b1: fcmpg
-      // b2: aload 2
-      // b3: ifnull ba
-      // b6: ifge bd
-      // b9: bipush 1
-      // ba: goto be
-      // bd: bipush 0
-      // be: ifeq 7d
-      // c1: bipush 1
-      // c2: aload 2
-      // c3: ifnull b2
-      // c6: goto ca
-      // c9: bipush 0
-      // ca: ireturn
-   }
-
 
    @NotNull
    public final List<Float> l() {
@@ -598,15 +391,13 @@ public final class lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllll
    }
 
    public final void n() {
-      String var1 = r();
-      if (var1 == null) {
-         return;
+      if (r() != null) {
+         if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) {
+            return;
+         }
+         this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = true;
+         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = true;
       }
-      if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) {
-         return;
-      }
-      this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = true;
-      this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = true;
       this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(0L, 50L, () -> a(this));
    }
 
@@ -626,7 +417,10 @@ public final class lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllll
    }
 
    private final void o() {
-      LocalPlayer var2 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.player;
+      if (r() == null) {
+         return;
+      }
+      LocalPlayer var2 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.player;
       if (var2 == null) {
          return;
       }
@@ -668,9 +462,8 @@ public final class lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllll
             }
          }
       } catch (InterruptedException var10) {
-         throw new RuntimeException(var10);
+         kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(var10));
       }
-      return;
    }
 
    public final void p() {
@@ -702,357 +495,74 @@ public final class lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllll
    }
 
    private static final boolean a(long var0, Entry var2) {
-      String var10000 = r();
-      short var10002 = 967;
-      short var10003 = -32646;
+      String var3 = r();
       Intrinsics.checkNotNullParameter(var2, "it");
-      String var3 = var10000;
-
-      try {
-         Object var10001 = var2.getValue();
-         var10003 = 966;
-         short var10004 = -24749;
-         Intrinsics.checkNotNullExpressionValue(var10001, "<get-value>(...)");
-         long var7;
-         int var5 = (var7 = var0 - ((Number)var10001).longValue() - 15000L) == 0L ? 0 : (var7 < 0L ? -1 : 1);
-         if (var3 == null) {
-            return (var5 != 0);
-         }
-
-         if (var5 > 0) {
-            return (1 != 0);
-         }
-      } catch (NoSuchElementException var4) {
-         throw (RuntimeException)a(var4);
-      }
-
-      return (0 != 0);
+      Object var4 = var2.getValue();
+      Intrinsics.checkNotNullExpressionValue(var4, "<get-value>(...)");
+      long var5 = var0 - ((Number)var4).longValue();
+      return var3 == null ? var5 != 15000L : var5 > 15000L;
    }
 
    private static final boolean a(Function1 var0, Object var1) {
       return (Boolean)var0.invoke(var1);
    }
 
-   private static final Unit a(lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI param0) {
-      try {
-         if (!param0.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) {
-            return Unit.INSTANCE;
-         }
-
-         float floatValue = param0.h();
-         if (floatValue < 0.35F) {
-            int intValue = 2 + param0.a(0, 4);
-
-            for (int intValue2 = 0; intValue2 < intValue; intValue2++) {
-               if (!param0.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) {
-                  break;
-               }
-
-               IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i();
-               long longValue;
-               if (param0.h() < 0.3F) {
-                  longValue = param0.a(35L, 70L);
-               } else if (param0.h() < 0.6F) {
-                  longValue = param0.a(50L, 90L);
-               } else {
-                  longValue = param0.a(70L, 130L);
-               }
-
-               param0.a(longValue);
-            }
-
-            long longValue3;
-            if (param0.h() < 0.4F) {
-               longValue3 = param0.a(300L, 600L);
-            } else if (param0.h() < 0.7F) {
-               longValue3 = param0.a(500L, 900L);
-            } else {
-               longValue3 = param0.a(700L, 1200L);
-            }
-
-            param0.a(longValue3);
-         } else if (floatValue < 0.55F) {
-            IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i();
-            if (param0.h() < 0.3F) {
-               param0.a(param0.a(40L, 80L));
-               IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i();
-            }
-
-            param0.a(param0.a(200L, 450L));
-         } else if (floatValue < 0.75F) {
-            IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i();
-            param0.a(param0.a(150L, 350L));
-         } else {
-            param0.a(param0.a(250L, 550L));
-         }
-
-         if (param0.h() < 0.08F) {
-            param0.o();
-         }
-      } catch (InterruptedException interruptedException) {
-         throw (RuntimeException)a(interruptedException);
+   private static final Unit a(lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI var0) {
+      String var1 = r();
+      if (var1 != null && !var0.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) {
+         return Unit.INSTANCE;
       }
 
+      float var2 = var0.h();
+      try {
+         if (var1 == null) {
+            var0.a(var0.a(150L, 350L));
+            var0.a(var0.a(250L, 550L));
+         } else if (var2 < 0.35F) {
+            int var3 = 2 + var0.a(0, 4);
+            for (int var4 = 0; var4 < var3 && var0.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll; ++var4) {
+               IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i();
+               long var5;
+               if (var0.h() < 0.3F) {
+                  var5 = var0.a(35L, 70L);
+               } else if (var0.h() < 0.6F) {
+                  var5 = var0.a(50L, 90L);
+               } else {
+                  var5 = var0.a(70L, 130L);
+               }
+               var0.a(var5);
+            }
+
+            long var7;
+            if (var0.h() < 0.4F) {
+               var7 = var0.a(300L, 600L);
+            } else if (var0.h() < 0.7F) {
+               var7 = var0.a(500L, 900L);
+            } else {
+               var7 = var0.a(700L, 1200L);
+            }
+            var0.a(var7);
+         } else if (var2 < 0.55F) {
+            IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i();
+            if (var0.h() < 0.3F) {
+               var0.a(var0.a(40L, 80L));
+               IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i();
+            }
+            var0.a(var0.a(200L, 450L));
+         } else if (var2 < 0.75F) {
+            IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i();
+            var0.a(var0.a(150L, 350L));
+         } else {
+            var0.a(var0.a(250L, 550L));
+         }
+      } catch (InterruptedException var9) {
+         kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(var9));
+      }
+
+      if (var1 == null || var0.h() < 0.08F) {
+         var0.o();
+      }
       return Unit.INSTANCE;
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r ()Ljava/lang/String;
-      // 003: astore 1
-      // 004: aload 0
-      // 005: aload 1
-      // 006: ifnull 01f
-      // 009: getfield me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Z
-      // 00c: ifne 01e
-      // 00f: goto 016
-      // 012: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 015: athrow
-      // 016: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 019: areturn
-      // 01a: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 01d: athrow
-      // 01e: aload 0
-      // 01f: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.h ()F
-      // 022: fstore 2
-      // 023: nop
-      // 024: fload 2
-      // 025: ldc_w 0.35
-      // 028: fcmpg
-      // 029: aload 1
-      // 02a: ifnull 14a
-      // 02d: ifge 13e
-      // 030: goto 037
-      // 033: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 036: athrow
-      // 037: bipush 2
-      // 038: aload 0
-      // 039: bipush 0
-      // 03a: bipush 4
-      // 03b: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (II)I
-      // 03e: iadd
-      // 03f: istore 3
-      // 040: bipush 0
-      // 041: istore 4
-      // 043: iload 4
-      // 045: iload 3
-      // 046: if_icmpge 0da
-      // 049: aload 0
-      // 04a: getfield me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Z
-      // 04d: aload 1
-      // 04e: ifnull 0e2
-      // 051: aload 1
-      // 052: ifnull 0e2
-      // 055: goto 05c
-      // 058: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 05b: athrow
-      // 05c: ifeq 0da
-      // 05f: goto 066
-      // 062: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 065: athrow
-      // 066: getstatic me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 069: invokevirtual me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.i ()Z
-      // 06c: pop
-      // 06d: nop
-      // 06e: aload 0
-      // 06f: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.h ()F
-      // 072: ldc 0.3
-      // 074: fcmpg
-      // 075: aload 1
-      // 076: ifnull 0ad
-      // 079: goto 080
-      // 07c: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 07f: athrow
-      // 080: ifge 09b
-      // 083: goto 08a
-      // 086: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 089: athrow
-      // 08a: aload 0
-      // 08b: ldc2_w 35
-      // 08e: ldc2_w 70
-      // 091: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (JJ)J
-      // 094: goto 0cb
-      // 097: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 09a: athrow
-      // 09b: aload 0
-      // 09c: aload 1
-      // 09d: ifnull 0c2
-      // 0a0: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.h ()F
-      // 0a3: ldc 0.6
-      // 0a5: fcmpg
-      // 0a6: goto 0ad
-      // 0a9: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0ac: athrow
-      // 0ad: ifge 0c1
-      // 0b0: aload 0
-      // 0b1: ldc2_w 50
-      // 0b4: ldc2_w 90
-      // 0b7: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (JJ)J
-      // 0ba: goto 0cb
-      // 0bd: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0c0: athrow
-      // 0c1: aload 0
-      // 0c2: ldc2_w 70
-      // 0c5: ldc2_w 130
-      // 0c8: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (JJ)J
-      // 0cb: lstore 5
-      // 0cd: aload 0
-      // 0ce: lload 5
-      // 0d0: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (J)V
-      // 0d3: iinc 4 1
-      // 0d6: aload 1
-      // 0d7: ifnonnull 043
-      // 0da: nop
-      // 0db: aload 0
-      // 0dc: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.h ()F
-      // 0df: ldc 0.4
-      // 0e1: fcmpg
-      // 0e2: aload 1
-      // 0e3: ifnull 114
-      // 0e6: ifge 101
-      // 0e9: goto 0f0
-      // 0ec: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0ef: athrow
-      // 0f0: aload 0
-      // 0f1: ldc2_w 300
-      // 0f4: ldc2_w 600
-      // 0f7: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (JJ)J
-      // 0fa: goto 132
-      // 0fd: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 100: athrow
-      // 101: aload 0
-      // 102: aload 1
-      // 103: ifnull 129
-      // 106: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.h ()F
-      // 109: ldc_w 0.7
-      // 10c: fcmpg
-      // 10d: goto 114
-      // 110: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 113: athrow
-      // 114: ifge 128
-      // 117: aload 0
-      // 118: ldc2_w 500
-      // 11b: ldc2_w 900
-      // 11e: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (JJ)J
-      // 121: goto 132
-      // 124: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 127: athrow
-      // 128: aload 0
-      // 129: ldc2_w 700
-      // 12c: ldc2_w 1200
-      // 12f: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (JJ)J
-      // 132: lstore 4
-      // 134: aload 0
-      // 135: lload 4
-      // 137: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (J)V
-      // 13a: aload 1
-      // 13b: ifnonnull 1f7
-      // 13e: fload 2
-      // 13f: ldc_w 0.55
-      // 142: fcmpg
-      // 143: goto 14a
-      // 146: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 149: athrow
-      // 14a: aload 1
-      // 14b: ifnull 1b7
-      // 14e: ifge 1ab
-      // 151: goto 158
-      // 154: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 157: athrow
-      // 158: getstatic me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 15b: invokevirtual me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.i ()Z
-      // 15e: pop
-      // 15f: aload 0
-      // 160: aload 1
-      // 161: ifnull 198
-      // 164: goto 16b
-      // 167: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 16a: athrow
-      // 16b: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.h ()F
-      // 16e: ldc 0.3
-      // 170: fcmpg
-      // 171: ifge 197
-      // 174: goto 17b
-      // 177: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 17a: athrow
-      // 17b: aload 0
-      // 17c: aload 0
-      // 17d: ldc2_w 40
-      // 180: ldc2_w 80
-      // 183: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (JJ)J
-      // 186: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (J)V
-      // 189: getstatic me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 18c: invokevirtual me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.i ()Z
-      // 18f: pop
-      // 190: goto 197
-      // 193: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 196: athrow
-      // 197: aload 0
-      // 198: ldc2_w 200
-      // 19b: ldc2_w 450
-      // 19e: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (JJ)J
-      // 1a1: lstore 3
-      // 1a2: aload 0
-      // 1a3: lload 3
-      // 1a4: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (J)V
-      // 1a7: aload 1
-      // 1a8: ifnonnull 1f7
-      // 1ab: fload 2
-      // 1ac: ldc_w 0.75
-      // 1af: fcmpg
-      // 1b0: goto 1b7
-      // 1b3: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1b6: athrow
-      // 1b7: aload 1
-      // 1b8: ifnull 1d2
-      // 1bb: ifge 1e7
-      // 1be: goto 1c5
-      // 1c1: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1c4: athrow
-      // 1c5: getstatic me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 1c8: invokevirtual me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.i ()Z
-      // 1cb: goto 1d2
-      // 1ce: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1d1: athrow
-      // 1d2: pop
-      // 1d3: aload 0
-      // 1d4: ldc2_w 150
-      // 1d7: ldc2_w 350
-      // 1da: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (JJ)J
-      // 1dd: lstore 3
-      // 1de: aload 0
-      // 1df: lload 3
-      // 1e0: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (J)V
-      // 1e3: aload 1
-      // 1e4: ifnonnull 1f7
-      // 1e7: aload 0
-      // 1e8: ldc2_w 250
-      // 1eb: ldc2_w 550
-      // 1ee: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (JJ)J
-      // 1f1: lstore 3
-      // 1f2: aload 0
-      // 1f3: lload 3
-      // 1f4: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (J)V
-      // 1f7: aload 0
-      // 1f8: aload 1
-      // 1f9: ifnull 215
-      // 1fc: invokevirtual me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.h ()F
-      // 1ff: ldc_w 0.08
-      // 202: fcmpg
-      // 203: ifge 218
-      // 206: goto 20d
-      // 209: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 20c: athrow
-      // 20d: aload 0
-      // 20e: goto 215
-      // 211: invokestatic me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 214: athrow
-      // 215: invokespecial me/octo/client/lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.o ()V
-      // 218: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 21b: areturn
    }
 
    public lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI() {
@@ -1466,5 +976,135 @@ public final class lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllll
       }
 
       return b[var2];
+   }
+
+   // Keep the erased Kotlin bridge signatures, including getOrDefault(Object, Object).
+   @SuppressWarnings({"rawtypes", "unchecked"})
+   public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll extends LinkedHashMap {
+      private static String a;
+
+      llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
+         super(16, 0.75F, true);
+      }
+
+      @Override
+      protected boolean removeEldestEntry(Map.Entry var1) {
+         String var2 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
+         Intrinsics.checkNotNullParameter(var1, a);
+         int var3 = this.size();
+         return var2 == null ? (var3 & 1) != 0 : var3 > 50;
+      }
+
+      public boolean a(Long var1) {
+         return super.containsValue(var1);
+      }
+
+      @Override
+      public final boolean containsValue(Object var1) {
+         String var2 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
+         return var1 instanceof Long && (var2 == null || this.a((Long)var1));
+      }
+
+      public Long a(Float var1) {
+         return (Long)super.get(var1);
+      }
+
+      @Override
+      public final Object get(Object var1) {
+         return var1 instanceof Float ? this.a((Float)var1) : null;
+      }
+
+      public final Long a(Object var1) {
+         return var1 instanceof Float ? this.a((Float)var1) : null;
+      }
+
+      public Long a(Float var1, Long var2) {
+         return (Long)super.getOrDefault(var1, var2);
+      }
+
+      @Override
+      public final Object getOrDefault(Object var1, Object var2) {
+         if (lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r() == null) {
+            return var1;
+         }
+         return var1 instanceof Float ? this.a((Float)var1, (Long)var2) : var2;
+      }
+
+      public final Long a(Object var1, Long var2) {
+         return var1 instanceof Float ? this.a((Float)var1, var2) : var2;
+      }
+
+      public Collection<Long> a() {
+         return super.values();
+      }
+
+      @Override
+      public final Collection<Long> values() {
+         return this.a();
+      }
+
+      public int b() {
+         return super.size();
+      }
+
+      @Override
+      public final int size() {
+         return this.b();
+      }
+
+      public boolean b(Float var1) {
+         return super.containsKey(var1);
+      }
+
+      @Override
+      public final boolean containsKey(Object var1) {
+         String var2 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
+         return var1 instanceof Float && (var2 == null || this.b((Float)var1));
+      }
+
+      public Long c(Float var1) {
+         return (Long)super.remove(var1);
+      }
+
+      @Override
+      public final Object remove(Object var1) {
+         return var1 instanceof Float ? this.c((Float)var1) : null;
+      }
+
+      public final Long b(Object var1) {
+         return var1 instanceof Float ? this.c((Float)var1) : null;
+      }
+
+      public boolean b(Float var1, Long var2) {
+         return super.remove(var1, var2);
+      }
+
+      @Override
+      public final boolean remove(Object var1, Object var2) {
+         String var3 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
+         return var1 instanceof Float && (var3 == null || var2 instanceof Long && this.b((Float)var1, (Long)var2));
+      }
+
+      public Set<Float> c() {
+         return super.keySet();
+      }
+
+      @Override
+      public final Set<Float> keySet() {
+         return this.c();
+      }
+
+      public Set<Map.Entry<Float, Long>> d() {
+         return super.entrySet();
+      }
+
+      @Override
+      public final Set<Map.Entry<Float, Long>> entrySet() {
+         return this.d();
+      }
+
+      static {
+         a = "eldest";
+      }
    }
 }

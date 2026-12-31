@@ -31,8 +31,6 @@ import java.awt.datatransfer.DataFlavor;
 import me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI;
 
 public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII {
-    public llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII(Object... pxVarargs) { } // PX-FIX varargs ctor
-
    @NotNull
    public static llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private static Gson lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
@@ -62,7 +60,7 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
 
    @NotNull
    public final List<String> b() {
-      File[] var10000 = this.a().listFiles((java.io.FileFilter)null);
+      File[] var10000 = this.a().listFiles((java.io.FileFilter)(llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII::b));
       if (var10000 == null) {
          var10000 = new File[0];
       }
@@ -287,19 +285,19 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
          .b();
       boolean var4 = false;
 
-      for (Entry var6 : (Iterable<Entry>)(var3.entrySet())) {
+      for (Entry var6 : (Set<Entry>)var3.entrySet()) {
          boolean var8 = false;
          String var9 = (String)var6.getKey();
          Function0 var10 = (Function0)var6.getValue();
          me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var11 = (me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll)var10.invoke();
-         var2.b().put(var9, var11.o());
+         ((Map)var2.b()).put(var9, var11.o());
       }
 
       var3 = llIIlIlllIlllIlIlIlIlllllIlIlIIlllIIllIIllllllIlIlIIIlIllIllIlllIIIlIIIllllllllIIIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .c();
       var4 = false;
 
-      for (Entry var18 : (Iterable<Entry>)(var3.entrySet())) {
+      for (Entry var18 : (Set<Entry>)var3.entrySet()) {
          boolean var20 = false;
          String var22 = (String)var18.getKey();
          Function0 var24 = (Function0)var18.getValue();
@@ -316,11 +314,11 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
          .d();
       var4 = false;
 
-      for (Entry var19 : (Iterable<Entry>)(var3.entrySet())) {
+      for (Entry var19 : (Set<Entry>)var3.entrySet()) {
          boolean var21 = false;
          String var23 = (String)var19.getKey();
          Function0 var25 = (Function0)var19.getValue();
-         var2.d().put(var23, (Float)var25.invoke());
+         ((Map)var2.d()).put(var23, var25.invoke());
       }
 
       return var2;
@@ -400,15 +398,22 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
    public final llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll e(
       @NotNull String param1
    ) {
+      int[] var1 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       kotlin.jvm.internal.Intrinsics.checkNotNullParameter(param1, "json");
       llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var2;
       try {
          com.google.gson.JsonObject var3 = com.google.gson.JsonParser.parseString(param1).getAsJsonObject();
          kotlin.jvm.internal.Intrinsics.checkNotNull(var3);
-         com.google.gson.JsonElement var5 = var3.get("name");
-         var2 = this.a(var3, var5 != null ? var5.getAsString() : "Imported");
+         String var6 = null;
+         if (var1 == null) {
+            com.google.gson.JsonElement var5 = var3.get("name");
+            if (var5 != null) {
+               var6 = var5.getAsString();
+            }
+         }
+         var2 = this.a(var3, var6 != null ? var6 : "Imported");
       } catch (Exception var4) {
-         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Failed to parse theme json:" + var4.getMessage());
+         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Failed to parse theme json: " + var4.getMessage());
          var2 = null;
       }
       return var2;
@@ -432,21 +437,23 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
    @Nullable
    public final String d() {
       int[] var1 = me.octo.client.llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
-      String var2;
       try {
          var var4 = Toolkit.getDefaultToolkit().getSystemClipboard();
-         if (var1 == null && !var4.isDataFlavorAvailable(DataFlavor.stringFlavor)) {
-            return null;
+         DataFlavor var3 = DataFlavor.stringFlavor;
+         if (var1 == null) {
+            if (!var4.isDataFlavorAvailable(var3)) {
+               return null;
+            }
+            var3 = DataFlavor.stringFlavor;
          }
 
-         Object var5 = var4.getData(DataFlavor.stringFlavor);
-         var2 = (var1 != null || var5 instanceof String) ? (String)var5 : null;
+         // Keep both receiver loads (12 and 39) at the getData join. The null-receiver diagnostic is logged.
+         Object var5 = (var1 != null ? var4 : var4).getData(var3);
+         return (var1 != null || var5 instanceof String) ? (String)var5 : null;
       } catch (Exception var6) {
-         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Clipboard read failed:" + var6.getMessage());
-         var2 = null;
+         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Clipboard read failed: " + var6.getMessage());
+         return null;
       }
-
-      return var2;
    }
 
    @Nullable
@@ -705,10 +712,7 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
    }
 
    private final int g(String var1) {
-      Object var10000 = null; // PX-FIX: init（乱序赋值）
-      String var2 = StringsKt.removePrefix((String)var10000, "0x");
-
-      StringsKt.removePrefix(var1, "#");
+      String var2 = StringsKt.removePrefix(StringsKt.removePrefix(var1, "#"), "0x");
       short var10001 = -20533;
       short var10002 = 22439;
       return switch (var2.length()) {
@@ -720,109 +724,26 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
 
    @NotNull
    public final String h(@NotNull String var1) {
-      Object var16 = null; // PX-FIX
-      int[] var2;
-      Object var15;
-      label69: {
-         short var10001 = -20539;
-         short var10002 = -9969;
-         Intrinsics.checkNotNullParameter(var1, "name");
-         var15 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
-         CharSequence var4 = StringsKt.trim(var1).toString();
-         var2 = (int[])var15;
-         boolean var12 = StringsKt.isBlank(var4);
-         if (var2 == null) {
-            if (!var12) {
-               var15 = var4;
-               break label69;
-            }
-
-            boolean var13 = false;
-         }
-
-         short var14 = -20526;
-         var10001 = -18195;
-         var15 = "Untitled";
-      }
-
-      String var3 = (String)var15;
+      Intrinsics.checkNotNullParameter(var1, "name");
+      int[] var2 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
+      String var4 = StringsKt.trim((CharSequence)var1).toString();
+      String var3 = !StringsKt.isBlank(var4) && var2 == null ? var4 : "Untitled";
       StringBuilder var11 = new StringBuilder();
-      var var5 = var3;
-      boolean var6 = false;
-      int var7 = 0;
-
-      while (true) {
-         if (var7 < var5.length()) {
-            char var8 = var5.charAt(var7);
-            boolean var10 = false;
-            var16 = Character.isLetterOrDigit(var8);
-            if (var2 != null) {
-               break;
-            }
-
-            label57: {
-               label73: {
-                  if (var2 == null) {
-                     if (!((Boolean)var16)) {
-                        break label73;
-                     }
-
-                     var16 = var8;
-                  }
-
-                  byte var22 = 32;
-                  if (var2 == null) {
-                     if (((Character)var16) == ' ') {
-                        break label73;
-                     }
-
-                     var16 = var8;
-                     var22 = 95;
-                  }
-
-                  if (var2 == null) {
-                     if ((Boolean)var16 == ((var22 == 0))) {
-                        break label73;
-                     }
-
-                     var16 = var8;
-                     var22 = 45;
-                  }
-
-                  if ((Boolean)var16 != ((var22 == 0))) {
-                     break label57;
-                  }
-               }
-
-               var11.append(var8);
-            }
-
-            var7++;
-            if (var2 == null) {
-               continue;
-            }
+      for (int var7 = 0; var7 < var3.length(); var7++) {
+         char var9 = var3.charAt(var7);
+         boolean var10 = Character.isLetterOrDigit(var9);
+         if (var2 != null) {
+            return "Untitled";
          }
-
-         var15 = var11.toString();
-         short var24 = -20515;
-         short var10003 = 30560;
-         Intrinsics.checkNotNullExpressionValue(var15, "toString(...)");
-         var5 = StringsKt.take((String)var15, 40);
-         var16 = StringsKt.isBlank(var5);
-         break;
+         if (var10 || var9 == ' ' || var9 == '_' || var9 == '-') {
+            var11.append(var9);
+         }
       }
 
-      if (var2 == null) {
-         if (((Boolean)(var16))) {
-            return var5;
-         }
-
-         boolean var18 = false;
-      }
-
-      short var19 = -20537;
-      short var23 = 8981;
-      return "Untitled";
+      String var15 = var11.toString();
+      Intrinsics.checkNotNullExpressionValue(var15, "toString(...)");
+      String var5 = StringsKt.take(var15, 40);
+      return StringsKt.isBlank(var5) ? "Untitled" : var5;
    }
 
    private static final boolean b(File var0) {
@@ -1250,11 +1171,6 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-           this("", new LinkedHashMap<>(), new LinkedHashMap<>(), new LinkedHashMap<>()); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
       @NotNull
       private String IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       @NotNull
@@ -1911,7 +1827,14 @@ public final class llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllll
            return var0.b(var1);
        }
        public static me.octo.client.llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(me.octo.client.llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0, java.lang.String var1, java.util.LinkedHashMap var2, java.util.LinkedHashMap var3, java.util.LinkedHashMap var4, int var5, java.lang.Object var6) {
-           if ((var5 & 8) != 0) var4 = var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+           if (llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n() == null) {
+               if ((var5 & 1) != 0) var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+               if ((var5 & 2) != 0) var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+               if ((var5 & 4) != 0) var3 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+               if ((var5 & 8) != 0) var4 = var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+           } else if ((var5 & 1) != 0) {
+               var4 = var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+           }
            return var0.a(var1, var2, var3, var4);
        }
    }

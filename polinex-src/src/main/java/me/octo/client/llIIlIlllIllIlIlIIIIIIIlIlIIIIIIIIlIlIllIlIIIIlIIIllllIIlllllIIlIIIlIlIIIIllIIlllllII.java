@@ -147,60 +147,41 @@ public final class llIIlIlllIllIlIlIIIIIIIlIlIIIIIIIIlIlIllIlIIIIlIIIllllIIlllll
    }
 
    private final void a(File var1) {
-      String[] var10000 = IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.c();
-      Path var10001 = var1.toPath();
-      OpenOption[] var3 = new OpenOption[]{StandardOpenOption.READ};
-      FileChannel var17;
-
+      String[] var2 = IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.c();
+      Path path = var1.toPath();
       try {
-         var17 = FileChannel.open(var10001, var3);
-      }
-      catch (java.io.IOException iOException) {
-         throw new RuntimeException(iOException);
-      }
-      String[] var2 = var10000;
-      Throwable var4 = null;
-
-      try {
-         FileChannel var5 = var17;
-         boolean var6 = false;
-         ByteBuffer var7 = ByteBuffer.allocateDirect(65544);
-
-         label53: {
-            while (var7.hasRemaining()) {
-               try {
-                  var5.read(var7);
-                  if (var2 == null) {
-                     break label53;
+         FileChannel channel = FileChannel.open(path, StandardOpenOption.READ);
+         Throwable failure = null;
+         try {
+            ByteBuffer data = ByteBuffer.allocateDirect(65544);
+            fill: {
+               while (data.hasRemaining()) {
+                  try {
+                     channel.read(data);
+                     if (var2 == null) {
+                        break fill;
+                     }
+                  } catch (Throwable readFailure) {
+                     a(readFailure);
+                     throw readFailure;
                   }
-
-                  if (var2 == null) {
-                     break;
-                  }
-               } catch (Throwable var14) {
-                  throw (RuntimeException)a(var14);
                }
+               data.flip();
             }
 
-            var7.flip();
+            int x = data.getInt();
+            int z = data.getInt();
+            ByteBuffer values = data.slice();
+            ((java.util.Map<llIIlIlllIllIlIlIIIIIIIlIlIIIIIIIIlIlIllIlIIIIlIIIllllIIlllllIIlIIIlIlIIIIllIIlllllII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll, ByteBuffer>)this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII).put(new llIIlIlllIllIlIlIIIIIIIlIlIIIIIIIIlIlIllIlIIIIlIIIllllIIlllllIIlIIIlIlIIIIllIIlllllII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(x, z), values);
+            Unit finished = Unit.INSTANCE;
+         } catch (Throwable thrown) {
+            failure = thrown;
+            throw thrown;
+         } finally {
+            CloseableKt.closeFinally(channel, failure);
          }
-
-         int var8 = var7.getInt();
-         int var9 = var7.getInt();
-         ByteBuffer var10 = var7.slice();
-         this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .put(
-               new llIIlIlllIllIlIlIIIIIIIlIlIIIIIIIIlIlIllIlIIIIlIIIllllIIlllllIIlIIIlIlIIIIllIIlllllII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
-                  var8, var9
-               ),
-               var10
-            );
-         Unit var18 = Unit.INSTANCE;
-      } catch (Throwable var15) {
-         var4 = var15;
-         throw var15;
-      } finally {
-         CloseableKt.closeFinally(var17, var4);
+      } catch (IOException exception) {
+         rethrowIoException(exception);
       }
    }
 
@@ -985,6 +966,24 @@ public final class llIIlIlllIllIlIlIIIIIIIlIlIIIIIIIIlIlIllIlIIIIlIIIllllIIlllll
          return new llIIlIlllIllIlIlIIIIIIIlIlIIIIIIIIlIlIllIlIIIIlIIIllllIIlllllIIlIIIlIlIIIIllIIlllllII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
             var1, var2
          );
+      }
+
+      public static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(
+         llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0, int var1, int var2, int var3, Object var4
+      ) {
+         String[] var5 = me.octo.client.IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.c();
+         if (var5 == null) {
+            // The value at 10 goes directly to istore_2 at 36.
+            var2 = var3 & 1;
+         } else {
+            if ((var3 & 1) != 0) {
+               var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+            }
+            if ((var3 & 2) != 0) {
+               var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+            }
+         }
+         return var0.a(var1, var2);
       }
 
       @NotNull

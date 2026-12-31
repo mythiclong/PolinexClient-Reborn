@@ -29,6 +29,18 @@ public record lllIlIIIIlllIlIIIIIIIllIIllIllIlllIIlIllIllIllIIlIlIlIIlllIlIIIllI
    private static String[] a;
    private static String[] b;
 
+   public final float i() {
+      return this.i;
+   }
+
+   public final float j() {
+      return this.j;
+   }
+
+   public final float k() {
+      return this.k;
+   }
+
    public lllIlIIIIlllIlIIIIIIIllIIllIllIlllIIlIllIllIllIIlIlIlIIlllIlIIIllIIIlIlIIIIIIllllIIII(double var1, double var3, double var5) {
       this((float)var1, (float)var3, (float)var5);
    }
@@ -170,19 +182,38 @@ public record lllIlIIIIlllIlIIIIIIIllIIllIllIlllIIlIllIllIllIIlIlIlIIlllIlIIIllI
       return new lllIlIIIIlllIlIIIIIIIllIIllIllIlllIIlIllIllIllIIlIlIlIIlllIlIIIllIIIlIlIIIIIIllllIIII(var1, var2, var3);
    }
 
+   public static lllIlIIIIlllIlIIIIIIIllIIllIllIlllIIlIllIllIllIIlIlIlIIlllIlIIIllIIIlIlIIIIIIllllIIII a(lllIlIIIIlllIlIIIIIIIllIIllIllIlllIIlIllIllIllIIlIlIlIIlllIlIIIllIIIlIlIIIIIIllllIIII var0, float var1, float var2, float var3, int var4, Object var5) {
+      String var6 = llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.s();
+      int var7 = var4 & 1;
+      if (var6 == null) {
+         if (var7 != 0) {
+            var1 = var0.i;
+         }
+         var7 = var4 & 2;
+      }
+      if (var6 == null) {
+         if (var7 != 0) {
+            var2 = var0.j;
+         }
+         var7 = var4 & 4;
+      }
+      if (var7 != 0) {
+         var3 = var0.k;
+      }
+      return var0.b(var1, var2, var3);
+   }
+
    @NotNull
    @Override
    public String toString() {
-      short var10000 = 10186;
-      float var1 = this.k;
-      float var2 = this.j;
       float var3 = this.i;
-      short var10001 = -22737;
-      short var10002 = 10189;
-      short var10003 = 25267;
-      short var10004 = 10190;
-      short var10005 = -21223;
-      return "Vec3f(x=" + var3 + ", y=" + var2 + ", z=" + var1 + ")";
+      float var2 = this.j;
+      float var1 = this.k;
+      String var4 = "Vec3f(x=";
+      String var5 = ", y=";
+      String var6 = ", z=";
+      String var7 = ")";
+      return var4 + var3 + var5 + var2 + var6 + var1 + var7;
    }
 
    @Override
@@ -325,7 +356,7 @@ while (true) {
                      a = var5;
                      b = new String[7];
                      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new lllIlIIIIlllIlIIIIIIIllIIllIllIlllIIlIllIllIllIIlIlIlIIlllIlIIIllIIIlIlIIIIIIllllIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
-                        (Object) null
+                        (kotlin.jvm.internal.DefaultConstructorMarker)null
                      );
                      lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = new lllIlIIIIlllIlIIIIIIIllIIllIllIlllIIlIllIllIllIIlIlIlIIlllIlIIIllIIIlIlIIIIIIllllIIII(
                         0.0F, 0.0F, 0.0F
@@ -656,13 +687,9 @@ while (true) {
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-        // PX-FIX DCM: kotlin-synthesized <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
-           this();
-        }
+      public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker var1) {
+         this();
+      }
 
 
       private static String a;
@@ -741,10 +768,4 @@ while (true) {
          }
       }
    }
-      public static me.octo.client.lllIlIIIIlllIlIIIIIIIllIIllIllIlllIIlIllIllIllIIlIlIlIIlllIlIIIllIIIlIlIIIIIIllllIIII a(me.octo.client.lllIlIIIIlllIlIIIIIIIllIIllIllIlllIIlIllIllIllIIlIlIlIIlllIlIIIllIIIlIlIIIIIIllllIIII p0, float p1, float p2, float p3, int mask, java.lang.Object marker) {
-         if ((mask & 1) != 0) { p1 = p0.i; }
-         if ((mask & 2) != 0) { p2 = p0.j; }
-         if ((mask & 4) != 0) { p3 = p0.k; }
-         return p0.b(p1, p2, p3);
-      }
 }

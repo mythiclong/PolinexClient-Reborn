@@ -39,7 +39,7 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI {
-   public static CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> a(
+   public static CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> a(
       IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI p0,
       String p1,
       long p2,
@@ -52,7 +52,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
       return p0.a(p1, p2);
    } // SYN3-defaultarg
 
-   public static CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> b(
+   public static CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> b(
       IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI p0,
       String p1,
       long p2,
@@ -86,572 +86,236 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
 
    @JvmStatic
    public static final void a(@NotNull JsonObject param0) {
-      Object IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = null; // PX-FIX
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.NullPointerException: Cannot invoke "org.jetbrains.java.decompiler.code.cfg.ExceptionRangeCFG.isCircular()" because "range" is null
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.graphToStatement(DomHelper.java:84)
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:203)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.q ()I
-      // 003: aload 0
-      // 004: sipush -2960
-      // 007: sipush -26752
-      // 00a: pop2
-      // 00b: ldc "json"
-      // 00d: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 010: istore 1
-      // 011: nop
-      // 012: iload 1
-      // 013: ifeq 055
-      // 016: aload 0
-      // 017: sipush -2957
-      // 01a: sipush 15903
-      // 01d: pop2
-      // 01e: ldc "status"
-      // 020: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 023: checkcast kotlinx/serialization/json/JsonElement
-      // 026: dup
-      // 027: ifnull 04d
-      // 02a: goto 031
-      // 02d: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 030: athrow
-      // 031: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 034: dup
-      // 035: ifnull 04d
-      // 038: goto 03f
-      // 03b: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 03e: athrow
-      // 03f: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 042: dup
-      // 043: ifnonnull 05e
-      // 046: goto 04d
-      // 049: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 04c: athrow
-      // 04d: pop
-      // 04e: goto 055
-      // 051: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 054: athrow
-      // 055: sipush -3003
-      // 058: sipush -23135
-      // 05b: pop2
-      // 05c: ldc "unknown"
-      // 05e: astore 2
-      // 05f: aload 0
-      // 060: sipush -3006
-      // 063: sipush 21085
-      // 066: pop2
-      // 067: ldc "item_id"
-      // 069: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 06c: checkcast kotlinx/serialization/json/JsonElement
-      // 06f: dup
-      // 070: iload 1
-      // 071: ifeq 0d4
-      // 074: ifnull 0b0
-      // 077: goto 07e
-      // 07a: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 07d: athrow
-      // 07e: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 081: dup
-      // 082: iload 1
-      // 083: ifeq 0d4
-      // 086: goto 08d
-      // 089: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 08c: athrow
-      // 08d: ifnull 0b0
-      // 090: goto 097
-      // 093: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 096: athrow
-      // 097: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 09a: iload 1
-      // 09b: ifeq 0d0
-      // 09e: goto 0a5
-      // 0a1: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0a4: athrow
-      // 0a5: dup
-      // 0a6: ifnonnull 106
-      // 0a9: goto 0b0
-      // 0ac: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0af: athrow
-      // 0b0: pop
-      // 0b1: iload 1
-      // 0b2: ifeq 0f0
-      // 0b5: goto 0bc
-      // 0b8: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0bb: athrow
-      // 0bc: aload 0
-      // 0bd: sipush -2952
-      // 0c0: sipush 25281
-      // 0c3: pop2
-      // 0c4: ldc "itemId"
-      // 0c6: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 0c9: goto 0d0
-      // 0cc: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0cf: athrow
-      // 0d0: checkcast kotlinx/serialization/json/JsonElement
-      // 0d3: dup
-      // 0d4: ifnull 0ef
-      // 0d7: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 0da: dup
-      // 0db: ifnull 0ef
-      // 0de: goto 0e5
-      // 0e1: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0e4: athrow
-      // 0e5: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 0e8: goto 0f1
-      // 0eb: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0ee: athrow
-      // 0ef: pop
-      // 0f0: aconst_null
-      // 0f1: dup
-      // 0f2: ifnonnull 106
-      // 0f5: pop
-      // 0f6: sipush -2996
-      // 0f9: sipush 16634
-      // 0fc: pop2
-      // 0fd: ldc "unknown"
-      // 0ff: goto 106
-      // 102: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 105: athrow
-      // 106: astore 3
-      // 107: aload 0
-      // 108: sipush -2973
-      // 10b: sipush -17700
-      // 10e: pop2
-      // 10f: ldc "recipe"
-      // 111: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 114: checkcast kotlinx/serialization/json/JsonElement
-      // 117: astore 4
-      // 119: iload 1
-      // 11a: ifeq 151
-      // 11d: aload 0
-      // 11e: sipush -3002
-      // 121: sipush -31644
-      // 124: pop2
-      // 125: ldc "message"
-      // 127: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 12a: checkcast kotlinx/serialization/json/JsonElement
-      // 12d: dup
-      // 12e: ifnull 150
-      // 131: goto 138
-      // 134: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 137: athrow
-      // 138: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 13b: dup
-      // 13c: ifnull 150
-      // 13f: goto 146
-      // 142: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 145: athrow
-      // 146: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 149: goto 152
-      // 14c: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 14f: athrow
-      // 150: pop
-      // 151: aconst_null
-      // 152: astore 5
-      // 154: aload 2
-      // 155: sipush -2948
-      // 158: sipush 27257
-      // 15b: pop2
-      // 15c: ldc "success"
-      // 15e: iload 1
-      // 15f: ifeq 185
-      // 162: bipush 1
-      // 163: invokestatic kotlin/text/StringsKt.equals (Ljava/lang/String;Ljava/lang/String;Z)Z
-      // 166: ifne 1bb
-      // 169: goto 170
-      // 16c: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 16f: athrow
-      // 170: aload 5
-      // 172: iload 1
-      // 173: ifeq 1b3
-      // 176: goto 17d
-      // 179: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 17c: athrow
-      // 17d: dup
-      // 17e: goto 185
-      // 181: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 184: athrow
-      // 185: ifnonnull 1a0
-      // 188: pop
-      // 189: aload 3
-      // 18a: sipush -2947
-      // 18d: sipush -31801
-      // 190: pop2
-      // 191: ldc "Failed to fetch recipe for "
-      // 193: swap
-      // 194: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 199: goto 1a0
-      // 19c: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 19f: athrow
-      // 1a0: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h (Ljava/lang/String;)V
-      // 1a3: getstatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Lkotlinx/serialization/json/Json;
-      // 1a6: getstatic kotlinx/serialization/json/JsonElement.Companion Lkotlinx/serialization/json/JsonElement$Companion;
-      // 1a9: invokevirtual kotlinx/serialization/json/JsonElement$Companion.serializer ()Lkotlinx/serialization/KSerializer;
-      // 1ac: checkcast kotlinx/serialization/SerializationStrategy
-      // 1af: aload 0
-      // 1b0: invokevirtual kotlinx/serialization/json/Json.encodeToString (Lkotlinx/serialization/SerializationStrategy;Ljava/lang/Object;)Ljava/lang/String;
-      // 1b3: getstatic java/lang/System.out Ljava/io/PrintStream;
-      // 1b6: swap
-      // 1b7: invokevirtual java/io/PrintStream.println (Ljava/lang/Object;)V
-      // 1ba: return
-      // 1bb: aload 4
-      // 1bd: iload 1
-      // 1be: ifeq 1cd
-      // 1c1: ifnull 1d3
-      // 1c4: goto 1cb
-      // 1c7: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1ca: athrow
-      // 1cb: aload 4
-      // 1cd: instanceof kotlinx/serialization/json/JsonNull
-      // 1d0: ifeq 202
-      // 1d3: aload 3
-      // 1d4: sipush -3004
-      // 1d7: sipush 6372
-      // 1da: pop2
-      // 1db: ldc "No recipe found for "
-      // 1dd: swap
-      // 1de: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 1e3: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.j (Ljava/lang/String;)V
-      // 1e6: getstatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Lkotlinx/serialization/json/Json;
-      // 1e9: getstatic kotlinx/serialization/json/JsonElement.Companion Lkotlinx/serialization/json/JsonElement$Companion;
-      // 1ec: invokevirtual kotlinx/serialization/json/JsonElement$Companion.serializer ()Lkotlinx/serialization/KSerializer;
-      // 1ef: checkcast kotlinx/serialization/SerializationStrategy
-      // 1f2: aload 0
-      // 1f3: invokevirtual kotlinx/serialization/json/Json.encodeToString (Lkotlinx/serialization/SerializationStrategy;Ljava/lang/Object;)Ljava/lang/String;
-      // 1f6: getstatic java/lang/System.out Ljava/io/PrintStream;
-      // 1f9: swap
-      // 1fa: invokevirtual java/io/PrintStream.println (Ljava/lang/Object;)V
-      // 1fd: return
-      // 1fe: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 201: athrow
-      // 202: aload 3
-      // 203: sipush -3001
-      // 206: sipush -7203
-      // 209: pop2
-      // 20a: ldc "Recipe fetched for "
-      // 20c: swap
-      // 20d: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 212: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.i (Ljava/lang/String;)V
-      // 215: getstatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Lkotlinx/serialization/json/Json;
-      // 218: getstatic kotlinx/serialization/json/JsonElement.Companion Lkotlinx/serialization/json/JsonElement$Companion;
-      // 21b: invokevirtual kotlinx/serialization/json/JsonElement$Companion.serializer ()Lkotlinx/serialization/KSerializer;
-      // 21e: checkcast kotlinx/serialization/SerializationStrategy
-      // 221: aload 4
-      // 223: invokevirtual kotlinx/serialization/json/Json.encodeToString (Lkotlinx/serialization/SerializationStrategy;Ljava/lang/Object;)Ljava/lang/String;
-      // 226: getstatic java/lang/System.out Ljava/io/PrintStream;
-      // 229: swap
-      // 22a: invokevirtual java/io/PrintStream.println (Ljava/lang/Object;)V
-      // 22d: goto 25e
-      // 230: astore 2
-      // 231: aload 2
-      // 232: invokevirtual java/lang/Exception.getMessage ()Ljava/lang/String;
-      // 235: sipush -2993
-      // 238: sipush 13149
-      // 23b: pop2
-      // 23c: ldc "Recipe response parse error: "
-      // 23e: swap
-      // 23f: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 244: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h (Ljava/lang/String;)V
-      // 247: getstatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Lkotlinx/serialization/json/Json;
-      // 24a: getstatic kotlinx/serialization/json/JsonElement.Companion Lkotlinx/serialization/json/JsonElement$Companion;
-      // 24d: invokevirtual kotlinx/serialization/json/JsonElement$Companion.serializer ()Lkotlinx/serialization/KSerializer;
-      // 250: checkcast kotlinx/serialization/SerializationStrategy
-      // 253: aload 0
-      // 254: invokevirtual kotlinx/serialization/json/Json.encodeToString (Lkotlinx/serialization/SerializationStrategy;Ljava/lang/Object;)Ljava/lang/String;
-      // 257: getstatic java/lang/System.out Ljava/io/PrintStream;
-      // 25a: swap
-      // 25b: invokevirtual java/io/PrintStream.println (Ljava/lang/Object;)V
-      // 25e: return
+      int guard = llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.q();
+      Intrinsics.checkNotNullParameter(param0, "json");
+      try {
+         // Overlapping exception ranges rethrow through a(Exception) at each enclosing handler.
+         JsonElement value;
+         kotlinx.serialization.json.JsonPrimitive primitive;
+         String status;
+         try {
+            value = guard != 0 ? param0.get((Object)"status") : null;
+         } catch (Exception ex) {
+            throw a(a(a(ex)));
+         }
+         try {
+            primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+         } catch (Exception ex) {
+            throw a(a(ex));
+         }
+         try {
+            status = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+         } catch (Exception ex) {
+            throw a(ex);
+         }
+         if (status == null) {
+            status = "unknown";
+         }
+
+         String item = null;
+         try {
+            value = param0.get((Object)"item_id");
+         } catch (Exception ex) {
+            throw a(a(a(a(a(a(a(ex)))))));
+         }
+         if (guard != 0) {
+            try {
+               primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+            } catch (Exception ex) {
+               throw a(a(a(a(a(ex)))));
+            }
+            try {
+               item = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+            } catch (Exception ex) {
+               throw a(a(a(ex)));
+            }
+         }
+         if (item == null) {
+            try {
+               if (guard != 0) {
+                  value = param0.get((Object)"itemId");
+               }
+               primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+               item = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+            } catch (Exception ex) {
+               throw a(ex);
+            }
+            if (item == null) {
+               item = "unknown";
+            }
+         }
+
+         JsonElement payload = param0.get((Object)"recipe");
+         String message;
+         try {
+            value = guard != 0 ? param0.get((Object)"message") : null;
+         } catch (Exception ex) {
+            throw a(a(ex));
+         }
+         try {
+            primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+            message = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+         } catch (Exception ex) {
+            throw a(ex);
+         }
+         boolean success;
+         try {
+            success = guard != 0 && kotlin.text.StringsKt.equals(status, "success", true);
+         } catch (Exception ex) {
+            throw a(a(ex));
+         }
+         if (!success) {
+            if (guard == 0) {
+               message = status;
+            } else if (message == null) {
+               try {
+                  message = "Failed to fetch recipe for " + item;
+               } catch (Exception ex) {
+                  throw a(ex);
+               }
+            }
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h(message);
+            String text = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.encodeToString(JsonElement.Companion.serializer(), param0);
+            System.out.println((Object)text);
+            return;
+         }
+         if (payload == null || payload instanceof kotlinx.serialization.json.JsonNull) {
+            try {
+               me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.j("No recipe found for " + item);
+               String text = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.encodeToString(JsonElement.Companion.serializer(), param0);
+               System.out.println((Object)text);
+               return;
+            } catch (Exception ex) {
+               throw a(ex);
+            }
+         }
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.i("Recipe fetched for " + item);
+         String text = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.encodeToString(JsonElement.Companion.serializer(), payload);
+         System.out.println((Object)text);
+      } catch (Exception ex) {
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h("Recipe response parse error: " + ex.getMessage());
+         String text = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.encodeToString(JsonElement.Companion.serializer(), param0);
+         System.out.println((Object)text);
+      }
    }
 
    @JvmStatic
    public static final void b(@NotNull JsonObject param0) {
-      Object IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = null; // PX-FIX
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.NullPointerException: Cannot invoke "org.jetbrains.java.decompiler.code.cfg.ExceptionRangeCFG.isCircular()" because "range" is null
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.graphToStatement(DomHelper.java:84)
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:203)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.q ()I
-      // 003: aload 0
-      // 004: sipush -3008
-      // 007: sipush -10579
-      // 00a: pop2
-      // 00b: ldc "json"
-      // 00d: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 010: istore 1
-      // 011: nop
-      // 012: iload 1
-      // 013: ifeq 055
-      // 016: aload 0
-      // 017: sipush -2957
-      // 01a: sipush 15903
-      // 01d: pop2
-      // 01e: ldc "status"
-      // 020: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 023: checkcast kotlinx/serialization/json/JsonElement
-      // 026: dup
-      // 027: ifnull 04d
-      // 02a: goto 031
-      // 02d: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 030: athrow
-      // 031: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 034: dup
-      // 035: ifnull 04d
-      // 038: goto 03f
-      // 03b: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 03e: athrow
-      // 03f: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 042: dup
-      // 043: ifnonnull 05e
-      // 046: goto 04d
-      // 049: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 04c: athrow
-      // 04d: pop
-      // 04e: goto 055
-      // 051: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 054: athrow
-      // 055: sipush -2996
-      // 058: sipush 16634
-      // 05b: pop2
-      // 05c: ldc "unknown"
-      // 05e: astore 2
-      // 05f: aload 0
-      // 060: sipush -3006
-      // 063: sipush 21085
-      // 066: pop2
-      // 067: ldc "item_id"
-      // 069: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 06c: checkcast kotlinx/serialization/json/JsonElement
-      // 06f: dup
-      // 070: iload 1
-      // 071: ifeq 0d4
-      // 074: ifnull 0b0
-      // 077: goto 07e
-      // 07a: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 07d: athrow
-      // 07e: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 081: dup
-      // 082: iload 1
-      // 083: ifeq 0d4
-      // 086: goto 08d
-      // 089: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 08c: athrow
-      // 08d: ifnull 0b0
-      // 090: goto 097
-      // 093: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 096: athrow
-      // 097: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 09a: iload 1
-      // 09b: ifeq 0d0
-      // 09e: goto 0a5
-      // 0a1: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0a4: athrow
-      // 0a5: dup
-      // 0a6: ifnonnull 106
-      // 0a9: goto 0b0
-      // 0ac: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0af: athrow
-      // 0b0: pop
-      // 0b1: iload 1
-      // 0b2: ifeq 0f0
-      // 0b5: goto 0bc
-      // 0b8: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0bb: athrow
-      // 0bc: aload 0
-      // 0bd: sipush -2952
-      // 0c0: sipush 25281
-      // 0c3: pop2
-      // 0c4: ldc "itemId"
-      // 0c6: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 0c9: goto 0d0
-      // 0cc: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0cf: athrow
-      // 0d0: checkcast kotlinx/serialization/json/JsonElement
-      // 0d3: dup
-      // 0d4: ifnull 0ef
-      // 0d7: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 0da: dup
-      // 0db: ifnull 0ef
-      // 0de: goto 0e5
-      // 0e1: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0e4: athrow
-      // 0e5: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 0e8: goto 0f1
-      // 0eb: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0ee: athrow
-      // 0ef: pop
-      // 0f0: aconst_null
-      // 0f1: dup
-      // 0f2: ifnonnull 106
-      // 0f5: pop
-      // 0f6: sipush -2996
-      // 0f9: sipush 16634
-      // 0fc: pop2
-      // 0fd: ldc "unknown"
-      // 0ff: goto 106
-      // 102: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 105: athrow
-      // 106: astore 3
-      // 107: aload 0
-      // 108: sipush -2972
-      // 10b: sipush -5603
-      // 10e: pop2
-      // 10f: ldc "auction"
-      // 111: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 114: checkcast kotlinx/serialization/json/JsonElement
-      // 117: astore 4
-      // 119: iload 1
-      // 11a: ifeq 151
-      // 11d: aload 0
-      // 11e: sipush -3002
-      // 121: sipush -31644
-      // 124: pop2
-      // 125: ldc "message"
-      // 127: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 12a: checkcast kotlinx/serialization/json/JsonElement
-      // 12d: dup
-      // 12e: ifnull 150
-      // 131: goto 138
-      // 134: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 137: athrow
-      // 138: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 13b: dup
-      // 13c: ifnull 150
-      // 13f: goto 146
-      // 142: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 145: athrow
-      // 146: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 149: goto 152
-      // 14c: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 14f: athrow
-      // 150: pop
-      // 151: aconst_null
-      // 152: astore 5
-      // 154: aload 2
-      // 155: sipush -2948
-      // 158: sipush 27257
-      // 15b: pop2
-      // 15c: ldc "success"
-      // 15e: iload 1
-      // 15f: ifeq 185
-      // 162: bipush 1
-      // 163: invokestatic kotlin/text/StringsKt.equals (Ljava/lang/String;Ljava/lang/String;Z)Z
-      // 166: ifne 1bb
-      // 169: goto 170
-      // 16c: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 16f: athrow
-      // 170: aload 5
-      // 172: iload 1
-      // 173: ifeq 1b3
-      // 176: goto 17d
-      // 179: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 17c: athrow
-      // 17d: dup
-      // 17e: goto 185
-      // 181: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 184: athrow
-      // 185: ifnonnull 1a0
-      // 188: pop
-      // 189: aload 3
-      // 18a: sipush -2961
-      // 18d: sipush -20728
-      // 190: pop2
-      // 191: ldc "Failed to fetch auction for "
-      // 193: swap
-      // 194: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 199: goto 1a0
-      // 19c: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 19f: athrow
-      // 1a0: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h (Ljava/lang/String;)V
-      // 1a3: getstatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Lkotlinx/serialization/json/Json;
-      // 1a6: getstatic kotlinx/serialization/json/JsonElement.Companion Lkotlinx/serialization/json/JsonElement$Companion;
-      // 1a9: invokevirtual kotlinx/serialization/json/JsonElement$Companion.serializer ()Lkotlinx/serialization/KSerializer;
-      // 1ac: checkcast kotlinx/serialization/SerializationStrategy
-      // 1af: aload 0
-      // 1b0: invokevirtual kotlinx/serialization/json/Json.encodeToString (Lkotlinx/serialization/SerializationStrategy;Ljava/lang/Object;)Ljava/lang/String;
-      // 1b3: getstatic java/lang/System.out Ljava/io/PrintStream;
-      // 1b6: swap
-      // 1b7: invokevirtual java/io/PrintStream.println (Ljava/lang/Object;)V
-      // 1ba: return
-      // 1bb: aload 4
-      // 1bd: iload 1
-      // 1be: ifeq 1cd
-      // 1c1: ifnull 1d3
-      // 1c4: goto 1cb
-      // 1c7: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1ca: athrow
-      // 1cb: aload 4
-      // 1cd: instanceof kotlinx/serialization/json/JsonNull
-      // 1d0: ifeq 202
-      // 1d3: aload 3
-      // 1d4: sipush -2951
-      // 1d7: sipush 11136
-      // 1da: pop2
-      // 1db: ldc "No auction data found for "
-      // 1dd: swap
-      // 1de: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 1e3: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.j (Ljava/lang/String;)V
-      // 1e6: getstatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Lkotlinx/serialization/json/Json;
-      // 1e9: getstatic kotlinx/serialization/json/JsonElement.Companion Lkotlinx/serialization/json/JsonElement$Companion;
-      // 1ec: invokevirtual kotlinx/serialization/json/JsonElement$Companion.serializer ()Lkotlinx/serialization/KSerializer;
-      // 1ef: checkcast kotlinx/serialization/SerializationStrategy
-      // 1f2: aload 0
-      // 1f3: invokevirtual kotlinx/serialization/json/Json.encodeToString (Lkotlinx/serialization/SerializationStrategy;Ljava/lang/Object;)Ljava/lang/String;
-      // 1f6: getstatic java/lang/System.out Ljava/io/PrintStream;
-      // 1f9: swap
-      // 1fa: invokevirtual java/io/PrintStream.println (Ljava/lang/Object;)V
-      // 1fd: return
-      // 1fe: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 201: athrow
-      // 202: aload 3
-      // 203: sipush -2965
-      // 206: sipush 5703
-      // 209: pop2
-      // 20a: ldc "Auction fetched for "
-      // 20c: swap
-      // 20d: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 212: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.i (Ljava/lang/String;)V
-      // 215: getstatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Lkotlinx/serialization/json/Json;
-      // 218: getstatic kotlinx/serialization/json/JsonElement.Companion Lkotlinx/serialization/json/JsonElement$Companion;
-      // 21b: invokevirtual kotlinx/serialization/json/JsonElement$Companion.serializer ()Lkotlinx/serialization/KSerializer;
-      // 21e: checkcast kotlinx/serialization/SerializationStrategy
-      // 221: aload 4
-      // 223: invokevirtual kotlinx/serialization/json/Json.encodeToString (Lkotlinx/serialization/SerializationStrategy;Ljava/lang/Object;)Ljava/lang/String;
-      // 226: getstatic java/lang/System.out Ljava/io/PrintStream;
-      // 229: swap
-      // 22a: invokevirtual java/io/PrintStream.println (Ljava/lang/Object;)V
-      // 22d: goto 25e
-      // 230: astore 2
-      // 231: aload 2
-      // 232: invokevirtual java/lang/Exception.getMessage ()Ljava/lang/String;
-      // 235: sipush -2945
-      // 238: sipush 6686
-      // 23b: pop2
-      // 23c: ldc "Auction response parse error: "
-      // 23e: swap
-      // 23f: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 244: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h (Ljava/lang/String;)V
-      // 247: getstatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Lkotlinx/serialization/json/Json;
-      // 24a: getstatic kotlinx/serialization/json/JsonElement.Companion Lkotlinx/serialization/json/JsonElement$Companion;
-      // 24d: invokevirtual kotlinx/serialization/json/JsonElement$Companion.serializer ()Lkotlinx/serialization/KSerializer;
-      // 250: checkcast kotlinx/serialization/SerializationStrategy
-      // 253: aload 0
-      // 254: invokevirtual kotlinx/serialization/json/Json.encodeToString (Lkotlinx/serialization/SerializationStrategy;Ljava/lang/Object;)Ljava/lang/String;
-      // 257: getstatic java/lang/System.out Ljava/io/PrintStream;
-      // 25a: swap
-      // 25b: invokevirtual java/io/PrintStream.println (Ljava/lang/Object;)V
-      // 25e: return
+      int guard = llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.q();
+      Intrinsics.checkNotNullParameter(param0, "json");
+      try {
+         // Overlapping exception ranges rethrow through a(Exception) at each enclosing handler.
+         JsonElement value;
+         kotlinx.serialization.json.JsonPrimitive primitive;
+         String status;
+         try {
+            value = guard != 0 ? param0.get((Object)"status") : null;
+         } catch (Exception ex) {
+            throw a(a(a(ex)));
+         }
+         try {
+            primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+         } catch (Exception ex) {
+            throw a(a(ex));
+         }
+         try {
+            status = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+         } catch (Exception ex) {
+            throw a(ex);
+         }
+         if (status == null) {
+            status = "unknown";
+         }
+
+         String item = null;
+         try {
+            value = param0.get((Object)"item_id");
+         } catch (Exception ex) {
+            throw a(a(a(a(a(a(a(ex)))))));
+         }
+         if (guard != 0) {
+            try {
+               primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+            } catch (Exception ex) {
+               throw a(a(a(a(a(ex)))));
+            }
+            try {
+               item = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+            } catch (Exception ex) {
+               throw a(a(a(ex)));
+            }
+         }
+         if (item == null) {
+            try {
+               if (guard != 0) {
+                  value = param0.get((Object)"itemId");
+               }
+               primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+               item = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+            } catch (Exception ex) {
+               throw a(ex);
+            }
+            if (item == null) {
+               item = "unknown";
+            }
+         }
+
+         JsonElement payload = param0.get((Object)"auction");
+         String message;
+         try {
+            value = guard != 0 ? param0.get((Object)"message") : null;
+         } catch (Exception ex) {
+            throw a(a(ex));
+         }
+         try {
+            primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+            message = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+         } catch (Exception ex) {
+            throw a(ex);
+         }
+         boolean success;
+         try {
+            success = guard != 0 && kotlin.text.StringsKt.equals(status, "success", true);
+         } catch (Exception ex) {
+            throw a(a(ex));
+         }
+         if (!success) {
+            if (guard == 0) {
+               message = status;
+            } else if (message == null) {
+               try {
+                  message = "Failed to fetch auction for " + item;
+               } catch (Exception ex) {
+                  throw a(ex);
+               }
+            }
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h(message);
+            String text = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.encodeToString(JsonElement.Companion.serializer(), param0);
+            System.out.println((Object)text);
+            return;
+         }
+         if (payload == null || payload instanceof kotlinx.serialization.json.JsonNull) {
+            try {
+               me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.j("No auction data found for " + item);
+               String text = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.encodeToString(JsonElement.Companion.serializer(), param0);
+               System.out.println((Object)text);
+               return;
+            } catch (Exception ex) {
+               throw a(ex);
+            }
+         }
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.i("Auction fetched for " + item);
+         String text = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.encodeToString(JsonElement.Companion.serializer(), payload);
+         System.out.println((Object)text);
+      } catch (Exception ex) {
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h("Auction response parse error: " + ex.getMessage());
+         String text = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.encodeToString(JsonElement.Companion.serializer(), param0);
+         System.out.println((Object)text);
+      }
    }
 
    public final void a() {
-      int var1 = me.octo.client.IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.p();
+      int var1 = me.octo.client.IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
 
       if (var1 == 0) {
          lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.compareAndSet(false, true);
@@ -659,7 +323,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
    }
 
    @NotNull
-   public final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> a(
+   public final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> a(
       @NotNull String var1, long var2
    ) {
       short var10001 = -2952;
@@ -672,7 +336,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
    }
 
    @NotNull
-   public final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> b(
+   public final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> b(
       @NotNull String var1, long var2
    ) {
       short var10001 = -2994;
@@ -684,17 +348,17 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
       return this.a("museum_fetch_auction", var1, var2);
    }
 
-   private final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> a(
+   private final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> a(
       String param1, String param2, long param3
    ) {
       Object IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = null; // PX-FIX
       java.lang.String var6 = param1 + ":" + param2;
-      int var5 = me.octo.client.IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.q();
+      int var5 = me.octo.client.IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.q();
       me.octo.client.IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var7 = me.octo.client.IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.get(var6);
       if (var5 == 0 || var7 != null) {
          return var7.a();
       }
-      java.util.concurrent.CompletableFuture<me.octo.client.IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> var15 = new java.util.concurrent.CompletableFuture<>();
+      java.util.concurrent.CompletableFuture<me.octo.client.IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var15 = new java.util.concurrent.CompletableFuture<>();
       java.util.concurrent.ScheduledFuture<?> var8 = me.octo.client.IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.schedule(
          new java.lang.Runnable() {
             public void run() {
@@ -742,7 +406,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
    }
 
    private final void a(String param1, JsonElement param2) {
-      int var3 = PXEvMid.p();
+      int var3 = llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
       if (var3 != 0) {
          return;
       }
@@ -758,309 +422,156 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
    }
 
    private final void c(JsonObject param1) {
-      Object IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = null; // PX-FIX
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p ()I
-      // 003: istore 2
-      // 004: iload 2
-      // 005: ifne 048
-      // 008: aload 1
-      // 009: sipush -2962
-      // 00c: sipush 10787
-      // 00f: pop2
-      // 010: ldc_w "type"
-      // 013: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 016: checkcast kotlinx/serialization/json/JsonElement
-      // 019: dup
-      // 01a: ifnull 040
-      // 01d: goto 024
-      // 020: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 023: athrow
-      // 024: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 027: dup
-      // 028: ifnull 040
-      // 02b: goto 032
-      // 02e: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 031: athrow
-      // 032: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 035: dup
-      // 036: ifnonnull 049
-      // 039: goto 040
-      // 03c: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 03f: athrow
-      // 040: pop
-      // 041: goto 048
-      // 044: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 047: athrow
-      // 048: return
-      // 049: astore 3
-      // 04a: aload 3
-      // 04b: iload 2
-      // 04c: ifne 099
-      // 04f: sipush -2949
-      // 052: sipush -14788
-      // 055: pop2
-      // 056: ldc "museum_fetch_recipe"
-      // 058: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 05b: ifne 08c
-      // 05e: goto 065
-      // 061: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 064: athrow
-      // 065: aload 3
-      // 066: iload 2
-      // 067: ifne 099
-      // 06a: goto 071
-      // 06d: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 070: athrow
-      // 071: sipush -2969
-      // 074: sipush -5958
-      // 077: pop2
-      // 078: ldc "museum_fetch_auction"
-      // 07a: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 07d: ifne 08c
-      // 080: goto 087
-      // 083: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 086: athrow
-      // 087: return
-      // 088: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 08b: athrow
-      // 08c: aload 1
-      // 08d: sipush -2974
-      // 090: sipush -15870
-      // 093: pop2
-      // 094: ldc "item_id"
-      // 096: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 099: checkcast kotlinx/serialization/json/JsonElement
-      // 09c: dup
-      // 09d: ifnull 0bc
-      // 0a0: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 0a3: dup
-      // 0a4: ifnull 0bc
-      // 0a7: goto 0ae
-      // 0aa: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0ad: athrow
-      // 0ae: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 0b1: dup
-      // 0b2: ifnonnull 0c2
-      // 0b5: goto 0bc
-      // 0b8: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0bb: athrow
-      // 0bc: pop
-      // 0bd: return
-      // 0be: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0c1: athrow
-      // 0c2: astore 4
-      // 0c4: aload 3
-      // 0c5: aload 4
-      // 0c7: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001:\u0001" ]
-      // 0cc: astore 5
-      // 0ce: iload 2
-      // 0cf: ifne 0f0
-      // 0d2: getstatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Ljava/util/concurrent/ConcurrentHashMap;
-      // 0d5: aload 5
-      // 0d7: invokevirtual java/util/concurrent/ConcurrentHashMap.remove (Ljava/lang/Object;)Ljava/lang/Object;
-      // 0da: checkcast me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
-      // 0dd: dup
-      // 0de: ifnonnull 0f1
-      // 0e1: goto 0e8
-      // 0e4: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0e7: athrow
-      // 0e8: pop
-      // 0e9: goto 0f0
-      // 0ec: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0ef: athrow
-      // 0f0: return
-      // 0f1: astore 6
-      // 0f3: aload 6
-      // 0f5: invokevirtual me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b ()Ljava/util/concurrent/ScheduledFuture;
-      // 0f8: bipush 0
-      // 0f9: invokeinterface java/util/concurrent/ScheduledFuture.cancel (Z)Z 2
-      // 0fe: pop
-      // 0ff: iload 2
-      // 100: ifne 142
-      // 103: aload 1
-      // 104: sipush -2976
-      // 107: sipush 29580
-      // 10a: pop2
-      // 10b: ldc "status"
-      // 10d: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 110: checkcast kotlinx/serialization/json/JsonElement
-      // 113: dup
-      // 114: ifnull 13a
-      // 117: goto 11e
-      // 11a: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 11d: athrow
-      // 11e: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 121: dup
-      // 122: ifnull 13a
-      // 125: goto 12c
-      // 128: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 12b: athrow
-      // 12c: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 12f: dup
-      // 130: ifnonnull 14b
-      // 133: goto 13a
-      // 136: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 139: athrow
-      // 13a: pop
-      // 13b: goto 142
-      // 13e: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 141: athrow
-      // 142: sipush -3007
-      // 145: sipush 15736
-      // 148: pop2
-      // 149: ldc "success"
-      // 14b: astore 7
-      // 14d: aload 3
-      // 14e: astore 9
-      // 150: aload 9
-      // 152: sipush -2975
-      // 155: sipush -8501
-      // 158: pop2
-      // 159: ldc "museum_fetch_recipe"
-      // 15b: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 15e: iload 2
-      // 15f: ifne 19c
-      // 162: ifeq 183
-      // 165: goto 16c
-      // 168: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 16b: athrow
-      // 16c: aload 1
-      // 16d: sipush -2958
-      // 170: sipush -28016
-      // 173: pop2
-      // 174: ldc "recipe"
-      // 176: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 179: checkcast kotlinx/serialization/json/JsonElement
-      // 17c: goto 1ba
-      // 17f: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 182: athrow
-      // 183: aload 9
-      // 185: iload 2
-      // 186: ifne 1b3
-      // 189: sipush -2969
-      // 18c: sipush -5958
-      // 18f: pop2
-      // 190: ldc "museum_fetch_auction"
-      // 192: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 195: goto 19c
-      // 198: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 19b: athrow
-      // 19c: ifeq 1b9
-      // 19f: aload 1
-      // 1a0: sipush -2997
-      // 1a3: sipush -4065
-      // 1a6: pop2
-      // 1a7: ldc "auction"
-      // 1a9: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 1ac: goto 1b3
-      // 1af: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1b2: athrow
-      // 1b3: checkcast kotlinx/serialization/json/JsonElement
-      // 1b6: goto 1ba
-      // 1b9: aconst_null
-      // 1ba: astore 8
-      // 1bc: iload 2
-      // 1bd: ifne 1f4
-      // 1c0: aload 1
-      // 1c1: sipush -2964
-      // 1c4: sipush -6441
-      // 1c7: pop2
-      // 1c8: ldc "message"
-      // 1ca: invokevirtual kotlinx/serialization/json/JsonObject.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 1cd: checkcast kotlinx/serialization/json/JsonElement
-      // 1d0: dup
-      // 1d1: ifnull 1f3
-      // 1d4: goto 1db
-      // 1d7: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1da: athrow
-      // 1db: invokestatic kotlinx/serialization/json/JsonElementKt.getJsonPrimitive (Lkotlinx/serialization/json/JsonElement;)Lkotlinx/serialization/json/JsonPrimitive;
-      // 1de: dup
-      // 1df: ifnull 1f3
-      // 1e2: goto 1e9
-      // 1e5: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1e8: athrow
-      // 1e9: invokestatic kotlinx/serialization/json/JsonElementKt.getContentOrNull (Lkotlinx/serialization/json/JsonPrimitive;)Ljava/lang/String;
-      // 1ec: goto 1f5
-      // 1ef: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1f2: athrow
-      // 1f3: pop
-      // 1f4: aconst_null
-      // 1f5: astore 9
-      // 1f7: aload 6
-      // 1f9: invokevirtual me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()Ljava/util/concurrent/CompletableFuture;
-      // 1fc: new me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll
-      // 1ff: dup
-      // 200: aload 3
-      // 201: aload 7
-      // 203: aload 4
-      // 205: aload 8
-      // 207: aload 7
-      // 209: sipush -2946
-      // 20c: sipush 10591
-      // 20f: pop2
-      // 210: ldc_w "error"
-      // 213: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 216: ifeq 234
-      // 219: aload 9
-      // 21b: dup
-      // 21c: ifnonnull 235
-      // 21f: goto 226
-      // 222: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 225: athrow
-      // 226: pop
-      // 227: sipush -2998
-      // 22a: sipush 2008
-      // 22d: pop2
-      // 22e: ldc_w "Unknown error"
-      // 231: goto 235
-      // 234: aconst_null
-      // 235: invokespecial me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.<init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonElement;Ljava/lang/String;)V
-      // 238: invokevirtual java/util/concurrent/CompletableFuture.complete (Ljava/lang/Object;)Z
-      // 23b: pop
-      // 23c: aload 3
-      // 23d: astore 10
-      // 23f: aload 10
-      // 241: sipush -2975
-      // 244: sipush -8501
-      // 247: pop2
-      // 248: ldc "museum_fetch_recipe"
-      // 24a: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 24d: iload 2
-      // 24e: ifne 27f
-      // 251: ifeq 26a
-      // 254: goto 25b
-      // 257: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 25a: athrow
-      // 25b: aload 1
-      // 25c: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Lkotlinx/serialization/json/JsonObject;)V
-      // 25f: iload 2
-      // 260: ifeq 28d
-      // 263: goto 26a
-      // 266: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 269: athrow
-      // 26a: aload 10
-      // 26c: sipush -2969
-      // 26f: sipush -5958
-      // 272: pop2
-      // 273: ldc "museum_fetch_auction"
-      // 275: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 278: goto 27f
-      // 27b: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 27e: athrow
-      // 27f: ifeq 28d
-      // 282: aload 1
-      // 283: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.b (Lkotlinx/serialization/json/JsonObject;)V
-      // 286: goto 28d
-      // 289: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 28c: athrow
-      // 28d: return
+      if (llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p() != 0) {
+         return;
+      }
+
+      // The original overlapping IllegalStateException ranges rethrow through a(Exception).
+      JsonElement value;
+      kotlinx.serialization.json.JsonPrimitive primitive;
+      String type;
+      try {
+         value = param1.get((Object)"type");
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(a(a(ex))));
+      }
+      try {
+         primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(a(ex)));
+      }
+      try {
+         type = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(ex));
+      }
+      if (type == null) {
+         return;
+      }
+      boolean recipe;
+      try {
+         recipe = Intrinsics.areEqual(type, "museum_fetch_recipe");
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(a(a(ex))));
+      }
+      try {
+         if (!recipe && !Intrinsics.areEqual(type, "museum_fetch_auction")) {
+            return;
+         }
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(ex));
+      }
+      value = param1.get((Object)"item_id");
+      String item;
+      try {
+         primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(a(ex)));
+      }
+      try {
+         item = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(ex));
+      }
+      if (item == null) {
+         return;
+      }
+
+      String key = type + ":" + item;
+      IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI pending;
+      try {
+         pending = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.remove(key);
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(ex));
+      }
+      if (pending == null) {
+         return;
+      }
+      String status;
+      try {
+         pending.b().cancel(false);
+         value = param1.get((Object)"status");
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(a(a(ex))));
+      }
+      try {
+         primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(a(ex)));
+      }
+      try {
+         status = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(ex));
+      }
+      if (status == null) {
+         status = "success";
+      }
+
+      JsonElement payload;
+      try {
+         recipe = Intrinsics.areEqual(type, "museum_fetch_recipe");
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(ex));
+      }
+      try {
+         if (recipe) {
+            payload = param1.get((Object)"recipe");
+         } else if (Intrinsics.areEqual(type, "museum_fetch_auction")) {
+            payload = param1.get((Object)"auction");
+         } else {
+            payload = null;
+         }
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(ex);
+      }
+      String message;
+      CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> result;
+      try {
+         value = param1.get((Object)"message");
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(a(ex)));
+      }
+      try {
+         primitive = value == null ? null : JsonElementKt.getJsonPrimitive(value);
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(ex));
+      }
+      try {
+         message = primitive == null ? null : JsonElementKt.getContentOrNull(primitive);
+         result = pending.a();
+         if (Intrinsics.areEqual(status, "error")) {
+            if (message == null) {
+               message = "Unknown error";
+            }
+         } else {
+            message = null;
+         }
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(ex);
+      }
+
+      result.complete(new IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(type, status, item, payload, message));
+      try {
+         recipe = Intrinsics.areEqual(type, "museum_fetch_recipe");
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(a(ex)));
+      }
+      if (recipe) {
+         try {
+            a(param1);
+         } catch (IllegalStateException ex) {
+            throw (IllegalStateException)a(a(ex));
+         }
+      } else {
+         try {
+            if (Intrinsics.areEqual(type, "museum_fetch_auction")) {
+               b(param1);
+            }
+         } catch (IllegalStateException ex) {
+            throw (IllegalStateException)a(ex);
+         }
+      }
    }
 
    private static final Thread a(Runnable var0) {
@@ -1095,64 +606,26 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
    }
 
    private static final void a(String param0, String param1, String param2) {
-      Object IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = null; // PX-FIX
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 00: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p ()I
-      // 03: getstatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Ljava/util/concurrent/ConcurrentHashMap;
-      // 06: aload 0
-      // 07: invokevirtual java/util/concurrent/ConcurrentHashMap.remove (Ljava/lang/Object;)Ljava/lang/Object;
-      // 0a: checkcast me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
-      // 0d: astore 4
-      // 0f: istore 3
-      // 10: aload 4
-      // 12: iload 3
-      // 13: ifne 22
-      // 16: ifnull 71
-      // 19: goto 20
-      // 1c: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1f: athrow
-      // 20: aload 4
-      // 22: invokevirtual me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()Ljava/util/concurrent/CompletableFuture;
-      // 25: invokevirtual java/util/concurrent/CompletableFuture.isDone ()Z
-      // 28: iload 3
-      // 29: ifne 70
-      // 2c: ifne 71
-      // 2f: goto 36
-      // 32: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 35: athrow
-      // 36: aload 4
-      // 38: invokevirtual me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()Ljava/util/concurrent/CompletableFuture;
-      // 3b: new java/util/concurrent/TimeoutException
-      // 3e: dup
-      // 3f: aload 1
-      // 40: aload 2
-      // 41: sipush -2954
-      // 44: sipush 18132
-      // 47: pop2
-      // 48: ldc_w "Museum request timed out ("
-      // 4b: dup_x2
-      // 4c: pop
-      // 4d: sipush -2950
-      // 50: sipush -27593
-      // 53: pop2
-      // 54: ldc_w ", item_id="
-      // 57: swap
-      // 58: ldc_w ")"
-      // 5b: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001\u0001\u0001" ]
-      // 60: invokespecial java/util/concurrent/TimeoutException.<init> (Ljava/lang/String;)V
-      // 63: checkcast java/lang/Throwable
-      // 66: invokevirtual java/util/concurrent/CompletableFuture.completeExceptionally (Ljava/lang/Throwable;)Z
-      // 69: goto 70
-      // 6c: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 6f: athrow
-      // 70: pop
-      // 71: return
+      int guard = llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
+      IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI pending = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.remove(param0);
+      if (guard == 0 && pending == null) {
+         return;
+      }
+      boolean done;
+      try {
+         done = pending.a().isDone();
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(a(ex));
+      }
+      try {
+         if (!done && guard == 0) {
+            pending.a().completeExceptionally(new java.util.concurrent.TimeoutException(
+               "Museum request timed out (" + param1 + ", item_id=" + param2 + ")"
+            ));
+         }
+      } catch (IllegalStateException ex) {
+         throw (IllegalStateException)a(ex);
+      }
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -1247,7 +720,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
                      );
                      IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = new ConcurrentHashMap<>();
                      IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = JsonKt.Json(
-                        null, IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI::a);
+                        Json.Default, IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI::a);
                      break pxClinit;
                   }
 
@@ -1581,14 +1054,14 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
    }
 
       @NotNull
-      private final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      private final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       @NotNull
       private final ScheduledFuture<?> lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       private static String[] a;
       private static String[] b;
 
       public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-         @NotNull CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> var1,
+         @NotNull CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var1,
          @NotNull ScheduledFuture<?> var2
       ) {
          short var10001 = -11398;
@@ -1603,7 +1076,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
       }
 
       @NotNull
-      public final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> a() {
+      public final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> a() {
          return this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       }
 
@@ -1613,7 +1086,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
       }
 
       @NotNull
-      public final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> c() {
+      public final CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> c() {
          return this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       }
 
@@ -1624,7 +1097,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
 
       @NotNull
       public final IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
-         @NotNull CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> var1,
+         @NotNull CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var1,
          @NotNull ScheduledFuture<?> var2
       ) {
       Object IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = null; // PX-FIX
@@ -1662,7 +1135,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
       @Override
       public boolean equals(@Nullable Object var1) {
       Object IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = null; // PX-FIX
-         int var2 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.p();
+         int var2 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
          Object var10000 = this;
          if (var2 == 0) {
             if (this == var1) {
@@ -2106,9 +1579,9 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
    }
 
    @Serializable
-   public static final class PXEvMid {
+   public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
       @NotNull
-      public static IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      public static IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       @NotNull
       private final String lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       @NotNull
@@ -2123,7 +1596,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
       private static String[] a;
       private static String[] b;
 
-      public PXEvMid(
+      public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
          @NotNull String var1, @NotNull String var2, @NotNull String var3, @Nullable JsonElement var4, @Nullable String var5
       ) {
          short var10001 = 20165;
@@ -2145,7 +1618,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
 
       // PX-RESTORE X1: Kotlin 默认参数合成构造器（jar: <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonElement;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V）
       // 位掩码 8 -> var4(payload) 置空, 16 -> var5(errorMessage) 置空, 随后委托给 5 参构造器。
-      public PXEvMid(String var1, String var2, String var3, JsonElement var4, String var5, int var6, DefaultConstructorMarker var7) {
+      public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(String var1, String var2, String var3, JsonElement var4, String var5, int var6, DefaultConstructorMarker var7) {
          if ((var6 & 8) != 0) {
             var4 = null;
          }
@@ -2208,7 +1681,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
       }
 
       @NotNull
-      public final IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid a(
+      public final IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(
          @NotNull String var1, @NotNull String var2, @NotNull String var3, @Nullable JsonElement var4, @Nullable String var5
       ) {
          short var10001 = 20172;
@@ -2220,7 +1693,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
          var10001 = 20173;
          var10002 = 8844;
          Intrinsics.checkNotNullParameter(var3, "itemId");
-         return new IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid(
+         return new IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
             var1, var2, var3, var4, var5
          );
       }
@@ -2228,8 +1701,8 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
       // PX-RESTORE X1: Kotlin 默认参数合成静态桥（jar: a(LOuter$real;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LJsonElement;Ljava/lang/String;ILjava/lang/Object;)LOuter$real;）
       // p() 为混淆器状态位（clinit 中 b(0) 置 0）；掩码位为 0 时才用 var0 的字段填充对应参数，最后调用实例 a(...)。
       @NotNull
-      public static PXEvMid a(
-         @NotNull PXEvMid var0, String var1, String var2, String var3, JsonElement var4, String var5, int var6, Object var7
+      public static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(
+         @NotNull llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0, String var1, String var2, String var3, JsonElement var4, String var5, int var6, Object var7
       ) {
          int var8 = p();
          if (var8 == 0 && (var6 & 1) != 0) {
@@ -2339,7 +1812,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
 
          if (var2 == 0) {
             if (!(
-               var10000 instanceof IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid
+               var10000 instanceof IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll
             )) {
                return false;
             }
@@ -2347,7 +1820,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
             var10000 = var1;
          }
 
-         IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid var3 = (IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid)var10000;
+         IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var3 = (IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var10000;
          boolean var4 = Intrinsics.areEqual(
             this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII,
             var3.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
@@ -2487,7 +1960,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
                      if ((var8 += var1) >= var4) {
                         a = var5;
                         b = new String[11];
-                        IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll((kotlin.jvm.internal.DefaultConstructorMarker) null);
+                        IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll((kotlin.jvm.internal.DefaultConstructorMarker) null);
                         break pxClinit;
                      }
 
@@ -2546,7 +2019,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
 
       // PX-RESTORE pass119: Kotlin 序列化合成构造器（位掩码校验 + 直达字段赋值），
       // 语义按 jar 字节码 llIIllll….() <init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;LJsonElement;Ljava/lang/String;LSerializationConstructorMarker;)V 还原
-      public PXEvMid(
+      public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
          int var1,
          @NotNull String var2,
          @NotNull String var3,
@@ -2555,41 +2028,43 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
          @Nullable String var6,
          SerializationConstructorMarker var7
       ) {
+         int guard = q();
          if ((var1 & 7) != 7) {
             PluginExceptionsKt.throwMissingFieldException(
                var1,
                7,
-               PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.getDescriptor()
+               llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.getDescriptor()
             );
          }
 
          super();
          this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var2;
          this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var3;
-         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = var4;
-         this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = (var1 & 8) != 0 ? var5 : null;
-         this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = (var1 & 16) != 0 ? var6 : null;
+         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = guard != 0 ? var4 : null;
+         this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = guard != 0 && (var1 & 8) == 0 ? null : var5;
+         this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = guard != 0 && (var1 & 16) == 0 ? null : var6;
       }
 
       // PX-RESTORE pass119: Kotlin 序列化生成 writer（供 $IllllIIlll…$serializer.serialize 调用），
       // 语义按 jar 字节码 a(llIIllll…,CompositeEncoder,SerialDescriptor)V 还原
       public static final void a(
-         @NotNull PXEvMid var0,
+         @NotNull llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0,
          @NotNull CompositeEncoder var1,
          @NotNull SerialDescriptor var2
       ) {
+         int guard = q();
          var1.encodeStringElement(var2, 0, var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
          var1.encodeStringElement(var2, 1, var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
          var1.encodeStringElement(var2, 2, var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
          if (var1.shouldEncodeElementDefault(var2, 3)
-            || var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII != null) {
+            || guard != 0 && var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII != null) {
             var1.encodeNullableSerializableElement(
                var2, 3, (SerializationStrategy)JsonElementSerializer.INSTANCE, var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
             );
          }
 
          if (var1.shouldEncodeElementDefault(var2, 4)
-            || var0.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI != null) {
+            || guard != 0 && var0.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI != null) {
             var1.encodeNullableSerializableElement(
                var2, 4, (SerializationStrategy)StringSerializer.INSTANCE, var0.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
             );
@@ -2897,8 +2372,8 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
          }
 
          @NotNull
-         public final KSerializer<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> a() {
-            return (KSerializer<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid>)IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         public final KSerializer<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> a() {
+            return (KSerializer<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>)IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
          }
       }
 
@@ -2914,18 +2389,19 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
          private IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI() {
          }
 
-         public final void a(@NotNull Encoder var1, @NotNull PXEvMid var2) {
+         public final void a(@NotNull Encoder var1, @NotNull llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var2) {
             Intrinsics.checkNotNullParameter(var1, "encoder");
             Intrinsics.checkNotNullParameter(var2, "value");
             SerialDescriptor var3 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
             CompositeEncoder var4 = var1.beginStructure(var3);
-            PXEvMid.a(var2, var4, var3);
+            llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a(var2, var4, var3);
             var4.endStructure(var3);
          }
 
          @NotNull
-         public final PXEvMid a(@NotNull Decoder var1) {
+         public final llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(@NotNull Decoder var1) {
             Intrinsics.checkNotNullParameter(var1, "decoder");
+            int guard = llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
             SerialDescriptor var2 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
             int var3 = 0;
             String var4 = null;
@@ -2935,42 +2411,92 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
             String var8 = null;
             CompositeDecoder var9 = var1.beginStructure(var2);
 
-            while (true) {
+            boolean sequential;
+            try {
+               try {
+                  sequential = guard != 0 || var9.decodeSequentially();
+               } catch (UnknownFieldException first) {
+                  throw a(first);
+               }
+            } catch (UnknownFieldException second) {
+               throw a(second);
+            }
+
+            if (sequential) {
+               var4 = var9.decodeStringElement(var2, 0);
+               var3 |= 1;
+               var5 = var9.decodeStringElement(var2, 1);
+               var3 |= 2;
+               var6 = var9.decodeStringElement(var2, 2);
+               var3 |= 4;
+               var7 = (JsonElement)var9.decodeNullableSerializableElement(var2, 3, (DeserializationStrategy)JsonElementSerializer.INSTANCE, var7);
+               var3 |= 8;
+               var8 = (String)var9.decodeNullableSerializableElement(var2, 4, (DeserializationStrategy)StringSerializer.INSTANCE, var8);
+               var3 |= 16;
+               try {
+                  if (guard != 0) {
+                     lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(new lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[1]);
+                  }
+               } catch (UnknownFieldException boundary) {
+                  throw a(boundary);
+               }
+            }
+
+            // Only dispatch is protected here. Keep field reads and unknown-index failures outside both handlers.
+            read: while (!sequential || guard != 0) {
                int var10 = var9.decodeElementIndex(var2);
-               switch (var10) {
-                  case -1:
-                     break;
-                  case 0:
-                     var4 = var9.decodeStringElement(var2, 0);
-                     var3 |= 1;
-                     continue;
-                  case 1:
-                     var5 = var9.decodeStringElement(var2, 1);
-                     var3 |= 2;
-                     continue;
-                  case 2:
+               field4: {
+                  field3: {
+                     field2: {
+                        field1: {
+                           field0: {
+                              try {
+                                 int index;
+                                 try {
+                                    if (guard != 0) {
+                                       break read;
+                                    }
+                                    index = var10;
+                                 } catch (UnknownFieldException beforeSwitch) {
+                                    throw a(beforeSwitch);
+                                 }
+                                 switch (index) {
+                                    case -1: break read;
+                                    case 0: break field0;
+                                    case 1: break field1;
+                                    case 2: break field2;
+                                    case 3: break field3;
+                                    case 4: break field4;
+                                 }
+                              } catch (UnknownFieldException dispatch) {
+                                 throw a(dispatch);
+                              }
+                              throw new UnknownFieldException(var10);
+                           }
+                           var4 = var9.decodeStringElement(var2, 0);
+                           var3 |= 1;
+                           continue;
+                        }
+                        var5 = var9.decodeStringElement(var2, 1);
+                        var3 |= 2;
+                        continue;
+                     }
                      var6 = var9.decodeStringElement(var2, 2);
                      var3 |= 4;
                      continue;
-                  case 3:
-                     var7 = (JsonElement)var9
-                        .decodeNullableSerializableElement(var2, 3, (DeserializationStrategy)JsonElementSerializer.INSTANCE, var7);
-                     var3 |= 8;
-                     continue;
-                  case 4:
-                     var8 = (String)var9
-                        .decodeNullableSerializableElement(var2, 4, (DeserializationStrategy)StringSerializer.INSTANCE, var8);
-                     var3 |= 16;
-                     continue;
-                  default:
-                     throw new UnknownFieldException(var10);
+                  }
+                  var7 = (JsonElement)var9.decodeNullableSerializableElement(var2, 3, (DeserializationStrategy)JsonElementSerializer.INSTANCE, var7);
+                  var3 |= 8;
+                  continue;
                }
-
-               break;
+               var8 = (String)var9.decodeNullableSerializableElement(var2, 4, (DeserializationStrategy)StringSerializer.INSTANCE, var8);
+               var3 |= 16;
             }
 
-            var9.endStructure(var2);
-            return new PXEvMid(
+            if (guard == 0) {
+               var9.endStructure(var2);
+            }
+            return new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
                var3, var4, var5, var6, var7, var8, (SerializationConstructorMarker)null
             );
          }
@@ -2999,7 +2525,7 @@ public final class IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllI
          // PX-RESTORE X1: jar 的接口实现是「擦除签名」版本（serialize(Encoder,Object)V / deserialize(Decoder)Object），
          // 泛型实现被混淆器改名为 a(Encoder,real)V / a(Decoder)real；故此处实现原始签名的接口方法，并补上 jar 的私有成员。
          public void serialize(@NotNull Encoder var1, @NotNull Object var2) {
-            this.a(var1, (PXEvMid)var2);
+            this.a(var1, (llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var2);
          }
 
          @NotNull

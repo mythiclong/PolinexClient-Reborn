@@ -25,104 +25,87 @@ public final class lllIllIlIlIIllIlIIIllllIlIlIllIlIlIlIlIIlIllIllIIlIlIIlIlllIl
 
    @NotNull
    public final BigDecimal g() {
-      List var2 = CollectionsKt.asReversed(lIIllIIIlIlIIIlIIIIIlIlIIlIIIIIIIIlIIllIIIIlIlllIIllIIllIIlllllllIIllIllIlllllIlIlIII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.h());
-      String var1 = lIIIllIIIllllIIllIlIlIlIllIIlIlllIIlIllIllIIlIlIIlIIIIlIIlIlIIlllIIlIIlIIlllIIlIllllI.c();
-      String var6 = null; // PX-FIX: the only assignment sits on a path that returns
-      for (Iterator var4 = var2.iterator(); var4.hasNext(); var1 = var6) {
-         String var5 = (String)var4.next();
-         String var7 = var5;
-         if (var7.contains("Bank:")) {
-            var6 = new Regex("\\s").replace((var7).replace("Bank:", ""), "");
-            return this.a((new Regex("\\s").replace((var7).replace("Bank:", ""), "")).replace(",", "").toString());
+      List<String> lines = CollectionsKt.asReversed(lIIllIIIlIlIIIlIIIIIlIlIIlIIIIIIIIlIIllIIIIlIlllIIllIIllIIlllllllIIllIllIlllllIlIlIII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.h());
+      String guard = lIIIllIIIllllIIllIlIlIlIllIIlIlllIIlIllIllIIlIlIIlIIIIlIIlIlIIlllIIlIIlIIlllIIlIllllI.c();
+      for (String line : lines) {
+         if (guard == null) break;
+         if (StringsKt.contains(line, "Bank:", false)) {
+            CharSequence first = StringsKt.replace(line, "Bank:", "", false);
+            String stripped = new Regex("\\s").replace(first, "");
+            // The tab-list loop strips the same line twice, then passes the second value to the singleton.
+            return IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(new Regex("\\s").replace(StringsKt.replace(line, "Bank:", "", false), ""));
          }
       }
-      if (var1 == null) {
-         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("Failed to get bank balance from tablist");
-         return BigDecimal.ZERO;
-      }
-      throw null;
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("Failed to get bank balance from tablist");
+      BigDecimal zero = BigDecimal.ZERO;
+      Intrinsics.checkNotNullExpressionValue(zero, "ZERO");
+      if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) lIIIllIIIllllIIllIlIlIlIllIIlIlllIIlIllIllIIlIlIIlIIIIlIIlIlIIlllIIlIIlIIlllIIlIllllI.b("lbyucb");
+      return zero;
    }
 
    @NotNull
    public final BigDecimal h() {
-      String var1 = lIIIllIIIllllIIllIlIlIlIllIIlIlllIIlIllIllIIlIlIIlIIIIlIIlIlIIlllIIlIIlIIlllIIlIllllI.c();
-      if (var1 == null) {
-         return BigDecimal.ZERO;
-      } else if (IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlIlIllllIlIllIIlIIIllIlIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d() == null) {
-         return BigDecimal.ZERO;
-      } else {
-         for (Iterator var5 = ((Iterable)IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlIlIllllIlIllIIlIIIllIlIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d()).iterator(); var5.hasNext(); ) {
-            String var7 = (String)var5.next();
-            if (var7.contains("Purse:") || var7.contains("Piggy:")) {
-               CharSequence var9 = (CharSequence)((var7).replace("Purse:", "")).replace("Piggy:", "");
-               String var12 = (new Regex("\\s").replace(new Regex("\\s").replace(((var7).replace("Purse:", "")).replace("Piggy:", ""), ""), "")).replace(",", "");
-               BigDecimal var14;
-               try {
-                  var14 = new BigDecimal(var12);
-                  Intrinsics.checkNotNull(var14);
-               } catch (NumberFormatException var10) {
-                  var14 = this.a(var12);
-                  Intrinsics.checkNotNull(var14);
-               }
-               return var14;
+      String guard = lIIIllIIIllllIIllIlIlIlIllIIlIlllIIlIllIllIIlIlIIlIIIIlIIlIlIIlllIIlIIlIIlllIIlIllllI.c();
+      List<String> lines = guard == null ? null : IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlIlIllllIlIllIIlIIIllIlIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d();
+      if (lines == null) {
+         BigDecimal zero = BigDecimal.ZERO;
+         Intrinsics.checkNotNullExpressionValue(zero, "ZERO");
+         return zero;
+      }
+      for (String line : lines) {
+         if (StringsKt.contains(line, "Purse:", false) || StringsKt.contains(line, "Piggy:", false)) {
+            CharSequence raw = StringsKt.replace(StringsKt.replace(line, "Purse:", "", false), "Piggy:", "", false);
+            String value = StringsKt.replace(new Regex("\\s").replace(raw, ""), ",", "", false);
+            try {
+               return new BigDecimal(value);
+            } catch (NumberFormatException invalid) {
+               return IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(value);
             }
          }
-         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("Failed to get purse balance from scoreboard");
-         return BigDecimal.ZERO;
       }
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("Failed to get purse balance from scoreboard");
+      BigDecimal zero = BigDecimal.ZERO;
+      Intrinsics.checkNotNullExpressionValue(zero, "ZERO");
+      return zero;
    }
 
    @NotNull
-   public final BigDecimal a(@NotNull String param1) {
-      String var2 = param1.replace(",", "").trim();
-      if (var2.length() == 0) {
-         return BigDecimal.ZERO;
+   public final BigDecimal a(@NotNull String balanceStr) {
+      String guard = lIIIllIIIllllIIllIlIlIlIllIIlIlllIIlIllIllIIlIlIIlIIIIlIIlIlIIlllIIlIIlIIlllIIlIllllI.c();
+      Intrinsics.checkNotNullParameter(balanceStr, "balanceStr");
+      String value = StringsKt.trim((CharSequence)StringsKt.replace(balanceStr, ",", "", false)).toString();
+      if (guard == null ? value.length() != 0 : value.isEmpty()) {
+         BigDecimal zero = BigDecimal.ZERO;
+         Intrinsics.checkNotNullExpressionValue(zero, "ZERO");
+         return zero;
+      }
+      String last = String.valueOf(StringsKt.last((CharSequence)value));
+      Intrinsics.checkNotNull(last, "null cannot be cast to non-null type java.lang.String");
+      String suffix = last.toUpperCase(Locale.ROOT);
+      Intrinsics.checkNotNullExpressionValue(suffix, "toUpperCase(...)");
+      int code = suffix.hashCode();
+      Pair<BigDecimal,String> parts;
+      if (guard == null ? code != 0 : code == 66 && suffix.equals("B")) {
+         parts = TuplesKt.to(new BigDecimal("1000000000"), StringsKt.dropLast(value, 1));
+      } else if (guard != null && code == 84 && suffix.equals("T")) {
+         parts = TuplesKt.to(new BigDecimal("1000000000000"), StringsKt.dropLast(value, 1));
+      } else if (guard != null && code == 75 && suffix.equals("K")) {
+         parts = TuplesKt.to(new BigDecimal("1000"), StringsKt.dropLast(value, 1));
+      } else if (guard != null && code == 77 && suffix.equals("M")) {
+         parts = TuplesKt.to(new BigDecimal("1000000"), StringsKt.dropLast(value, 1));
       } else {
-         String var6 = String.valueOf(StringsKt.last((CharSequence)var2)).toUpperCase(Locale.ROOT);
-         Pair var5;
-         switch (var6.hashCode()) {
-            case 66:
-               if (!var6.equals("B")) {
-                  var5 = TuplesKt.to(BigDecimal.ONE, var2);
-                  break;
-               }
-               var5 = TuplesKt.to(new BigDecimal("1000000000"), StringsKt.dropLast(var2, 1));
-               break;
-            case 75:
-               if (!var6.equals("K")) {
-                  var5 = TuplesKt.to(BigDecimal.ONE, var2);
-                  break;
-               }
-               var5 = TuplesKt.to(new BigDecimal("1000"), StringsKt.dropLast(var2, 1));
-               break;
-            case 77:
-               if (!var6.equals("M")) {
-                  var5 = TuplesKt.to(BigDecimal.ONE, var2);
-                  break;
-               }
-               var5 = TuplesKt.to(new BigDecimal("1000000"), StringsKt.dropLast(var2, 1));
-               break;
-            case 84:
-               if (!var6.equals("T")) {
-                  var5 = TuplesKt.to(BigDecimal.ONE, var2);
-                  break;
-               }
-               var5 = TuplesKt.to(new BigDecimal("1000000000000"), StringsKt.dropLast(var2, 1));
-               break;
-            default:
-               var5 = TuplesKt.to(BigDecimal.ONE, var2);
-         }
-         BigDecimal var6b = (BigDecimal)var5.component1();
-         String var7 = (String)var5.component2();
-         BigDecimal var8;
-         try {
-            var8 = new BigDecimal(var7).multiply(var6b);
-            Intrinsics.checkNotNull(var8);
-         } catch (NumberFormatException var9) {
-            var8 = BigDecimal.ZERO;
-            Intrinsics.checkNotNull(var8);
-         }
-         return var8;
+         parts = TuplesKt.to(BigDecimal.ONE, value);
+      }
+      BigDecimal multiplier = parts.component1();
+      String number = parts.component2();
+      try {
+         BigDecimal amount = new BigDecimal(number).multiply(multiplier);
+         Intrinsics.checkNotNull(amount);
+         return amount;
+      } catch (NumberFormatException invalid) {
+         BigDecimal zero = BigDecimal.ZERO;
+         Intrinsics.checkNotNull(zero);
+         return zero;
       }
    }
 

@@ -97,7 +97,7 @@ public final class llIlIIIIllllllIIllIIlIIllIllllIllIlIIllIlllllIllIIIIllIIlIlII
             llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII var3 = llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
             Path var4 = this.b();
             boolean var5 = false;
-            String var7 = PathsKt.readText(var4, null);
+            String var7 = PathsKt.readText(var4, java.nio.charset.StandardCharsets.UTF_8);
             boolean var8 = false;
             List var2 = (List)llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
                .fromJson(var7, List.class);
@@ -373,7 +373,11 @@ public final class llIlIIIIllllllIIllIIlIIllIllllIllIlIIllIlllllIllIIIIllIIlIlII
       }
 
       llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI var6 = new llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI(var5.b());
-      String var7 = this.c(var1.b()) + "_" + StringsKt.takeLast(var1.a(), 6);
+      String var7 = var4 == null ? null : var4.h();
+      if (var7 == null) {
+         var7 = this.c(var1.b()) + "_" + StringsKt.takeLast(var1.a(), 6);
+      }
+
       boolean var8 = false;
       String var9 = null;
       String var10 = null;
@@ -417,14 +421,14 @@ public final class llIlIIIIllllllIIllIIlIIllIllllIllIlIIllIlllllIllIIIIllIIlIlII
 
                   if (var17) {
                      try {
-                        var15 = new LinkedHashMap<>();
+                        Iterable<String> var16 = var5.i();
+                        int var18 = kotlin.collections.MapsKt.mapCapacity(CollectionsKt.collectionSizeOrDefault(var16, 10));
+                        var15 = new LinkedHashMap<>(kotlin.ranges.RangesKt.coerceAtLeast(var18, 16));
 
-                        for (String var19 : var5.i()) {
-                           var15.put(
-                              var19,
-                              llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                                 .fromJson(var14.get(var19).toString(), IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll.class)
-                           );
+                        for (String var19 : var16) {
+                           String var27 = var14.get(var19).toString();
+                           Intrinsics.checkNotNullExpressionValue(var27, "toString(...)");
+                           var15.put(var19, llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.fromJson(var27, IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll.class));
                         }
                      } catch (Exception var21) {
                         var15 = null;
@@ -501,16 +505,9 @@ public final class llIlIIIIllllllIIllIIlIIllIllllIllIlIIllIlllllIllIIIIllIIlIlII
          return null;
       }
 
-      long var12 = System.currentTimeMillis();
       Long var24 = var1.i();
-      if (var24 != null) {
-         var12 = var24;
-      }
-
-      long var25 = System.currentTimeMillis();
-      if (var4 != null) {
-         var25 = var4.b();
-      }
+      long var12 = var24 != null ? var24.longValue() : System.currentTimeMillis();
+      long var25 = var4 != null ? var4.b() : System.currentTimeMillis();
 
       llIlIIIIllllllIIllIIlIIllIllllIllIlIIllIlllllIllIIIIllIIlIlIIlIllIIllIIIIlllIlIIIlllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var13 = new llIlIIIIllllllIIllIIlIIllIllllIllIlIIllIlllllIllIIIIllIIlIlIIlIllIIllIIIIlllIlIIIlllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
          var1, var25, var12, var5.b(), var11, var9, var10, var7

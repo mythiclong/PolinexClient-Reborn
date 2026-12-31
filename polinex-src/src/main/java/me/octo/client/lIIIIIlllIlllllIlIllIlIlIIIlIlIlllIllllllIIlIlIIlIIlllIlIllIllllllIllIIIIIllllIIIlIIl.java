@@ -40,7 +40,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
    private static String[] b;
 
    public static final void a(@NotNull RenderPass var0, @NotNull Map<String, ? extends AbstractTexture> var1) {
-      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b();
+      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
       short var10002 = 6845;
       short var10003 = -27885;
       Intrinsics.checkNotNullParameter(var0, "<this>");
@@ -67,7 +67,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
    }
 
    public static final void a(@NotNull RenderPass var0, @NotNull String var1, @Nullable AbstractTexture var2) {
-      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b();
+      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
       short var10002 = 6845;
       short var10003 = -27885;
       Intrinsics.checkNotNullParameter(var0, "<this>");
@@ -91,7 +91,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
    }
 
    public static final void b(@NotNull RenderPass var0, @NotNull Map<String, GpuBufferSlice> var1) {
-      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b();
+      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
       short var10002 = 6845;
       short var10003 = -27885;
       Intrinsics.checkNotNullParameter(var0, "<this>");
@@ -121,7 +121,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
    }
 
    public static final void b(@NotNull RenderPass var0) {
-      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b();
+      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
       short var10002 = 6845;
       short var10003 = -27885;
       Intrinsics.checkNotNullParameter(var0, "<this>");
@@ -140,7 +140,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
    }
 
    public static final void c(@NotNull RenderPass var0) {
-      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.c();
+      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
       short var10002 = 6845;
       short var10003 = -27885;
       Intrinsics.checkNotNullParameter(var0, "<this>");
@@ -159,7 +159,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
    }
 
    public static final void d(@NotNull RenderPass var0) {
-      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b();
+      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
       short var10002 = 6845;
       short var10003 = -27885;
       Intrinsics.checkNotNullParameter(var0, "<this>");
@@ -178,7 +178,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
    }
 
    public static final void e(@NotNull RenderPass var0) {
-      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b();
+      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
       short var10002 = 6845;
       short var10003 = -27885;
       Intrinsics.checkNotNullParameter(var0, "<this>");
@@ -255,7 +255,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
       DynamicUniforms var4;
       Matrix4fc var10001;
       label13: {
-         boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.c();
+         boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
          short var10002 = 6834;
          short var10003 = -12471;
          Intrinsics.checkNotNullParameter(var1, "colorModulator");
@@ -292,63 +292,52 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
    public static final RenderPass a(
       @NotNull RenderTarget var0, @NotNull Supplier<String> var1, @NotNull OptionalInt var2, @NotNull OptionalDouble var3, boolean var4, boolean var5
    ) {
+      boolean var6 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
       Intrinsics.checkNotNullParameter(var0, "<this>");
       Intrinsics.checkNotNullParameter(var1, "labelGetter");
       Intrinsics.checkNotNullParameter(var2, "clearColor");
       Intrinsics.checkNotNullParameter(var3, "clearDepth");
-      GpuTextureView var8 = RenderSystem.outputColorTextureOverride != null
-         ? (var5 ? RenderSystem.outputColorTextureOverride : null)
-         : var0.getColorTextureView();
-      GpuTextureView var15 = RenderSystem.outputDepthTextureOverride != null
-         ? (var5 ? RenderSystem.outputDepthTextureOverride : null)
-         : var0.getDepthTextureView();
-      RenderPass var24 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a()
-         .createCommandEncoder()
-         .createRenderPass(var1, var8, var2, var15, var3);
-      Intrinsics.checkNotNullExpressionValue(var24, "createRenderPass(...)");
-      return var24;
+
+      GpuTextureView var8 = RenderSystem.outputColorTextureOverride;
+      if (var6 || var8 == null || !var5) {
+         if (!var6) {
+            var8 = var0.getColorTextureView();
+         }
+         Intrinsics.checkNotNull(var8);
+      }
+
+      GpuTextureView var10 = RenderSystem.outputDepthTextureOverride;
+      if (var6 || var10 == null || !var5) {
+         if (!var6) {
+            var10 = var0.getDepthTextureView();
+         }
+         if (!var0.useDepth || (!var6 && !var4)) {
+            var10 = null;
+         }
+      }
+
+      RenderPass var11 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a().createCommandEncoder().createRenderPass(var1, var8, var2, var10, var3);
+      Intrinsics.checkNotNullExpressionValue(var11, "createRenderPass(...)");
+      return var11;
    }
 
    @JvmOverloads
    @NotNull
    public static final RenderPass a(@NotNull GpuTextureView var0, @NotNull Supplier<String> var1, @NotNull OptionalInt var2, boolean var3) {
-      GpuTextureView var10000;
-      label20: {
-         short var10001 = 6845;
-         short var10002 = -27885;
-         Intrinsics.checkNotNullParameter(var0, "<this>");
-         var10001 = 6844;
-         var10002 = -1058;
-         Intrinsics.checkNotNullParameter(var1, "labelGetter");
-         var10001 = 6839;
-         var10002 = -6492;
-         Intrinsics.checkNotNullParameter(var2, "clearColor");
-         boolean var4 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b();
-         if (var4 && RenderSystem.outputColorTextureOverride != null) {
-            GpuTextureView var8 = RenderSystem.outputColorTextureOverride;
-            boolean var10 = false;
-            var10000 = var3 ? var8 : null;
-            if ((var3 ? var8 : null) != null) {
-               break label20;
-            }
+      Intrinsics.checkNotNullParameter(var0, "<this>");
+      Intrinsics.checkNotNullParameter(var1, "labelGetter");
+      Intrinsics.checkNotNullParameter(var2, "clearColor");
+      GpuTextureView var6 = var0;
+      if (IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b()) {
+         GpuTextureView var8 = RenderSystem.outputColorTextureOverride;
+         if (var8 != null && var3) {
+            var6 = var8;
          }
-
-         var10000 = var0;
       }
 
-      GpuTextureView var6 = var10000;
-      Object var11 = null;
-      OptionalDouble var13 = OptionalDouble.empty();
-      short var19 = 6842;
-      short var10003 = 11884;
-      Intrinsics.checkNotNullExpressionValue(var13, "empty(...)");
-      OptionalDouble var9 = var13;
-      boolean var12 = false;
-      RenderPass var14 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a()
-         .createCommandEncoder()
-         .createRenderPass(var1, var6, var2, (GpuTextureView)var11, var9);
-      var19 = 6824;
-      var10003 = -15045;
+      OptionalDouble var9 = OptionalDouble.empty();
+      Intrinsics.checkNotNullExpressionValue(var9, "empty(...)");
+      RenderPass var14 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a().createCommandEncoder().createRenderPass(var1, var6, var2, null, var9);
       Intrinsics.checkNotNullExpressionValue(var14, "createRenderPass(...)");
       return var14;
    }
@@ -367,13 +356,13 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
    @JvmOverloads
    @NotNull
    public static final GpuBufferSlice a(@Nullable Matrix4fc var0) {
-      return a(var0, null);
+      return a(var0, null, 2, null);
    }
 
    @JvmOverloads
    @NotNull
    public static final GpuBufferSlice a() {
-      return ((GpuBufferSlice)(Object)(a((RenderTarget)null, (Supplier<String>)null)));
+      return a((Matrix4fc)null, null, 3, null);
    }
 
    @JvmOverloads
@@ -393,7 +382,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
       var10001 = 6817;
       var10002 = 26179;
       Intrinsics.checkNotNullParameter(var3, "clearDepth");
-      return a(var0, var1, var2, var3, var4, false);
+      return a(var0, var1, var2, var3, var4, false, 16, null);
    }
 
    @JvmOverloads
@@ -411,7 +400,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
       var10001 = 6832;
       var10002 = -8789;
       Intrinsics.checkNotNullParameter(var3, "clearDepth");
-      return a(var0, var1, var2, var3, false, false);
+      return a(var0, var1, var2, var3, false, false, 24, null);
    }
 
    @JvmOverloads
@@ -426,7 +415,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
       var10001 = 6839;
       var10002 = -6492;
       Intrinsics.checkNotNullParameter(var2, "clearColor");
-      return a(var0, var1, var2, null, false, false);
+      return a(var0, var1, var2, null, false, false, 28, null);
    }
 
    @JvmOverloads
@@ -438,7 +427,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
       var10001 = 6844;
       var10002 = -1058;
       Intrinsics.checkNotNullParameter(var1, "labelGetter");
-      return a(var0, var1, null, null, false, false);
+      return a(var0, var1, null, null, false, false, 30, null);
    }
 
    @JvmOverloads
@@ -447,7 +436,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
       short var10001 = 6845;
       short var10002 = -27885;
       Intrinsics.checkNotNullParameter(var0, "<this>");
-      return a(var0, null, null, null, false, false);
+      return a(var0, null, null, null, false, false, 31, null);
    }
 
    @JvmOverloads
@@ -462,7 +451,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
       var10001 = 6839;
       var10002 = -6492;
       Intrinsics.checkNotNullParameter(var2, "clearColor");
-      return a(var0, var1, var2, false);
+      return a(var0, var1, var2, false, 4, null);
    }
 
    @JvmOverloads
@@ -474,7 +463,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
       var10001 = 6844;
       var10002 = -1058;
       Intrinsics.checkNotNullParameter(var1, "labelGetter");
-      return a(var0, var1, null, false);
+      return a(var0, var1, null, false, 6, null);
    }
 
    @JvmOverloads
@@ -483,7 +472,7 @@ public final class lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIl
       short var10001 = 6845;
       short var10002 = -27885;
       Intrinsics.checkNotNullParameter(var0, "<this>");
-      return a(var0, null, null, false);
+      return a(var0, null, null, false, 7, null);
    }
 
    private static final String b() {
@@ -604,81 +593,85 @@ while (true) {
    public static GpuBufferSlice a(
       @Nullable Matrix4fc var0, @NotNull llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var1, int var2, @Nullable Object var3
    ) {
-      if ((var2 & 1) != 0) {
+      boolean var4 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
+      if (!var4 && (var2 & 1) != 0) {
          var0 = null;
       }
-
-      if ((var2 & 2) != 0) {
-         var1 = me.octo.client.llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      if ((var2 & (var4 ? 1 : 2)) != 0) {
+         var1 = llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       }
-
       return a(var0, var1);
    }
 
    public static RenderPass a(
       RenderTarget var0, Supplier var1, OptionalInt var2, OptionalDouble var3, boolean var4, boolean var5, int var6, Object var7
    ) {
-      if ((var6 & 1) != 0) {
-         var1 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+      if (IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c()) {
+         var5 = (var6 & 1) != 0;
+      } else {
+         if ((var6 & 1) != 0) {
+            var1 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+         }
+         if ((var6 & 2) != 0) {
+            var2 = OptionalInt.empty();
+            Intrinsics.checkNotNullExpressionValue(var2, "empty(...)");
+         }
+         if ((var6 & 4) != 0) {
+            var3 = OptionalDouble.empty();
+            Intrinsics.checkNotNullExpressionValue(var3, "empty(...)");
+         }
+         if ((var6 & 8) != 0) {
+            var4 = true;
+         }
+         if ((var6 & 16) != 0) {
+            var5 = false;
+         }
       }
-
-      if ((var6 & 2) != 0) {
-         var2 = OptionalInt.empty();
-      }
-
-      if ((var6 & 4) != 0) {
-         var3 = OptionalDouble.empty();
-      }
-
-      if ((var6 & 8) != 0) {
-         var4 = true;
-      }
-
-      if ((var6 & 16) != 0) {
-         var5 = false;
-      }
-
       return a(var0, var1, var2, var3, var4, var5);
    }
 
    public static RenderPass a(
       GpuTextureView var0, Supplier var1, OptionalInt var2, boolean var3, int var4, Object var5
    ) {
-      if ((var4 & 1) != 0) {
-         var1 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+      if (IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b()) {
+         if ((var4 & 1) != 0) {
+            var1 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+         }
+         if ((var4 & 2) != 0) {
+            var2 = OptionalInt.empty();
+            Intrinsics.checkNotNullExpressionValue(var2, "empty(...)");
+         }
+         if ((var4 & 4) != 0) {
+            var3 = false;
+         }
+      } else {
+         var3 = (var4 & 1) != 0;
       }
-
-      if ((var4 & 2) != 0) {
-         var2 = OptionalInt.empty();
-      }
-
-      if ((var4 & 4) != 0) {
-         var3 = false;
-      }
-
       return a(var0, var1, var2, var3);
    }
 
    static RenderPass a(
       Supplier var0, GpuTextureView var1, OptionalInt var2, GpuTextureView var3, OptionalDouble var4, int var5, Object var6
    ) {
-      if ((var5 & 1) != 0) {
-         var0 = c();
+      if (IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b()) {
+         if ((var5 & 1) != 0) {
+            var0 = c();
+         }
+         if ((var5 & 4) != 0) {
+            var2 = OptionalInt.empty();
+            Intrinsics.checkNotNullExpressionValue(var2, "empty(...)");
+         }
+         if ((var5 & 8) != 0) {
+            var3 = null;
+         }
+         if ((var5 & 16) != 0) {
+            var4 = OptionalDouble.empty();
+            Intrinsics.checkNotNullExpressionValue(var4, "empty(...)");
+         }
       }
-
-      if ((var5 & 4) != 0) {
-         var2 = OptionalInt.empty();
-      }
-
-      if ((var5 & 8) != 0) {
-         var3 = null;
-      }
-
-      if ((var5 & 16) != 0) {
-         var4 = OptionalDouble.empty();
-      }
-
-      return a(var0, var1, var2, var3, var4);
+      RenderPass var7 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a().createCommandEncoder().createRenderPass(var0, var1, var2, var3, var4);
+      Intrinsics.checkNotNullExpressionValue(var7, "createRenderPass(...)");
+      return var7;
    }
 
    @NotNull

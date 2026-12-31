@@ -35,7 +35,7 @@ public final class IIIllIIIlIIllIlIllIIlIIllllIIIIIIIlllIIIlllIlIIIlIlllllIIllIl
    extends IlIlIIIllIIlIIlllIlIlIlIIlIIIlIllIllIIIllIIlIlIIllIIlIIlIlllIIIlllIlIIlIIIIlIllIlIlII {
     public static <T> T a(Object... args) { return null; } // PX-FIX ovld-var
    @Nullable
-   private CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid> IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
+   private CompletableFuture<IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
    @Nullable
    private String llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
    private boolean lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
@@ -87,7 +87,7 @@ public final class IIIllIIIlIIllIlIllIIlIIllllIIIIIIIlllIIIlllIlIIIlIlllllIIllIl
    }
 
    public void g() {
-      int var1 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.p();
+      int var1 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
       if (!me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m()) {
          return;
       }
@@ -118,7 +118,7 @@ public final class IIIllIIIlIIllIlIllIIlIIllllIIIIIIIlllIIIlllIlIIIlIlllllIIllIl
       if (var3.isDone() && !this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl) {
          this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = true;
 
-         IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid var4;
+         IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var4;
          Object var5;
          try {
             var5 = var3.get();
@@ -133,7 +133,7 @@ public final class IIIllIIIlIIllIlIllIIlIIllllIIIIIIIlllIIIlllIlIIIlIlllllIIllIl
             return;
          }
 
-         var4 = (IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid)var5;
+         var4 = (IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var5;
          if (StringsKt.equals(var4.c(), "success", true) && var4.g() != null && !(var4.g() instanceof JsonNull)) {
             JsonObject var7 = JsonElementKt.getJsonObject(var4.g());
             System.out.println("JsonObject:\n" + var7);
@@ -196,8 +196,8 @@ public final class IIIllIIIlIIllIlIllIIlIIllllIIIIIIIlllIIIlllIlIIIlIlllllIIllIl
    public final void c(@NotNull llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI var1) {
       Object var29 = null; // PX-FIX
       String var26 = null; // PX-FIX
-      String var21 = null; // PX-FIX
-      int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.p();
+      Object var21 = null;
+      int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
       short var10002 = -6759;
       short var10003 = -23444;
       Intrinsics.checkNotNullParameter(var1, "event");
@@ -208,7 +208,7 @@ public final class IIIllIIIlIIllIlIllIIlIIllllIIIIIIIlllIIIlllIlIIIlIlllllIIllIl
             return;
          }
 
-         var17 = ((java.util.function.Supplier<Boolean>)(() -> { this.d().a(500); return false; })).get();
+         var17 = this.d().a((Number)Integer.valueOf(500));
       }
 
       if (var17) {
@@ -357,12 +357,12 @@ public final class IIIllIIIlIIllIlIllIIlIIllllIIIIIIIlllIIIlllIlIIIlIlllllIIllIl
                         return;
                      }
 
-                     var21 = ((String)(CollectionsKt.getOrNull(var4, 11)));
+                     var21 = CollectionsKt.getOrNull(var4, 11);
                   }
 
                   label119: {
                      label186: {
-                        Slot var7 = (Slot)(Object)var21;
+                        Slot var7 = (Slot)var21;
                         Slot var22 = var7;
                         if (var2 == 0) {
                            if (var7 == null) {
@@ -443,7 +443,7 @@ public final class IIIllIIIlIIllIlIllIIlIIllllIIIIIIIlllIIIlllIlIIIlIlllllIIllIl
       int var2;
       ClientboundSystemChatPacket var12;
       label63: {
-         int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.p();
+         int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
          short var10002 = -6757;
          short var10003 = 4656;
          Intrinsics.checkNotNullParameter(var1, "event");
@@ -575,7 +575,7 @@ public final class IIIllIIIlIIllIlIllIIlIIllllIIIIIIIlllIIIlllIlIIIlIlllllIIllIl
       int var1;
       String var3;
       label26: {
-         var1 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.p();
+         var1 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
          if (var1 == 0) {
             lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll var10000 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
                .e();

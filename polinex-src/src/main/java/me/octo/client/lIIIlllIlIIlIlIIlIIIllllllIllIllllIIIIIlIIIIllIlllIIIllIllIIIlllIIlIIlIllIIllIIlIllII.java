@@ -97,12 +97,7 @@ import org.jetbrains.annotations.Nullable;
 
 public abstract class lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T>
 extends lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII {
-    public static <T> T impl(Object... args) { return null; } // PX-FIX ovld-var
-   public static me.octo.client.PXDyn continuation = null; // PX-FIX missing field v2
-   
-   public static me.octo.client.PXDyn lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2 = null; // PX-FIX missing field v2
-   
-   
+
     @NotNull
     private final String[] lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
     @NotNull
@@ -160,123 +155,15 @@ extends lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllII
             this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = FileSystems.getDefault().newWatchService();
         }
         catch (IOException iOException) {
-            throw new RuntimeException(iOException);
+            throw sneakyThrow(iOException);
         }
         this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = new ConcurrentHashMap();
         this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = new ConcurrentHashMap();
         this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = new ConcurrentHashMap();
         this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll = new ConcurrentHashMap();
         this.llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI = SharedFlowKt.MutableSharedFlow(0, 64, BufferOverflow.DROP_OLDEST);
-        BuildersKt.launch((CoroutineScope)this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI, (CoroutineContext)kotlin.coroutines.EmptyCoroutineContext.INSTANCE, kotlinx.coroutines.CoroutineStart.DEFAULT, (Function2)((Function2)new Function2<CoroutineScope, Continuation<? super Unit>, Object>(){
-   public Object invoke(CoroutineScope p0, Continuation<? super Unit> p1) { return null; } // PX-FIX abs
-
-   public static me.octo.client.PXDyn continuation = null; // PX-FIX missing field v2
-   
-   public static me.octo.client.PXDyn lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2 = null; // PX-FIX missing field v2
-   
-            int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            final /* synthetic */ lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> this$0;
-            private static String a;
-            {
-                this.this$0 = ((lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T>)(Object)(lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2));
-                /* PX-FIX removed super call */
-            }
-
-            /*
-             * Exception decompiling
-             */
-            public final Object invokeSuspend(Object var1_1) {
-                /*
-                 * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-                 * 
-                 * org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 4[SWITCH]
-                 *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.processEndingBlocks(Op04StructuredStatement.java:435)
-                 *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.buildNestedBlocks(Op04StructuredStatement.java:484)
-                 *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op03SimpleStatement.createInitialStructuredBlock(Op03SimpleStatement.java:736)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:850)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-                 *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-                 *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseInnerClassesPass1(ClassFile.java:923)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1035)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-                 *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-                 *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-                 *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-                 *     at org.benf.cfr.reader.Main.main(Main.java:54)
-                 */
-                throw new IllegalStateException("Decompilation failed");
-            }
-
-            public final Continuation<Unit> create(Object object, Continuation<?> continuation) {
-                return (Continuation)null /* PX-FIX */;
-            }
-
-            public final Object a(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
-                return this.invokeSuspend(Unit.INSTANCE); // PX-FIX suspend-invoke
-            }
-
-            private static IllegalStateException a(IllegalStateException illegalStateException) {
-                return illegalStateException;
-            }
-
-            /*
-             * Handled impossible loop by duplicating code
-             * Enabled aggressive block sorting
-             */
-            static {
-                char[] cArray;
-                block12: {
-                    int n;
-                    char[] cArray2;
-                    int n2;
-                    int n3;
-                    block11: {
-                        char[] cArray3 = "lK?!|,`/\r!(/-bj\rs/9>`}Osj56y`A6j|/f{Bs.3*`z^:#9".toCharArray();
-                        int n4 = cArray3.length;
-                        n3 = 0;
-                        n2 = 25;
-                        cArray2 = cArray3;
-                        n = n4;
-                        if (n4 <= 1) break block11;
-                        cArray = cArray2;
-                        n = n;
-                        if (n <= n3) break block12;
-                    }
-                    do {
-                        int n5 = n2;
-                        cArray2 = cArray2;
-                        char[] cArray4 = cArray2;
-                        int n6 = n2;
-                        int n7 = n3;
-                        while (true) {
-                            cArray4[n7] = (char)(cArray4[n7] ^ (n6 ^ (switch (n3 % 7) {
-                                case 0 -> 22;
-                                case 1 -> 51;
-                                case 2 -> 74;
-                                case 3 -> 84;
-                                case 4 -> 69;
-                                case 5 -> 65;
-                                default -> 22;
-                            })));
-                            ++n3;
-                            n2 = n5;
-                            if (n5 != 0) break;
-                            n5 = n2;
-                            cArray2 = cArray2;
-                            n7 = n2;
-                            cArray4 = cArray2;
-                            n6 = n2;
-                        }
-                        cArray = cArray2;
-                        n = n;
-                    } while (n > n3);
-                }
-                a = new String(cArray).intern();
-            }
-        }));
+        BuildersKt.launch(this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI, kotlin.coroutines.EmptyCoroutineContext.INSTANCE,
+                kotlinx.coroutines.CoroutineStart.DEFAULT, (Function2) new IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll<>(this, null));
         Runtime.getRuntime().addShutdownHook(new Thread(() -> lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(this)));
     }
 
@@ -322,137 +209,12 @@ extends lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllII
     }
 
     public final void F() {
-        lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2;
-        block5: {
-            block6: {
-                String[] stringArray = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
-                try {
-                    try {
-                        lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2 = this;
-                        if (stringArray != null) break block5;
-                        if (!lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll) {
-                            System.out.println((Object)"[WatchDrivenDropdownSetting] Ignoring refreshNow - not yet initialized");
-                            return;
-                        }
-                        break block6;
-                    }
-                    catch (TimeoutCancellationException timeoutCancellationException) {
-                        throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-                    }
-                }
-                catch (TimeoutCancellationException timeoutCancellationException) {
-                    throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-                }
-            }
-            lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2 = this;
+        if (IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao() == null && !this.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll) {
+            System.out.println((Object) "[WatchDrivenDropdownSetting] Ignoring refreshNow - not yet initialized");
+            return;
         }
-        BuildersKt.launch((CoroutineScope)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI, (CoroutineContext)kotlin.coroutines.EmptyCoroutineContext.INSTANCE, kotlinx.coroutines.CoroutineStart.DEFAULT, (Function2)((Function2)new Function2<CoroutineScope, Continuation<? super Unit>, Object>(){
-   public Object invoke(CoroutineScope p0, Continuation<? super Unit> p1) { return null; } // PX-FIX abs
-
-   public static me.octo.client.PXDyn continuation = null; // PX-FIX missing field v2
-   
-            int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            final /* synthetic */ lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> this$0;
-            private static String a;
-            {
-                this.this$0 = lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.this;
-                /* PX-FIX removed super call */
-            }
-
-            /*
-             * Exception decompiling
-             */
-            public final Object invokeSuspend(Object var1_1) {
-                /*
-                 * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-                 * 
-                 * org.benf.cfr.reader.util.ConfusedCFRException: Extractable last case doesn't follow previous, and can't clone.
-                 *     at org.benf.cfr.reader.bytecode.analysis.opgraph.op3rewriters.SwitchReplacer.examineSwitchContiguity(SwitchReplacer.java:611)
-                 *     at org.benf.cfr.reader.bytecode.analysis.opgraph.op3rewriters.SwitchReplacer.replaceRawSwitches(SwitchReplacer.java:94)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:517)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-                 *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-                 *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseInnerClassesPass1(ClassFile.java:923)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1035)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-                 *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-                 *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-                 *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-                 *     at org.benf.cfr.reader.Main.main(Main.java:54)
-                 */
-                throw new IllegalStateException("Decompilation failed");
-            }
-
-            public final Continuation<Unit> create(Object object, Continuation<?> continuation) {
-                return (Continuation)null /* PX-FIX */;
-            }
-
-            public final Object a(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
-                return this.invokeSuspend(Unit.INSTANCE); // PX-FIX suspend-invoke
-            }
-
-            private static IllegalStateException a(IllegalStateException illegalStateException) {
-                return illegalStateException;
-            }
-
-            /*
-             * Handled impossible loop by duplicating code
-             * Enabled aggressive block sorting
-             */
-            static {
-                char[] cArray;
-                block12: {
-                    int n;
-                    char[] cArray2;
-                    int n2;
-                    int n3;
-                    block11: {
-                        char[] cArray3 = "\u00194W(`$WZrI!3%U\u001fr\u001b&%6W\b0\u001bc)>N\u0015>^c`'Q\u000e=\u001b'/\"W\u000f!R*%".toCharArray();
-                        int n4 = cArray3.length;
-                        n3 = 0;
-                        n2 = 14;
-                        cArray2 = cArray3;
-                        n = n4;
-                        if (n4 <= 1) break block11;
-                        cArray = cArray2;
-                        n = n;
-                        if (n <= n3) break block12;
-                    }
-                    do {
-                        int n5 = n2;
-                        cArray2 = cArray2;
-                        char[] cArray4 = cArray2;
-                        int n6 = n2;
-                        int n7 = n3;
-                        while (true) {
-                            cArray4[n7] = (char)(cArray4[n7] ^ (n6 ^ (switch (n3 % 7) {
-                                case 0 -> 116;
-                                case 1 -> 91;
-                                case 2 -> 53;
-                                case 3 -> 74;
-                                case 4 -> 78;
-                                case 5 -> 94;
-                                default -> 54;
-                            })));
-                            ++n3;
-                            n2 = n5;
-                            if (n5 != 0) break;
-                            n5 = n2;
-                            cArray2 = cArray2;
-                            n7 = n2;
-                            cArray4 = cArray2;
-                            n6 = n2;
-                        }
-                        cArray = cArray2;
-                        n = n;
-                    } while (n > n3);
-                }
-                a = new String(cArray).intern();
-            }
-        }));
+        BuildersKt.launch(this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI, kotlin.coroutines.EmptyCoroutineContext.INSTANCE,
+                kotlinx.coroutines.CoroutineStart.DEFAULT, (Function2) new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll<>(this, null));
     }
 
     /*
@@ -500,83 +262,18 @@ extends lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllII
         }
     }
 
-    /*
-     * Enabled force condition propagation
-     * Lifted jumps to return sites
-     */
     @Nullable
     protected final String H() {
-        Object[] objectArray;
-        boolean bl;
-        String string;
-        block19: {
-            String[] stringArray;
-            block20: {
-                block18: {
-                    block17: {
-                        string = this.N();
-                        stringArray = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
-                        try {
-                            try {
-                                bl = Intrinsics.areEqual((Object)string, (Object)this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII);
-                                if (stringArray != null) break block17;
-                                if (bl) return null;
-                            }
-                            catch (TimeoutCancellationException timeoutCancellationException) {
-                                throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-                            }
-                            bl = Intrinsics.areEqual((Object)string, (Object)this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
-                        }
-                        catch (TimeoutCancellationException timeoutCancellationException) {
-                            throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-                        }
-                    }
-                    try {
-                        try {
-                            if (stringArray != null) break block18;
-                            if (bl) return null;
-                        }
-                        catch (TimeoutCancellationException timeoutCancellationException) {
-                            throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-                        }
-                        bl = Intrinsics.areEqual((Object)string, (Object)this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl);
-                    }
-                    catch (TimeoutCancellationException timeoutCancellationException) {
-                        throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-                    }
-                }
-                try {
-                    try {
-                        if (stringArray != null) break block19;
-                        if (!bl) break block20;
-                        return null;
-                    }
-                    catch (TimeoutCancellationException timeoutCancellationException) {
-                        throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-                    }
-                }
-                catch (TimeoutCancellationException timeoutCancellationException) {
-                    throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-                }
-            }
-            try {
-                objectArray = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
-                if (stringArray != null) return (String)(Object)objectArray;
-                bl = ArraysKt.contains((Object[])objectArray, (Object)string);
-            }
-            catch (TimeoutCancellationException timeoutCancellationException) {
-                throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-            }
+        String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+        String current = this.N();
+        boolean loading = Intrinsics.areEqual(current, this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII);
+        if (guard == null) {
+            if (loading || Intrinsics.areEqual(current, this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI) || Intrinsics.areEqual(current, this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl)) return null;
+            if (ArraysKt.contains(this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll, current)) return current;
+        } else if (loading) {
+            return current;
         }
-        try {
-            if (bl) {
-                return string;
-            }
-        }
-        catch (TimeoutCancellationException timeoutCancellationException) {
-            throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-        }
-        return (String)(Object)this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.get(string);
+        return this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.get(current);
     }
 
     private final void I() {
@@ -586,220 +283,592 @@ extends lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllII
     }
 
     private final void J() {
-        block4: {
-            String[] stringArray = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
-            try {
-                Job job;
-                try {
-                    if (stringArray != null || (job = this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll) == null) break block4;
-                }
-                catch (TimeoutCancellationException timeoutCancellationException) {
-                    throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-                }
-                ((Job)job).cancel((java.util.concurrent.CancellationException)null);
-            }
-            catch (TimeoutCancellationException timeoutCancellationException) {
-                throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-            }
+        if (IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao() == null) {
+            Job previous = this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
+            if (previous != null) previous.cancel((java.util.concurrent.CancellationException) null);
         }
-        this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = BuildersKt.launch((CoroutineScope)this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI, (CoroutineContext)kotlin.coroutines.EmptyCoroutineContext.INSTANCE, kotlinx.coroutines.CoroutineStart.DEFAULT, (Function2)((Function2)new Function2<CoroutineScope, Continuation<? super Unit>, Object>(){
-   public Object invoke(CoroutineScope p0, Continuation<? super Unit> p1) { return null; } // PX-FIX abs
-
-   public static me.octo.client.PXDyn continuation = null; // PX-FIX missing field v2
-   
-   public static me.octo.client.PXDyn lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2 = null; // PX-FIX missing field v2
-   
-            Object IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            int lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-            private /* synthetic */ Object IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-            final /* synthetic */ lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> this$0;
-            private static String a;
-            {
-                this.this$0 = ((lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T>)(Object)(lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII2));
-                /* PX-FIX removed super call */
-            }
-
-            /*
-             * Exception decompiling
-             */
-            public final Object invokeSuspend(Object var1_1) {
-                /*
-                 * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-                 * 
-                 * org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 5[SWITCH]
-                 *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.processEndingBlocks(Op04StructuredStatement.java:435)
-                 *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.buildNestedBlocks(Op04StructuredStatement.java:484)
-                 *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op03SimpleStatement.createInitialStructuredBlock(Op03SimpleStatement.java:736)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:850)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-                 *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-                 *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseInnerClassesPass1(ClassFile.java:923)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1035)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-                 *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-                 *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-                 *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-                 *     at org.benf.cfr.reader.Main.main(Main.java:54)
-                 */
-                throw new IllegalStateException("Decompilation failed");
-            }
-
-            public final Continuation<Unit> create(Object object, Continuation<?> continuation) {
-                Object illIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll = null /* PX-FIX */;
-                ((me.octo.client.PXDyn)illIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll).IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = object;
-                return (Continuation)illIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll;
-            }
-
-            public final Object a(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
-                return this.invokeSuspend(Unit.INSTANCE); // PX-FIX suspend-invoke
-            }
-
-            private static Exception a(Exception exception) {
-                return exception;
-            }
-
-            /*
-             * Handled impossible loop by duplicating code
-             * Enabled aggressive block sorting
-             */
-            static {
-                char[] cArray;
-                block12: {
-                    int n;
-                    char[] cArray2;
-                    int n2;
-                    int n3;
-                    block11: {
-                        char[] cArray3 = "\u0006,<n\u0014\u0011REj\"gG\u0010P\u0000jp`Q\u0003R\u0017(p%]\u000bK\n&5%\u0014\u0012T\u0011%pa[\u0017R\u001099lQ".toCharArray();
-                        int n4 = cArray3.length;
-                        n3 = 0;
-                        n2 = 55;
-                        cArray2 = cArray3;
-                        n = n4;
-                        if (n4 <= 1) break block11;
-                        cArray = cArray2;
-                        n = n;
-                        if (n <= n3) break block12;
-                    }
-                    do {
-                        int n5 = n2;
-                        cArray2 = cArray2;
-                        char[] cArray4 = cArray2;
-                        int n6 = n2;
-                        int n7 = n3;
-                        while (true) {
-                            cArray4[n7] = (char)(cArray4[n7] ^ (n6 ^ (switch (n3 % 7) {
-                                case 0 -> 82;
-                                case 1 -> 122;
-                                case 2 -> 103;
-                                case 3 -> 53;
-                                case 4 -> 3;
-                                case 5 -> 82;
-                                default -> 10;
-                            })));
-                            ++n3;
-                            n2 = n5;
-                            if (n5 != 0) break;
-                            n5 = n2;
-                            cArray2 = cArray2;
-                            n7 = n2;
-                            cArray4 = cArray2;
-                            n6 = n2;
-                        }
-                        cArray = cArray2;
-                        n = n;
-                    } while (n > n3);
-                }
-                a = new String(cArray).intern();
-            }
-        }));
+        this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = BuildersKt.launch(this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI, kotlin.coroutines.EmptyCoroutineContext.INSTANCE,
+                kotlinx.coroutines.CoroutineStart.DEFAULT, (Function2) new IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll<>(this, null));
     }
 
     private final void K() {
-        
+        String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+        Flow<Unit> scheduled = FlowKt.onStart(FlowKt.flow((Function2) new IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI(null)),
+                (Function2) new llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl(null));
+        if (guard == null) {
+            Job previous = this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
+            if (previous != null) previous.cancel((java.util.concurrent.CancellationException) null);
+        }
+        this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = BuildersKt.launch(this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI, kotlin.coroutines.EmptyCoroutineContext.INSTANCE,
+                kotlinx.coroutines.CoroutineStart.DEFAULT, (Function2) new lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI<>(this, scheduled, null));
     }
 
-    /*
-     * Exception decompiling
-     */
-    private final Object b(Continuation<? super Unit> var1_1) {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[TRYBLOCK]], but top level block is 21[SWITCH]
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.processEndingBlocks(Op04StructuredStatement.java:435)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.buildNestedBlocks(Op04StructuredStatement.java:484)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op03SimpleStatement.createInitialStructuredBlock(Op03SimpleStatement.java:736)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:850)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
+    static final class IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll<T> extends kotlin.coroutines.jvm.internal.SuspendLambda
+            implements Function2<Object, Object, Object> {
+        int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+        final lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> this$0;
+        private static String a;
+
+        IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> owner, Continuation<? super IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> completion) {
+            this.this$0 = owner;
+            super(2, (Continuation) completion);
+        }
+
+        @Override
+        public final Object invokeSuspend(Object result) {
+            String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+            Object suspended = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+            if (guard == null) {
+                switch (this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+                    case 0 -> {
+                        ResultKt.throwOnFailure(result);
+                        this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = 1;
+                        if (kotlinx.coroutines.YieldKt.yield(this) == suspended) return suspended;
+                    }
+                    case 1 -> ResultKt.throwOnFailure(result);
+                    default -> throw new IllegalStateException(a);
+                }
+            }
+            lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(this.this$0, true);
+            lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.h(this.this$0);
+            return Unit.INSTANCE;
+        }
+
+        @Override
+        public final Continuation<Unit> create(Object context, Continuation<?> completion) {
+            IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll<T> instance = new IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll<>(this.this$0, (Continuation) completion);
+            return (Continuation) instance;
+        }
+
+        public final Object a(CoroutineScope context, Continuation<? super Unit> completion) {
+            return ((IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll) (Continuation) this.create(context, completion)).invokeSuspend(Unit.INSTANCE);
+        }
+
+        @Override
+        public Object invoke(Object context, Object completion) {
+            return this.a((CoroutineScope) context, (Continuation) completion);
+        }
+
+        private static IllegalStateException a(IllegalStateException failure) {
+            return failure;
+        }
+
+        static {
+            a = "call to 'resume' before 'invoke' with coroutine";
+        }
+    }
+
+    static final class llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll<T> extends kotlin.coroutines.jvm.internal.SuspendLambda
+            implements Function2<Object, Object, Object> {
+        int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+        final lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> this$0;
+        private static String a;
+
+        llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll(lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> owner, Continuation<? super llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll> completion) {
+            this.this$0 = owner;
+            super(2, (Continuation) completion);
+        }
+
+        @Override
+        public final Object invokeSuspend(Object result) {
+            String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+            IntrinsicsKt.getCOROUTINE_SUSPENDED();
+            if (guard == null) {
+                if (this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl != 0) throw new IllegalStateException(a);
+                ResultKt.throwOnFailure(result);
+            }
+            lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.d(this.this$0);
+            return Unit.INSTANCE;
+        }
+
+        @Override
+        public final Continuation<Unit> create(Object context, Continuation<?> completion) {
+            llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll<T> instance = new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll<>(this.this$0, (Continuation) completion);
+            return (Continuation) instance;
+        }
+
+        public final Object a(CoroutineScope context, Continuation<? super Unit> completion) {
+            return ((llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll) (Continuation) this.create(context, completion)).invokeSuspend(Unit.INSTANCE);
+        }
+
+        @Override
+        public Object invoke(Object context, Object completion) {
+            return this.a((CoroutineScope) context, (Continuation) completion);
+        }
+
+        private static IllegalStateException a(IllegalStateException failure) {
+            return failure;
+        }
+
+        static {
+            a = "call to 'resume' before 'invoke' with coroutine";
+        }
+    }
+
+    static final class IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll<T> extends kotlin.coroutines.jvm.internal.SuspendLambda
+            implements Function2<Object, Object, Object> {
+        Object IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+        int lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+        private Object IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+        final lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> this$0;
+        private static String a;
+
+        IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll(lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> owner, Continuation<? super IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll> completion) {
+            this.this$0 = owner;
+            super(2, (Continuation) completion);
+        }
+
+        @Override
+        public final Object invokeSuspend(Object result) {
+            String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+            CoroutineScope scope = (CoroutineScope) this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+            Object suspended = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+            if (guard != null) {
+                ResultKt.throwOnFailure(this);
+            } else {
+                switch (this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+                    case 0 -> ResultKt.throwOnFailure(result);
+                    case 1 -> {
+                        WatchKey previous = (WatchKey) this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+                        ResultKt.throwOnFailure(result);
+                    }
+                    default -> throw new IllegalStateException(a);
+                }
+            }
+            while (CoroutineScopeKt.isActive(scope)) {
+                WatchKey key;
+                try {
+                    key = lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.e(this.this$0).take();
+                } catch (Exception stopped) {
+                    // Original offset 88 ends this loop when take() fails.
+                    break;
+                }
+                key.pollEvents();
+                key.reset();
+                lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.d(this.this$0);
+                if (guard != null) break;
+                this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = scope;
+                this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(key);
+                this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = 1;
+                if (kotlinx.coroutines.DelayKt.delay(50L, this) == suspended) return suspended;
+            }
+            return Unit.INSTANCE;
+        }
+
+        @Override
+        public final Continuation<Unit> create(Object context, Continuation<?> completion) {
+            IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll<T> instance = new IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll<>(this.this$0, (Continuation) completion);
+            instance.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = context;
+            return (Continuation) instance;
+        }
+
+        public final Object a(CoroutineScope context, Continuation<? super Unit> completion) {
+            return ((IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll) (Continuation) this.create(context, completion)).invokeSuspend(Unit.INSTANCE);
+        }
+
+        @Override
+        public Object invoke(Object context, Object completion) {
+            return this.a((CoroutineScope) context, (Continuation) completion);
+        }
+
+        private static Exception a(Exception failure) {
+            return failure;
+        }
+
+        static {
+            a = "call to 'resume' before 'invoke' with coroutine";
+        }
+    }
+
+    static final class IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI extends kotlin.coroutines.jvm.internal.SuspendLambda
+            implements Function2<Object, Object, Object> {
+        int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+        private Object lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+        private static String a;
+
+        IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI(Continuation<? super IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI> completion) {
+            super(2, (Continuation) completion);
+        }
+
+        @Override
+        public final Object invokeSuspend(Object result) {
+            String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+            FlowCollector<? super Unit> collector = (FlowCollector<? super Unit>) this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+            Object suspended = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+            int state = guard == null ? this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl : 0;
+            if (state < 0 || state > 2) throw new IllegalStateException(a);
+            ResultKt.throwOnFailure(guard == null ? result : this);
+            while (state == 1 || kotlinx.coroutines.JobKt.isActive(this.getContext())) {
+                if (state != 1) {
+                    this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = collector;
+                    this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = 1;
+                    if (collector.emit(Unit.INSTANCE, this) == suspended) return suspended;
+                }
+                if (guard == null) {
+                    this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = collector;
+                    this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = 2;
+                    if (kotlinx.coroutines.DelayKt.delay(2000L, this) == suspended) return suspended;
+                }
+                state = 0;
+            }
+            return Unit.INSTANCE;
+        }
+
+        @Override
+        public final Continuation<Unit> create(Object context, Continuation<?> completion) {
+            IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI instance = new IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI((Continuation) completion);
+            instance.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = context;
+            return (Continuation) instance;
+        }
+
+        public final Object a(FlowCollector<? super Unit> context, Continuation<? super Unit> completion) {
+            return ((IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI) (Continuation) this.create(context, completion)).invokeSuspend(Unit.INSTANCE);
+        }
+
+        @Override
+        public Object invoke(Object context, Object completion) {
+            return this.a((FlowCollector) context, (Continuation) completion);
+        }
+
+        private static IllegalStateException a(IllegalStateException failure) {
+            return failure;
+        }
+
+        static {
+            a = "call to 'resume' before 'invoke' with coroutine";
+        }
+    }
+
+    static final class llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl extends kotlin.coroutines.jvm.internal.SuspendLambda
+            implements Function2<Object, Object, Object> {
+        int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+        private Object lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+        private static String a;
+
+        llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl(Continuation<? super llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl> completion) {
+            super(2, (Continuation) completion);
+        }
+
+        @Override
+        public final Object invokeSuspend(Object result) {
+            String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+            FlowCollector<? super Unit> collector = (FlowCollector<? super Unit>) this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+            Object suspended = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+            if (guard == null) {
+                switch (this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+                    case 0 -> {
+                        ResultKt.throwOnFailure(result);
+                        this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(collector);
+                        this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = 1;
+                        if (collector.emit(Unit.INSTANCE, this) == suspended) return suspended;
+                    }
+                    case 1 -> ResultKt.throwOnFailure(result);
+                    default -> throw new IllegalStateException(a);
+                }
+            }
+            return Unit.INSTANCE;
+        }
+
+        @Override
+        public final Continuation<Unit> create(Object context, Continuation<?> completion) {
+            llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl instance = new llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl((Continuation) completion);
+            instance.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = context;
+            return (Continuation) instance;
+        }
+
+        public final Object a(FlowCollector<? super Unit> context, Continuation<? super Unit> completion) {
+            return ((llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl) (Continuation) this.create(context, completion)).invokeSuspend(Unit.INSTANCE);
+        }
+
+        @Override
+        public Object invoke(Object context, Object completion) {
+            return this.a((FlowCollector) context, (Continuation) completion);
+        }
+
+        private static IllegalStateException a(IllegalStateException failure) {
+            return failure;
+        }
+
+        static {
+            a = "call to 'resume' before 'invoke' with coroutine";
+        }
+    }
+
+    private final Object b(Continuation<? super Unit> continuation) {
+        String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+        IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI<T> frame;
+        if (guard != null) {
+            frame = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI<T>) (Continuation<?>) continuation;
+        } else if (continuation instanceof IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI<?> resumed && (resumed.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII & Integer.MIN_VALUE) != 0) {
+            frame = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI<T>) resumed;
+            frame.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII -= Integer.MIN_VALUE;
+        } else {
+            frame = new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI<>(this, (Continuation) continuation);
+        }
+        Object result = frame.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+        Object suspended = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        int label = guard == null ? frame.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII : 0;
+        int attempt;
+        Exception last;
+        switch (label) {
+            case 0 -> {
+                ResultKt.throwOnFailure(guard == null ? result : frame);
+                last = null;
+                attempt = 1;
+            }
+            case 1 -> {
+                attempt = frame.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+                last = (Exception) frame.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+            }
+            case 2, 3 -> {
+                attempt = frame.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+                Exception saved = label == 2 ? (TimeoutCancellationException) frame.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII : (Exception) frame.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+                last = (Exception) frame.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+                ResultKt.throwOnFailure(result);
+                ++attempt;
+            }
+            default -> throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+        }
+        while (label == 1 || attempt < 4) {
+            try {
+                if (label == 1) {
+                    label = 0;
+                    ResultKt.throwOnFailure(result);
+                } else {
+                    this.L();
+                    IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll<T> task = new IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll<>(this, null);
+                    frame.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(last);
+                    frame.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = null;
+                    frame.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = attempt;
+                    frame.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = 1;
+                    result = kotlinx.coroutines.TimeoutKt.withTimeout(5000L, (Function2) task, (Continuation) frame);
+                    if (guard != null || result == suspended) return result;
+                }
+                Map<String, T> items = (Map<String, T>) result;
+                this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll.clear();
+                this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll.putAll(items);
+                this.a(this.a(items));
+                this.a((Function0<Unit>) () -> lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.b(this));
+                return Unit.INSTANCE;
+            } catch (TimeoutCancellationException failure) {
+                last = new Exception("Scan timeout after 5 seconds", failure);
+                System.out.println((Object) ("[WatchDrivenDropdownSetting] Scan timed out (attempt " + attempt + "/3)"));
+                if (guard != null) break;
+                if (attempt < 3) {
+                    frame.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = last;
+                    frame.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(failure);
+                    frame.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = attempt;
+                    frame.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = 2;
+                    if (kotlinx.coroutines.DelayKt.delay(200L * attempt, frame) == suspended) return suspended;
+                }
+            } catch (Exception failure) {
+                last = failure;
+                System.out.println((Object) ("[WatchDrivenDropdownSetting] Scan failed (attempt " + attempt + "/3): " + failure.getMessage()));
+                failure.printStackTrace();
+                if (guard != null) break;
+                if (attempt < 3) {
+                    frame.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = last;
+                    frame.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(failure);
+                    frame.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = attempt;
+                    frame.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = 3;
+                    if (kotlinx.coroutines.DelayKt.delay(100L * attempt, frame) == suspended) return suspended;
+                }
+            }
+            ++attempt;
+        }
+        System.out.println((Object) ("[WatchDrivenDropdownSetting] All scan attempts failed: " + (last == null ? null : last.getMessage())));
+        if (guard == null && last != null) last.printStackTrace();
+        this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll.clear();
+        this.a((Function0<Unit>) () -> lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.c(this));
+        return Unit.INSTANCE;
+    }
+
+    static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI<T> extends kotlin.coroutines.jvm.internal.ContinuationImpl {
+        Object IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+        Object lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+        int IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+        Object lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+        final lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> this$0;
+        int IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+
+        IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> owner, Continuation<? super IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> completion) {
+            this.this$0 = owner;
+            super((Continuation) completion);
+        }
+
+        @Override
+        public final Object invokeSuspend(Object result) {
+            this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = result;
+            this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII |= Integer.MIN_VALUE;
+            return lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(this.this$0, (Continuation) this);
+        }
+    }
+
+    static final class IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll<T> extends kotlin.coroutines.jvm.internal.SuspendLambda
+            implements Function2<Object, Object, Object> {
+        int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+        final lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> this$0;
+        private static String a;
+
+        IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll(lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> owner, Continuation<? super IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll> completion) {
+            this.this$0 = owner;
+            super(2, (Continuation) completion);
+        }
+
+        @Override
+        public final Object invokeSuspend(Object result) {
+            String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+            Object suspended = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+            if (guard != null) return this;
+            switch (this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+                case 0 -> {
+                    ResultKt.throwOnFailure(result);
+                    this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = 1;
+                    Object loaded = this.this$0.a((Continuation) this);
+                    return loaded == suspended ? suspended : loaded;
+                }
+                case 1 -> {
+                    ResultKt.throwOnFailure(result);
+                    return result;
+                }
+                default -> throw new IllegalStateException(a);
+            }
+        }
+
+        @Override
+        public final Continuation<Unit> create(Object scope, Continuation<?> completion) {
+            return (Continuation) new IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll<>(this.this$0, (Continuation) completion);
+        }
+
+        public final Object a(CoroutineScope scope, Continuation<? super Map<String, ? extends T>> completion) {
+            return ((IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll<?>) (Continuation) this.create(scope, completion)).invokeSuspend(Unit.INSTANCE);
+        }
+
+        @Override
+        public Object invoke(Object scope, Object completion) {
+            return this.a((CoroutineScope) scope, (Continuation) completion);
+        }
+
+        private static IllegalStateException a(IllegalStateException failure) {
+            return failure;
+        }
+
+        static {
+            a = "call to 'resume' before 'invoke' with coroutine";
+        }
     }
 
     private final void L() {
-        block4: {
-            File file = this.E().toFile();
-            String[] stringArray = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
-            try {
-                boolean bl;
-                try {
-                    bl = file.exists();
-                    if (stringArray != null || bl) break block4;
-                }
-                catch (TimeoutCancellationException timeoutCancellationException) {
-                    throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
-                }
-                bl = file.mkdirs();
+        String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+        File root = this.E().toFile();
+        boolean exists = root.exists();
+        if (guard == null && !exists) root.mkdirs();
+    }
+
+    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll<T> implements Comparator<T> {
+        final lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> this$0;
+
+        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> owner) {
+            this.this$0 = owner;
+            super();
+        }
+
+        @Override
+        public final int compare(T left, T right) {
+            return ComparisonsKt.compareValues(this.this$0.a(left), this.this$0.a(right));
+        }
+    }
+
+    private final void M() {
+        String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+        Collection<T> values = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll.values();
+        Intrinsics.checkNotNullExpressionValue(values, "<get-values>(...)");
+        Collection<T> filtered = new ArrayList<>();
+        for (T item : values) {
+            boolean accepted = this.c(item);
+            if (guard != null) {
+                filtered = values;
+                break;
             }
-            catch (TimeoutCancellationException timeoutCancellationException) {
-                throw (RuntimeException)lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(timeoutCancellationException);
+            if (accepted) filtered.add(item);
+        }
+        List<T> items = CollectionsKt.sortedWith(filtered, new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll<>(this));
+        LinkedHashSet<String> used = new LinkedHashSet<>();
+        this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.clear();
+        this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl.clear();
+        ArrayList<Pair<T, String>> pairs = new ArrayList<>(items.size());
+        for (T item : items) {
+            String display = this.b(item);
+            if (guard != null) {
+                Pair<?, ?> ignored = (Pair<?, ?>) item;
+                break;
+            }
+            pairs.add(TuplesKt.to(item, display.isEmpty() ? this.a(item) : display));
+        }
+        ArrayList<String> labels = new ArrayList<>(pairs.size());
+        for (Pair<T, String> pair : pairs) {
+            T item = pair.component1();
+            String display = pair.component2();
+            String unique = display;
+            int suffix = 2;
+            while (!used.add(unique)) {
+                unique = display + "[" + suffix++ + "]";
+            }
+            String key = this.a(item);
+            this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.put(unique, key);
+            this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl.put(key, unique);
+            labels.add(unique);
+        }
+
+        String[] dynamic = labels.toArray(new String[0]);
+        boolean includeFixed = guard == null ? this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.length != 0 : this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.length == 0;
+        boolean includeDynamic = guard == null ? dynamic.length != 0 : dynamic.length == 0;
+        String[] options;
+        if (includeFixed && includeDynamic) {
+            options = ArraysKt.plus(this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll, dynamic);
+        } else if (includeFixed) {
+            options = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
+        } else if (includeDynamic) {
+            options = dynamic;
+        } else {
+            options = new String[]{this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI};
+        }
+        this.a(options);
+
+        if (guard == null) {
+            String pending = this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl;
+            if (pending != null) {
+                String mapped = this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl.get(pending);
+                int position = ArraysKt.indexOf(options, mapped == null ? pending : mapped);
+                if (position != -1) {
+                    this.d(position);
+                    this.C();
+                }
+                this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl = null;
             }
         }
     }
 
-    /*
-     * Could not resolve type clashes
-     * Unable to fully structure code
-     */
-    private final void M() {
-        
-    }
-
-    /*
-     * Unable to fully structure code
-     */
-    private final void a(String[] var1_1) {
-       String var3 = this.N();
-       try {
-          java.lang.reflect.Field var4 = Class.forName("me.octo.client.lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII").getDeclaredField("IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII");
-          var4.setAccessible(true);
-          var4.set(this, var1_1);
-       } catch (Throwable var5) {
-          throw sneakyThrow(var5);
-       }
-       try {
-          int var6 = ArraysKt.indexOf(var1_1, var3);
-          if (var6 != -1) {
-             this.d(var6);
-          } else if (this.z() >= var1_1.length) {
-             this.d(0);
-          }
-       } catch (Exception var7) {
-          throw sneakyThrow(a(var7));
-       }
-       this.C();
+    private final void a(String[] options) {
+        String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+        try {
+            String previous = this.N();
+            java.lang.reflect.Field field = lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII.class.getDeclaredField("IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII");
+            field.setAccessible(true);
+            field.set(this, options);
+            int position = ArraysKt.indexOf(options, previous);
+            if (guard != null) {
+                if (position >= -1) this.d(0);
+            } else if (position != -1) {
+                this.d(position);
+            } else if (this.z() >= options.length) {
+                this.d(0);
+            }
+            this.C();
+        } catch (Exception ignored) {
+            // The original handler at bytecode offset 127 returns with any earlier changes intact.
+            return;
+        }
     }
 
     @Override
@@ -831,7 +900,7 @@ extends lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllII
                                 String[] stringArray2 = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
                                 Intrinsics.checkNotNullParameter((Object)llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll2, (String)"data");
                                 stringArray = stringArray2;
-                                string2 = llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll2.aString("selectedKey", "");
+                                string2 = llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll2.a("selectedKey", "");
                                 try {
                                     n = ((CharSequence)string2).length();
                                     if (stringArray != null) break block12;
@@ -889,29 +958,52 @@ extends lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllII
         }
     }
 
-    /*
-     * Unable to fully structure code
-     * Could not resolve type clashes
-     */
     private final String N() {
-       String[] var1 = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
-       String[] var2 = super.w();
-       if (var1 == null && var2.length == 0) {
-          return this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
-       }
-       try {
-          return super.z() < var2.length ? super.y() : this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
-       } catch (Exception var3) {
-          return this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
-       }
+        String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+        try {
+            String[] options = super.w();
+            if (guard != null) return options.length == 0 ? super.y() : this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
+            return options.length == 0 || this.z() >= options.length ? this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII : super.y();
+        } catch (Exception ignored) {
+            return this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
+        }
     }
 
-    /*
-     * Unable to fully structure code
-     * Could not resolve type clashes
-     */
-    private final void a(Set<? extends Path> var1_1) {
-        
+    private final void a(Set<? extends Path> paths) {
+        String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+        Collection<Path> mapped = new ArrayList<>(paths.size());
+        Iterable<Path> normalized = mapped;
+        for (Path path : paths) {
+            Path absolute = path.toAbsolutePath().normalize();
+            if (guard != null) {
+                normalized = absolute;
+                break;
+            }
+            mapped.add(absolute);
+        }
+        Set<Path> requested = CollectionsKt.toSet(normalized);
+        Set<Path> keys = this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.keySet();
+        Intrinsics.checkNotNullExpressionValue(keys, "<get-keys>(...)");
+        Set<Path> current = CollectionsKt.toSet(keys);
+        Set<Path> stale = SetsKt.minus(current, (Iterable<Path>) requested);
+        Set<Path> added = SetsKt.minus(requested, (Iterable<Path>) current);
+        for (Path path : stale) {
+            if (guard != null) break;
+            WatchKey key = this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.remove(path);
+            if (key != null) key.cancel();
+        }
+        for (Path path : added) {
+            try {
+                Files.createDirectories(path);
+                WatchKey key = path.register(this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl, StandardWatchEventKinds.ENTRY_CREATE,
+                        StandardWatchEventKinds.ENTRY_DELETE, StandardWatchEventKinds.ENTRY_MODIFY);
+                this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.put(path, key);
+            } catch (Throwable failure) {
+                // Kotlin runCatching at offsets 340-462 records a per-path failure, then visits the next path.
+                ResultKt.createFailure(failure);
+            }
+            if (guard != null) break;
+        }
     }
 
     private final SharedFlow<Unit> O() {
@@ -1034,9 +1126,9 @@ extends lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllII
         throw (T) throwable;
     }
 
-    /*
-     * Unable to fully structure code
-     */
+    static {
+        f("XTpnB");
+    }
 
     private static String c(int n, int n2) {
         int n3 = (n ^ 0x739E) & 0xFFFF;

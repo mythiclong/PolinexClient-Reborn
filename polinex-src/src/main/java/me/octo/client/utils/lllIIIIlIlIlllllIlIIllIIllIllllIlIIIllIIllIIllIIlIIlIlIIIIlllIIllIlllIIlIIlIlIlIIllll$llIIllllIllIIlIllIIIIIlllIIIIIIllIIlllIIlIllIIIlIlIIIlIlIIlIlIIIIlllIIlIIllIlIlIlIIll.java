@@ -8,29 +8,21 @@ public final class lllIIIIlIlIlllllIlIIllIIllIllllIlIIIllIIllIIllIIlIIlIlIIIIlll
      lllIIIIlIlIlllllIlIIllIIllIllllIlIIIllIIllIIllIIlIIlIlIIIIlllIIllIlllIIlIIlIlIlIIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
         super();
     }
-    public java.nio.file.FileVisitResult a(java.nio.file.Path file, java.nio.file.attribute.BasicFileAttributes attrs) {
+    public java.nio.file.FileVisitResult a(java.nio.file.Path file, java.nio.file.attribute.BasicFileAttributes attrs) throws java.io.IOException {
        kotlin.jvm.internal.Intrinsics.checkNotNullParameter(file, "file");
        kotlin.jvm.internal.Intrinsics.checkNotNullParameter(attrs, "attrs");
-       try {
-          java.nio.file.Files.delete(file);
-       } catch (java.io.IOException var2) {
-          throw new java.lang.RuntimeException(var2);
-       }
+       java.nio.file.Files.delete(file);
        return java.nio.file.FileVisitResult.CONTINUE;
     }
-    public java.nio.file.FileVisitResult a(java.nio.file.Path dir, java.io.IOException exc) {
+    public java.nio.file.FileVisitResult a(java.nio.file.Path dir, java.io.IOException exc) throws java.io.IOException {
        kotlin.jvm.internal.Intrinsics.checkNotNullParameter(dir, "dir");
-       try {
-          java.nio.file.Files.delete(dir);
-       } catch (java.io.IOException var2) {
-          throw new java.lang.RuntimeException(var2);
-       }
+       java.nio.file.Files.delete(dir);
        return java.nio.file.FileVisitResult.CONTINUE;
     }
-    public java.nio.file.FileVisitResult visitFile(java.lang.Object file, java.nio.file.attribute.BasicFileAttributes attrs) {
+    public java.nio.file.FileVisitResult visitFile(java.lang.Object file, java.nio.file.attribute.BasicFileAttributes attrs) throws java.io.IOException {
        return this.a((java.nio.file.Path)file, attrs);
     }
-    public java.nio.file.FileVisitResult postVisitDirectory(java.lang.Object dir, java.io.IOException exc) {
+    public java.nio.file.FileVisitResult postVisitDirectory(java.lang.Object dir, java.io.IOException exc) throws java.io.IOException {
        return this.a((java.nio.file.Path)dir, exc);
     }
     private static String a(int n, int n2) {

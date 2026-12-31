@@ -26,6 +26,11 @@ public final class lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlII
    private lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl() {
    }
 
+   @SuppressWarnings("unchecked")
+   private static <E extends Throwable> RuntimeException sneakyThrow(Throwable failure) throws E {
+      throw (E)failure;
+   }
+
    private final Path a() {
       Lazy var1 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
       Object var10000 = var1.getValue();
@@ -64,7 +69,7 @@ public final class lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlII
                var8 = Files.createDirectories(var3, Arrays.copyOf(var7, var7.length));
             }
             catch (java.io.IOException iOException) {
-               throw new RuntimeException(iOException);
+               throw lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.sneakyThrow(iOException);
             }
             var10002 = -30934;
             var10003 = 403;
@@ -189,7 +194,7 @@ public final class lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlII
          var4 = Files.createDirectories(var0, Arrays.copyOf(var3, var3.length));
       }
       catch (java.io.IOException iOException) {
-         throw new RuntimeException(iOException);
+         throw lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.sneakyThrow(iOException);
       }
       var10002 = -30914;
       short var10003 = -3341;
@@ -210,7 +215,7 @@ public final class lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlII
          var4 = Files.createDirectories(var0, Arrays.copyOf(var3, var3.length));
       }
       catch (java.io.IOException iOException) {
-         throw new RuntimeException(iOException);
+         throw lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.sneakyThrow(iOException);
       }
       var10002 = -30934;
       short var10003 = 403;

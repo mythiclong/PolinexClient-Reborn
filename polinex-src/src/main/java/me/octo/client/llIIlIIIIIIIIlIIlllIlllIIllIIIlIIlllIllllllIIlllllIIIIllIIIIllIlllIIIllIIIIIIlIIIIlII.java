@@ -1,7 +1,6 @@
 package me.octo.client;
 
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
 import kotlin.Pair;
@@ -19,8 +18,6 @@ import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.NotNull;
 
 public final class llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII {
-   public static int var12 = 0; // PX-FIX (retyped int) missing field v2
-   
    @NotNull
    public static llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private static long lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
@@ -35,778 +32,265 @@ public final class llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIl
 
    @NotNull
    public final List<IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII> a() {
-      String var10000 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
+      String var1 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
       long var2 = System.currentTimeMillis();
-      String var1 = var10000;
       long var4 = var2 - lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-      if (var1 != null) {
-         if (var4 <= 3000L) {
-            if (var1 == null) {
-               return IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-            }
-
-            if (!IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
-               return IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-            }
-         }
-
+      if (var1 == null) {
+         lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var4;
+      } else if (var4 > 3000L || IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
          IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = this.e();
-         var4 = var2;
+         lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var2;
       }
-
-      lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var4;
       return IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
    }
 
    @NotNull
    public final List<Float> a(int var1) {
-      Collection var15 = null; // PX-FIX
-      Iterable var3 = this.a();
-      boolean var4 = false;
-      String var10000 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-      var3 = CollectionsKt.take(
-         CollectionsKt.sortedWith(
-            var3,
-            new llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll()
-         ),
-         var1
-      );
-      var4 = false;
-      String var2 = var10000;
-      Collection var6 = new ArrayList(CollectionsKt.collectionSizeOrDefault(var3, 10));
-      boolean var7 = false;
-      Iterator var8 = var3.iterator();
-
-      while (true) {
-         if (var8.hasNext()) {
-            Object var9 = var8.next();
-            var15 = var6;
-            IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var10 = (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII)var9;
-            if (var2 == null) {
-               break;
-            }
-
-            boolean var11 = false;
-            var6.add(var10.a());
-            if (var2 != null) {
-               continue;
-            }
+      Iterable<IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII> var3 = this.a();
+      String var2 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
+      var3 = CollectionsKt.take(CollectionsKt.sortedWith(var3, new llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll<>()), var1);
+      List<Float> var6 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(var3, 10));
+      for (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var10 : var3) {
+         if (var2 == null) {
+            break;
          }
-
-         var15 = var6;
-         break;
+         var6.add(var10.a());
       }
-
-      return (List<Float>)var15;
+      return var6;
    }
 
-   // $VF: Irreducible bytecode was duplicated to produce valid code
    @NotNull
-   public final Pair<Float, Float> a(float var1) { boolean var12 = false; // PX-FIX hoist
-        
-      float var31 = 0; // PX-FIX
-      Object var30 = null; // PX-FIX
-      float var29 = 0; // PX-FIX
-      int var28 = 0; // PX-FIX
-      String var2;
-      Object var26;
-      label145: {
-         var26 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-         Iterable var5 = this.a();
-         var2 = (String)var26;
-         boolean var6 = false;
-         Iterator var7 = var5.iterator();
-         var26 = var7;
-         if (var2 != null) {
-            if (!var7.hasNext()) {
-               var26 = null;
-               break label145;
-            }
-
-            var26 = var7.next();
-         }
-
-         Object var8 = var26;
-         var26 = var7;
-         if (var2 != null) {
-            if (!var7.hasNext()) {
-               var26 = var8;
-               break label145;
-            }
-
-            var26 = var8;
-         }
-
-         IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var9 = (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII)var26;
-         boolean var10 = false;
-         float var11 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var9.a() - var1);
-          var12 = false;
-         float var18 = var11 * var11;
-
-         label130:
-         while (true) {
-            Object var20 = var7.next();
-            IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var21 = (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII)var20;
-            var12 = false;
-            float var13 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var21.a() - var1);
-            boolean var14 = false;
-            var11 = var13 * var13;
-            if (Float.compare(var18, var11) > 0) {
-               var8 = var20;
-               var18 = var11;
-            }
-
-            while (!var7.hasNext()) {
-               if (var2 != null) {
-                  var26 = var8;
-                  break label130;
+   public final Pair<Float, Float> a(float var1) {
+      String var2 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
+      Iterable<IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII> var5 = this.a();
+      Iterator<IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII> var7 = var5.iterator();
+      IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var3 = null;
+      if (var2 == null) {
+         // Offsets 28 -> 50, 55 -> 73 leave the iterator as the checkcast operand.
+         var3 = (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII)(Object)var7;
+      } else if (var7.hasNext()) {
+         var3 = var7.next();
+         if (var7.hasNext()) {
+            float var11 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var3.a() - var1);
+            float var9 = var11 * var11;
+            do {
+               IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var10 = var7.next();
+               float var13 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var10.a() - var1);
+               var11 = var13 * var13;
+               if (Float.compare(var9, var11) > 0) {
+                  var3 = var10;
+                  var9 = var11;
                }
-
-               var18 = var11;
-            }
+            } while (var7.hasNext());
          }
       }
 
-      var26 = (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII)var26;
-      if ((IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII)var26 == null) {
-         return new Pair(-30.0F, 30.0F);
+      if (var3 == null) {
+         return new Pair<>(-30.0F, 30.0F);
+      }
+      double var4 = var3.d();
+      int var6 = var3.b();
+      int var12 = var3.c();
+      float var8;
+      if (var12 >= 3) {
+         var8 = -25.0F;
+      } else if (var6 <= 2) {
+         var8 = -15.0F;
+      } else if (var4 >= 7.0 && var6 >= 6) {
+         var8 = 5.0F;
+      } else if (var4 >= 5.0 && var6 >= 4) {
+         var8 = 0.0F;
+      } else if (var6 >= 8) {
+         var8 = 10.0F;
       } else {
-         IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var3;
-         double var4;
-         int var15;
-         label147: {
-            int var16;
-            label148: {
-               var3 = (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII)var26;
-               var4 = var3.d();
-               var15 = var3.b();
-               var16 = var3.c();
-               var28 = var16;
-               byte var10001 = 3;
-               if (var2 != null) {
-                  if (var16 >= 3) {
-                     var29 = -25.0F;
-                     break label147;
-                  }
-
-                  var28 =((Integer)( var15));
-                  if (var2 == null) {
-                     break label148;
-                  }
-
-                  var10001 = 2;
-               }
-
-               if (var28 <= var10001) {
-                  var29 = -15.0F;
-                  break label147;
-               }
-
-               double var33;
-               var28 = (var33 = var4 - 7.0) == 0.0 ? 0 : (var33 < 0.0 ? -1 : 1);
-            }
-
-            label104:
-            if (var2 != null) {
-               if (var28 >= 0) {
-                  var28 =((Integer)( var15));
-                  if (var2 == null) {
-                     break label104;
-                  }
-
-                  if ((((var15 != 0) ? 1 : 0)) >= 6) {
-                     var29 = 5.0F;
-                     break label147;
-                  }
-               }
-
-               double var34;
-               var28 = (var34 = var4 - 5.0) == 0.0 ? 0 : (var34 < 0.0 ? -1 : 1);
-            }
-
-            label150: {
-               byte var32;
-               label151: {
-                  if (var2 != null) {
-                     if (var28 >= 0) {
-                        var28 =((Integer)( var15));
-                        var32 = 4;
-                        if (var2 == null) {
-                           break label151;
-                        }
-
-                        if ((((var15 != 0) ? 1 : 0)) >= 4) {
-                           var29 = 0.0F;
-                           break label147;
-                        }
-                     }
-
-                     var28 =((Integer)( var15));
-                  }
-
-                  if (var2 == null) {
-                     break label150;
-                  }
-
-                  var32 = 8;
-               }
-
-               if (var28 >= var32) {
-                  var29 = 10.0F;
-                  break label147;
-               }
-
-               var28 = var16;
-            }
-
-            var29 = var28 == 0 ? 5.0F : -5.0F;
-         }
-
-         float var17;
-         label152: {
-            var17 =((Float)( var29));
-            double var35;
-            var30 = (var35 = var4 - 7.0) == 0.0 ? 0 : (var35 < 0.0 ? -1 : 1);
-            label78:
-            if (var2 != null) {
-               if (((Boolean)var30)) {
-                  var30 = var15;
-                  if (var2 == null) {
-                     break label78;
-                  }
-
-                  if ((((var15 != 0) ? 1 : 0)) >= 6) {
-                     var31 = 35.0F;
-                     break label152;
-                  }
-               }
-
-               double var36;
-               var30 = (var36 = var4 - 5.0) == 0.0 ? 0 : (var36 < 0.0 ? -1 : 1);
-            }
-
-            if (var2 != null) {
-               if (((Boolean)var30)) {
-                  var31 = 25.0F;
-                  break label152;
-               }
-
-               var30 = var3.e();
-            }
-
-            var31 = (Boolean)var30 ? 12.0F : 20.0F;
-         }
-
-         float var19 = var31;
-         return new Pair(RangesKt.coerceIn(var17 - var19, -90.0F, 90.0F), RangesKt.coerceIn(var17 + var19, -90.0F, 90.0F));
+         var8 = var12 == 0 ? 5.0F : -5.0F;
       }
+
+      float var14;
+      if (var4 >= 7.0 && var6 >= 6) {
+         var14 = 35.0F;
+      } else if (var4 >= 5.0) {
+         var14 = 25.0F;
+      } else {
+         var14 = var3.e() ? 12.0F : 20.0F;
+      }
+      return new Pair<>(RangesKt.coerceIn(var8 - var14, -90.0F, 90.0F), RangesKt.coerceIn(var8 + var14, -90.0F, 90.0F));
    }
 
    public final double b() {
-       double var12 = 0.0; // PX-FIX decl var12
-      String var10000 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-      Iterable var2 = this.a();
-      boolean var3 = false;
-      var var5 = new ArrayList(CollectionsKt.collectionSizeOrDefault(var2, 10));
-      boolean var6 = false;
-      Iterator var7 = var2.iterator();
-      String var1 = var10000;
-
-      while (true) {
-         if (var7.hasNext()) {
-            Object var8 = var7.next();
-            IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var9 = (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII)var8;
-            boolean var10 = false;
-            var12 = var9.d();
-            if (var1 == null) {
-               break;
-            }
-
-            var5.add(var12);
-            if (var1 != null) {
-               continue;
-            }
+      String var1 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
+      Iterable<IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII> var2 = this.a();
+      List<Double> var5 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(var2, 10));
+      for (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var9 : var2) {
+         double var10 = var9.d();
+         if (var1 == null) {
+            return var10;
          }
-
-         var12 = CollectionsKt.averageOfDouble(var5);
-         break;
+         var5.add(var10);
       }
-
-      return var12;
+      return CollectionsKt.averageOfDouble(var5);
    }
 
    public final double c() {
-      double var12 = 0.0; // PX-FIX decl var12
-      Iterable var2 = this.a();
-      String var10000 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-      boolean var3 = false;
-      var var5 = new ArrayList(CollectionsKt.collectionSizeOrDefault(var2, 10));
-      String var1 = var10000;
-      boolean var6 = false;
-      Iterator var7 = var2.iterator();
-
-      while (true) {
-         if (var7.hasNext()) {
-            Object var8 = var7.next();
-            IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var9 = (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII)var8;
-            boolean var10 = false;
-            var12 = var9.b();
-            if (var1 == null) {
-               break;
-            }
-
-            var5.add(var12);
-            if (var1 != null) {
-               continue;
-            }
+      Iterable<IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII> var2 = this.a();
+      String var1 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
+      List<Double> var5 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(var2, 10));
+      for (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var9 : var2) {
+         double var10 = var9.b();
+         if (var1 == null) {
+            return var10;
          }
-
-         var12 = CollectionsKt.averageOfDouble(var5);
-         break;
+         var5.add(var10);
       }
-
-      return var12;
+      return CollectionsKt.averageOfDouble(var5);
    }
 
-   public final boolean d() { boolean var12 = false; // PX-FIX hoist
-        
-      Object var22 = null; // PX-FIX
-      Iterable var4 = this.a();
-      boolean var5 = false;
+   public final boolean d() {
+      Iterable<IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII> var4 = this.a();
       String var1 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-      var var7 = new ArrayList(CollectionsKt.collectionSizeOrDefault(var4, 10));
-      boolean var8 = false;
-      Iterator var9 = var4.iterator();
-
-      double var10000;
-      while (true) {
-         if (var9.hasNext()) {
-            Object var10 = var9.next();
-            IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var11 = (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII)var10;
-             var12 = false;
-            var10000 = var11.d();
-            if (var1 == null) {
-               break;
-            }
-
-            var7.add(var10000);
-            if (var1 != null) {
-               continue;
-            }
-
-            me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(
-               new me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[4]
-            );
+      List<Double> var7 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(var4, 10));
+      Iterator<IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII> var9 = var4.iterator();
+      double var2;
+      if (var1 == null && var9.hasNext()) {
+         var2 = var9.next().d();
+      } else {
+         while (var9.hasNext()) {
+            var7.add(var9.next().d());
          }
-
-         var10000 = CollectionsKt.averageOfDouble(var7);
-         break;
+         var2 = CollectionsKt.averageOfDouble(var7);
       }
 
-      double var2 = var10000;
-      Iterable var6 = this.a();
-      boolean var17 = false;
-      var var18 = new ArrayList(CollectionsKt.collectionSizeOrDefault(var6, 10));
-      boolean var19 = false;
-      Iterator var20 = var6.iterator();
-
-      while (true) {
-         if (var20.hasNext()) {
-            Object var21 = var20.next();
-            var22 = var18;
-            IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var13 = (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII)var21;
-            if (var1 == null) {
-               break;
-            }
-
-            boolean var14 = false;
-            var18.add(var13.b());
-            if (var1 != null) {
-               continue;
-            }
+      Iterable<IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII> var6 = this.a();
+      List<Integer> var10 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(var6, 10));
+      for (IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII var13 : var6) {
+         if (var1 == null) {
+            break;
          }
-
-         var22 = var18;
-         break;
+         var10.add(var13.b());
       }
-
-      double var16 = CollectionsKt.averageOfInt((Iterable)var22);
-      double var24;
-      int var23 = (var24 = var2 - 4.0) == 0.0 ? 0 : (var24 < 0.0 ? -1 : 1);
-      if (var1 != null) {
-         if (var23 >= 0) {
-            double var25;
-            int var26 = (var25 = var16 - 3.0) == 0.0 ? 0 : (var25 < 0.0 ? -1 : 1);
-            if (var1 == null) {
-               return (var26 != 0);
-            }
-
-            if (var26 >= 0) {
-               return (0 != 0);
-            }
-         }
-
-         var23 = 1;
-      }
-
-      return (var23 != 0);
+      double var14 = CollectionsKt.averageOfInt(var10);
+      return var1 == null ? var2 != 4.0 : var2 < 4.0 || var14 < 3.0;
    }
 
    private final List<IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII> e() {
-      Object var37 = null; // PX-FIX
-      Object var36 = null; // PX-FIX
-      Object var34 = null; // PX-FIX
       String var1 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-      if (var1 != null
-         && me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               .player
-            != null) {
-         LocalPlayer var2 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .player;
-         if (var1 != null
-            && me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                  .level
-               != null) {
-            ClientLevel var3 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               .level;
-            Vec3 var4 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(var2);
-            List var5 = new ArrayList();
-            float var6 = 22.5F;
-            int var7 = 0;
-
-            while (var7 < 16) {
-               float var8 = var7 * var6;
-               double var9 = Math.toRadians(var8);
-               double var11 = -Math.sin(var9);
-               double var13 = Math.cos(var9);
-               int var15 = 10;
-               int var16 = 1;
-
-               byte var29;
-               while (true) {
-                  label145:
-                  if (var16 < 11) {
-                     BlockPos var10000 = BlockPos.containing(var4.x + var11 * 2, var4.y + var16, var4.z + var13 * 2);
-                     short var10002 = -24096;
-                     short var10003 = -28138;
-                     Intrinsics.checkNotNullExpressionValue(var10000, "containing(...)");
-                     BlockPos var17 = var10000;
-                     if (var1 != null) {
-                        var29 = ((byte)((var3.getBlockState(var17).isAir()) ? 1 : 0));
-                        if (var1 == null) {
-                           break;
-                        }
-
-                        if (var29 == 0) {
-                           var15 = var16 - 1;
-                           if (var1 != null) {
-                              break label145;
-                           }
-                        }
-
-                        var16++;
-                     }
-
-                     if (var1 != null) {
-                        continue;
-                     }
-                  }
-
-                  var16 = 0;
-                  var29 = 1;
-                  break;
-               }
-
-               int var26 = var29;
-
-               while (true) {
-                  label130:
-                  if (var26 < 6) {
-                     BlockPos var30 = BlockPos.containing(var4.x + var11 * 2, var4.y - var26, var4.z + var13 * 2);
-                     short var40 = -24092;
-                     short var46 = -20717;
-                     Intrinsics.checkNotNullExpressionValue(var30, "containing(...)");
-                     BlockPos var18 = var30;
-                     if (var1 != null) {
-                        var29 = ((byte)((var3.getBlockState(var18).isAir()) ? 1 : 0));
-                        if (var1 == null) {
-                           break;
-                        }
-
-                        if (var29 == 0) {
-                           var16 = var26 - 1;
-                           if (var1 != null) {
-                              break label130;
-                           }
-                        }
-
-                        var26++;
-                     }
-
-                     if (var1 != null) {
-                        continue;
-                     }
-                  }
-
-                  var29 =(byte)( var16);
-                  break;
-               }
-
-               label165: {
-                  if (var1 != null) {
-                     if (var29 != 0) {
-                        break label165;
-                     }
-
-                     var29 = ((byte)((var3.getBlockState(BlockPos.containing(var4.x + var11 * 2, var4.y - 1, var4.z + var13 * 2)).isAir()) ? 1 : 0));
-                  }
-
-                  if (var1 != null) {
-                     if (var29 == 0) {
-                        break label165;
-                     }
-
-                     var29 = 5;
-                  }
-
-                  var16 = var29;
-               }
-
-               double var27 = 0.0;
-               boolean var19 = false;
-               boolean var20 = false;
-               boolean var21 = false;
-               int var22 = 1;
-
-               while (true) {
-                  label104:
-                  if (var22 < 11) {
-                     BlockPos var32 = BlockPos.containing(var4.x + var11 * var22, var4.y, var4.z + var13 * var22);
-                     short var41 = -24092;
-                     short var47 = -20717;
-                     Intrinsics.checkNotNullExpressionValue(var32, "containing(...)");
-                     BlockPos var23 = var32;
-                     BlockState var33 = var3.getBlockState(var23);
-                     var41 = -24089;
-                     var47 = -15665;
-                     Intrinsics.checkNotNullExpressionValue(var33, "getBlockState(...)");
-                     BlockState var24 = var33;
-                     if (var1 != null) {
-                        var34 = var24.isAir();
-                        if (var1 == null) {
-                           break;
-                        }
-
-                        if (!((Boolean)var34)) {
-                           label97: {
-                              Block var25;
-                              label96: {
-                                 var19 = true;
-                                 var27 = var22 - 1.0;
-                                 Block var35 = var24.getBlock();
-                                 var41 = -24090;
-                                 var47 = -19137;
-                                 Intrinsics.checkNotNullExpressionValue(var35, "getBlock(...)");
-                                 var25 = var35;
-                                 var36 = Intrinsics.areEqual(var25, Blocks.PRISMARINE);
-                                 label95:
-                                 if (var1 != null) {
-                                    if (!((Boolean)var36)) {
-                                       var36 = Intrinsics.areEqual(var25, Blocks.PRISMARINE_BRICKS);
-                                       if (var1 == null) {
-                                          break label95;
-                                       }
-
-                                       if (!((Boolean)var36)) {
-                                          var37 = Intrinsics.areEqual(var25, Blocks.DARK_PRISMARINE);
-                                          if (var1 == null) {
-                                             break label97;
-                                          }
-
-                                          if (!((Boolean)var37)) {
-                                             break label96;
-                                          }
-                                       }
-                                    }
-
-                                    var36 = true;
-                                 }
-
-                                 var20 =((Boolean)( var36));
-                              }
-
-                              String var38 = var25.toString();
-                              var41 = -24091;
-                              var47 = -15192;
-                              Intrinsics.checkNotNullExpressionValue(var38, "toString(...)");
-                              CharSequence var39 = var38;
-                              short var10001 = -24095;
-                              var41 = 32365;
-                              var37 = StringsKt.contains(var39, "wool", true);
-                           }
-
-                           label82: {
-                              if (var1 != null) {
-                                 if (!((Boolean)var37)) {
-                                    break label82;
-                                 }
-
-                                 var37 = true;
-                              }
-
-                              var21 =((Boolean)( var37));
-                           }
-
-                           if (var1 != null) {
-                              break label104;
-                           }
-                        }
-
-                        var22++;
-                     }
-
-                     if (var1 != null) {
-                        continue;
-                     }
-                  }
-
-                  var34 = var19;
-                  break;
-               }
-
-               if (!((Boolean)var34)) {
-                  var27 = 10.0;
-               }
-
-               double var28 = this.a(var15, var16, var27, var19, var20, var21);
-               var5.add(
-                  new IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII(
-                     var8, var15, var16, var27, var19, var20, var21, var28
-                  )
-               );
-               var7++;
-               if (var1 == null) {
-                  break;
-               }
-            }
-
-            return var5;
-         } else {
-            return CollectionsKt.emptyList();
-         }
-      } else {
+      if (var1 == null) {
          return CollectionsKt.emptyList();
       }
+      LocalPlayer var2 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.player;
+      if (var2 == null) {
+         return CollectionsKt.emptyList();
+      }
+      ClientLevel var3 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.level;
+      if (var3 == null) {
+         return CollectionsKt.emptyList();
+      }
+      Vec3 var4 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((net.minecraft.world.entity.Entity)var2);
+      List<IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII> var5 = new ArrayList<>();
+      float var6 = 22.5F;
+      for (int var7 = 0; var7 < 16; ++var7) {
+         float var8 = var7 * var6;
+         double var9 = Math.toRadians(var8);
+         double var11 = -Math.sin(var9);
+         double var13 = Math.cos(var9);
+         int var15 = 10;
+         for (int var16 = 1; var16 < 11; ++var16) {
+            BlockPos var17 = BlockPos.containing(var4.x + var11 * 2.0, var4.y + var16, var4.z + var13 * 2.0);
+            Intrinsics.checkNotNullExpressionValue(var17, "containing(...)");
+            if (!var3.getBlockState(var17).isAir()) {
+               var15 = var16 - 1;
+               break;
+            }
+         }
+
+         int var16 = 0;
+         for (int var17 = 1; var17 < 6; ++var17) {
+            BlockPos var18 = BlockPos.containing(var4.x + var11 * 2.0, var4.y - var17, var4.z + var13 * 2.0);
+            Intrinsics.checkNotNullExpressionValue(var18, "containing(...)");
+            if (!var3.getBlockState(var18).isAir()) {
+               var16 = var17 - 1;
+               break;
+            }
+         }
+
+         if (var16 == 0 && var3.getBlockState(BlockPos.containing(var4.x + var11 * 2.0, var4.y - 1.0, var4.z + var13 * 2.0)).isAir()) {
+            var16 = 5;
+         }
+
+         double var17 = 0.0;
+         boolean var19 = false;
+         boolean var20 = false;
+         boolean var21 = false;
+         for (int var22 = 1; var22 < 11; ++var22) {
+            BlockPos var23 = BlockPos.containing(var4.x + var11 * var22, var4.y, var4.z + var13 * var22);
+            Intrinsics.checkNotNullExpressionValue(var23, "containing(...)");
+            BlockState var24 = var3.getBlockState(var23);
+            Intrinsics.checkNotNullExpressionValue(var24, "getBlockState(...)");
+            if (!var24.isAir()) {
+               var19 = true;
+               var17 = var22 - 1.0;
+               Block var25 = var24.getBlock();
+               Intrinsics.checkNotNullExpressionValue(var25, "getBlock(...)");
+               var20 = Intrinsics.areEqual(var25, Blocks.PRISMARINE)
+                  || Intrinsics.areEqual(var25, Blocks.PRISMARINE_BRICKS)
+                  || Intrinsics.areEqual(var25, Blocks.DARK_PRISMARINE);
+               String var26 = var25.toString();
+               Intrinsics.checkNotNullExpressionValue(var26, "toString(...)");
+               var21 = StringsKt.contains(var26, "wool", true);
+               break;
+            }
+         }
+
+         if (!var19) {
+            var17 = 10.0;
+         }
+         double var22 = this.a(var15, var16, var17, var19, var20, var21);
+         var5.add(new IllIIlIIIIllIlIIlIIlllIIlIlIIIlllllIIIlIlIIllllllIlIIIIIIIIIIIlIIIIllIllllIIIlIlIIIII(var8, var15, var16, var17, var19, var20, var21, var22));
+      }
+      return var5;
    }
 
    private final double a(int var1, int var2, double var3, boolean var5, boolean var6, boolean var7) {
-      String var8;
-      double var11;
-      double var15;
-      label72: {
-         var11 = 0.0;
-         String var10000 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-         var11 += var3 * 10.0;
-         var8 = var10000;
-         int var10001 = var1;
-         byte var10002 = 6;
-         if (var8 != null) {
-            if (var1 >= 6) {
-               var15 = 20.0;
-               break label72;
-            }
-
-            var10001 = var1;
-            var10002 = 4;
+      double var9 = 0.0;
+      String var8 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
+      var9 += var3 * 10.0;
+      if (var8 == null) {
+         var9 += var1 <= 6 ? -15.0 : 0.0;
+         var9 += var2 >= 1 ? -20.0 : 0.0;
+         if (var5) {
+            var9 -= 5.0;
          }
-
-         if (var8 != null) {
-            if (var10001 >= var10002) {
-               var15 = 10.0;
-               break label72;
-            }
-
-            var10001 = var1;
-            var10002 = 2;
-         }
-
-         var15 = var10001 <= var10002 ? -15.0 : 0.0;
+         return var9;
       }
-
-      label73: {
-         var11 += var15;
-         int var16 = var2;
-         if (var8 != null) {
-            if (var2 == 0) {
-               var15 = 15.0;
-               break label73;
-            }
-
-            var16 = var2;
-         }
-
-         byte var18 = 1;
-         if (var8 != null) {
-            if (var16 == 1) {
-               var15 = 5.0;
-               break label73;
-            }
-
-            var16 = var2;
-            var18 = 3;
-         }
-
-         var15 = var16 >= var18 ? -20.0 : 0.0;
+      var9 += var1 >= 6 ? 20.0 : var1 >= 4 ? 10.0 : var1 <= 2 ? -15.0 : 0.0;
+      var9 += var2 == 0 ? 15.0 : var2 == 1 ? 5.0 : var2 >= 3 ? -20.0 : 0.0;
+      if (!var5) {
+         var9 += 25.0;
       }
-
-      var11 += var15;
-      boolean var14 = var5;
-      if (var8 != null) {
-         if (!var5) {
-            var11 += 25.0;
-         }
-
-         var14 = var6;
+      if (var6) {
+         var9 -= 10.0;
       }
-
-      if (var8 != null) {
-         if (var14) {
-            var11 -= 10.0;
-         }
-
-         var14 = var7;
+      if (var7) {
+         var9 -= 5.0;
       }
-
-      if (var14) {
-         var11 -= 5.0;
-      }
-
-      return var11;
+      return var9;
    }
 
    private final float b(float var1) {
-      String var10000 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
+      String var2 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
       float var3 = var1 % 360.0F;
-      String var2 = var10000;
-      float var6;
-      int var4 = (var6 = var3 - 180.0F) == 0.0F ? 0 : (var6 < 0.0F ? -1 : 1);
-      if (var2 != null) {
-         if (var4 > 0) {
+      if (var2 == null) {
+         if (!(var3 >= 180.0F)) {
+            var3 += 360.0F;
+         }
+      } else {
+         if (var3 > 180.0F) {
             var3 -= 360.0F;
          }
-
-         if (var2 == null) {
-            return var3;
+         if (var3 < -180.0F) {
+            var3 += 360.0F;
          }
-
-         float var7;
-         var4 = (var7 = var3 - -180.0F) == 0.0F ? 0 : (var7 < 0.0F ? -1 : 1);
       }
-
-      if (var4 < 0) {
-         var3 += 360.0F;
-      }
-
       return var3;
    }
 

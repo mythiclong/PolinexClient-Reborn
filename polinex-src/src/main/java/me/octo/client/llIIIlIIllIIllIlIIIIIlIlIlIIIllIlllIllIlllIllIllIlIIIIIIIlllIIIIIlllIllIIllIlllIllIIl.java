@@ -650,11 +650,8 @@ public final class llIIIlIIllIIllIlIIIIIlIlIlIIIllIlllIllIlllIllIllIlIIIIIIIlllI
    public final boolean ap() {
       boolean var1 = IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll.az();
       int var10000 = this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b();
-      if (var1) {
-         var10000 = var10000 != 0 ? 1 : 0;
-      }
-
-      return (var10000 != 0);
+      // The unguarded ireturn at 23 keeps just the low bit of the key code.
+      return var1 ? var10000 != 0 : (var10000 & 1) != 0;
    }
 
    @NotNull
@@ -1068,10 +1065,6 @@ public final class llIIIlIIllIIllIlIIIIIlIlIlIIIllIlllIllIlllIllIllIlIIIIIIIlllI
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
       private static String[] a;
       private static String[] b;
 

@@ -62,7 +62,7 @@ public final class lIIIlIlIlIIlIIIIIlIlIlIIllllIllIlIlllIIIIIllIIlIllIIIIIIIIlIl
 
    @SubscribeEvent
    public final void a(@NotNull me.octo.client.events.impl.lIIllIlIIllIIIlIIlIIlIIllIIllIIIllIIIlIlIIlIlIlIlIlIllIllIlIIlIIIllIlIIIlIIlIIlIIIlII var1) {
-      int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.q();
+      int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.q();
       short var10002 = -9083;
       short var10003 = -28993;
       Intrinsics.checkNotNullParameter(var1, "event");
@@ -82,7 +82,7 @@ public final class lIIIlIlIlIIlIIIIIlIlIlIIllllIllIlIlllIIIIIllIIlIllIIIIIIIIlIl
             return;
          }
 
-         var7 = ((java.util.function.Supplier<Boolean>)(() -> { this.d().a(800); return false; })).get();
+         var7 = this.d().a(Integer.valueOf(800));
       }
 
       label54: {
@@ -144,7 +144,7 @@ public final class lIIIlIlIlIIlIIIIIlIlIlIIllllIllIlIlllIIIIIllIIlIllIIIIIIIIlIl
 
    @SubscribeEvent
    public final void c(@NotNull me.octo.client.events.impl.llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI var1) {
-      int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.q();
+      int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.q();
       short var10002 = -9084;
       short var10003 = -16877;
       Intrinsics.checkNotNullParameter(var1, "event");
@@ -155,7 +155,7 @@ public final class lIIIlIlIlIIlIIIIIlIlIlIIllllIllIlIlllIIIIIllIIlIllIIIIIIIIlIl
             return;
          }
 
-         var34 = ((java.util.function.Supplier<Boolean>)(() -> { this.d().a(500); return false; })).get();
+         var34 = this.d().a(Integer.valueOf(500));
       }
 
       if (var34) {
@@ -423,7 +423,7 @@ public final class lIIIlIlIlIIlIIIIIlIlIlIIllllIllIlIlllIIIIIllIIlIllIIIIIIIIlIl
 
    @Override
    public void j() {
-      int var1 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.q();
+      int var1 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.q();
       if (var1 != 0) {
          if (lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
                .e()

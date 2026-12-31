@@ -39,111 +39,38 @@ public final class IIIlIIlllIIIIllIIIlIIlllIlIlllIIlIIlllIlIlIlIIllIlIlllllIIIII
 
    @SubscribeEvent
    public final void a(@NotNull me.octo.client.events.impl.IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll var1) {
-      Object var16 = null; // PX-FIX
-      int[] var10000 = lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
-      short var10002 = -15050;
-      short var10003 = -1290;
+      int[] guard = lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
       Intrinsics.checkNotNullParameter(var1, "event");
-      int[] var2 = var10000;
-      Packet var11 = var1.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-      if (var2 == null) {
-         if (!(var1.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI instanceof ClientboundSoundPacket)) {
+      Packet<?> raw = var1.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      if (guard == null) {
+         if (!(raw instanceof ClientboundSoundPacket)) {
             return;
          }
-
-         var11 = var1.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         raw = var1.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
       }
 
-      Packet var3 = var11;
-      String var12 = ((ClientboundSoundPacket)var3).getSound().value().location().toString();
-      var10002 = -15055;
-      var10003 = 23056;
-      Intrinsics.checkNotNullExpressionValue(var12, "toString(...)");
-      String var4 = var12;
-      float var5 = ((ClientboundSoundPacket)var3).getPitch();
-      float var6 = ((ClientboundSoundPacket)var3).getVolume();
-      CharSequence var13 = var4;
-      short var10001 = -15054;
-      var10002 = -27376;
-      int var14 = ((StringsKt.contains(var13, "entity.ender_dragon.hurt", false)) ? 1 : 0);
-      if (var2 == null) {
-         if (var14 == 0) {
-            return;
-         }
-
-         float var27;
-         var14 = (var27 = Math.abs(var5 - 0.53968257F) - 0.001F) == 0.0F ? 0 : (var27 < 0.0F ? -1 : 1);
+      ClientboundSoundPacket packet = (ClientboundSoundPacket)raw;
+      String location = packet.getSound().value().location().toString();
+      Intrinsics.checkNotNullExpressionValue(location, "toString(...)");
+      float pitch = packet.getPitch();
+      float volume = packet.getVolume();
+      boolean matches = StringsKt.contains(location, "entity.ender_dragon.hurt", false);
+      if (guard != null || !matches || !(Math.abs(pitch - 0.53968257F) < 0.001F) || !(Math.abs(volume - 1.0F) < 0.001F)) {
+         return;
+      }
+      if (this.ap().player == null) {
+         return;
       }
 
-      if (var2 == null) {
-         if (var14 >= 0) {
-            return;
-         }
-
-         float var28;
-         var14 = (var28 = Math.abs(var6 - 1.0F) - 0.001F) == 0.0F ? 0 : (var28 < 0.0F ? -1 : 1);
-      }
-
-      if (var14 < 0) {
-         if (this.ap().player == null) {
-            return;
-         }
-
-         label47: {
-            label46: {
-               label45: {
-                  String var10 = ((me.octo.client.lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII)(IIIIlllIIlIIIlIIlIllllIllIIIIllIIIlIIIlIIlIllllIIIIIlIIIIIIIIllIlIlIIIllllllIlIIIllII.a())).y();
-                  int var15 = var10.hashCode();
-                  if (var2 == null) {
-                     switch (var15) {
-                        case -2030807190:
-                           var10000 = (int[])(Object)var10;
-                           if (var2 != null) {
-                              break label46;
-                           }
-
-                           var10001 = -15051;
-                           var10002 = 15740;
-                           if (var10.equals("note.pling")) {
-                              var10000 = (int[])(Object)(SoundEvents.NOTE_BLOCK_PLING.value());
-                              break label46;
-                           }
-                           break label45;
-                        case 114516788:
-                           var10001 = -15056;
-                           var10002 = 8632;
-                           var15 = ((var10.equals("random.orb")) ? 1 : 0);
-                           break;
-                        case 1053956345:
-                           var10001 = -15053;
-                           var10002 = -4426;
-                           if (var10.equals("mob.blaze.hit")) {
-                              var16 = SoundEvents.BLAZE_HURT;
-                              break label47;
-                           }
-                        default:
-                           break label45;
-                     }
-                  }
-
-                  if (var15 != 0) {
-                     var16 = SoundEvents.EXPERIENCE_ORB_PICKUP;
-                     break label47;
-                  }
-               }
-
-               var16 = SoundEvents.EXPERIENCE_ORB_PICKUP;
-               break label47;
-            }
-
-            var16 = (SoundEvent)(Object)var10000;
-         }
-
-         SoundEvent var9 =((SoundEvent)( var16));
-         Intrinsics.checkNotNull(var9);
-         this.ap().execute(null);
-         var1.a(true);
-      }
+      SoundEvent selected = switch (IIIIlllIIlIIIlIIlIllllIllIIIIllIIIlIIIlIIlIllllIIIIIlIIIIIIIIllIlIlIIIllllllIlIIIllII.a().y()) {
+         case "random.orb" -> SoundEvents.EXPERIENCE_ORB_PICKUP;
+         case "mob.blaze.hit" -> SoundEvents.BLAZE_HURT;
+         case "note.pling" -> SoundEvents.NOTE_BLOCK_PLING.value();
+         default -> SoundEvents.EXPERIENCE_ORB_PICKUP;
+      };
+      Intrinsics.checkNotNull(selected);
+      this.ap().execute(() -> a(this, selected));
+      var1.a(true);
    }
 
    @Override

@@ -6,7 +6,6 @@ import java.nio.file.LinkOption;
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.Collection;
 import java.util.List;
 import kotlin.Lazy;
 import kotlin.LazyKt;
@@ -48,180 +47,174 @@ public final class llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllI
    }
 
    @Nullable
-   public final IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll a(@NotNull String param1) {
-      boolean var101 = me.octo.client.llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.R();
-      Path var100 = me.octo.client.lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, param1);
-      if (!var101 && !Files.exists(var100)) {
+   public final IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll a(@NotNull String fileName) {
+      boolean alternate = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.R();
+      Intrinsics.checkNotNullParameter(fileName, "fileName");
+      Path path = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, fileName);
+      if (!alternate && !Files.exists(path)) return null;
+      try {
+         me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII reader = me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         File file = path.toFile();
+         Intrinsics.checkNotNullExpressionValue(file, "toFile(...)");
+         String contents = FilesKt.readText(file, kotlin.text.Charsets.UTF_8);
+         return me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.fromJson(contents, IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll.class);
+      } catch (Exception failure) {
          return null;
       }
-      IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll var102;
-      try {
-         File var103 = var100.toFile();
-         Intrinsics.checkNotNullExpressionValue(var103, "toFile(...)");
-         var102 = (IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll) me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.fromJson(FilesKt.readText(var103, kotlin.text.Charsets.UTF_8), IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll.class);
-      } catch (Exception var104) {
-         var102 = null;
-      }
-      return var102;
    }
 
    @Nullable
-   public final IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll a(@NotNull String param1, @NotNull String param2) {
-      boolean var101 = me.octo.client.llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.R();
-      Path var100 = me.octo.client.lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, param1, param2);
-      if (!var101 && !Files.exists(var100)) {
+   public final IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll a(@NotNull String folderName, @NotNull String fileName) {
+      Intrinsics.checkNotNullParameter(folderName, "folderName");
+      Intrinsics.checkNotNullParameter(fileName, "fileName");
+      boolean alternate = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.R();
+      Path path = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, folderName, fileName);
+      if (!alternate && !Files.exists(path)) return null;
+      try {
+         me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII reader = me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         File file = path.toFile();
+         Intrinsics.checkNotNullExpressionValue(file, "toFile(...)");
+         String contents = FilesKt.readText(file, kotlin.text.Charsets.UTF_8);
+         return me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.fromJson(contents, IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll.class);
+      } catch (Exception failure) {
          return null;
       }
-      IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll var102;
-      try {
-         File var103 = var100.toFile();
-         Intrinsics.checkNotNullExpressionValue(var103, "toFile(...)");
-         var102 = (IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll) me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.fromJson(FilesKt.readText(var103, kotlin.text.Charsets.UTF_8), IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll.class);
-      } catch (Exception var104) {
-         var102 = null;
-      }
-      return var102;
    }
 
    @Nullable
-   public final IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll a(
-      @NotNull String param1, @NotNull String param2, @NotNull String param3
-   ) {
-      boolean var101 = me.octo.client.llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
-      Path var100 = me.octo.client.lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, param1, param2, param3);
-      if (var101 && !Files.exists(var100)) {
+   public final IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll a(@NotNull String folderName, @NotNull String subFolderName, @NotNull String fileName) {
+      boolean active = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
+      Intrinsics.checkNotNullParameter(folderName, "folderName");
+      Intrinsics.checkNotNullParameter(subFolderName, "subFolderName");
+      Intrinsics.checkNotNullParameter(fileName, "fileName");
+      Path path = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, folderName, subFolderName, fileName);
+      if (active && !Files.exists(path)) return null;
+      try {
+         me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII reader = me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         File file = path.toFile();
+         Intrinsics.checkNotNullExpressionValue(file, "toFile(...)");
+         String contents = FilesKt.readText(file, kotlin.text.Charsets.UTF_8);
+         return me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.fromJson(contents, IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll.class);
+      } catch (Exception failure) {
          return null;
       }
-      IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll var102;
+   }
+
+   public final boolean a(@NotNull String fileName, @NotNull IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll route) {
+      Intrinsics.checkNotNullParameter(fileName, "fileName");
+      boolean alternate = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.R();
+      Intrinsics.checkNotNullParameter(route, "route");
+      Path path = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, fileName);
       try {
-         File var103 = var100.toFile();
-         Intrinsics.checkNotNullExpressionValue(var103, "toFile(...)");
-         var102 = (IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll) me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.fromJson(FilesKt.readText(var103, kotlin.text.Charsets.UTF_8), IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll.class);
-      } catch (Exception var104) {
-         var102 = null;
-      }
-      return var102;
-   }
-
-   public final boolean a(@NotNull String param1, @NotNull IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll param2) {
-      Intrinsics.checkNotNullParameter(param1, "fileName");
-      boolean var10000 = me.octo.client.llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.R();
-      Intrinsics.checkNotNullParameter(param2, "route");
-      boolean var101 = var10000;
-      Path var100 = me.octo.client.lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, param1);
-      try {
-         if (!var101) { Path var102 = var100.getParent(); if (var102 != null) { java.nio.file.attribute.FileAttribute[] var103 = new java.nio.file.attribute.FileAttribute[0]; Path var104 = Files.createDirectories(var102, Arrays.copyOf(var103, var103.length)); Intrinsics.checkNotNullExpressionValue(var104, "createDirectories(...)"); } }
-         File var105 = var100.toFile();
-         Intrinsics.checkNotNullExpressionValue(var105, "toFile(...)");
-         me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(param2, var105, true);
-         return true;
-      } catch (Exception var106) { return false; }
-   }
-
-   public final boolean a(
-      @NotNull String param1, @NotNull String param2, @NotNull IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll param3
-   ) {
-      Intrinsics.checkNotNullParameter(param1, "folderName");
-      boolean var10000 = me.octo.client.llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
-      Intrinsics.checkNotNullParameter(param2, "fileName");
-      Intrinsics.checkNotNullParameter(param3, "route");
-      boolean var101 = var10000;
-      Path var100 = me.octo.client.lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, param1, param2);
-      try {
-         if (var101) { Path var102 = var100.getParent(); if (var102 != null) { java.nio.file.attribute.FileAttribute[] var103 = new java.nio.file.attribute.FileAttribute[0]; Path var104 = Files.createDirectories(var102, Arrays.copyOf(var103, var103.length)); Intrinsics.checkNotNullExpressionValue(var104, "createDirectories(...)"); } }
-         File var105 = var100.toFile();
-         Intrinsics.checkNotNullExpressionValue(var105, "toFile(...)");
-         me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(param3, var105, true);
-         return true;
-      } catch (Exception var106) { return false; }
-   }
-
-   public final boolean a(
-      @NotNull String param1,
-      @NotNull String param2,
-      @NotNull String param3,
-      @NotNull IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll param4
-   ) {
-      boolean var10000 = me.octo.client.llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.R();
-      Intrinsics.checkNotNullParameter(param1, "folderName");
-      boolean var101 = var10000;
-      Intrinsics.checkNotNullParameter(param2, "subFolderName");
-      Intrinsics.checkNotNullParameter(param3, "fileName");
-      Intrinsics.checkNotNullParameter(param4, "route");
-      Path var100 = me.octo.client.lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, param1, param2, param3);
-      try {
-         if (!var101) { Path var102 = var100.getParent(); if (var102 != null) { java.nio.file.attribute.FileAttribute[] var103 = new java.nio.file.attribute.FileAttribute[0]; Path var104 = Files.createDirectories(var102, Arrays.copyOf(var103, var103.length)); Intrinsics.checkNotNullExpressionValue(var104, "createDirectories(...)"); } }
-         File var105 = var100.toFile();
-         Intrinsics.checkNotNullExpressionValue(var105, "toFile(...)");
-         me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(param4, var105, true);
-         return true;
-      } catch (Exception var106) { return false; }
-   }
-
-   public final boolean b(@NotNull String param1) {
-boolean var2 = me.octo.client.llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
-Intrinsics.checkNotNullParameter(param1, "folderName");
-Path var3 = me.octo.client.lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, param1);
-boolean var4;
-try { if (!var2 && !Files.exists(var3, Arrays.copyOf(new LinkOption[0], 0))) { Files.createDirectories(var3, Arrays.copyOf(new java.nio.file.attribute.FileAttribute[0], 0)); } var4 = true; } catch (Exception var5) { var4 = false; }
-return var4;
-   }
-
-   // $VF: Handled exception range with multiple entry points by splitting it
-   // $VF: Duplicated exception handlers to handle obfuscated exceptions
-   public final boolean c(@NotNull String var1) {
-      boolean var10000 = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
-      short var10002 = -2105;
-      short var10003 = -26995;
-      Intrinsics.checkNotNullParameter(var1, "folderName");
-      Path var3 = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .b(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, var1);
-      boolean var2 = var10000;
-
-      label30: {
-         try {
-            LinkOption[] var10001 = new LinkOption[0];
-            var10000 = Files.exists(var3, Arrays.copyOf(var10001, var10001.length));
-            if (!var2) {
-               break label30;
+         if (!alternate) {
+            Path parent = path.getParent();
+            if (parent != null) {
+               Path created = Files.createDirectories(parent);
+               Intrinsics.checkNotNullExpressionValue(created, "createDirectories(...)");
             }
-
-            if (!var10000) {
-               return false;
-            }
-         } catch (Exception var8) {
-            throw (RuntimeException)a(var8);
          }
-
-         try {
-            File var10 = var3.toFile();
-            var10002 = -2097;
-            var10003 = 13203;
-            Intrinsics.checkNotNullExpressionValue(var10, "toFile(...)");
-            FilesKt.deleteRecursively(var10);
-            var10000 = true;
-         } catch (Exception var7) {
-            return false;
-         }
+         me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII writer = me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         File file = path.toFile();
+         Intrinsics.checkNotNullExpressionValue(file, "toFile(...)");
+         writer.b(route, file, true);
+         return true;
+      } catch (Exception failure) {
+         return false;
       }
-
-      boolean var4;
-      try {
-         var4 = var10000;
-      } catch (Exception var6) {
-         var4 = false;
-      }
-
-      return var4;
    }
 
-   public final boolean d(@NotNull String param1) {
-boolean var2 = me.octo.client.llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
-Intrinsics.checkNotNullParameter(param1, "fileName");
-Path var3 = me.octo.client.lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, param1);
-boolean var4;
-try { FilesKt.deleteRecursively(var3.toFile()); var4 = true; } catch (Exception var5) { var4 = false; }
-return var4;
+   public final boolean a(@NotNull String folderName, @NotNull String fileName, @NotNull IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll route) {
+      Intrinsics.checkNotNullParameter(folderName, "folderName");
+      boolean active = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
+      Intrinsics.checkNotNullParameter(fileName, "fileName");
+      Intrinsics.checkNotNullParameter(route, "route");
+      Path path = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, folderName, fileName);
+      try {
+         if (active) {
+            Path parent = path.getParent();
+            if (parent != null) {
+               Path created = Files.createDirectories(parent);
+               Intrinsics.checkNotNullExpressionValue(created, "createDirectories(...)");
+            }
+         }
+         me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII writer = me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         File file = path.toFile();
+         Intrinsics.checkNotNullExpressionValue(file, "toFile(...)");
+         writer.b(route, file, true);
+         return true;
+      } catch (Exception failure) {
+         return false;
+      }
+   }
+
+   public final boolean a(@NotNull String folderName, @NotNull String subFolderName, @NotNull String fileName, @NotNull IIlllIIIIlIIlIIlIIIIllllIlIIlllIIIllllIIIllIlIIlIIllIIIllIlIlllIlllllIlIlIlIIIlllllll route) {
+      boolean alternate = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.R();
+      Intrinsics.checkNotNullParameter(folderName, "folderName");
+      Intrinsics.checkNotNullParameter(subFolderName, "subFolderName");
+      Intrinsics.checkNotNullParameter(fileName, "fileName");
+      Intrinsics.checkNotNullParameter(route, "route");
+      Path path = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, folderName, subFolderName, fileName);
+      try {
+         if (!alternate) {
+            Path parent = path.getParent();
+            if (parent != null) {
+               Path created = Files.createDirectories(parent);
+               Intrinsics.checkNotNullExpressionValue(created, "createDirectories(...)");
+            }
+         }
+         me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII writer = me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         File file = path.toFile();
+         Intrinsics.checkNotNullExpressionValue(file, "toFile(...)");
+         writer.b(route, file, true);
+         return true;
+      } catch (Exception failure) {
+         return false;
+      }
+   }
+
+   public final boolean b(@NotNull String folderName) {
+      boolean active = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
+      Intrinsics.checkNotNullParameter(folderName, "folderName");
+      Path path = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, folderName);
+      boolean exists = Files.exists(path);
+      if (!active) return exists;
+      if (exists) return false;
+      try {
+         Path created = Files.createDirectories(path);
+         Intrinsics.checkNotNullExpressionValue(created, "createDirectories(...)");
+         return true;
+      } catch (Exception failure) {
+         return false;
+      }
+   }
+
+   public final boolean c(@NotNull String folderName) {
+      boolean active = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
+      Intrinsics.checkNotNullParameter(folderName, "folderName");
+      Path path = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, folderName);
+      boolean exists = Files.exists(path);
+      if (!active || !exists) return exists;
+      try {
+         File folder = path.toFile();
+         Intrinsics.checkNotNullExpressionValue(folder, "toFile(...)");
+         FilesKt.deleteRecursively(folder);
+         return true;
+      } catch (Exception failure) {
+         return false;
+      }
+   }
+
+   public final boolean d(@NotNull String fileName) {
+      boolean active = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
+      Intrinsics.checkNotNullParameter(fileName, "fileName");
+      Path path = lIlIIIlIIIIIlIllIIllllIllIIIlIllllllIIIlIlIlllIIIIlIIIIIlIlIIIIlIIlIIlIllIlIIlIIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, fileName);
+      try {
+         if (active && !Files.exists(path)) return false;
+         Files.delete(path);
+         return true;
+      } catch (Exception failure) {
+         return false;
+      }
    }
 
    public final boolean e(@NotNull String var1) {
@@ -236,48 +229,45 @@ return var4;
 
    @NotNull
    public final List<String> c() {
-      Collection var14 = null; // PX-FIX
-      boolean var1 = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
-
-      List var2;
+      boolean active = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.Q();
       try {
-         Path var10000 = this.b();
-         short var10001 = -2109;
-         short var10002 = -7247;
-         Iterable var13 = PathsKt.listDirectoryEntries(var10000, "*.json");
-         boolean var3 = false;
-         Collection var5 = new ArrayList(CollectionsKt.collectionSizeOrDefault(var13, 10));
-         boolean var6 = false;
-
-         label24: {
-            for (Object var8 : var13) {
-               var14 = var5;
-               Path var9 = (Path)var8;
-               if (!var1) {
-                  break label24;
-               }
-
-               boolean var10 = false;
-               var5.add(PathsKt.getNameWithoutExtension(var9));
-               if (!var1) {
-                  break;
-               }
-            }
-
-            var14 = var5;
+         List<Path> paths = PathsKt.listDirectoryEntries(this.b(), "*.json");
+         List<String> names = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(paths, 10));
+         for (Path path : paths) {
+            if (!active) break;
+            names.add(PathsKt.getNameWithoutExtension(path));
          }
-
-         var2 = (List)var14;
-      } catch (Exception var12) {
-         var2 = CollectionsKt.emptyList();
+         return names;
+      } catch (Exception failure) {
+         return CollectionsKt.emptyList();
       }
-
-      return var2;
    }
 
    @NotNull
    public final List<String> d() {
-try { final List var4 = PathsKt.listDirectoryEntries(this.b(), "*.json"); ArrayList var5 = new ArrayList(); for (Object var7 : var4) { Path var8 = (Path)var7; var5.add(PathsKt.getNameWithoutExtension(var8)); } List var2 = (List)var5; return var2; } catch (Exception var6) { return CollectionsKt.emptyList(); }
+      boolean alternate = llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII.R();
+      try {
+         List<Path> entries = PathsKt.listDirectoryEntries(this.b(), "*");
+         List<Path> directories = new ArrayList<>();
+         boolean reuseEntries = false;
+         for (Path entry : entries) {
+            boolean directory = Files.isDirectory(entry);
+            if (alternate) {
+               reuseEntries = true;
+               break;
+            }
+            if (directory) directories.add(entry);
+         }
+         List<Path> paths = reuseEntries ? entries : directories;
+         List<String> names = reuseEntries ? new ArrayList<>() : new ArrayList<>(CollectionsKt.collectionSizeOrDefault(paths, 10));
+         for (Path path : paths) {
+            if (alternate) break;
+            names.add(PathsKt.getName(path));
+         }
+         return names;
+      } catch (Exception failure) {
+         return CollectionsKt.emptyList();
+      }
    }
 
    private static final Path a(llIlIIllIIlllIlIllIIllIllIIIIlIIlIIlIIIIIllIlIlllllIIIllIIllIIlIlIllIlIllIIlIlIIIIIlI var0) {

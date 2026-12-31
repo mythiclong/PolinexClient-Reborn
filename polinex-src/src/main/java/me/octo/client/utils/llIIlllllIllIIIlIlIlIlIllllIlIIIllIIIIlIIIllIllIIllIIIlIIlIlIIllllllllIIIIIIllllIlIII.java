@@ -522,11 +522,16 @@ public final class llIIlllllIllIIIlIlIlIlIllllIlIIIllIIIIlIIIllIllIIllIIIlIIlIlI
       return b[var2];
    }
 
-   // PX-FIX synth restored from jar bytecode
-  public static me.octo.client.utils.llIIlllllIllIIIlIlIlIlIllllIlIIIllIIIIlIIIllIllIIllIIIlIIlIlIIllllllllIIIIIIllllIlIII a(me.octo.client.utils.llIIlllllIllIIIlIlIlIlIllllIlIIIllIIIIlIIIllIllIIllIIIlIIlIlIIllllllllIIIIIIllllIlIII p0, net.minecraft.world.phys.Vec3 p1, me.octo.client.utils.IIIIllIIlllIIlIIIIlIlIllIIIllIlIIlIIIIIIIlIlIllIlIlIllIlIlllllIlIlIlllIIIIIllllIIIlII p2, int p3, java.lang.Object p4) {
-      int[] pxmask = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.d();
-      if ((pxmask != null) || (p3 & 1) != 0) { p1 = (p0).IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl; }
-      if ((p3 & 2) != 0) { p2 = (p0).lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII; }
+   public static me.octo.client.utils.llIIlllllIllIIIlIlIlIlIllllIlIIIllIIIIlIIIllIllIIllIIIlIIlIlIIllllllllIIIIIIllllIlIII a(me.octo.client.utils.llIIlllllIllIIIlIlIlIlIllllIlIIIllIIIIlIIIllIllIIllIIIlIIlIlIIllllllllIIIIIIllllIlIII p0, net.minecraft.world.phys.Vec3 p1, me.octo.client.utils.IIIIllIIlllIIlIIIIlIlIllIIIllIlIIlIIIIIIIlIlIllIlIlIllIlIlllllIlIlIlllIIIIIllllIIIlII p2, int p3, java.lang.Object p4) {
+      int[] var5 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.d();
+      if (var5 != null) {
+         if ((p3 & 1) != 0) {
+            p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         }
+      }
+      if ((p3 & (var5 == null ? 1 : 2)) != 0) {
+         p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      }
       return p0.a(p1, p2);
    }
 }

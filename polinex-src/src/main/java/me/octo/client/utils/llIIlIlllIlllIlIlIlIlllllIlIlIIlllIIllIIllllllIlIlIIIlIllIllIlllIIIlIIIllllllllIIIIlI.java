@@ -28,10 +28,6 @@ import java.nio.file.StandardOpenOption;
 
 public final class llIIlIlllIlllIlIlIlIlllllIlIlIIlllIIllIIllllllIlIlIIIlIllIllIlllIIIlIIIllllllllIIIIlI {
 
-   // PX-FIX: jar 异常表对“无抛出点”区域也登记了 IOException handler；Java 源码需 try 体可抛该异常才能保留 catch（运行时空桩不抛）。
-   private static void pxIOExceptionReach() throws java.io.IOException {
-   }
-
     public static <T> T d(Object p0, Object p1) { return null; } // PX-FIX mr3
     public static <T> T c(Object p0, Object p1) { return null; } // PX-FIX mr3
    private static int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -297,113 +293,28 @@ public final class llIIlIlllIlllIlIlIlIlllllIlIlIIlllIIllIIllllllIlIlIIIlIllIllI
    // $VF: Handled exception range with multiple entry points by splitting it
    // $VF: Duplicated exception handlers to handle obfuscated exceptions
    private static void a(URL var0) throws IOException {
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = llIlIlIIIllIIIIIIlIIIllllIlllIIIlIlIlIlIlIlIIlIlllIIIIIlllllllIIIIIllIllllIllIIlllllI.f();
-      ServerData var2 = Minecraft.getInstance().getCurrentServer();
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var1 = var10000;
-
-      label85: {
-      String var13 = null; // PX-FIX
-      Object var12 = null; // PX-FIX
-      String var11 = null; // PX-FIX
-      Object var10 = null; // PX-FIX
-   pxClinit: {
-         label75: {
-            try {
-               pxIOExceptionReach();
-               var10 = var2;
-               if (var1 != null) {
-                  break label75;
-               }
-
-               if (var2 == null) {
-                  break label85;
-               }
-            } catch (IOException var9) {
-               throw (RuntimeException)a(var9);
-            }
-
-            var10 = var2;
-         }
-
-         try {
-            pxIOExceptionReach();
-            if (((me.octo.client.PXDyn)var10).isLan()) {
-               break label85;
-            }
-         } catch (IOException var8) {
-            throw (RuntimeException)a(var8);
-         }
-
-         String var3 = var0.getHost();
-
-         label61: {
-            try {
-               pxIOExceptionReach();
-               var11 = var3;
-               if (var1 != null) {
-                  break label61;
-               }
-
-               if (var3 == null) {
-                  break pxClinit;
-               }
-            } catch (IOException var7) {
-               throw (RuntimeException)a(var7);
-            }
-
-            var11 = var3;
-         }
-
-         label82: {
-            label54: {
-               try {
-                  pxIOExceptionReach();
-                  var12 = var11.isBlank();
-                  if (var1 != null) {
-                     break label54;
-                  }
-
-                  if (((Boolean)(var12))) {
-                     break pxClinit;
-                  }
-               } catch (IOException var6) {
-                  throw (RuntimeException)a(var6);
-               }
-
-               try {
-                  var13 = var3;
-                  if (var1 != null) {
-                     break label82;
-                  }
-
-                  var12 = a(var3);
-               } catch (IOException var5) {
-                  throw (RuntimeException)a(var5);
-               }
-            }
-
-            if (!((Boolean)var12)) {
-               break pxClinit;
-            }
-
-            short var14 = 6413;
-            short var10001 = 12135;
-            var13 = "Blocked a suspicious resource-pack download to a local/private address.";
-         }
-
-         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.j(var13);
-         short var10003 = 6408;
-         short var10004 = 3078;
-         throw new IOException("Blocked remote server resource pack request to local/private address: " + var3);
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = llIlIlIIIllIIIIIIlIIIllllIlllIIIlIlIlIlIlIlIIlIlllIIIIIlllllllIIIIIllIllllIllIIlllllI.f();
+      ServerData server = Minecraft.getInstance().getCurrentServer();
+      if (guard == null && server == null) {
+         return;
       }
-}
-
-      try {
-         pxIOExceptionReach();
-         ;
-      } catch (IOException var4) {
-         throw (RuntimeException)a(var4);
+      if (server.isLan()) {
+         return;
       }
+      String host = var0.getHost();
+      if (guard == null && host == null) {
+         return;
+      }
+      boolean blank = host.isBlank();
+      if (guard == null) {
+         if (blank || !a(host)) {
+            return;
+         }
+      } else if (!blank) {
+         return;
+      }
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.j("Blocked a suspicious resource-pack download to a local/private address.");
+      throw new IOException("Blocked remote server resource pack request to local/private address: " + host);
    }
 
    private static boolean a(String param0) throws IOException {
@@ -850,38 +761,17 @@ public final class llIIlIlllIlllIlIlIlIlllllIlIlIIlllIIllIIllllllIlIlIIIlIllIllI
       return var12;
    }
 
-   // $VF: Handled exception range with multiple entry points by splitting it
-   // $VF: Duplicated exception handlers to handle obfuscated exceptions
    private static void a(InputStream var0) {
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var1 = llIlIlIIIllIIIIIIlIIIllllIlllIIIlIlIlIlIlIlIIlIlllIIIIIlllllllIIIIIllIllllIllIIlllllI.f();
-
-      InputStream var10000;
-      label30: {
-         try {
-            pxIOExceptionReach();
-            var10000 = var0;
-            if (var1 != null) {
-               break label30;
-            }
-
-            if (var0 == null) {
-               return;
-            }
-         } catch (IOException var5) {
-            throw (RuntimeException)a(var5);
-         }
-
-         try {
-            pxIOExceptionReach();
-            var10000 = var0;
-         } catch (IOException var4) {
-            return;
-         }
+      if (var1 == null && var0 == null) {
+         return;
       }
 
       try {
-         var10000.close();
+         var0.close();
       } catch (IOException var3) {
+         // The handler at offset 27 returns normally for IOException from close().
+         return;
       }
    }
 

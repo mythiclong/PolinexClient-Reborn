@@ -85,269 +85,76 @@ public final class lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllll
 
    @SubscribeEvent
    public final void a(@NotNull llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII var1) {
-      Object var21 = null; // PX-FIX
-      int[] var2;
-      lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll var14;
-      label164: {
-         label163: {
-            int[] var10000 = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
-            short var10002 = 17107;
-            short var10003 = -16609;
-            Intrinsics.checkNotNullParameter(var1, "event");
-            var2 = var10000;
-            int var13 = ((me.octo.client.PXDyn)(Object)(lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.d())).al();
-            if (var2 != null) {
-               if (var13 != 0) {
-                  break label163;
-               }
-
-               var14 = this;
-               if (var2 == null) {
-                  break label164;
-               }
-
-               LocalPlayer var15 = this.ap().player;
-               Intrinsics.checkNotNull(var15);
-               float var38;
-               var13 = (var38 = var15.getXRot() - 45.0F) == 0.0F ? 0 : (var38 < 0.0F ? -1 : 1);
-            }
-
-            if (var13 > 0) {
-               return;
-            }
+      int[] guard = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
+      Intrinsics.checkNotNullParameter(var1, "event");
+      boolean down = lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.d().al();
+      if (guard == null) {
+         if (down) {
+            return;
          }
-
-         var14 = this;
+      } else if (!down) {
+         LocalPlayer player = this.ap().player;
+         Intrinsics.checkNotNull(player);
+         if (player.getXRot() > 45.0F) {
+            return;
+         }
       }
 
-      label154: {
-         label181: {
-            label100:
-            if (var14.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl != null) {
-               BlockPos var5;
-               BlockState var7;
-               label177: {
-                  Block var8;
-                  label149: {
-                     label171: {
-                        var5 = var14.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
-                        boolean var6 = false;
-                        ClientLevel var17 = this.ap().level;
-                        Intrinsics.checkNotNull(var17);
-                        BlockState var18 = var17.getBlockState(var5);
-                        short var31 = 17111;
-                        short var34 = -716;
-                        Intrinsics.checkNotNullExpressionValue(var18, "getBlockState(...)");
-                        var7 = var18;
-                        Block var19 = var7.getBlock();
-                        var31 = 17115;
-                        var34 = -15529;
-                        Intrinsics.checkNotNullExpressionValue(var19, "getBlock(...)");
-                        var8 = var19;
-                        boolean var20 = Intrinsics.areEqual(var8, Blocks.STONE);
-                        if (var2 != null) {
-                           if (!var20) {
-                              var21 = Intrinsics.areEqual(var8, Blocks.INFESTED_STONE);
-                              if (var2 == null) {
-                                 break label149;
-                              }
-
-                              if (!(me.octo.client.PxTruth.truth(var21))) {
-                                 break label171;
-                              }
-                           }
-
-                           var20 = ((java.util.function.Supplier<Boolean>)(() -> { this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.a(1); return false; })).get();
-                        }
-
-                        if (var2 == null) {
-                           break label154;
-                        }
-
-                        if (var20) {
-                           break label177;
-                        }
-
-                        var21 = ((me.octo.client.PXDyn)(Object)(lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.a())).al();
-                        if (var2 == null) {
-                           break label149;
-                        }
-
-                        if (!(me.octo.client.PxTruth.truth(var21))) {
-                           break label177;
-                        }
-                     }
-
-                     var21 = ((me.octo.client.PXDyn)(Object)(lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.b())).al();
-                  }
-
-                  label130:
-                  if (var2 != null) {
-                     label128:
-                     if ((me.octo.client.PxTruth.truth(var21))) {
-                        var21 = ((java.util.function.Supplier<Object>)(() -> { this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.a(1); return null; })).get();
-                        if (var2 != null) {
-                           if (!(me.octo.client.PxTruth.truth(var21))) {
-                              var21 = ((me.octo.client.PXDyn)(Object)(lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.a())).al();
-                              if (var2 == null) {
-                                 break label130;
-                              }
-
-                              if ((me.octo.client.PxTruth.truth(var21))) {
-                                 break label128;
-                              }
-                           }
-
-                           var21 = this.a(var8);
-                        }
-
-                        if (var2 == null) {
-                           break label130;
-                        }
-
-                        if ((me.octo.client.PxTruth.truth(var21))) {
-                           this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
-                              .add(
-                                 new lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-                                    var5, var7, System.currentTimeMillis()
-                                 )
-                              );
-                           ClientLevel var23 = this.ap().level;
-                           Intrinsics.checkNotNull(var23);
-                           var23.setBlock(var5, Blocks.AIR.defaultBlockState(), 3);
-                           this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = null;
-                           return;
-                        }
-                     }
-
-                     var21 = ((me.octo.client.PXDyn)(Object)(lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.c())).al();
-                  }
-
-                  if (var2 != null) {
-                     if (!(me.octo.client.PxTruth.truth(var21))) {
-                        break label100;
-                     }
-
-                     var21 = ((java.util.function.Supplier<Object>)(() -> { this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.a(1); return null; })).get();
-                  }
-
-                  label109:
-                  if (var2 != null) {
-                     if (!(me.octo.client.PxTruth.truth(var21))) {
-                        var21 = ((me.octo.client.PXDyn)(Object)(lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.a())).al();
-                        if (var2 == null) {
-                           break label109;
-                        }
-
-                        if ((me.octo.client.PxTruth.truth(var21))) {
-                           break label100;
-                        }
-                     }
-
-                     var21 = this.b(var8);
-                  }
-
-                  if (var2 == null) {
-                     break label181;
-                  }
-
-                  if ((me.octo.client.PxTruth.truth(var21))) {
-                     this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
-                        .add(
-                           new lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-                              var5, var7, System.currentTimeMillis()
-                           )
-                        );
-                     ClientLevel var24 = this.ap().level;
-                     Intrinsics.checkNotNull(var24);
-                     var24.setBlock(var5, Blocks.AIR.defaultBlockState(), 3);
-                     break label181;
-                  }
-                  break label100;
-               }
-
-               this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
-                  .add(
-                     new lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-                        var5, var7, System.currentTimeMillis()
-                     )
-                  );
-               ClientLevel var22 = this.ap().level;
-               Intrinsics.checkNotNull(var22);
-               var22.setBlock(var5, Blocks.AIR.defaultBlockState(), 3);
-               break label154;
-            }
-
-            long var3 = System.currentTimeMillis();
-            List var9 = new ArrayList();
-            Iterator var10 = this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.iterator();
-
-            label89:
-            while (true) {
-               int var25 = ((var10.hasNext()) ? 1 : 0);
-
-               while (var25 != 0) {
-                  lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var11 = (lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)var10.next();
-                  long var39;
-                  var25 = (var39 = var3 - (Long)var11.c() - ((Long)((me.octo.client.PXDyn)(Object)(lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.e())).M())) == 0L
-                     ? 0
-                     : (var39 < 0L ? -1 : 1);
-                  if (var2 == null) {
-                     return;
-                  }
-
-                  if (var2 != null) {
-                     if (var25 < 0) {
-                        continue label89;
-                     }
-
-                     ClientLevel var26 = this.ap().level;
-                     Intrinsics.checkNotNull(var26);
-                     BlockState var27 = var26.getBlockState(var11.a());
-                     short var33 = 17106;
-                     short var36 = -20016;
-                     Intrinsics.checkNotNullExpressionValue(var27, "getBlockState(...)");
-                     BlockState var12 = var27;
-                     boolean var28 = Intrinsics.areEqual(var12.getBlock(), Blocks.AIR);
-                     label76:
-                     if (var2 != null) {
-                        if (!var28) {
-                           Block var10001 = var12.getBlock();
-                           var36 = 17108;
-                           short var10004 = -24793;
-                           Intrinsics.checkNotNullExpressionValue(var10001, "getBlock(...)");
-                           boolean var29 = this.c(var10001);
-                           if (var2 == null) {
-                              break label76;
-                           }
-
-                           if (!var29) {
-                              ClientLevel var30 = this.ap().level;
-                              Intrinsics.checkNotNull(var30);
-                              var30.setBlock(var11.a(), var11.b(), 3);
-                           }
-                        }
-
-                        var9.add(var11);
-                     }
-
-                     if (var2 != null) {
-                        continue label89;
-                     }
-                     break;
-                  }
-               }
-
-               this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.removeAll(var9);
-               return;
-            }
+      BlockPos pos = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
+      if (pos != null) {
+         ClientLevel level = this.ap().level;
+         Intrinsics.checkNotNull(level);
+         BlockState state = level.getBlockState(pos);
+         Intrinsics.checkNotNullExpressionValue(state, "getBlockState(...)");
+         Block block = state.getBlock();
+         Intrinsics.checkNotNullExpressionValue(block, "getBlock(...)");
+         boolean stone = Intrinsics.areEqual(block, Blocks.STONE);
+         if (guard == null) {
+            this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = null;
+            return;
          }
-
-         this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = null;
-         return;
+         if ((stone || Intrinsics.areEqual(block, Blocks.INFESTED_STONE))
+               && (this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.a((Number)Integer.valueOf(1)) || !lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.a().al())
+            || lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.b().al()
+               && (this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.a((Number)Integer.valueOf(1)) || !lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.a().al())
+               && this.a(block)
+            || lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.c().al()
+               && (this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.a((Number)Integer.valueOf(1)) || !lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.a().al())
+               && this.b(block)) {
+            this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.add(new lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(pos, state, System.currentTimeMillis()));
+            ClientLevel current = this.ap().level;
+            Intrinsics.checkNotNull(current);
+            current.setBlock(pos, Blocks.AIR.defaultBlockState(), 3);
+            this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = null;
+            return;
+         }
       }
 
-      this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = null;
+      long now = System.currentTimeMillis();
+      List<lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> expired = new ArrayList<>();
+      for (lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI entry : this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl) {
+         boolean due = now - entry.c() >= (long)lIlIIIlIlIllllIlIlIIlllllIlllIIlllIIIIllIllIIIlIlIIlIlIIlIlllllIIlIllIIIIIllllIllllll.e().M();
+         if (guard == null) {
+            return;
+         }
+         if (due) {
+            ClientLevel level = this.ap().level;
+            Intrinsics.checkNotNull(level);
+            BlockState state = level.getBlockState(entry.a());
+            Intrinsics.checkNotNullExpressionValue(state, "getBlockState(...)");
+            if (!Intrinsics.areEqual(state.getBlock(), Blocks.AIR)) {
+               Block block = state.getBlock();
+               Intrinsics.checkNotNullExpressionValue(block, "getBlock(...)");
+               if (!this.c(block)) {
+                  ClientLevel current = this.ap().level;
+                  Intrinsics.checkNotNull(current);
+                  current.setBlock(entry.a(), entry.b(), 3);
+               }
+            }
+            expired.add(entry);
+         }
+      }
+      this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.removeAll(expired);
    }
 
    private final boolean a(Block var1) {

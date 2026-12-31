@@ -24,30 +24,25 @@ public final class lIlIlIlIIIlIIIIIllIlIIIIllllIIIlllIIlllIllIlllllIIIllIIlllIll
             .getResourceManager()
             .getResource(var2);
          if (var3.isPresent()) {
+            Object opened;
             try {
-               return ((Resource)var3.get()).open();
+               opened = ((Resource)var3.get()).open();
+            } catch (java.io.IOException failure) {
+               opened = kotlin.ResultKt.createFailure(failure);
             }
-            catch (java.io.IOException iOException) {
-               throw new RuntimeException(iOException);
-            }
+            kotlin.ResultKt.throwOnFailure(opened);
+            return (InputStream)opened;
          } else {
             short var10003 = -19264;
             short var10004 = -29627;
             InputStream var4 = lIlIlIlIIIlIIIIIllIlIIIIllllIIIlllIIlllIllIlllllIIIllIIlllIllIlIlllIllIlIIlIIllllIlll.class
                .getResourceAsStream("/assets/" + var0 + "/" + var1);
-            if (var4 != null) {
-               return var4;
-            } else {
-               String var10002 = String.valueOf(var2);
-               var10003 = -19262;
-               var10004 = -18843;
-               try {
-                  throw new FileNotFoundException("Resource not found: " + var10002);
-               }
-               catch (java.io.FileNotFoundException fileNotFoundException) {
-                  throw new RuntimeException(fileNotFoundException);
-               }
+            if (var4 == null) {
+               kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(
+                  new FileNotFoundException("Resource not found: " + var2)
+               ));
             }
+            return var4;
          }
       } catch (Throwable var5) {
          throw var5;

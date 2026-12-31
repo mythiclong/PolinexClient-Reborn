@@ -6,8 +6,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class llIlllllllllllIlIIlIIIIlllIlllIIlIlllllIllIIIllIIlllIlIIlIlIlIlIIllllllIlllIIIlIlIllI {
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8, Object p9, Object p10, Object p11, Object p12, Object p13, Object p14, Object p15, Object p16, Object p17, Object p18, Object p19, Object p20, Object p21, Object p22, Object p23, Object p24, Object p25, Object p26, Object p27, Object p28, Object p29, Object p30, Object p31, Object p32, Object p33, Object p34, Object p35, Object p36, Object p37, Object p38, Object p39, Object p40, Object p41, Object p42, Object p43, Object p44, Object p45, Object p46, Object p47, Object p48) { return null; } // PX-FIX ovld
-
    @NotNull
    public static llIlllllllllllIlIIlIIIIlllIlllIIlIlllllIllIIIllIIlllIlIIlIlIlIlIIllllllIlllIIIlIlIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -2625,53 +2623,57 @@ public final class llIlllllllllllIlIIlIIIIlllIlllIIlIlllllIllIIIllIIlllIlIIlIlIl
    // PX-FIX synth restored from jar bytecode
   public static me.octo.client.utils.player.llIlllllllllllIlIIlIIIIlllIlllIIlIlllllIllIIIllIIlllIlIIlIlIlIlIIllllllIlllIIIlIlIllI a(me.octo.client.utils.player.llIlllllllllllIlIIlIIIIlllIlllIIlIlllllIllIIIllIIlllIlIIlIlIlIlIIllllllIlllIIIlIlIllI p0, java.lang.String p1, float p2, float p3, float p4, float p5, float p6, float p7, float p8, float p9, float p10, float p11, float p12, float p13, boolean p14, boolean p15, int p16, boolean p17, boolean p18, float p19, float p20, boolean p21, boolean p22, boolean p23, boolean p24, boolean p25, boolean p26, boolean p27, boolean p28, boolean p29, float p30, float p31, float p32, float p33, float p34, float p35, float p36, float p37, float p38, float p39, float p40, float p41, float p42, float p43, float p44, float p45, float p46, float p47, int p48, int p49, java.lang.Object p50) {
       java.lang.String pxmask = lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI.h();
-      if ((pxmask != null) || (p48 & 1) != 0) { p1 = (p0).lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII; }
-      if ((pxmask != null) || (p48 & 2) != 0) { p2 = (p0).IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl; }
-      if ((pxmask != null) || (p48 & 4) != 0) { p3 = (p0).lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI; }
-      if ((pxmask != null) || (p48 & 8) != 0) { p4 = (p0).IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII; }
-      if ((pxmask != null) || (p48 & 16) != 0) { p5 = (p0).IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI; }
-      if ((pxmask != null) || (p48 & 32) != 0) { p6 = (p0).IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll; }
-      if ((pxmask != null) || (p48 & 64) != 0) { p7 = (p0).lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll; }
-      if ((pxmask != null) || (p48 & 128) != 0) { p8 = (p0).IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII; }
-      if ((pxmask != null) || (p48 & 256) != 0) { p9 = (p0).llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI; }
-      if ((pxmask != null) || (p48 & 512) != 0) { p10 = (p0).lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl; }
-      if ((pxmask != null) || (p48 & 1024) != 0) { p11 = (p0).lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI; }
-      if ((pxmask != null) || (p48 & 2048) != 0) { p12 = (p0).lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl; }
-      if ((pxmask != null) || (p48 & 4096) != 0) { p13 = (p0).lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll; }
-      if ((pxmask != null) || (p48 & 8192) != 0) { p14 = (p0).IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl; }
-      if ((pxmask != null) || (p48 & 16384) != 0) { p15 = (p0).llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI; }
-      if ((pxmask != null) || (p48 & 32768) != 0) { p16 = (p0).IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl; }
-      if ((pxmask != null) || (p48 & 65536) != 0) { p17 = (p0).IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl; }
-      if ((pxmask != null) || (p48 & 131072) != 0) { p18 = (p0).IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll; }
-      if ((pxmask != null) || (p48 & 262144) != 0) { p19 = (p0).IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl; }
-      if ((pxmask != null) || (p48 & 524288) != 0) { p20 = (p0).llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI; }
-      if ((pxmask != null) || (p48 & 1048576) != 0) { p21 = (p0).IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll; }
-      if ((pxmask != null) || (p48 & 2097152) != 0) { p22 = (p0).lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll; }
-      if ((pxmask != null) || (p48 & 4194304) != 0) { p23 = (p0).llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl; }
-      if ((pxmask != null) || (p48 & 8388608) != 0) { p24 = (p0).lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll; }
-      if ((pxmask != null) || (p48 & 16777216) != 0) { p25 = (p0).IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll; }
-      if ((pxmask != null) || (p48 & 33554432) != 0) { p26 = (p0).IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII; }
-      if ((pxmask != null) || (p48 & 67108864) != 0) { p27 = (p0).IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll; }
-      if ((pxmask != null) || (p48 & 134217728) != 0) { p28 = (p0).llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI; }
-      if ((pxmask != null) || (p48 & 268435456) != 0) { p29 = (p0).lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII; }
-      if ((pxmask != null) || (p48 & 536870912) != 0) { p30 = (p0).IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll; }
-      if ((pxmask != null) || (p48 & 1073741824) != 0) { p31 = (p0).IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI; }
-      if ((pxmask != null) || (p48 & -2147483648) != 0) { p32 = (p0).lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI; }
-      if ((pxmask != null) || (p49 & 1) != 0) { p33 = (p0).lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI; }
-      if ((pxmask != null) || (p49 & 2) != 0) { p34 = (p0).IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl; }
-      if ((pxmask != null) || (p49 & 4) != 0) { p35 = (p0).IlllIIllIlIllIIllIIIIlIlIllIlIIlllIIIIlIIIIIIIIIIlIlIIlllIllIlIlIlIllIIllIIlIIlIllllI; }
-      if ((pxmask != null) || (p49 & 8) != 0) { p36 = (p0).IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI; }
-      if ((pxmask != null) || (p49 & 16) != 0) { p37 = (p0).IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII; }
-      if ((pxmask != null) || (p49 & 32) != 0) { p38 = (p0).IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII; }
-      if ((pxmask != null) || (p49 & 64) != 0) { p39 = (p0).lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII; }
-      if ((pxmask != null) || (p49 & 128) != 0) { p40 = (p0).lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI; }
-      if ((pxmask != null) || (p49 & 256) != 0) { p41 = (p0).lIlIllIlIlIIlIllIlllllIlIllIlIIllIlIIIIlllIIIIlIIIIIlllIIIlIIIIlIIIIllllllIIIIllIIllI; }
-      if ((pxmask != null) || (p49 & 512) != 0) { p42 = (p0).IIlIllIIlllllIlIlllllllIllllIIlIIIllIIllIIllIlIIIllllIIIlllIllIIIIlIlIIIllIllllIlIlll; }
-      if ((pxmask != null) || (p49 & 1024) != 0) { p43 = (p0).llllIIlIIIIlIIllIIIIIllIlIlIllIlIllllIlllIIlIllIIlIIIIllllllIllllIIllIIlIIlIlllIlllll; }
-      if ((pxmask != null) || (p49 & 2048) != 0) { p44 = (p0).llIlIIllIIllIIlIIlIlIlIIlIlllIlIlIIIIllIlllIlIllIIlIIIIIIIlIIllllIIIIlIIllIlIIIIIllll; }
-      if ((pxmask != null) || (p49 & 4096) != 0) { p45 = (p0).IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIllIllIIIIIII; }
-      if ((pxmask != null) || (p49 & 8192) != 0) { p46 = (p0).llIllIIIlllIlIIIIlIlIIlIlIllllIlIlllIIlllllIlIllllIIllIIllllIIIllIIIlIIlIIlllIlllllIl; }
-      if ((p49 & 16384) != 0) { p47 = (p0).lIIIllIlIIIlllIIllIIlllIIIlIIIllIIlIlllllllllIIIIIIllllllIllIllIIlIIIIIllIIIllIIIIlIl; }
+      if (pxmask != null) {
+         if ((p48 & 1) != 0) { p1 = (p0).lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII; }
+         if ((p48 & 2) != 0) { p2 = (p0).IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl; }
+         if ((p48 & 4) != 0) { p3 = (p0).lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI; }
+         if ((p48 & 8) != 0) { p4 = (p0).IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII; }
+         if ((p48 & 16) != 0) { p5 = (p0).IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI; }
+         if ((p48 & 32) != 0) { p6 = (p0).IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll; }
+         if ((p48 & 64) != 0) { p7 = (p0).lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll; }
+         if ((p48 & 128) != 0) { p8 = (p0).IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII; }
+         if ((p48 & 256) != 0) { p9 = (p0).llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI; }
+         if ((p48 & 512) != 0) { p10 = (p0).lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl; }
+         if ((p48 & 1024) != 0) { p11 = (p0).lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI; }
+         if ((p48 & 2048) != 0) { p12 = (p0).lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl; }
+         if ((p48 & 4096) != 0) { p13 = (p0).lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll; }
+         if ((p48 & 8192) != 0) { p14 = (p0).IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl; }
+         if ((p48 & 16384) != 0) { p15 = (p0).llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI; }
+         if ((p48 & 32768) != 0) { p16 = (p0).IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl; }
+         if ((p48 & 65536) != 0) { p17 = (p0).IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl; }
+         if ((p48 & 131072) != 0) { p18 = (p0).IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll; }
+         if ((p48 & 262144) != 0) { p19 = (p0).IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl; }
+         if ((p48 & 524288) != 0) { p20 = (p0).llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI; }
+         if ((p48 & 1048576) != 0) { p21 = (p0).IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll; }
+         if ((p48 & 2097152) != 0) { p22 = (p0).lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll; }
+         if ((p48 & 4194304) != 0) { p23 = (p0).llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl; }
+         if ((p48 & 8388608) != 0) { p24 = (p0).lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll; }
+         if ((p48 & 16777216) != 0) { p25 = (p0).IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll; }
+         if ((p48 & 33554432) != 0) { p26 = (p0).IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII; }
+         if ((p48 & 67108864) != 0) { p27 = (p0).IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll; }
+         if ((p48 & 134217728) != 0) { p28 = (p0).llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI; }
+         if ((p48 & 268435456) != 0) { p29 = (p0).lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII; }
+         if ((p48 & 536870912) != 0) { p30 = (p0).IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll; }
+         if ((p48 & 1073741824) != 0) { p31 = (p0).IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI; }
+         if ((p48 & -2147483648) != 0) { p32 = (p0).lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI; }
+         if ((p49 & 1) != 0) { p33 = (p0).lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI; }
+         if ((p49 & 2) != 0) { p34 = (p0).IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl; }
+         if ((p49 & 4) != 0) { p35 = (p0).IlllIIllIlIllIIllIIIIlIlIllIlIIlllIIIIlIIIIIIIIIIlIlIIlllIllIlIlIlIllIIllIIlIIlIllllI; }
+         if ((p49 & 8) != 0) { p36 = (p0).IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI; }
+         if ((p49 & 16) != 0) { p37 = (p0).IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII; }
+         if ((p49 & 32) != 0) { p38 = (p0).IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII; }
+         if ((p49 & 64) != 0) { p39 = (p0).lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII; }
+         if ((p49 & 128) != 0) { p40 = (p0).lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI; }
+         if ((p49 & 256) != 0) { p41 = (p0).lIlIllIlIlIIlIllIlllllIlIllIlIIllIlIIIIlllIIIIlIIIIIlllIIIlIIIIlIIIIllllllIIIIllIIllI; }
+         if ((p49 & 512) != 0) { p42 = (p0).IIlIllIIlllllIlIlllllllIllllIIlIIIllIIllIIllIlIIIllllIIIlllIllIIIIlIlIIIllIllllIlIlll; }
+         if ((p49 & 1024) != 0) { p43 = (p0).llllIIlIIIIlIIllIIIIIllIlIlIllIlIllllIlllIIlIllIIlIIIIllllllIllllIIllIIlIIlIlllIlllll; }
+         if ((p49 & 2048) != 0) { p44 = (p0).llIlIIllIIllIIlIIlIlIlIIlIlllIlIlIIIIllIlllIlIllIIlIIIIIIIlIIllllIIIIlIIllIlIIIIIllll; }
+         if ((p49 & 4096) != 0) { p45 = (p0).IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIllIllIIIIIII; }
+         if ((p49 & 8192) != 0) { p46 = (p0).llIllIIIlllIlIIIIlIlIIlIlIllllIlIlllIIlllllIlIllllIIllIIllllIIIllIIIlIIlIIlllIlllllIl; }
+         if ((p49 & 16384) != 0) { p47 = (p0).lIIIllIlIIIlllIIllIIlllIIIlIIIllIIlIlllllllllIIIIIIllllllIllIllIIlIIIIIllIIIllIIIIlIl; }
+      } else if ((p48 & 1) != 0) {
+         p47 = p0.lIIIllIlIIIlllIIllIIlllIIIlIIIllIIlIlllllllllIIIIIIllllllIllIllIIlIIIIIllIIIllIIIIlIl;
+      }
       return p0.a(p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20, p21, p22, p23, p24, p25, p26, p27, p28, p29, p30, p31, p32, p33, p34, p35, p36, p37, p38, p39, p40, p41, p42, p43, p44, p45, p46, p47);
    }
 }

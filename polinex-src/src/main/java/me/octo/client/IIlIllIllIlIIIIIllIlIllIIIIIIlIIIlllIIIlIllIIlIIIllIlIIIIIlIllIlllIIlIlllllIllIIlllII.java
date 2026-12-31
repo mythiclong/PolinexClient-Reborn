@@ -421,11 +421,6 @@ public final class IIlIllIllIlIIIIIllIlIllIIIIIIlIIIlllIIIlIllIIlIIIllIlIIIIIlIl
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-   public static me.octo.client.PXDyn var13 = null; // PX-FIX missing field v2
-   
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
       public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
          this();
       }
@@ -437,236 +432,51 @@ public final class IIlIllIllIlIIIIIllIlIllIIIIIIlIIIlllIIIlIllIIlIIIllIlIIIIIlIl
       }
 
       @JvmStatic
-      public final boolean a(@NotNull BlockPos var1, @Nullable ItemStack var2, @Nullable BlockPos var3) { LocalPlayer var10 = null; // PX-FIX hoist
-        
-      Object var18 = null; // PX-FIX
-      Object var12 = null; // PX-FIX
-      boolean var13 = false; // PX-FIX hoist
-         int[] var10000 = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
-         short var10002 = 7636;
-         short var10003 = 11987;
+      public final boolean a(@NotNull BlockPos var1, @Nullable ItemStack var2, @Nullable BlockPos var3) {
+         int[] guard = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
          Intrinsics.checkNotNullParameter(var1, "blockPos");
-         int[] var4 = var10000;
-         boolean var9 = IIlIllIllIlIIIIIllIlIllIIIIIIlIIIlllIIIlIllIIlIIIllIlIIIIIlIllIlllIIlIlllllIllIIlllII.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl
-            .ae();
-         if (var4 != null) {
-            if (var9) {
-                var10 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .a()
-                  .player;
-               if (var10 == null) {
-                  return false;
-               }
-
-               boolean var7;
-               label98: {
-                  label106: {
-                     ItemStack var6;
-                     LocalPlayer var5 = var10;
-                     ItemStack var11 = var5.getMainHandItem();
-                     var10002 = 7637;
-                     var10003 = 10490;
-                     Intrinsics.checkNotNullExpressionValue(var11, "getMainHandItem(...)");
-                     var6 = var11;
-                     var7 = false;
-                     var12 = var2;
-                     label96:
-                     if (var4 != null) {
-                        if (var2 == null) {
-                           var12 = var6;
-                           if (var4 == null) {
-                              break label96;
-                           }
-
-                           if (var6.isEmpty()) {
-                              var7 = true;
-                              if (var4 != null) {
-                                 break label106;
-                              }
-                           }
-                        }
-
-                        var12 = var2;
-                     }
-
-                     if (var4 != null) {
-                        if (var12 == null) {
-                           break label106;
-                        }
-
-                        var12 = var6;
-                     }
-
-                     var13 = ((java.util.Collection)var12).isEmpty();
-                     if (var4 == null) {
-                        break label98;
-                     }
-
-                     if (!var13) {
-                        label79: {
-                           label107: {
-                              String var8 = this.a(var6);
-                              var10000 = (int[])(Object)var8;
-                              if (var4 != null) {
-                                 if (var8 == null) {
-                                    break label107;
-                                 }
-
-                                 var10000 = (int[])(Object)var8;
-                              }
-
-                              label108: {
-                                 short var10001 = 7634;
-                                 var10002 = 1022;
-                                 boolean var15 = StringsKt.contains((CharSequence)var8, "GEMSTONE GAUNTLET", false);
-                                 if (var4 != null) {
-                                    if (var15) {
-                                       break label108;
-                                    }
-
-                                    CharSequence var16 = var8;
-                                    var10001 = 7635;
-                                    var10002 = -30671;
-                                    var15 = StringsKt.contains(var16, "DRILL", false);
-                                 }
-
-                                 if (var4 != null) {
-                                    if (var15) {
-                                       break label108;
-                                    }
-
-                                    CharSequence var17 = var8;
-                                    var10001 = 7633;
-                                    var10002 = -3634;
-                                    var15 = StringsKt.contains(var17, "PICKAXE", false);
-                                 }
-
-                                 if (!var15) {
-                                    break label107;
-                                 }
-                              }
-
-                              var18 = var6.getItem() == var2.getItem();
-                              break label79;
-                           }
-
-                           var18 = ItemStack.matches(var6, var2);
-                        }
-
-                        var7 =((Boolean)( var18));
-                     }
-                  }
-
-                  var13 = Intrinsics.areEqual(var1, var3);
-               }
-
-               if (var4 != null) {
-                  if (!var13) {
-                     return false;
-                  }
-
-                  var13 = var7;
-               }
-
-               if (var4 == null) {
-                  return ((Boolean)(Object)(var13));
-               }
-
-               if (((Boolean)(Object)(var13))) {
-                  return true;
-               }
-
-               return false;
-            }
-
-            var9 = this.b(var1, var2, var3);
+         boolean enabled = IIlIllIllIlIIIIIllIlIllIIIIIIlIIIlllIIIlIllIIlIIIllIlIIIIIlIllIlllIIlIlllllIllIIlllII.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.ae();
+         if (guard == null) {
+            return enabled;
+         }
+         if (!enabled) {
+            return this.b(var1, var2, var3);
          }
 
-         return var9;
+         LocalPlayer player = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().player;
+         if (player == null) {
+            return false;
+         }
+         ItemStack held = player.getMainHandItem();
+         Intrinsics.checkNotNullExpressionValue(held, "getMainHandItem(...)");
+         boolean matches = false;
+         if (var2 == null) {
+            matches = held.isEmpty();
+         } else if (!held.isEmpty()) {
+            String lore = this.a(held);
+            if (lore != null && (StringsKt.contains(lore, "GEMSTONE GAUNTLET", false)
+               || StringsKt.contains(lore, "DRILL", false) || StringsKt.contains(lore, "PICKAXE", false))) {
+               matches = held.getItem() == var2.getItem();
+            } else {
+               matches = ItemStack.matches(held, var2);
+            }
+         }
+         return Intrinsics.areEqual(var1, var3) && matches;
       }
 
       private final boolean b(BlockPos var1, ItemStack var2, BlockPos var3) {
-          boolean var10 = false; // PX-FIX decl var10
-      Object var9 = null; // PX-FIX
-         int[] var4 = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
-         if (var4 != null) {
-            LocalPlayer var10000 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .a()
-               .player;
-            if (var10000 != null) {
-               boolean var7;
-               label60: {
-                  label67: {
-                     ItemStack var6;
-                     LocalPlayer var5 = var10000;
-                     ItemStack var8 = var5.getMainHandItem();
-                     short var10002 = 7638;
-                     short var10003 = -29023;
-                     Intrinsics.checkNotNullExpressionValue(var8, "getMainHandItem(...)");
-                     var6 = var8;
-                     var7 = false;
-                     var9 = var2;
-                     label58:
-                     if (var4 != null) {
-                        if (var2 == null) {
-                           var9 = var6;
-                           if (var4 == null) {
-                              break label58;
-                           }
-
-                           if (var6.isEmpty()) {
-                              var7 = true;
-                              if (var4 != null) {
-                                 break label67;
-                              }
-                           }
-                        }
-
-                        var9 = var2;
-                     }
-
-                     if (var4 != null) {
-                        if (var9 == null) {
-                           break label67;
-                        }
-
-                        var9 = var6;
-                     }
-
-                     var10 = ((me.octo.client.PXDyn)var9).isEmpty();
-                     if (var4 == null) {
-                        break label60;
-                     }
-
-                     if (!var10) {
-                        var7 = ItemStack.matches(var6, var2);
-                     }
-                  }
-
-                  var10 = Intrinsics.areEqual(var1, var3);
-               }
-
-               if (var4 != null) {
-                  if (!var10) {
-                     return false;
-                  }
-
-                  var10 = var7;
-               }
-
-               if (var4 == null) {
-                  return var10;
-               }
-
-               if (var10) {
-                  return true;
-               }
-
-               return false;
-            }
+         int[] guard = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
+         if (guard == null) {
+            return false;
          }
-
-         return false;
+         LocalPlayer player = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().player;
+         if (player == null) {
+            return false;
+         }
+         ItemStack held = player.getMainHandItem();
+         Intrinsics.checkNotNullExpressionValue(held, "getMainHandItem(...)");
+         boolean matches = var2 == null ? held.isEmpty() : !held.isEmpty() && ItemStack.matches(held, var2);
+         return Intrinsics.areEqual(var1, var3) && matches;
       }
 
       private final String a(ItemStack var1) {

@@ -1,44 +1,8 @@
 package me.octo.client;
 
-// Restored from me-octo-only.jar (Phase A, agent NT3, pick 2).
-// jar class : me.octo.client.lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI
-// outer     : lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII
-// Separate top-level file whose simple name contains the dollar sign
-// (convention (a)); the binary name is identical to the jar's nested class.
-//
-// The jar's third-level lambda class
-//     me.octo.client.lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI$lIIIlllIlIIlIlII
-// has a 263-character binary name. Its .class file therefore cannot be written
-// on this machine at all: 171 + 1 + 263 = 435 characters plus '.class', while
-// the gate output dir (57 characters up to .../out/me/octo/client) leaves room
-// for 197. The class is still required, because invokeSuspend constructs it, so
-// it is declared here as a static nested class under the 16-character prefix of
-// its own jar name: the emitted binary name is lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI$lIIIlllIlIIlIlII (shortened), and the
-// class body (field this$0, ctor(OUTER), a(Unit, Continuation)) is the jar's.
-//
-// FIDELITY: complete. All 9 jar members (constructor, invokeSuspend, create,
-// a(CoroutineScope, Continuation), private static a(OUTER), invoke, the
-// private static identity helper, <clinit> and the dead decoder a(int, int))
-// and all 5 fields are reproduced with the jar's exact descriptors.
-// <clinit> is the obfuscator's string decryptor: it cuts one cipher constant
-// into 52/47-character chunks and folds every character with
-//     c[j] = (char) (c[j] ^ TAB[j % 7] ^ 49)
-// TAB = {108, 9, 45, 5, 102, 60, 73} (tableswitch 0..5 plus default). Both
-// chunks are written into the static String[] a; the parallel array b is
-// allocated but stays empty. a(int, int) is the second stage of that decoder
-// and has no call site anywhere in the jar (dead code, kept for fidelity).
-// The obfuscator's stack juggling and the opaque predicates are dead code; see
-// .analysis/reports/phaseA-nested-NT3.md for the itemised list.
-// NOTE (deviation, documented): the jar class also carries the interface
-// kotlin.jvm.functions.Function2<CoroutineScope, Continuation<? super Unit>, Object>.
-// Its kotlin compiler renamed the real override to a(CoroutineScope, Continuation)
-// and added the synthetic bridge invoke(Object, Object), which is the only
-// 'invoke' member in the jar. javac refuses that shape (a bridge must target a
-// method of the same name), so this class declares the bridge's exact signature
-// invoke(Object, Object) itself and does not repeat the implements clause; the
-// member set then matches the jar exactly. Nothing here needs the interface:
-// the continuation is passed around as kotlin.coroutines.Continuation.
-public final class lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI<T> extends kotlin.coroutines.jvm.internal.SuspendLambda {
+// The coroutine bridge takes erased arguments. The typed body is a(CoroutineScope, Continuation).
+public final class lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI<T> extends kotlin.coroutines.jvm.internal.SuspendLambda
+        implements kotlin.jvm.functions.Function2<Object, Object, Object> {
 
     int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
 
@@ -58,37 +22,41 @@ public final class lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIII
         super(2, (kotlin.coroutines.Continuation) param2);
     }
 
+    @Override
     public final java.lang.Object invokeSuspend(java.lang.Object param0) {
-        me.octo.client.IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
-        java.lang.Object var4 = kotlin.coroutines.intrinsics.IntrinsicsKt.getCOROUTINE_SUSPENDED();
-        switch (this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
-            case 0:
+        String[] var2 = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+        Object var4 = kotlin.coroutines.intrinsics.IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        int var5 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+        if (var2 == null) {
+            if (var5 == 0) {
                 kotlin.ResultKt.throwOnFailure(param0);
-                break;
-            case 1:
-                kotlin.ResultKt.throwOnFailure(param0);
-                return kotlin.Unit.INSTANCE;
-            default:
-                throw new java.lang.IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            } else if (var5 != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
         }
         try {
-            kotlinx.coroutines.flow.Flow[] var3 = new kotlinx.coroutines.flow.Flow[] {
-                me.octo.client.lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.f(this.this$0),
-                this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            };
-            this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = 1;
-            java.lang.Object var6 = ((kotlinx.coroutines.flow.Flow) kotlinx.coroutines.flow.FlowKt.debounce(
-                    kotlinx.coroutines.flow.FlowKt.merge(var3), 100L))
-                    .collect((kotlinx.coroutines.flow.FlowCollector) (java.lang.Object) new lIIIlllIlIIlIlII(this.this$0),
-                            (kotlin.coroutines.Continuation) this);
-            if (var6 == var4) {
-                return var6;
+            if (var2 == null && var5 == 1) {
+                kotlin.ResultKt.throwOnFailure(param0);
+            } else {
+                kotlinx.coroutines.flow.Flow[] var3 = new kotlinx.coroutines.flow.Flow[var2 == null ? 2 : var5];
+                var3[0] = lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.f(this.this$0);
+                var3[1] = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+                if (var2 == null) {
+                    kotlinx.coroutines.flow.Flow var6 = kotlinx.coroutines.flow.FlowKt.debounce(
+                            kotlinx.coroutines.flow.FlowKt.merge(var3), 100L);
+                    llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll<T> var7 = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll<>(this.this$0);
+                    this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = 1;
+                    if (var6.collect(var7, this) == var4) {
+                        return var4;
+                    }
+                }
             }
-        } catch (java.lang.Exception var7) {
-            java.lang.System.out.println("[WatchDrivenDropdownSetting] Scanning loop crashed:" + var7.getMessage());
+        } catch (Exception var7) {
+            String var9 = "[WatchDrivenDropdownSetting] Scanning loop crashed: " + var7.getMessage();
+            System.out.println((Object) var9);
             var7.printStackTrace();
-            final me.octo.client.lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII var8 = this.this$0;
-            me.octo.client.lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(var8, new kotlin.jvm.functions.Function0<kotlin.Unit>() {
+            final lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII var8 = this.this$0;
+            lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII.a(var8, new kotlin.jvm.functions.Function0<kotlin.Unit>() {
                 public kotlin.Unit invoke() {
                     return lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.a(var8);
                 }
@@ -114,6 +82,7 @@ public final class lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIII
         return kotlin.Unit.INSTANCE;
     }
 
+    @Override
     public java.lang.Object invoke(java.lang.Object param0, java.lang.Object param1) {
         return this.a((kotlinx.coroutines.CoroutineScope) param0, (kotlin.coroutines.Continuation) param1);
     }
@@ -175,15 +144,10 @@ public final class lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIII
         return b[var2];
     }
 
-    // Third-level class of the jar; it has no emit(Object, Continuation) member,
-    // so it cannot declare 'implements FlowCollector' without inventing one - the
-    // call site in invokeSuspend casts the fresh instance to the interface, which
-    // is what the jar's checkcast does.
-    static final class lIIIlllIlIIlIlII<T> {
-
+    static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll<T> implements kotlinx.coroutines.flow.FlowCollector<Object> {
         final me.octo.client.lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> this$0;
 
-        lIIIlllIlIIlIlII(me.octo.client.lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> param0) {
+        llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(me.octo.client.lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<T> param0) {
             this.this$0 = param0;
         }
 
@@ -196,6 +160,11 @@ public final class lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIII
                 }
             }
             return kotlin.Unit.INSTANCE;
+        }
+
+        @Override
+        public Object emit(Object param0, kotlin.coroutines.Continuation<? super kotlin.Unit> param1) {
+            return this.a((kotlin.Unit) param0, param1);
         }
     }
 }

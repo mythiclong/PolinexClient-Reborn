@@ -112,30 +112,9 @@ public final class IIIIlIIllIIIIIIlllIllIIIllIllllIllllIIlIlIlIlIIlllIlIIllIIIlI
    @Nullable
    @Override
    public String D() {
-        String string;
-        block4: {
-            String string2;
-            block5: {
-                string2 = IlIllIlIlllIlIIIIIIIlIIlIllIllIIlllIIIIIIIlIllllIlIlIlIIlIIllIIlIIIIllIIllllIIIllIIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.i().V();
-                lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e();
-                try {
-                    try {
-                        string = string2;
-                        if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray != null) break block4;
-                        if (!Intrinsics.areEqual((Object)string, (Object)"Polinex-Routes")) break block5;
-                    }
-                    catch (NoSuchElementException noSuchElementException) {
-                        throw IIIIlIIllIIIIIIlllIllIIIllIllllIllllIIlIlIlIlIIlllIlIIllIIIlIlIlIIlIllIIlIllIIIIlIIIl.a(noSuchElementException);
-                    }
-                    return null;
-                }
-                catch (NoSuchElementException noSuchElementException) {
-                    throw IIIIlIIllIIIIIIlllIllIIIllIllllIllllIIlIlIlIlIIlllIlIIllIIIlIlIlIIlIllIIlIllIIIIlIIIl.a(noSuchElementException);
-                }
-            }
-            string = string2;
-        }
-        return string;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e();
+      String folder = IlIllIlIlllIlIIIIIIIlIIlIllIllIIlllIIIIIIIlIllllIlIlIlIIlIIllIIlIIIIllIIllllIIIllIIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.i().V();
+      return guard == null && Intrinsics.areEqual(folder, "Polinex-Routes") ? null : folder;
    }
 
    @Nullable
@@ -296,279 +275,111 @@ public final class IIIIlIIllIIIIIIlllIllIIIllIllllIllllIIlIlIlIlIIlllIlIIllIIIlI
    }
 
    @Nullable
-   public final llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl o(@NotNull String var1) {
-      boolean var62 = false; // PX-FIX
-      Collection var61 = null; // PX-FIX
-      Object var60 = null; // PX-FIX
-      boolean var59 = false; // PX-FIX
-      Collection var57 = null; // PX-FIX
-      Object var55 = null; // PX-FIX
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e();
-      short var10002 = 8120;
-      short var10003 = -3342;
-      Intrinsics.checkNotNullParameter(var1, "commissionName");
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2 = var10000;
-      Iterable var6 = CollectionsKt.withIndex(this.i());
-      Iterator var7 = var6.iterator();
-
-      label171:
-      while (true) {
-         if (var7.hasNext()) {
-            Object var8 = var7.next();
-            var10000 = (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[])var8;
-
-            while (true) {
-               IndexedValue var9 = (IndexedValue)(Object)var10000;
-               boolean var10 = false;
-               if (!StringsKt.contains(var1, (CharSequence)var9.getValue(), false)) {
-                  continue label171;
-               }
-
-               var10000 = (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[])var8;
-               if (var2 == null) {
-                  break label171;
-               }
+   public final llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl o(@NotNull String commissionName) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e();
+      Intrinsics.checkNotNullParameter(commissionName, "commissionName");
+      Integer index = null;
+      search:
+      for (IndexedValue<?> entry : CollectionsKt.withIndex(this.i())) {
+         // Offsets 88..94 revisit the same entry while the alternate guard is set.
+         while (StringsKt.contains(commissionName, (CharSequence)entry.getValue(), false)) {
+            if (guard == null) {
+               index = entry.getIndex();
+               break search;
             }
          }
-
-         var10000 = null;
-         break;
+      }
+      if (index == null) {
+         return null;
       }
 
-      label161: {
-         try {
-            IndexedValue var54 = (IndexedValue)(Object)var10000;
-            if ((IndexedValue)(Object)var10000 != null) {
-               var55 = var54.getIndex();
-               break label161;
-            }
-         } catch (NoSuchElementException var25) {
-            throw (RuntimeException)a(var25);
-         }
-
-         var55 = null;
+      String folder = IlIllIlIlllIlIIIIIIIlIIlIllIllIIlllIIIIIIIlIllllIlIlIlIIlIIllIIlIIIIllIIllllIIIllIIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.i().V();
+      Object value = lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.get(this.i().get(index));
+      Intrinsics.checkNotNull(value);
+      llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl commission = (llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl)value;
+      if (Intrinsics.areEqual(folder, "Polinex-Routes")) {
+         return commission;
       }
 
-      Integer var3 =((Integer)( var55));
-
-      try {
-         if (var3 == null) {
-            return null;
-         }
-      } catch (NoSuchElementException var24) {
-         throw (RuntimeException)a(var24);
+      ArrayList<IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll> route = this.a(index);
+      List<BlockPos> positions = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(route, 10));
+      for (IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll waypoint : route) {
+         positions.add(waypoint.a());
       }
 
-      String var4 = IlIllIlIlllIlIIIIIIIlIIlIllIllIIlllIIIIIIIlIllllIlIlIlIIlIIllIIlIIIIllIIllllIIIllIIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .i()
-         .V();
-      var10000 = ((lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[])(Object)(lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.get(this.i().get(var3))));
-      Intrinsics.checkNotNull(var10000);
-      llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl var5 = (llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl)(Object)var10000;
-
-      try {
-         short var10001 = 8115;
-         var10002 = 30308;
-         if (Intrinsics.areEqual(var4, "Polinex-Routes")) {
-            return var5;
-         }
-      } catch (NoSuchElementException var23) {
-         throw (RuntimeException)a(var23);
-      }
-
-      Iterable var27 = this.a(var3);
-      boolean var29 = false;
-      Iterable var31 = var27;
-      Collection var34 = new ArrayList(CollectionsKt.collectionSizeOrDefault(var27, 10));
-      boolean var11 = false;
-
-      label138: {
-         for (Object var13 : var27) {
-            var57 = var34;
-            IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var14 = (IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll)var13;
-            if (var2 != null) {
-               break label138;
-            }
-
-            boolean var15 = false;
-            var34.add(var14.a());
-            if (var2 != null) {
-               break;
+      List<lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll> primary;
+      List<lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll> secondary;
+      if (positions.isEmpty()) {
+         primary = new ArrayList<>();
+         for (lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll point : commission.c()) {
+            if (point.b() == IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+               primary.add(point);
             }
          }
-
-         var57 = var34;
-      }
-
-      List var26 = (List)var57;
-      boolean var28 = var26.isEmpty();
-
-      label177: {
-         label178: {
-            label125: {
-               try {
-                  if (var2 != null) {
-                     break label125;
-                  }
-
-                  if (var28) {
-                     break label178;
-                  }
-               } catch (NoSuchElementException var22) {
-                  throw (RuntimeException)a(var22);
-               }
-
-               var31 = var26;
-               boolean var58 = false;
-            }
-
-            Collection var39 = new ArrayList(CollectionsKt.collectionSizeOrDefault(var31, 10));
-            boolean var41 = false;
-            Iterator var44 = var31.iterator();
-
-            while (true) {
-               if (var44.hasNext()) {
-                  Object var47 = var44.next();
-                  var61 = var39;
-                  BlockPos var49 = (BlockPos)var47;
-                  if (var2 != null) {
-                     break;
-                  }
-
-                  boolean var51 = false;
-                  var39.add(
-                     new lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll(
-                        var49,
-                        IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-                        var5.a()
-                     )
-                  );
-                  if (var2 == null) {
-                     continue;
-                  }
-               }
-
-               var61 = var39;
-               break;
-            }
-
-            var60 = (List)var61;
-            break label177;
-         }
-
-         var31 = var5.c();
-         boolean var35 = false;
-         var var38 = new ArrayList();
-         boolean var40 = false;
-
-         for (Object var46 : var31) {
-            lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll var16 = (lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll)var46;
-            boolean var17 = false;
-
-            label104: {
-               try {
-                  if (var16.b()
-                     == IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     )
-                   {
-                     var59 = true;
-                     break label104;
-                  }
-               } catch (NoSuchElementException var21) {
-                  throw (RuntimeException)a(var21);
-               }
-
-               var59 = false;
-            }
-
-            if (var59) {
-               var38.add(var46);
-               if (var2 != null) {
-                  break;
-               }
+         secondary = new ArrayList<>();
+         for (lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll point : commission.c()) {
+            if (point.b() == IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+               secondary.add(point);
             }
          }
-
-         var60 = var38;
-      }
-
-      List var30 =((List)( var60));
-      List var63;
-      if (!var28) {
-         var63 = CollectionsKt.emptyList();
       } else {
-         Iterable var36 = var5.c();
-         var11 = false;
-         var var42 = new ArrayList();
-         boolean var45 = false;
-
-         for (Object var50 : var36) {
-            lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll var52 = (lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll)var50;
-            boolean var18 = false;
-
-            label85: {
-               try {
-                  if (var52.b()
-                     == IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                     )
-                   {
-                     var62 = true;
-                     break label85;
-                  }
-               } catch (NoSuchElementException var20) {
-                  throw (RuntimeException)a(var20);
-               }
-
-               var62 = false;
-            }
-
-            if (var62) {
-               var42.add(var50);
-               if (var2 != null) {
-                  break;
-               }
-            }
+         primary = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(positions, 10));
+         for (BlockPos position : positions) {
+            primary.add(new lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll(position, IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, commission.a()));
          }
-
-         var63 = var42;
+         secondary = CollectionsKt.emptyList();
       }
-
-      List var33 = var63;
-      return new llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl(
-         var5.a(), var5.b(), CollectionsKt.plus(var30, var33), var5.d()
-      );
+      return new llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl(commission.a(), commission.b(), CollectionsKt.plus(primary, secondary), commission.d());
    }
 
    @NotNull
    public final IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll S() {
-      double var2 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.w().y;
-      Collection var7 = new ArrayList();
-
-      for (me.octo.client.llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl var17 : lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.values()) {
-         var var19 = var17.b();
-         if (var19 != null) {
-            var7.add(var19);
+      double y = IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.w().y;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e();
+      Collection<llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl> commissions = lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.values();
+      Intrinsics.checkNotNullExpressionValue(commissions, "<get-values>(...)");
+      List<IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll> anchors = new ArrayList<>();
+      Iterable<?> candidates = anchors;
+      for (llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl commission : commissions) {
+         if (guard != null) {
+            candidates = commissions;
+            break;
+         }
+         IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll anchor = commission.b();
+         if (anchor != null) {
+            anchors.add(anchor);
          }
       }
 
-      Iterator var25 = ((List)var7).iterator();
-      if (!var25.hasNext()) {
-         throw new NoSuchElementException();
-      }
-
-      var var26 = (me.octo.client.utils.IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll)var25.next();
-      double var27 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var26.b(), true) + Math.abs(var2 - var26.b().y) * 3.0;
-
-      while (var25.hasNext()) {
-         var var28 = (me.octo.client.utils.IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll)var25.next();
-         double var29 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var28.b(), true) + Math.abs(var2 - var28.b().y) * 3.0;
-         if (Double.compare(var27, var29) > 0) {
-            var26 = var28;
-            var27 = var29;
+      // The jump at 112 leaves the initial collection in slot 7 until 220.
+      Iterator<?> iterator = candidates.iterator();
+      Object best = anchors;
+      boolean more = iterator.hasNext();
+      if (guard == null) {
+         if (!more) {
+            throw new NoSuchElementException();
          }
+         best = iterator.next();
+         more = iterator.hasNext();
+      }
+      if (more) {
+         IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll first = (IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll)best;
+         double score = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(first.b(), true) + Math.abs(y - first.b().y) * 3.0;
+         do {
+            IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll next = (IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll)iterator.next();
+            double candidate = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(next.b(), true) + Math.abs(y - next.b().y) * 3.0;
+            if (Double.compare(score, candidate) > 0) {
+               best = next;
+               score = candidate;
+            }
+         } while (iterator.hasNext());
       }
 
-      return var26;
+      IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll selected = (IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll)best;
+      if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
+         IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.b(new lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[3]);
+      }
+      return selected;
    }
 
    private static final boolean T() {

@@ -12,7 +12,6 @@ public final class IIlIIlllIIlIIIlIIllllIIllIlllIIIIllllIlIlIIlllIllIlIIlIllIIII
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
    static {
-      pxClinit: {
       String[] var0 = new String[2];
       int var4 = 0;
       String var3 = "0sy#9]c\u0014sr%<wg2`9d\u001df|6|w&\u001b~b0rj&\u0011|+>puj\u0011an0vwb\u000b<";
@@ -76,20 +75,15 @@ public final class IIlIIlllIIlIIIlIIllllIIllIlllIIIIllllIlIlIIlllIllIlIIlIllIIII
          }
 
          String var15 = new String(var10002).intern();
-         byte var10 = -1;
          var0[var4++] = var15;
-         if (true) {   // PX-FIX: assignment block runs unconditionally (jar reaches it on the final decoded string)
-            // Values recovered from the original jar at runtime (Probe6):
-            var0[0] = "Harp Delay";
-            var0[1] = "Delay between clicks in milliseconds.";
+         if ((var1 += var2) >= var5) {
             IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IllIIlIllIIIllIlllllIIlIIIllllIlIllllllIIIllIllIIIIIIIIIIllIIIllIllIlIIllIIlIllIIIIIl(
                var0[0], var0[1], 40, 150, 100, 5
             );
-            break pxClinit;
+            break;
          }
 
          var2 = var3.charAt(var1);
-      }
       }
    }
 }

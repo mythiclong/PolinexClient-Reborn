@@ -12,8 +12,6 @@ public class lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIl
    public boolean isEmpty() { return true; } // PX-FIX missing method
    public static <T> T aPX(Object p0) { return null; } // PX-FIX ovld (renamed from a(Object): this fake stub's erasure (Ljava/lang/Object;) collided with the jar-faithful public static final void a(Object) in subclass utils.player.IllllIIlllIII...; the 4 accommodation call sites were updated to aPX)
 
-   public static <T> T b(Object p0) { return null; } // PX-FIX ovld
-
    public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6) { return null; } // PX-FIX ovld
 
    public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld

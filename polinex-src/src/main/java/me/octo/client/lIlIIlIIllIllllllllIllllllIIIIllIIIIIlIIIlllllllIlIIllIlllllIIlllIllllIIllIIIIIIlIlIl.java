@@ -62,25 +62,18 @@ public class lIlIIlIIllIllllllllIllllllIIIIllIIIIIlIIIlllllllIlIIllIlllllIIlllIl
    @NotNull
    @Override
    public String y() {
-      String[] var10000 = IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI.V();
-      String[] var2 = me.octo.client.utils.IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .c();
-      String[] var1 = var10000;
-      var10000 = var2;
+      String[] var1 = IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI.V();
+      String[] var2 = me.octo.client.utils.IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c();
+      Object var3 = var2;
       if (var1 == null) {
          if (ArraysKt.contains(var2, this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI)) {
             return this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
          }
-
-         var10000 = (String[])(Object)(ArraysKt.firstOrNull(var2));
+         var3 = ArraysKt.firstOrNull(var2);
       }
 
-      String var4 = (String)(Object)var10000;
-      if ((String)(Object)var10000 == null) {
-         var4 = "";
-      }
-
-      return var4;
+      String var4 = (String)var3;
+      return var4 != null ? var4 : "";
    }
 
    @Override
@@ -157,10 +150,10 @@ public class lIlIIlIIllIllllllllIllllllIIIIllIIIIIlIIIlllllllIlIIllIlllllIIlllIl
       Intrinsics.checkNotNullParameter(var1, "data");
       var10001 = 27413;
       var10002 = 8959;
-      var1.a("name", this.aj());
+      var1.a("name", (Object)this.aj());
       var10001 = 27415;
       var10002 = 5372;
-      var1.a("selectedName", this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI);
+      var1.a("selectedName", (Object)this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI);
       this.c(var1);
    }
 
@@ -171,7 +164,7 @@ public class lIlIIlIIllIllllllllIllllllIIIIllIIIIIlIIIlllllllIlIIllIlllllIIlllIl
       Intrinsics.checkNotNullParameter(var1, "data");
       var10001 = 27412;
       var10002 = -14064;
-      String var2 = var1.aString("selectedName", this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl);
+      String var2 = var1.a("selectedName", this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl);
       lIlIIlIIllIllllllllIllllllIIIIllIIIIIlIIIlllllllIlIIllIlllllIIlllIllllIIllIIIIIIlIlIl var10000 = this;
       CharSequence var3 = var2;
       Object var7;

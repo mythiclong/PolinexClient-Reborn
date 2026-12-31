@@ -1,14 +1,20 @@
 package me.octo.client;
 
 import com.google.gson.JsonArray;
+import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import dev.jnic.PdfVaZ.JNICLoader;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentHashMap.KeySetView;
 import java.util.concurrent.atomic.AtomicBoolean;
 import kotlin.Unit;
+import kotlin.collections.CollectionsKt;
+import kotlin.collections.builders.MapBuilder;
 import kotlin.jvm.internal.Intrinsics;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -48,76 +54,262 @@ public final class llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIl
    }
 
    @NotNull
-   public final native String a();
+   public final String a() {
+      return IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+   }
 
-   public final native void a(int var1);
+   public final void a(int var1) {
+      String var2 = var1 >= 0 && var1 < IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.length ? IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII[var1] : "7d";
+      if (!Intrinsics.areEqual(IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, var2)) {
+         IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = var2;
+         IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.clear();
+         IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.clear();
+         llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = CollectionsKt.emptyList();
+         lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = CollectionsKt.emptyList();
+         lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.set(false);
+         lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = false;
+         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("[ProfileDataStore] period → " + var2 + ", cache cleared");
+      }
+   }
 
    @NotNull
-   public final native List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI> a(
+   public final List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI> a(
       @Nullable String var1
-   );
+   ) {
+      String var2 = var1 == null ? "all" : var1;
+      this.f(var2);
+      llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var3 = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.get(var2);
+      return var3 == null ? CollectionsKt.emptyList() : var3.a();
+   }
 
    @NotNull
-   public final native List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll> b(
+   public final List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll> b(
       @Nullable String var1
-   );
+   ) {
+      String var2 = var1 == null ? "all" : var1;
+      this.f(var2);
+      llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var3 = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.get(var2);
+      return var3 == null ? CollectionsKt.emptyList() : var3.b();
+   }
 
    @NotNull
-   public final native List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> b();
+   public final List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> b() {
+      this.f();
+      return llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
+   }
 
    @NotNull
-   public final native List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll> c(
+   public final List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll> c(
       @Nullable String var1
-   );
+   ) {
+      String var2 = var1 == null ? "all" : var1;
+      this.f(var2);
+      llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var3 = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.get(var2);
+      List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll> var4 = var3 == null ? CollectionsKt.emptyList() : var3.d();
+      if (!Intrinsics.areEqual(var2, "all")) {
+         return var4;
+      }
+      List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll> var5 = lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
+      if (var5.isEmpty()) {
+         return var4;
+      }
+      HashSet<String> var6 = new HashSet<>();
+      for (llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var7 : var5) {
+         var6.add(var7.b());
+      }
+      ArrayList<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll> var8 = new ArrayList<>(var5);
+      for (llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var9 : var4) {
+         if (!var9.a() || !var6.contains(var9.b())) {
+            var8.add(var9);
+         }
+      }
+      if (var8.size() < 2) {
+         return CollectionsKt.toList(var8);
+      }
+      llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll[] var10 = var8.toArray(new llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll[0]);
+      Arrays.sort(var10, (left, right) -> Boolean.compare(right.a(), left.a()));
+      return Arrays.asList(var10);
+   }
 
    @NotNull
-   public final native List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> d(
+   public final List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> d(
       @Nullable String var1
-   );
+   ) {
+      String var2 = var1 == null ? "all" : var1;
+      this.f(var2);
+      llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var3 = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.get(var2);
+      return var3 == null ? CollectionsKt.emptyList() : var3.c();
+   }
 
    @NotNull
-   public final native List<String> c();
+   public final List<String> c() {
+      this.f();
+      return lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
+   }
 
    @Nullable
-   public final native String a(@Nullable String var1, @NotNull String var2);
+   public final String a(@Nullable String var1, @NotNull String var2) {
+      Intrinsics.checkNotNullParameter(var2, "key");
+      String var3 = var1 == null ? "all" : var1;
+      this.f(var3);
+      llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var4 = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.get(var3);
+      return var4 == null ? null : var4.e().get(var2);
+   }
 
-   public final native boolean e(@Nullable String var1);
+   public final boolean e(@Nullable String var1) {
+      String var2 = var1 == null ? "all" : var1;
+      return lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.get() || !lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl || lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.contains(var2) || !IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.containsKey(var2);
+   }
 
-   public final native void d();
+   public final void d() {
+      if (System.currentTimeMillis() - IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl < 45000L || !llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.compareAndSet(false, true)) {
+         return;
+      }
+      me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("[ProfileDataStore] polling live sessions");
+      me.octo.client.utils.IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI::g);
+   }
 
-   public final native void e();
+   public final void e() {
+      me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("[ProfileDataStore] reload — clearing all caches");
+      IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.clear();
+      IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.clear();
+      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = CollectionsKt.emptyList();
+      lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = CollectionsKt.emptyList();
+      lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.set(false);
+      lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = false;
+      lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = CollectionsKt.emptyList();
+      IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = 0L;
+   }
 
-   private final native void f();
+   private final void f() {
+      if (lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl || !lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.compareAndSet(false, true)) {
+         return;
+      }
+      String var1 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("[ProfileDataStore] fetching accounts");
+      me.octo.client.utils.IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(() -> g(var1));
+   }
 
-   private final native void f(String var1);
+   private final void f(String var1) {
+      this.f();
+      if (IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.containsKey(var1)) {
+         return;
+      }
+      Long var2 = IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.get(var1);
+      if (var2 != null && System.currentTimeMillis() - var2.longValue() < 30000L) {
+         return;
+      }
+      if (lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.add(var1)) {
+         String var3 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("[ProfileDataStore] fetching account '" + var1 + "'");
+         me.octo.client.utils.IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(() -> b(var1, var3));
+      }
+   }
 
-   private final native Map<String, String> a(JsonObject var1);
+   private final Map<String, String> a(JsonObject var1) {
+      MapBuilder<String, String> var2 = new MapBuilder<>();
+      JsonElement var3 = var1.get("username");
+      if (var3 != null) {
+         var2.put("username", var3.getAsString());
+      }
+      JsonElement var4 = var1.get("uid");
+      if (var4 != null) {
+         var2.put("uid", var4.getAsString());
+      }
+      return var2.build();
+   }
 
-   private final native List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI> b(
+   private final List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI> b(
       JsonObject var1
-   );
+   ) {
+      JsonElement var2 = var1.get("total_runtime");
+      String var3 = var2 == null ? "0h" : var2.getAsString();
+      JsonElement var4 = var1.get("total_sessions");
+      int var5 = var4 == null ? 0 : var4.getAsInt();
+      JsonElement var6 = var1.get("most_used_macro");
+      String var7 = var6 == null ? "" : var6.getAsString();
+      JsonElement var8 = var1.get("accounts");
+      int var9 = var8 == null ? 1 : var8.getAsInt();
+      return Arrays.asList(
+         new llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI("Total Runtime", var3, ""),
+         new llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI("Total Sessions", String.valueOf(var5), "runs"),
+         new llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI("Most Used Macro", var7, ""),
+         new llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI("Accounts", String.valueOf(var9), "")
+      );
+   }
 
-   private final native List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll> a(
+   private final List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll> a(
       JsonArray var1
-   );
+   ) {
+      ArrayList<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll> var2 = new ArrayList<>();
+      for (JsonElement var3 : var1) {
+         JsonObject var4 = var3.getAsJsonObject();
+         JsonElement var5 = var4.get("macro_name");
+         if (var5 == null) {
+            continue;
+         }
+         String var6 = var5.getAsString();
+         JsonElement var7 = var4.get("formatted_runtime");
+         String var8 = var7 == null ? "" : var7.getAsString();
+         JsonElement var9 = var4.get("fraction");
+         var2.add(new llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll(var6, var8, var9 == null ? 0.0F : var9.getAsFloat()));
+      }
+      return var2;
+   }
 
-   private final native List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> b(
+   private final List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> b(
       JsonArray var1
-   );
+   ) {
+      ArrayList<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> var2 = new ArrayList<>();
+      for (JsonElement var3 : var1) {
+         JsonObject var4 = var3.getAsJsonObject();
+         JsonElement var5 = var4.get("day_label");
+         if (var5 == null) {
+            continue;
+         }
+         String var6 = var5.getAsString();
+         JsonElement var7 = var4.get("hours_float");
+         var2.add(new llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(var6, var7 == null ? 0.0F : var7.getAsFloat()));
+      }
+      return var2;
+   }
 
-   private final native List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll> c(
+   private final List<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll> c(
       JsonArray var1
-   );
+   ) {
+      ArrayList<llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll> var2 = new ArrayList<>();
+      for (JsonElement var3 : var1) {
+         JsonObject var4 = var3.getAsJsonObject();
+         JsonElement var5 = var4.get("username");
+         if (var5 == null) {
+            continue;
+         }
+         String var6 = var5.getAsString();
+         JsonElement var7 = var4.get("status");
+         boolean var8 = var7 != null && "live".equalsIgnoreCase(var7.getAsString());
+         JsonElement var9 = var4.get("macro_name");
+         String var10 = var9 == null ? "" : var9.getAsString();
+         JsonElement var11 = var4.get("duration");
+         String var12 = var11 == null ? "" : var11.getAsString();
+         JsonElement var13 = var4.get("when_label");
+         var2.add(new llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll(var8, var6, var10, var12, var13 == null ? "" : var13.getAsString()));
+      }
+      return var2;
+   }
 
-   private static final native CharSequence a(
+   private static final CharSequence a(
       llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0
-   );
+   ) {
+      return var0.b() + "/" + var0.c();
+   }
 
    private static final native Unit g();
 
-   private static final native CharSequence a(
+   private static final CharSequence a(
       llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0
-   );
+   ) {
+      return var0.a() + "(" + var0.c() + ")";
+   }
 
    private static final native Unit g(String var0);
 
@@ -691,6 +883,9 @@ public final class llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIl
 
    // >>> SYN6-BACKFILL-BEGIN (from .analysis/me-octo-only.jar; do not edit by hand)
    public static me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI a(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI p0, java.lang.String p1, java.lang.String p2, java.lang.String p3, int p4, java.lang.Object p5) {
+      if (llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n() != null) {
+         return p0.a(p1, p2, (p4 & 1) != 0 ? p0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl : p3);
+      }
       if ((p4 & 1) != 0) {
          p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       }
@@ -1217,6 +1412,9 @@ public final class llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIl
 
    // >>> SYN6-BACKFILL-BEGIN (from .analysis/me-octo-only.jar; do not edit by hand)
    public static me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll a(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll p0, java.lang.String p1, float p2, int p3, java.lang.Object p4) {
+      if (llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n() != null) {
+         return p0.a(p1, (p3 & 1) != 0 ? p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII : p2);
+      }
       if ((p3 & 1) != 0) {
          p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       }
@@ -1772,6 +1970,9 @@ public final class llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIl
 
    // >>> SYN6-BACKFILL-BEGIN (from .analysis/me-octo-only.jar; do not edit by hand)
    public static me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll a(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll p0, java.lang.String p1, java.lang.String p2, float p3, int p4, java.lang.Object p5) {
+      if (llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n() != null) {
+         return p0.a(p1, p2, (p4 & 1) != 0 ? p0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl : p3);
+      }
       if ((p4 & 1) != 0) {
          p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       }
@@ -3629,19 +3830,143 @@ public final class llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIl
    // >>> SYN6-BACKFILL-END
    }
 
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicClinit() {
-    }
+   static void $jnicClinit() {
+      a = new String[]{
+         "%U\u0007\u0095\u0080\u00d1\u00fc\u00efQ\u00d5",
+         "\u0012\u00e9\u0000\bZ\u00ea\u008d|\u0014':\u00c8\u00ee \u008b\u008c\u0096\u00f0;\u0098,\u0001k\u00a8\u00e26\u00df!\u00b6\u00b3\u00f7\u00eeD\u009c\u00e6)\u00a8W?\u001b",
+         "\u00fe\u001d<\u00bb\u00ce\u00cem\u00dex\u00e3\u00b0\u00b3\u00a1\u00b7\u00a7\u00b7\u00bbO\u0005\u00f9Q\u00f9",
+         "\u009b\u00f8\u00ab\u00f0(\u00aa<\u00ca\u0019\u00cf\u00b98e\u00a8f\u0082\u00ed",
+         "K\u00ca+l?f!\u00ed\u0081\u0015\u0088\u008e\u00b8\u00e8A\u0095\u00cf\u00d3\u0010\u00edE\u0093\u00c8\b\u00f5\u00ae=\b",
+         "\u00e1?~\u00d2\u0095\u00b1t\u0017+J\u00dde\u0012\u0095\u0014:e&ES\u00efD\u009d\u00f2_\u00f1;\u00e4\u001c\u00dd]\u00119\r$\u00e4G\u00bd\u00c92\u00ca\u008e",
+         "\u0001\u00b8",
+         "V\u00f1D\u00dd\u001e\u00a9Q\u00e4D&\u00fc\u00b6\u00b5'",
+         "\u0005\u00df\u00e2\u00ce\u00062\u0006geD\u0014\u00a4+\u00ad3=\u0081\u00c6\u00d9Hz\u00d7\u00e5h\u00da\u0006xC\u00e5/\u0092\u0085(\\\u00aa[",
+         "\u00c5\u008b\u0005}\u0000\u00fc  ",
+         "\u000f`\u0002\u0001\u0001,\u0080\u00d60x\u008dC\u00dfc\u00d1\u00aa\u00d5\u00bc?\u00daC2\u00e6\u00ab\u0002\u00df\u00d2\u00d8\u001f\u00d6\u00aeA\u00f2T#\u00a31\u00f2\u0005",
+         "\u0082t\u0002!\u008a\u00b3p\u00e9\u00ab\u00e8\u00f65\u009c",
+         "Q=",
+         "lI\u00a3I\u000e\u00c5nh",
+         "\u00ef\u0002\u00bfu\u00adEs\u0089\u00cb\u0099\u00c1\u001f\u0091\u00dad\u00d3k\u001b\u0084\u00f9\u00dd\u00a8\u009a\u008d\u00e9\u00f0S\u00a4\u001e\u00e6\u00e9-\u00be\u00ca\u0092\u0012?\u00a9\u00a6zm=\u00bdVq\u00ed\u00c7",
+         "h\u0018O6\u00b3-\u00b0\u0084\u00b38\u00ce+p\\X\u0003\u00ec\u0001t\u00b7\u00c9\u00d8Ya\u00c7\u0083(\u00aat\u001e\u000e%\u00e9(\u00ce\u00cd",
+         "\u008c\u00cc2\u00a6&\u00b7(#\u00cbL",
+         "\u00f7\b\u00bfoM\u0099\u00db\u0019\u008a\u00bd",
+         "\u00db\u001896}-i\u0084\u00888\u00a9+\u009c\\\u00c5\u0003_\u0001\u0002\u00ba\r\u00c0\u0080\u0080\u00aaQ;\u0090\u0013`H\u00fd\u008a\u00d7\u0005E\u00bf4\u00df\u0018\b\u00cb",
+         "\u0088\u0019T\u00a2\u00abi\u00a9",
+         "\u000b\u00a5\u00f6B\u00e3\u00e7+f\u001c%&\u00e1C\u0003\b",
+         "\u00cb\u00cd\u00057\u009e",
+         "\bg\u00be",
+         "a\u00a7\u0086\u0017F\u008fz\u00b0\u0005\u00ac\u00d4\u00e7\u00b0\r",
+         "D\u0019\u00ca\u0016\u0003)\u00a6\u0004q(\u0096){\u001c9\u000b\u00c0\u0000\u00f1\u0090\u007f\u00ccE\u000b\u00cej\u00fa\u00ce\u00b5\u009e\u0098\u00b3i\u009a\u0082\u00d0\u008d",
+         "f\u00d8\u008b5\u0011\u00dc\u00ce4\t\\\u2028\u008f",
+         "@\u0085\f\u001d\u00a99",
+         "\u00bc\u00ec\u00d2>e\u00a7\u00e3K",
+         "k\u000f",
+         "\u009d}\u00a2%\u00dd\u00e0\u0089N\u009asw>\u00daCI\u0083\u00a6Q\u000f\u0080\u00fav\u00db\u00e4\u00c6\u0011L\u00ac^sA\u00cb:\u0092\u00c8s\u00c2\u0088B\u00b4\u00ec;\u0006\u00d9\u00bc\u00b5\u00a9",
+         "\rn\u0080",
+         "\u00df\u00d9",
+         "\u00aa-\u00d2\u00e9\u00bc,\bi",
+         "\u00de?\u00c7",
+         "E\u0011\u00ea\u0017\u0007\t&\u0000a\u00a8\u00949;\u001e1K\u00c1\b\u00d1\u009bw\u00e4\u00cf\u0004C\u00c1\u0006\u0082\u00b4\"\u00bc\u00b5\u0014\u00cd\u00c3g\u00d2~u\u00cc\u00ebZ\\j\u000e\u00be\t",
+         "\u00c0\u0002\u00a7",
+         "\u00cb\u00e4\u00f7\u007fh\u00fd\u009e~\u0081`\u00fa\u009b~",
+         "\u0086\u00d4\u0092\u00af\b\u001e\u00c7\u00e2]\u00f4\u0013\u00b2\u00cbo/e\u0002\u00cd\u00a9\bT\u00faG",
+         "d\u00f0)_\u00fbA\u00ed\u0007\u00be\u00a5\u0014\u0095\u00a37\u0087.",
+         "\u00f6a\u009c\u0019\u00c9\u00c8\u00ff8Z\u00af\u00f3\u00d9\u00d7\u0002\u00ac\u00c8rx\u00a7\u0089\u00b5=\u0016\u00f4\u00e2<\u2126\u0083",
+         "\u00a7\u0093\u000b\u00fa\u00e8et\u00e7\u001d\u00ae\u0080^\u00b5\u00c8s\u00db",
+         "`\u001cP\u0091P\u00f4\u00c1\u00c1\u0001^\u00b5\u00e1",
+         "~\u00a2\u0005\u0011\u00cc\u0007\u00f3\u00a5\u00d4\u00fc\u00f0\u001f\u00a5\u00cb\u00ec",
+         "xEa\u0012X0!\u00f7",
+         "~\u00b7UL\u00e2\u00ad\u00c9\u009f",
+         "F\nk~\r\u00acASc7\u00ce\u00cf\u00b0f\u00fa",
+         "zi\u001e\u007fv%\u0003\u0087\u00e3S",
+         "\u00d7\u00ba\u00b8bM\u00a7o\u00d5H\u0012\u00b1n\u009f\u00f4\u00a5\u0016S\u00a3\u0083\u00ee=J\u0086\u00d1j{#\u00d5\u0010\u00c8(\u00e8\u009c \u0083I\u00c3\u001e\f\u00b0\u00a2\u0095\u00f8\u00e5\u00b9\u00d2\u008d.\u00c3\u00ef\u0089y\f\u008d\u00d7\u008e\u00a7\u0094\u0099\u00ady\u00d1\u00fe{\u0090\u00d6`\u00ca\u00fd\u009f",
+         "\u0080\u000fR\u00d4\u0010q\u00c4\u000f=I\u001f\u0005J\u0099\u001f\u00bb\u0004\u0016isL\u0095D",
+         "\u00c4\u00c1)}n\u00c2&\u0019\u008b\u009a\u0003C\u0091\u00ae\u0015<",
+         "#\u0001&\u0015\u009eI\u0015\b\u0007\u00a9X\u0019\u00a2\u001a\u0002\u00cb\u00a7\u0018\u001d\u0091\u00f5\u00b5\u00f2PO\u0095\u0005\u0011#",
+         "\u00c9\u00b8E\u0099\u0090\u00ba",
+         "&\u00b8zx\u00e8R\u00d3b",
+         "\u0010\u00aaR)\u00c4\u001b_",
+         "\u0002&P4\u00a2\u00e5/d \f\u00f2",
+         "\u00e4\u00db\u001dZ\u009e\u00f5\u00e4i\u00a5K8D\u00cb\u00b5",
+         "\u00c9kF",
+         "^\u001ea \u00bai\u00e4|\u00ea \u0097\u0093\u00d3",
+         "o\u0000\u00c3`\u0002\u00e0\u00ef\u00cc",
+         "\u00f7xo\u001d\u00d7vy\u00e6m",
+         "\u00aa\u009d\u0017\u0086\u00b8;\u00d1F\u009f`K \u00c0=N/.\u0084,\n\u00c8\u00d68B\u00bd\t\u00d9\u009bO\u0001\u00c3\u00d1\u00e1\u0007$\u00a9=\u0081\u00a0\u00e5,\u0003J\u00d7\u0088iPb\u00b3>f6\n",
+         "i\u00dfo\u00ce\u00b720g\u00a3D\u00cc\u00a40\u00adP=\u00ed\u00c6TO\u00cd\u00c7\u00d9\u0082\u00d7\u00ff*%*\u00e1\u000eQ*k\n\u00d43\u008a\u0097\u0097\u00d5\u001b",
+         "\u00c6\u00cf\u0013\u00a6[\u00b2\u00fe|",
+         "oq\u00dc",
+         "\u00c6\u00a7f\u009bk.\u00a3\u00ed",
+         "\u00d1\u00c4\u00ad\u00b9",
+         "\u00ff\u0080\u00bd%\u00edO{\u00c8\u00ca\u00b1\u00e1\u001a\u0095z\u00e4\u00c7{\u0099\u0086\u00a4\u0097\u00ba\u0092-\u00be\n\u0007\u0081\u00dd(\u00f2\u00bc\u00ea\u0090\u0088*\u00ae\u008ab\u0090\u00dfS\u00b4\u00d3\u00e4jm\u008b",
+         "\u0089Hs<4l@\u00ac\u00ad=\r\u008b\bHW\u0081\rQH\u00aeH\u0085\u00af0\u0013k\u209ei&e\u00ae,n\u00a1\u009f\u0017p\bF \t\u0086d\u00bc\u00a9\u00fd#",
+         "L\u00ac\u0098\u001f\u009a\u00a7a\u00a6\u0087n\u00d4\u009d\u00ae7\u00c7\rw\u00805\u00ba\u00bd13\f\u00db\f\u00ef\u000f*\u0007\u00cfE\u00ebC\u00f2I\u0085\u00cf\u00aa\\\u00f1&\u00a5z\u00c8\u00c1'\u00ed\u008a\u0012?\u00f8\u0093mX\\\u0087\u00faS\u00c8K",
+         "a,~-",
+         "\u0013\u00e9\u00d1\u00cbx\u00f6\u00c8``\u009a\u0089\u0086\u0092\u00ef2",
+         "\u00b2\u0017\u00e0\u000f\u00ae\u0006>J\u009a\u0011{\u0017\u0088\u00e1\u00d4\u00fe",
+         "0Q\fJ\u00fb\u00a5\u00d0d",
+         "\u00a9\u0014$\b\rE\u0093\u00fa\u00d9\u00e5\u001f\u00ec\u00d7\u0019\u00e8\u00c8\u00928\u0089\u00ad*\u00d3\u00c1P\u0085\u0087$~S)\u00e0\u0080\u000e\u00fbN^\u0012-X\u0000\u00af\u00adn\u000b\u00b1\u00ef\b(}\u00ac\u0081\u00f5JR\u00e6\u00c6",
+         "\u0000\u0086\u00af\u009bu\u0095\u0086>9\u203b#\u0099%7\t\u00ce\u00bb-",
+         ";\u00f1\u009b5\u00e5ii\u00ae\u0005\u0097",
+         "\u00daX5\u00b1\u00d2Dpy",
+         "\u00d9Y",
+         "\u0003>\"\u00f2\u001e\u00b5\u0005\u0097\u0005Z\u0018g\u00aa\u00d5\u00032\u0087'\u0019sd@\u00ecrq\u00e1\u00ad\u00e1",
+         "\u009b\u00b4R",
+         "\u00ce\r\u00c8+\u0090! v\u00aft\u00d1\u00de\u000e_\u00d3\u0000\u00f5!e\u008e\u00b7\u00b7r\u00dc\u00f3\u0016\u00eaL\u008ao\u00dbHi\u00e2\u00a2}\u008fI\u00eb\u008c\u00d9<\u00a09h\u00a93\u00e0\u001a\u00b5m\u00d6\u00d76U\u0016o\u00afP\u00f9\u00aalu2"
+      };
+      b = new String[a.length];
+      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI();
+      lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = "https://api.polinexclient.net/polinex/mod/stats";
+      IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = 45000L;
+      lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = 30000L;
+      IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = new String[]{"24h", "7d", "30d", "all"};
+      IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = "7d";
+      IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = new ConcurrentHashMap<>();
+      lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = ConcurrentHashMap.newKeySet();
+      IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = new ConcurrentHashMap<>();
+      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = CollectionsKt.emptyList();
+      lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = CollectionsKt.emptyList();
+      lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = new AtomicBoolean(false);
+      lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = false;
+      lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = CollectionsKt.emptyList();
+      IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = 0L;
+      llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = new AtomicBoolean(false);
+   }
 
     // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
     private static void $jnicLoader() {
     }
 
    // >>> SYN6-BACKFILL-BEGIN (from .analysis/me-octo-only.jar; do not edit by hand)
-   public static native java.util.List a(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI p0, java.lang.String p1, int p2, java.lang.Object p3);
-   public static native java.util.List b(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI p0, java.lang.String p1, int p2, java.lang.Object p3);
-   public static native java.util.List c(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI p0, java.lang.String p1, int p2, java.lang.Object p3);
-   public static native java.util.List d(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI p0, java.lang.String p1, int p2, java.lang.Object p3);
-   public static native boolean e(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI p0, java.lang.String p1, int p2, java.lang.Object p3);
+   public static java.util.List a(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI p0, java.lang.String p1, int p2, java.lang.Object p3) {
+      if ((p2 & 1) != 0) {
+         p1 = null;
+      }
+      return p0.a(p1);
+   }
+   public static java.util.List b(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI p0, java.lang.String p1, int p2, java.lang.Object p3) {
+      if ((p2 & 1) != 0) {
+         p1 = null;
+      }
+      return p0.b(p1);
+   }
+   public static java.util.List c(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI p0, java.lang.String p1, int p2, java.lang.Object p3) {
+      if ((p2 & 1) != 0) {
+         p1 = null;
+      }
+      return p0.c(p1);
+   }
+   public static java.util.List d(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI p0, java.lang.String p1, int p2, java.lang.Object p3) {
+      if ((p2 & 1) != 0) {
+         p1 = null;
+      }
+      return p0.d(p1);
+   }
+   public static boolean e(me.octo.client.llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI p0, java.lang.String p1, int p2, java.lang.Object p3) {
+      if ((p2 & 1) != 0) {
+         p1 = null;
+      }
+      return p0.e(p1);
+   }
    // >>> SYN6-BACKFILL-END
 }

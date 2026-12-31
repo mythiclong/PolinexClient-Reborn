@@ -6,7 +6,13 @@ import kotlinx.serialization.Serializable;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import kotlin.jvm.internal.DefaultConstructorMarker;
-import kotlinx.serialization.SerializationStrategy;
+import kotlinx.serialization.UnknownFieldException;
+import kotlinx.serialization.encoding.CompositeDecoder;
+import kotlinx.serialization.encoding.Decoder;
+import kotlinx.serialization.encoding.Encoder;
+import kotlinx.serialization.internal.PluginGeneratedSerialDescriptor;
+import kotlinx.serialization.internal.BooleanSerializer;
+import kotlinx.serialization.builtins.BuiltinSerializersKt;
 import kotlinx.serialization.encoding.CompositeEncoder;
 import kotlinx.serialization.descriptors.SerialDescriptor;
 import kotlinx.serialization.internal.GeneratedSerializer;
@@ -574,33 +580,40 @@ while (true) {
    }
 
    public lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl(int var1, boolean var2, lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII var3, String var4, SerializationConstructorMarker var5) {
+      String guard = lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g();
       if (3 != (3 & var1)) {
-         PluginExceptionsKt.throwMissingFieldException(var1, 3, ((GeneratedSerializer)lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl).getDescriptor());
+         PluginExceptionsKt.throwMissingFieldException(var1, 3, llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.getDescriptor());
       }
       super();
       this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var2;
-      this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var3;
-      this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = (var1 & 4) != 0 ? var4 : null;
+      this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = guard == null ? null : var3;
+      this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = guard == null || (var1 & 4) != 0 ? var4 : null;
    }
 
    public static final void a(@NotNull lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl var0, @NotNull CompositeEncoder var1, @NotNull SerialDescriptor var2) {
-      var1.encodeBooleanElement(var2, 0, var0.a());
-      var1.encodeSerializableElement(var2, 1, (SerializationStrategy)(Object)lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, var0.c());
-      if (var1.shouldEncodeElementDefault(var2, 2) || var0.e() != null) {
-         var1.encodeNullableSerializableElement(var2, 2, (SerializationStrategy)StringSerializer.INSTANCE, var0.e());
+      String guard = lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g();
+      var1.encodeBooleanElement(var2, 0, var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
+      var1.encodeSerializableElement(var2, 1, lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
+      if (var1.shouldEncodeElementDefault(var2, 2) || guard != null && var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI != null) {
+         var1.encodeNullableSerializableElement(var2, 2, StringSerializer.INSTANCE, var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
       }
    }
 
    @JvmStatic
    public static lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl a(@NotNull lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl var0, boolean var1, lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII var2, String var3, int var4, Object var5) {
-      if ((var4 & 1) != 0) {
-         var1 = var0.g();
+      String guard = lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g();
+      int flag = var4 & 1;
+      if (guard != null) {
+         if (flag != 0) {
+            var1 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         }
+         if ((var4 & 2) != 0) {
+            var2 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         }
+         flag = var4 & 4;
       }
-      if ((var4 & 2) != 0) {
-         var2 = var0.h();
-      }
-      if ((var4 & 4) != 0) {
-         var3 = var0.i();
+      if (flag != 0) {
+         var3 = var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
       }
       return var0.a(var1, var2, var3);
    }
@@ -621,21 +634,424 @@ while (true) {
    }
 
    public static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(Object... px) {
-        }
-        public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(kotlin.jvm.internal.DefaultConstructorMarker pxMarker) {
-           this();
-        }
-
-
       private IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI() {
+         super();
+      }
+
+      public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(DefaultConstructorMarker pxMarker) {
+         this();
       }
 
       @NotNull
       public final KSerializer<lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl> a() {
-      Object llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll = null; // PX-FIX
-         return (KSerializer<lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl>)lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         return (KSerializer<lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl>)llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      }
+   }
+
+   public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll implements GeneratedSerializer {
+      public static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      private static SerialDescriptor lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      private static java.lang.String[] a;
+      private static java.lang.String[] b;
+
+      private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
+         super();
+      }
+
+      public final void a(Encoder p0, lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl p1) {
+         Intrinsics.checkNotNullParameter(p0, "encoder");
+         Intrinsics.checkNotNullParameter(p1, "value");
+         SerialDescriptor var3 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         CompositeEncoder var4 = p0.beginStructure(var3);
+         lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl.a(p1, var4, var3);
+         var4.endStructure(var3);
+      }
+
+      public final lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl a(Decoder p0) {
+         Intrinsics.checkNotNullParameter(p0, "decoder");
+         SerialDescriptor var1 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         boolean var2 = true;
+         int var3 = 0;
+         boolean var4 = false;
+         lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII var5 = null;
+         String guard = lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g();
+         String var6 = null;
+         CompositeDecoder var7 = p0.beginStructure(var1);
+         boolean sequential = var7.decodeSequentially();
+         if (guard == null || sequential) {
+            if (guard != null) {
+               var4 = var7.decodeBooleanElement(var1, 0);
+               var3 |= 1;
+            } else {
+               var3 = sequential ? 1 : 0;
+            }
+            var5 = (lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII)var7.decodeSerializableElement(var1, 1, lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, var5);
+            var3 |= 2;
+            var6 = var7.decodeNullableSerializableElement(var1, 2, StringSerializer.INSTANCE, var6);
+            var3 |= 4;
+            if (guard == null) {
+               var7.decodeElementIndex(var1);
+            }
+         } else {
+            while (var2) {
+               int var8 = var7.decodeElementIndex(var1);
+               switch (var8) {
+                  case -1 -> var2 = false;
+                  case 0 -> {
+                     var4 = var7.decodeBooleanElement(var1, 0);
+                     var3 |= 1;
+                  }
+                  case 1 -> {
+                     var5 = (lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII)var7.decodeSerializableElement(var1, 1, lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, var5);
+                     var3 |= 2;
+                  }
+                  case 2 -> {
+                     var6 = var7.decodeNullableSerializableElement(var1, 2, StringSerializer.INSTANCE, var6);
+                     var3 |= 4;
+                  }
+                  default -> throw new UnknownFieldException(var8);
+               }
+            }
+         }
+         if (guard != null) {
+            var7.endStructure(var1);
+         }
+         return new lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl(var3, var4, var5, var6, null);
+      }
+
+      @Override
+      public final SerialDescriptor getDescriptor() {
+         return lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      }
+
+      @Override
+      public final KSerializer<?>[] childSerializers() {
+         KSerializer<?>[] var2 = new KSerializer<?>[3];
+         var2[0] = BooleanSerializer.INSTANCE;
+         var2[1] = lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         var2[2] = BuiltinSerializersKt.getNullable(StringSerializer.INSTANCE);
+         return var2;
+      }
+
+      @Override
+      public KSerializer<?>[] typeParametersSerializers() {
+         return GeneratedSerializer.super.typeParametersSerializers();
+      }
+
+      @Override
+      public void serialize(Encoder p0, Object p1) {
+         this.a(p0, (lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl)p1);
+      }
+
+      @Override
+      public Object deserialize(Decoder p0) {
+         return this.a(p0);
+      }
+
+      private static kotlinx.serialization.UnknownFieldException a(kotlinx.serialization.UnknownFieldException p0) {
+          return p0;
+      }
+      private static String a(int n, int n2) {
+          int n3 = (n ^ 0x2B80) & 0xFFFF;
+          if (b[n3] == null) {
+              int n4;
+              char[] cArray = a[n3].toCharArray();
+              int n5 = switch (cArray[0] & 0xFF) {
+                  case 0 -> 6;
+                  case 1 -> 192;
+                  case 2 -> 2;
+                  case 3 -> 118;
+                  case 4 -> 131;
+                  case 5 -> 163;
+                  case 6 -> 242;
+                  case 7 -> 207;
+                  case 8 -> 117;
+                  case 9 -> 249;
+                  case 10 -> 175;
+                  case 11 -> 79;
+                  case 12 -> 61;
+                  case 13 -> 49;
+                  case 14 -> 111;
+                  case 15 -> 169;
+                  case 16 -> 48;
+                  case 17 -> 137;
+                  case 18 -> 114;
+                  case 19 -> 132;
+                  case 20 -> 47;
+                  case 21 -> 179;
+                  case 22 -> 23;
+                  case 23 -> 88;
+                  case 24 -> 55;
+                  case 25 -> 0;
+                  case 26 -> 82;
+                  case 27 -> 236;
+                  case 28 -> 247;
+                  case 29 -> 221;
+                  case 30 -> 211;
+                  case 31 -> 201;
+                  case 32 -> 240;
+                  case 33 -> 26;
+                  case 34 -> 91;
+                  case 35 -> 124;
+                  case 36 -> 122;
+                  case 37 -> 17;
+                  case 38 -> 238;
+                  case 39 -> 109;
+                  case 40 -> 99;
+                  case 41 -> 96;
+                  case 42 -> 134;
+                  case 43 -> 229;
+                  case 44 -> 129;
+                  case 45 -> 1;
+                  case 46 -> 41;
+                  case 47 -> 92;
+                  case 48 -> 252;
+                  case 49 -> 112;
+                  case 50 -> 108;
+                  case 51 -> 58;
+                  case 52 -> 24;
+                  case 53 -> 20;
+                  case 54 -> 115;
+                  case 55 -> 50;
+                  case 56 -> 43;
+                  case 57 -> 18;
+                  case 58 -> 215;
+                  case 59 -> 198;
+                  case 60 -> 167;
+                  case 61 -> 212;
+                  case 62 -> 68;
+                  case 63 -> 80;
+                  case 64 -> 66;
+                  case 65 -> 54;
+                  case 66 -> 42;
+                  case 67 -> 32;
+                  case 68 -> 14;
+                  case 69 -> 113;
+                  case 70 -> 181;
+                  case 71 -> 140;
+                  case 72 -> 159;
+                  case 73 -> 27;
+                  case 74 -> 128;
+                  case 75 -> 105;
+                  case 76 -> 45;
+                  case 77 -> 135;
+                  case 78 -> 60;
+                  case 79 -> 143;
+                  case 80 -> 133;
+                  case 81 -> 33;
+                  case 82 -> 190;
+                  case 83 -> 149;
+                  case 84 -> 29;
+                  case 85 -> 241;
+                  case 86 -> 22;
+                  case 87 -> 139;
+                  case 88 -> 158;
+                  case 89 -> 65;
+                  case 90 -> 85;
+                  case 91 -> 106;
+                  case 92 -> 44;
+                  case 93 -> 160;
+                  case 94 -> 244;
+                  case 95 -> 40;
+                  case 96 -> 168;
+                  case 97 -> 103;
+                  case 98 -> 162;
+                  case 99 -> 150;
+                  case 100 -> 193;
+                  case 101 -> 246;
+                  case 102 -> 15;
+                  case 103 -> 250;
+                  case 104 -> 217;
+                  case 105 -> 34;
+                  case 106 -> 202;
+                  case 107 -> 220;
+                  case 108 -> 194;
+                  case 109 -> 157;
+                  case 110 -> 19;
+                  case 111 -> 219;
+                  case 112 -> 232;
+                  case 113 -> 231;
+                  case 114 -> 53;
+                  case 115 -> 222;
+                  case 116 -> 152;
+                  case 117 -> 93;
+                  case 118 -> 35;
+                  case 119 -> 151;
+                  case 120 -> 37;
+                  case 121 -> 180;
+                  case 122 -> 147;
+                  case 123 -> 125;
+                  case 124 -> 228;
+                  case 125 -> 51;
+                  case 126 -> 77;
+                  case 127 -> 74;
+                  case 128 -> 154;
+                  case 129 -> 16;
+                  case 130 -> 107;
+                  case 131 -> 166;
+                  case 132 -> 5;
+                  case 133 -> 31;
+                  case 134 -> 156;
+                  case 135 -> 206;
+                  case 136 -> 71;
+                  case 137 -> 148;
+                  case 138 -> 72;
+                  case 139 -> 184;
+                  case 140 -> 95;
+                  case 141 -> 189;
+                  case 142 -> 64;
+                  case 143 -> 94;
+                  case 144 -> 224;
+                  case 145 -> 59;
+                  case 146 -> 70;
+                  case 147 -> 227;
+                  case 148 -> 174;
+                  case 149 -> 225;
+                  case 150 -> 171;
+                  case 151 -> 38;
+                  case 152 -> 11;
+                  case 153 -> 145;
+                  case 154 -> 3;
+                  case 155 -> 63;
+                  case 156 -> 7;
+                  case 157 -> 76;
+                  case 158 -> 237;
+                  case 159 -> 28;
+                  case 160 -> 56;
+                  case 161 -> 233;
+                  case 162 -> 187;
+                  case 163 -> 102;
+                  case 164 -> 104;
+                  case 165 -> 204;
+                  case 166 -> 57;
+                  case 167 -> 205;
+                  case 168 -> 183;
+                  case 169 -> 188;
+                  case 170 -> 21;
+                  case 171 -> 25;
+                  case 172 -> 12;
+                  case 173 -> 73;
+                  case 174 -> 75;
+                  case 175 -> 214;
+                  case 176 -> 178;
+                  case 177 -> 182;
+                  case 178 -> 203;
+                  case 179 -> 141;
+                  case 180 -> 235;
+                  case 181 -> 121;
+                  case 182 -> 209;
+                  case 183 -> 173;
+                  case 184 -> 161;
+                  case 185 -> 170;
+                  case 186 -> 146;
+                  case 187 -> 84;
+                  case 188 -> 101;
+                  case 189 -> 83;
+                  case 190 -> 67;
+                  case 191 -> 210;
+                  case 192 -> 191;
+                  case 193 -> 223;
+                  case 194 -> 200;
+                  case 195 -> 177;
+                  case 196 -> 245;
+                  case 197 -> 196;
+                  case 198 -> 120;
+                  case 199 -> 197;
+                  case 200 -> 123;
+                  case 201 -> 69;
+                  case 202 -> 8;
+                  case 203 -> 127;
+                  case 204 -> 243;
+                  case 205 -> 46;
+                  case 206 -> 195;
+                  case 207 -> 251;
+                  case 208 -> 142;
+                  case 209 -> 253;
+                  case 210 -> 78;
+                  case 211 -> 62;
+                  case 212 -> 130;
+                  case 213 -> 110;
+                  case 214 -> 136;
+                  case 215 -> 97;
+                  case 216 -> 230;
+                  case 217 -> 89;
+                  case 218 -> 216;
+                  case 219 -> 226;
+                  case 220 -> 98;
+                  case 221 -> 234;
+                  case 222 -> 36;
+                  case 223 -> 185;
+                  case 224 -> 239;
+                  case 225 -> 86;
+                  case 226 -> 10;
+                  case 227 -> 144;
+                  case 228 -> 248;
+                  case 229 -> 81;
+                  case 230 -> 13;
+                  case 231 -> 126;
+                  case 232 -> 52;
+                  case 233 -> 199;
+                  case 234 -> 119;
+                  case 235 -> 39;
+                  case 236 -> 9;
+                  case 237 -> 218;
+                  case 238 -> 30;
+                  case 239 -> 155;
+                  case 240 -> 153;
+                  case 241 -> 165;
+                  case 242 -> 116;
+                  case 243 -> 100;
+                  case 244 -> 138;
+                  case 245 -> 208;
+                  case 246 -> 254;
+                  case 247 -> 87;
+                  case 248 -> 4;
+                  case 249 -> 255;
+                  case 250 -> 164;
+                  case 251 -> 176;
+                  case 252 -> 172;
+                  case 253 -> 90;
+                  case 254 -> 213;
+                  default -> 186;
+              };
+              int n6 = (n2 & 0xFF) - n5;
+              if (n6 < 0) {
+                  n6 += 256;
+              }
+              if ((n4 = ((n2 & 0xFFFF) >>> 8) - n5) < 0) {
+                  n4 += 256;
+              }
+              int n7 = 0;
+              while (n7 < cArray.length) {
+                  int n8 = n7 % 2;
+                  int n9 = n7;
+                  char[] cArray2 = cArray;
+                  char c = cArray[n9];
+                  if (n8 == 0) {
+                      cArray2[n9] = (char)(c ^ n6);
+                      n6 = ((n6 >>> 3 | n6 << 5) ^ cArray[n7]) & 0xFF;
+                  } else {
+                      cArray2[n9] = (char)(c ^ n4);
+                      n4 = ((n4 >>> 3 | n4 << 5) ^ cArray[n7]) & 0xFF;
+                  }
+                  ++n7;
+              }
+              b[n3] = new String(cArray).intern();
+          }
+          return b[n3];
+      }
+
+      static {
+         a = new java.lang.String[0];
+         b = new java.lang.String[0];
+         IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll();
+         PluginGeneratedSerialDescriptor descriptor = new PluginGeneratedSerialDescriptor(
+            "me.octo.client.lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl", IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, 3
+         );
+         descriptor.addElement("ok", false);
+         descriptor.addElement("data", false);
+         descriptor.addElement("hash", true);
+         lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = descriptor;
       }
    }
 }

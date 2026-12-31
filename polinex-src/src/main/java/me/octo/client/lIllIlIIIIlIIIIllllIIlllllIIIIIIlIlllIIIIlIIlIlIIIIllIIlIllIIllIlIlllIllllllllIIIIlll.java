@@ -13,7 +13,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class lIllIlIIIIlIIIIllllIIlllllIIIIIIlIlllIIIIlIIlIlIIIIllIIlIllIIllIlIlllIllllllllIIIIlll {
-   public static int var10 = 0; // PX-FIX (retyped int) missing field v2
    
    @NotNull
    public static lIllIlIIIIlIIIIllllIIlllllIIIIIIlIlllIIIIlIIlIlIIIIllIIlIllIIllIlIlllIllllllllIIIIlll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -131,65 +130,30 @@ public final class lIllIlIIIIlIIIIllllIIlllllIIIIIIlIlllIIIIlIIlIlIIIIllIIlIllII
       @NotNull List<lIllIlIIIIlIIIIllllIIlllllIIIIIIlIlllIIIIlIIlIlIIIIllIIlIllIIllIlIlllIllllllllIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var1,
       long var2
    ) {
-      String var10000 = llIIIIlllIIIlIIIIIlIlIIllIlIlllIIlIIIIIIIIIlIlllIlIIIIlllIllIllIIIlllIllIIIIIlIlllIll.u();
-      short var10002 = 25963;
-      short var10003 = 17798;
+      String var4 = llIIIIlllIIIlIIIIIlIlIIllIlIlllIIlIIIIIIIIIlIlllIlIIIIlllIllIllIIIlllIllIIIIIlIlllIll.u();
       Intrinsics.checkNotNullParameter(var1, "lines");
-      String var4 = var10000;
-      byte var9 = ((byte)((var1.isEmpty()) ? 1 : 0));
-      if (var4 != null) {
-         if (var9 != 0) {
-            return -1;
-         }
-
-         var9 = 0;
+      boolean empty = var1.isEmpty();
+      if (var4 != null && empty) {
+         return -1;
       }
 
-      int var5 = var9;
+      int var5 = empty ? 1 : 0;
       int var6 = var1.size() - 1;
       int var7 = -1;
-
-      while (true) {
-         if (var5 <= var6) {
-            int var8 = var5 + var6 >>> 1;
-            long var11;
-            var10 = (
-                     var11 = ((lIllIlIIIIlIIIIllllIIlllllIIIIIIlIlllIIIIlIIlIlIIIIllIIlIllIIllIlIlllIllllllllIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var1.get(
-                              var8
-                           ))
-                           .a()
-                        - var2
-                  )
-                  == 0L
-               ? 0
-               : (var11 < 0L ? -1 : 1);
-            if (var4 == null) {
-               break;
-            }
-
-            if (var4 != null) {
-               if (var10 <= 0) {
-                  var7 = var8;
-                  var5 = var8 + 1;
-                  if (var4 != null) {
-                     continue;
-                  }
-               }
-
-               var10 = var8 - 1;
-            }
-
-            var6 = var10;
-            if (var4 != null) {
-               continue;
-            }
+      while (var5 <= var6) {
+         int var8 = (var5 + var6) >>> 1;
+         int comparison = Long.compare(var1.get(var8).a(), var2);
+         if (var4 == null) {
+            return comparison;
          }
-
-         var10 = var7;
-         break;
+         if (comparison <= 0) {
+            var7 = var8;
+            var5 = var8 + 1;
+         } else {
+            var6 = var8 - 1;
+         }
       }
-
-      return var10;
+      return var7;
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code

@@ -69,7 +69,7 @@ public enum lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIll
    public abstract int a(@NotNull Direction var1);
 
    public final int a(@NotNull Iterable<? extends Direction> var1) {
-      int var10000 = ((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.c()) ? 1 : 0);
+      int var10000 = ((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c()) ? 1 : 0);
       short var10002 = 16787;
       short var10003 = 574;
       Intrinsics.checkNotNullParameter(var1, "sides");
@@ -421,8 +421,39 @@ public enum lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIll
 
    static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
  /* PX-FIX: illegal extends lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl */ {
-   public static me.octo.client.PXDyn llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll = null; // PX-FIX missing field v2
-   
+      public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
+         public static int[] IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+
+         static {
+            int[] var0 = new int[Direction.values().length];
+            try {
+               var0[Direction.DOWN.ordinal()] = 1;
+            } catch (NoSuchFieldError ignored) {
+            }
+            try {
+               var0[Direction.UP.ordinal()] = 2;
+            } catch (NoSuchFieldError ignored) {
+            }
+            try {
+               var0[Direction.NORTH.ordinal()] = 3;
+            } catch (NoSuchFieldError ignored) {
+            }
+            try {
+               var0[Direction.EAST.ordinal()] = 4;
+            } catch (NoSuchFieldError ignored) {
+            }
+            try {
+               var0[Direction.SOUTH.ordinal()] = 5;
+            } catch (NoSuchFieldError ignored) {
+            }
+            try {
+               var0[Direction.WEST.ordinal()] = 6;
+            } catch (NoSuchFieldError ignored) {
+            }
+            IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = var0;
+         }
+      }
+
       private static String[] c;
       private static String[] d;
 
@@ -613,14 +644,14 @@ public enum lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIll
       }
 
       public int a(@NotNull Direction var1) {
-         int var10000 = ((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b()) ? 1 : 0);
+         int var10000 = ((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b()) ? 1 : 0);
          short var10002 = -25572;
          short var10003 = -20375;
          Intrinsics.checkNotNullParameter(var1, "side");
          boolean var2 = (var10000 != 0);
 
          try {
-            var10000 = ((int[])lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl)[var1.ordinal()];
+            var10000 = lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[var1.ordinal()];
             if (!var2) {
                return var10000;
             } else {
@@ -1023,8 +1054,39 @@ public enum lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIll
 
    static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll
  /* PX-FIX: illegal extends lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl */ {
-   public static me.octo.client.PXDyn IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = null; // PX-FIX missing field v2
-   
+      public static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI {
+         public static int[] IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+
+         static {
+            int[] var0 = new int[Direction.values().length];
+            try {
+               var0[Direction.DOWN.ordinal()] = 1;
+            } catch (NoSuchFieldError ignored) {
+            }
+            try {
+               var0[Direction.UP.ordinal()] = 2;
+            } catch (NoSuchFieldError ignored) {
+            }
+            try {
+               var0[Direction.NORTH.ordinal()] = 3;
+            } catch (NoSuchFieldError ignored) {
+            }
+            try {
+               var0[Direction.EAST.ordinal()] = 4;
+            } catch (NoSuchFieldError ignored) {
+            }
+            try {
+               var0[Direction.SOUTH.ordinal()] = 5;
+            } catch (NoSuchFieldError ignored) {
+            }
+            try {
+               var0[Direction.WEST.ordinal()] = 6;
+            } catch (NoSuchFieldError ignored) {
+            }
+            IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = var0;
+         }
+      }
+
       private static String[] c;
       private static String[] d;
 
@@ -1215,14 +1277,14 @@ public enum lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIll
       }
 
       public int a(@NotNull Direction var1) {
-         int var10000 = ((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b()) ? 1 : 0);
+         int var10000 = ((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b()) ? 1 : 0);
          short var10002 = 23905;
          short var10003 = -27406;
          Intrinsics.checkNotNullParameter(var1, "side");
          boolean var2 = (var10000 != 0);
 
          try {
-            var10000 = ((int[])lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl)[var1.ordinal()];
+            var10000 = lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[var1.ordinal()];
             if (!var2) {
                return var10000;
             } else {

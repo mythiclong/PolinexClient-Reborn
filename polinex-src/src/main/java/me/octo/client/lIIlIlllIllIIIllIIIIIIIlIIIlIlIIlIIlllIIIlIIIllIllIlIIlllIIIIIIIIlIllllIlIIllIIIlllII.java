@@ -22,7 +22,6 @@ import net.minecraft.util.Util;
 import org.jetbrains.annotations.NotNull;
 
 public final class lIIlIlllIllIIIllIIIIIIIlIIIlIlIIlIIlllIIIlIIIllIllIlIIlllIIIIIIIIlIllllIlIIllIIIlllII {
-   public static <T> T a(Object p0, Object p1) { return null; } // PX-FIX mr5
    @NotNull
    public static lIIlIlllIllIIIllIIIIIIIlIIIlIlIIlIIlllIIIlIIIllIllIlIIlllIIIIIIIIlIllllIlIIllIIIlllII IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -292,7 +291,9 @@ while (true) {
                      var10002 = -1891;
                      IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = IIIlIIIIlIlllllllllIlIIllIIIIIIIIIIIIlllIIIlIllIIIlIllIllIIIllIIIIlllIlIlIIllIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                         .a("chams/entity_cutout_no_cull", lIIlIlllIllIIIllIIIIIIIlIIIlIlIIlIIlllIIIlIIIllIllIlIIlllIIIIIIIIlIllllIlIIllIIIlllII::d);
-                     BiFunction var10 = Util.memoize((java.util.function.BiFunction)(lIIlIlllIllIIIllIIIIIIIlIIIlIlIIlIIlllIIIlIIIllIllIlIIlllIIIIIIIIlIllllIlIIllIIIlllII::a));
+                     BiFunction<Identifier, Boolean, RenderType> var10 = Util.memoize(
+                        (BiFunction<Identifier, Boolean, RenderType>)lIIlIlllIllIIIllIIIIIIIlIIIlIlIIlIIlllIIIlIIIllIllIlIIlllIIIIIIIIlIllllIlIIllIIIlllII::a
+                     );
                      var10002 = -31568;
                      short var42 = 375;
                      Intrinsics.checkNotNullExpressionValue(var10, "memoize(...)");

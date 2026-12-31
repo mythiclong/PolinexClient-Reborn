@@ -49,7 +49,7 @@ public final class IIIlIllllllIlIlIIIllIIllIllllllllIlIlIlllIlIlIIIIlIlllIlIlIIl
       Intrinsics.checkNotNullParameter(var1, "data");
       var10001 = 5642;
       var10002 = 22845;
-      var1.a("name", this.aj());
+      var1.a("name", (Object)this.aj());
    }
 
    @Override

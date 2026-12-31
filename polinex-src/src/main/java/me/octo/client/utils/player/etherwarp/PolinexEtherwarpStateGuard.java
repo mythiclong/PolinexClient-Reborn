@@ -25,63 +25,211 @@ public final class PolinexEtherwarpStateGuard {
    private PolinexEtherwarpStateGuard() {
    }
 
-   public static native void before(Object var0, Object var1);
+   public static void before(Object var0, Object var1) {
+      if (var0 == null || var1 == null) {
+         return;
+      }
 
-   public static native boolean after(Object var0, Object var1, boolean var2);
+      long var2 = System.currentTimeMillis();
+      synchronized (STATES) {
+         State var4 = STATES.computeIfAbsent(var0, PolinexEtherwarpStateGuard::lambda$before$0);
+         String var5 = snapshot(var0);
+         if (!var1.equals(var4.target)) {
+            if (var4.target != null) {
+               resetHandler(var0);
+               var5 = snapshot(var0);
+               log("target transition fully reset shared state: " + var4.target + " -> " + var1);
+            } else if (readBoolean(var0, PENDING_TELEPORT_FIELD)) {
+               writeBoolean(var0, PENDING_TELEPORT_FIELD, false);
+               var5 = snapshot(var0);
+               log("first target cleared stale pending-teleport latch: " + var1);
+            }
 
-   public static native void onInternalReset(Object var0);
+            var4.target = var1;
+            var4.snapshot = var5;
+            var4.startedAt = var2;
+            var4.lastProgressAt = var2;
+            var4.lastDebugAt = 0L;
+            var4.lastRecoveryAt = 0L;
+            var4.recoveries = 0;
+            var4.completed = false;
+            var4.forceFailure = false;
+            var4.completedAt = 0L;
+            log("target=" + var1 + " started; " + var5);
+            return;
+         }
 
-   private static native void resetHandler(Object var0);
+         if (!var5.equals(var4.snapshot)) {
+            var4.snapshot = var5;
+            var4.lastProgressAt = var2;
+         }
 
-   private static native void releaseSharedInputState();
+         if (var4.completed) {
+            if (var2 - var4.completedAt >= DEBUG_AFTER_MS) {
+               var4.startedAt = var2;
+               var4.lastProgressAt = var2;
+               var4.lastDebugAt = 0L;
+               var4.lastRecoveryAt = 0L;
+               var4.recoveries = 0;
+               var4.completed = false;
+               log("same target=" + var1 + " started a new etherwarp cycle");
+            }
+            return;
+         }
 
-   private static native void invokeSingletonNoArg(String var0, String var1);
+         long var6 = var2 - var4.lastProgressAt;
+         if (var6 >= STALL_RECOVERY_MS && var2 - var4.lastRecoveryAt >= RECOVERY_COOLDOWN_MS) {
+            log("STALL target=" + var1 + " idle=" + var6 + "ms; resetting state machine; " + var5);
+            var4.lastRecoveryAt = var2;
+            ++var4.recoveries;
+            resetHandler(var0);
+            var4.snapshot = snapshot(var0);
+            var4.lastProgressAt = var2;
+            if (var4.recoveries >= 3) {
+               var4.forceFailure = true;
+            }
+         } else if (var6 >= DEBUG_AFTER_MS && var2 - var4.lastDebugAt >= DEBUG_INTERVAL_MS) {
+            var4.lastDebugAt = var2;
+            log("waiting target=" + var1 + " elapsed=" + (var2 - var4.startedAt) + "ms idle=" + var6 + "ms; " + var5);
+         }
+      }
+   }
 
-   private static native String snapshot(Object var0);
+   public static boolean after(Object var0, Object var1, boolean var2) {
+      if (var0 == null || var1 == null) {
+         return var2;
+      }
+
+      long var3 = System.currentTimeMillis();
+      synchronized (STATES) {
+         State var5 = STATES.computeIfAbsent(var0, PolinexEtherwarpStateGuard::lambda$after$1);
+         String var6 = snapshot(var0);
+         if (!var6.equals(var5.snapshot)) {
+            var5.snapshot = var6;
+            var5.lastProgressAt = var3;
+         }
+
+         if (var2 && !var5.completed) {
+            log("target=" + var1 + " completed in " + (var3 - var5.startedAt) + "ms (recoveries=" + var5.recoveries + "); " + var6);
+            var5.completed = true;
+            var5.completedAt = var3;
+            resetHandler(var0);
+            var5.snapshot = snapshot(var0);
+         } else if (!var2 && var5.forceFailure) {
+            var5.forceFailure = false;
+            writeBoolean(var0, FAILURE_FIELD, true);
+            log("target=" + var1 + " exceeded recovery budget; marking failed so the macro can reselect");
+         } else if (readBoolean(var0, FAILURE_FIELD)) {
+            log("target=" + var1 + " marked failed; " + var6);
+         }
+
+         return var2;
+      }
+   }
+
+   public static void onInternalReset(Object var0) {
+      if (readBoolean(var0, PENDING_TELEPORT_FIELD)) {
+         // The caller writes the flag after this notification.
+         log("clearing stale pending-teleport flag during internal reset");
+      }
+   }
+
+   private static void resetHandler(Object var0) {
+      try {
+         java.lang.reflect.Method var1 = var0.getClass().getDeclaredMethod(RESET_METHOD);
+         var1.setAccessible(true);
+         var1.invoke(var0);
+         releaseSharedInputState();
+      } catch (ReflectiveOperationException var2) {
+         log("watchdog reset failed: " + var2.getClass().getSimpleName() + ": " + var2.getMessage());
+      }
+   }
+
+   private static void releaseSharedInputState() {
+      invokeSingletonNoArg("me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl", "p");
+      invokeSingletonNoArg("me.octo.client.utils.player.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll", "h");
+   }
+
+   private static void invokeSingletonNoArg(String var0, String var1) {
+      try {
+         Class<?> var2 = Class.forName(var0);
+         for (Field var3 : var2.getDeclaredFields()) {
+            if (java.lang.reflect.Modifier.isStatic(var3.getModifiers()) && var3.getType() == var2) {
+               var3.setAccessible(true);
+               Object var4 = var3.get(null);
+               if (var4 != null) {
+                  java.lang.reflect.Method var5 = var2.getDeclaredMethod(var1);
+                  var5.setAccessible(true);
+                  var5.invoke(var4);
+                  return;
+               }
+            }
+         }
+      } catch (ReflectiveOperationException | LinkageError var6) {
+         // An unavailable controller does not prevent the second release in the original.
+         return;
+      }
+   }
+
+   private static String snapshot(Object var0) {
+      try {
+         Access var1 = access(var0.getClass());
+         return "pendingTeleport=" + var1.pendingTeleport.getBoolean(var0)
+            + ", lastPos=" + compact(var1.lastPlayerPosition.get(var0))
+            + ", cachedAim=" + compact(var1.cachedAim.get(var0))
+            + ", teleportOrigin=" + compact(var1.teleportOrigin.get(var0))
+            + ", auxiliaryAim=" + compact(var1.auxiliaryAim.get(var0))
+            + ", moveStep=" + var1.moveStep.getInt(var0)
+            + ", sideStep=" + var1.sideStep.getInt(var0)
+            + ", retries=" + var1.retries.getInt(var0)
+            + ", failed=" + var1.failure.getBoolean(var0);
+      } catch (ReflectiveOperationException | RuntimeException var2) {
+         return "snapshotUnavailable=" + var2.getClass().getSimpleName();
+      }
+   }
 
    private static String compact(Object var0) {
-      return String.valueOf(var0);
+      String var1 = String.valueOf(var0);
+      return var1.length() > 96 ? var1.substring(0, 93) + "..." : var1;
    }
 
    private static boolean readBoolean(Object var0, String var1) {
       try {
-         Field var2 = field0(var0.getClass(), var1);
-         return var2 != null && var2.getType() == boolean.class && var2.getBoolean(var0);
-      } catch (Throwable var3) {
+         return field(var0.getClass(), var1).getBoolean(var0);
+      } catch (ReflectiveOperationException | RuntimeException var2) {
          return false;
       }
    }
 
-   private static Field field0(Class<?> var0, String var1) {
-      for (Class<?> var2 = var0; var2 != null; var2 = var2.getSuperclass()) {
-         try {
-            Field var3 = var2.getDeclaredField(var1);
-            var3.setAccessible(true);
-            return var3;
-         } catch (NoSuchFieldException var4) {
-         }
-      }
-
-      return null;
-   }
-
    private static void writeBoolean(Object var0, String var1, boolean var2) {
       try {
-         Field var3 = field0(var0.getClass(), var1);
-         if (var3 == null) {
-            return;
-         }
-
-         if (var3.getType() == boolean.class) {
-            var3.setBoolean(var0, var2);
-         } else if (var3.getType() == Boolean.class) {
-            var3.set(var0, var2);
-         }
-      } catch (Throwable var4) {
+         field(var0.getClass(), var1).setBoolean(var0, var2);
+      } catch (ReflectiveOperationException | RuntimeException var3) {
+         // Absent and non-primitive fields remain untouched.
+         return;
       }
    }
 
-   private static native PolinexEtherwarpStateGuard.Access access(Class<?> var0) throws ReflectiveOperationException;
+   private static Access access(Class<?> var0) throws ReflectiveOperationException {
+      synchronized (ACCESS) {
+         Access var1 = ACCESS.get(var0);
+         if (var1 == null) {
+            var1 = new Access(
+               field(var0, PENDING_TELEPORT_FIELD),
+               field(var0, LAST_PLAYER_POSITION_FIELD),
+               field(var0, CACHED_AIM_FIELD),
+               field(var0, TELEPORT_ORIGIN_FIELD),
+               field(var0, AUXILIARY_AIM_FIELD),
+               field(var0, MOVE_STEP_FIELD),
+               field(var0, SIDE_STEP_FIELD),
+               field(var0, RETRY_FIELD),
+               field(var0, FAILURE_FIELD)
+            );
+            ACCESS.put(var0, var1);
+         }
+         return var1;
+      }
+   }
 
    private static Field field(Class<?> var0, String var1) throws NoSuchFieldException {
       Field var2 = var0.getDeclaredField(var1);
@@ -93,16 +241,24 @@ public final class PolinexEtherwarpStateGuard {
       System.out.println("[PNX Etherwarp Debug] " + var0);
    }
 
-   private static PolinexEtherwarpStateGuard.State lambda$before$0(Object var0) {
-      return (PolinexEtherwarpStateGuard.State)var0;
+   private static State lambda$before$0(Object var0) {
+      return new State();
    }
 
-   private static PolinexEtherwarpStateGuard.State lambda$after$1(Object var0) {
-      return (PolinexEtherwarpStateGuard.State)var0;
+   private static State lambda$after$1(Object var0) {
+      return new State();
+   }
+
+   static void $jnicClinit() {
+      STATES = new java.util.WeakHashMap<>();
+      ACCESS = new java.util.WeakHashMap<>();
+   }
+
+   public static void $jnicLoader() {
+      JNICLoader.init();
    }
 
    static {
-      JNICLoader.init();
       $jnicLoader();
       $jnicClinit();
    }
@@ -118,39 +274,12 @@ public final class PolinexEtherwarpStateGuard {
       Field retries,
       Field failure
    ) {
-      @Override
-      public final String toString() { return null; }
-
-      @Override
-      public final int hashCode() { return 0; }
-
-      @Override
-      public final boolean equals(Object var1) { return false; }
-
-      public Field pendingTeleport() { return null; }
-
-      public Field lastPlayerPosition() { return null; }
-
-      public Field cachedAim() { return null; }
-
-      public Field teleportOrigin() { return null; }
-
-      public Field auxiliaryAim() { return null; }
-
-      public Field moveStep() { return null; }
-
-      public Field sideStep() { return null; }
-
-      public Field retries() { return null; }
-
-      public Field failure() { return null; }
+      public static void $jnicLoader() {
+         JNICLoader.init();
+      }
 
       static {
-         JNICLoader.init();
          $jnicLoader();
-      }
-      // jar: public static native void $jnicLoader(); (jnic-injected; native is illegal in a record)
-      public static void $jnicLoader() {
       }
    }
 
@@ -166,12 +295,4 @@ public final class PolinexEtherwarpStateGuard {
       boolean forceFailure;
       long completedAt;
    }
-
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicClinit() {
-    }
-
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicLoader() {
-    }
 }

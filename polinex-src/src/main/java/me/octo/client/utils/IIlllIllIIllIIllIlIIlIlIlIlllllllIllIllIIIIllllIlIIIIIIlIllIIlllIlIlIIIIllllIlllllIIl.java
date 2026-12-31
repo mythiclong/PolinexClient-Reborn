@@ -18,10 +18,12 @@ import me.octo.client.events.impl.llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIl
 
 public final class IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl
    extends lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll {
-   public static int[] IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX missing field v2
-   
    public static me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI a(me.octo.client.utils.IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl var0, me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var1, int var2, int var3, java.lang.Object var4) {
-      if ((var3 & 2) != 0) {
+      String guard = lIIIllIIIllllIIllIlIlIlIllIIlIlllIIlIllIllIIlIlIIlIIIIlIIlIlIIlllIIlIIlIIlllIIlIllllI.c();
+      int bit = var3 & 2;
+      if (guard == null) {
+         var2 = bit;
+      } else if (bit != 0) {
          var2 = 1000;
       }
 
@@ -58,8 +60,9 @@ public final class IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllII
                return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-360.0d, 80.0d, -430.5d), "/warp isle");
             }
             case lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl -> {
-               Intrinsics.checkNotNullExpressionValue(net.minecraft.world.phys.Vec3.ZERO, "ZERO");
-               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, net.minecraft.world.phys.Vec3.ZERO, "/warp ch");
+               net.minecraft.world.phys.Vec3 zero = net.minecraft.world.phys.Vec3.ZERO;
+               Intrinsics.checkNotNullExpressionValue(zero, "ZERO");
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, zero, "/warp ch");
             }
             case IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII -> {
                return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-50.0d, 78.0d, 0), "/warp jerry");
@@ -74,8 +77,9 @@ public final class IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllII
                return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-49.0d, 122.0d, 69.0d), "/warp rift");
             }
             case IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII -> {
-               Intrinsics.checkNotNullExpressionValue(net.minecraft.world.phys.Vec3.ZERO, "ZERO");
-               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, net.minecraft.world.phys.Vec3.ZERO, "/skyblock");
+               net.minecraft.world.phys.Vec3 zero = net.minecraft.world.phys.Vec3.ZERO;
+               Intrinsics.checkNotNullExpressionValue(zero, "ZERO");
+               return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, zero, "/skyblock");
             }
             case IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll -> {
                return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, var2, new net.minecraft.world.phys.Vec3(-12.5d, 74.0d, -10.5d), "/warp bayou");
@@ -97,13 +101,34 @@ public final class IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllII
             }
          }
       }
-      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("The location:" + var1.name() + " isn't registered!");
-      Intrinsics.checkNotNullExpressionValue(net.minecraft.world.phys.Vec3.ZERO, "ZERO");
-      return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, Integer.MAX_VALUE, net.minecraft.world.phys.Vec3.ZERO, "/warp hub");
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("The location: " + var1.name() + " isn't registered!");
+      net.minecraft.world.phys.Vec3 zero = net.minecraft.world.phys.Vec3.ZERO;
+      Intrinsics.checkNotNullExpressionValue(zero, "ZERO");
+      return new me.octo.client.lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI(var1, Integer.MAX_VALUE, zero, "/warp hub");
    }
-   public java.lang.String b(me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var1) {
-      return null; // PX-FIX PHASE-A-DEVIATION: jar body is an enum->String obfuscated tableswitch (1..14) of decrypted string constants; signature restored, body left as a placeholder
+
+   @NotNull
+   public final String b(@NotNull IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI location) {
+      Intrinsics.checkNotNullParameter(location, "location");
+      return switch (location.ordinal()) {
+         case 3 -> "Hub";
+         case 14 -> "Dwarven Mines";
+         case 16 -> "Dwarven Camp";
+         case 6 -> "Galatea";
+         case 7 -> "Park";
+         case 21 -> "The End";
+         case 12 -> "Crystal Hollows";
+         case 18 -> "Garden";
+         case 17 -> "Mineshaft";
+         case 20 -> "Crimson Isle";
+         case 27 -> "The Rift";
+         case 23 -> "Mushroom Desert";
+         case 28 -> "Trapper Den";
+         case 29 -> "Lotus Atoll";
+         default -> "Limbo";
+      };
    }
+
    public final String c(IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI location) {
       // PX-RESTORE R2028: original c(location) and its 31-entry enum switch table.
       Intrinsics.checkNotNullParameter(location, "location");
@@ -142,8 +167,27 @@ public final class IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllII
          default -> throw new NoWhenBranchMatchedException();
       };
    }
-   public java.lang.String d(me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var1) {
-      return null; // PX-FIX PHASE-A-DEVIATION: jar body is an enum->String obfuscated lookupswitch (14 cases) of decrypted string constants; signature restored, body left as a placeholder
+
+   @NotNull
+   public final String d(@NotNull IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI location) {
+      Intrinsics.checkNotNullParameter(location, "location");
+      return switch (location.ordinal()) {
+         case 3 -> "The Hub";
+         case 14 -> "The Dwarven Mines";
+         case 16 -> "The Dwarven Camp";
+         case 6 -> "The Galatea";
+         case 7 -> "The Park";
+         case 21 -> "The End";
+         case 12 -> "Crystal Hollows";
+         case 13 -> "Crystal Nucleus";
+         case 18 -> "The Garden";
+         case 25 -> "Backwater Bayou";
+         case 17 -> "Mineshaft";
+         case 20 -> "The Crimson Isle";
+         case 27 -> "The Rift";
+         case 29 -> "Lotus Atoll";
+         default -> "Limbo";
+      };
    }
 
    @NotNull
@@ -308,7 +352,11 @@ public final class IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllII
 
    @NotNull
    public final me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI a(@NotNull String param1) {
+      String gate = lIIIllIIIllllIIllIlIlIlIllIIlIlllIIlIllIllIIlIlIIlIIIIlIIlIlIIlllIIlIIlIIlllIIlIllllI.c();
       Intrinsics.checkNotNullParameter(param1, "name");
+      if (gate == null) {
+         return IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      }
       var var3 = this.a().player;
       if (var3 == null) {
          return me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -350,10 +398,10 @@ public final class IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllII
             return me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.w().z > -320.0 ? me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll : me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl;
          }
          case "Dwarven Mines":
-            if (me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.w().z >= 191.0 || me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.w().y >= 180.0) {
-               return me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
+            if (IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.w().z > 191.0 && IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.w().y < 180.0) {
+               return IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
             }
-            return me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
+            return IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
          case "Mineshaft":
             return me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl;
          case "The Rift":

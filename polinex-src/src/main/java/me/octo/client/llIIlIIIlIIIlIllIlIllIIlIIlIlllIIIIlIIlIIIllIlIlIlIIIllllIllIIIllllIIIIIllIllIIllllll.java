@@ -53,16 +53,16 @@ public final class llIIlIIIlIIIlIllIlIllIIlIIlIlllIIIIlIIlIIIllIlIlIlIIIllllIllI
          long var2 = System.currentTimeMillis() - this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
          long var10000 = var2;
          if (var1 == null) {
-            if (var2 >= (Long)((me.octo.client.PXDyn)(Object)(IIlIlllIIIIIlIIIIIIIIlllIIlllIIIIllllIIIlllIlIlIIllIlllIllIIIlIIIlIllIIIlIIllIIIIlIIl.g())).O()) {
+            if (var2 >= (long)IIlIlllIIIIIlIIIIIIIIlllIIlllIIIIllllIIIlllIlIlIIllIlllIllIIIlIIIlIllIIIlIIllIIIIlIIl.g().O()) {
                return IIlIlllIIIIIlIIIIIIIIlllIIlllIIIIllllIIIlllIlIlIIllIlllIllIIIlIIIlIllIIIlIIllIIIIlIIl.a().q();
             }
 
             var10000 = var2;
          }
 
-         float var4 = (float)var10000 / (Float)((me.octo.client.PXDyn)(Object)(IIlIlllIIIIIlIIIIIIIIlllIIlllIIIIllllIIIlllIlIlIIllIlllIllIIIlIIIlIllIIIlIIllIIIIlIIl.g())).O();
+         float var4 = (float)var10000 / (float)IIlIlllIIIIIlIIIIIIIIlllIIlllIIIIllllIIIlllIlIlIIllIlllIllIIIlIIIlIllIIIlIIllIIIIlIIl.g().O();
          return this.a(
-            ((me.octo.client.PXDyn)(Object)(IIlIlllIIIIIlIIIIIIIIlllIIlllIIIIllllIIIlllIlIlIIllIlllIllIIIlIIIlIllIIIlIIllIIIIlIIl.h())).q(),
+            IIlIlllIIIIIlIIIIIIIIlllIIlllIIIIllllIIIlllIlIlIIllIlllIllIIIlIIIlIllIIIlIIllIIIIlIIl.h().q(),
             IIlIlllIIIIIlIIIIIIIIlllIIlllIIIIllllIIIlllIlIlIIllIlllIllIIIlIIIlIllIIIlIIllIIIIlIIl.a().q(),
             this.a(var4)
          );

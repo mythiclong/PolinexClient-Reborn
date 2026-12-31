@@ -115,9 +115,7 @@ public final class lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllI
          if ((var0 += var1) >= var4) {
             f = var5;
             g = new String[3];
-            lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = new lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
-               (Object[]) null
-            );
+            lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = new lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll((kotlin.jvm.internal.DefaultConstructorMarker)null);
             lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = new lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl();
             break pxClinit;
          }
@@ -429,9 +427,6 @@ public final class lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllI
       this();
    }
 
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
 
       private static String IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       private static String[] a;
@@ -501,7 +496,7 @@ public final class lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllI
             }
 
             try {
-               var10000 = ((me.octo.client.PXDyn)(Object)(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.c())).al();
+               var10000 = llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.c().al();
             } catch (NoWhenBranchMatchedException var5) {
                throw (RuntimeException)a(var5);
             }
@@ -523,7 +518,7 @@ public final class lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllI
       }
 
       public final boolean c() {
-         return ((me.octo.client.PXDyn)(Object)(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.e())).al();
+         return llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.e().al();
       }
 
       private final llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll d() {
@@ -549,397 +544,89 @@ public final class lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllI
       }
 
       public final int i() {
-         return this.d().a(((String)((me.octo.client.PXDyn)(Object)(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.d())).q())).o();
+         return this.d().a(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.d().q()).o();
       }
 
       public final int j() {
-         return this.e().a(((String)((me.octo.client.PXDyn)(Object)(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.d())).q())).o();
+         return this.e().a(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.d().q()).o();
       }
 
       @NotNull
       public final llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll k() {
-         return this.d().e().a(((String)((me.octo.client.PXDyn)(Object)(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.f())).q()));
+         return this.d().e().a(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.f().q());
       }
 
       public final float a(double var1) {
          float var3 = RangesKt.coerceAtLeast((float)var1, 1.0F);
-
-         try {
-            switch (((me.octo.client.PXDyn)(Object)(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.g())).<Integer>z()) {
-               case 0:
-                  return RangesKt.coerceIn(((me.octo.client.PXDyn)(Object)(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.h())).<Float>q() * 16.0F, 4.0F, 120.0F);
-               case 1:
-                  return RangesKt.coerceIn(
-                     12.0F + var3 * (Float)0.6F * ((me.octo.client.PXDyn)(Object)(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.i())).<Float>q(), 10.0F, 140.0F
-                  );
-            }
-         } catch (NoWhenBranchMatchedException var4) {
-            throw (RuntimeException)a(var4);
-         }
-
-         return RangesKt.coerceIn(((me.octo.client.PXDyn)(Object)(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.j())).<Float>q() * 260.0F / var3, 3.0F, 140.0F);
+         return switch (llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.g().z()) {
+            case 0 -> RangesKt.coerceIn(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.h().q() * 16.0F, 4.0F, 120.0F);
+            case 1 -> RangesKt.coerceIn(12.0F + var3 * 0.6F * llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.i().q(), 10.0F, 140.0F);
+            default -> RangesKt.coerceIn(llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.j().q() * 260.0F / var3, 3.0F, 140.0F);
+         };
       }
 
       public final void a(@NotNull PoseStack param1, @NotNull List<? extends Vec3> param2, int param3) {
-         // $VF: Couldn't be decompiled
-         // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-         //
-         // Bytecode:
-         // 000: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l ()Ljava/lang/String;
-         // 003: aload 1
-         // 004: sipush 7472
-         // 007: sipush -32552
-         // 00a: pop2
-         // 00b: ldc "matrices"
-         // 00d: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-         // 010: astore 4
-         // 012: aload 2
-         // 013: sipush 7474
-         // 016: sipush -29827
-         // 019: pop2
-         // 01a: ldc "path"
-         // 01c: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-         // 01f: aload 0
-         // 020: invokevirtual me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b ()Z
-         // 023: aload 4
-         // 025: ifnonnull 03f
-         // 028: ifeq 04f
-         // 02b: goto 032
-         // 02e: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 031: athrow
-         // 032: aload 2
-         // 033: invokeinterface java/util/List.size ()I 1
-         // 038: goto 03f
-         // 03b: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 03e: athrow
-         // 03f: aload 4
-         // 041: ifnonnull 058
-         // 044: bipush 2
-         // 045: if_icmpge 054
-         // 048: goto 04f
-         // 04b: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 04e: athrow
-         // 04f: return
-         // 050: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 053: athrow
-         // 054: aload 0
-         // 055: invokevirtual me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.i ()I
-         // 058: istore 5
-         // 05a: aload 0
-         // 05b: invokevirtual me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j ()I
-         // 05e: istore 6
-         // 060: aload 1
-         // 061: astore 7
-         // 063: getstatic me/octo/client/utils/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lnet/minecraft/client/Minecraft;
-         // 066: invokevirtual net/minecraft/client/Minecraft.getMainRenderTarget ()Lcom/mojang/blaze3d/pipeline/RenderTarget;
-         // 069: dup
-         // 06a: sipush 7473
-         // 06d: sipush 4829
-         // 070: pop2
-         // 071: ldc "getMainRenderTarget(...)"
-         // 073: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-         // 076: astore 8
-         // 078: getstatic me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-         // 07b: astore 9
-         // 07d: getstatic me/octo/client/utils/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lnet/minecraft/client/Minecraft;
-         // 080: getfield net/minecraft/client/Minecraft.gameRenderer Lnet/minecraft/client/renderer/GameRenderer;
-         // 083: invokevirtual net/minecraft/client/renderer/GameRenderer.getMainCamera ()Lnet/minecraft/client/Camera;
-         // 086: dup
-         // 087: sipush 7475
-         // 08a: sipush 18769
-         // 08d: pop2
-         // 08e: ldc "getMainCamera(...)"
-         // 090: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-         // 093: astore 10
-         // 095: bipush 0
-         // 096: istore 11
-         // 098: sipush 2848
-         // 09b: invokestatic org/lwjgl/opengl/GL11C.glEnable (I)V
-         // 09e: getstatic me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-         // 0a1: aload 8
-         // 0a3: aload 7
-         // 0a5: aload 10
-         // 0a7: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b (Lcom/mojang/blaze3d/pipeline/RenderTarget;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;)Lme/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI;
-         // 0aa: astore 12
-         // 0ac: nop
-         // 0ad: aload 9
-         // 0af: getstatic me/octo/client/lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl [I
-         // 0b2: swap
-         // 0b3: invokevirtual me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.ordinal ()I
-         // 0b6: iaload
-         // 0b7: tableswitch 565 1 2 21 293
-         // 0cc: aload 12
-         // 0ce: astore 13
-         // 0d0: bipush 0
-         // 0d1: istore 14
-         // 0d3: aload 13
-         // 0d5: astore 15
-         // 0d7: getstatic me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-         // 0da: astore 16
-         // 0dc: bipush 0
-         // 0dd: istore 17
-         // 0df: aload 15
-         // 0e1: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.d ()Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-         // 0e4: astore 18
-         // 0e6: aload 15
-         // 0e8: aload 16
-         // 0ea: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-         // 0ed: nop
-         // 0ee: aload 15
-         // 0f0: astore 19
-         // 0f2: bipush 0
-         // 0f3: istore 20
-         // 0f5: aload 2
-         // 0f6: invokeinterface java/util/List.size ()I 1
-         // 0fb: sipush 10000
-         // 0fe: invokestatic kotlin/ranges/RangesKt.coerceAtMost (II)I
-         // 101: istore 21
-         // 103: bipush 0
-         // 104: istore 22
-         // 106: iload 21
-         // 108: bipush 1
-         // 109: isub
-         // 10a: istore 23
-         // 10c: iload 22
-         // 10e: iload 23
-         // 110: if_icmpge 1bd
-         // 113: aload 4
-         // 115: ifnonnull 1c6
-         // 118: aload 2
-         // 119: iload 22
-         // 11b: invokestatic kotlin/collections/CollectionsKt.getOrNull (Ljava/util/List;I)Ljava/lang/Object;
-         // 11e: checkcast net/minecraft/world/phys/Vec3
-         // 121: dup
-         // 122: ifnonnull 134
-         // 125: goto 12c
-         // 128: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 12b: athrow
-         // 12c: pop
-         // 12d: goto 1b5
-         // 130: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 133: athrow
-         // 134: astore 24
-         // 136: aload 4
-         // 138: ifnonnull 159
-         // 13b: aload 2
-         // 13c: iload 22
-         // 13e: bipush 1
-         // 13f: iadd
-         // 140: invokestatic kotlin/collections/CollectionsKt.getOrNull (Ljava/util/List;I)Ljava/lang/Object;
-         // 143: checkcast net/minecraft/world/phys/Vec3
-         // 146: dup
-         // 147: ifnonnull 15c
-         // 14a: goto 151
-         // 14d: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 150: athrow
-         // 151: pop
-         // 152: goto 159
-         // 155: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 158: athrow
-         // 159: goto 1b5
-         // 15c: astore 25
-         // 15e: aload 4
-         // 160: ifnonnull 1b8
-         // 163: aload 24
-         // 165: invokestatic me/octo/client/llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.b (Lnet/minecraft/world/phys/Vec3;)Z
-         // 168: ifeq 1b5
-         // 16b: goto 172
-         // 16e: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 171: athrow
-         // 172: aload 25
-         // 174: invokestatic me/octo/client/llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.b (Lnet/minecraft/world/phys/Vec3;)Z
-         // 177: ifne 188
-         // 17a: goto 181
-         // 17d: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 180: athrow
-         // 181: goto 1b5
-         // 184: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 187: athrow
-         // 188: aload 19
-         // 18a: aload 24
-         // 18c: aload 25
-         // 18e: iload 22
-         // 190: aload 4
-         // 192: ifnonnull 1a9
-         // 195: iload 3
-         // 196: if_icmpne 1ac
-         // 199: goto 1a0
-         // 19c: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 19f: athrow
-         // 1a0: iload 6
-         // 1a2: goto 1a9
-         // 1a5: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 1a8: athrow
-         // 1a9: goto 1ae
-         // 1ac: iload 5
-         // 1ae: ldc_w 5.0
-         // 1b1: bipush 1
-         // 1b2: invokestatic me/octo/client/lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.a (Lme/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;IFZ)V
-         // 1b5: iinc 22 1
-         // 1b8: aload 4
-         // 1ba: ifnull 10c
-         // 1bd: nop
-         // 1be: nop
-         // 1bf: aload 15
-         // 1c1: aload 18
-         // 1c3: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-         // 1c6: goto 1d5
-         // 1c9: astore 26
-         // 1cb: aload 15
-         // 1cd: aload 18
-         // 1cf: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-         // 1d2: aload 26
-         // 1d4: athrow
-         // 1d5: nop
-         // 1d6: nop
-         // 1d7: aload 4
-         // 1d9: ifnull 2f8
-         // 1dc: aload 12
-         // 1de: astore 13
-         // 1e0: bipush 0
-         // 1e1: istore 14
-         // 1e3: aload 13
-         // 1e5: astore 15
-         // 1e7: getstatic me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-         // 1ea: astore 16
-         // 1ec: bipush 0
-         // 1ed: istore 17
-         // 1ef: aload 15
-         // 1f1: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.d ()Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-         // 1f4: astore 18
-         // 1f6: aload 15
-         // 1f8: aload 16
-         // 1fa: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-         // 1fd: nop
-         // 1fe: aload 15
-         // 200: astore 19
-         // 202: bipush 0
-         // 203: istore 20
-         // 205: aload 2
-         // 206: invokeinterface java/util/List.size ()I 1
-         // 20b: sipush 10000
-         // 20e: invokestatic kotlin/ranges/RangesKt.coerceAtMost (II)I
-         // 211: istore 21
-         // 213: bipush 0
-         // 214: istore 22
-         // 216: iload 21
-         // 218: bipush 1
-         // 219: isub
-         // 21a: istore 23
-         // 21c: iload 22
-         // 21e: iload 23
-         // 220: if_icmpge 2cd
-         // 223: aload 4
-         // 225: ifnonnull 2d6
-         // 228: aload 2
-         // 229: iload 22
-         // 22b: invokestatic kotlin/collections/CollectionsKt.getOrNull (Ljava/util/List;I)Ljava/lang/Object;
-         // 22e: checkcast net/minecraft/world/phys/Vec3
-         // 231: dup
-         // 232: ifnonnull 244
-         // 235: goto 23c
-         // 238: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 23b: athrow
-         // 23c: pop
-         // 23d: goto 2c5
-         // 240: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 243: athrow
-         // 244: astore 24
-         // 246: aload 4
-         // 248: ifnonnull 269
-         // 24b: aload 2
-         // 24c: iload 22
-         // 24e: bipush 1
-         // 24f: iadd
-         // 250: invokestatic kotlin/collections/CollectionsKt.getOrNull (Ljava/util/List;I)Ljava/lang/Object;
-         // 253: checkcast net/minecraft/world/phys/Vec3
-         // 256: dup
-         // 257: ifnonnull 26c
-         // 25a: goto 261
-         // 25d: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 260: athrow
-         // 261: pop
-         // 262: goto 269
-         // 265: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 268: athrow
-         // 269: goto 2c5
-         // 26c: astore 25
-         // 26e: aload 4
-         // 270: ifnonnull 2c8
-         // 273: aload 24
-         // 275: invokestatic me/octo/client/llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.b (Lnet/minecraft/world/phys/Vec3;)Z
-         // 278: ifeq 2c5
-         // 27b: goto 282
-         // 27e: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 281: athrow
-         // 282: aload 25
-         // 284: invokestatic me/octo/client/llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.b (Lnet/minecraft/world/phys/Vec3;)Z
-         // 287: ifne 298
-         // 28a: goto 291
-         // 28d: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 290: athrow
-         // 291: goto 2c5
-         // 294: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 297: athrow
-         // 298: aload 19
-         // 29a: aload 24
-         // 29c: aload 25
-         // 29e: iload 22
-         // 2a0: aload 4
-         // 2a2: ifnonnull 2b9
-         // 2a5: iload 3
-         // 2a6: if_icmpne 2bc
-         // 2a9: goto 2b0
-         // 2ac: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 2af: athrow
-         // 2b0: iload 6
-         // 2b2: goto 2b9
-         // 2b5: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 2b8: athrow
-         // 2b9: goto 2be
-         // 2bc: iload 5
-         // 2be: ldc_w 5.0
-         // 2c1: bipush 1
-         // 2c2: invokestatic me/octo/client/lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.a (Lme/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;IFZ)V
-         // 2c5: iinc 22 1
-         // 2c8: aload 4
-         // 2ca: ifnull 21c
-         // 2cd: nop
-         // 2ce: nop
-         // 2cf: aload 15
-         // 2d1: aload 18
-         // 2d3: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-         // 2d6: goto 2e5
-         // 2d9: astore 26
-         // 2db: aload 15
-         // 2dd: aload 18
-         // 2df: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-         // 2e2: aload 26
-         // 2e4: athrow
-         // 2e5: nop
-         // 2e6: nop
-         // 2e7: aload 4
-         // 2e9: ifnull 2f8
-         // 2ec: new kotlin/NoWhenBranchMatchedException
-         // 2ef: dup
-         // 2f0: invokespecial kotlin/NoWhenBranchMatchedException.<init> ()V
-         // 2f3: athrow
-         // 2f4: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 2f7: athrow
-         // 2f8: aload 12
-         // 2fa: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.f ()V
-         // 2fd: sipush 2848
-         // 300: invokestatic org/lwjgl/opengl/GL11C.glDisable (I)V
-         // 303: goto 316
-         // 306: astore 27
-         // 308: aload 12
-         // 30a: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.f ()V
-         // 30d: sipush 2848
-         // 310: invokestatic org/lwjgl/opengl/GL11C.glDisable (I)V
-         // 313: aload 27
-         // 315: athrow
-         // 316: nop
-         // 317: return
+         String var4 = l();
+         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(param1, "matrices");
+         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(param2, "path");
+         boolean active = this.b();
+         if (var4 == null && (!active || param2.size() < 2)) {
+            return;
+         }
+         int var5 = var4 == null ? this.i() : (active ? 1 : 0);
+         int var6 = this.j();
+         var var8 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.getMainRenderTarget();
+         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(var8, "getMainRenderTarget(...)");
+         IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var9 = IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         var var10 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.gameRenderer.getMainCamera();
+         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(var10, "getMainCamera(...)");
+
+         org.lwjgl.opengl.GL11C.glEnable(2848);
+         IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var12 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var8, param1, var10);
+         try {
+            int pass = switch (var9.ordinal()) {
+               case 1 -> 1;
+               case 0 -> 2;
+               default -> throw new NoWhenBranchMatchedException();
+            };
+            while (true) {
+               IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl mode = pass == 1 ? IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII : IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+               IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl previous = var12.d();
+               var12.a(mode);
+               boolean restore = true;
+               try {
+                  int limit = RangesKt.coerceAtMost(param2.size(), 10000);
+                  for (int index = 0; index < limit - 1; index++) {
+                     if (var4 != null) {
+                        restore = false;
+                        break;
+                     }
+                     Vec3 from = kotlin.collections.CollectionsKt.getOrNull(param2, index);
+                     if (from == null) {
+                        continue;
+                     }
+                     Vec3 to = kotlin.collections.CollectionsKt.getOrNull(param2, index + 1);
+                     if (to != null && llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.b(from) && llllllIIlllIlIIIlIIIlIIIIlllIllIlIllIlIIIIllIllIlIllIlIlIllllIllIIllIlIlIllllIlIIIllI.b(to)) {
+                        lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.a(var12, from, to, index == param3 ? var6 : var5, 5.0F, true);
+                     }
+                  }
+               } finally {
+                  if (restore) {
+                     var12.a(previous);
+                  }
+               }
+               if (var4 == null) {
+                  break;
+               }
+               if (pass == 2) {
+                  throw new NoWhenBranchMatchedException();
+               }
+               pass = 2;
+            }
+         } finally {
+            var12.f();
+            org.lwjgl.opengl.GL11C.glDisable(2848);
+         }
       }
 
       public final void a(
@@ -947,126 +634,27 @@ public final class lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllI
          int param2,
          @Nullable IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI param3
       ) {
-         // $VF: Couldn't be decompiled
-         // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-         // java.lang.RuntimeException: parsing failure!
-         //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-         //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-         //
-         // Bytecode:
-         // 00: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l ()Ljava/lang/String;
-         // 03: aload 1
-         // 04: sipush 7478
-         // 07: sipush 15993
-         // 0a: pop2
-         // 0b: ldc_w "waypoints"
-         // 0e: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-         // 11: astore 4
-         // 13: getstatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl Lme/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl;
-         // 16: invokevirtual me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.aA ()Z
-         // 19: ifne 21
-         // 1c: return
-         // 1d: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 20: athrow
-         // 21: new me/octo/client/llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll
-         // 24: dup
-         // 25: aload 0
-         // 26: invokevirtual me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.f ()I
-         // 29: invokespecial me/octo/client/llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.<init> (I)V
-         // 2c: astore 5
-         // 2e: new me/octo/client/llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll
-         // 31: dup
-         // 32: aload 0
-         // 33: invokevirtual me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h ()I
-         // 36: invokespecial me/octo/client/llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.<init> (I)V
-         // 39: astore 6
-         // 3b: aload 1
-         // 3c: checkcast java/lang/Iterable
-         // 3f: astore 7
-         // 41: bipush 0
-         // 42: istore 8
-         // 44: bipush 0
-         // 45: istore 9
-         // 47: aload 7
-         // 49: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-         // 4e: astore 10
-         // 50: aload 10
-         // 52: invokeinterface java/util/Iterator.hasNext ()Z 1
-         // 57: ifeq f6
-         // 5a: aload 10
-         // 5c: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-         // 61: astore 11
-         // 63: iload 9
-         // 65: iinc 9 1
-         // 68: istore 12
-         // 6a: aload 4
-         // 6c: ifnonnull f7
-         // 6f: iload 12
-         // 71: aload 4
-         // 73: ifnonnull 8c
-         // 76: goto 7d
-         // 79: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 7c: athrow
-         // 7d: ifge 8a
-         // 80: goto 87
-         // 83: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // 86: athrow
-         // 87: invokestatic kotlin/collections/CollectionsKt.throwIndexOverflow ()V
-         // 8a: iload 12
-         // 8c: aload 11
-         // 8e: checkcast me/octo/client/IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll
-         // 91: astore 13
-         // 93: istore 14
-         // 95: bipush 0
-         // 96: istore 15
-         // 98: aload 3
-         // 99: aload 4
-         // 9b: ifnonnull c0
-         // 9e: ifnull c4
-         // a1: goto a8
-         // a4: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // a7: athrow
-         // a8: aload 13
-         // aa: aload 4
-         // ac: ifnonnull cd
-         // af: goto b6
-         // b2: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // b5: athrow
-         // b6: invokevirtual me/octo/client/IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll.b ()Lme/octo/client/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI;
-         // b9: goto c0
-         // bc: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // bf: athrow
-         // c0: aload 3
-         // c1: if_acmpne f0
-         // c4: aload 13
-         // c6: goto cd
-         // c9: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // cc: athrow
-         // cd: invokevirtual me/octo/client/IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll.a ()Lnet/minecraft/core/BlockPos;
-         // d0: iload 14
-         // d2: iload 2
-         // d3: if_icmpne df
-         // d6: aload 6
-         // d8: goto e1
-         // db: invokestatic me/octo/client/lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-         // de: athrow
-         // df: aload 5
-         // e1: aconst_null
-         // e2: fconst_0
-         // e3: aconst_null
-         // e4: aconst_null
-         // e5: fconst_0
-         // e6: bipush 0
-         // e7: fconst_0
-         // e8: sipush 508
-         // eb: aconst_null
-         // ec: invokestatic me/octo/client/IIIIIlIllIlllIlllIIIIlIIIIlIllllIIllIIIIIlllIllIllllIIllllIllllllIIIIIlIlIlIIlIlIIIll.a (Lnet/minecraft/core/BlockPos;Lme/octo/client/llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll;Lme/octo/client/llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll;FLme/octo/client/llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll;Lme/octo/client/llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll;FZFILjava/lang/Object;)V
-         // ef: nop
-         // f0: nop
-         // f1: aload 4
-         // f3: ifnull 50
-         // f6: nop
-         // f7: return
+         String var4 = l();
+         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(param1, "waypoints");
+         if (!lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.aA()) {
+            return;
+         }
+         llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll normal = new llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(this.f());
+         llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll selected = new llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(this.h());
+         int index = 0;
+         for (Object point : param1) {
+            int current = index++;
+            if (var4 != null) {
+               return;
+            }
+            if (current < 0) {
+               kotlin.collections.CollectionsKt.throwIndexOverflow();
+            }
+            IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll waypoint = (IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll)point;
+            if (param3 == null || waypoint.b() == param3) {
+               IIIIIlIllIlllIlllIIIIlIIIIlIllllIIllIIIIIlllIllIllllIIllllIllllllIIIIIlIlIlIIlIlIIIll.a(waypoint.a(), current == param2 ? selected : normal, null, 0.0F, null, null, 0.0F, false, 0.0F, 508, null);
+            }
+         }
       }
 
       public static void b(String var0) {

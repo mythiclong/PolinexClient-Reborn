@@ -30,21 +30,9 @@ import org.lwjgl.stb.STBImage;
 import kotlin.io.TextStreamsKt;
 
 public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl {
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3) { return null; } // PX-FIX ovld
-
 // PX-DEDUP removed duplicate ovld: public static <T> T a(Object p0, float p1, Object p2, float p3, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIl
 
 // PX-DEDUP removed duplicate ovld: public static <T> T a(Object p0, float p1, float p2, float p3, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIll
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8, Object p9) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6) { return null; } // PX-FIX ovld
 
 // PX-DEDUP removed duplicate ovld: public static <T> T a(float p0, float p1, Object p2, Object p3, float p4, llIIIIlIIIllIIllIllIIllIlI
 
@@ -52,13 +40,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
 
 // PX-DEDUP removed duplicate ovld: public static <T> T a(lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlI
 
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8) { return null; } // PX-FIX ovld
-
-   public static <T> T b(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6) { return null; } // PX-FIX ovld
-
 // PX-DEDUP removed duplicate ovld: public static <T> T b(lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlI
-
-   public static <T> T b(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8) { return null; } // PX-FIX ovld
 
 
 
@@ -509,39 +491,41 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
    }
 
    public final void c() {
-      // $VF: Couldn't be decompiled
-      Object var3 = null;
-      if (!llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI) {
-         IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = NanoVGGL3.nvgCreate(3);
-         if (IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl == -1L) {
-            var3 = "Failed to initialize NanoVG";
-            throw new IllegalArgumentException(var3.toString());
+      String var1 = j();
+      if (var1 != null) {
+         if (llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI) {
+            return;
          }
-         NanoVG.nvgSave(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl);
-         NanoVG.nvgFontSize(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, 16.0F);
-         ByteBuffer var2 = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.c();
-         int var4 = NanoVG.nvgCreateFontMem(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, (CharSequence)IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.a(), var2, false);
-         ((Map)IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI).put(IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, new lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(var4, var2));
-         NanoVG.nvgFontFaceId(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, var4);
-         NanoVG.nvgBeginPath(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl);
-         NanoVG.nvgText(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, -1000.0F, -1000.0F, (CharSequence)"0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()-_=+[]{};:'\",.<>?/|\\`~");
-         NanoVG.nvgClosePath(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl);
-         NanoVG.nvgRestore(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl);
-         llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = true;
+         IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = NanoVGGL3.nvgCreate(3);
       }
+      if (var1 == null ? !llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI : IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl == -1L) {
+         throw new IllegalArgumentException("Failed to initialize NanoVG");
+      }
+      NanoVG.nvgSave(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl);
+      NanoVG.nvgFontSize(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, 16.0F);
+      ByteBuffer var2 = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.c();
+      int var4 = NanoVG.nvgCreateFontMem(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, (CharSequence)IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.a(), var2, false);
+      ((Map)IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI).put(IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, new lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(var4, var2));
+      NanoVG.nvgFontFaceId(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, var4);
+      NanoVG.nvgBeginPath(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl);
+      NanoVG.nvgText(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, -1000.0F, -1000.0F, (CharSequence)"0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()-_=+[]{};:'\",.<>?/|\\`~");
+      NanoVG.nvgClosePath(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl);
+      NanoVG.nvgRestore(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl);
+      llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = true;
    }
 
    public final float d() {
       java.lang.String var1 = j();
       net.minecraft.client.Minecraft var2 = net.minecraft.client.Minecraft.getInstance();
-      try {
-         if (var1 != null && var2.getWindow().getScreenWidth() == 0) {
+      Intrinsics.checkNotNullExpressionValue(var2, "getInstance(...)");
+      int var3 = var2.getWindow().getScreenWidth();
+      if (var1 != null) {
+         if (var3 == 0) {
             return 1.0F;
          }
-         return (float) var2.getWindow().getWidth() / (float) var2.getWindow().getScreenWidth();
-      } catch (IllegalArgumentException var3) {
-         throw (RuntimeException)a(var3);
+         var3 = var2.getWindow().getWidth();
       }
+      return (float)var3 / (float)var2.getWindow().getScreenWidth();
    }
 
    public final float e() {
@@ -572,31 +556,38 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
    @JvmStatic
    @JvmOverloads
    public static final void a(float param0, float param1, float param2) {
+      String var5 = j();
       IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c();
       if (IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl) {
          throw new IllegalStateException("[NVGRenderer] Already drawing, but called beginFrame");
       }
       float var3 = RangesKt.coerceAtLeast(param2, 0.25F);
-      IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = var3;
-      float var4 = IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll
-         ? RangesKt.coerceIn(IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll, 1.0F, 3.0F)
-         : 1.0F;
+      float var4 = var3;
+      if (var5 != null) {
+         IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = var3;
+         var4 = IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll ? RangesKt.coerceIn(IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll, 1.0F, 3.0F) : 1.0F;
+      }
       NanoVG.nvgBeginFrame(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, param0 / var3, param1 / var3, var3 * var4);
       NanoVG.nvgTextAlign(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, 9);
       IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = true;
    }
 
    public final void a(int param1, float param2, float param3, @Nullable int[] param4) {
+      String var5 = j();
       this.c();
-      if (IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl) {
-         throw new IllegalStateException("[NVGRenderer] Already drawing, but called beginFrameWithFBO");
-      }
-      IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = 1.0F;
-      GL30.glBindFramebuffer(36160, param1);
-      if (param4 != null) {
-         GL11.glViewport(param4[0], param4[1], param4[2], param4[3]);
+      if (var5 == null) {
+         GL11.glViewport(IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl ? 1 : 0, param1, (int)param2, (int)param3);
       } else {
-         GL11.glViewport(0, 0, (int)param2, (int)param3);
+         if (IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl) {
+            throw new IllegalStateException("[NVGRenderer] Already drawing, but called beginFrameWithFBO");
+         }
+         IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = 1.0F;
+         GL30.glBindFramebuffer(36160, param1);
+         if (param4 != null) {
+            GL11.glViewport(param4[0], param4[1], param4[2], param4[3]);
+         } else {
+            GL11.glViewport(0, 0, (int)param2, (int)param3);
+         }
       }
       NanoVG.nvgBeginFrame(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, param2, param3, 1.0F);
       NanoVG.nvgTextAlign(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, 9);
@@ -605,12 +596,17 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
 
    @JvmStatic
    public static final void f() {
+      String var0 = j();
       IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c();
-      if (!IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl) {
-         throw new IllegalStateException("[NVGRenderer] Not drawing, but called endFrame");
+      boolean var1 = IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
+      if (var0 != null) {
+         if (!var1) {
+            throw new IllegalStateException("[NVGRenderer] Not drawing, but called endFrame");
+         }
+         NanoVG.nvgEndFrame(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl);
+         var1 = false;
       }
-      NanoVG.nvgEndFrame(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl);
-      IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = false;
+      IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = var1;
    }
 
    @JvmStatic
@@ -1293,7 +1289,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
       var10001 = -27209;
       var10002 = -18281;
       Intrinsics.checkNotNullParameter(var5, "font");
-      a(var0, var1 + a(var0, var3, null) * 0.5F, var2, var3, var4, null, 32, null);
+      a(var0, var1 + a(var0, var3, null, 4, null) * 0.5F, var2, var3, var4, null, 32, null);
    }
 
    @JvmStatic
@@ -1303,13 +1299,12 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
       String var3 = j();
       Intrinsics.checkNotNullParameter(param0, "text");
       Intrinsics.checkNotNullParameter(param2, "font");
-      if (IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl != null) { IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(); }
+      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c();
       int var4 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param2);
       IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll var5 = new IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll(param0, param1, var4);
       Float var6 = lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.get(var5);
       if (var3 != null) {
          if (var6 != null) { return var6.floatValue(); }
-         IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c();
          org.lwjgl.nanovg.NanoVG.nvgFontSize(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, param1);
          org.lwjgl.nanovg.NanoVG.nvgFontFaceId(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, var4);
       }
@@ -1531,7 +1526,10 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
    }
 
    private final int a(int param1, int param2, int param3, ByteBuffer param4) {
-      String var5 = this.j();
+      String var5 = j();
+      if (var5 == null) {
+         return param1;
+      }
       if (param1 < 1) {
          return 0;
       }
@@ -1544,7 +1542,8 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
          return 0;
       }
 
-      return org.lwjgl.nanovg.NanoVG.nvgCreateImageRGBA(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, param1, param2, param3, param4);
+      int var6 = org.lwjgl.nanovg.NanoVG.nvgCreateImageRGBA(IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, param1, param2, param3, param4);
+      return var6 > 0 ? var6 : 0;
    }
 
    public final int e(@NotNull String resourcePath) {
@@ -1552,7 +1551,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
       String var2 = j();
       this.c();
       Integer var3 = lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.get(resourcePath);
-      if (var3 != null) {
+      if (var2 == null || var3 != null) {
          return var3.intValue();
       }
       llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII var4 = this.a(resourcePath);
@@ -1577,25 +1576,28 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
       }
       ByteBuffer var14 = MemoryUtil.memAlloc(var12 * var13 * 4);
       Intrinsics.checkNotNullExpressionValue(var14, "memAlloc(...)");
-      for (int var15 = 0; var15 < var13; var15++) {
-         int var16 = var15 / var11;
-         for (int var17 = 0; var17 < var12; var17++) {
-            int var18 = var17 / var11;
-            int var19 = (var16 * var9 + var18) * 4;
-            int var20 = (var15 * var12 + var17) * 4;
-            var14.put(var20, var8.get(var19));
-            var14.put(var20 + 1, var8.get(var19 + 1));
-            var14.put(var20 + 2, var8.get(var19 + 2));
-            var14.put(var20 + 3, var8.get(var19 + 3));
+      try {
+         for (int var15 = 0; var15 < var13; var15++) {
+            int var16 = var15 / var11;
+            for (int var17 = 0; var17 < var12; var17++) {
+               int var18 = var17 / var11;
+               int var19 = (var16 * var9 + var18) * 4;
+               int var20 = (var15 * var12 + var17) * 4;
+               var14.put(var20, var8.get(var19));
+               var14.put(var20 + 1, var8.get(var19 + 1));
+               var14.put(var20 + 2, var8.get(var19 + 2));
+               var14.put(var20 + 3, var8.get(var19 + 3));
+            }
          }
+         int var21 = this.a(var12, var13, 1, var14);
+         if (var21 > 0) {
+            ((Map<String, Integer>)lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl).put(resourcePath, var21);
+         }
+         return var21;
+      } finally {
+         STBImage.stbi_image_free(var8);
+         MemoryUtil.memFree(var14);
       }
-      int var21 = this.a(var12, var13, 1, var14);
-      if (var21 > 0) {
-         lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.put(resourcePath, var21);
-      }
-      STBImage.stbi_image_free(var8);
-      MemoryUtil.memFree(var14);
-      return var21;
    }
 
    private final llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII a(String var1) {
@@ -2049,8 +2051,13 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
       try {
          int var11 = 8192;
          java.io.Reader var10 = (java.io.Reader)new java.io.InputStreamReader(var4, Charsets.UTF_8);
-         java.io.Reader var12 = var10 instanceof java.io.BufferedReader ? var10 : (java.io.Reader)new java.io.BufferedReader(var10, var11);
+         java.io.Reader var12 = var2 == null || var10 instanceof java.io.BufferedReader
+            ? (java.io.BufferedReader)var10
+            : new java.io.BufferedReader(var10, var11);
          var3 = TextStreamsKt.readText(var12);
+      } catch (Throwable failure) {
+         var5 = failure;
+         throw failure;
       } finally {
          CloseableKt.closeFinally(var4, var5);
       }
@@ -2065,6 +2072,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
          return 0;
       }
       ByteBuffer var16 = MemoryUtil.memAlloc(var14 * var15 * 4);
+      Intrinsics.checkNotNullExpressionValue(var16, "memAlloc(...)");
       try {
          long var8 = NanoSVG.nsvgCreateRasterizer();
          NanoSVG.nsvgRasterize(var8, var13, 0.0f, 0.0f, 1.0f, var16, var14, var15, var14 * 4);
@@ -3760,9 +3768,13 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
          return b[var2];
       }
       public static IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll a(IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll p0, java.lang.String p1, float p2, int p3, int p4, java.lang.Object p5) {
-         if ((p4 & 1) != 0) p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-         if ((p4 & 2) != 0) p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-         if ((p4 & 4) != 0) p3 = p0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         if (lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j() == null) {
+            p3 = p4 & 1;
+         } else {
+            if ((p4 & 1) != 0) p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+            if ((p4 & 2) != 0) p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+            if ((p4 & 4) != 0) p3 = p0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         }
          return p0.a(p1, p2, p3);
       }
    }
@@ -4355,7 +4367,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
             var4 = 1;
          }
 
-         return (var4 != 0);
+         return (var4 & 1) != 0;
       }
 
       // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -4753,8 +4765,12 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
          return b[var2];
       }
       public static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll p0, int p1, java.nio.ByteBuffer p2, int p3, java.lang.Object p4) {
-         if ((p3 & 1) != 0) p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-         if ((p3 & 2) != 0) p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         if (lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j() == null) {
+            if ((p3 & 1) != 0) p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         } else {
+            if ((p3 & 1) != 0) p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+            if ((p3 & 2) != 0) p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         }
          return p0.a(p1, p2);
       }
    }
@@ -4968,15 +4984,21 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
    private final int b(me.octo.client.utils.llIllllllllIllIIlIIlllllIIlIllIIIIllIlIIlllllIlIlllIlllllllllIllIIIllIllIllllIIIlllII var1) {
       this.c();
       int[] var2 = new int[1];
+      String marker = j();
       int[] var3 = new int[1];
       int[] var4 = new int[1];
+      if (marker == null) {
+         return 0;
+      }
       java.nio.ByteBuffer var5 = var1.d();
       java.nio.ByteBuffer var6 = org.lwjgl.stb.STBImage.stbi_load_from_memory(var5, var2, var3, var4, 4);
       if (var6 == null) {
          return 0;
       }
-      int var7 = this.a(var2[0], var3[0], 0, var6);
-      org.lwjgl.stb.STBImage.stbi_image_free(var6);
-      return var7;
+      try {
+         return this.a(var2[0], var3[0], 0, var6);
+      } finally {
+         org.lwjgl.stb.STBImage.stbi_image_free(var6);
+      }
    }
 }

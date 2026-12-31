@@ -95,7 +95,7 @@ import org.jetbrains.annotations.Nullable;
 public final class IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll
 extends llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIIIIIIIIIIIlIlIl {
     @NotNull
-    public static IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+    public static IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI((DefaultConstructorMarker)null);
     @NotNull
     private final Lazy lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
     @NotNull
@@ -170,6 +170,129 @@ extends llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIII
     private static Function1<Block, Boolean> IllIllIIllIIIIlIIlIlIIlIllIIIlIIlllIlIllIIlIlIIlllllIIIlIlIlIllIIIIIIlIlIIIIlllIllllI;
     @NotNull
     private static Function1<Block, Boolean> lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII;
+
+    static {
+        IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI helper;
+        Block block;
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.POLISHED_ANDESITE;
+        Intrinsics.checkNotNullExpressionValue(block, "POLISHED_ANDESITE");
+        IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.GRANITE;
+        Intrinsics.checkNotNullExpressionValue(block, "GRANITE");
+        llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.POLISHED_GRANITE;
+        Intrinsics.checkNotNullExpressionValue(block, "POLISHED_GRANITE");
+        IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.DIORITE;
+        Intrinsics.checkNotNullExpressionValue(block, "DIORITE");
+        lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.POLISHED_DIORITE;
+        Intrinsics.checkNotNullExpressionValue(block, "POLISHED_DIORITE");
+        llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.STONE_BRICKS;
+        Intrinsics.checkNotNullExpressionValue(block, "STONE_BRICKS");
+        lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.STONE_BRICK_STAIRS;
+        Intrinsics.checkNotNullExpressionValue(block, "STONE_BRICK_STAIRS");
+        IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.COBBLESTONE;
+        Intrinsics.checkNotNullExpressionValue(block, "COBBLESTONE");
+        IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.COBBLESTONE_WALL;
+        Intrinsics.checkNotNullExpressionValue(block, "COBBLESTONE_WALL");
+        IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.SMOOTH_STONE;
+        Intrinsics.checkNotNullExpressionValue(block, "SMOOTH_STONE");
+        llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.QUARTZ_BLOCK;
+        Intrinsics.checkNotNullExpressionValue(block, "QUARTZ_BLOCK");
+        lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.QUARTZ_PILLAR;
+        Intrinsics.checkNotNullExpressionValue(block, "QUARTZ_PILLAR");
+        IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.JUNGLE_FENCE;
+        Intrinsics.checkNotNullExpressionValue(block, "JUNGLE_FENCE");
+        IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.JUNGLE_STAIRS;
+        Intrinsics.checkNotNullExpressionValue(block, "JUNGLE_STAIRS");
+        lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.TRIPWIRE;
+        Intrinsics.checkNotNullExpressionValue(block, "TRIPWIRE");
+        lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.TRIPWIRE_HOOK;
+        Intrinsics.checkNotNullExpressionValue(block, "TRIPWIRE_HOOK");
+        IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.AIR;
+        Intrinsics.checkNotNullExpressionValue(block, "AIR");
+        IlllIIllIlIllIIllIIIIlIlIllIlIIlllIIIIlIIIIIIIIIIlIlIIlllIllIlIlIlIllIIllIIlIIlIllllI = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.DIRT;
+        Intrinsics.checkNotNullExpressionValue(block, "DIRT");
+        IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.FLOWER_POT;
+        Intrinsics.checkNotNullExpressionValue(block, "FLOWER_POT");
+        IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.SEA_LANTERN;
+        Intrinsics.checkNotNullExpressionValue(block, "SEA_LANTERN");
+        IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.BARRIER;
+        Intrinsics.checkNotNullExpressionValue(block, "BARRIER");
+        lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.POLISHED_ANDESITE;
+        Intrinsics.checkNotNullExpressionValue(block, "POLISHED_ANDESITE");
+        lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.RED_WOOL;
+        Intrinsics.checkNotNullExpressionValue(block, "RED_WOOL");
+        lIlIllIlIlIIlIllIlllllIlIllIlIIllIlIIIIlllIIIIlIIIIIlllIIIlIIIIlIIIIllllllIIIIllIIllI = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.GOLD_BLOCK;
+        Intrinsics.checkNotNullExpressionValue(block, "GOLD_BLOCK");
+        IIlIllIIlllllIlIlllllllIllllIIlIIIllIIllIIllIlIIIllllIIIlllIllIIIIlIlIIIllIllllIlIlll = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.SPRUCE_SLAB;
+        Intrinsics.checkNotNullExpressionValue(block, "SPRUCE_SLAB");
+        llllIIlIIIIlIIllIIIIIllIlIlIllIlIllllIlllIIlIllIIlIIIIllllllIllllIIllIIlIIlIlllIlllll = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.COAL_BLOCK;
+        Intrinsics.checkNotNullExpressionValue(block, "COAL_BLOCK");
+        llIlIIllIIllIIlIIlIlIlIIlIlllIlIlIIIIllIlllIlIllIIlIIIIIIIlIIllllIIIIlIIllIlIIIIIllll = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.NETHER_QUARTZ_ORE;
+        Intrinsics.checkNotNullExpressionValue(block, "NETHER_QUARTZ_ORE");
+        IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIllIllIIIIIII = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.IRON_BARS;
+        Intrinsics.checkNotNullExpressionValue(block, "IRON_BARS");
+        llIllIIIlllIlIIIIlIlIIlIlIllllIlIlllIIlllllIlIllllIIllIIllllIIIllIIIlIIlIIlllIlllllIl = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        helper = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+        block = Blocks.NETHERRACK;
+        Intrinsics.checkNotNullExpressionValue(block, "NETHERRACK");
+        lIIIllIlIIIlllIIllIIlllIIIlIIIllIIlIlllllllllIIIIIIllllllIllIllIIlIIIIIllIIIllIIIIlIl = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(helper, block);
+        IllIllIIllIIIIlIIlIlIIlIllIIIlIIlllIlIllIIlIlIIlllllIIIlIlIlIllIIIIIIlIlIIIIlllIllllI = IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll::a;
+        lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII = IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll::b;
+    }
 
     public static final kotlin.jvm.functions.Function1 a0() { return lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII; }   /* flags 0x1019 -> written as public static final; ACC_SYNTHETIC/ACC_BRIDGE are unreproducible */
 
@@ -304,142 +427,62 @@ extends llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIII
     public final void a(@NotNull llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII2) {
         int[] nArray = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
         Intrinsics.checkNotNullParameter((Object)llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII2, (String)"event");
-        int[] nArray2 = nArray;
-        if (nArray2 != null) {
+        if (nArray != null) {
             if (IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g() != IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl) {
                 return;
             }
             ++this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI;
-        }
-        IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll illlIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll = this;
-        if (nArray2 != null) {
-            if (illlIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI % 8 != 0) {
+            if (this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI % 8 != 0) {
                 return;
             }
-            illlIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll = this;
         }
-        final var illlFinal = illlIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll; // PX-FIX: 内部类捕获 final 副本
-        BuildersKt.launch((CoroutineScope)illlIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl, (CoroutineContext)kotlin.coroutines.EmptyCoroutineContext.INSTANCE, kotlinx.coroutines.CoroutineStart.DEFAULT, (Function2)((Function2)new Function2<CoroutineScope, Continuation<? super Unit>, Object>(){
-   public Object invoke(CoroutineScope p0, Continuation<? super Unit> p1) { return null; } // PX-FIX abs
-
-   public static me.octo.client.PXDyn continuation = null; // PX-FIX missing field v2
-   
-            int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            final /* synthetic */ IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll this$0;
-            private static String a;
-            {
-                this.this$0 = illlFinal;
-                /* PX-FIX removed super call */
-            }
-
-            /*
-             * Exception decompiling
-             */
-            public final Object invokeSuspend(Object var1_1) {
-               return null;
-            }
-
-            public final Continuation<Unit> create(Object object, Continuation<?> continuation) {
-                return (Continuation)null /* PX-FIX */;
-            }
-
-            public final Object a(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
-                return this.invokeSuspend(Unit.INSTANCE); // PX-FIX suspend-invoke
-            }
-
-            private static IllegalStateException a(IllegalStateException illegalStateException) {
-                return illegalStateException;
-            }
-
-            /*
-             * Handled impossible loop by duplicating code
-             * Enabled aggressive block sorting
-             */
-            static {
-                char[] cArray;
-                block12: {
-                    int n;
-                    char[] cArray2;
-                    int n2;
-                    int n3;
-                    block11: {
-                        char[] cArray3 = "v~v\t8O!58h\u0000kN#p8:\u0007}]!gz:BqU8zt\u007fB8L'aw:\u0006wI!`ks\u000b}".toCharArray();
-                        int n4 = cArray3.length;
-                        n3 = 0;
-                        n2 = 17;
-                        cArray2 = cArray3;
-                        n = n4;
-                        if (n4 <= 1) break block11;
-                        cArray = cArray2;
-                        n = n;
-                        if (n <= n3) break block12;
-                    }
-                    do {
-                        int n5 = n2;
-                        cArray2 = cArray2;
-                        char[] cArray4 = cArray2;
-                        int n6 = n2;
-                        int n7 = n3;
-                        while (true) {
-                            cArray4[n7] = (char)(cArray4[n7] ^ (n6 ^ (switch (n3 % 7) {
-                                case 0 -> 4;
-                                case 1 -> 14;
-                                case 2 -> 11;
-                                case 3 -> 116;
-                                case 4 -> 9;
-                                case 5 -> 42;
-                                default -> 95;
-                            })));
-                            ++n3;
-                            n2 = n5;
-                            if (n5 != 0) break;
-                            n5 = n2;
-                            cArray2 = cArray2;
-                            n7 = n2;
-                            cArray4 = cArray2;
-                            n6 = n2;
-                        }
-                        cArray = cArray2;
-                        n = n;
-                    } while (n > n3);
-                }
-                a = new String(cArray).intern();
-            }
-        }));
+        CoroutineScope scope = this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl;
+        IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll task = new IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll(this, null);
+        BuildersKt.launch(scope, kotlin.coroutines.EmptyCoroutineContext.INSTANCE,
+                kotlinx.coroutines.CoroutineStart.DEFAULT, task);
     }
 
-    /*
-     * Handled impossible loop by adding 'first' condition
-     * Enabled aggressive block sorting
-     */
     private final Object a(Continuation<? super Unit> continuation) {
-      // decoy `g()` padding array and every `aload_2; ifnull/ifnonnull` fold dropped (COMMON decoy family); the dead `iconst_0; istore 11` at offset 119 dropped too.
-      int[] var2 = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
-      ClientLevel var3 = this.ap().level;
-      if (var3 == null) {
-         return Unit.INSTANCE;
-      }
-      LocalPlayer var4 = this.ap().player;
-      if (var4 == null) {
-         return Unit.INSTANCE;
-      }
-      int var5 = var4.getBlockX() >> 4;
-      int var6 = var4.getBlockZ() >> 4;
-      for (int var7 = var5 - IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl; var7 <= var5 + IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl; var7++) {
-         for (int var9 = var6 - IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl; var9 <= var6 + IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl; var9++) {
-            JobKt.ensureActive(continuation.getContext());
-            ChunkPos var11 = new ChunkPos(var7, var9);
-            if (!IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.contains(var11) && var3.getChunkSource().hasChunk(var7, var9)) {
-               for (int var12 = 0; var12 < 16; var12++) {
-                  for (int var13 = 0; var13 < 16; var13++) {
-                     this.a(var7 * 16 + var12, var9 * 16 + var13);
-                  }
-               }
-               IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.add(var11);
+        if (lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g() == null) {
+            return Unit.INSTANCE;
+        }
+        ClientLevel level = this.ap().level;
+        if (level == null) {
+            return Unit.INSTANCE;
+        }
+        LocalPlayer player = this.ap().player;
+        if (player == null) {
+            return Unit.INSTANCE;
+        }
+        int centerX = player.getBlockX() >> 4;
+        int centerZ = player.getBlockZ() >> 4;
+        int x = centerX - this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
+        int lastX = centerX + this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
+        if (x <= lastX) {
+            while (true) {
+                int z = centerZ - this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
+                int lastZ = centerZ + this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
+                if (z <= lastZ) {
+                    while (true) {
+                        JobKt.ensureActive(continuation.getContext());
+                        ChunkPos pos = new ChunkPos(x, z);
+                        if (!this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.contains(pos) && level.getChunkSource().hasChunk(x, z)) {
+                            for (int dx = 0; dx < 16; dx++) {
+                                for (int dz = 0; dz < 16; dz++) {
+                                    this.a(x * 16 + dx, z * 16 + dz);
+                                }
+                            }
+                            this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.add(pos);
+                        }
+                        if (z == lastZ) break;
+                        ++z;
+                    }
+                }
+                if (x == lastX) break;
+                ++x;
             }
-         }
-      }
-      return Unit.INSTANCE;
+        }
+        return Unit.INSTANCE;
     }
 
     /*
@@ -619,10 +662,10 @@ extends llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIII
     }
 
     private static final void a(IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll iIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll, BlockPos blockPos) {
-        int n = blockPos.getZ();
-        int n2 = blockPos.getY();
-        int n3 = blockPos.getX();
         String string = iIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.a();
+        int n3 = blockPos.getX();
+        int n2 = blockPos.getY();
+        int n = blockPos.getZ();
         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Found <bold>" + string + "</bold> at " + n3 + " " + n2 + " " + n);
     }
 
@@ -997,6 +1040,64 @@ extends llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIII
             IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll.g[n3] = new String(cArray).intern();
         }
         return g[n3];
+    }
+
+    @kotlin.coroutines.jvm.internal.DebugMetadata(f = "StructureScanner.kt", l = {233}, nl = {-1},
+            i = {}, s = {}, n = {}, m = "invokeSuspend",
+            c = "me.octo.client.IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll", v = 2)
+    static final class IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll extends kotlin.coroutines.jvm.internal.SuspendLambda
+            implements kotlin.jvm.functions.Function2<Object, Object, Object> {
+        int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+        final IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll this$0;
+        private static String a = "call to 'resume' before 'invoke' with coroutine";
+
+        IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll(IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll param0, kotlin.coroutines.Continuation<? super IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll> param1) {
+            this.this$0 = param0;
+            super(2, (kotlin.coroutines.Continuation<Object>)param1);
+        }
+
+        public final Object invokeSuspend(Object param0) {
+            int[] guard = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
+            Object suspended = kotlin.coroutines.intrinsics.IntrinsicsKt.getCOROUTINE_SUSPENDED();
+            Object result = this;
+            if (guard != null) {
+                switch (this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+                    case 0:
+                        try {
+                            kotlin.ResultKt.throwOnFailure(param0);
+                            IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll owner = this.this$0;
+                            this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = 1;
+                            result = IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll.a(owner, this);
+                        } catch (IllegalStateException failure) {
+                            throw a(failure);
+                        }
+                        break;
+                    case 1:
+                        kotlin.ResultKt.throwOnFailure(param0);
+                        return kotlin.Unit.INSTANCE;
+                    default:
+                        throw new IllegalStateException(a);
+                }
+            }
+            return result == suspended ? suspended : kotlin.Unit.INSTANCE;
+        }
+
+        public final kotlin.coroutines.Continuation<kotlin.Unit> create(Object param0, kotlin.coroutines.Continuation<?> param1) {
+            return (kotlin.coroutines.Continuation<kotlin.Unit>)(kotlin.coroutines.Continuation<?>)
+                    new IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll(this.this$0, (kotlin.coroutines.Continuation)param1);
+        }
+
+        public final Object a(kotlinx.coroutines.CoroutineScope param0, kotlin.coroutines.Continuation<? super kotlin.Unit> param1) {
+            return ((IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll)(kotlin.coroutines.Continuation<?>)this.create(param0, param1)).invokeSuspend(kotlin.Unit.INSTANCE);
+        }
+
+        public Object invoke(Object param0, Object param1) {
+            return this.a((kotlinx.coroutines.CoroutineScope)param0, (kotlin.coroutines.Continuation)param1);
+        }
+
+        private static IllegalStateException a(IllegalStateException param0) {
+            return param0;
+        }
     }
 
     private static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {

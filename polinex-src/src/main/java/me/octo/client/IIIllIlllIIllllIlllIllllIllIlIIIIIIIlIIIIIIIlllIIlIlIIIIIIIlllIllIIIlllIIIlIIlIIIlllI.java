@@ -92,598 +92,210 @@ public final class IIIllIlllIIllllIlllIllllIllIlIIIIIIIlIIIIIIIlllIIlIlIIIIIIIll
 
    @Override
    public void g() {
-      Object var49 = null; // PX-FIX
-      Object var47 = null; // PX-FIX
-      Object var45 = null; // PX-FIX
-      Object var41 = null; // PX-FIX
-      Object var39 = null; // PX-FIX
-      Object var36 = null; // PX-FIX
-      Object var31 = null; // PX-FIX
-      int var1 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.p();
-      int var10000 = ((me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m()) ? 1 : 0);
-      if (var1 == 0) {
-         if (var10000 == 0) {
+      int guard = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
+      boolean available = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m();
+      boolean needCategory = available;
+      if (guard == 0) {
+         if (!available) {
             return;
          }
-
-         var10000 = ((me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.n()) ? 1 : 0);
-      }
-
-      label252:
-      if (var1 == 0) {
-         if (var10000 != 0) {
-            var10000 = ((this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl) ? 1 : 0);
-            if (var1 != 0) {
-               break label252;
-            }
-
-            if (!this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl) {
-               LocalPlayer var24 = this.a().player;
-               if (var24 != null) {
-                  var24.closeContainer();
-               }
+         if (me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.n() && !this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl) {
+            LocalPlayer player = this.a().player;
+            if (player != null) {
+               player.closeContainer();
             }
          }
-
-         var10000 = ((java.util.function.Supplier<Integer>)(() -> { this.d().a(500); return 0; })).get();
-      }
-
-      if (var1 == 0) {
-         if (var10000 == 0) {
+         if (!this.d().a(Integer.valueOf(500))) {
             return;
          }
-
-         var10000 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
+         if (this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII == -1 && !this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl) {
+            LocalPlayer player = this.a().player;
+            Intrinsics.checkNotNull(player);
+            Inventory inventory = player.getInventory();
+            Intrinsics.checkNotNull(inventory, "null cannot be cast to non-null type me.octo.client.mixin.accessors.InventoryAccessor");
+            NonNullList<ItemStack> items = ((InventoryAccessor)(Object)inventory).getItems();
+            Intrinsics.checkNotNullExpressionValue(items, "getItems(...)");
+            int index = -1;
+            int slot = 0;
+            for (ItemStack item : items) {
+               var reader = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+               Intrinsics.checkNotNull(item);
+               if (Intrinsics.areEqual(reader.c(item), lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.f())) {
+                  index = slot;
+                  break;
+               }
+               slot++;
+            }
+            this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = this.b(index);
+            if (index == -1) {
+               me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h("Couldn't find the purchased item! Please, add it to the museum and restart the macro.");
+               lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.a(true);
+               this.a(true);
+               return;
+            }
+            this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = true;
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("Found item in slot " + index + " (mapped to " + this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII + ")");
+         }
+         needCategory = Intrinsics.areEqual(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI, "Unknown");
+      }
+      if (needCategory) {
+         var cache = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.h();
+         var item = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.e();
+         Intrinsics.checkNotNull(item);
+         this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = cache.b(item);
+         String category = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
+         if (guard == 0) {
+            if (Intrinsics.areEqual(category, "Unknown")) {
+               me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h("Couldn't find the correct category! Please, add the item to the museum and restart the macro.");
+               lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.a(true);
+               this.a(true);
+               return;
+            }
+            category = "Determined category: " + this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
+         }
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(category);
       }
 
-      label256: {
-         label243:
-         if (var1 == 0) {
-            if (var10000 == -1) {
-               var10000 = ((this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl) ? 1 : 0);
-               if (var1 != 0) {
-                  break label243;
+      ClientLevel level = this.a().level;
+      Iterable<Entity> entities = level == null ? null : level.entitiesForRendering();
+      Entity eleanor = null;
+      if (entities != null) {
+         search:
+         for (Entity entity : entities) {
+            do {
+               var cleaner = me.octo.client.utils.IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+               String text = entity.getName().getString();
+               Intrinsics.checkNotNullExpressionValue(text, "getString(...)");
+               String name = cleaner.a(text);
+               if (!StringsKt.contains(name, "Eleanor", false)) {
+                  break;
                }
-
-               if (!this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl) {
-                  LocalPlayer var25 = this.a().player;
-                  Intrinsics.checkNotNull(var25);
-                  Inventory var26 = var25.getInventory();
-                  short var10002 = -13949;
-                  short var10003 = 24502;
-                  Intrinsics.checkNotNull(var26, "null cannot be cast to non-null type me.octo.client.mixin.accessors.InventoryAccessor");
-                  NonNullList var27 = ((InventoryAccessor)var26).getItems();
-                  var10002 = -13946;
-                  var10003 = 6308;
-                  Intrinsics.checkNotNullExpressionValue(var27, "getItems(...)");
-                  List var3 = var27;
-                  boolean var4 = false;
-                  int var5 = 0;
-
-                  label236: {
-                     for (Object var7 : var3) {
-                        ItemStack var8 = (ItemStack)var7;
-                        boolean var9 = false;
-                        if (var1 == 0) {
-                           me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI var28 = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-                           Intrinsics.checkNotNull(var8);
-                           var10000 = ((Intrinsics.areEqual(
-                              var28.c(var8),
-                              lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-                                 .f()
-                           )) ? 1 : 0);
-                           if (var1 != 0) {
-                              break label236;
-                           }
-
-                           if (var10000 != 0) {
-                              var10000 = var5;
-                              break label236;
-                           }
-
-                           var5++;
-                        }
-
-                        if (var1 != 0) {
-                           break;
-                        }
-                     }
-
-                     var10000 = -1;
-                  }
-
-                  int var2 = var10000;
-                  this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = this.b(var2);
-                  var10000 = var2;
-                  int var10001 = -1;
-                  if (var1 == 0) {
-                     if (var2 == -1) {
-                        short var32 = -13943;
-                        short var57 = -21805;
-                        me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h(
-                           "Couldn't find the purchased item! Please, add it to the museum and restart the macro."
-                        );
-                        lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-                           .a(true);
-                        this.a(true);
-                        return;
-                     }
-
-                     this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = true;
-                     var10000 = var2;
-                     var10001 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
-                  }
-
-                  var10002 = -13924;
-                  var10003 = 11674;
-                  var10003 = -13939;
-                  short var10004 = -11467;
-                  me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(
-                     "Found item in slot " + var10000 + " (mapped to " + var10001 + ")"
-                  );
+               if (guard == 0 && StringsKt.contains(name, "Goldsworth", false)) {
+                  eleanor = entity;
+                  break search;
                }
-            }
-
-            var31 = this;
-            if (var1 != 0) {
-               break label256;
-            }
-
-            short var56 = -13938;
-            short var69 = 5463;
-            var10000 = ((Intrinsics.areEqual(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI, "Unknown")) ? 1 : 0);
+            } while (guard != 0);
          }
-
-         if (var10000 != 0) {
-            lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll var58 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-               .h();
-            lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll var70 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-               .e();
-            Intrinsics.checkNotNull(var70);
-            this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = var58.b(var70);
-            String var33 = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-            if (var1 == 0) {
-               short var59 = -13938;
-               short var71 = 5463;
-               if (Intrinsics.areEqual(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI, "Unknown")) {
-                  short var55 = -13940;
-                  short var66 = -5580;
-                  me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h(
-                     "Couldn't find the correct category! Please, add the item to the museum and restart the macro."
-                  );
-                  lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-                     .a(true);
-                  this.a(true);
-                  return;
-               }
-
-               short var60 = -13950;
-               short var72 = 27983;
-               var33 = "Determined category: " + this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-            }
-
-            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(var33);
-         }
-
-         var31 = this;
       }
-
-      label217: {
-         ClientLevel var34 = this.a().level;
-         if (var34 != null) {
-            Iterable var35 = var34.entitiesForRendering();
-            if (var35 != null) {
-               Iterable var14 = var35;
-               boolean var16 = false;
-               Iterator var18 = var14.iterator();
-
-               label212:
-               while (true) {
-                  if (!var18.hasNext()) {
-                     var36 = null;
-                     break;
-                  }
-
-                  Object var20 = var18.next();
-                  var36 = var20;
-
-                  while (true) {
-                     label208: {
-                        label264: {
-                           Entity var22 = (Entity)var36;
-                           boolean var10 = false;
-                           me.octo.client.utils.IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll var37 = me.octo.client.utils.IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-                           String var61 = var22.getName().getString();
-                           short var79 = -13934;
-                           short var81 = 19041;
-                           Intrinsics.checkNotNullExpressionValue(var61, "getString(...)");
-                           String var11 = var37.a(var61);
-                           CharSequence var38 = var11;
-                           short var62 = -13937;
-                           short var73 = 3273;
-                           var39 = StringsKt.contains(var38, "Eleanor", false);
-                           if (var1 == 0) {
-                              if (!(me.octo.client.PxTruth.truth(var39))) {
-                                 break label264;
-                              }
-
-                              CharSequence var40 = var11;
-                              short var63 = -13926;
-                              var73 = -7199;
-                              var39 = StringsKt.contains(var40, "Goldsworth", false);
-                           }
-
-                           if (var1 != 0) {
-                              break label208;
-                           }
-
-                           if ((me.octo.client.PxTruth.truth(var39))) {
-                              var39 = true;
-                              break label208;
-                           }
-                        }
-
-                        var39 = false;
-                     }
-
-                     if (!(me.octo.client.PxTruth.truth(var39))) {
-                        break;
-                     }
-
-                     var36 = var20;
-                     if (var1 == 0) {
-                        break label212;
-                     }
-                  }
-               }
-
-               var41 = (Entity)var36;
-               if (var1 == 0) {
-                  break label217;
-               }
-            }
-         }
-
-         var41 = null;
-      }
-
-      Entity var12 =((Entity)( var41));
-      if (var1 == 0) {
-         if (var12 == null) {
-            IIIllIlllIIllllIlllIllllIllIlIIIIIIIlIIIIIIIlllIIlIlIIIIIIIlllIllIIIlllIIIlIIlIIIlllI var53 = this;
-            if (var1 == 0) {
-               if (this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI) {
-                  return;
-               }
-
-               short var54 = -13925;
-               short var65 = 12078;
+      if (guard == 0) {
+         if (eleanor == null) {
+            if (!this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI) {
                me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("Searching for Eleanor...");
-               var53 = this;
+               this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = false;
             }
-
-            var53.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = false;
             return;
          }
-
          this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = true;
       }
 
-      label187: {
-         double var13 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .b(me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(var12), true);
-         double var82;
-         var10000 = (var82 = var13 - 2.0) == 0.0 ? 0 : (var82 < 0.0 ? -1 : 1);
-         if (var1 == 0) {
-            if (var10000 >= 0) {
-               break label187;
-            }
-
-            var10000 = ((me.octo.client.utils.player.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .i()) ? 1 : 0);
-         }
-
-         if (var10000 == 0) {
-            me.octo.client.utils.player.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.a(
-               new IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIIIIIIlIIlIIIlIlIIIlIIllIII(null, 0L, 3, null).a((LivingEntity)var12)
-            );
-         }
+      double distance = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(eleanor), true);
+      if (guard == 0 ? distance < 2.0D && !me.octo.client.utils.player.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i() : distance == 2.0D) {
+         me.octo.client.utils.player.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.a(new IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIIIIIIlIIlIIIlIlIIIlIIllIII(null, 0L, 3, null).a((LivingEntity)eleanor));
       }
-
-      label181: {
-         EntityHitResult var43 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .H();
-         if (var43 != null) {
-            Entity var44 = var43.getEntity();
-            if (var44 != null) {
-               Entity var21 = var44;
-               boolean var23 = false;
-               var45 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(var21);
-               if (var1 == 0) {
-                  break label181;
-               }
-            }
-         }
-
-         var45 = null;
+      EntityHitResult hit = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.H();
+      Entity hovered = hit == null ? null : hit.getEntity();
+      var point = hovered == null ? null : me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(hovered);
+      boolean same = Intrinsics.areEqual(guard == 0 ? point : null, me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(eleanor));
+      if (guard == 0 ? !same || this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl : same) {
+         return;
       }
-
-      label174: {
-         label266: {
-            label267: {
-               boolean var46 = Intrinsics.areEqual(
-                  var45, me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(var12)
-               );
-               if (var1 == 0) {
-                  if (!var46) {
-                     return;
-                  }
-
-                  var47 = this;
-                  if (var1 != 0) {
-                     break label267;
-                  }
-
-                  var46 = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
+      me.octo.client.utils.player.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g();
+      if (guard == 0) {
+         LocalPlayer player = this.a().player;
+         Inventory inventory = player == null ? null : player.getInventory();
+         if (inventory != null) {
+            for (int slot = 0; slot < 9; slot++) {
+               ItemStack item = inventory.getItem(slot);
+               Intrinsics.checkNotNullExpressionValue(item, "getItem(...)");
+               if (item.isEmpty()) {
+                  inventory.setSelectedSlot(slot);
+                  break;
                }
-
-               if (var46) {
-                  return;
-               }
-
-               me.octo.client.utils.player.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .g();
-               if (var1 != 0) {
-                  break label266;
-               }
-
-               var47 = this;
-            }
-
-            LocalPlayer var48 = this.a().player;
-            if (var48 != null) {
-               var49 = var48.getInventory();
-               break label174;
             }
          }
-
-         var49 = null;
-      }
-
-      Inventory var15 =((Inventory)( var49));
-      if (var1 == 0) {
-         label153: {
-            if (var15 != null) {
-               int var17 = 0;
-
-               while (var17 < 9) {
-                  ItemStack var50 = var15.getItem(var17);
-                  short var75 = -13951;
-                  short var80 = 4987;
-                  Intrinsics.checkNotNullExpressionValue(var50, "getItem(...)");
-                  ItemStack var19 = var50;
-                  if (var1 == 0) {
-                     boolean var51 = var19.isEmpty();
-                     if (var1 != 0) {
-                        break label153;
-                     }
-
-                     if (var51) {
-                        var15.setSelectedSlot(var17);
-                        if (var1 == 0) {
-                           break;
-                        }
-                     }
-
-                     var17++;
-                  }
-
-                  if (var1 != 0) {
-                     break;
-                  }
-               }
-            }
-
-            me.octo.client.utils.player.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .j();
-         }
-
-         short var52 = -13928;
+         me.octo.client.utils.player.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.j();
          this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = true;
-         short var64 = 25882;
-         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(
-            "Right-clicked Eleanor with empty hand, waiting for museum GUI..."
-         );
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("Right-clicked Eleanor with empty hand, waiting for museum GUI...");
       }
-
       this.d().f();
    }
 
    @SubscribeEvent
    public final void c(@NotNull me.octo.client.events.impl.llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI var1) {
-      Object var16 = null; // PX-FIX
-      String var12 = null; // PX-FIX
-      int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.q();
-      short var10002 = -13923;
-      short var10003 = -24132;
+      int guard = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.q();
       Intrinsics.checkNotNullParameter(var1, "event");
-      int var2 = var10000;
-      short var10 = ((short)((me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m()) ? 1 : 0));
-      if (var2 != 0) {
-         if ((var10 == 0)) {
+      boolean ready = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m();
+      if (guard != 0) {
+         if (!ready) {
             return;
          }
-
-         var10 = ((java.util.function.Supplier<Short>)(() -> { this.d().a(1000); return 0; })).get();
+         ready = this.d().a(Integer.valueOf(1000));
+      }
+      if (!ready) {
+         return;
       }
 
-      if ((var10 != 0)) {
-         String var3 = var1.k();
-         IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI var4 = null;
-         short var10001 = -13938;
-         var10002 = 5463;
-         if (!Intrinsics.areEqual(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI, "Unknown")) {
-            var4 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-               .c()
-               .c()
-               .b(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
-            if (var4 == null) {
-               var10 = -13942;
-               var10001 = 9627;
-               me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h(
-                  "Couldn't find the correct category! Please, add the item to the museum and restart the macro."
-               );
-               lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-                  .a(true);
-               this.a(true);
-            } else {
-               label122: {
-   pxClinit: {
-                  var10001 = -13952;
-                  var10002 = -15314;
-                  boolean var11 = Intrinsics.areEqual(var3, "Your Museum");
-                  if (var2 != 0) {
-                     if (var11) {
-                        me.octo.client.utils.player.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                           .a(var4.b(), 0, ContainerInput.PICKUP);
-                        this.d().f();
-                        break pxClinit;
-                     }
+      String title = var1.k();
+      if (Intrinsics.areEqual(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI, "Unknown")) {
+         return;
+      }
+      var category = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.c().c().b(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
+      if (category == null) {
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h(
+            "Couldn't find the correct category! Please, add the item to the museum and restart the macro."
+         );
+         lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.a(true);
+         this.a(true);
+         return;
+      }
 
-                     var12 = var3;
-                     if (var2 == 0) {
-                        break label122;
-                     }
-
-                     var10001 = -13941;
-                     var10002 = -26049;
-                     var11 = Intrinsics.areEqual(var3, "Confirm Donation");
-                  }
-
-                  if (var11) {
-                     label93: {
-                        label92: {
-                           Object var13 = var1.m();
-                           if (var2 != 0) {
-                              if (var13 == null) {
-                                 break label92;
-                              }
-
-                              var13 = CollectionsKt.getOrNull((List)var13, 20);
-                           }
-
-                           Slot var14 = (Slot)var13;
-                           if ((Slot)var13 != null) {
-                              ItemStack var15 = var14.getItem();
-                              if (var15 != null) {
-                                 var16 = var15.getItem();
-                                 if (var2 != 0) {
-                                    break label93;
-                                 }
-                              }
-                           }
-                        }
-
-                        var16 = null;
-                     }
-
-                     if (!Intrinsics.areEqual(var16, Items.LIME_TERRACOTTA)) {
-                        break pxClinit;
-                     }
-
-                     me.octo.client.utils.player.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                        .a(20, 0, ContainerInput.PICKUP);
-                     lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl var6 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-                        .c();
-                     int var7 = var6.b();
-                     var6.b(var7 + 1);
-                     var7 = var4.c();
-                     var4.a(var7 + 1);
-                     List var17 = var4.f();
-                     lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll var26 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-                        .e();
-                     Intrinsics.checkNotNull(var26);
-                     var17.remove(var26.a());
-                     lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-                        .a((lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll)null);
-                     this.a(true);
-                     if (var2 != 0) {
-                        break pxClinit;
-                     }
-                  }
-
-                  var12 = var3;
-               }
-}
-
-               if (var2 != 0) {
-                  if (var12 == null) {
-                     return;
-                  }
-
-                  var12 = var3;
-               }
-
-               var10001 = -13922;
-               var10002 = 4845;
-               boolean var18 = StringsKt.contains((CharSequence)var12, "Museum", false);
-               if (var2 != 0) {
-                  if (!var18) {
-                     return;
-                  }
-
-                  CharSequence var19 = var3;
-                  var10001 = -13931;
-                  var10002 = 27307;
-                  var18 = StringsKt.contains(var19, "Weapons", false);
-               }
-
-               label120: {
-   pxClinit: {
-                  if (var2 != 0) {
-                     if (var18) {
-                        break label120;
-                     }
-
-                     CharSequence var20 = var3;
-                     var10001 = -13930;
-                     var10002 = -28981;
-                     var18 = StringsKt.contains(var20, "Armor", false);
-                  }
-
-                  if (var2 != 0) {
-                     if (var18) {
-                        break label120;
-                     }
-
-                     CharSequence var21 = var3;
-                     var10001 = -13927;
-                     var10002 = 11677;
-                     var18 = StringsKt.contains(var21, "Rarities", false);
-                  }
-
-                  if (var2 != 0) {
-                     if (var18) {
-                        break label120;
-                     }
-
-                     CharSequence var22 = var3;
-                     var10001 = -13945;
-                     var10002 = -16840;
-                     var18 = StringsKt.contains(var22, "Special", false);
-                  }
-
-                  if (!var18) {
-                     break pxClinit;
-                  }
-               }
-}
-
-               me.octo.client.utils.player.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .a(this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII, 0, ContainerInput.PICKUP);
-               this.d().f();
-            }
+      boolean confirm = Intrinsics.areEqual(title, "Your Museum");
+      if (guard != 0) {
+         if (confirm) {
+            me.octo.client.utils.player.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(category.b(), 0, ContainerInput.PICKUP);
+            this.d().f();
+            return;
          }
+         confirm = Intrinsics.areEqual(title, "Confirm Donation");
+      }
+      if (confirm) {
+         List<?> slots = var1.m();
+         Object candidate = guard != 0 && slots != null ? CollectionsKt.getOrNull(slots, 20) : slots;
+         Slot slot = (Slot)candidate;
+         ItemStack stack = slot == null ? null : slot.getItem();
+         var item = stack == null ? null : stack.getItem();
+         if (!Intrinsics.areEqual(guard != 0 ? item : null, Items.LIME_TERRACOTTA)) {
+            return;
+         }
+         me.octo.client.utils.player.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(20, 0, ContainerInput.PICKUP);
+         var museum = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.c();
+         museum.b(museum.b() + 1);
+         category.a(category.c() + 1);
+         category.f().remove(java.util.Objects.requireNonNull(lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.e()).a());
+         lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.a((lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll)null);
+         this.a(true);
+         if (guard != 0) {
+            return;
+         }
+      }
+
+      // The original contains$default calls all use mask 2, so titles are case sensitive.
+      if (guard != 0 && title == null) {
+         return;
+      }
+      boolean matches = StringsKt.contains((CharSequence)title, "Museum", false);
+      if (guard != 0) {
+         if (!matches) {
+            return;
+         }
+         matches = StringsKt.contains((CharSequence)title, "Weapons", false)
+            || StringsKt.contains((CharSequence)title, "Armor", false)
+            || StringsKt.contains((CharSequence)title, "Rarities", false)
+            || StringsKt.contains((CharSequence)title, "Special", false);
+      }
+      if (matches) {
+         me.octo.client.utils.player.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII, 0, ContainerInput.PICKUP);
+         this.d().f();
       }
    }
 
@@ -693,7 +305,7 @@ public final class IIIllIlllIIllllIlllIllllIllIlIIIIIIIlIIIIIIIlllIIlIlIIIIIIIll
       int var2;
       ClientboundSystemChatPacket var8;
       label56: {
-         int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.p();
+         int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
          short var10002 = -13933;
          short var10003 = 28549;
          Intrinsics.checkNotNullParameter(var1, "event");
@@ -781,7 +393,7 @@ public final class IIIllIlllIIllllIlllIllllIllIlIIIIIIIlIIIIIIIlllIIlIlIIIIIIIll
    }
 
    public final int b(int var1) {
-      int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid.q();
+      int var10000 = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.q();
       byte var3 = 54;
       int var2 = var10000;
       var10000 = var1;

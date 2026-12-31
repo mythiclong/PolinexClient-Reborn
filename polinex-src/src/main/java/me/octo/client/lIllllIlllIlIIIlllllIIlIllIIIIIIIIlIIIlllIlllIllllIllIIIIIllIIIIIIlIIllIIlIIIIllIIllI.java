@@ -208,7 +208,7 @@ while (true) {
                      lIllllIlllIlIIIlllllIIlIllIIIIIIIIlIIIlllIlllIllllIllIIIIIllIIIIIIlIIllIIlIIIIllIIllI var14 = llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI;
                      short var22 = 11753;
                      var10002 = -23586;
-                     ArrayList[] var7 = new ArrayList[2];
+                     ArrayList<me.octo.client.IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll>[] var7 = new ArrayList[2];
                      IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll[] var8 = new IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll[]{
                         new IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll(
                            new BlockPos(-537, 100, -269),

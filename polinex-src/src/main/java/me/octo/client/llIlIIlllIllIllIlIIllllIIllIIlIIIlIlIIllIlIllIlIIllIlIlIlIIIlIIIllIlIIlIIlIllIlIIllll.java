@@ -18,23 +18,11 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll {
-   public static <T> T a(Object p0, Object p1, Object p2) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllI
-
    @NotNull
    public static llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    static {
-      // PX-FIX r753: obfuscator guard. The jar's int/boolean getters take an extra branch on the static
-      // string returned by b(): with a null guard they fall through to `ireturn` and return only the
-      // `instanceof` flag (0/1); with a non-null guard they return the stored value (jar offsets 29-76 of
-      // a:(Ljava/lang/String;I)I). The jar only ever sets that field lazily from aString() via c("ARSvUb")
-      // (jar offsets 69-80 of a:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;), so any call order
-      // that reads an int before a String yields 0. Seeding the same literal at class init keeps every
-      // getter's bytecode path identical and removes the ordering dependency.
-      IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = "ARSvUb";
-      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl =
-         new llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll();
+      c("x8H5Vc");
+      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll((kotlin.jvm.internal.DefaultConstructorMarker)null);
    }
    @NotNull
    private final Map<String, Object> lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = new LinkedHashMap<>();
@@ -50,7 +38,7 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
    }
 
    @NotNull
-   public final String aString(@NotNull String var1, @NotNull String var2) {
+   public final String a(@NotNull String var1, @NotNull String var2) {
       String var6;
       label22: {
          short var10001 = 19929;
@@ -122,11 +110,7 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
             return ((Number)var4).floatValue();
          }
 
-         if (var3 == null) {
-            return ((Number)var4).floatValue();
-         }
-
-         var5 = var4 instanceof Number;
+         var5 = var3 == null || var4 instanceof Number;
       }
 
       return !var5 ? var2 : ((Number)var4).floatValue();
@@ -139,13 +123,8 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
       Intrinsics.checkNotNullParameter(var1, "key");
       String var3 = var10000;
       Object var4 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.get(var1);
-      if (var3 != null) {
-         if (!(var4 instanceof Boolean)) {
-            return var2;
-         }
-      }
-
-      return var4 instanceof Boolean ? (Boolean)var4 : var2;
+      Boolean value = var3 == null || var4 instanceof Boolean ? (Boolean)var4 : null;
+      return value != null ? value.booleanValue() : var2;
    }
 
    @Nullable
@@ -199,9 +178,13 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
    @NotNull
    public final JsonElement a() {
       JsonObject var2 = new JsonObject();
+      String guard = b();
       for (Entry<String, Object> var6 : this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.entrySet()) {
          String var9 = var6.getKey();
          Object var10 = var6.getValue();
+         if (guard == null) {
+            return var2;
+         }
          if (var10 == null) {
             continue;
          }
@@ -217,9 +200,14 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
             var28 = ((llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll)var10).a();
          } else if (var10 instanceof List) {
             JsonArray var12 = new JsonArray();
-            for (Object var20 : (List<?>)var10) {
+            for (Object var20 : (Iterable<?>)var10) {
                if (var20 instanceof llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll) {
                   var12.add(((llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll)var20).a());
+                  if (guard == null) {
+                     me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(
+                        new me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[3]
+                     );
+                  }
                } else if (var20 instanceof String) {
                   var12.add(new JsonPrimitive((String)var20));
                } else if (var20 instanceof Number) {
@@ -230,6 +218,7 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
                   var12.add(new JsonPrimitive(var20.toString()));
                }
             }
+            Unit var24 = Unit.INSTANCE;
             var28 = var12;
          } else {
             var28 = new JsonPrimitive(var10.toString());
@@ -539,16 +528,9 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-   public static me.octo.client.PXDyn var32 = null; // PX-FIX missing field v2
-   
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-        // PX-FIX DCM: kotlin-synthesized <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
-           this();
-        }
-
+      public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
+         this();
+      }
 
       private static String[] a;
       private static String[] b;
@@ -558,18 +540,24 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
 
       @NotNull
       public final llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll a(@NotNull JsonElement var1) {
+         String guard = llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll.b();
          Intrinsics.checkNotNullParameter(var1, "json");
          llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll var3 =
             new llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll();
-         if (!var1.isJsonObject()) {
+         if (guard != null && !var1.isJsonObject()) {
             return var3;
          }
 
-         for (Entry<String, JsonElement> var8 : var1.getAsJsonObject().entrySet()) {
+         Iterable<Entry<String, JsonElement>> entries = var1.getAsJsonObject().entrySet();
+         Intrinsics.checkNotNullExpressionValue(entries, "entrySet(...)");
+         for (Entry<String, JsonElement> var8 : entries) {
             Intrinsics.checkNotNull(var8);
             String var10 = var8.getKey();
             JsonElement var11 = var8.getValue();
             Intrinsics.checkNotNull(var10);
+            if (guard == null) {
+               return var3;
+            }
             Object var40;
             if (var11.isJsonPrimitive()) {
                JsonPrimitive var28 = var11.getAsJsonPrimitive();
@@ -581,16 +569,22 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
                   var40 = var28.getAsString();
                }
             } else if (var11.isJsonObject()) {
-               var40 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var11);
+               llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll factory = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+               Intrinsics.checkNotNull(var11);
+               var40 = factory.a(var11);
             } else if (var11.isJsonArray()) {
-               JsonArray var41 = var11.getAsJsonArray();
-               List<Object> var17 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(var41, 10));
+               Iterable<JsonElement> var41 = var11.getAsJsonArray();
+               Intrinsics.checkNotNullExpressionValue(var41, "getAsJsonArray(...)");
+               java.util.Collection<Object> var17 = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(var41, 10));
                for (JsonElement var21 : var41) {
                   Object var34;
                   if (var21.isJsonObject()) {
-                     var34 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var21);
+                     llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll factory = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+                     Intrinsics.checkNotNull(var21);
+                     var34 = factory.a(var21);
                   } else if (var21.isJsonPrimitive()) {
                      JsonPrimitive var24 = var21.getAsJsonPrimitive();
+                     llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll var25 = new llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll();
                      Object var45;
                      if (var24.isBoolean()) {
                         var45 = var24.getAsBoolean();
@@ -599,8 +593,6 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
                      } else {
                         var45 = var24.getAsString();
                      }
-                     llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll var25 =
-                        new llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll();
                      var25.a("value", var45);
                      var34 = var25;
                   } else {
@@ -608,7 +600,7 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
                   }
                   var17.add(var34);
                }
-               var40 = var17;
+               var40 = (List<?>)var17;
             } else {
                var40 = null;
             }
@@ -1018,10 +1010,13 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
          var2 = "";
       }
 
-      return var0.aString(var1, var2);
+      return var0.a(var1, var2);
    }
 
    public static int a(llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll var0, String var1, int var2, int var3, Object var4) {
+      if (b() == null) {
+         return var3 & 2;
+      }
       if ((var3 & 2) != 0) {
          var2 = 0;
       }
@@ -1038,6 +1033,10 @@ public final class llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIl
    }
 
    public static boolean a(llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll var0, String var1, boolean var2, int var3, Object var4) {
+      if (b() == null) {
+         // The original returns mask & 2 through a boolean ireturn, which retains bit zero.
+         return ((var3 & 2) & 1) != 0;
+      }
       if ((var3 & 2) != 0) {
          var2 = false;
       }

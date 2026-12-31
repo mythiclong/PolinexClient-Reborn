@@ -28,23 +28,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll {
-    public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7) { return null; } // PX-FIX ovld2
-   public static me.octo.client.PXDyn var21 = null; // PX-FIX missing field v2
-   
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIII
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIII
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIII
-
-   public static <T> T b(Object p0, Object p1, Object p2, Object p3) { return null; } // PX-FIX ovld
-
    @NotNull
    public static llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private static int lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
@@ -70,26 +53,17 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
    @NotNull
    public final Vec3 a() {
       int var1 = c();
-      if (var1 != 0) {
-         LocalPlayer var10000 = IllIIlIllIIIllIlIIlIIIlllllllllIIIIIIIIIlIlllIIIlIlIIIlIlIIlllIIIlIllllIIlIlIIlIlllIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .a()
-            .player;
-         if (var10000 != null) {
-            LocalPlayer var2 = var10000;
-            Vec3 var4 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(var2)
-               .add(0.0, me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.x(), 0.0);
-            short var5 = 12095;
-            short var6 = -15472;
-            Intrinsics.checkNotNullExpressionValue(var4, "add(...)");
-            return var4;
-         }
+      LocalPlayer var2;
+      if (var1 == 0 || (var2 = IllIIlIllIIIllIlIIlIIIlllllllllIIIIIIIIIlIlllIIIlIlIIIlIlIIlllIIIlIllllIIlIlIIlIlllIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().player) == null) {
+         Vec3 var3 = Vec3.ZERO;
+         Intrinsics.checkNotNullExpressionValue(var3, "ZERO");
+         return var3;
       }
 
-      Vec3 var3 = Vec3.ZERO;
-      short var10002 = 12088;
-      short var10003 = -11207;
-      Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-      return var3;
+      Vec3 var4 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(var2)
+         .add(0.0, me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.x(), 0.0);
+      Intrinsics.checkNotNullExpressionValue(var4, "add(...)");
+      return var4;
    }
 
    private final Vec3 b() {
@@ -146,106 +120,57 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
       }
    }
 
-   // $VF: Extended synchronized range to monitorexit
-   // $VF: Could not create synchronized statement, marking monitor enters and exits
-   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
    private final AABB[] a(ClientLevel var1, MutableBlockPos var2, long var3) {
-      Object var36 = null; // PX-FIX
-      AABB[] var7 = (AABB[])IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-      int var10000 = c();
-      synchronized (var7){} // $VF: monitorenter 
-      int var5 = var10000;
-
-      try {
-         boolean var8 = false;
+      Object var7 = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+      int var5 = c();
+      synchronized (var7) {
          if (var5 != 0) {
-            AABB[] var31 = (AABB[])IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.get(var3);
-            if (var31 != null) {
-               AABB[] var27 = var31;
-               boolean var29 = false;
-               return var27;
+            AABB[] var9 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.get(var3);
+            if (var9 != null) {
+               return var9;
             }
          }
-
-         Object var24 = null;
-      } finally {
-         // $VF: monitorexit
       }
 
-      label131: {
-         BlockState var32 = var1.getBlockState(var2);
-         short var10002 = 12069;
-         short var10003 = 16416;
-         Intrinsics.checkNotNullExpressionValue(var32, "getBlockState(...)");
-         BlockState var6 = var32;
-         BlockState var33 = var6;
-         if (var5 != 0) {
-            if (var6.isAir()) {
-               var36 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-               break label131;
-            }
-
-            var33 = var6;
-         }
-
-         List var34 = var33.getShape(var1, var2).toAabbs();
-         var10002 = 12081;
-         var10003 = -14578;
-         Intrinsics.checkNotNullExpressionValue(var34, "toAabbs(...)");
-         List var25 = var34;
-         var10000 = ((var25.isEmpty()) ? 1 : 0);
-         if (var5 != 0) {
-            if (var10000 != 0) {
-               var36 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-               break label131;
-            }
-
-            var10000 = var2.getX();
-         }
-
-         double var9 = var10000;
-         double var11 = var2.getY();
-         double var13 = var2.getZ();
-         int var15 = 0;
-         int var16 = var25.size();
-         AABB[] var17 = new AABB[var16];
-
-         while (var15 < var16) {
-            var36 = var17;
-            if (var5 == 0) {
-               break label131;
-            }
-
-            var17[var15] = ((AABB)var25.get(var15)).move(var9, var11, var13);
-            var15++;
-            if (var5 == 0) {
-               break;
+      BlockState var6 = var1.getBlockState(var2);
+      Intrinsics.checkNotNullExpressionValue(var6, "getBlockState(...)");
+      AABB[] var17;
+      if (var5 != 0 && var6.isAir()) {
+         var17 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+      } else {
+         List<AABB> var8 = var6.getShape(var1, var2).toAabbs();
+         Intrinsics.checkNotNullExpressionValue(var8, "toAabbs(...)");
+         boolean var18 = var8.isEmpty();
+         if (var5 != 0 && var18) {
+            var17 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         } else {
+            double var9 = var5 != 0 ? var2.getX() : (var18 ? 1 : 0);
+            double var11 = var2.getY();
+            double var13 = var2.getZ();
+            int var16 = var8.size();
+            var17 = new AABB[var16];
+            for (int var15 = 0; var15 < var16 && var5 != 0; var15++) {
+               var17[var15] = var8.get(var15).move(var9, var11, var13);
             }
          }
-
-         var36 = var17;
       }
 
-      var7 = ((AABB[])( var36));
-      Object var26 = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-      synchronized (var26) {
-         boolean var10 = false;
-         Object var37 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      synchronized (IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII) {
+         Long2ObjectOpenHashMap<AABB[]> var19 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         Object var20 = var19;
          if (var5 != 0) {
-            if (IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.size() >= 100000) {
+            if (var19.size() >= 100000) {
                IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.clear();
             }
-
-            var37 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.put(var3, var7);
+            var20 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.put(var3, var17);
          }
-
-         AABB[] var28 = (AABB[])var37;
-         return ((AABB[])(Object)(var7));
+         AABB[] var10 = (AABB[])var20;
       }
+      return var17;
    }
 
    @NotNull
-   public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid a(
+   public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
       @NotNull Vec3 var1, @NotNull List<? extends Class<? extends Entity>> var2, @NotNull Vec3 var3
    ) {
       int var10000 = c();
@@ -272,12 +197,12 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
          }
       }
 
-      return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+      return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .a();
    }
 
    @NotNull
-   public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid a(
+   public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
       @NotNull Vec3 var1, double var2, @NotNull List<? extends Class<? extends Entity>> var4, @NotNull Vec3 var5
    ) {
       short var10001 = 12074;
@@ -301,130 +226,35 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
       return this.a(var9, var4, var5);
    }
 
-   private final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid a(
+   private final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
       ClientLevel var1,
       Vec3 var2,
       Vec3 var3,
       llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[] var4
    ) {
-      int var10000 = d();
+      int var5 = d();
       double var6 = var3.x - var2.x;
-      int var5 = var10000;
       double var8 = var3.y - var2.y;
       double var10 = var3.z - var2.z;
       double var12 = Math.sqrt(var6 * var6 + var8 * var8 + var10 * var10);
-      double var73 = var12;
-      double var10001 = 1.0E-7;
-      if (var5 == 0) {
-         if (var12 < 1.0E-7) {
-            Vec3 var90 = Vec3.ZERO;
-            short var93 = 12073;
-            byte var96 = 43;
-            Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-            return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid(
-               var90,
-               llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-               null,
-               null,
-               12,
-               null
-            );
-         }
-
-         var73 = var6;
-         var10001 = var12;
+      if (var5 == 0 && var12 < 1.0E-7) {
+         Vec3 var90 = Vec3.ZERO;
+         Intrinsics.checkNotNullExpressionValue(var90, "ZERO");
+         return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var90, llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, null, null, 12, null);
       }
 
-      double var14 = var73 / var10001;
+      double var14 = var5 == 0 ? var6 / var12 : var12 / 1.0E-7;
       double var16 = var8 / var12;
       double var18 = var10 / var12;
-      double var97;
-      var10000 = (var97 = var14 - 0.0) == 0.0 ? 0 : (var97 < 0.0 ? -1 : 1);
-      if (var5 == 0) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
-      }
-
-      double var20 = ((((var10000 != 0 ? 1 : 0)!= 0) ? 1.0 / var14 : 1.0E30));
-      double var98;
-      var10000 = (var98 = var16 - 0.0) == 0.0 ? 0 : (var98 < 0.0 ? -1 : 1);
-      if (var5 == 0) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
-      }
-
-      double var22 = ((((var10000 != 0 ? 1 : 0)!= 0) ? 1.0 / var16 : 1.0E30));
-      double var99;
-      var10000 = (var99 = var18 - 0.0) == 0.0 ? 0 : (var99 < 0.0 ? -1 : 1);
-      if (var5 == 0) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
-      }
-
-      double var24;
-      int var26;
-      int var27;
-      int var28;
-      label301: {
-         var24 = ((((var10000 != 0 ? 1 : 0)!= 0) ? 1.0 / var18 : 1.0E30));
-         var26 = (int)Math.floor(var2.x);
-         var27 = (int)Math.floor(var2.y);
-         var28 = (int)Math.floor(var2.z);
-         double var100;
-         var10000 = (var100 = var14 - 0.0) == 0.0 ? 0 : (var100 < 0.0 ? -1 : 1);
-         if (var5 == 0) {
-            if (var10000 > 0) {
-               var10000 = 1;
-               break label301;
-            }
-
-            double var101;
-            var10000 = (var101 = var14 - 0.0) == 0.0 ? 0 : (var101 < 0.0 ? -1 : 1);
-         }
-
-         if (var5 == 0) {
-            var10000 = var10000 < 0 ? -1 : 0;
-         }
-      }
-
-      int var29;
-      label295: {
-         var29 = var10000;
-         double var102;
-         var10000 = (var102 = var16 - 0.0) == 0.0 ? 0 : (var102 < 0.0 ? -1 : 1);
-         if (var5 == 0) {
-            if (var10000 > 0) {
-               var10000 = 1;
-               break label295;
-            }
-
-            double var103;
-            var10000 = (var103 = var16 - 0.0) == 0.0 ? 0 : (var103 < 0.0 ? -1 : 1);
-         }
-
-         if (var5 == 0) {
-            var10000 = var10000 < 0 ? -1 : 0;
-         }
-      }
-
-      int var30;
-      label289: {
-         var30 = var10000;
-         double var104;
-         var10000 = (var104 = var18 - 0.0) == 0.0 ? 0 : (var104 < 0.0 ? -1 : 1);
-         if (var5 == 0) {
-            if (var10000 > 0) {
-               var10000 = 1;
-               break label289;
-            }
-
-            double var105;
-            var10000 = (var105 = var18 - 0.0) == 0.0 ? 0 : (var105 < 0.0 ? -1 : 1);
-         }
-
-         if (var5 == 0) {
-            var10000 = var10000 < 0 ? -1 : 0;
-         }
-      }
-
-      int var31 = var10000;
+      double var20 = (var5 == 0 ? var14 != 0.0 : var14 == 0.0) ? 1.0 / var14 : 1.0E30;
+      double var22 = (var5 == 0 ? var16 != 0.0 : var16 == 0.0) ? 1.0 / var16 : 1.0E30;
+      double var24 = (var5 == 0 ? var18 != 0.0 : var18 == 0.0) ? 1.0 / var18 : 1.0E30;
+      int var26 = (int)Math.floor(var2.x);
+      int var27 = (int)Math.floor(var2.y);
+      int var28 = (int)Math.floor(var2.z);
+      int var29 = var14 > 0.0 ? 1 : (var5 == 0 ? var14 < 0.0 : var14 != 0.0) ? -1 : 0;
+      int var30 = var16 > 0.0 ? 1 : (var5 == 0 ? var16 < 0.0 : var16 != 0.0) ? -1 : 0;
+      int var31 = var18 > 0.0 ? 1 : (var5 == 0 ? var18 < 0.0 : var18 != 0.0) ? -1 : 0;
       double var32 = var29 != 0 ? Math.abs(var20) : Double.MAX_VALUE;
       double var34 = var30 != 0 ? Math.abs(var22) : Double.MAX_VALUE;
       double var36 = var31 != 0 ? Math.abs(var24) : Double.MAX_VALUE;
@@ -433,637 +263,192 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
       double var42 = this.a(var2.z, var28, var31, var24);
       MutableBlockPos var44 = new MutableBlockPos();
       int var45 = (int)(var12 * 3 + 3);
-      var10000 = var4.length;
-      if (var5 == 0) {
-         var10000 = var10000 == 0 ? 1 : 0;
-      }
-
-      int var46 = var10000 == 0 ? 1 : 0;
-      llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var47 = null;
+      boolean var46 = var5 == 0 ? var4.length != 0 : var4.length == 0;
+      llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var47 = null;
       double var48 = var12;
-      int var50 = 0;
+      for (int var50 = 0; var50 < var45; var50++) {
+         long var51 = BlockPos.asLong(var26, var27, var28);
+         var44.set(var26, var27, var28);
+         AABB[] var53 = this.a(var1, var44, var51);
+         if (var5 != 0) {
+            break;
+         }
+         for (AABB var56 : var53) {
+            Double var57 = this.a(var2, var20, var22, var24, var56, var48);
+            if (var57 != null && var57 < var48) {
+               var48 = var57;
+               Vec3 var10002 = var2.add(var14 * var57, var16 * var57, var18 * var57);
+               Intrinsics.checkNotNullExpressionValue(var10002, "add(...)");
+               var47 = new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var10002, llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, var44.immutable(), null, 8, null);
+            }
+         }
+         if (var46) {
+            double var70 = var26;
+            double var71 = var70 + 1.0;
+            double var72 = var27;
+            double var59 = var72 + 1.0;
+            double var61 = var28;
+            double var63 = var61 + 1.0;
+            for (llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var67 : var4) {
+               AABB var68 = var67.b();
+               if (var68.maxX <= var70 || var68.minX >= var71 || var68.maxY <= var72 || var68.minY >= var59
+                  || var68.maxZ <= var61 || var68.minZ >= var63) {
+                  continue;
+               }
+               Double var69 = this.a(var2, var20, var22, var24, var68, var48);
+               if (var69 != null && var69 < var48) {
+                  var48 = var69;
+                  Vec3 var88 = var2.add(var14 * var69, var16 * var69, var18 * var69);
+                  Intrinsics.checkNotNullExpressionValue(var88, "add(...)");
+                  var47 = new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var88, llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, null, var67.a(), 4, null);
+               }
+            }
+         }
 
-      while (true) {
-         label279:
-         if (var50 < var45) {
-            long var51 = BlockPos.asLong(var26, var27, var28);
-            var44.set(var26, var27, var28);
-            AABB[] var53 = this.a(var1, var44, var51);
-            int var54 = 0;
-            if (var5 != 0) {
+         if (var38 <= var40 && var38 <= var42) {
+            if (var38 > var12) {
                break;
             }
-
-            int var55 = var53.length;
-
-            label276: {
-               label275:
-               while (true) {
-                  if (var54 < var55) {
-                     AABB var56 = var53[var54];
-                     Double var57 = this.a(var2, var20, var22, var24, var56, var48);
-                     if (var5 != 0) {
-                        break;
-                     }
-
-                     if (var5 == 0) {
-                        label268:
-                        if (var57 != null) {
-                           double var81 = var57;
-                           if (var5 == 0) {
-                              if (!(var81 < var48)) {
-                                 break label268;
-                              }
-
-                              var81 = var57;
-                           }
-
-                           var48 = var81;
-                           Vec3 var10002 = var2.add(var14 * var57, var16 * var57, var18 * var57);
-                           short var10004 = 12090;
-                           short var10005 = 25836;
-                           Intrinsics.checkNotNullExpressionValue(var10002, "add(...)");
-                           var47 = new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid(
-                              var10002,
-                              llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII,
-                              var44.immutable(),
-                              null,
-                              8,
-                              null
-                           );
-                        }
-
-                        var54++;
-                     }
-
-                     if (var5 == 0) {
-                        continue;
-                     }
-                  }
-
-                  var10000 = var46;
-                  if (var5 != 0) {
-                     break label276;
-                  }
-
-                  if (var46 != 0) {
-                     double var70 = var26;
-                     double var71 = var70 + 1.0;
-                     double var72 = var27;
-                     double var59 = var72 + 1.0;
-                     double var61 = var28;
-                     double var63 = var61 + 1.0;
-                     int var65 = 0;
-                     int var66 = var4.length;
-
-                     while (var65 < var66) {
-                        llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var67 = var4[var65];
-                        AABB var68 = var67.b();
-                        label251:
-                        if (var5 == 0) {
-                           double var106;
-                           var10000 = (var106 = var68.maxX - var70) == 0.0 ? 0 : (var106 < 0.0 ? -1 : 1);
-                           if (var5 != 0) {
-                              break label276;
-                           }
-
-                           label248:
-                           if (var10000 > 0) {
-                              double var107;
-                              var10000 = (var107 = var68.minX - var71) == 0.0 ? 0 : (var107 < 0.0 ? -1 : 1);
-                              if (var5 == 0) {
-                                 if (var10000 >= 0) {
-                                    break label248;
-                                 }
-
-                                 double var108;
-                                 var10000 = (var108 = var68.maxY - var72) == 0.0 ? 0 : (var108 < 0.0 ? -1 : 1);
-                              }
-
-                              if (var5 == 0) {
-                                 if (var10000 <= 0) {
-                                    break label248;
-                                 }
-
-                                 double var109;
-                                 var10000 = (var109 = var68.minY - var59) == 0.0 ? 0 : (var109 < 0.0 ? -1 : 1);
-                              }
-
-                              if (var5 == 0) {
-                                 if (var10000 >= 0) {
-                                    break label248;
-                                 }
-
-                                 double var110;
-                                 var10000 = (var110 = var68.maxZ - var61) == 0.0 ? 0 : (var110 < 0.0 ? -1 : 1);
-                              }
-
-                              if (var5 == 0) {
-                                 if (var10000 <= 0) {
-                                    break label248;
-                                 }
-
-                                 double var111;
-                                 var10000 = (var111 = var68.minZ - var63) == 0.0 ? 0 : (var111 < 0.0 ? -1 : 1);
-                              }
-
-                              if (var10000 < 0) {
-                                 Double var69 = this.a(var2, var20, var22, var24, var68, var48);
-                                 if (var5 != 0) {
-                                    break label251;
-                                 }
-
-                                 label225:
-                                 if (var69 != null) {
-                                    double var84 = var69;
-                                    if (var5 == 0) {
-                                       if (!(var84 < var48)) {
-                                          break label225;
-                                       }
-
-                                       var84 = var69;
-                                    }
-
-                                    var48 = var84;
-                                    Vec3 var88 = var2.add(var14 * var69, var16 * var69, var18 * var69);
-                                    short var91 = 12090;
-                                    short var94 = 25836;
-                                    Intrinsics.checkNotNullExpressionValue(var88, "add(...)");
-                                    var47 = new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid(
-                                       var88,
-                                       llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-                                       null,
-                                       var67.a(),
-                                       4,
-                                       null
-                                    );
-                                 }
-                              }
-                           }
-
-                           var65++;
-                        }
-
-                        if (var5 != 0) {
-                           break label275;
-                        }
-                     }
-                  }
-                  break;
-               }
-
-               double var112;
-               var10000 = (var112 = var38 - var40) == 0.0 ? 0 : (var112 < 0.0 ? -1 : 1);
+            var38 += var32;
+            var26 += var29;
+         } else if (var40 <= var42) {
+            if (var40 > var12) {
+               break;
             }
-
-            label323: {
-               label206:
-               if (var5 == 0) {
-                  if (var10000 <= 0) {
-                     double var113;
-                     var10000 = (var113 = var38 - var42) == 0.0 ? 0 : (var113 < 0.0 ? -1 : 1);
-                     if (var5 != 0) {
-                        break label206;
-                     }
-
-                     if (var10000 <= 0) {
-                        double var114;
-                        var10000 = (var114 = var38 - var12) == 0.0 ? 0 : (var114 < 0.0 ? -1 : 1);
-                        if (var5 == 0) {
-                           if (var10000 > 0) {
-                              break label279;
-                           }
-
-                           var38 += var32;
-                           var10000 = var26 + var29;
-                        }
-
-                        var26 = var10000;
-                        if (var5 == 0) {
-                           break label323;
-                        }
-                     }
-                  }
-
-                  double var115;
-                  var10000 = (var115 = var40 - var42) == 0.0 ? 0 : (var115 < 0.0 ? -1 : 1);
-               }
-
-               if (var5 == 0) {
-                  if (var10000 <= 0) {
-                     double var116;
-                     var10000 = (var116 = var40 - var12) == 0.0 ? 0 : (var116 < 0.0 ? -1 : 1);
-                     if (var5 == 0) {
-                        if (var10000 > 0) {
-                           break label279;
-                        }
-
-                        var40 += var34;
-                        var10000 = var27 + var30;
-                     }
-
-                     var27 = var10000;
-                     if (var5 == 0) {
-                        break label323;
-                     }
-                  }
-
-                  double var117;
-                  var10000 = (var117 = var42 - var12) == 0.0 ? 0 : (var117 < 0.0 ? -1 : 1);
-               }
-
-               if (var5 == 0) {
-                  if (var10000 > 0) {
-                     break label279;
-                  }
-
-                  var42 += var36;
-                  var10000 = var28 + var31;
-               }
-
-               var28 = var10000;
+            var40 += var34;
+            var27 += var30;
+         } else {
+            if (var42 > var12) {
+               break;
             }
-
-            var50++;
-            if (var5 == 0) {
-               continue;
-            }
+            var42 += var36;
+            var28 += var31;
          }
-
-         if (var47 != null) {
-            return var47;
-         }
-         break;
       }
 
+      if (var47 != null) {
+         return var47;
+      }
       Vec3 var89 = Vec3.ZERO;
-      short var92 = 12073;
-      byte var95 = 43;
-      Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-      return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid(
-         var89,
-         llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-         null,
-         null,
-         12,
-         null
-      );
+      Intrinsics.checkNotNullExpressionValue(var89, "ZERO");
+      return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var89, llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, null, null, 12, null);
    }
 
-   // $VF: Extended synchronized range to monitorexit
-   // $VF: Could not create synchronized statement, marking monitor enters and exits
-   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
    private final boolean b(ClientLevel var1, MutableBlockPos var2, long var3) {
       Object var7 = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
-      int var10000 = c();
-      synchronized (var7){} // $VF: monitorenter 
-      int var5 = var10000;
-
-      try {
-         boolean var8 = false;
+      int var5 = c();
+      synchronized (var7) {
          byte var9 = lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.get(var3);
          if (var5 != 0 && var9 != 0) {
-            var10000 = var9;
-            if (var5 != 0) {
-               var10000 = var9 == 1 ? 1 : 0;
-            }
-
-            return (var10000 != 0);
+            return var9 == 1;
          }
-
-         Unit var15 = Unit.INSTANCE;
-      } finally {
-         // $VF: monitorexit
+         Unit var8 = Unit.INSTANCE;
       }
 
       me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var19 = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
       BlockState var10001 = var1.getBlockState(var2);
-      short var10003 = 12075;
-      short var10004 = 5882;
       Intrinsics.checkNotNullExpressionValue(var10001, "getBlockState(...)");
-      byte var6 = ((byte)((var19.a(var10001)) ? 1 : 0));
-      Object var16 = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
-      synchronized (var16) {
-         byte var17 = 0;
+      boolean var6 = var19.a(var10001);
+      synchronized (IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) {
          Long2ByteOpenHashMap var20 = lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
          if (var5 != 0) {
-            if (lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.size() >= 100000) {
+            if (var20.size() >= 100000) {
                lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.clear();
             }
-
             var20 = lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
          }
-
-         int var10002 = var6;
-         if (var5 != 0) {
-            var10002 = var6 != 0 ? 1 : 2;
-         }
-
-         var17 = var20.put(var3, (byte)var10002);
-         return (var6 != 0);
+         byte var9 = var20.put(var3, (byte)(var6 ? 1 : (var5 != 0 ? 2 : 0)));
       }
+      return var6;
    }
 
    @NotNull
-   public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid a(
+   public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
       @NotNull Vec3 var1, @NotNull Vec3 var2
-   ) { double var21 = 0.0; // PX-FIX hoist
-        
-      int var10000 = d();
-      short var10002 = 12074;
-      short var10003 = -14422;
+   ) {
+      int var3 = d();
       Intrinsics.checkNotNullParameter(var1, "to");
-      var10002 = 12067;
-      var10003 = 6755;
       Intrinsics.checkNotNullParameter(var2, "from");
-      int var3 = var10000;
-      if (var3 == 0) {
-         ClientLevel var49 = IllIIlIllIIIllIlIIlIIIlllllllllIIIIIIIIIlIlllIIIlIlIIIlIlIIlllIIIlIllllIIlIlIIlIlllIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .a()
-            .level;
-         if (var49 != null) {
-            ClientLevel var4 = var49;
-            double var5 = var1.x - var2.x;
-            double var7 = var1.y - var2.y;
-            double var9 = var1.z - var2.z;
-            double var11 = Math.sqrt(var5 * var5 + var7 * var7 + var9 * var9);
-            double var50 = var11;
-            double var10001 = 1.0E-7;
-            if (var3 == 0) {
-               if (var11 < 1.0E-7) {
-                  Vec3 var66 = Vec3.ZERO;
-                  short var72 = 12073;
-                  byte var77 = 43;
-                  Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-                  return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid(
-                     var66,
-                     llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-                     null,
-                     null,
-                     12,
-                     null
-                  );
-               }
-
-               var50 = var5;
-               var10001 = var11;
-            }
-
-            double var13 = var50 / var10001;
-            double var15 = var7 / var11;
-            double var17 = var9 / var11;
-            double var78;
-            var10000 = (var78 = var13 - 0.0) == 0.0 ? 0 : (var78 < 0.0 ? -1 : 1);
-            if (var3 == 0) {
-               var10000 = (((var10000 == 0) ? 1 : 0));
-            }
-
-            double var19 = ((((var10000 != 0 ? 1 : 0)!= 0) ? 1.0 / var13 : 1.0E30));
-            double var79;
-            var10000 = (var79 = var15 - 0.0) == 0.0 ? 0 : (var79 < 0.0 ? -1 : 1);
-            if (var3 == 0) {
-               var10000 = (((var10000 == 0) ? 1 : 0));
-            }
-
-             var21 = ((((var10000 != 0 ? 1 : 0)!= 0) ? 1.0 / var15 : 1.0E30));
-            double var80;
-            var10000 = (var80 = var17 - 0.0) == 0.0 ? 0 : (var80 < 0.0 ? -1 : 1);
-            if (var3 == 0) {
-               var10000 = (((var10000 == 0) ? 1 : 0));
-            }
-
-            double var23;
-            int var25;
-            int var26;
-            int var27;
-            label188: {
-               var23 = ((((var10000 != 0 ? 1 : 0)!= 0) ? 1.0 / var17 : 1.0E30));
-               var25 = (int)Math.floor(var2.x);
-               var26 = (int)Math.floor(var2.y);
-               var27 = (int)Math.floor(var2.z);
-               double var81;
-               var10000 = (var81 = var13 - 0.0) == 0.0 ? 0 : (var81 < 0.0 ? -1 : 1);
-               if (var3 == 0) {
-                  if (var10000 > 0) {
-                     var10000 = 1;
-                     break label188;
-                  }
-
-                  double var82;
-                  var10000 = (var82 = var13 - 0.0) == 0.0 ? 0 : (var82 < 0.0 ? -1 : 1);
-               }
-
-               if (var3 == 0) {
-                  var10000 = var10000 < 0 ? -1 : 0;
-               }
-            }
-
-            int var28;
-            label182: {
-               var28 = var10000;
-               double var83;
-               var10000 = (var83 = var15 - 0.0) == 0.0 ? 0 : (var83 < 0.0 ? -1 : 1);
-               if (var3 == 0) {
-                  if (var10000 > 0) {
-                     var10000 = 1;
-                     break label182;
-                  }
-
-                  double var84;
-                  var10000 = (var84 = var15 - 0.0) == 0.0 ? 0 : (var84 < 0.0 ? -1 : 1);
-               }
-
-               if (var3 == 0) {
-                  var10000 = var10000 < 0 ? -1 : 0;
-               }
-            }
-
-            int var29;
-            label176: {
-               var29 = var10000;
-               double var85;
-               var10000 = (var85 = var17 - 0.0) == 0.0 ? 0 : (var85 < 0.0 ? -1 : 1);
-               if (var3 == 0) {
-                  if (var10000 > 0) {
-                     var10000 = 1;
-                     break label176;
-                  }
-
-                  double var86;
-                  var10000 = (var86 = var17 - 0.0) == 0.0 ? 0 : (var86 < 0.0 ? -1 : 1);
-               }
-
-               if (var3 == 0) {
-                  var10000 = var10000 < 0 ? -1 : 0;
-               }
-            }
-
-            int var30 = var10000;
-            double var31 = var28 != 0 ? Math.abs(var19) : Double.MAX_VALUE;
-            double var33 = var29 != 0 ? Math.abs(var21) : Double.MAX_VALUE;
-            double var35 = var30 != 0 ? Math.abs(var23) : Double.MAX_VALUE;
-            double var37 = this.a(var2.x, var25, var28, var19);
-            double var39 = this.a(var2.y, var26, var29, var21);
-            double var41 = this.a(var2.z, var27, var30, var23);
-            MutableBlockPos var43 = new MutableBlockPos();
-            int var44 = (int)(var11 * 3 + 3);
-            int var45 = 0;
-
-            while (var45 < var44) {
-               long var46 = BlockPos.asLong(var25, var26, var27);
-               var43.set(var25, var26, var27);
-               var10000 = ((this.b(var4, var43, var46)) ? 1 : 0);
-               if (var3 == 0) {
-                  if (var10000 == 0) {
-                     Double var48 = this.a(var2, var19, var21, var23, var25, var26, var27, var11);
-                     if (var3 == 0 && var48 != null) {
-                        Vec3 var64 = var2.add(var13 * var48, var15 * var48, var17 * var48);
-                        short var70 = 12090;
-                        short var75 = 25836;
-                        Intrinsics.checkNotNullExpressionValue(var64, "add(...)");
-                        return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid(
-                           var64,
-                           llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII,
-                           var43.immutable(),
-                           null,
-                           8,
-                           null
-                        );
-                     }
-                  }
-
-                  double var87;
-                  var10000 = (var87 = var37 - var39) == 0.0 ? 0 : (var87 < 0.0 ? -1 : 1);
-               }
-
-               label206: {
-                  label157:
-                  if (var3 == 0) {
-                     if (var10000 <= 0) {
-                        double var88;
-                        var10000 = (var88 = var37 - var41) == 0.0 ? 0 : (var88 < 0.0 ? -1 : 1);
-                        if (var3 != 0) {
-                           break label157;
-                        }
-
-                        if (var10000 <= 0) {
-                           double var89;
-                           var10000 = (var89 = var37 - var11) == 0.0 ? 0 : (var89 < 0.0 ? -1 : 1);
-                           if (var3 == 0) {
-                              if (var10000 > 0) {
-                                 Vec3 var61 = Vec3.ZERO;
-                                 short var10004 = 12073;
-                                 byte var10005 = 43;
-                                 Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-                                 return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid(
-                                    var61,
-                                    llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-                                    null,
-                                    null,
-                                    12,
-                                    null
-                                 );
-                              }
-
-                              var37 += var31;
-                              var10000 = var25 + var28;
-                           }
-
-                           var25 = var10000;
-                           if (var3 == 0) {
-                              break label206;
-                           }
-                        }
-                     }
-
-                     double var90;
-                     var10000 = (var90 = var39 - var41) == 0.0 ? 0 : (var90 < 0.0 ? -1 : 1);
-                  }
-
-                  if (var3 == 0) {
-                     if (var10000 <= 0) {
-                        double var91;
-                        var10000 = (var91 = var39 - var11) == 0.0 ? 0 : (var91 < 0.0 ? -1 : 1);
-                        if (var3 == 0) {
-                           if (var10000 > 0) {
-                              Vec3 var63 = Vec3.ZERO;
-                              short var69 = 12073;
-                              byte var74 = 43;
-                              Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-                              return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid(
-                                 var63,
-                                 llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-                                 null,
-                                 null,
-                                 12,
-                                 null
-                              );
-                           }
-
-                           var39 += var33;
-                           var10000 = var26 + var29;
-                        }
-
-                        var26 = var10000;
-                        if (var3 == 0) {
-                           break label206;
-                        }
-                     }
-
-                     double var92;
-                     var10000 = (var92 = var41 - var11) == 0.0 ? 0 : (var92 < 0.0 ? -1 : 1);
-                  }
-
-                  if (var3 == 0) {
-                     if (var10000 > 0) {
-                        Vec3 var62 = Vec3.ZERO;
-                        short var68 = 12073;
-                        byte var73 = 43;
-                        Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-                        return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid(
-                           var62,
-                           llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-                           null,
-                           null,
-                           12,
-                           null
-                        );
-                     }
-
-                     var41 += var35;
-                     var10000 = var27 + var30;
-                  }
-
-                  var27 = var10000;
-               }
-
-               var45++;
-               if (var3 != 0) {
-                  break;
-               }
-            }
-
-            Vec3 var65 = Vec3.ZERO;
-            short var71 = 12073;
-            byte var76 = 43;
-            Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-            return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid(
-               var65,
-               llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-               null,
-               null,
-               12,
-               null
-            );
-         }
+      ClientLevel var4;
+      if (var3 != 0 || (var4 = IllIIlIllIIIllIlIIlIIIlllllllllIIIIIIIIIlIlllIIIlIlIIIlIlIIlllIIIlIllllIIlIlIIlIlllIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().level) == null) {
+         return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
       }
 
-      return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .a();
+      double var5 = var1.x - var2.x;
+      double var7 = var1.y - var2.y;
+      double var9 = var1.z - var2.z;
+      double var11 = Math.sqrt(var5 * var5 + var7 * var7 + var9 * var9);
+      if (var11 < 1.0E-7) {
+         Vec3 var66 = Vec3.ZERO;
+         Intrinsics.checkNotNullExpressionValue(var66, "ZERO");
+         return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var66, llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, null, null, 12, null);
+      }
+
+      double var13 = var5 / var11;
+      double var15 = var7 / var11;
+      double var17 = var9 / var11;
+      double var19 = var13 != 0.0 ? 1.0 / var13 : 1.0E30;
+      double var21 = var15 != 0.0 ? 1.0 / var15 : 1.0E30;
+      double var23 = var17 != 0.0 ? 1.0 / var17 : 1.0E30;
+      int var25 = (int)Math.floor(var2.x);
+      int var26 = (int)Math.floor(var2.y);
+      int var27 = (int)Math.floor(var2.z);
+      int var28 = var13 > 0.0 ? 1 : var13 < 0.0 ? -1 : 0;
+      int var29 = var15 > 0.0 ? 1 : var15 < 0.0 ? -1 : 0;
+      int var30 = var17 > 0.0 ? 1 : var17 < 0.0 ? -1 : 0;
+      double var31 = var28 != 0 ? Math.abs(var19) : Double.MAX_VALUE;
+      double var33 = var29 != 0 ? Math.abs(var21) : Double.MAX_VALUE;
+      double var35 = var30 != 0 ? Math.abs(var23) : Double.MAX_VALUE;
+      double var37 = this.a(var2.x, var25, var28, var19);
+      double var39 = this.a(var2.y, var26, var29, var21);
+      double var41 = this.a(var2.z, var27, var30, var23);
+      MutableBlockPos var43 = new MutableBlockPos();
+      int var44 = (int)(var11 * 3 + 3);
+      for (int var45 = 0; var45 < var44; var45++) {
+         long var46 = BlockPos.asLong(var25, var26, var27);
+         var43.set(var25, var26, var27);
+         if (!this.b(var4, var43, var46)) {
+            Double var48 = this.a(var2, var19, var21, var23, var25, var26, var27, var11);
+            if (var48 != null) {
+               Vec3 var64 = var2.add(var13 * var48, var15 * var48, var17 * var48);
+               Intrinsics.checkNotNullExpressionValue(var64, "add(...)");
+               return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var64, llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, var43.immutable(), null, 8, null);
+            }
+         }
+
+         if (var37 <= var39 && var37 <= var41) {
+            if (var37 > var11) {
+               Vec3 var61 = Vec3.ZERO;
+               Intrinsics.checkNotNullExpressionValue(var61, "ZERO");
+               return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var61, llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, null, null, 12, null);
+            }
+            var37 += var31;
+            var25 += var28;
+         } else if (var39 <= var41) {
+            if (var39 > var11) {
+               Vec3 var60 = Vec3.ZERO;
+               Intrinsics.checkNotNullExpressionValue(var60, "ZERO");
+               return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var60, llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, null, null, 12, null);
+            }
+            var39 += var33;
+            var26 += var29;
+         } else {
+            if (var41 > var11) {
+               Vec3 var59 = Vec3.ZERO;
+               Intrinsics.checkNotNullExpressionValue(var59, "ZERO");
+               return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var59, llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, null, null, 12, null);
+            }
+            var41 += var35;
+            var27 += var30;
+         }
+      }
+      Vec3 var58 = Vec3.ZERO;
+      Intrinsics.checkNotNullExpressionValue(var58, "ZERO");
+      return new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var58, llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, null, null, 12, null);
    }
 
    @NotNull
-   public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid a(
+   public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
       @NotNull BlockPos var1, @NotNull Vec3 var2
    ) {
       int var10000 = d();
@@ -1077,10 +462,10 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
 
       label26:
       for (Vec3 var5 : this.a(new AABB(var1), var2)) {
-         llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var6 = this.a(
+         llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var6 = this.a(
             var5, var2
          );
-         llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var7 = var6;
+         llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var7 = var6;
 
          do {
             if (var3 == 0) {
@@ -1104,12 +489,12 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
          return var6;
       }
 
-      return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+      return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .a();
    }
 
    @NotNull
-   public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid a(
+   public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
       @NotNull BlockPos var1, @NotNull List<? extends Class<? extends Entity>> var2, @NotNull Vec3 var3
    ) {
       int var10000 = d();
@@ -1137,10 +522,10 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
 
             label30:
             for (Vec3 var9 : this.a(var6, var3)) {
-               llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var10 = this.a(
+               llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var10 = this.a(
                   var5, var3, var9, var7
                );
-               llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var12 = var10;
+               llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var12 = var10;
 
                do {
                   if (var4 == 0) {
@@ -1164,12 +549,12 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
                return var10;
             }
 
-            return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                .a();
          }
       }
 
-      return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+      return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .a();
    }
 
@@ -1196,67 +581,23 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
    }
 
    private final Double a(Vec3 var1, double var2, double var4, double var6, AABB var8, double var9) {
-      double var31 = 0; // PX-FIX
       double var12 = (var8.minX - var1.x) * var2;
       double var14 = (var8.maxX - var1.x) * var2;
-      int var10000 = c();
+      int var11 = c();
       double var16 = (var8.minY - var1.y) * var4;
-      int var11 = var10000;
       double var18 = (var8.maxY - var1.y) * var4;
       double var20 = (var8.minZ - var1.z) * var6;
       double var22 = (var8.maxZ - var1.z) * var6;
       double var24 = Math.max(Math.min(var12, var14), Math.max(Math.min(var16, var18), Math.min(var20, var22)));
       double var26 = Math.min(Math.max(var12, var14), Math.min(Math.max(var16, var18), Math.max(var20, var22)));
-      double var33;
-      var10000 = (var33 = var26 - 0.0) == 0.0 ? 0 : (var33 < 0.0 ? -1 : 1);
-      if (var11 != 0) {
-         if (var10000 < 0) {
-            return null;
-         }
-
-         double var34;
-         var10000 = (var34 = var24 - var26) == 0.0 ? 0 : (var34 < 0.0 ? -1 : 1);
+      if (var11 != 0 && (var26 < 0.0 || var24 > var26)) {
+         return null;
       }
-
-      label50: {
-         if (var11 != 0) {
-            if (var10000 > 0) {
-               return null;
-            }
-
-            var31 = var24;
-            if (var11 == 0) {
-               break label50;
-            }
-
-            double var35;
-            var10000 = (var35 = var24 - 0.0) == 0.0 ? 0 : (var35 < 0.0 ? -1 : 1);
-         }
-
-         var31 = var10000 < 0 ? var26 : var24;
-      }
-
-      double var28 = var31;
-      double var36;
-      var10000 = (var36 = 0.0 - var28) == 0.0 ? 0 : (var36 < 0.0 ? -1 : 1);
-      if (var11 != 0) {
-         if (var10000 > 0) {
-            return 0 != 0 ? var28 : null;
-         }
-
-         double var37;
-         var10000 = (var37 = var28 - var9) == 0.0 ? 0 : (var37 < 0.0 ? -1 : 1);
-      }
-
-      if (var11 != 0) {
-         var10000 = var10000 <= 0 ? 1 : 0;
-      }
-
-      return var10000 != 0 ? var28 : null;
+      double var28 = (var11 != 0 ? var24 : var26) < 0.0 ? var26 : var24;
+      return (var11 != 0 ? 0.0 <= var28 && var28 <= var9 : var28 != 0.0) ? var28 : null;
    }
 
    private final Double a(Vec3 var1, double var2, double var4, double var6, int var8, int var9, int var10, double var11) {
-      double var33 = 0; // PX-FIX
       double var14 = (var8 - var1.x) * var2;
       double var16 = (var8 + 1 - var1.x) * var2;
       double var18 = (var9 - var1.y) * var4;
@@ -1264,169 +605,61 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
       double var22 = (var10 - var1.z) * var6;
       double var24 = (var10 + 1 - var1.z) * var6;
       double var26 = Math.max(Math.min(var14, var16), Math.max(Math.min(var18, var20), Math.min(var22, var24)));
-      int var10000 = d();
+      int var13 = d();
       double var28 = Math.min(Math.max(var14, var16), Math.min(Math.max(var18, var20), Math.max(var22, var24)));
-      int var13 = var10000;
-      double var35;
-      var10000 = (var35 = var28 - 0.0) == 0.0 ? 0 : (var35 < 0.0 ? -1 : 1);
-      if (var13 == 0) {
-         if (var10000 < 0) {
-            return null;
-         }
-
-         double var36;
-         var10000 = (var36 = var26 - var28) == 0.0 ? 0 : (var36 < 0.0 ? -1 : 1);
+      if (var13 == 0 && (var28 < 0.0 || var26 > var28)) {
+         return null;
       }
-
-      label50: {
-         if (var13 == 0) {
-            if (var10000 > 0) {
-               return null;
-            }
-
-            var33 = var26;
-            if (var13 != 0) {
-               break label50;
-            }
-
-            double var37;
-            var10000 = (var37 = var26 - 0.0) == 0.0 ? 0 : (var37 < 0.0 ? -1 : 1);
-         }
-
-         var33 = var10000 < 0 ? var28 : var26;
-      }
-
-      double var30 = var33;
-      double var38;
-      var10000 = (var38 = 0.0 - var30) == 0.0 ? 0 : (var38 < 0.0 ? -1 : 1);
-      if (var13 == 0) {
-         if (var10000 > 0) {
-            return 0 != 0 ? var30 : null;
-         }
-
-         double var39;
-         var10000 = (var39 = var30 - var11) == 0.0 ? 0 : (var39 < 0.0 ? -1 : 1);
-      }
-
-      if (var13 == 0) {
-         var10000 = var10000 <= 0 ? 1 : 0;
-      }
-
-      return var10000 != 0 ? var30 : null;
+      double var30 = (var13 == 0 ? var26 : var28) < 0.0 ? var28 : var26;
+      return (var13 == 0 ? 0.0 <= var30 && var30 <= var11 : var30 != 0.0) ? var30 : null;
    }
 
    private final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[] a(
       ClientLevel var1, AABB var2, List<? extends Class<? extends Entity>> var3
    ) {
-      ArrayList var20 = null; // PX-FIX
-      Object var17 = null; // PX-FIX
       int var4 = d();
       if (var3.isEmpty()) {
          return lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-      } else {
-         LocalPlayer var10000 = IllIIlIllIIIllIlIIlIIIlllllllllIIIIIIIIIlIlllIIIlIlIIIlIlIIlllIIIlIllllIIlIlIIlIlllIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .a()
-            .player;
-         int var5 = var10000 != null ? var10000.getId() : -1;
-         ArrayList var6 = new ArrayList();
-         Iterator var7 = var1.entitiesForRendering().iterator();
+      }
 
-         label79:
-         while (true) {
-            int var15 = ((var7.hasNext()) ? 1 : 0);
-
-            label84: {
-               while (true) {
-                  if (var15 != 0) {
-                     Object var16 = var7.next();
-                     short var10002 = 12091;
-                     short var10003 = 27231;
-                     Intrinsics.checkNotNullExpressionValue(var16, "next(...)");
-                     Entity var8 = (Entity)var16;
-                     var17 = var8.getId();
-                     if (var4 != 0) {
-                        break;
-                     }
-
-                     if (var4 == 0) {
-                        if ((Boolean)var17 == ((var5 == 0))) {
-                           continue label79;
-                        }
-
-                        var17 = 0;
-                     }
-
-                     int var9 =((Integer)( var17));
-
-                     label70:
-                     for (Class var11 : var3) {
-                        while (var11.isInstance(var8)) {
-                           var9 = 1;
-                           if (var4 == 0) {
-                              break label70;
-                           }
-                        }
-                     }
-
-                     var15 = var9;
-                     if (var4 != 0) {
-                        continue;
-                     }
-
-                     if (var9 == 0) {
-                        continue label79;
-                     }
-
-                     var16 = var8.getBoundingBox();
-                     var10002 = 12092;
-                     var10003 = 5576;
-                     Intrinsics.checkNotNullExpressionValue(var16, "getBoundingBox(...)");
-                     AABB var14 = (AABB)var16;
-                     boolean var19 = var14.intersects(var2);
-                     if (var4 == 0) {
-                        if (!var19) {
-                           continue label79;
-                        }
-
-                        var6.add(
-                           new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
-                              var8, var14
-                           )
-                        );
-                     }
-
-                     if (var4 == 0) {
-                        continue label79;
-                     }
-                  }
-
-                  var20 = var6;
-                  if (var4 != 0) {
-                     break label84;
-                  }
-
-                  var17 = var6.isEmpty();
-                  break;
-               }
-
-               if (!((Boolean)var17)) {
-                  var21 = ((me.octo.client.PXDyn)(Object)(Object)(lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI));
-                  break;
-               }
-
-               var20 = var6;
-            }
-
-            Object var12 = var20;
-            boolean var13 = false;
-            var21 = ((me.octo.client.PXDyn)var12).toArray(
-               new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[0]
-            );
+      LocalPlayer var10000 = IllIIlIllIIIllIlIIlIIIlllllllllIIIIIIIIIlIlllIIIlIlIIIlIlIIlllIIIlIllllIIlIlIIlIlllIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().player;
+      int var5 = var10000 != null ? var10000.getId() : -1;
+      ArrayList<llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var6 = new ArrayList<>();
+      Iterator<?> var7 = var1.entitiesForRendering().iterator();
+      boolean var12 = false;
+      while (var7.hasNext()) {
+         Object var16 = var7.next();
+         Intrinsics.checkNotNullExpressionValue(var16, "next(...)");
+         Entity var8 = (Entity)var16;
+         int var17 = var8.getId();
+         if (var4 != 0) {
+            var12 = var17 != 0;
             break;
          }
+         if (var17 == var5) {
+            continue;
+         }
 
-         return ((llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[])(Object)(var21));
+         boolean var9 = false;
+         for (Class<?> var11 : var3) {
+            if (var11.isInstance(var8)) {
+               var9 = true;
+               break;
+            }
+         }
+         if (var9) {
+            AABB var10 = var8.getBoundingBox();
+            Intrinsics.checkNotNullExpressionValue(var10, "getBoundingBox(...)");
+            if (var10.intersects(var2)) {
+               var6.add(new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(var8, var10));
+            }
+         }
       }
+
+      if (var4 == 0 ? var6.isEmpty() : var12) {
+         return lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+      }
+      return ((Collection<llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>)var6).toArray(new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[0]);
    }
 
    private final AABB a(Vec3 var1, AABB var2) {
@@ -1476,191 +709,80 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
 
    @NotNull
    public final List<Vec3> a(@NotNull AABB var1, double var2, double var4, @NotNull Vec3 var6, double var7) {
-      double var44 = 0; // PX-FIX
-      double var42 = 0; // PX-FIX
-      int var10000 = c();
-      short var10002 = 12089;
-      short var10003 = -1073;
+      int var9 = c();
       Intrinsics.checkNotNullParameter(var1, "box");
-      var10002 = 12067;
-      var10003 = 6755;
       Intrinsics.checkNotNullParameter(var6, "from");
       double var10 = var1.minX + var2;
       double var12 = var1.minY + var2;
       double var14 = var1.minZ + var2;
-      int var9 = var10000;
       double var16 = var1.maxX - var2;
       double var18 = var1.minY + Math.min(var1.maxY - var1.minY, var7) - var2;
       double var20 = var1.maxZ - var2;
-      Vec3 var37 = var1.getCenter();
-      var10002 = 12076;
-      var10003 = -30783;
-      Intrinsics.checkNotNullExpressionValue(var37, "getCenter(...)");
-      Vec3 var22 = var37;
-      double var51;
-      var10000 = (var51 = var6.x - var22.x) == 0.0 ? 0 : (var51 < 0.0 ? -1 : 1);
-      if (var9 != 0) {
-         var10000 = var10000 < 0 ? 1 : 0;
-      }
+      Vec3 var22 = var1.getCenter();
+      Intrinsics.checkNotNullExpressionValue(var22, "getCenter(...)");
+      boolean var23 = var6.x < var22.x;
+      boolean var24 = var6.y < var22.y;
+      boolean var25 = var6.z < var22.z;
+      ArrayList<Vec3> var26 = new ArrayList<>();
 
-      int var23 = var10000;
-      double var52;
-      var10000 = (var52 = var6.y - var22.y) == 0.0 ? 0 : (var52 < 0.0 ? -1 : 1);
-      if (var9 != 0) {
-         var10000 = var10000 < 0 ? 1 : 0;
-      }
-
-      int var24 = var10000;
-      double var53;
-      var10000 = (var53 = var6.z - var22.z) == 0.0 ? 0 : (var53 < 0.0 ? -1 : 1);
-      if (var9 != 0) {
-         var10000 = var10000 < 0 ? 1 : 0;
-      }
-
-      int var25 = var10000;
-      ArrayList var26 = new ArrayList();
-      double var27 = var10;
-
-      label145:
-      while (true) {
-         double var54;
-         var10000 = (var54 = var16 - var27 - 1.0E-4) == 0.0 ? 0 : (var54 < 0.0 ? -1 : 1);
-
-         label142:
-         while (var10000 >= 0) {
-            var42 = var12;
-            if (var9 == 0) {
-               break label145;
-            }
-
-            double var29 = var12;
-
-            while (var18 - var29 >= 1.0E-4) {
-               var10000 = var25;
-               if (var9 == 0) {
-                  continue label142;
-               }
-
-               if (var9 != 0) {
-                  if (var25 != 0) {
-                     var26.add(new Vec3(var27, var29, var1.minZ + var4));
-                  } else {
-                     var26.add(new Vec3(var27, var29, var1.maxZ - var4));
-                  }
-               }
-
-               var29 += var2;
-               if (var9 == 0) {
-                  break;
-               }
-            }
-
-            var27 += var2;
-            if (var9 != 0) {
-               continue label145;
-            }
+      double var35 = var14;
+      for (double var27 = var10; var16 - var27 >= 1.0E-4; var27 += var2) {
+         if (var9 == 0) {
+            var35 = var12;
             break;
          }
-
-         var42 = var14;
-         break;
+         for (double var29 = var12; var18 - var29 >= 1.0E-4; var29 += var2) {
+            if (var25) {
+               var26.add(new Vec3(var27, var29, var1.minZ + var4));
+            } else {
+               var26.add(new Vec3(var27, var29, var1.maxZ - var4));
+            }
+         }
       }
 
-      double var35 = var42;
-
-      label122:
-      while (true) {
-         double var55;
-         var10000 = (var55 = var20 - var35 - 1.0E-4) == 0.0 ? 0 : (var55 < 0.0 ? -1 : 1);
-
-         label119:
-         while (var10000 >= 0) {
+      double var44 = var14;
+      for (; var20 - var35 >= 1.0E-4; var35 += var2) {
+         if (var9 == 0) {
             var44 = var12;
-            if (var9 == 0) {
-               break label122;
-            }
-
-            double var31 = var12;
-
-            while (var18 - var31 >= 1.0E-4) {
-               var10000 = var23;
-               if (var9 == 0) {
-                  continue label119;
-               }
-
-               if (var9 != 0) {
-                  if (var23 != 0) {
-                     var26.add(new Vec3(var1.minX + var4, var31, var35));
-                  } else {
-                     var26.add(new Vec3(var1.maxX - var4, var31, var35));
-                  }
-               }
-
-               var31 += var2;
-               if (var9 == 0) {
-                  break;
-               }
-            }
-
-            var35 += var2;
-            if (var9 != 0) {
-               continue label122;
-            }
             break;
          }
-
-         var44 = var14;
-         break;
+         for (double var31 = var12; var18 - var31 >= 1.0E-4; var31 += var2) {
+            if (var23) {
+               var26.add(new Vec3(var1.minX + var4, var31, var35));
+            } else {
+               var26.add(new Vec3(var1.maxX - var4, var31, var35));
+            }
+         }
       }
-
-      var35 = var44;
 
       label99:
-      while (true) {
-         double var56;
-         var10000 = (var56 = var20 - var35 - 1.0E-4) == 0.0 ? 0 : (var56 < 0.0 ? -1 : 1);
-
+      for (var35 = var44; var20 - var35 >= 1.0E-4; var35 += var2) {
          label97:
          while (true) {
-            if (var10000 < 0) {
-               break label99;
-            }
-
-            var27 = var10;
-
-            while (var16 - var27 >= 1.0E-4) {
-               var10000 = var24;
+            for (double var27 = var10; var16 - var27 >= 1.0E-4; var27 += var2) {
                if (var9 == 0) {
+                  if (var24) {
+                     break label99;
+                  }
                   continue label97;
                }
-
-               if (var9 != 0) {
-                  if (var24 != 0) {
-                     var26.add(new Vec3(var27, var1.minY + var4, var35));
-                  } else {
-                     var26.add(new Vec3(var27, var1.maxY - var4, var35));
-                  }
-               }
-
-               var27 += var2;
-               if (var9 == 0) {
-                  break;
+               if (var24) {
+                  var26.add(new Vec3(var27, var1.minY + var4, var35));
+               } else {
+                  var26.add(new Vec3(var27, var1.maxY - var4, var35));
                }
             }
-
-            var35 += var2;
-            if (var9 == 0) {
-               break label99;
-            }
+            break;
+         }
+         if (var9 == 0) {
             break;
          }
       }
 
-      List var46 = CollectionsKt.toList(var26);
+      List<Vec3> var46 = CollectionsKt.toList(var26);
       if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
          b(++var9);
       }
-
       return var46;
    }
 
@@ -1677,10 +799,10 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
       ArrayList var4 = new ArrayList();
 
       for (Vec3 var6 : this.a(new AABB(var1), var2)) {
-         llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var7 = this.a(
+         llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var7 = this.a(
             var6, var2
          );
-         llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var8 = var7;
+         llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var8 = var7;
          if (var3 != 0) {
             if (var7.b()
                != llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
@@ -1710,181 +832,50 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
    }
 
    public final boolean a(@NotNull BlockPos var1, double var2, @NotNull List<? extends Class<? extends Entity>> var4, @NotNull Vec3 var5) {
-      Object var18 = null; // PX-FIX
-      int var6;
-      Object var14;
-      int var10000 = c();
-      short var10002 = 12080;
-      short var10003 = -28670;
+      int var6 = c();
       Intrinsics.checkNotNullParameter(var1, "pos");
-      var10002 = 12078;
-      var10003 = -14915;
       Intrinsics.checkNotNullParameter(var4, "entityClasses");
-      var10002 = 12067;
-      var10003 = 6755;
       Intrinsics.checkNotNullParameter(var5, "from");
-      var var7 = this.a(new AABB(var1), var5);
-      boolean var8 = false;
-      var6 = var10000;
-      var14 = var7;
-      label55:
-      if (var6 != 0) {
-         if (var7 instanceof Collection) {
-            var14 = (Collection)var7;
-            if (var6 == 0) {
-               break label55;
-            }
-
-            if (((me.octo.client.PXDyn)var14).isEmpty()) {
-               return false;
-            }
-         }
-
-         var14 = var7;
+      Iterable<Vec3> var7 = this.a(new AABB(var1), var5);
+      if (var6 != 0 && var7 instanceof Collection && ((Collection<?>)var7).isEmpty()) {
+         return false;
       }
 
       label46:
-      for (Object var10 : (Iterable<?>)(var14)) {
-         Vec3 var11 = (Vec3)var10;
-         boolean var16 = false;
-
+      for (Vec3 var11 : var7) {
          do {
-            label42: {
-               label61: {
-                  llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var13 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(
-                     var11, var2, var4, var5
-                  );
-                  var14 = var13;
-                  if (var6 != 0) {
-                     if (var13.b()
-                        != llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                        )
-                      {
-                        break label61;
-                     }
-
-                     var14 = var13;
-                  }
-
-                  var18 = Intrinsics.areEqual(
-                     ((llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid)var14).c(),
-                     var1
-                  );
-                  if (var6 == 0) {
-                     break label42;
-                  }
-
-                  if (((Boolean)(var18))) {
-                     var18 = true;
-                     break label42;
-                  }
-               }
-
-               var18 = false;
-            }
-
-            if (!((Boolean)var18)) {
+            llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var13 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var11, var2, var4, var5);
+            if (var6 != 0 && var13.b() != llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII || !Intrinsics.areEqual(var13.c(), var1)) {
                continue label46;
             }
          } while (var6 == 0);
-
          return true;
       }
-
       return false;
    }
 
    public final boolean b(@NotNull BlockPos var1, @NotNull List<? extends Class<? extends Entity>> var2, @NotNull Vec3 var3) {
-      Object var16 = null; // PX-FIX
-      short var10001 = 12065;
-      short var10002 = 5503;
       Intrinsics.checkNotNullParameter(var1, "pos");
-      int var10000 = c();
-      var10002 = 12078;
-      short var10003 = -14915;
+      int var4 = c();
       Intrinsics.checkNotNullParameter(var2, "entityClasses");
-      var10002 = 12067;
-      var10003 = 6755;
       Intrinsics.checkNotNullParameter(var3, "from");
-      int var4 = var10000;
-      if (var4 != 0) {
-         ClientLevel var15 = IllIIlIllIIIllIlIIlIIIlllllllllIIIIIIIIIlIlllIIIlIlIIIlIlIIlllIIIlIllllIIlIlIIlIlllIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .a()
-            .level;
-         if (var15 != null) {
-            ClientLevel var5;
-            llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[] var7;
-            var5 = var15;
-            AABB var6 = new AABB(var1);
-            var7 = this.a(var5, this.a(var3, var6), var2);
-            var var8 = this.a(var6, var3);
-            boolean var9 = false;
-            var16 = var8;
-            label59:
-            if (var4 != 0) {
-               if (var8 instanceof Collection) {
-                  var16 = (Collection)var8;
-                  if (var4 == 0) {
-                     break label59;
-                  }
-
-                  if (((me.octo.client.PXDyn)var16).isEmpty()) {
-                     return false;
-                  }
-               }
-
-               var16 = var8;
-            }
-
-            label50:
-            for (Object var11 : (Iterable<?>)(var16)) {
-               Vec3 var12 = (Vec3)var11;
-               boolean var18 = false;
-
-               do {
-                  label46: {
-                     label69: {
-                        llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var14 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(
-                           var5, var3, var12, var7
-                        );
-                        llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var19 = var14;
-                        if (var4 != 0) {
-                           if (var14.b()
-                              != llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                              )
-                            {
-                              break label69;
-                           }
-
-                           var19 = var14;
-                        }
-
-                        var18 = Intrinsics.areEqual(var19.c(), var1);
-                        if (var4 == 0) {
-                           break label46;
-                        }
-
-                        if (((Boolean)(var18))) {
-                           var18 = true;
-                           break label46;
-                        }
-                     }
-
-                     var18 = false;
-                  }
-
-                  if (!var18) {
-                     continue label50;
-                  }
-               } while (var4 == 0);
-
-               return true;
-            }
-
-            return false;
-         }
+      ClientLevel var5;
+      if (var4 == 0 || (var5 = IllIIlIllIIIllIlIIlIIIlllllllllIIIIIIIIIlIlllIIIlIlIIIlIlIIlllIIIlIllllIIlIlIIlIlllIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().level) == null) {
+         return false;
       }
 
+      AABB var6 = new AABB(var1);
+      llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[] var7 = this.a(var5, this.a(var3, var6), var2);
+      Iterable<Vec3> var8 = this.a(var6, var3);
+      if (var8 instanceof Collection && ((Collection<?>)var8).isEmpty()) {
+         return false;
+      }
+      for (Vec3 var12 : var8) {
+         llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var14 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var5, var3, var12, var7);
+         if (var14.b() == llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII && Intrinsics.areEqual(var14.c(), var1)) {
+            return true;
+         }
+      }
       return false;
    }
 
@@ -1893,7 +884,7 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
       @NotNull Object var1, @NotNull List<? extends Class<? extends Entity>> var2, @NotNull Vec3 var3, double var4, double var6, double var8
    ) { ClientLevel var21 = null; // PX-FIX hoist
         
-      llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var29 = null; // PX-FIX
+      llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var29 = null; // PX-FIX
       Object var24 = null; // PX-FIX
       Object var23 = null; // PX-FIX
       short var10001 = 12093;
@@ -1972,7 +963,7 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
             for (Vec3 var19 : (List<Vec3>)var15) {
                label84: {
                   label116: {
-                     llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var20 = this.a(
+                     llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var20 = this.a(
                         var11, var3, var19, var16
                      );
                      llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var25 = var20.b();
@@ -2058,79 +1049,44 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
 
    @NotNull
    public final List<Vec3> a(@NotNull AABB var1, @NotNull Vec3 var2) {
-      short var10001 = 12064;
-      short var10002 = 32377;
       Intrinsics.checkNotNullParameter(var1, "box");
-      var10001 = 12067;
-      var10002 = 6755;
       Intrinsics.checkNotNullParameter(var2, "from");
-      int var10000 = c();
-      ArrayList var4 = new ArrayList();
-      Vec3 var15 = var1.getCenter();
-      short var10003 = 12072;
-      short var10004 = 9189;
-      Intrinsics.checkNotNullExpressionValue(var15, "getCenter(...)");
-      Vec3 var5 = var15;
-      int var3 = var10000;
+      int var3 = c();
+      ArrayList<Vec3> var4 = new ArrayList<>();
+      Vec3 var5 = var1.getCenter();
+      Intrinsics.checkNotNullExpressionValue(var5, "getCenter(...)");
       Vec3 var6 = new Vec3(var1.minX, var1.minY, var1.minZ);
-      double var21;
-      var10000 = (var21 = var2.x - var5.x) == 0.0 ? 0 : (var21 < 0.0 ? -1 : 1);
-      if (var3 != 0) {
-         var10000 = var10000 < 0 ? 1 : 0;
-      }
+      double var21 = var2.x;
+      double var22 = var5.x;
+      boolean var7 = var3 != 0 ? var21 < var22 : var21 != var22;
+      boolean var8 = var2.y < var5.y;
+      boolean var9 = var2.z < var5.z;
 
-      int var7 = var10000;
-      double var22;
-      var10000 = (var22 = var2.y - var5.y) == 0.0 ? 0 : (var22 < 0.0 ? -1 : 1);
-      if (var3 != 0) {
-         var10000 = var10000 < 0 ? 1 : 0;
-      }
-
-      int var8 = var10000;
-      double var23;
-      var10000 = (var23 = var2.z - var5.z) == 0.0 ? 0 : (var23 < 0.0 ? -1 : 1);
-      if (var3 != 0) {
-         var10000 = var10000 < 0 ? 1 : 0;
-      }
-
-      int var9 = var10000;
-      ArrayList var13 = var4;
-      Vec3 var16 = var6;
-      double var18 = var7 != 0 ? 0.01 : 0.99;
+      double var18 = var7 ? 0.01 : 0.99;
       double var19 = 0.5;
       if (var3 != 0) {
          var4.add(var6.add(var18, 0.5, 0.5));
-         var13 = var4;
-         var16 = var6;
          var18 = 0.5;
-         var19 = var8 != 0 ? 0.01 : 0.99;
+         var19 = var8 ? 0.01 : 0.99;
       }
 
       double var20 = 0.5;
       if (var3 != 0) {
-         var13.add(var16.add(var18, var19, 0.5));
-         var13 = var4;
-         var16 = var6;
+         var4.add(var6.add(var18, var19, 0.5));
          var18 = 0.5;
          var19 = 0.5;
-         var20 = var9 != 0 ? 0.01 : 0.99;
+         var20 = var9 ? 0.01 : 0.99;
       }
-
-      var13.add(var16.add(var18, var19, var20));
+      var4.add(var6.add(var18, var19, var20));
       return CollectionsKt.toList(var4);
    }
 
    @NotNull
    public final ArrayList<BlockPos> b(@NotNull Vec3 var1, @NotNull Vec3 var2) {
-      int var10000 = c();
-      short var10002 = 12067;
-      short var10003 = 6755;
+      int var3 = c();
       Intrinsics.checkNotNullParameter(var1, "from");
-      var10002 = 12074;
-      var10003 = -14422;
       Intrinsics.checkNotNullParameter(var2, "to");
-      int var3 = var10000;
-      ArrayList var4 = new ArrayList();
+      ArrayList<BlockPos> var4 = new ArrayList<>();
       int var5 = (int)Math.floor(var1.x);
       int var6 = (int)Math.floor(var1.y);
       int var7 = (int)Math.floor(var1.z);
@@ -2138,190 +1094,55 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
       double var10 = var2.y - var1.y;
       double var12 = var2.z - var1.z;
       double var14 = Math.sqrt(var8 * var8 + var10 * var10 + var12 * var12);
-      double var45 = var14;
-      double var10001 = 1.0E-7;
-      if (var3 != 0) {
-         if (var14 < 1.0E-7) {
-            var4.add(new BlockPos(var5, var6, var7));
-            return var4;
-         }
-
-         var45 = var8;
-         var10001 = var14;
+      if (var3 != 0 && var14 < 1.0E-7D) {
+         var4.add(new BlockPos(var5, var6, var7));
+         return var4;
       }
 
-      double var16 = var45 / var10001;
+      double var16 = var3 == 0 ? var14 / 1.0E-7D : var8 / var14;
       double var18 = var10 / var14;
       double var20 = var12 / var14;
-      double var57;
-      var10000 = (var57 = var16 - 0.0) == 0.0 ? 0 : (var57 < 0.0 ? -1 : 1);
-      if (var3 != 0) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
-      }
-
-      double var22 = ((((var10000 != 0 ? 1 : 0)!= 0) ? 1.0 / var16 : 1.0E30));
-      double var58;
-      var10000 = (var58 = var18 - 0.0) == 0.0 ? 0 : (var58 < 0.0 ? -1 : 1);
-      if (var3 != 0) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
-      }
-
-      double var24 = ((((var10000 != 0 ? 1 : 0)!= 0) ? 1.0 / var18 : 1.0E30));
-      double var59;
-      var10000 = (var59 = var20 - 0.0) == 0.0 ? 0 : (var59 < 0.0 ? -1 : 1);
-      if (var3 != 0) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
-      }
-
-      double var26;
-      label165: {
-         var26 = ((((var10000 != 0 ? 1 : 0)!= 0) ? 1.0 / var20 : 1.0E30));
-         double var60;
-         var10000 = (var60 = var16 - 0.0) == 0.0 ? 0 : (var60 < 0.0 ? -1 : 1);
-         if (var3 != 0) {
-            if (var10000 > 0) {
-               var10000 = 1;
-               break label165;
-            }
-
-            double var61;
-            var10000 = (var61 = var16 - 0.0) == 0.0 ? 0 : (var61 < 0.0 ? -1 : 1);
-         }
-
-         if (var3 != 0) {
-            var10000 = var10000 < 0 ? -1 : 0;
-         }
-      }
-
-      int var28;
-      label159: {
-         var28 = var10000;
-         double var62;
-         var10000 = (var62 = var18 - 0.0) == 0.0 ? 0 : (var62 < 0.0 ? -1 : 1);
-         if (var3 != 0) {
-            if (var10000 > 0) {
-               var10000 = 1;
-               break label159;
-            }
-
-            double var63;
-            var10000 = (var63 = var18 - 0.0) == 0.0 ? 0 : (var63 < 0.0 ? -1 : 1);
-         }
-
-         if (var3 != 0) {
-            var10000 = var10000 < 0 ? -1 : 0;
-         }
-      }
-
-      int var29;
-      label153: {
-         var29 = var10000;
-         double var64;
-         var10000 = (var64 = var20 - 0.0) == 0.0 ? 0 : (var64 < 0.0 ? -1 : 1);
-         if (var3 != 0) {
-            if (var10000 > 0) {
-               var10000 = 1;
-               break label153;
-            }
-
-            double var65;
-            var10000 = (var65 = var20 - 0.0) == 0.0 ? 0 : (var65 < 0.0 ? -1 : 1);
-         }
-
-         if (var3 != 0) {
-            var10000 = var10000 < 0 ? -1 : 0;
-         }
-      }
-
-      int var30 = var10000;
+      double var22 = (var3 != 0) == (var16 != 0.0D) ? 1.0D / var16 : 1.0E30D;
+      double var24 = (var3 != 0) == (var18 != 0.0D) ? 1.0D / var18 : 1.0E30D;
+      double var26 = (var3 != 0) == (var20 != 0.0D) ? 1.0D / var20 : 1.0E30D;
+      int var28 = var16 > 0.0D ? 1 : (var16 < 0.0D || var3 == 0 && Double.isNaN(var16) ? -1 : 0);
+      int var29 = var18 > 0.0D ? 1 : (var18 < 0.0D || var3 == 0 && Double.isNaN(var18) ? -1 : 0);
+      int var30 = var20 > 0.0D ? 1 : (var20 < 0.0D || var3 == 0 && Double.isNaN(var20) ? -1 : 0);
       double var31 = var28 != 0 ? Math.abs(var22) : Double.MAX_VALUE;
       double var33 = var29 != 0 ? Math.abs(var24) : Double.MAX_VALUE;
       double var35 = var30 != 0 ? Math.abs(var26) : Double.MAX_VALUE;
       double var37 = this.a(var1.x, var5, var28, var22);
       double var39 = this.a(var1.y, var6, var29, var24);
       double var41 = this.a(var1.z, var7, var30, var26);
-      int var43 = (int)(var14 * 3 + 3);
-      int var44 = 0;
+      int var43 = (int)(var14 * 3.0D + 3.0D);
       var4.add(new BlockPos(var5, var6, var7));
-
-      while (var44 < var43) {
-         label179: {
-            double var66;
-            var10000 = (var66 = var37 - var39) == 0.0 ? 0 : (var66 < 0.0 ? -1 : 1);
-            label142:
-            if (var3 != 0) {
-               if (var10000 <= 0) {
-                  double var67;
-                  var10000 = (var67 = var37 - var41) == 0.0 ? 0 : (var67 < 0.0 ? -1 : 1);
-                  if (var3 == 0) {
-                     break label142;
-                  }
-
-                  if (var10000 <= 0) {
-                     double var68;
-                     var10000 = (var68 = var37 - var14) == 0.0 ? 0 : (var68 < 0.0 ? -1 : 1);
-                     if (var3 != 0) {
-                        if (var10000 > 0) {
-                           break;
-                        }
-
-                        var37 += var31;
-                        var10000 = var5 + var28;
-                     }
-
-                     var5 = var10000;
-                     if (var3 != 0) {
-                        break label179;
-                     }
-                  }
-               }
-
-               double var69;
-               var10000 = (var69 = var39 - var41) == 0.0 ? 0 : (var69 < 0.0 ? -1 : 1);
+      for (int var44 = 0; var44 < var43; var44++) {
+         if (var3 == 0) {
+            var7 = var37 < var39 ? -1 : (var37 == var39 ? 0 : 1);
+         } else if (var37 <= var39 && var37 <= var41) {
+            if (var37 > var14) {
+               break;
             }
-
-            if (var3 != 0) {
-               if (var10000 <= 0) {
-                  double var70;
-                  var10000 = (var70 = var39 - var14) == 0.0 ? 0 : (var70 < 0.0 ? -1 : 1);
-                  if (var3 != 0) {
-                     if (var10000 > 0) {
-                        break;
-                     }
-
-                     var39 += var33;
-                     var10000 = var6 + var29;
-                  }
-
-                  var6 = var10000;
-                  if (var3 != 0) {
-                     break label179;
-                  }
-               }
-
-               double var71;
-               var10000 = (var71 = var41 - var14) == 0.0 ? 0 : (var71 < 0.0 ? -1 : 1);
+            var37 += var31;
+            var5 += var28;
+         } else if (var39 <= var41) {
+            if (var39 > var14) {
+               break;
             }
-
-            if (var3 != 0) {
-               if (var10000 > 0) {
-                  break;
-               }
-
-               var41 += var35;
-               var10000 = var7 + var30;
+            var39 += var33;
+            var6 += var29;
+         } else {
+            if (var41 > var14) {
+               break;
             }
-
-            var7 = var10000;
+            var41 += var35;
+            var7 += var30;
          }
-
          var4.add(new BlockPos(var5, var6, var7));
-         var44++;
          if (var3 == 0) {
             break;
          }
       }
-
       return var4;
    }
 
@@ -2777,14 +1598,9 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
       }
    }
 
-   public static final class PXEvMid {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public PXEvMid(Object... px) {
-           this(null, null, null, null); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
+   public static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI {
       @NotNull
-      public static llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      public static llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       @NotNull
       private final Vec3 lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       @NotNull
@@ -2794,11 +1610,11 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
       @Nullable
       private final Entity IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
       @NotNull
-      private static llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      private static llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
       private static String[] a;
       private static String[] b;
 
-      public PXEvMid(
+      public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
          @NotNull Vec3 var1,
          @NotNull llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var2,
          @Nullable BlockPos var3,
@@ -2909,12 +1725,12 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
             if ((var0 += var1) >= var4) {
                a = var5;
                b = new String[3];
-               IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll((kotlin.jvm.internal.DefaultConstructorMarker) null);
+               IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll((kotlin.jvm.internal.DefaultConstructorMarker) null);
                Vec3 var13 = Vec3.ZERO;
                 var21 = -11923;
                short var25 = -24159;
-               Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-               IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid(
+               Intrinsics.checkNotNullExpressionValue(var13, "ZERO");
+               IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = new llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
                   var13,
                   llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
                   null,
@@ -3222,25 +2038,25 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
       }
 
       public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
          private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
          }
 
          @NotNull
-         public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid a() {
-            return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         public final llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a() {
+            return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.e();
+         }
+
+         public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker marker) {
+            this();
          }
       }
 
       // ==== L1-restored: Kotlin synthetics, bodies transcribed from jar bytecode (javap -p -c) ====
-      public static final PXEvMid e() {
+      public static final IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI e() {
          return IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
       }
 
-      public PXEvMid(
+      public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
 @NotNull Vec3 var1,
          @NotNull llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var2,
          @Nullable BlockPos var3,
@@ -3656,7 +2472,7 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
    }
 
    // ==== L1-restored: Kotlin synthetic $default bridges (source: cfr-out text of me-octo-only.jar) ====
-    public static /* synthetic */ PXEvMid a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, Vec3 vec3, List list, Vec3 vec32, int n, Object object) {
+    public static /* synthetic */ IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, Vec3 vec3, List list, Vec3 vec32, int n, Object object) {
         int n2 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d();
         int n3 = n & 2;
         if (n2 == 0) {
@@ -3671,7 +2487,7 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
         return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2.a(vec3, (List<? extends Class<? extends Entity>>)list, vec32);
     }
 
-    public static /* synthetic */ PXEvMid a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, Vec3 vec3, double d, List list, Vec3 vec32, int n, Object object) {
+    public static /* synthetic */ IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, Vec3 vec3, double d, List list, Vec3 vec32, int n, Object object) {
         int n2 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d();
         int n3 = n & 4;
         if (n2 == 0) {
@@ -3686,21 +2502,21 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
         return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2.a(vec3, d, (List<? extends Class<? extends Entity>>)list, vec32);
     }
 
-    public static /* synthetic */ PXEvMid a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, Vec3 vec3, Vec3 vec32, int n, Object object) {
+    public static /* synthetic */ IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, Vec3 vec3, Vec3 vec32, int n, Object object) {
         if ((n & 2) != 0) {
             vec32 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2.b();
         }
         return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2.a(vec3, vec32);
     }
 
-    public static /* synthetic */ PXEvMid a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, BlockPos blockPos, Vec3 vec3, int n, Object object) {
+    public static /* synthetic */ IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, BlockPos blockPos, Vec3 vec3, int n, Object object) {
         if ((n & 2) != 0) {
             vec3 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2.b();
         }
         return llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2.a(blockPos, vec3);
     }
 
-    public static /* synthetic */ PXEvMid a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, BlockPos blockPos, List list, Vec3 vec3, int n, Object object) {
+    public static /* synthetic */ IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, BlockPos blockPos, List list, Vec3 vec3, int n, Object object) {
         int n2 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d();
         int n3 = n & 2;
         if (n2 == 0) {
@@ -3811,7 +2627,7 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
             }
             n3 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2.a(blockPos, d, (List<? extends Class<? extends Entity>>)list, vec3) ? 1 : 0;
         }
-        return n3 != 0;
+        return (n3 & 1) != 0;
     }
 
     public static /* synthetic */ boolean b(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, BlockPos blockPos, List list, Vec3 vec3, int n, Object object) {
@@ -3829,7 +2645,7 @@ public final class llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIl
             }
             n3 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2.b(blockPos, list, vec3) ? 1 : 0;
         }
-        return n3 != 0;
+        return (n3 & 1) != 0;
     }
 
     public static /* synthetic */ List a(llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll2, Object object, List list, Vec3 vec3, double d, double d2, double d3, int n, Object object2) {

@@ -315,7 +315,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16042;
       var10002 = 27365;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2, var3, 0.0F);
+      a(var0, var1, var2, var3, 0.0F, 16, null);
    }
 
    @JvmStatic
@@ -329,7 +329,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16042;
       var10002 = 27365;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2, false, 0.0F);
+      a(var0, var1, var2, false, 0.0F, 24, null);
    }
 
    @JvmStatic
@@ -341,7 +341,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16042;
       var10002 = 27365;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, 0.0F, false, 0.0F);
+      a(var0, var1, 0.0F, false, 0.0F, 28, null);
    }
 
    @JvmStatic
@@ -350,7 +350,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       short var10001 = 16044;
       short var10002 = 31008;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, 0.0F);
+      a(var0, var1, 0.0F, 4, null);
    }
 
    @JvmStatic
@@ -362,7 +362,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16042;
       var10002 = 27365;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, false);
+      a(var0, var1, false, 4, null);
    }
 
    @JvmStatic
@@ -374,7 +374,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16042;
       var10002 = 27365;
       Intrinsics.checkNotNullParameter(var1, "color");
-      b(var0, var1, false);
+      b(var0, var1, false, 4, null);
    }
 
    @JvmStatic
@@ -388,7 +388,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16042;
       var10002 = 27365;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2, 0.0F);
+      a(var0, var1, var2, 0.0F, 8, null);
    }
 
    @JvmStatic
@@ -400,7 +400,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16051;
       var10002 = -1892;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, 0.0F, 0.0F);
+      a(var0, var1, 0.0F, 0.0F, 12, null);
    }
 
    @JvmStatic
@@ -409,7 +409,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       short var10001 = 16044;
       short var10002 = 31008;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      b(var0, var1, 0.0F);
+      b(var0, var1, 0.0F, 4, null);
    }
 
    @JvmStatic
@@ -429,7 +429,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16040;
       var10002 = -10307;
       Intrinsics.checkNotNullParameter(var2, "fillColor");
-      a(var0, var1, var2, var3, false);
+      a(var0, var1, var2, var3, false, 16, null);
    }
 
    @JvmStatic
@@ -448,7 +448,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16041;
       var10002 = -2133;
       Intrinsics.checkNotNullParameter(var2, "fillColor");
-      a(var0, var1, var2, 0.0F, false);
+      a(var0, var1, var2, 0.0F, false, 24, null);
    }
 
    @JvmStatic
@@ -462,7 +462,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16042;
       var10002 = 27365;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2, var3);
+      a(var0, var1, var2, var3, 0, 16, null);
    }
 
    @JvmStatic
@@ -476,7 +476,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16042;
       var10002 = 27365;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2);
+      a(var0, var1, var2, 0, 0, 24, null);
    }
 
    @JvmStatic
@@ -488,7 +488,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16042;
       var10002 = 27365;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1);
+      a(var0, var1, 0, 0, 0, 28, null);
    }
 
    @JvmStatic
@@ -497,7 +497,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       short var10001 = 16044;
       short var10002 = 31008;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, var2, var3);
+      a(var0, var1, var2, var3, 0, 16, null);
    }
 
    @JvmStatic
@@ -506,7 +506,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       short var10001 = 16044;
       short var10002 = 31008;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, var2);
+      a(var0, var1, var2, 0, 0, 24, null);
    }
 
    @JvmStatic
@@ -515,7 +515,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       short var10001 = 16044;
       short var10002 = 31008;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1);
+      a(var0, var1, 0, 0, 0, 28, null);
    }
 
    @JvmStatic
@@ -527,7 +527,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16042;
       var10002 = 27365;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, 0.0F);
+      a(var0, var1, 0.0F, 4, null);
    }
 
    @JvmStatic
@@ -539,7 +539,7 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
       var10001 = 16042;
       var10002 = 27365;
       Intrinsics.checkNotNullParameter(var1, "color");
-      b(var0, var1, 0.0F);
+      b(var0, var1, 0.0F, 4, null);
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -944,15 +944,24 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
    }
 
    public static void a(net.minecraft.world.entity.Entity p0, int p1, int p2, int p3, int p4, int p5, java.lang.Object p6) {
-      if ((p5 & 4) != 0) p2 = 2;
-      if ((p5 & 8) != 0) p3 = 3;
-      if ((p5 & 16) != 0) p4 = 5;
+      int[] var7 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+      if (var7 == null) {
+         p4 = p5 & 4;
+      } else {
+         if ((p5 & 4) != 0) p2 = 2;
+         if ((p5 & 8) != 0) p3 = 3;
+         if ((p5 & 16) != 0) p4 = 5;
+      }
       a(p0, p1, p2, p3, p4);
    }
 
    public static void a(net.minecraft.world.entity.Entity p0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll p1, float p2, float p3, int p4, java.lang.Object p5) {
-      if ((p4 & 4) != 0) p2 = 2.0f;
-      if ((p4 & 8) != 0) p3 = 1.0f;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         if ((p4 & 4) != 0) p3 = 1.0f;
+      } else {
+         if ((p4 & 4) != 0) p2 = 2.0f;
+         if ((p4 & 8) != 0) p3 = 1.0f;
+      }
       a(p0, p1, p2, p3);
    }
 
@@ -962,27 +971,67 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
    }
 
    public static void a(net.minecraft.world.entity.Entity p0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll p1, float p2, boolean p3, float p4, int p5, java.lang.Object p6) {
-      if ((p5 & 4) != 0) p2 = 3.0f;
-      if ((p5 & 8) != 0) p3 = true;
-      if ((p5 & 16) != 0) p4 = 1.0f;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         if ((p5 & 4) != 0) p4 = 1.0f;
+      } else {
+         if ((p5 & 4) != 0) p2 = 3.0f;
+         if ((p5 & 8) != 0) p3 = true;
+         if ((p5 & 16) != 0) p4 = 1.0f;
+      }
       a(p0, p1, p2, p3, p4);
    }
 
    public static void a(net.minecraft.world.entity.Entity p0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll p1, int p2, int p3, int p4, int p5, java.lang.Object p6) {
-      if ((p5 & 4) != 0) p2 = 2;
-      if ((p5 & 8) != 0) p3 = 3;
-      if ((p5 & 16) != 0) p4 = 5;
+      int[] var7 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+      if (var7 == null) {
+         p4 = p5 & 4;
+      } else {
+         if ((p5 & 4) != 0) p2 = 2;
+         if ((p5 & 8) != 0) p3 = 3;
+         if ((p5 & 16) != 0) p4 = 5;
+      }
       a(p0, p1, p2, p3, p4);
    }
 
    public static void a(net.minecraft.world.entity.Entity p0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll p1, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll p2, float p3, boolean p4, int p5, java.lang.Object p6) {
-      if ((p5 & 8) != 0) p3 = 3.0f;
-      if ((p5 & 16) != 0) p4 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         // A nonzero mask can reach the fill and outline queues as the integer 8.
+         if ((p5 & 8) != 0) {
+            int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+            Intrinsics.checkNotNullParameter(p0, "entity");
+            Intrinsics.checkNotNullParameter(p1, "outlineColor");
+            Intrinsics.checkNotNullParameter(p2, "fillColor");
+            AABB box = p0.getBoundingBox();
+            Intrinsics.checkNotNullExpressionValue(box, "getBoundingBox(...)");
+            int raw = state == null ? 8 : 0;
+            IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIlllIlIllIlIIIlIllllIIIllI.a(box, p2, raw);
+            IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIlllIlIllIlIIIlIllllIIIllI.a(box, p1, p3, raw);
+            return;
+         }
+         p4 = false;
+      } else {
+         if ((p5 & 8) != 0) p3 = 3.0f;
+         if ((p5 & 16) != 0) p4 = true;
+      }
       a(p0, p1, p2, p3, p4);
    }
 
    public static void a(net.minecraft.world.entity.Entity p0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll p1, boolean p2, int p3, java.lang.Object p4) {
-      if ((p3 & 4) != 0) p2 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         // The null guard keeps the integer 4 in the original boolean slot.
+         if ((p3 & 4) != 0) {
+            int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+            Intrinsics.checkNotNullParameter(p0, "entity");
+            Intrinsics.checkNotNullParameter(p1, "color");
+            AABB box = p0.getBoundingBox();
+            Intrinsics.checkNotNullExpressionValue(box, "getBoundingBox(...)");
+            IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIlllIlIllIlIIIlIllllIIIllI.a(box, p1, state == null ? 4 : 0);
+            return;
+         }
+         p2 = false;
+      } else if ((p3 & 4) != 0) {
+         p2 = true;
+      }
       a(p0, p1, p2);
    }
 
@@ -997,7 +1046,11 @@ public final class llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIl
    }
 
    public static void b(net.minecraft.world.entity.Entity p0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll p1, boolean p2, int p3, java.lang.Object p4) {
-      if ((p3 & 4) != 0) p2 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         p2 = (p3 & 4) != 0;
+      } else if ((p3 & 4) != 0) {
+         p2 = true;
+      }
       b(p0, p1, p2);
    }
 

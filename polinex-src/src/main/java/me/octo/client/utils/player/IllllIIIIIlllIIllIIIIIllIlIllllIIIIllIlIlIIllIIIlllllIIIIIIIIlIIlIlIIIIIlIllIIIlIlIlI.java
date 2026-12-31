@@ -164,7 +164,7 @@ public final class IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIII
             0.0F,
             0.0F,
             0.0F,
-            -2);
+            -2, 32767, null);
       }
 
       llIlllllllllllIlIIlIIIIlllIlllIIlIlllllIllIIIllIIlllIlIIlIlIlIlIIllllllIlllIIIlIlIllI var5 = var7;
@@ -280,7 +280,7 @@ public final class IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIII
                0.0F,
                0.0F,
                0.0F,
-               -2)
+               -2, 32767, null)
          );
          llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIlIlIIlllIIIIIIIllIIllIIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .e();
@@ -799,14 +799,26 @@ public final class IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIII
       String var2 = me.octo.client.utils.player.lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI.h();
       kotlin.jvm.internal.Intrinsics.checkNotNullParameter(param1, "json");
       lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.clear();
-      if (var2 != null) {
-        com.google.gson.JsonArray var3 = param1.getAsJsonArray("presets");
-        for (com.google.gson.JsonElement var8 : var3) {
-          com.google.gson.JsonObject var11 = var8.getAsJsonObject();
-          kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(var11, "getAsJsonObject(...)");
-          var var10 = me.octo.client.utils.player.llIlllllllllllIlIIlIIIIlllIlllIIlIlllllIllIIIllIIlllIlIIlIlIlIlIIllllllIlllIIIlIlIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var11);
-          lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.put(var10.a(), var10);
-        }
+      if (var2 == null) {
+         return;
+      }
+
+      JsonArray var3 = param1.getAsJsonArray("presets");
+      if (var3 == null) {
+         return;
+      }
+
+      for (JsonElement var8 : var3) {
+         try {
+            var var9 = llIlllllllllllIlIIlIIIIlllIlllIIlIlllllIllIIIllIIlllIlIIlIlIlIlIIllllllIlllIIIlIlIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+            JsonObject var11 = var8.getAsJsonObject();
+            Intrinsics.checkNotNullExpressionValue(var11, "getAsJsonObject(...)");
+            var var10 = var9.a(var11);
+            lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.put(var10.a(), var10);
+         } catch (Exception invalidEntry) {
+            // The original handler at 164 only skips the current entry.
+            continue;
+         }
       }
    }
 

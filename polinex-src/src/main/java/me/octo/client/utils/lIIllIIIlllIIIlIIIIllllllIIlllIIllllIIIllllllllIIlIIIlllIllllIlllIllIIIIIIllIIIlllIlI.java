@@ -22,49 +22,21 @@ public final class lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllll
    }
 
    public final boolean a(@NotNull Number var1) {
-      String[] var10000 = i();
+      String[] var2 = i();
       Intrinsics.checkNotNullParameter(var1, a);
-      String[] var2 = var10000;
-      long var4;
-      int var3 = (
-               var4 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                  - var1.longValue()
-            )
-            == 0L
-         ? 0
-         : (var4 < 0L ? -1 : 1);
-      if (var2 == null) {
-         var3 = var3 > 0 ? 1 : 0;
-      }
-
-      return (var3 != 0);
+      long var3 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      long var5 = var1.longValue();
+      return var2 == null ? var3 > var5 : var3 != var5;
    }
 
    public final boolean a() {
       String[] var1 = i();
-      long var2;
-      int var10000 = (var2 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII - 0L) == 0L ? 0 : (var2 < 0L ? -1 : 1);
-      if (var1 == null) {
-         if (var10000 <= 0) {
-            return (0 != 0);
-         }
-
-         long var3;
-         var10000 = (
-                  var3 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                     - this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-               )
-               == 0L
-            ? 0
-            : (var3 < 0L ? -1 : 1);
-      }
-
+      long var2 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
       if (var1 != null) {
-         return (var10000 != 0);
-      } else {
-         return (var10000 > 0);
+         return var2 != 0L;
       }
+
+      return var2 > 0L && IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI > this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
    }
 
    public final long b() {
@@ -95,7 +67,7 @@ public final class lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllll
       try {
          Thread.sleep(var1);
       } catch (InterruptedException var4) {
-         Thread.currentThread().interrupt();
+         kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(var4));
       }
    }
 

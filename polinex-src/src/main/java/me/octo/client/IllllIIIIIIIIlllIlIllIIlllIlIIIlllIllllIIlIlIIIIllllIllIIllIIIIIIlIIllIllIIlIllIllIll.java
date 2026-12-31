@@ -220,132 +220,53 @@ public final class IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllII
    }
 
    private final void a(List<String> var1, HashMap<String, Boolean> var2, HashMap<String, Float> var3) {
-      Boolean var28 = null; // PX-FIX
-      Object var24 = null; // PX-FIX
-      Boolean var23 = null; // PX-FIX
-      Object var21 = null; // PX-FIX
-      int[] var10000 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
+      int[] var4 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       float var5 = 12.0F;
       int var6 = 0;
-      int[] var4 = var10000;
 
       while (var6++ < 64) {
-         Iterable var8 = var1;
-         int var9 = 0;
-         List var7 = CollectionsKt.sortedWith(
-            var8,
-            new IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllIIIIIIlIIllIllIIlIllIllIll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
-               var3
-            )
-         );
-         byte var18 = 0;
-         var9 = 0;
+         List<String> var7 = CollectionsKt.sortedWith(var1, new IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllIIIIIIlIIllIllIIlIllIllIll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll<String>(var3));
+         int var8 = 0;
          int var10 = var7.size();
 
-         while (true) {
-            label96:
-            if (var9 < var10) {
-               int var11 = var9 + 1;
-               var21 = var7.size();
-               if (var4 != null) {
-                  break;
-               }
-
-               int var12 =((Integer)( var21));
-
-               while (true) {
-                  if (var11 < var12) {
-                     String var13 = (String)var7.get(var9);
-                     String var14 = (String)var7.get(var11);
-                     if (var4 != null) {
-                        break;
-                     }
-
-                     label88: {
-                        if (var4 == null) {
-                           Boolean var22 = (Boolean)var2.get(var13);
-                           if (var22 != null) {
-                              var23 = var22;
-                              break label88;
-                           }
-                        }
-
-                        var23 = false;
-                     }
-
-                     Boolean var10001;
-                     label82: {
-                        var24 = var23;
-                        if (var4 == null) {
-                           var10001 = (Boolean)var2.get(var14);
-                           if (var10001 != null) {
-                              break label82;
-                           }
-                        }
-
-                        var10001 = false;
-                     }
-
-                     label76: {
-                        if (!Intrinsics.areEqual(var24, var10001)) {
-                           Float var25 = (Float)var3.get(var13);
-                           if (var25 != null) {
-                              float var15 = var25;
-                              if (var4 == null) {
-                                 Float var26 = (Float)var3.get(var14);
-                                 if (var26 != null) {
-                                    float var16 = var26;
-                                    float var17 = var16 - var15;
-                                    if (var4 != null) {
-                                       break label76;
-                                    }
-
-                                    if (var17 > 0.5F && var17 <= var5) {
-                                       label67: {
-                                          if (var4 == null) {
-                                             var10001 = (Boolean)var2.get(var13);
-                                             if (var10001 != null) {
-                                                var28 = var10001;
-                                                break label67;
-                                             }
-                                          }
-
-                                          var28 = false;
-                                       }
-
-                                       this.a(var28, var15, var17, var2, var3);
-                                       var18 = 1;
-                                       if (var4 == null) {
-                                          break label96;
-                                       }
-                                    }
-                                 }
-                              }
-                           }
-                        }
-
-                        var11++;
-                     }
-
-                     if (var4 == null) {
-                        continue;
-                     }
-                  }
-
-                  var9++;
-                  break;
-               }
-
-               if (var4 == null) {
-                  continue;
-               }
+         search:
+         for (int var9 = 0; var9 < var10; var9++) {
+            int var12 = var7.size();
+            if (var4 != null) {
+               var8 = var12;
+               break;
             }
 
-            var21 = var18;
-            break;
-         }
+            for (int var11 = var9 + 1; var11 < var12; var11++) {
+               String var13 = var7.get(var9);
+               String var14 = var7.get(var11);
+               Boolean var22 = var2.get(var13);
+               Boolean var23 = Boolean.valueOf(var22 != null && var22);
+               Boolean var24 = var2.get(var14);
+               if (Intrinsics.areEqual(var23, var24 != null ? var24 : Boolean.FALSE)) {
+                  continue;
+               }
 
-         if ((me.octo.client.PxTruth.truth(var21))) {
+               Float var25 = var3.get(var13);
+               if (var25 == null) {
+                  continue;
+               }
+               float var15 = var25;
+               Float var26 = var3.get(var14);
+               if (var26 == null) {
+                  continue;
+               }
+               float var16 = var26;
+               float var17 = var16 - var15;
+               if (var17 > 0.5F && var17 <= var5) {
+                  Boolean var28 = var2.get(var13);
+                  this.a(var28 != null && var28, var15, var17, var2, var3);
+                  var8 = 1;
+                  break search;
+               }
+            }
+         }
+         if (var8 == 0) {
             break;
          }
       }
@@ -353,44 +274,34 @@ public final class IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllII
 
    private final void a(boolean var1, float var2, float var3, HashMap<String, Boolean> var4, HashMap<String, Float> var5) {
       Set<String> keys = var5.keySet();
+      Intrinsics.checkNotNullExpressionValue(keys, "<get-keys>(...)");
       int[] marker = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       List<String> toShift = new ArrayList<>();
 
       for (String key : keys) {
-         boolean column = false;
-         if (marker == null) {
-            Boolean value = var4.get(key);
-            if (value != null) {
-               column = value;
-            }
-         }
-
-         if (column != var1) {
+         Boolean value = marker == null ? var4.get(key) : null;
+         if ((value != null && value) != var1) {
             continue;
          }
 
-         float position = 0.0F;
-         if (marker == null) {
-            Float value = var5.get(key);
-            if (value != null) {
-               position = value;
-            }
-         }
-
-         if (marker != null || position >= var2 - 0.5F) {
+         Float raw = var5.get(key);
+         float position = raw == null ? 0.0F : raw;
+         if (marker == null ? position >= var2 - 0.5F : position != var2 - 0.5F) {
             toShift.add(key);
+            if (marker != null) {
+               break;
+            }
          }
       }
 
       for (String key : toShift) {
-         float position = 0.0F;
-         if (marker == null) {
-            Float value = var5.get(key);
-            if (value != null) {
-               position = value;
-            }
+         Intrinsics.checkNotNullExpressionValue(key, "next(...)");
+         Float value = marker == null ? var5.get(key) : null;
+         float position = value == null ? 0.0F : value;
+         ((Map<String, Float>)var5).put(key, position + var3);
+         if (marker != null) {
+            break;
          }
-         var5.put(key, position + var3);
       }
    }
 

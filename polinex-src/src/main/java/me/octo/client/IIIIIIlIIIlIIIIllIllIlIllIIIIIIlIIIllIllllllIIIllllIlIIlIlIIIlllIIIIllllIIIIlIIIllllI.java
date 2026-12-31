@@ -45,7 +45,7 @@ public final class IIIIIIlIIIlIIIIllIllIlIllIIIIIIlIIIllIllllllIIIllllIlIIlIlIII
                )
                .b()
          )
-         .a((kotlin.jvm.functions.Function1)null)
+         .a(var1 -> a(this, var1))
          .a();
    }
 

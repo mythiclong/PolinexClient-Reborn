@@ -239,7 +239,7 @@ public final class lIllIlIIIIIIIIlllIIIIlIIIlIlIlIlIlIIIlIIlIIlllIllIIIIlllIIlII
       var10001 = 14759;
       var10002 = 12943;
       Intrinsics.checkNotNullParameter(var1, "pose");
-      int var10000 = ((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.c()) ? 1 : 0);
+      int var10000 = ((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c()) ? 1 : 0);
       var10002 = 14763;
       short var10003 = 30635;
       Intrinsics.checkNotNullParameter(var2, "box");
@@ -1115,7 +1115,7 @@ public final class lIllIlIIIIIIIIlllIIIIlIIIlIlIlIlIlIIIlIIlIIlllIllIIIIlllIIlII
       var10001 = 14763;
       var10002 = 30635;
       Intrinsics.checkNotNullParameter(var2, "box");
-      byte var10000 = ((byte)((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b()) ? 1 : 0));
+      byte var10000 = ((byte)((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b()) ? 1 : 0));
       var10002 = 14765;
       short var10003 = -12494;
       Intrinsics.checkNotNullParameter(var3, "color");
@@ -1239,7 +1239,7 @@ public final class lIllIlIIIIIIIIlllIIIIlIIIlIlIlIlIlIIIlIIlIIlllIllIIIIlllIIlII
       var10001 = 14752;
       var10002 = 7237;
       Intrinsics.checkNotNullParameter(var1, "pose");
-      int var10000 = ((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b()) ? 1 : 0);
+      int var10000 = ((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b()) ? 1 : 0);
       var10002 = 14764;
       short var10003 = 28177;
       Intrinsics.checkNotNullParameter(var2, "box");
@@ -2095,7 +2095,7 @@ public final class lIllIlIIIIIIIIlllIIIIlIIIlIlIlIlIlIIIlIIlIIlllIllIIIIlllIIlII
       }
 
       if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
-         IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b(
+         IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b(
             !var5
          );
       }
@@ -2132,17 +2132,16 @@ public final class lIllIlIIIIIIIIlllIIIIlIIIlIlIlIlIlIIIlIIlIIlllIllIIIIlllIIlII
       int var5,
       @Nullable Object var6
    ) {
-      boolean var7 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.c();
-      if ((var5 & 4) != 0) {
-         if (var7) {
-            var2 = null;
+      boolean var7 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
+      if (var7) {
+         if ((var5 & 4) != 0) {
+            var3 = null;
          }
-
          if ((var5 & 8) != 0) {
-            if (!var7) {
-               var4 = -1;
-            }
+            var4 = -1;
          }
+      } else {
+         var4 = var5 & 4;
       }
 
       a(var0, var1, var2, var3, var4);
@@ -2157,17 +2156,16 @@ public final class lIllIlIIIIIIIIlllIIIIlIIIlIlIlIlIlIIIlIIlIIlllIllIIIIlllIIlII
       int var5,
       @Nullable Object var6
    ) {
-      boolean var7 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b();
-      if ((var5 & 4) != 0) {
-         if (!var7) {
-            var2 = null;
+      boolean var7 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
+      if (!var7) {
+         if ((var5 & 4) != 0) {
+            var3 = null;
          }
-
          if ((var5 & 8) != 0) {
-            if (!var7) {
-               var4 = -1;
-            }
+            var4 = -1;
          }
+      } else {
+         var4 = var5 & 4;
       }
 
       b(var0, var1, var2, var3, var4);

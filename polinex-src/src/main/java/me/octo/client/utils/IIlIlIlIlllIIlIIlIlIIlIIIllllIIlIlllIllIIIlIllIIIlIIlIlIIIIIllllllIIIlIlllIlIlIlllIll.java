@@ -6,7 +6,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public abstract class IIlIlIlIlllIIlIIlIlIIlIIIllllIIlIlllIllIIIlIllIIIlIIlIlIIIIIllllllIIIlIlllIlIlIlllIll {
-    public static <T> T d(Object p0) { return null; } // PX-FIX ovld2
    private final long IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
    private final String lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
@@ -175,20 +174,8 @@ public abstract class IIlIlIlIlllIIlIIlIlIIlIIIllllIIlIlllIllIIIlIllIIIlIIlIlIII
 
    public final boolean o() {
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var1 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
-      long var2;
-      int var10000 = (
-               var2 = System.currentTimeMillis()
-                  - this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll
-                  - this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            )
-            == 0L
-         ? 0
-         : (var2 < 0L ? -1 : 1);
-      if (var1 != null) {
-         var10000 = var10000 >= 0 ? 1 : 0;
-      }
-
-      return (var10000 != 0);
+      long var2 = System.currentTimeMillis() - this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
+      return var1 != null ? var2 >= this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl : var2 != this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    }
 
    public void p() {

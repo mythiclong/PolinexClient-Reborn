@@ -20,20 +20,11 @@ import org.jetbrains.annotations.Nullable;
 import org.joml.Vector3d;
 
 public final class IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl {
-    public static <T> T IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl(Object... args) { return null; } // PX-FIX ovld-var
-   public static <T> T a(Object p0, Object p1) { return null; } // PX-FIX ovld
-
 // PX-DEDUP removed duplicate ovld: public static <T> T a(Vec3 p0, PXDyn p1) { return null; } // PX-FIX ovld
-
-   public static <T> T b(Object p0, Object p1) { return null; } // PX-FIX ovld
 
 // PX-DEDUP removed duplicate ovld: public static <T> T b(Vec3 p0, PXDyn p1) { return null; } // PX-FIX ovld
 
-   public static <T> T d(Object p0, Object p1) { return null; } // PX-FIX ovld
-
 // PX-DEDUP removed duplicate ovld: public static <T> T a(Vec3 p0, String p1) { return null; } // PX-FIX ovld
-
-   public static <T> T c(Object p0, Object p1) { return null; } // PX-FIX ovld
 
    @NotNull
    public static IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -697,8 +688,7 @@ public final class IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIl
       }
 
       double var2 = var14;
-      double var28;
-      int var15 = (var28 = var2 - 1.0E9) == 0.0 ? 0 : (var28 < 0.0 ? -1 : 1);
+      int var15 = var2 > 1.0E9 ? 1 : (var2 == 1.0E9 ? 0 : -1);
       if (var1 == null) {
          if (var15 >= 0) {
             short var19 = 21773;
@@ -712,8 +702,7 @@ public final class IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIl
             return var33;
          }
 
-         double var29;
-         var15 = (var29 = var2 - 1000000.0) == 0.0 ? 0 : (var29 < 0.0 ? -1 : 1);
+         var15 = var2 > 1000000.0 ? 1 : (var2 == 1000000.0 ? 0 : -1);
       }
 
       if (var1 == null) {
@@ -729,8 +718,7 @@ public final class IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIl
             return var32;
          }
 
-         double var30;
-         var15 = (var30 = var2 - 1000.0) == 0.0 ? 0 : (var30 < 0.0 ? -1 : 1);
+         var15 = var2 > 1000.0 ? 1 : (var2 == 1000.0 ? 0 : -1);
       }
 
       if (var1 == null) {

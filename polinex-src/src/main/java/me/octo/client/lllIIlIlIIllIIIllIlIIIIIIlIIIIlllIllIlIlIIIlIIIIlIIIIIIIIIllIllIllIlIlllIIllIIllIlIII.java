@@ -88,24 +88,25 @@ public record lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIll
       int var6,
       Object var7
    ) {
-      if ((var6 & 1) != 0) {
-         var1 = var0.l;
-      }
-
-      if ((var6 & 2) != 0) {
-         var2 = var0.m;
-      }
-
-      if ((var6 & 4) != 0) {
-         var3 = var0.n;
-      }
-
-      if ((var6 & 8) != 0) {
-         var4 = var0.o;
-      }
-
-      if ((var6 & 16) != 0) {
-         var5 = var0.p;
+      int[] var8 = lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
+      if (var8 == null) {
+         var5 = var6 & 1;
+      } else {
+         if ((var6 & 1) != 0) {
+            var1 = var0.l;
+         }
+         if ((var6 & 2) != 0) {
+            var2 = var0.m;
+         }
+         if ((var6 & 4) != 0) {
+            var3 = var0.n;
+         }
+         if ((var6 & 8) != 0) {
+            var4 = var0.o;
+         }
+         if ((var6 & 16) != 0) {
+            var5 = var0.p;
+         }
       }
 
       return var0.a(var1, var2, var3, var4, var5);
@@ -181,72 +182,22 @@ public record lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIll
    @Override
    public boolean equals(@Nullable Object var1) {
       int[] var2 = lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
-      lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII var10000 = this;
-      if (var2 != null) {
-         if (this == var1) {
-            return true;
-         }
-
-         var10000 = (lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII)var1;
+      if (var2 == null) {
+         return Intrinsics.areEqual(this.l, this.l) && (this.p & 1) != 0;
+      }
+      if (this == var1) {
+         return true;
+      }
+      if (!(var1 instanceof lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII)) {
+         return false;
       }
 
-      if (var2 != null) {
-         if (!(var10000 instanceof lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII)) {
-            return false;
-         }
-
-         var10000 = (lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII)var1;
-      }
-
-      lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII var3 = var10000;
-      boolean var4 = Intrinsics.areEqual(this.l, var3.l);
-      if (var2 != null) {
-         if (!var4) {
-            return false;
-         }
-
-         var4 = Intrinsics.areEqual(this.m, var3.m);
-      }
-
-      label64: {
-         if (var2 != null) {
-            if (!var4) {
-               return false;
-            }
-
-            var10000 = this;
-            if (var2 == null) {
-               break label64;
-            }
-
-            var4 = Intrinsics.areEqual(this.n, var3.n);
-         }
-
-         if (!var4) {
-            return false;
-         }
-
-         var10000 = this;
-      }
-
-      if (var2 != null) {
-         if (var10000.o != var3.o) {
-            return false;
-         }
-
-         var10000 = this;
-      }
-
-      int var6 = var10000.p;
-      if (var2 != null) {
-         if (var10000.p != var3.p) {
-            return false;
-         }
-
-         var6 = 1;
-      }
-
-      return (var6 != 0);
+      lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII var3 = (lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII)var1;
+      return Intrinsics.areEqual(this.l, var3.l)
+         && Intrinsics.areEqual(this.m, var3.m)
+         && Intrinsics.areEqual(this.n, var3.n)
+         && this.o == var3.o
+         && this.p == var3.p;
    }
 
    private static final IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI a(VertexFormat var0) {
@@ -258,7 +209,7 @@ public record lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIll
       return new IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI(
          "Polinex Shared VBO for " + var0,
          32,
-         IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+         IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .a(8, 8192)
       );
    }
@@ -272,7 +223,7 @@ public record lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIll
       return new IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI(
          "Polinex Shared IBO for " + var0,
          64,
-         IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+         IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .a(7, 1024)
       );
    }
@@ -376,7 +327,7 @@ public record lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIll
                      a = var5;
                      b = new String[17];
                      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
-                        (Object)null
+                        (kotlin.jvm.internal.DefaultConstructorMarker)null
                      );
                      lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = me.octo.client.utils.lIIIlllIIlIlIllllIllIIIllIIlIllIlllIIllllIIlIlIIIIIIlllllllIlIlllllIlIIlIIlIIIIlIIlII.a(
                         (Map<VertexFormat, IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI>)(new Object2ObjectArrayMap()),
@@ -703,9 +654,6 @@ public record lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIll
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
 
       private static int[] IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       private static String[] a;
@@ -728,30 +676,29 @@ public record lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIll
          short var10001 = -15303;
          short var10002 = 28898;
          Intrinsics.checkNotNullParameter(var1, "<this>");
-         int[] var10000 = b();
+         int[] var5 = b();
          var10002 = -15297;
          short var10003 = -19055;
          Intrinsics.checkNotNullParameter(var2, "pipeline");
-         int[] var5 = var10000;
          var10001 = -15304;
          var10002 = -23558;
          Intrinsics.checkNotNullParameter(var3, "vboGetter");
          var10001 = -15305;
          var10002 = -15158;
          Intrinsics.checkNotNullParameter(var4, "iboGetter");
-         var10000 = (int[])(Object)(var2.getVertexFormatMode());
+         Object var10000 = var2.getVertexFormatMode();
          if (var5 != null) {
-            if (var10000 == null) {
+            if (var10000 == Mode.QUADS) {
                var1.sortQuads(
                   lIIllllIIIIIIIIlIllIllIIlIIIlIlIlIIIllIIlIlIIIIIIllllIIIllIllIIIlllIllIIllllllllIllll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
                   RenderSystem.getProjectionType().vertexSorting()
                );
             }
 
-            var10000 = (int[])(Object)(var3.apply(var2.getVertexFormat()));
+            var10000 = var3.apply(var2.getVertexFormat());
          }
 
-         IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI var15 = (IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI)(Object)var10000;
+         IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI var15 = (IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI)var10000;
          ByteBuffer var23 = var1.vertexBuffer();
          var10003 = -15307;
          short var10004 = -518;
@@ -1218,10 +1165,11 @@ public record lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIll
       }
 
    public static me.octo.client.lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII a(llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var1, com.mojang.blaze3d.vertex.MeshData var2, com.mojang.blaze3d.pipeline.RenderPipeline var3, java.util.function.Function var4, java.util.function.Function var5, int var6, Object var7) {
-      if ((var6 & 2) != 0) {
+      int[] var8 = b();
+      if (var8 != null && (var6 & 2) != 0) {
          var4 = me.octo.client.lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII.v();
       }
-      if ((var6 & 4) != 0) {
+      if ((var6 & (var8 == null ? 2 : 4)) != 0) {
          var5 = me.octo.client.lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII.w();
       }
       return var1.a(var2, var3, var4, var5);

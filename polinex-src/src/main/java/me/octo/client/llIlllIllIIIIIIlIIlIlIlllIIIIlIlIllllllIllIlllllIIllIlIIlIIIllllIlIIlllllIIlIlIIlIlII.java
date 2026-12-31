@@ -27,10 +27,7 @@ import org.jetbrains.annotations.Nullable;
 
 public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII
    extends lllIllllIlIIllIlIIlIIllIIIIIIIIIlIIIIllllIlIllIlllIlIlIlIIIIIIlllIIIIIllIIIIIllIlIIIl {
-    public static <T> T f(Object p0) { return null; } // PX-FIX mr3
-    public static <T> T e(Object p0) { return null; } // PX-FIX mr3
 
-   public Object receiver; // PX-FIX kotlin lambda receiver
 
    @NotNull
    public static llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI lIIIllIlIIIlllIIllIIlllIIIlIIIllIIlIlllllllllIIIIIIllllllIllIllIIlIIIIIllIIIllIIIIlIl;
@@ -89,7 +86,7 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
       IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll[] var4 = new IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll[]{
          new IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll(
             new BlockPos(0, 127, 137),
-            IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
+            me.octo.client.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
          )
       };
       this.lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII = CollectionsKt.arrayListOf(var4);
@@ -199,1237 +196,20 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
 
    @Override
    protected void aD() {
-      Object receiver = null; // PX-FIX
-      IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI var10000 = this;
-      short var10001 = -18933;
-      short var10002 = 28535;
-      IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a(String.valueOf(
-         var10000),
-         "Glacite Walker travel",
-         IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII,
-         (Function0)(() -> a(this)),
-         5000L,
-         false,
-         false,
-         (Function0)(() -> b(this)),
-         (Function1)(
-            new Function1<IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll, Unit>() {
-   public Unit invoke(IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll p0) { return null; } // PX-FIX abs
-
-      public Object receiver; // PX-FIX kotlin lambda receiver
-
-               private static String[] a;
-               private static String[] b;
-
-               {
-                  short var10004 = 19961;
-                  short var10005 = -32271;
-                  var10005 = 19960;
-                  short var10006 = 18807;
-               }
-
-               public final void a(IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll var1) {
-      Object receiver = null; // PX-FIX
-                  short var10001x = 19962;
-                  short var10002x = 32291;
-                  Intrinsics.checkNotNullParameter(var1, "p0");
-                  ((llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII)this.receiver).a(var1);
-               }
-
-               // $VF: Irreducible bytecode was duplicated to produce valid code
-               static {
-                  pxClinit: {
-                  String[] var5 = new String[3];
-                  int var3 = 0;
-                  String var2 = "Gt£\u0007:ËTiæïX\u0007\u008cø\u008cl÷©\u000b\t\u009cØ¨ë\u0092¶´ÃÌ|pÙïH©\u001añ\u0087´Ì¼\u009f¡]x£\u0003û}Æ$0(®.lØ\u0087W\\æ ä,³m[ @\u0019\u0015\u008dË¹ô\u009d¦\u008bÞ¼R\u009bÅK\u0001cíÀ±\u0016+{Ë\u0087q}\u0084²¨ÝØ\u0017\u0017ìÚ$Ql£\u0000û8ã(0\r\n.y|\u0000B-D\u008e°¾|\u009d\u0018Ï\"²Í\u0018\u0092\u0010Bn\u008aI«®mÈÞ\u007fÿ\u001aÃ¾\u0081ìÀ\u0002µ\u001a";
-                  int var4 = "Gt£\u0007:ËTiæïX\u0007\u008cø\u008cl÷©\u000b\t\u009cØ¨ë\u0092¶´ÃÌ|pÙïH©\u001añ\u0087´Ì¼\u009f¡]x£\u0003û}Æ$0(®.lØ\u0087W\\æ ä,³m[ @\u0019\u0015\u008dË¹ô\u009d¦\u008bÞ¼R\u009bÅK\u0001cíÀ±\u0016+{Ë\u0087q}\u0084²¨ÝØ\u0017\u0017ìÚ$Ql£\u0000û8ã(0\r\n.y|\u0000B-D\u008e°¾|\u009d\u0018Ï\"²Í\u0018\u0092\u0010Bn\u008aI«®mÈÞ\u007fÿ\u001aÃ¾\u0081ìÀ\u0002µ\u001a"
-                     .length();
-                  char var1 = 129;
-                  int var0 = -1;
-
-                  while (true) {
-                     char[] var10002x;
-                     label38: {
-                        char[] var10003 = var2.substring(++var0, var0 + var1).toCharArray();
-                        int var10004 = var10003.length;
-                        int var6 = 0;
-                        byte var13 = 20;
-                        var10002x = var10003;
-                        int var8 = var10004;
-                        byte var16;
-                        char[] var10005;
-                        int var10006;
-                        if (var10004 <= 1) {
-                           var10005 = var10003;
-                           var16 = 20;
-                           var10006 = var6;
-                        } else {
-                           var13 = 20;
-                           var8 = var10004;
-                           if (var10004 <= var6) {
-                              break label38;
-                           }
-
-                           var10005 = var10003;
-                           var16 = 20;
-                           var10006 = var6;
-                        }
-
-                        while (true) {
-                           var10005[var10006] = (char)(var10005[var10006] ^ var16 ^ switch (var6 % 7) {
-                              case 0 -> 101;
-                              case 1 -> 49;
-                              case 2 -> 122;
-                              case 3 -> 16;
-                              case 4 -> 88;
-                              case 5 -> 50;
-                              default -> 40;
-                           });
-                           var6++;
-                           if (var13 == 0) {
-                              var10006 = var13;
-                              var10005 = var10002x;
-                              var16 = var13;
-                           } else {
-                              if (var8 <= var6) {
-                                 break;
-                              }
-
-                              var10005 = var10002x;
-                              var16 = var13;
-                              var10006 = var6;
-                           }
-                        }
-                     }
-
-                     String var15 = new String(var10002x).intern();
-                     byte var10 = -1;
-                     var5[var3++] = var15;
-                     if ((var0 += var1) >= var4) {
-                        a = var5;
-                        b = new String[3];
-                        break pxClinit;
-                     }
-
-                     var1 = var2.charAt(var0);
-                  }
-                  }
-               }
-
-               private static String a(int var0, int var1) {
-                  int var2 = (var0 ^ 19960) & 65535;
-                  if (b[var2] == null) {
-                     char[] var3 = a[var2].toCharArray();
-
-                     short var4 = switch (var3[0] & 0xFF) {
-                        case 0 -> 104;
-                        case 1 -> 45;
-                        case 2 -> 13;
-                        case 3 -> 157;
-                        case 4 -> 192;
-                        case 5 -> 186;
-                        case 6 -> 214;
-                        case 7 -> 119;
-                        case 8 -> 137;
-                        case 9 -> 250;
-                        case 10 -> 254;
-                        case 11 -> 53;
-                        case 12 -> 174;
-                        case 13 -> 113;
-                        case 14 -> 244;
-                        case 15 -> 184;
-                        case 16 -> 76;
-                        case 17 -> 114;
-                        case 18 -> 20;
-                        case 19 -> 89;
-                        case 20 -> 116;
-                        case 21 -> 150;
-                        case 22 -> 66;
-                        case 23 -> 122;
-                        case 24 -> 148;
-                        case 25 -> 136;
-                        case 26 -> 61;
-                        case 27 -> 30;
-                        case 28 -> 92;
-                        case 29 -> 23;
-                        case 30 -> 239;
-                        case 31 -> 38;
-                        case 32 -> 232;
-                        case 33 -> 201;
-                        case 34 -> 213;
-                        case 35 -> 235;
-                        case 36 -> 51;
-                        case 37 -> 102;
-                        case 38 -> 7;
-                        case 39 -> 223;
-                        case 40 -> 134;
-                        case 41 -> 130;
-                        case 42 -> 246;
-                        case 43 -> 22;
-                        case 44 -> 93;
-                        case 45 -> 29;
-                        case 46 -> 52;
-                        case 47 -> 96;
-                        case 48 -> 55;
-                        case 49 -> 135;
-                        case 50 -> 12;
-                        case 51 -> 220;
-                        case 52 -> 218;
-                        case 53 -> 50;
-                        case 54 -> 25;
-                        case 55 -> 90;
-                        case 56 -> 229;
-                        case 57 -> 193;
-                        case 58 -> 228;
-                        case 59 -> 56;
-                        case 60 -> 152;
-                        case 61 -> 187;
-                        case 62 -> 205;
-                        case 63 -> 167;
-                        case 64 -> 225;
-                        case 65 -> 73;
-                        case 66 -> 178;
-                        case 67 -> 131;
-                        case 68 -> 17;
-                        case 69 -> 57;
-                        case 70 -> 39;
-                        case 71 -> 5;
-                        case 72 -> 101;
-                        case 73 -> 196;
-                        case 74 -> 159;
-                        case 75 -> 164;
-                        case 76 -> 99;
-                        case 77 -> 33;
-                        case 78 -> 81;
-                        case 79 -> 86;
-                        case 80 -> 209;
-                        case 81 -> 103;
-                        case 82 -> 139;
-                        case 83 -> 211;
-                        case 84 -> 83;
-                        case 85 -> 165;
-                        case 86 -> 175;
-                        case 87 -> 171;
-                        case 88 -> 210;
-                        case 89 -> 11;
-                        case 90 -> 255;
-                        case 91 -> 168;
-                        case 92 -> 64;
-                        case 93 -> 182;
-                        case 94 -> 199;
-                        case 95 -> 215;
-                        case 96 -> 151;
-                        case 97 -> 153;
-                        case 98 -> 149;
-                        case 99 -> 105;
-                        case 100 -> 142;
-                        case 101 -> 3;
-                        case 102 -> 169;
-                        case 103 -> 37;
-                        case 104 -> 42;
-                        case 105 -> 125;
-                        case 106 -> 16;
-                        case 107 -> 172;
-                        case 108 -> 32;
-                        case 109 -> 79;
-                        case 110 -> 10;
-                        case 111 -> 26;
-                        case 112 -> 158;
-                        case 113 -> 9;
-                        case 114 -> 78;
-                        case 115 -> 65;
-                        case 116 -> 194;
-                        case 117 -> 160;
-                        case 118 -> 44;
-                        case 119 -> 97;
-                        case 120 -> 67;
-                        case 121 -> 185;
-                        case 122 -> 15;
-                        case 123 -> 31;
-                        case 124 -> 115;
-                        case 125 -> 0;
-                        case 126 -> 188;
-                        case 127 -> 120;
-                        case 128 -> 112;
-                        case 129 -> 247;
-                        case 130 -> 34;
-                        case 131 -> 154;
-                        case 132 -> 242;
-                        case 133 -> 195;
-                        case 134 -> 127;
-                        case 135 -> 71;
-                        case 136 -> 197;
-                        case 137 -> 59;
-                        case 138 -> 202;
-                        case 139 -> 144;
-                        case 140 -> 36;
-                        case 141 -> 161;
-                        case 142 -> 183;
-                        case 143 -> 60;
-                        case 144 -> 47;
-                        case 145 -> 198;
-                        case 146 -> 206;
-                        case 147 -> 18;
-                        case 148 -> 240;
-                        case 149 -> 70;
-                        case 150 -> 84;
-                        case 151 -> 8;
-                        case 152 -> 87;
-                        case 153 -> 147;
-                        case 154 -> 68;
-                        case 155 -> 204;
-                        case 156 -> 106;
-                        case 157 -> 138;
-                        case 158 -> 226;
-                        case 159 -> 190;
-                        case 160 -> 243;
-                        case 161 -> 62;
-                        case 162 -> 162;
-                        case 163 -> 216;
-                        case 164 -> 4;
-                        case 165 -> 163;
-                        case 166 -> 28;
-                        case 167 -> 208;
-                        case 168 -> 224;
-                        case 169 -> 252;
-                        case 170 -> 75;
-                        case 171 -> 179;
-                        case 172 -> 80;
-                        case 173 -> 177;
-                        case 174 -> 121;
-                        case 175 -> 123;
-                        case 176 -> 166;
-                        case 177 -> 251;
-                        case 178 -> 14;
-                        case 179 -> 108;
-                        case 180 -> 49;
-                        case 181 -> 21;
-                        case 182 -> 1;
-                        case 183 -> 222;
-                        case 184 -> 72;
-                        case 185 -> 181;
-                        case 186 -> 46;
-                        case 187 -> 82;
-                        case 188 -> 170;
-                        case 189 -> 6;
-                        case 190 -> 27;
-                        case 191 -> 238;
-                        case 192 -> 133;
-                        case 193 -> 94;
-                        case 194 -> 74;
-                        case 195 -> 143;
-                        case 196 -> 111;
-                        case 197 -> 233;
-                        case 198 -> 110;
-                        case 199 -> 2;
-                        case 200 -> 155;
-                        case 201 -> 203;
-                        case 202 -> 156;
-                        case 203 -> 237;
-                        case 204 -> 221;
-                        case 205 -> 180;
-                        case 206 -> 63;
-                        case 207 -> 217;
-                        case 208 -> 107;
-                        case 209 -> 77;
-                        case 210 -> 253;
-                        case 211 -> 191;
-                        case 212 -> 124;
-                        case 213 -> 200;
-                        case 214 -> 43;
-                        case 215 -> 241;
-                        case 216 -> 69;
-                        case 217 -> 118;
-                        case 218 -> 48;
-                        case 219 -> 219;
-                        case 220 -> 24;
-                        case 221 -> 249;
-                        case 222 -> 140;
-                        case 223 -> 85;
-                        case 224 -> 41;
-                        case 225 -> 212;
-                        case 226 -> 126;
-                        case 227 -> 88;
-                        case 228 -> 236;
-                        case 229 -> 98;
-                        case 230 -> 58;
-                        case 231 -> 145;
-                        case 232 -> 100;
-                        case 233 -> 227;
-                        case 234 -> 146;
-                        case 235 -> 207;
-                        case 236 -> 109;
-                        case 237 -> 91;
-                        case 238 -> 248;
-                        case 239 -> 176;
-                        case 240 -> 117;
-                        case 241 -> 54;
-                        case 242 -> 40;
-                        case 243 -> 231;
-                        case 244 -> 35;
-                        case 245 -> 173;
-                        case 246 -> 245;
-                        case 247 -> 129;
-                        case 248 -> 141;
-                        case 249 -> 95;
-                        case 250 -> 230;
-                        case 251 -> 132;
-                        case 252 -> 234;
-                        case 253 -> 128;
-                        case 254 -> 19;
-                        default -> 189;
-                     };
-                     int var5 = (var1 & 0xFF) - var4;
-                     if (var5 < 0) {
-                        var5 += 256;
-                     }
-
-                     int var6 = ((var1 & 65535) >>> 8) - var4;
-                     if (var6 < 0) {
-                        var6 += 256;
-                     }
-
-                     for (int var7 = 0; var7 < var3.length; var7++) {
-                        int var8 = var7 % 2;
-                        char var10002x = var3[var7];
-                        if (var8 == 0) {
-                           var3[var7] = (char)(var10002x ^ var5);
-                           var5 = ((var5 >>> 3 | var5 << 5) ^ var3[var7]) & 0xFF;
-                        } else {
-                           var3[var7] = (char)(var10002x ^ var6);
-                           var6 = ((var6 >>> 3 | var6 << 5) ^ var3[var7]) & 0xFF;
-                        }
-                     }
-
-                     b[var2] = new String(var3).intern();
-                  }
-
-                  return b[var2];
-               }
-            }
-         ),
-         48,
-         null
-      );
-      var10000 = this;
-      var10001 = -18931;
-      var10002 = -21162;
-      IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a(String.valueOf(
-         var10000),
-         "Glacite Walker route",
-         IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll,
-         20000L,
-         0L,
-         false,
-         false,
-         null,
-         (Function1)(
-            new Function1<IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll, Unit>() {
-   public Unit invoke(IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll p0) { return null; } // PX-FIX abs
-
-      public Object receiver; // PX-FIX kotlin lambda receiver
-
-               private static String[] a;
-               private static String[] b;
-
-               {
-                  short var10004 = 4069;
-                  short var10005 = 18290;
-                  var10005 = 4068;
-                  short var10006 = -17282;
-               }
-
-               public final void a(IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll var1) {
-      Object receiver = null; // PX-FIX
-                  short var10001 = 4071;
-                  short var10002 = -1797;
-                  Intrinsics.checkNotNullParameter(var1, "p0");
-                  ((llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII)this.receiver).a(var1);
-               }
-
-               // $VF: Irreducible bytecode was duplicated to produce valid code
-               static {
-                  pxClinit: {
-                  String[] var5 = new String[3];
-                  int var3 = 0;
-                  String var2 = "ÅÞ¢\u0018\u0096>LÝ[(¥s%û³²A8Q-ZVÎk\u0081\u0099q)íç\u0080b\n\u009eÒ\u001d,2\u0010QÏ\u001d\u0097ÚØ+èà¼ÑÐÊ\u0082\tê\u0099A^M\u0012°8\u0083ÇÀÄ\u0093¤b\u0089\u000e±X¦¸á®Úñf\nÛõfXL6<ô\u0016'¥å\u0089,&\u0095üð\u009e¢ffxPÌ\u008a\u0000ä³(êãÝd+?u^ìÊ!É\u0016\f^gKôÜ-/\u001c&\u0082]å=-ºç×eO\u001fx\u007fho0Xcßw\u0002>R";
-                  int var4 = "ÅÞ¢\u0018\u0096>LÝ[(¥s%û³²A8Q-ZVÎk\u0081\u0099q)íç\u0080b\n\u009eÒ\u001d,2\u0010QÏ\u001d\u0097ÚØ+èà¼ÑÐÊ\u0082\tê\u0099A^M\u0012°8\u0083ÇÀÄ\u0093¤b\u0089\u000e±X¦¸á®Úñf\nÛõfXL6<ô\u0016'¥å\u0089,&\u0095üð\u009e¢ffxPÌ\u008a\u0000ä³(êãÝd+?u^ìÊ!É\u0016\f^gKôÜ-/\u001c&\u0082]å=-ºç×eO\u001fx\u007fho0Xcßw\u0002>R"
-                     .length();
-                  char var1 = 24;
-                  int var0 = -1;
-
-                  while (true) {
-                     char[] var10002;
-                     label38: {
-                        char[] var10003 = var2.substring(++var0, var0 + var1).toCharArray();
-                        int var10004 = var10003.length;
-                        int var6 = 0;
-                        byte var13 = 36;
-                        var10002 = var10003;
-                        int var8 = var10004;
-                        byte var16;
-                        char[] var10005;
-                        int var10006;
-                        if (var10004 <= 1) {
-                           var10005 = var10003;
-                           var16 = 36;
-                           var10006 = var6;
-                        } else {
-                           var13 = 36;
-                           var8 = var10004;
-                           if (var10004 <= var6) {
-                              break label38;
-                           }
-
-                           var10005 = var10003;
-                           var16 = 36;
-                           var10006 = var6;
-                        }
-
-                        while (true) {
-                           var10005[var10006] = (char)(var10005[var10006] ^ var16 ^ switch (var6 % 7) {
-                              case 0 -> 61;
-                              case 1 -> 18;
-                              case 2 -> 22;
-                              case 3 -> 8;
-                              case 4 -> 111;
-                              case 5 -> 17;
-                              default -> 117;
-                           });
-                           var6++;
-                           if (var13 == 0) {
-                              var10006 = var13;
-                              var10005 = var10002;
-                              var16 = var13;
-                           } else {
-                              if (var8 <= var6) {
-                                 break;
-                              }
-
-                              var10005 = var10002;
-                              var16 = var13;
-                              var10006 = var6;
-                           }
-                        }
-                     }
-
-                     String var15 = new String(var10002).intern();
-                     byte var10 = -1;
-                     var5[var3++] = var15;
-                     if ((var0 += var1) >= var4) {
-                        a = var5;
-                        b = new String[3];
-                        break pxClinit;
-                     }
-
-                     var1 = var2.charAt(var0);
-                  }
-                  }
-               }
-
-               private static String a(int var0, int var1) {
-                  int var2 = (var0 ^ 4069) & 65535;
-                  if (b[var2] == null) {
-                     char[] var3 = a[var2].toCharArray();
-
-                     short var4 = switch (var3[0] & 0xFF) {
-                        case 0 -> 56;
-                        case 1 -> 51;
-                        case 2 -> 84;
-                        case 3 -> 158;
-                        case 4 -> 237;
-                        case 5 -> 85;
-                        case 6 -> 254;
-                        case 7 -> 38;
-                        case 8 -> 6;
-                        case 9 -> 219;
-                        case 10 -> 63;
-                        case 11 -> 235;
-                        case 12 -> 218;
-                        case 13 -> 231;
-                        case 14 -> 214;
-                        case 15 -> 250;
-                        case 16 -> 112;
-                        case 17 -> 124;
-                        case 18 -> 92;
-                        case 19 -> 228;
-                        case 20 -> 196;
-                        case 21 -> 198;
-                        case 22 -> 17;
-                        case 23 -> 55;
-                        case 24 -> 127;
-                        case 25 -> 170;
-                        case 26 -> 247;
-                        case 27 -> 26;
-                        case 28 -> 125;
-                        case 29 -> 136;
-                        case 30 -> 162;
-                        case 31 -> 35;
-                        case 32 -> 151;
-                        case 33 -> 132;
-                        case 34 -> 242;
-                        case 35 -> 44;
-                        case 36 -> 103;
-                        case 37 -> 116;
-                        case 38 -> 95;
-                        case 39 -> 164;
-                        case 40 -> 249;
-                        case 41 -> 252;
-                        case 42 -> 192;
-                        case 43 -> 213;
-                        case 44 -> 57;
-                        case 45 -> 65;
-                        case 46 -> 173;
-                        case 47 -> 82;
-                        case 48 -> 104;
-                        case 49 -> 152;
-                        case 50 -> 53;
-                        case 51 -> 111;
-                        case 52 -> 241;
-                        case 53 -> 34;
-                        case 54 -> 49;
-                        case 55 -> 107;
-                        case 56 -> 251;
-                        case 57 -> 74;
-                        case 58 -> 189;
-                        case 59 -> 188;
-                        case 60 -> 180;
-                        case 61 -> 7;
-                        case 62 -> 200;
-                        case 63 -> 208;
-                        case 64 -> 93;
-                        case 65 -> 201;
-                        case 66 -> 227;
-                        case 67 -> 97;
-                        case 68 -> 99;
-                        case 69 -> 88;
-                        case 70 -> 119;
-                        case 71 -> 52;
-                        case 72 -> 142;
-                        case 73 -> 89;
-                        case 74 -> 66;
-                        case 75 -> 139;
-                        case 76 -> 2;
-                        case 77 -> 138;
-                        case 78 -> 98;
-                        case 79 -> 210;
-                        case 80 -> 203;
-                        case 81 -> 135;
-                        case 82 -> 193;
-                        case 83 -> 156;
-                        case 84 -> 4;
-                        case 85 -> 78;
-                        case 86 -> 110;
-                        case 87 -> 236;
-                        case 88 -> 169;
-                        case 89 -> 184;
-                        case 90 -> 246;
-                        case 91 -> 207;
-                        case 92 -> 73;
-                        case 93 -> 13;
-                        case 94 -> 146;
-                        case 95 -> 147;
-                        case 96 -> 206;
-                        case 97 -> 120;
-                        case 98 -> 67;
-                        case 99 -> 1;
-                        case 100 -> 182;
-                        case 101 -> 171;
-                        case 102 -> 81;
-                        case 103 -> 155;
-                        case 104 -> 11;
-                        case 105 -> 75;
-                        case 106 -> 36;
-                        case 107 -> 109;
-                        case 108 -> 255;
-                        case 109 -> 39;
-                        case 110 -> 204;
-                        case 111 -> 131;
-                        case 112 -> 126;
-                        case 113 -> 185;
-                        case 114 -> 20;
-                        case 115 -> 199;
-                        case 116 -> 222;
-                        case 117 -> 100;
-                        case 118 -> 221;
-                        case 119 -> 18;
-                        case 120 -> 149;
-                        case 121 -> 114;
-                        case 122 -> 128;
-                        case 123 -> 215;
-                        case 124 -> 64;
-                        case 125 -> 21;
-                        case 126 -> 244;
-                        case 127 -> 42;
-                        case 128 -> 150;
-                        case 129 -> 16;
-                        case 130 -> 15;
-                        case 131 -> 205;
-                        case 132 -> 27;
-                        case 133 -> 94;
-                        case 134 -> 209;
-                        case 135 -> 9;
-                        case 136 -> 187;
-                        case 137 -> 183;
-                        case 138 -> 32;
-                        case 139 -> 69;
-                        case 140 -> 87;
-                        case 141 -> 50;
-                        case 142 -> 115;
-                        case 143 -> 148;
-                        case 144 -> 3;
-                        case 145 -> 43;
-                        case 146 -> 25;
-                        case 147 -> 24;
-                        case 148 -> 71;
-                        case 149 -> 141;
-                        case 150 -> 72;
-                        case 151 -> 137;
-                        case 152 -> 154;
-                        case 153 -> 108;
-                        case 154 -> 216;
-                        case 155 -> 212;
-                        case 156 -> 159;
-                        case 157 -> 223;
-                        case 158 -> 90;
-                        case 159 -> 106;
-                        case 160 -> 195;
-                        case 161 -> 177;
-                        case 162 -> 41;
-                        case 163 -> 140;
-                        case 164 -> 238;
-                        case 165 -> 194;
-                        case 166 -> 230;
-                        case 167 -> 160;
-                        case 168 -> 167;
-                        case 169 -> 240;
-                        case 170 -> 30;
-                        case 171 -> 48;
-                        case 172 -> 181;
-                        case 173 -> 118;
-                        case 174 -> 123;
-                        case 175 -> 8;
-                        case 176 -> 102;
-                        case 177 -> 186;
-                        case 178 -> 40;
-                        case 179 -> 68;
-                        case 180 -> 31;
-                        case 181 -> 22;
-                        case 182 -> 54;
-                        case 183 -> 232;
-                        case 184 -> 28;
-                        case 185 -> 113;
-                        case 186 -> 5;
-                        case 187 -> 47;
-                        case 188 -> 253;
-                        case 189 -> 157;
-                        case 190 -> 61;
-                        case 191 -> 33;
-                        case 192 -> 175;
-                        case 193 -> 143;
-                        case 194 -> 233;
-                        case 195 -> 105;
-                        case 196 -> 10;
-                        case 197 -> 144;
-                        case 198 -> 133;
-                        case 199 -> 220;
-                        case 200 -> 14;
-                        case 201 -> 217;
-                        case 202 -> 121;
-                        case 203 -> 70;
-                        case 204 -> 229;
-                        case 205 -> 83;
-                        case 206 -> 174;
-                        case 207 -> 62;
-                        case 208 -> 202;
-                        case 209 -> 168;
-                        case 210 -> 163;
-                        case 211 -> 101;
-                        case 212 -> 161;
-                        case 213 -> 243;
-                        case 214 -> 166;
-                        case 215 -> 245;
-                        case 216 -> 59;
-                        case 217 -> 176;
-                        case 218 -> 197;
-                        case 219 -> 46;
-                        case 220 -> 190;
-                        case 221 -> 58;
-                        case 222 -> 165;
-                        case 223 -> 122;
-                        case 224 -> 225;
-                        case 225 -> 19;
-                        case 226 -> 248;
-                        case 227 -> 234;
-                        case 228 -> 80;
-                        case 229 -> 134;
-                        case 230 -> 23;
-                        case 231 -> 96;
-                        case 232 -> 179;
-                        case 233 -> 91;
-                        case 234 -> 224;
-                        case 235 -> 12;
-                        case 236 -> 37;
-                        case 237 -> 153;
-                        case 238 -> 0;
-                        case 239 -> 130;
-                        case 240 -> 145;
-                        case 241 -> 191;
-                        case 242 -> 29;
-                        case 243 -> 76;
-                        case 244 -> 129;
-                        case 245 -> 45;
-                        case 246 -> 239;
-                        case 247 -> 79;
-                        case 248 -> 77;
-                        case 249 -> 172;
-                        case 250 -> 60;
-                        case 251 -> 178;
-                        case 252 -> 226;
-                        case 253 -> 211;
-                        case 254 -> 86;
-                        default -> 117;
-                     };
-                     int var5 = (var1 & 0xFF) - var4;
-                     if (var5 < 0) {
-                        var5 += 256;
-                     }
-
-                     int var6 = ((var1 & 65535) >>> 8) - var4;
-                     if (var6 < 0) {
-                        var6 += 256;
-                     }
-
-                     for (int var7 = 0; var7 < var3.length; var7++) {
-                        int var8 = var7 % 2;
-                        char var10002 = var3[var7];
-                        if (var8 == 0) {
-                           var3[var7] = (char)(var10002 ^ var5);
-                           var5 = ((var5 >>> 3 | var5 << 5) ^ var3[var7]) & 0xFF;
-                        } else {
-                           var3[var7] = (char)(var10002 ^ var6);
-                           var6 = ((var6 >>> 3 | var6 << 5) ^ var3[var7]) & 0xFF;
-                        }
-                     }
-
-                     b[var2] = new String(var3).intern();
-                  }
-
-                  return b[var2];
-               }
-            }
-         ));
-      var10000 = this;
-      var10001 = -18936;
-      var10002 = -868;
       IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a(
-         var10000,
-         "Glacite Walker combat",
-         IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
-         60000L,
-         0L,
-         (Function0)(() -> bk()),
-         false,
-         false,
-         (Function0)(() -> d(this)),
-         (Function1)(
-            new Function1<IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll, Unit>() {
-   public Unit invoke(IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll p0) { return null; } // PX-FIX abs
-
-      public Object receiver; // PX-FIX kotlin lambda receiver
-
-               private static String[] a;
-               private static String[] b;
-
-               {
-                  short var10004 = -23307;
-                  short var10005 = 2957;
-                  var10005 = -23306;
-                  short var10006 = -8804;
-               }
-
-               public final void a(IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll var1) {
-      Object receiver = null; // PX-FIX
-                  short var10001 = -23305;
-                  short var10002 = -17294;
-                  Intrinsics.checkNotNullParameter(var1, "p0");
-                  ((llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII)this.receiver).a(var1);
-               }
-
-               // $VF: Irreducible bytecode was duplicated to produce valid code
-               static {
-                  pxClinit: {
-                  String[] var5 = new String[3];
-                  int var3 = 0;
-                  String var2 = "¹®\u0081¶Õ\n×\u0018}©3æ3¼\u008b¼Ð\u0006Ö1\u001aÄÓÜ\u000f\u001f\u0086\u0080\fZ-\u009d\u001eÍqOñ\u0004¡ûg\u0011Ç¤G.ù\u001eÓØY¿\u001eÃ¼0(\u0081\u0005¡\u0015ïêæÚ]ï;\u0082®ÊRýÛ®\u00859*!Ä\u0090-HÈ\u0012:ÃrÍ\u0014ñ\u0099\u009c\u0097¦ã«\u0090ï\u0014Y6\u001f\u009c«\u0088×\u0090Ï§\u0086\u0099J\u0010È\u0012\u0089\u0099Ý(\u0098\u0084&\u0000\u009eÉÈ¾\u00984Æ[\u0018\u0006 \u001cyÚ¨ñ\u0089ídÝa\u0090\u008d\u0083}\u0081oÒ}\u001eÚG<";
-                  int var4 = "¹®\u0081¶Õ\n×\u0018}©3æ3¼\u008b¼Ð\u0006Ö1\u001aÄÓÜ\u000f\u001f\u0086\u0080\fZ-\u009d\u001eÍqOñ\u0004¡ûg\u0011Ç¤G.ù\u001eÓØY¿\u001eÃ¼0(\u0081\u0005¡\u0015ïêæÚ]ï;\u0082®ÊRýÛ®\u00859*!Ä\u0090-HÈ\u0012:ÃrÍ\u0014ñ\u0099\u009c\u0097¦ã«\u0090ï\u0014Y6\u001f\u009c«\u0088×\u0090Ï§\u0086\u0099J\u0010È\u0012\u0089\u0099Ý(\u0098\u0084&\u0000\u009eÉÈ¾\u00984Æ[\u0018\u0006 \u001cyÚ¨ñ\u0089ídÝa\u0090\u008d\u0083}\u0081oÒ}\u001eÚG<"
-                     .length();
-                  char var1 = 2;
-                  int var0 = -1;
-
-                  while (true) {
-                     char[] var10002;
-                     label38: {
-                        char[] var10003 = var2.substring(++var0, var0 + var1).toCharArray();
-                        int var10004 = var10003.length;
-                        int var6 = 0;
-                        byte var13 = 121;
-                        var10002 = var10003;
-                        int var8 = var10004;
-                        byte var16;
-                        char[] var10005;
-                        int var10006;
-                        if (var10004 <= 1) {
-                           var10005 = var10003;
-                           var16 = 121;
-                           var10006 = var6;
-                        } else {
-                           var13 = 121;
-                           var8 = var10004;
-                           if (var10004 <= var6) {
-                              break label38;
-                           }
-
-                           var10005 = var10003;
-                           var16 = 121;
-                           var10006 = var6;
-                        }
-
-                        while (true) {
-                           var10005[var10006] = (char)(var10005[var10006] ^ var16 ^ switch (var6 % 7) {
-                              case 0 -> 44;
-                              case 1 -> 1;
-                              case 2 -> 4;
-                              case 3 -> 50;
-                              case 4 -> 64;
-                              case 5 -> 26;
-                              default -> 82;
-                           });
-                           var6++;
-                           if (var13 == 0) {
-                              var10006 = var13;
-                              var10005 = var10002;
-                              var16 = var13;
-                           } else {
-                              if (var8 <= var6) {
-                                 break;
-                              }
-
-                              var10005 = var10002;
-                              var16 = var13;
-                              var10006 = var6;
-                           }
-                        }
-                     }
-
-                     String var15 = new String(var10002).intern();
-                     byte var10 = -1;
-                     var5[var3++] = var15;
-                     if ((var0 += var1) >= var4) {
-                        a = var5;
-                        b = new String[3];
-                        break pxClinit;
-                     }
-
-                     var1 = var2.charAt(var0);
-                  }
-                  }
-               }
-
-               private static String a(int var0, int var1) {
-                  int var2 = (var0 ^ -23305) & 65535;
-                  if (b[var2] == null) {
-                     char[] var3 = a[var2].toCharArray();
-
-                     short var4 = switch (var3[0] & 0xFF) {
-                        case 0 -> 31;
-                        case 1 -> 100;
-                        case 2 -> 245;
-                        case 3 -> 140;
-                        case 4 -> 221;
-                        case 5 -> 243;
-                        case 6 -> 195;
-                        case 7 -> 201;
-                        case 8 -> 226;
-                        case 9 -> 184;
-                        case 10 -> 57;
-                        case 11 -> 130;
-                        case 12 -> 24;
-                        case 13 -> 43;
-                        case 14 -> 152;
-                        case 15 -> 67;
-                        case 16 -> 124;
-                        case 17 -> 149;
-                        case 18 -> 92;
-                        case 19 -> 103;
-                        case 20 -> 49;
-                        case 21 -> 52;
-                        case 22 -> 172;
-                        case 23 -> 141;
-                        case 24 -> 250;
-                        case 25 -> 16;
-                        case 26 -> 228;
-                        case 27 -> 180;
-                        case 28 -> 206;
-                        case 29 -> 75;
-                        case 30 -> 56;
-                        case 31 -> 193;
-                        case 32 -> 10;
-                        case 33 -> 96;
-                        case 34 -> 199;
-                        case 35 -> 78;
-                        case 36 -> 89;
-                        case 37 -> 154;
-                        case 38 -> 175;
-                        case 39 -> 85;
-                        case 40 -> 136;
-                        case 41 -> 176;
-                        case 42 -> 194;
-                        case 43 -> 222;
-                        case 44 -> 183;
-                        case 45 -> 212;
-                        case 46 -> 240;
-                        case 47 -> 251;
-                        case 48 -> 64;
-                        case 49 -> 132;
-                        case 50 -> 220;
-                        case 51 -> 50;
-                        case 52 -> 131;
-                        case 53 -> 205;
-                        case 54 -> 46;
-                        case 55 -> 68;
-                        case 56 -> 189;
-                        case 57 -> 30;
-                        case 58 -> 118;
-                        case 59 -> 234;
-                        case 60 -> 125;
-                        case 61 -> 58;
-                        case 62 -> 122;
-                        case 63 -> 238;
-                        case 64 -> 112;
-                        case 65 -> 137;
-                        case 66 -> 143;
-                        case 67 -> 213;
-                        case 68 -> 162;
-                        case 69 -> 164;
-                        case 70 -> 90;
-                        case 71 -> 29;
-                        case 72 -> 239;
-                        case 73 -> 255;
-                        case 74 -> 42;
-                        case 75 -> 246;
-                        case 76 -> 72;
-                        case 77 -> 3;
-                        case 78 -> 110;
-                        case 79 -> 0;
-                        case 80 -> 109;
-                        case 81 -> 161;
-                        case 82 -> 185;
-                        case 83 -> 82;
-                        case 84 -> 135;
-                        case 85 -> 34;
-                        case 86 -> 168;
-                        case 87 -> 47;
-                        case 88 -> 191;
-                        case 89 -> 40;
-                        case 90 -> 248;
-                        case 91 -> 160;
-                        case 92 -> 121;
-                        case 93 -> 202;
-                        case 94 -> 6;
-                        case 95 -> 77;
-                        case 96 -> 229;
-                        case 97 -> 134;
-                        case 98 -> 95;
-                        case 99 -> 174;
-                        case 100 -> 197;
-                        case 101 -> 144;
-                        case 102 -> 187;
-                        case 103 -> 99;
-                        case 104 -> 209;
-                        case 105 -> 147;
-                        case 106 -> 105;
-                        case 107 -> 216;
-                        case 108 -> 32;
-                        case 109 -> 12;
-                        case 110 -> 61;
-                        case 111 -> 219;
-                        case 112 -> 107;
-                        case 113 -> 163;
-                        case 114 -> 114;
-                        case 115 -> 13;
-                        case 116 -> 60;
-                        case 117 -> 80;
-                        case 118 -> 9;
-                        case 119 -> 138;
-                        case 120 -> 23;
-                        case 121 -> 18;
-                        case 122 -> 186;
-                        case 123 -> 97;
-                        case 124 -> 19;
-                        case 125 -> 178;
-                        case 126 -> 33;
-                        case 127 -> 27;
-                        case 128 -> 115;
-                        case 129 -> 153;
-                        case 130 -> 235;
-                        case 131 -> 211;
-                        case 132 -> 148;
-                        case 133 -> 247;
-                        case 134 -> 198;
-                        case 135 -> 74;
-                        case 136 -> 63;
-                        case 137 -> 170;
-                        case 138 -> 252;
-                        case 139 -> 139;
-                        case 140 -> 69;
-                        case 141 -> 102;
-                        case 142 -> 166;
-                        case 143 -> 111;
-                        case 144 -> 91;
-                        case 145 -> 253;
-                        case 146 -> 120;
-                        case 147 -> 37;
-                        case 148 -> 225;
-                        case 149 -> 79;
-                        case 150 -> 223;
-                        case 151 -> 200;
-                        case 152 -> 207;
-                        case 153 -> 51;
-                        case 154 -> 11;
-                        case 155 -> 128;
-                        case 156 -> 188;
-                        case 157 -> 157;
-                        case 158 -> 81;
-                        case 159 -> 88;
-                        case 160 -> 45;
-                        case 161 -> 53;
-                        case 162 -> 5;
-                        case 163 -> 241;
-                        case 164 -> 177;
-                        case 165 -> 119;
-                        case 166 -> 4;
-                        case 167 -> 165;
-                        case 168 -> 244;
-                        case 169 -> 20;
-                        case 170 -> 15;
-                        case 171 -> 55;
-                        case 172 -> 156;
-                        case 173 -> 101;
-                        case 174 -> 129;
-                        case 175 -> 94;
-                        case 176 -> 224;
-                        case 177 -> 179;
-                        case 178 -> 25;
-                        case 179 -> 48;
-                        case 180 -> 182;
-                        case 181 -> 145;
-                        case 182 -> 142;
-                        case 183 -> 93;
-                        case 184 -> 28;
-                        case 185 -> 231;
-                        case 186 -> 62;
-                        case 187 -> 227;
-                        case 188 -> 86;
-                        case 189 -> 26;
-                        case 190 -> 41;
-                        case 191 -> 249;
-                        case 192 -> 39;
-                        case 193 -> 71;
-                        case 194 -> 70;
-                        case 195 -> 73;
-                        case 196 -> 215;
-                        case 197 -> 7;
-                        case 198 -> 76;
-                        case 199 -> 127;
-                        case 200 -> 167;
-                        case 201 -> 98;
-                        case 202 -> 236;
-                        case 203 -> 38;
-                        case 204 -> 65;
-                        case 205 -> 117;
-                        case 206 -> 218;
-                        case 207 -> 83;
-                        case 208 -> 233;
-                        case 209 -> 196;
-                        case 210 -> 116;
-                        case 211 -> 126;
-                        case 212 -> 66;
-                        case 213 -> 190;
-                        case 214 -> 204;
-                        case 215 -> 84;
-                        case 216 -> 106;
-                        case 217 -> 203;
-                        case 218 -> 173;
-                        case 219 -> 87;
-                        case 220 -> 150;
-                        case 221 -> 171;
-                        case 222 -> 2;
-                        case 223 -> 237;
-                        case 224 -> 210;
-                        case 225 -> 254;
-                        case 226 -> 159;
-                        case 227 -> 17;
-                        case 228 -> 54;
-                        case 229 -> 208;
-                        case 230 -> 22;
-                        case 231 -> 242;
-                        case 232 -> 123;
-                        case 233 -> 108;
-                        case 234 -> 133;
-                        case 235 -> 217;
-                        case 236 -> 214;
-                        case 237 -> 104;
-                        case 238 -> 146;
-                        case 239 -> 151;
-                        case 240 -> 113;
-                        case 241 -> 192;
-                        case 242 -> 59;
-                        case 243 -> 8;
-                        case 244 -> 232;
-                        case 245 -> 155;
-                        case 246 -> 158;
-                        case 247 -> 14;
-                        case 248 -> 181;
-                        case 249 -> 44;
-                        case 250 -> 36;
-                        case 251 -> 1;
-                        case 252 -> 35;
-                        case 253 -> 21;
-                        case 254 -> 230;
-                        default -> 169;
-                     };
-                     int var5 = (var1 & 0xFF) - var4;
-                     if (var5 < 0) {
-                        var5 += 256;
-                     }
-
-                     int var6 = ((var1 & 65535) >>> 8) - var4;
-                     if (var6 < 0) {
-                        var6 += 256;
-                     }
-
-                     for (int var7 = 0; var7 < var3.length; var7++) {
-                        int var8 = var7 % 2;
-                        char var10002 = var3[var7];
-                        if (var8 == 0) {
-                           var3[var7] = (char)(var10002 ^ var5);
-                           var5 = ((var5 >>> 3 | var5 << 5) ^ var3[var7]) & 0xFF;
-                        } else {
-                           var3[var7] = (char)(var10002 ^ var6);
-                           var6 = ((var6 >>> 3 | var6 << 5) ^ var3[var7]) & 0xFF;
-                        }
-                     }
-
-                     b[var2] = new String(var3).intern();
-                  }
-
-                  return b[var2];
-               }
-            }
-         ),
-         104,
-         null
+         this, "Glacite Walker travel", IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII,
+         (kotlin.jvm.functions.Function0<Long>)(() -> llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.a(this)), 5000L, false, false,
+         (kotlin.jvm.functions.Function0<Object>)(() -> llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.b(this)), new llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll(this), 48, null
+      );
+      IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a(
+         this, "Glacite Walker route", IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll,
+         20000L, 0L, false, false,
+         (kotlin.jvm.functions.Function0<Object>)(() -> llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.c(this)), new llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(this), 56, null
+      );
+      IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a(
+         this, "Glacite Walker combat", IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
+         60000L, 0L, (kotlin.jvm.functions.Function0<Boolean>)(llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII::bk), false, false,
+         (kotlin.jvm.functions.Function0<Object>)(() -> llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.d(this)), new llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI(this), 104, null
       );
    }
 
@@ -1503,113 +283,46 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
    }
 
    private final void bf() {
-      Object var11 = null; // PX-FIX
-      Object IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll = null; // PX-FIX
       String var1 = llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.d();
-      IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var10000 = ((IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll)(Object)(this));
-      llIlIlIIlIIlIlIllIIIIIIIIlIIIIlIIlIIllllllIIIllIIllllIlIlllIIIIllIIIIlllllIlIIllllIIl var10000x = null; // PX-FIX var-split (ctx B)
+      Object var8 = this;
       if (var1 != null) {
-         if (this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI
-            >= this.lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII.size()) {
+         if (this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI >= this.lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII.size()) {
             this.bh();
             return;
          }
 
-         var10000 = this.lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII
-            .get(this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI);
-         short var10002 = -18935;
-         short var10003 = 16671;
-         Intrinsics.checkNotNullExpressionValue(var10000, "get(...)");
+         var8 = this.lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII.get(this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI);
+         Intrinsics.checkNotNullExpressionValue(var8, "get(...)");
       }
 
-      IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var2 = (IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll)(Object)var10000;
-      int var8 = ((int[])llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl)[var2.b()
-         .ordinal()];
-      if (var1 != null) {
-         switch (var8) {
-            case 1:
-               Integer var13;
-               BlockPos var10001;
-               label60: {
-                  var10000x = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl
-                     .f();
-                  var10001 = var2.a();
-                  if (var1 != null) {
-                     me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var12 = this.X();
-                     if (var12 != null) {
-                        var13 = var12.b();
-                        break label60;
-                     }
-                  }
+      IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var2 = (IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll)var8;
+      switch (var2.b().ordinal()) {
+         case 1:
+            llIlIlIIlIIlIlIllIIIIIIIIlIIIIlIIlIIllllllIIIllIIllllIlIlllIIIIllIIIIlllllIlIIllllIIl var4 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.f();
+            BlockPos var5 = var2.a();
+            me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var6 = this.X();
+            Integer var7 = var6 == null ? null : Integer.valueOf(var6.b());
+            if (var4.a(var5, var7)) {
+               this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI++;
+            }
+            return;
+         case 2:
+            double var3 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var2.a(), false);
+            if (IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.e().d() && var3 < 1.5) {
+               this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI++;
+               return;
+            }
 
-                  var13 = null;
-               }
-
-               int var10 = ((var10000x.a(var10001, var13)) ? 1 : 0);
-               if (var1 != null) {
-                  if (var10 == 0) {
-                     return;
-                  }
-
-                  var10 = this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI;
-               }
-
-               int var3 = var10;
-               this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI = var3 + 1;
-               if (var1 != null) {
-                  return;
-               }
-            case 2:
-               double var6 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a(var2.a(), false);
-               var11 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl
-                  .e()
-                  .d();
-               label54:
-               if (var1 != null) {
-                  if (!((Boolean)var11)) {
-                     double var14;
-                     var11 = (var14 = var6 - 1.5) == 0.0 ? 0 : (var14 < 0.0 ? -1 : 1);
-                     if (var1 == null) {
-                        break label54;
-                     }
-
-                     if (((Boolean)var11)) {
-                        int var5 = this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI++;
-                        if (var1 != null) {
-                           return;
-                        }
-                     }
-                  }
-
-                  var11 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl
-                     .e()
-                     .d();
-               }
-
-               if (var1 != null) {
-                  if (((Boolean)(var11))) {
-                     return;
-                  }
-
-                  IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a(
-                     ((BlockPos)(Object)(IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl
-                        .e())),
-                     ((IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll)(Object)(var2.a())),
-                     0,
-                     false);
-               }
-
-               if (var1 != null) {
-                  return;
-               }
-         }
-
-         var8 = this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI;
+            if (IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.e().d()) {
+               IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.a(
+                  IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.e(),
+                  var2.a(), null, false, 6, null
+               );
+            }
+            return;
+         default:
+            this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI++;
       }
-
-      int var7 = var8;
-      this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI = var7 + 1;
    }
 
    private final void bg() {
@@ -1676,14 +389,14 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
       this.ae()
          .a(
             new lllIllIIllIIIIIIIlIIlIIIIIllllIlIIIIIllllIIlIIIIlllIIIIIIlIIIIlIlIIIIllIIllIIlllIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
-               IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI,
-               (kotlin.jvm.functions.Function1)(llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII::e),
+               me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI,
+               (kotlin.jvm.functions.Function0<Unit>)(() -> llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.e(this)),
                var1.d(),
                0,
                0,
                0L,
                0,
-               (kotlin.jvm.functions.Function1)(llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII::f),
+               (kotlin.jvm.functions.Function0<Unit>)(() -> llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.f(this)),
                120,
                null
             )
@@ -1704,7 +417,7 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
       String var1 = llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.d();
       if (IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
             .g()
-         == IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
+         == me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
          )
        {
          boolean var8;
@@ -1764,7 +477,7 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
       }
 
       this.a(
-         IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI,
+         me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI,
          3000
       );
    }
@@ -1788,7 +501,7 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
                != null;
             var3 = IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
                   .g()
-               == IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
+               == me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
             llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII var11 = this;
             if (var1 != null) {
                if (this.X() != null) {
@@ -1834,7 +547,7 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
 
                   while (
                      var9.b()
-                        == IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI
+                        == me.octo.client.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI
                   ) {
                      var15 = false;
                      if (var1 != null) {
@@ -1877,7 +590,7 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
                      super.M();
                      if (IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
                            .g()
-                        == IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
+                        == me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
                         )
                       {
                         this.a9();
@@ -1890,7 +603,7 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
                   }
 
                   var17.a(
-                     IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI,
+                     me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI,
                      3000
                   );
                   return;
@@ -1920,7 +633,7 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
       if (!var15) {
          this.b(
             CollectionsKt.listOf(
-               IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
+               me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
             )
          );
       }
@@ -1939,15 +652,9 @@ public final class llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIl
 
    @Override
    public void O() {
-      short var10001 = -18940;
-      short var10002 = 314;
-      llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.a(String.valueOf(
-         llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl),
-         "Session Info");
-      llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .a((kotlin.jvm.functions.Function0<String>)null,  16777215,  0);;
-      llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .a((kotlin.jvm.functions.Function0<String>)null,  16777215,  0);;
+      llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.a(llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, "Session Info", 0, 2, null);
+      llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(() -> llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.g(this), 16777215, 0);
+      llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(() -> llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.h(this), 16777215, 0);
    }
 
    private static final long a(llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII var0) {
@@ -2490,64 +1197,24 @@ while (true) {
 
       @Override
       public boolean equals(@Nullable Object var1) {
-      Object var4 = null; // PX-FIX
          String var2 = llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.d();
-         Object var10000 = this;
          if (var2 != null) {
             if (this == var1) {
                return true;
             }
-
-            var10000 = var1;
-         }
-
-         if (var2 != null) {
-            if (!(
-               var10000 instanceof llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll
-            )) {
+            if (!(var1 instanceof llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)) {
                return false;
             }
-
-            var10000 = var1;
          }
 
-         label48: {
-            llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var3 = (llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var10000;
-            var4 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            int var10001 = var3.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            if (var2 != null) {
-               if (this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  != var3.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
-                  return false;
-               }
-
-               var4 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-               if (var2 == null) {
-                  break label48;
-               }
-
-               var10001 = ((var3.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) ? 1 : 0);
-            }
-
-            if ((Boolean)var4 != ((var10001 == 0))) {
-               return false;
-            }
-
-            var4 = Intrinsics.areEqual(
-               this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-               var3.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-            );
+         llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var3 = var2 == null ? this : (llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var1;
+         if (this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl != var3.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+            return false;
          }
-
-         if (var2 != null) {
-            if (((Boolean)(var4))) {
-               return false;
-            }
-
-            var4 = 1;
+         if (var2 != null && this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII != var3.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+            return false;
          }
-
-         return (boolean)var4;
+         return Intrinsics.areEqual(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, var3.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
       }
 
       // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -2943,10 +1610,19 @@ while (true) {
 
          return b[var2];
       }
-         public static me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll a(me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll p0, int p1, boolean p2, kotlin.Triple p3, int mask, java.lang.Object marker) {
-         if ((mask & 1) != 0) { p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl; }
-         if ((mask & 2) != 0) { p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII; }
-         if ((mask & 4) != 0) { p3 = p0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl; }
+      public static me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll a(me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll p0, int p1, boolean p2, kotlin.Triple p3, int mask, java.lang.Object marker) {
+         String var6 = llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.d();
+         if (var6 != null) {
+            if ((mask & 1) != 0) {
+               p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+            }
+            if ((mask & 2) != 0) {
+               p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+            }
+         }
+         if ((mask & (var6 == null ? 1 : 4)) != 0) {
+            p3 = p0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         }
          return p0.a(p1, p2, p3);
       }
 }
@@ -3042,48 +1718,21 @@ while (true) {
       @Override
       public boolean equals(@Nullable Object var1) {
          String var2 = llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.d();
-         Object var10000 = this;
          if (var2 != null) {
             if (this == var1) {
                return true;
             }
-
-            var10000 = var1;
-         }
-
-         if (var2 != null) {
-            if (!(
-               var10000 instanceof llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll
-            )) {
+            if (!(var1 instanceof llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)) {
                return false;
             }
-
-            var10000 = var1;
          }
 
-         llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var3 = (llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var10000;
+         llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var3 = var2 == null ? this : (llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var1;
          int var4 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-         if (var2 != null) {
-            if (this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               != var3.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
-               return false;
-            }
-
-            var4 = ((Intrinsics.areEqual(
-               this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII,
-               var3.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            )) ? 1 : 0);
+         if (var2 == null) {
+            return (var4 & 1) != 0;
          }
-
-         if (var2 != null) {
-            if (var4 == 0) {
-               return false;
-            }
-
-            var4 = 1;
-         }
-
-         return (var4 != 0);
+         return var4 == var3.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl && Intrinsics.areEqual(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, var3.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
       }
 
       // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -3478,10 +2127,1187 @@ while (true) {
 
          return b[var2];
       }
-         public static me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll p0, int p1, me.octo.client.lIllIlIIIIIIIlIIIIIIllIlIlIIlllllllllllIIIIIIllIlIIlIIlllIIIIIlIlllllIlllIlIIIlIllllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll p2, int mask, java.lang.Object marker) {
-         if ((mask & 1) != 0) { p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl; }
-         if ((mask & 2) != 0) { p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII; }
+      public static me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll p0, int p1, me.octo.client.lIllIlIIIIIIIlIIIIIIllIlIlIIlllllllllllIIIIIIllIlIIlIIlllIIIIIlIlllllIlllIlIIIlIllllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll p2, int mask, java.lang.Object marker) {
+         String var5 = llllIIIIlllIlllllIllIIlIIIIIIllllIllIllIlIlIlIIIIlIlIllIllIIIIIllllIlIllllIIlIIllIlIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.d();
+         if (var5 != null) {
+            if ((mask & 1) != 0) {
+               p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+            }
+         }
+         if ((mask & (var5 == null ? 1 : 2)) != 0) {
+            p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         }
          return p0.a(p1, p2);
       }
 }
+
+   static final class llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1 {
+      private static String[] a;
+      private static String[] b;
+
+      llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll(Object var1) {
+         super(1, var1, me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.class, "handleGlaciteWalkerStuck", "handleGlaciteWalkerStuck(Lme/octo/client/IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll;)V", 0);
+      }
+
+      public final void a(me.octo.client.IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll var1) {
+         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(var1, "p0");
+         me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.a((me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII)this.receiver, var1);
+      }
+
+      @Override
+      public Object invoke(Object var1) {
+         this.a((me.octo.client.IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll)var1);
+         return kotlin.Unit.INSTANCE;
+      }
+
+      static {
+         pxClinit: {
+         String[] var5 = new String[3];
+         int var3 = 0;
+         String var2 = "Gt£\u0007:ËTiæïX\u0007\u008cø\u008cl÷©\u000b\t\u009cØ¨ë\u0092¶´ÃÌ|pÙïH©\u001añ\u0087´Ì¼\u009f¡]x£\u0003û}Æ$0(®.lØ\u0087W\\æ ä,³m[ @\u0019\u0015\u008dË¹ô\u009d¦\u008bÞ¼R\u009bÅK\u0001cíÀ±\u0016+{Ë\u0087q}\u0084²¨ÝØ\u0017\u0017ìÚ$Ql£\u0000û8ã(0\r\n.y|\u0000B-D\u008e°¾|\u009d\u0018Ï\"²Í\u0018\u0092\u0010Bn\u008aI«®mÈÞ\u007fÿ\u001aÃ¾\u0081ìÀ\u0002µ\u001a";
+         int var4 = "Gt£\u0007:ËTiæïX\u0007\u008cø\u008cl÷©\u000b\t\u009cØ¨ë\u0092¶´ÃÌ|pÙïH©\u001añ\u0087´Ì¼\u009f¡]x£\u0003û}Æ$0(®.lØ\u0087W\\æ ä,³m[ @\u0019\u0015\u008dË¹ô\u009d¦\u008bÞ¼R\u009bÅK\u0001cíÀ±\u0016+{Ë\u0087q}\u0084²¨ÝØ\u0017\u0017ìÚ$Ql£\u0000û8ã(0\r\n.y|\u0000B-D\u008e°¾|\u009d\u0018Ï\"²Í\u0018\u0092\u0010Bn\u008aI«®mÈÞ\u007fÿ\u001aÃ¾\u0081ìÀ\u0002µ\u001a"
+            .length();
+         char var1 = 129;
+         int var0 = -1;
+
+         while (true) {
+            char[] var10002x;
+            label38: {
+               char[] var10003 = var2.substring(++var0, var0 + var1).toCharArray();
+               int var10004 = var10003.length;
+               int var6 = 0;
+               byte var13 = 20;
+               var10002x = var10003;
+               int var8 = var10004;
+               byte var16;
+               char[] var10005;
+               int var10006;
+               if (var10004 <= 1) {
+                  var10005 = var10003;
+                  var16 = 20;
+                  var10006 = var6;
+               } else {
+                  var13 = 20;
+                  var8 = var10004;
+                  if (var10004 <= var6) {
+                     break label38;
+                  }
+
+                  var10005 = var10003;
+                  var16 = 20;
+                  var10006 = var6;
+               }
+
+               while (true) {
+                  var10005[var10006] = (char)(var10005[var10006] ^ var16 ^ switch (var6 % 7) {
+                     case 0 -> 101;
+                     case 1 -> 49;
+                     case 2 -> 122;
+                     case 3 -> 16;
+                     case 4 -> 88;
+                     case 5 -> 50;
+                     default -> 40;
+                  });
+                  var6++;
+                  if (var13 == 0) {
+                     var10006 = var13;
+                     var10005 = var10002x;
+                     var16 = var13;
+                  } else {
+                     if (var8 <= var6) {
+                        break;
+                     }
+
+                     var10005 = var10002x;
+                     var16 = var13;
+                     var10006 = var6;
+                  }
+               }
+            }
+
+            String var15 = new String(var10002x).intern();
+            byte var10 = -1;
+            var5[var3++] = var15;
+            if ((var0 += var1) >= var4) {
+               a = var5;
+               b = new String[3];
+               break pxClinit;
+            }
+
+            var1 = var2.charAt(var0);
+         }
+         }
+      }
+
+      private static String a(int var0, int var1) {
+         int var2 = (var0 ^ 19960) & 65535;
+         if (b[var2] == null) {
+            char[] var3 = a[var2].toCharArray();
+
+            short var4 = switch (var3[0] & 0xFF) {
+               case 0 -> 104;
+               case 1 -> 45;
+               case 2 -> 13;
+               case 3 -> 157;
+               case 4 -> 192;
+               case 5 -> 186;
+               case 6 -> 214;
+               case 7 -> 119;
+               case 8 -> 137;
+               case 9 -> 250;
+               case 10 -> 254;
+               case 11 -> 53;
+               case 12 -> 174;
+               case 13 -> 113;
+               case 14 -> 244;
+               case 15 -> 184;
+               case 16 -> 76;
+               case 17 -> 114;
+               case 18 -> 20;
+               case 19 -> 89;
+               case 20 -> 116;
+               case 21 -> 150;
+               case 22 -> 66;
+               case 23 -> 122;
+               case 24 -> 148;
+               case 25 -> 136;
+               case 26 -> 61;
+               case 27 -> 30;
+               case 28 -> 92;
+               case 29 -> 23;
+               case 30 -> 239;
+               case 31 -> 38;
+               case 32 -> 232;
+               case 33 -> 201;
+               case 34 -> 213;
+               case 35 -> 235;
+               case 36 -> 51;
+               case 37 -> 102;
+               case 38 -> 7;
+               case 39 -> 223;
+               case 40 -> 134;
+               case 41 -> 130;
+               case 42 -> 246;
+               case 43 -> 22;
+               case 44 -> 93;
+               case 45 -> 29;
+               case 46 -> 52;
+               case 47 -> 96;
+               case 48 -> 55;
+               case 49 -> 135;
+               case 50 -> 12;
+               case 51 -> 220;
+               case 52 -> 218;
+               case 53 -> 50;
+               case 54 -> 25;
+               case 55 -> 90;
+               case 56 -> 229;
+               case 57 -> 193;
+               case 58 -> 228;
+               case 59 -> 56;
+               case 60 -> 152;
+               case 61 -> 187;
+               case 62 -> 205;
+               case 63 -> 167;
+               case 64 -> 225;
+               case 65 -> 73;
+               case 66 -> 178;
+               case 67 -> 131;
+               case 68 -> 17;
+               case 69 -> 57;
+               case 70 -> 39;
+               case 71 -> 5;
+               case 72 -> 101;
+               case 73 -> 196;
+               case 74 -> 159;
+               case 75 -> 164;
+               case 76 -> 99;
+               case 77 -> 33;
+               case 78 -> 81;
+               case 79 -> 86;
+               case 80 -> 209;
+               case 81 -> 103;
+               case 82 -> 139;
+               case 83 -> 211;
+               case 84 -> 83;
+               case 85 -> 165;
+               case 86 -> 175;
+               case 87 -> 171;
+               case 88 -> 210;
+               case 89 -> 11;
+               case 90 -> 255;
+               case 91 -> 168;
+               case 92 -> 64;
+               case 93 -> 182;
+               case 94 -> 199;
+               case 95 -> 215;
+               case 96 -> 151;
+               case 97 -> 153;
+               case 98 -> 149;
+               case 99 -> 105;
+               case 100 -> 142;
+               case 101 -> 3;
+               case 102 -> 169;
+               case 103 -> 37;
+               case 104 -> 42;
+               case 105 -> 125;
+               case 106 -> 16;
+               case 107 -> 172;
+               case 108 -> 32;
+               case 109 -> 79;
+               case 110 -> 10;
+               case 111 -> 26;
+               case 112 -> 158;
+               case 113 -> 9;
+               case 114 -> 78;
+               case 115 -> 65;
+               case 116 -> 194;
+               case 117 -> 160;
+               case 118 -> 44;
+               case 119 -> 97;
+               case 120 -> 67;
+               case 121 -> 185;
+               case 122 -> 15;
+               case 123 -> 31;
+               case 124 -> 115;
+               case 125 -> 0;
+               case 126 -> 188;
+               case 127 -> 120;
+               case 128 -> 112;
+               case 129 -> 247;
+               case 130 -> 34;
+               case 131 -> 154;
+               case 132 -> 242;
+               case 133 -> 195;
+               case 134 -> 127;
+               case 135 -> 71;
+               case 136 -> 197;
+               case 137 -> 59;
+               case 138 -> 202;
+               case 139 -> 144;
+               case 140 -> 36;
+               case 141 -> 161;
+               case 142 -> 183;
+               case 143 -> 60;
+               case 144 -> 47;
+               case 145 -> 198;
+               case 146 -> 206;
+               case 147 -> 18;
+               case 148 -> 240;
+               case 149 -> 70;
+               case 150 -> 84;
+               case 151 -> 8;
+               case 152 -> 87;
+               case 153 -> 147;
+               case 154 -> 68;
+               case 155 -> 204;
+               case 156 -> 106;
+               case 157 -> 138;
+               case 158 -> 226;
+               case 159 -> 190;
+               case 160 -> 243;
+               case 161 -> 62;
+               case 162 -> 162;
+               case 163 -> 216;
+               case 164 -> 4;
+               case 165 -> 163;
+               case 166 -> 28;
+               case 167 -> 208;
+               case 168 -> 224;
+               case 169 -> 252;
+               case 170 -> 75;
+               case 171 -> 179;
+               case 172 -> 80;
+               case 173 -> 177;
+               case 174 -> 121;
+               case 175 -> 123;
+               case 176 -> 166;
+               case 177 -> 251;
+               case 178 -> 14;
+               case 179 -> 108;
+               case 180 -> 49;
+               case 181 -> 21;
+               case 182 -> 1;
+               case 183 -> 222;
+               case 184 -> 72;
+               case 185 -> 181;
+               case 186 -> 46;
+               case 187 -> 82;
+               case 188 -> 170;
+               case 189 -> 6;
+               case 190 -> 27;
+               case 191 -> 238;
+               case 192 -> 133;
+               case 193 -> 94;
+               case 194 -> 74;
+               case 195 -> 143;
+               case 196 -> 111;
+               case 197 -> 233;
+               case 198 -> 110;
+               case 199 -> 2;
+               case 200 -> 155;
+               case 201 -> 203;
+               case 202 -> 156;
+               case 203 -> 237;
+               case 204 -> 221;
+               case 205 -> 180;
+               case 206 -> 63;
+               case 207 -> 217;
+               case 208 -> 107;
+               case 209 -> 77;
+               case 210 -> 253;
+               case 211 -> 191;
+               case 212 -> 124;
+               case 213 -> 200;
+               case 214 -> 43;
+               case 215 -> 241;
+               case 216 -> 69;
+               case 217 -> 118;
+               case 218 -> 48;
+               case 219 -> 219;
+               case 220 -> 24;
+               case 221 -> 249;
+               case 222 -> 140;
+               case 223 -> 85;
+               case 224 -> 41;
+               case 225 -> 212;
+               case 226 -> 126;
+               case 227 -> 88;
+               case 228 -> 236;
+               case 229 -> 98;
+               case 230 -> 58;
+               case 231 -> 145;
+               case 232 -> 100;
+               case 233 -> 227;
+               case 234 -> 146;
+               case 235 -> 207;
+               case 236 -> 109;
+               case 237 -> 91;
+               case 238 -> 248;
+               case 239 -> 176;
+               case 240 -> 117;
+               case 241 -> 54;
+               case 242 -> 40;
+               case 243 -> 231;
+               case 244 -> 35;
+               case 245 -> 173;
+               case 246 -> 245;
+               case 247 -> 129;
+               case 248 -> 141;
+               case 249 -> 95;
+               case 250 -> 230;
+               case 251 -> 132;
+               case 252 -> 234;
+               case 253 -> 128;
+               case 254 -> 19;
+               default -> 189;
+            };
+            int var5 = (var1 & 0xFF) - var4;
+            if (var5 < 0) {
+               var5 += 256;
+            }
+
+            int var6 = ((var1 & 65535) >>> 8) - var4;
+            if (var6 < 0) {
+               var6 += 256;
+            }
+
+            for (int var7 = 0; var7 < var3.length; var7++) {
+               int var8 = var7 % 2;
+               char var10002x = var3[var7];
+               if (var8 == 0) {
+                  var3[var7] = (char)(var10002x ^ var5);
+                  var5 = ((var5 >>> 3 | var5 << 5) ^ var3[var7]) & 0xFF;
+               } else {
+                  var3[var7] = (char)(var10002x ^ var6);
+                  var6 = ((var6 >>> 3 | var6 << 5) ^ var3[var7]) & 0xFF;
+               }
+            }
+
+            b[var2] = new String(var3).intern();
+         }
+
+         return b[var2];
+      }
+   }
+
+   static final class IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1 {
+      private static String[] a;
+      private static String[] b;
+
+      IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(Object var1) {
+         super(1, var1, me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.class, "handleGlaciteWalkerStuck", "handleGlaciteWalkerStuck(Lme/octo/client/IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll;)V", 0);
+      }
+
+      public final void a(me.octo.client.IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll var1) {
+         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(var1, "p0");
+         me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.a((me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII)this.receiver, var1);
+      }
+
+      @Override
+      public Object invoke(Object var1) {
+         this.a((me.octo.client.IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll)var1);
+         return kotlin.Unit.INSTANCE;
+      }
+
+      static {
+         pxClinit: {
+         String[] var5 = new String[3];
+         int var3 = 0;
+         String var2 = "ÅÞ¢\u0018\u0096>LÝ[(¥s%û³²A8Q-ZVÎk\u0081\u0099q)íç\u0080b\n\u009eÒ\u001d,2\u0010QÏ\u001d\u0097ÚØ+èà¼ÑÐÊ\u0082\tê\u0099A^M\u0012°8\u0083ÇÀÄ\u0093¤b\u0089\u000e±X¦¸á®Úñf\nÛõfXL6<ô\u0016'¥å\u0089,&\u0095üð\u009e¢ffxPÌ\u008a\u0000ä³(êãÝd+?u^ìÊ!É\u0016\f^gKôÜ-/\u001c&\u0082]å=-ºç×eO\u001fx\u007fho0Xcßw\u0002>R";
+         int var4 = "ÅÞ¢\u0018\u0096>LÝ[(¥s%û³²A8Q-ZVÎk\u0081\u0099q)íç\u0080b\n\u009eÒ\u001d,2\u0010QÏ\u001d\u0097ÚØ+èà¼ÑÐÊ\u0082\tê\u0099A^M\u0012°8\u0083ÇÀÄ\u0093¤b\u0089\u000e±X¦¸á®Úñf\nÛõfXL6<ô\u0016'¥å\u0089,&\u0095üð\u009e¢ffxPÌ\u008a\u0000ä³(êãÝd+?u^ìÊ!É\u0016\f^gKôÜ-/\u001c&\u0082]å=-ºç×eO\u001fx\u007fho0Xcßw\u0002>R"
+            .length();
+         char var1 = 24;
+         int var0 = -1;
+
+         while (true) {
+            char[] var10002;
+            label38: {
+               char[] var10003 = var2.substring(++var0, var0 + var1).toCharArray();
+               int var10004 = var10003.length;
+               int var6 = 0;
+               byte var13 = 36;
+               var10002 = var10003;
+               int var8 = var10004;
+               byte var16;
+               char[] var10005;
+               int var10006;
+               if (var10004 <= 1) {
+                  var10005 = var10003;
+                  var16 = 36;
+                  var10006 = var6;
+               } else {
+                  var13 = 36;
+                  var8 = var10004;
+                  if (var10004 <= var6) {
+                     break label38;
+                  }
+
+                  var10005 = var10003;
+                  var16 = 36;
+                  var10006 = var6;
+               }
+
+               while (true) {
+                  var10005[var10006] = (char)(var10005[var10006] ^ var16 ^ switch (var6 % 7) {
+                     case 0 -> 61;
+                     case 1 -> 18;
+                     case 2 -> 22;
+                     case 3 -> 8;
+                     case 4 -> 111;
+                     case 5 -> 17;
+                     default -> 117;
+                  });
+                  var6++;
+                  if (var13 == 0) {
+                     var10006 = var13;
+                     var10005 = var10002;
+                     var16 = var13;
+                  } else {
+                     if (var8 <= var6) {
+                        break;
+                     }
+
+                     var10005 = var10002;
+                     var16 = var13;
+                     var10006 = var6;
+                  }
+               }
+            }
+
+            String var15 = new String(var10002).intern();
+            byte var10 = -1;
+            var5[var3++] = var15;
+            if ((var0 += var1) >= var4) {
+               a = var5;
+               b = new String[3];
+               break pxClinit;
+            }
+
+            var1 = var2.charAt(var0);
+         }
+         }
+      }
+
+      private static String a(int var0, int var1) {
+         int var2 = (var0 ^ 4069) & 65535;
+         if (b[var2] == null) {
+            char[] var3 = a[var2].toCharArray();
+
+            short var4 = switch (var3[0] & 0xFF) {
+               case 0 -> 56;
+               case 1 -> 51;
+               case 2 -> 84;
+               case 3 -> 158;
+               case 4 -> 237;
+               case 5 -> 85;
+               case 6 -> 254;
+               case 7 -> 38;
+               case 8 -> 6;
+               case 9 -> 219;
+               case 10 -> 63;
+               case 11 -> 235;
+               case 12 -> 218;
+               case 13 -> 231;
+               case 14 -> 214;
+               case 15 -> 250;
+               case 16 -> 112;
+               case 17 -> 124;
+               case 18 -> 92;
+               case 19 -> 228;
+               case 20 -> 196;
+               case 21 -> 198;
+               case 22 -> 17;
+               case 23 -> 55;
+               case 24 -> 127;
+               case 25 -> 170;
+               case 26 -> 247;
+               case 27 -> 26;
+               case 28 -> 125;
+               case 29 -> 136;
+               case 30 -> 162;
+               case 31 -> 35;
+               case 32 -> 151;
+               case 33 -> 132;
+               case 34 -> 242;
+               case 35 -> 44;
+               case 36 -> 103;
+               case 37 -> 116;
+               case 38 -> 95;
+               case 39 -> 164;
+               case 40 -> 249;
+               case 41 -> 252;
+               case 42 -> 192;
+               case 43 -> 213;
+               case 44 -> 57;
+               case 45 -> 65;
+               case 46 -> 173;
+               case 47 -> 82;
+               case 48 -> 104;
+               case 49 -> 152;
+               case 50 -> 53;
+               case 51 -> 111;
+               case 52 -> 241;
+               case 53 -> 34;
+               case 54 -> 49;
+               case 55 -> 107;
+               case 56 -> 251;
+               case 57 -> 74;
+               case 58 -> 189;
+               case 59 -> 188;
+               case 60 -> 180;
+               case 61 -> 7;
+               case 62 -> 200;
+               case 63 -> 208;
+               case 64 -> 93;
+               case 65 -> 201;
+               case 66 -> 227;
+               case 67 -> 97;
+               case 68 -> 99;
+               case 69 -> 88;
+               case 70 -> 119;
+               case 71 -> 52;
+               case 72 -> 142;
+               case 73 -> 89;
+               case 74 -> 66;
+               case 75 -> 139;
+               case 76 -> 2;
+               case 77 -> 138;
+               case 78 -> 98;
+               case 79 -> 210;
+               case 80 -> 203;
+               case 81 -> 135;
+               case 82 -> 193;
+               case 83 -> 156;
+               case 84 -> 4;
+               case 85 -> 78;
+               case 86 -> 110;
+               case 87 -> 236;
+               case 88 -> 169;
+               case 89 -> 184;
+               case 90 -> 246;
+               case 91 -> 207;
+               case 92 -> 73;
+               case 93 -> 13;
+               case 94 -> 146;
+               case 95 -> 147;
+               case 96 -> 206;
+               case 97 -> 120;
+               case 98 -> 67;
+               case 99 -> 1;
+               case 100 -> 182;
+               case 101 -> 171;
+               case 102 -> 81;
+               case 103 -> 155;
+               case 104 -> 11;
+               case 105 -> 75;
+               case 106 -> 36;
+               case 107 -> 109;
+               case 108 -> 255;
+               case 109 -> 39;
+               case 110 -> 204;
+               case 111 -> 131;
+               case 112 -> 126;
+               case 113 -> 185;
+               case 114 -> 20;
+               case 115 -> 199;
+               case 116 -> 222;
+               case 117 -> 100;
+               case 118 -> 221;
+               case 119 -> 18;
+               case 120 -> 149;
+               case 121 -> 114;
+               case 122 -> 128;
+               case 123 -> 215;
+               case 124 -> 64;
+               case 125 -> 21;
+               case 126 -> 244;
+               case 127 -> 42;
+               case 128 -> 150;
+               case 129 -> 16;
+               case 130 -> 15;
+               case 131 -> 205;
+               case 132 -> 27;
+               case 133 -> 94;
+               case 134 -> 209;
+               case 135 -> 9;
+               case 136 -> 187;
+               case 137 -> 183;
+               case 138 -> 32;
+               case 139 -> 69;
+               case 140 -> 87;
+               case 141 -> 50;
+               case 142 -> 115;
+               case 143 -> 148;
+               case 144 -> 3;
+               case 145 -> 43;
+               case 146 -> 25;
+               case 147 -> 24;
+               case 148 -> 71;
+               case 149 -> 141;
+               case 150 -> 72;
+               case 151 -> 137;
+               case 152 -> 154;
+               case 153 -> 108;
+               case 154 -> 216;
+               case 155 -> 212;
+               case 156 -> 159;
+               case 157 -> 223;
+               case 158 -> 90;
+               case 159 -> 106;
+               case 160 -> 195;
+               case 161 -> 177;
+               case 162 -> 41;
+               case 163 -> 140;
+               case 164 -> 238;
+               case 165 -> 194;
+               case 166 -> 230;
+               case 167 -> 160;
+               case 168 -> 167;
+               case 169 -> 240;
+               case 170 -> 30;
+               case 171 -> 48;
+               case 172 -> 181;
+               case 173 -> 118;
+               case 174 -> 123;
+               case 175 -> 8;
+               case 176 -> 102;
+               case 177 -> 186;
+               case 178 -> 40;
+               case 179 -> 68;
+               case 180 -> 31;
+               case 181 -> 22;
+               case 182 -> 54;
+               case 183 -> 232;
+               case 184 -> 28;
+               case 185 -> 113;
+               case 186 -> 5;
+               case 187 -> 47;
+               case 188 -> 253;
+               case 189 -> 157;
+               case 190 -> 61;
+               case 191 -> 33;
+               case 192 -> 175;
+               case 193 -> 143;
+               case 194 -> 233;
+               case 195 -> 105;
+               case 196 -> 10;
+               case 197 -> 144;
+               case 198 -> 133;
+               case 199 -> 220;
+               case 200 -> 14;
+               case 201 -> 217;
+               case 202 -> 121;
+               case 203 -> 70;
+               case 204 -> 229;
+               case 205 -> 83;
+               case 206 -> 174;
+               case 207 -> 62;
+               case 208 -> 202;
+               case 209 -> 168;
+               case 210 -> 163;
+               case 211 -> 101;
+               case 212 -> 161;
+               case 213 -> 243;
+               case 214 -> 166;
+               case 215 -> 245;
+               case 216 -> 59;
+               case 217 -> 176;
+               case 218 -> 197;
+               case 219 -> 46;
+               case 220 -> 190;
+               case 221 -> 58;
+               case 222 -> 165;
+               case 223 -> 122;
+               case 224 -> 225;
+               case 225 -> 19;
+               case 226 -> 248;
+               case 227 -> 234;
+               case 228 -> 80;
+               case 229 -> 134;
+               case 230 -> 23;
+               case 231 -> 96;
+               case 232 -> 179;
+               case 233 -> 91;
+               case 234 -> 224;
+               case 235 -> 12;
+               case 236 -> 37;
+               case 237 -> 153;
+               case 238 -> 0;
+               case 239 -> 130;
+               case 240 -> 145;
+               case 241 -> 191;
+               case 242 -> 29;
+               case 243 -> 76;
+               case 244 -> 129;
+               case 245 -> 45;
+               case 246 -> 239;
+               case 247 -> 79;
+               case 248 -> 77;
+               case 249 -> 172;
+               case 250 -> 60;
+               case 251 -> 178;
+               case 252 -> 226;
+               case 253 -> 211;
+               case 254 -> 86;
+               default -> 117;
+            };
+            int var5 = (var1 & 0xFF) - var4;
+            if (var5 < 0) {
+               var5 += 256;
+            }
+
+            int var6 = ((var1 & 65535) >>> 8) - var4;
+            if (var6 < 0) {
+               var6 += 256;
+            }
+
+            for (int var7 = 0; var7 < var3.length; var7++) {
+               int var8 = var7 % 2;
+               char var10002 = var3[var7];
+               if (var8 == 0) {
+                  var3[var7] = (char)(var10002 ^ var5);
+                  var5 = ((var5 >>> 3 | var5 << 5) ^ var3[var7]) & 0xFF;
+               } else {
+                  var3[var7] = (char)(var10002 ^ var6);
+                  var6 = ((var6 >>> 3 | var6 << 5) ^ var3[var7]) & 0xFF;
+               }
+            }
+
+            b[var2] = new String(var3).intern();
+         }
+
+         return b[var2];
+      }
+   }
+
+   static final class IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1 {
+      private static String[] a;
+      private static String[] b;
+
+      IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI(Object var1) {
+         super(1, var1, me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.class, "handleGlaciteWalkerStuck", "handleGlaciteWalkerStuck(Lme/octo/client/IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll;)V", 0);
+      }
+
+      public final void a(me.octo.client.IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll var1) {
+         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(var1, "p0");
+         me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII.a((me.octo.client.llIlllIllIIIIIIlIIlIlIlllIIIIlIlIllllllIllIlllllIIllIlIIlIIIllllIlIIlllllIIlIlIIlIlII)this.receiver, var1);
+      }
+
+      @Override
+      public Object invoke(Object var1) {
+         this.a((me.octo.client.IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll)var1);
+         return kotlin.Unit.INSTANCE;
+      }
+
+      static {
+         pxClinit: {
+         String[] var5 = new String[3];
+         int var3 = 0;
+         String var2 = "¹®\u0081¶Õ\n×\u0018}©3æ3¼\u008b¼Ð\u0006Ö1\u001aÄÓÜ\u000f\u001f\u0086\u0080\fZ-\u009d\u001eÍqOñ\u0004¡ûg\u0011Ç¤G.ù\u001eÓØY¿\u001eÃ¼0(\u0081\u0005¡\u0015ïêæÚ]ï;\u0082®ÊRýÛ®\u00859*!Ä\u0090-HÈ\u0012:ÃrÍ\u0014ñ\u0099\u009c\u0097¦ã«\u0090ï\u0014Y6\u001f\u009c«\u0088×\u0090Ï§\u0086\u0099J\u0010È\u0012\u0089\u0099Ý(\u0098\u0084&\u0000\u009eÉÈ¾\u00984Æ[\u0018\u0006 \u001cyÚ¨ñ\u0089ídÝa\u0090\u008d\u0083}\u0081oÒ}\u001eÚG<";
+         int var4 = "¹®\u0081¶Õ\n×\u0018}©3æ3¼\u008b¼Ð\u0006Ö1\u001aÄÓÜ\u000f\u001f\u0086\u0080\fZ-\u009d\u001eÍqOñ\u0004¡ûg\u0011Ç¤G.ù\u001eÓØY¿\u001eÃ¼0(\u0081\u0005¡\u0015ïêæÚ]ï;\u0082®ÊRýÛ®\u00859*!Ä\u0090-HÈ\u0012:ÃrÍ\u0014ñ\u0099\u009c\u0097¦ã«\u0090ï\u0014Y6\u001f\u009c«\u0088×\u0090Ï§\u0086\u0099J\u0010È\u0012\u0089\u0099Ý(\u0098\u0084&\u0000\u009eÉÈ¾\u00984Æ[\u0018\u0006 \u001cyÚ¨ñ\u0089ídÝa\u0090\u008d\u0083}\u0081oÒ}\u001eÚG<"
+            .length();
+         char var1 = 2;
+         int var0 = -1;
+
+         while (true) {
+            char[] var10002;
+            label38: {
+               char[] var10003 = var2.substring(++var0, var0 + var1).toCharArray();
+               int var10004 = var10003.length;
+               int var6 = 0;
+               byte var13 = 121;
+               var10002 = var10003;
+               int var8 = var10004;
+               byte var16;
+               char[] var10005;
+               int var10006;
+               if (var10004 <= 1) {
+                  var10005 = var10003;
+                  var16 = 121;
+                  var10006 = var6;
+               } else {
+                  var13 = 121;
+                  var8 = var10004;
+                  if (var10004 <= var6) {
+                     break label38;
+                  }
+
+                  var10005 = var10003;
+                  var16 = 121;
+                  var10006 = var6;
+               }
+
+               while (true) {
+                  var10005[var10006] = (char)(var10005[var10006] ^ var16 ^ switch (var6 % 7) {
+                     case 0 -> 44;
+                     case 1 -> 1;
+                     case 2 -> 4;
+                     case 3 -> 50;
+                     case 4 -> 64;
+                     case 5 -> 26;
+                     default -> 82;
+                  });
+                  var6++;
+                  if (var13 == 0) {
+                     var10006 = var13;
+                     var10005 = var10002;
+                     var16 = var13;
+                  } else {
+                     if (var8 <= var6) {
+                        break;
+                     }
+
+                     var10005 = var10002;
+                     var16 = var13;
+                     var10006 = var6;
+                  }
+               }
+            }
+
+            String var15 = new String(var10002).intern();
+            byte var10 = -1;
+            var5[var3++] = var15;
+            if ((var0 += var1) >= var4) {
+               a = var5;
+               b = new String[3];
+               break pxClinit;
+            }
+
+            var1 = var2.charAt(var0);
+         }
+         }
+      }
+
+      private static String a(int var0, int var1) {
+         int var2 = (var0 ^ -23305) & 65535;
+         if (b[var2] == null) {
+            char[] var3 = a[var2].toCharArray();
+
+            short var4 = switch (var3[0] & 0xFF) {
+               case 0 -> 31;
+               case 1 -> 100;
+               case 2 -> 245;
+               case 3 -> 140;
+               case 4 -> 221;
+               case 5 -> 243;
+               case 6 -> 195;
+               case 7 -> 201;
+               case 8 -> 226;
+               case 9 -> 184;
+               case 10 -> 57;
+               case 11 -> 130;
+               case 12 -> 24;
+               case 13 -> 43;
+               case 14 -> 152;
+               case 15 -> 67;
+               case 16 -> 124;
+               case 17 -> 149;
+               case 18 -> 92;
+               case 19 -> 103;
+               case 20 -> 49;
+               case 21 -> 52;
+               case 22 -> 172;
+               case 23 -> 141;
+               case 24 -> 250;
+               case 25 -> 16;
+               case 26 -> 228;
+               case 27 -> 180;
+               case 28 -> 206;
+               case 29 -> 75;
+               case 30 -> 56;
+               case 31 -> 193;
+               case 32 -> 10;
+               case 33 -> 96;
+               case 34 -> 199;
+               case 35 -> 78;
+               case 36 -> 89;
+               case 37 -> 154;
+               case 38 -> 175;
+               case 39 -> 85;
+               case 40 -> 136;
+               case 41 -> 176;
+               case 42 -> 194;
+               case 43 -> 222;
+               case 44 -> 183;
+               case 45 -> 212;
+               case 46 -> 240;
+               case 47 -> 251;
+               case 48 -> 64;
+               case 49 -> 132;
+               case 50 -> 220;
+               case 51 -> 50;
+               case 52 -> 131;
+               case 53 -> 205;
+               case 54 -> 46;
+               case 55 -> 68;
+               case 56 -> 189;
+               case 57 -> 30;
+               case 58 -> 118;
+               case 59 -> 234;
+               case 60 -> 125;
+               case 61 -> 58;
+               case 62 -> 122;
+               case 63 -> 238;
+               case 64 -> 112;
+               case 65 -> 137;
+               case 66 -> 143;
+               case 67 -> 213;
+               case 68 -> 162;
+               case 69 -> 164;
+               case 70 -> 90;
+               case 71 -> 29;
+               case 72 -> 239;
+               case 73 -> 255;
+               case 74 -> 42;
+               case 75 -> 246;
+               case 76 -> 72;
+               case 77 -> 3;
+               case 78 -> 110;
+               case 79 -> 0;
+               case 80 -> 109;
+               case 81 -> 161;
+               case 82 -> 185;
+               case 83 -> 82;
+               case 84 -> 135;
+               case 85 -> 34;
+               case 86 -> 168;
+               case 87 -> 47;
+               case 88 -> 191;
+               case 89 -> 40;
+               case 90 -> 248;
+               case 91 -> 160;
+               case 92 -> 121;
+               case 93 -> 202;
+               case 94 -> 6;
+               case 95 -> 77;
+               case 96 -> 229;
+               case 97 -> 134;
+               case 98 -> 95;
+               case 99 -> 174;
+               case 100 -> 197;
+               case 101 -> 144;
+               case 102 -> 187;
+               case 103 -> 99;
+               case 104 -> 209;
+               case 105 -> 147;
+               case 106 -> 105;
+               case 107 -> 216;
+               case 108 -> 32;
+               case 109 -> 12;
+               case 110 -> 61;
+               case 111 -> 219;
+               case 112 -> 107;
+               case 113 -> 163;
+               case 114 -> 114;
+               case 115 -> 13;
+               case 116 -> 60;
+               case 117 -> 80;
+               case 118 -> 9;
+               case 119 -> 138;
+               case 120 -> 23;
+               case 121 -> 18;
+               case 122 -> 186;
+               case 123 -> 97;
+               case 124 -> 19;
+               case 125 -> 178;
+               case 126 -> 33;
+               case 127 -> 27;
+               case 128 -> 115;
+               case 129 -> 153;
+               case 130 -> 235;
+               case 131 -> 211;
+               case 132 -> 148;
+               case 133 -> 247;
+               case 134 -> 198;
+               case 135 -> 74;
+               case 136 -> 63;
+               case 137 -> 170;
+               case 138 -> 252;
+               case 139 -> 139;
+               case 140 -> 69;
+               case 141 -> 102;
+               case 142 -> 166;
+               case 143 -> 111;
+               case 144 -> 91;
+               case 145 -> 253;
+               case 146 -> 120;
+               case 147 -> 37;
+               case 148 -> 225;
+               case 149 -> 79;
+               case 150 -> 223;
+               case 151 -> 200;
+               case 152 -> 207;
+               case 153 -> 51;
+               case 154 -> 11;
+               case 155 -> 128;
+               case 156 -> 188;
+               case 157 -> 157;
+               case 158 -> 81;
+               case 159 -> 88;
+               case 160 -> 45;
+               case 161 -> 53;
+               case 162 -> 5;
+               case 163 -> 241;
+               case 164 -> 177;
+               case 165 -> 119;
+               case 166 -> 4;
+               case 167 -> 165;
+               case 168 -> 244;
+               case 169 -> 20;
+               case 170 -> 15;
+               case 171 -> 55;
+               case 172 -> 156;
+               case 173 -> 101;
+               case 174 -> 129;
+               case 175 -> 94;
+               case 176 -> 224;
+               case 177 -> 179;
+               case 178 -> 25;
+               case 179 -> 48;
+               case 180 -> 182;
+               case 181 -> 145;
+               case 182 -> 142;
+               case 183 -> 93;
+               case 184 -> 28;
+               case 185 -> 231;
+               case 186 -> 62;
+               case 187 -> 227;
+               case 188 -> 86;
+               case 189 -> 26;
+               case 190 -> 41;
+               case 191 -> 249;
+               case 192 -> 39;
+               case 193 -> 71;
+               case 194 -> 70;
+               case 195 -> 73;
+               case 196 -> 215;
+               case 197 -> 7;
+               case 198 -> 76;
+               case 199 -> 127;
+               case 200 -> 167;
+               case 201 -> 98;
+               case 202 -> 236;
+               case 203 -> 38;
+               case 204 -> 65;
+               case 205 -> 117;
+               case 206 -> 218;
+               case 207 -> 83;
+               case 208 -> 233;
+               case 209 -> 196;
+               case 210 -> 116;
+               case 211 -> 126;
+               case 212 -> 66;
+               case 213 -> 190;
+               case 214 -> 204;
+               case 215 -> 84;
+               case 216 -> 106;
+               case 217 -> 203;
+               case 218 -> 173;
+               case 219 -> 87;
+               case 220 -> 150;
+               case 221 -> 171;
+               case 222 -> 2;
+               case 223 -> 237;
+               case 224 -> 210;
+               case 225 -> 254;
+               case 226 -> 159;
+               case 227 -> 17;
+               case 228 -> 54;
+               case 229 -> 208;
+               case 230 -> 22;
+               case 231 -> 242;
+               case 232 -> 123;
+               case 233 -> 108;
+               case 234 -> 133;
+               case 235 -> 217;
+               case 236 -> 214;
+               case 237 -> 104;
+               case 238 -> 146;
+               case 239 -> 151;
+               case 240 -> 113;
+               case 241 -> 192;
+               case 242 -> 59;
+               case 243 -> 8;
+               case 244 -> 232;
+               case 245 -> 155;
+               case 246 -> 158;
+               case 247 -> 14;
+               case 248 -> 181;
+               case 249 -> 44;
+               case 250 -> 36;
+               case 251 -> 1;
+               case 252 -> 35;
+               case 253 -> 21;
+               case 254 -> 230;
+               default -> 169;
+            };
+            int var5 = (var1 & 0xFF) - var4;
+            if (var5 < 0) {
+               var5 += 256;
+            }
+
+            int var6 = ((var1 & 65535) >>> 8) - var4;
+            if (var6 < 0) {
+               var6 += 256;
+            }
+
+            for (int var7 = 0; var7 < var3.length; var7++) {
+               int var8 = var7 % 2;
+               char var10002 = var3[var7];
+               if (var8 == 0) {
+                  var3[var7] = (char)(var10002 ^ var5);
+                  var5 = ((var5 >>> 3 | var5 << 5) ^ var3[var7]) & 0xFF;
+               } else {
+                  var3[var7] = (char)(var10002 ^ var6);
+                  var6 = ((var6 >>> 3 | var6 << 5) ^ var3[var7]) & 0xFF;
+               }
+            }
+
+            b[var2] = new String(var3).intern();
+         }
+
+         return b[var2];
+      }
+   }
 }

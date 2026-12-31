@@ -1,25 +1,29 @@
-// PX-FIX PhaseA: jar-only nested type restored as SIGNATURE-ONLY STUB (round 10).
-// jar class: me.octo.client.lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
 package me.octo.client;
 
 public final class lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI extends me.octo.client.IllIIIIlIlIllllIIIllIllIIIIIlIIllIIIlIIIIllIlIIlIIIIIIIllIIIIIllIlIllIIIIIIlIlllllIII {
     private static java.lang.String[] f;
     private static java.lang.String[] g;
-     lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI() {
+    lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI() {
         super("Aspect Ratio", "Target horizontal aspect ratio.", 0.5F, 3.0F, 1.333F, 0.001F, 3);
     }
+
+    @Override
     public void r() {
-       if (lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.c()) {
+       String var1 = me.octo.client.lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
+       boolean var2 = lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.c();
+       if (var1 == null && (var2 || lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.a().z() == 7)) {
           return;
        }
-       lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII var2 = lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.a();
-       if (var2.z() != 7) {
-          var2.d(7);
-       }
+       lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.a().d(7);
     }
+
+    @Override
     public boolean b() {
-       return lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.a().z() == 7;
+       String var1 = me.octo.client.lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
+       int var2 = lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.a().z();
+       return var1 != null ? (var2 & 1) != 0 : var2 == 7;
     }
+
     private static String c(int n, int n2) {
         int n3 = (n ^ 0xFFFF9DD6) & 0xFFFF;
         if (g[n3] == null) {

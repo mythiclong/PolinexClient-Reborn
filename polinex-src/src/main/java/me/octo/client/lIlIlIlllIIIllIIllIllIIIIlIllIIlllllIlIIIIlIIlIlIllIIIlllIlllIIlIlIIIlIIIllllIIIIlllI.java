@@ -19,8 +19,6 @@ import org.jetbrains.annotations.Nullable;
 
 public final class lIlIlIlllIIIllIIllIllIIIIlIllIIlllllIlIIIIlIIlIlIllIIIlllIlllIIlIlIIIlIIIllllIIIIlllI
    extends lIllIIIlllIllllIIlIlllIIIlIlllllIIllIIlIIIlIllIIlIlIIlllIlllIIllllllIIllllIIIllllIlII {
-   public static me.octo.client.PXDyn var11 = null; // PX-FIX missing field v2
-   
    @NotNull
    public static lIlIlIlllIIIllIIllIllIIIIlIllIIlllllIlIIIIlIIlIlIllIIIlllIlllIIlIlIIIlIIIllllIIIIlllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
    @NotNull
@@ -70,8 +68,7 @@ public final class lIlIlIlllIIIllIIllIllIIIIlIllIIlllllIlIIIIlIIlIlIllIIIlllIlll
 
       me.octo.client.utils.lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI var4 = var3.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
       if (!var2) {
-         final var var3f = var3; // PX-FIX: lambda 捕获 final 副本
-         if (!((java.util.function.Supplier<Boolean>)(() -> { var3f.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.a(1000); return false; })).get()) {
+         if (!var4.a(Integer.valueOf(1000))) {
             return;
          }
 
@@ -813,24 +810,19 @@ while (true) {
                      IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = new lIlIlIlllIIIllIIllIllIIIIlIllIIlllllIlIIIIlIIlIlIllIIIlllIlllIIlIlIIIlIIIllllIIIIlllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
                         (kotlin.jvm.internal.DefaultConstructorMarker) null
                      );
-                     var10002 = -28199;
-                     short var32 = -29524;
-                     short var33 = -28186;
-                     short var40 = -28701;
-                     IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var41 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-                     short var46 = -28207;
-                     short var50 = -26748;
-                     IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[] var7 = new IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[]{
-                        lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.a(),
-                        lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.b(),
-                        lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.c(),
-                        lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.d(),
-                        lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.e(),
-                        lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.f(),
-                        lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.g()
-                     };
                      lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = new llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIIIIIIIIIIIlIlIl(
-                        "Info HUD", "Polinex info panel — watermark, FPS, ping, TPS, coords.", var41, "Elements", var7
+                        "Info HUD", "Polinex info panel — watermark, FPS, ping, TPS, coords.",
+                        IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII,
+                        "Elements",
+                        new IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[]{
+                           lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.a(),
+                           lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.b(),
+                           lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.c(),
+                           lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.d(),
+                           lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.e(),
+                           lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.f(),
+                           lIllllllIlIIllllllIIllIllIlllIIIIlIlIlIlIlllIlIIlIIIIIllIlIlllllllIlIlIllIllIIIIIIlll.g()
+                        }
                      );
                      break label52;
                   }
@@ -1195,7 +1187,7 @@ while (true) {
             var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
          }
 
-         if ((var3 & 2) != 0) {
+         if ((var3 & (var5 ? 1 : 2)) != 0) {
             var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
          }
 
@@ -1681,16 +1673,12 @@ while (true) {
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
       private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
       }
 
       @NotNull
       public final llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIIIIIIIIIIIlIlIl a() {
-         return lIlIlIlllIIIllIIllIllIIIIlIllIIlllllIlIIIIlIIlIlIllIIIlllIlllIIlIlIIIlIIIllllIIIIlllI.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
+         return lIlIlIlllIIIllIIllIllIIIIlIllIIlllllIlIIIIlIIlIlIllIIIlllIlllIIlIlIIIlIIIllllIIIIlllI.C();
       }
       public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker p0) { this(); }
    }

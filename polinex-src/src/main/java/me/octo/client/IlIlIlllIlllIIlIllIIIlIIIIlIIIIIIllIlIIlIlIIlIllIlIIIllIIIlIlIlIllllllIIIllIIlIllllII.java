@@ -178,7 +178,7 @@ public class IlIlIlllIlllIIlIllIIIlIIIIlIIIIIIllIlIIlIlIIlIllIlIIIllIIIlIlIlIlll
       Intrinsics.checkNotNullParameter(var1, "data");
       var10001 = 5577;
       var10002 = 13395;
-      var1.a("name", this.aj());
+      var1.a("name", (Object)this.aj());
       var10001 = 5582;
       var10002 = -1320;
       var1.a("number", Float.valueOf(this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl));

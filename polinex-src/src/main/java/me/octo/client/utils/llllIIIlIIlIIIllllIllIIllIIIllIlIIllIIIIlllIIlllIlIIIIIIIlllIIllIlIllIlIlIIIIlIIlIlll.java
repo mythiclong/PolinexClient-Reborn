@@ -31,10 +31,6 @@ import me.octo.client.lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIl
 
 public final class llllIIIlIIlIIIllllIllIIllIIIllIlIIllIIIIlllIIlllIlIIIIIIIlllIIllIlIllIlIlIIIIlIIlIlll {
 
-   // PX-FIX: jar 异常表对“无抛出点”区域也登记了 IOException handler；Java 源码需 try 体可抛该异常才能保留 catch（运行时空桩不抛）。
-   private static void pxIOExceptionReach() throws java.io.IOException {
-   }
-
    @NotNull
    public static llllIIIlIIlIIIllllIllIIllIIIllIlIIllIIIIlllIIlllIlIIIIIIIlllIIllIlIllIlIlIIIIlIIlIlll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -304,65 +300,29 @@ public final class llllIIIlIIlIIIllllIllIIllIIIllIlIIllIIIIlllIIlllIlIIIIIIIlllI
    }
 
    private final boolean a(int var1, String var2) {
-      Object var17 = null; // PX-FIX
       String[] var3 = llIlllIlIIIIlIlIIIIlIIIlIIIIIIlIlIIIIlIllIllllllIlIIlIIIlllIIlllIIllIIIIllIllllIlIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
-
-      boolean var4;
       try {
-         boolean var18;
-         label30: {
-            label36: {
-               try {
-                  pxIOExceptionReach();
-                  if (var3 != null) {
-                     var17 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
-                     if (IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl != null) {
-                        break label36;
-                     }
-                  }
-               } catch (IOException var13) {
-                  throw (RuntimeException)a(var13);
-               }
+         OutputStream var6 = var3 == null ? null : IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
+         if (var6 == null) return false;
 
-               var18 = false;
-               break label30;
-            }
-
-            OutputStream var6 =((OutputStream)( var17));
-            boolean var7 = false;
-            byte[] var19 = var2.getBytes(Charsets.UTF_8);
-            short var22 = 1354;
-            short var10003 = 25794;
-            Intrinsics.checkNotNullExpressionValue(var19, "getBytes(...)");
-            byte[] var8 = var19;
-            ByteBuffer var9 = ByteBuffer.allocate(8 + var8.length);
-            boolean var11 = false;
-            var9.order(ByteOrder.LITTLE_ENDIAN);
-            var9.putInt(var1);
-            var9.putInt(var8.length);
-            var9.put(var8);
-            var6.write(var9.array());
-            var6.flush();
-            var18 = true;
-         }
-
-         var4 = var18;
+         byte[] var8 = var2.getBytes(Charsets.UTF_8);
+         Intrinsics.checkNotNullExpressionValue(var8, "getBytes(...)");
+         ByteBuffer var9 = ByteBuffer.allocate(8 + var8.length);
+         var9.order(ByteOrder.LITTLE_ENDIAN);
+         var9.putInt(var1);
+         var9.putInt(var8.length);
+         var9.put(var8);
+         var6.write(var9.array());
+         var6.flush();
+         return true;
       } catch (IOException var14) {
-         String var16 = var14.getMessage();
-         short var20 = 1393;
-         short var21 = 21128;
-         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("[DiscordRPC] Connection lost: " + var16);
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("[DiscordRPC] Connection lost: " + var14.getMessage());
          this.f();
-         var4 = false;
+         return false;
       } catch (Exception var15) {
-         String var10000 = var15.getMessage();
-         short var10001 = 1388;
-         short var10002 = -24942;
-         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("[DiscordRPC] Frame send error: " + var10000);
-         var4 = false;
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("[DiscordRPC] Frame send error: " + var15.getMessage());
+         return false;
       }
-
-      return var4;
    }
 
    private final void f() {

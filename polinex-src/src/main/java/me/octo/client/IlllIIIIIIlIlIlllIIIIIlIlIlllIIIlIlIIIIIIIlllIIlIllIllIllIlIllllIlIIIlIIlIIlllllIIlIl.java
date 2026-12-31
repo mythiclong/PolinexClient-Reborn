@@ -56,7 +56,7 @@ public final class IlllIIIIIIlIlIlllIIIIIlIlIlllIIIlIlIIIIIIIlllIIlIllIllIllIlIl
             )
           {
             int var5 = this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll
-               % ((me.octo.client.PXDyn)(Object)(IIIlIIIIIlllIlllllllIlIlIllllIlIlIIllIllIIIIIlIlIlIlIIlIllIlIIlIlIIIllIllIlIlIllIIlll.c())).<Integer>M();
+               % IIIlIIIIIlllIlllllllIlIlIllllIlIlIIllIllIIIIIlIlIlIlIIlIllIlIIlIlIIIllIllIlIlIllIIlll.c().M();
             if (var2 != null) {
                if (var5 == 0) {
                   me.octo.client.utils.IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl var6 = me.octo.client.utils.IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -156,7 +156,9 @@ public final class IlllIIIIIIlIlIlllIIIIIlIlIlllIIIlIlIIIIIIIlllIIlIllIllIllIlIl
                         null,
                         0.0F,
                         false,
-                        0.0F);
+                        0.0F,
+                        498,
+                        null);
                   }
 
                   if (var2 == null) {

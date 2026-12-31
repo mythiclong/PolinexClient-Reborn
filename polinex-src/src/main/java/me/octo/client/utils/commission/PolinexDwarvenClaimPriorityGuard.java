@@ -1,6 +1,7 @@
 package me.octo.client.utils.commission;
 
 import dev.jnic.PdfVaZ.JNICLoader;
+import java.lang.reflect.Field;
 
 public final class PolinexDwarvenClaimPriorityGuard {
    private static final long CLAIM_HOLD_NANOS = 6000000000L;
@@ -11,29 +12,73 @@ public final class PolinexDwarvenClaimPriorityGuard {
    private PolinexDwarvenClaimPriorityGuard() {
    }
 
-   public static native boolean begin();
+   public static boolean begin() {
+      if (!PolinexRoyalPigeonRecovery.ensureRoyalPigeonHotbar()) {
+         return false;
+      }
 
-   public static native boolean shouldForceClaimState();
+      forceClaimUntilNanos = System.nanoTime() + CLAIM_HOLD_NANOS;
+      log("holding Royal Pigeon reward-claim state until the reward screen opens");
+      return true;
+   }
 
-   public static native void clear();
+   public static boolean shouldForceClaimState() {
+      if (System.nanoTime() >= forceClaimUntilNanos) {
+         return false;
+      }
 
-   private static native Object readField(Object var0, String var1) throws Exception;
+      try {
+         Object var0 = Class.forName("net.minecraft.client.Minecraft").getMethod("getInstance").invoke(null);
+         if (var0 == null || readField(var0, "player") == null) {
+            clear();
+            return false;
+         }
+         if (readField(var0, "screen") != null) {
+            clear();
+            log("reward screen detected; releasing forced Royal Pigeon claim state");
+            return false;
+         }
 
-   private static final java.util.Set<String> pxLoggedOnce = java.util.concurrent.ConcurrentHashMap.newKeySet();
+         PolinexRoyalPigeonRecovery.ensureRoyalPigeonHotbar();
+      } catch (Exception var1) {
+         // The original keeps the hold when the client lookup itself fails.
+         return true;
+      }
+
+      return true;
+   }
+
+   public static void clear() {
+      forceClaimUntilNanos = 0L;
+   }
+
+   private static Object readField(Object var0, String var1) throws Exception {
+      for (Class<?> var2 = var0.getClass(); var2 != null; var2 = var2.getSuperclass()) {
+         try {
+            Field var3 = var2.getDeclaredField(var1);
+            var3.trySetAccessible();
+            return var3.get(var0);
+         } catch (NoSuchFieldException var4) {
+            // Continue the search in the superclass.
+         }
+      }
+      return null;
+   }
 
    private static void log(String var0) {
-      // Probe: two identical calls printed once; prefix is "[PNX Royal Pigeon]".
-      if (pxLoggedOnce.add(var0)) {
+      long var1 = System.nanoTime();
+      if (!var0.equals(lastLog) || var1 - lastLogNanos >= 2000000000L) {
+         lastLog = var0;
+         lastLogNanos = var1;
          System.out.println("[PNX Royal Pigeon] " + var0);
       }
    }
 
-   static {
+   public static void $jnicLoader() {
       JNICLoader.init();
-      $jnicLoader();
    }
 
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicLoader() {
-    }
+   static {
+      $jnicLoader();
+   }
 }

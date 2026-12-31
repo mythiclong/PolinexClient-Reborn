@@ -9,7 +9,7 @@ public enum EventPriority {
    NORMAL,
    LOW,
    LOWEST;
-   public static EnumEntries<EventPriority> $ENTRIES = null; // PX-FIX missing field
+   private static EnumEntries<EventPriority> $ENTRIES = kotlin.enums.EnumEntriesKt.enumEntries(values());
 
 
    @NotNull

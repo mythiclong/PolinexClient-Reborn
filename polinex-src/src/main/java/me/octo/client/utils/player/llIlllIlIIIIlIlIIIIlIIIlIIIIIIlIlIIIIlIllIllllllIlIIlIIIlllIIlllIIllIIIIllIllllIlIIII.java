@@ -335,7 +335,6 @@ public class llIlllIlIIIIlIlIIIIlIIIlIIIIIIlIlIIIIlIllIllllllIlIIlIIIlllIIlllIIl
    }
 
    private final void c(float var1, float var2) {
-      Object var9 = null; // PX-FIX
       String var3 = lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI.h();
       if (var3 != null) {
          LocalPlayer var10000 = this.a().player;
@@ -358,7 +357,6 @@ public class llIlllIlIIIIlIlIIIIlIIIlIIIIIIlIlIIIIlIllIllllllIlIIlIIIlllIIlllIIl
                   if (lIIllllIIlIIIIllIlIIIIIllIllllllIIIlIlIlIlIllIIlIlIllIlIIIIIIllIIIIlIlllIlIlllIlllIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                      .d()
                      .ae()) {
-                     var9 = this;
                      if (var3 == null) {
                         break label24;
                      }
@@ -369,10 +367,9 @@ public class llIlllIlIIIIlIlIIIIlIIIlIIIIIIlIlIIIIlIllIllllllIlIIlIIIlllIIlllIIl
                      }
                   }
 
-                  var9 = this;
                }
 
-               ((me.octo.client.PXDyn)(Object)(this.w())).a(var7, var8, var5, var6);
+               this.w().a(var7, var8, var5, var6);
             }
 
             return;

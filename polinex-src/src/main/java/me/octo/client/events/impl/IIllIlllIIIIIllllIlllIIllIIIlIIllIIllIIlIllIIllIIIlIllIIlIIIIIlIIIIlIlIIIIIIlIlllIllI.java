@@ -13,10 +13,6 @@ public final class IIllIlllIIIIIllllIlllIIllIIIlIIllIIllIIlIllIIllIIIlIllIIlIIII
          }
          this(pxP0);
       }
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public IIllIlllIIIIIllllIlllIIllIIIlIIllIIllIIlIllIIllIIIlIllIIlIIIIIlIIIIlIlIIIIIIlIlllIllI(Object... px) {
-           this((LevelRenderContext)null); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
 
    @Nullable
    private final LevelRenderContext IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;

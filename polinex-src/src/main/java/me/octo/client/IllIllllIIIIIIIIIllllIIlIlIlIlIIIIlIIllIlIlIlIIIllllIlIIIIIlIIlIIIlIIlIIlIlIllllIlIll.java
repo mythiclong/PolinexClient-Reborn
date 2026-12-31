@@ -36,9 +36,7 @@ public final class IllIllllIIIIIIIIIllllIIlIlIlIlIIIIlIIllIlIlIlIIIllllIlIIIIIlI
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
    static {
-      char[] var22 = null; // PX-FIX
-      char[] var20 = null; // PX-FIX
-      pxClinit: {
+      char[] var22;
       String[] var0 = new String[16];
       int var4 = 0;
       String var3 = "Z\u0002IUn8\u001f9(AL\"$\u0010\u007f\u000b\fQ\u0007GMn\u0006\u0004x\u0002IQ7\nJ\u0003AI\"w7p\u0002E\tJ\u000fV@n\u0018\u001fu\u0017\u000fJ\u000fV@n6\u001f}NuU\"8\u0010}\u0016_\u000fII=6\u0017|NcI''Q]\u001bRD:>\u001ew\u0003X\u001dK\u000eZ\u0001MU<2\u0002jNcI''\u0002NJ\u0006RL <\u00029\u001dAS+3Qz\u0002IU=w\u0004j\u0007NBn.\u001el\u001c\u0000b\u001e\u0002Q1\u0001R\u0005\r\u0007$9\u0007F\u0005;9\u0010o\u000fII/5\u001d|G\u000e\u0005\u001c\"\u001fjNAC:2\u00039\u001dAS'9\u00167\u0011[\u000fN\u0005\r;\u0018iNhD 3\u001dp\u0000G\b[\u000fLD 4\u0014}\u0013Z\u0001MU<2\u0002j\u0007OKn\u0006\u0004x\u0002IQ7KQ\u0007GM+%Qh\u001bAI'#\b9\u0003ED $QxNLD<0\u0014kNFL\"2_9,AI/9\u0012|\n\u0000L=w\u0003|\rOH#2\u001f}\u000bD\u0005(8\u00039\u0003OV:w\u0012u\u0007PV`2Q\u0001W\u0005#6\u001f`NS@-8\u001f}\u001d\u0000Q!w\u0002x\u0018E\u00059?\u0014wNA\u0005(6\u0018u\u001dAC+w\u0005k\u0007GB+%\u00027";
@@ -48,10 +46,9 @@ public final class IllIllllIIIIIIIIIllllIIlIlIlIlIIIIlIIllIlIlIlIIIllllIlIIIIIlI
       int var9 = -1;
 
       label53:
-while (true) {
+      while (true) {
          byte var10000 = 56;
-         if (++var9 + var2 > var3.length()) break;
-            String var10001 = var3.substring(var9, var9 + var2);
+         String var10001 = var3.substring(++var9, var9 + var2);
          byte var10002 = -1;
 
          while (true) {
@@ -109,28 +106,20 @@ while (true) {
             }
 
             String var33 = new String(var22).intern();
-            switch (var4 >= 15 ? 0 : 1) {   // PX-FIX: take the build branch on the final decoded string
+            switch (var10002) {
                case 0:
                   var0[var4++] = var33;
-                  if (true) {   // PX-FIX: assignment block runs unconditionally
-                     var0[14] = "Automatically save a clip when a failsafe triggers.";   // recovered from the original jar at runtime
-                     var0[15] = "Ban clips are always saved locally. Uploads can help reduce future bans for other users and players.";
-   IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI();
-   lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll();
+                  if ((var9 += var2) >= var5) {
+                     IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI();
+                     lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll();
                      IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = new IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl(
                         var0[7], var0[8], true
                      );
-                     String var26 = var0[11];
-                     var33 = var0[12];
-                     String[] var7 = new String[]{var0[1], var0[10], var0[2]};
                      lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = new lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII(
-                        var26, var33, 1, var7
+                        var0[11], var0[12], 1, new String[]{var0[1], var0[10], var0[2]}
                      );
-                     String var27 = var0[9];
-                     var33 = var0[15];
-                     var7 = new String[]{var0[6], var0[3], var0[4]};
                      IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = new lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII(
-                        var27, var33, 0, var7
+                        var0[9], var0[15], 0, new String[]{var0[6], var0[3], var0[4]}
                      );
                      IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = new IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl(
                         var0[0], var0[14], true
@@ -158,7 +147,8 @@ while (true) {
             }
 
             var10000 = 39;
-      }
+            var10001 = var3.substring(++var9, var9 + var2);
+            var10002 = 0;
          }
       }
    }

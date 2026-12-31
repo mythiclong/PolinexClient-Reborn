@@ -20,16 +20,11 @@ public class llllllIIlllIIIIIlIllIIIIIIllIIIIllIllIIllIlIIIIlIIllIIllIIlIIIlIIII
    @Override
    public void add(int var1, T var2) {
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var3 = b();
-      llllllIIlllIIIIIlIllIIIIIIllIIIIllIllIIllIlIIIIlIIllIIllIIlIIIlIIIIIlIllIlIlIIIIlIlII var10000 = this;
-      if (var3 == null) {
-         if (super.contains(var2)) {
-            return;
-         }
-
-         var10000 = this;
+      if (var3 == null && super.contains(var2)) {
+         return;
       }
 
-      var10000.add(var1, var2);
+      super.add(var1, var2);
    }
 
    @Override
@@ -70,35 +65,21 @@ public class llllllIIlllIIIIIlIllIIIIIIllIIIIllIllIIllIlIIIIlIIllIIllIIlIIIlIIII
    @Override
    public void addFirst(T var1) {
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2 = b();
-      llllllIIlllIIIIIlIllIIIIIIllIIIIllIllIIllIlIIIIlIIllIIllIIlIIIlIIIIIlIllIlIlIIIIlIlII var10000 = this;
-      Object var10001 = var1;
-      if (var2 == null) {
-         if (super.contains(var1)) {
-            return;
-         }
-
-         var10000 = this;
-         var10001 = var1;
+      if (var2 == null && super.contains(var1)) {
+         return;
       }
 
-      var10000.addFirst(var10001);
+      super.addFirst(var1);
    }
 
    @Override
    public void addLast(T var1) {
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2 = b();
-      llllllIIlllIIIIIlIllIIIIIIllIIIIllIllIIllIlIIIIlIIllIIllIIlIIIlIIIIIlIllIlIlIIIIlIlII var10000 = this;
-      Object var10001 = var1;
-      if (var2 == null) {
-         if (super.contains(var1)) {
-            return;
-         }
-
-         var10000 = this;
-         var10001 = var1;
+      if (var2 == null && super.contains(var1)) {
+         return;
       }
 
-      var10000.addLast(var10001);
+      super.addLast(var1);
    }
 
    public static void b(lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var0) {

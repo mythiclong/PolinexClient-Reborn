@@ -438,10 +438,6 @@ public final class IlIIIIIlIIlIllllIllIllIIIIIIIllllIlIlIllIIlIlIIllIIlIIIlIllll
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
       private static String[] a;
       private static String[] b;
 
@@ -451,21 +447,28 @@ public final class IlIIIIIlIIlIllllIllIllIIIIIIIllllIlIlIllIIlIlIIllIIlIIIlIllll
       @JvmStatic
       @Nullable
       public final String a(@Nullable String param1) {
-         if (lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.ae()) {
-            if (param1 != null) {
-               String var3 = net.minecraft.client.Minecraft.getInstance().getUser().getName();
-               if (!var3.isEmpty()) {
-                  if (kotlin.text.StringsKt.contains(param1, var3, false)) {
-                     try {
-                        return kotlin.text.StringsKt.replace(param1, var3, this.a(), false);
-                     } catch (Exception var5) {
-                        return param1;
-                     }
-                  }
-               }
-            }
+         String var2 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
+         if (!lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.ae()) {
+            return param1;
          }
-         return param1;
+         String var3 = param1;
+         if (var2 == null) {
+            if (param1 == null) {
+               return null;
+            }
+            var3 = net.minecraft.client.Minecraft.getInstance().getUser().getName();
+            Intrinsics.checkNotNullExpressionValue(var3, "getName(...)");
+         }
+         int length = ((CharSequence)var3).length();
+         if (var2 != null || length == 0 || !StringsKt.contains(param1, var3, false)) {
+            return param1;
+         }
+         try {
+            return StringsKt.replace(param1, var3, this.a(), false);
+         } catch (Exception error) {
+            // The original handler covers only replacement and the cached display text.
+            return param1;
+         }
       }
 
       private final String a() {

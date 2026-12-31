@@ -174,10 +174,6 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
       Object var37 = null; // PX-FIX
       Object var35 = null; // PX-FIX
       Object var34 = null; // PX-FIX
-      long var32 = 0; // PX-FIX
-      Object var31 = null; // PX-FIX
-      Object var30 = null; // PX-FIX
-      Object var28 = null; // PX-FIX
       int var1 = IIIIIIIIIIllllIlIIllIlllllIIIlIlIlIllllIIIIllIlIIlllIlllllIlIIIIlIIIIIllllIIIlIlIlllI.f();
       if (var1 == 0) {
          LocalPlayer var10000 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.a().player;
@@ -186,129 +182,41 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
             long var3 = System.currentTimeMillis();
             if (var1 == 0) {
                if (var3 < this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) {
-                  label121: {
-                     Vec3 var5 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.t();
-                     if (var5 != null) {
-                        float var39;
-                        var28 = (
-                                 var39 = (float)(var3 - this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl)
-                                       / this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-                                    - 0.85F
-                              )
-                              == 0.0F
-                           ? 0
-                           : (var39 < 0.0F ? -1 : 1);
-                        if (var1 != 0) {
-                           break label121;
-                        }
-
-                        if (((Boolean)var28)) {
-                           float var7;
-                           label116: {
-                              lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var6 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                 .a(var5);
-                              var7 = RangesKt.coerceIn(
-                                 var2.getXRot()
-                                    + lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                       .c(var6.b() - var2.getXRot()),
-                                 -89.9F,
-                                 89.9F
-                              );
-                              float var29 = Math.abs(var7);
-                              float var10001 = 87.5F;
-                              if (var1 == 0) {
-                                 if (var29 > 87.5F) {
-                                    var30 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.l();
-                                    break label116;
-                                 }
-
-                                 var29 = var2.getYRot();
-                                 var10001 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                    .c(var6.a() - var2.getYRot());
-                              }
-
-                              var30 = var29 + var10001;
-                           }
-
-                           float var8;
-                           label110: {
-                              var8 =((Float)( var30));
-                              float var9 = Math.abs(
-                                    lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                       .c(var8 - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.l())
-                                 )
-                                 + Math.abs(var7 - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.m());
-                              float var40;
-                              var31 = (var40 = 0.02F - var9) == 0.0F ? 0 : (var40 < 0.0F ? -1 : 1);
-                              if (var1 == 0) {
-                                 if (((Boolean)var31)) {
-                                    var31 = 0;
-                                    break label110;
-                                 }
-
-                                 float var41;
-                                 var31 = (var41 = var9 - 1.5F) == 0.0F ? 0 : (var41 < 0.0F ? -1 : 1);
-                              }
-
-                              if (var1 == 0) {
-                                 var31 = ((Boolean)var31) ? 1 : 0;
-                              }
-                           }
-
-                           if (!((Boolean)var31)) {
-                              this.b(var8, var7);
-                           }
-                        }
+                  Vec3 var5 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.t();
+                  if (var5 != null && (float)(var3 - this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) / this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII < 0.85F) {
+                     lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var6 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var5);
+                     float var7 = RangesKt.coerceIn(
+                        var2.getXRot() + lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(var6.b() - var2.getXRot()), -89.9F, 89.9F
+                     );
+                     float var8 = Math.abs(var7) > 87.5F
+                        ? this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.l()
+                        : var2.getYRot() + lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(var6.a() - var2.getYRot());
+                     float var9 = Math.abs(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(var8 - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.l())) + Math.abs(var7 - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.m());
+                     if (0.02F <= var9 && var9 <= 1.5F) {
+                        this.b(var8, var7);
                      }
-
-                     var28 = this.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll;
                   }
 
-                  long var38;
-                  label102: {
-                     label101: {
-                        if (var1 == 0) {
-                           if (((Boolean)(var28))) {
-                              break label101;
-                           }
-
-                           var32 = var3;
-                           var38 = this.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI;
-                           if (var1 != 0) {
-                              break label102;
-                           }
-
-                           long var42;
-                           var28 = (var42 = var3 - this.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI) == 0L
-                              ? 0
-                              : (var42 < 0L ? -1 : 1);
-                        }
-
-                        if (((Boolean)var28)) {
-                           float var23 = 0.05F
-                              + 0.1F
-                                 * (
+                  if (this.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll && var3 < this.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI) {
+                     float var23 = 0.05F
+                        + 0.1F
+                           * (
+                              1.0F
+                                 - RangesKt.coerceIn(
+                                    (float)(var3 - this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl)
+                                       / this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII,
+                                    0.0F,
                                     1.0F
-                                       - RangesKt.coerceIn(
-                                          (float)(var3 - this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl)
-                                             / this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII,
-                                          0.0F,
-                                          1.0F
-                                       )
-                                 );
-                           this.a(var2.getYRot() + this.a().nextFloat() * var23 - var23 / 2.0F, var2.getXRot() + this.a().nextFloat() * var23 - var23 / 2.0F);
-                           this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = var2.getYRot();
-                           this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = var2.getXRot();
-                           return;
-                        }
-                     }
-
-                     var32 = var3;
-                     var38 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+                                 )
+                           );
+                     this.a(var2.getYRot() + this.a().nextFloat() * var23 - var23 / 2.0F, var2.getXRot() + this.a().nextFloat() * var23 - var23 / 2.0F);
+                     this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = var2.getYRot();
+                     this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = var2.getXRot();
+                     return;
                   }
 
                   float var24 = RangesKt.coerceIn(
-                     (float)(var32 - var38) / this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, 0.0F, 1.0F
+                     (float)(var3 - this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) / this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, 0.0F, 1.0F
                   );
                   float var25 = this.h(var24);
                   long var43;
@@ -360,7 +268,7 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
                      }
 
                      var35 = TuplesKt.to(
-                        (Double)((me.octo.client.PXDyn)(Object)this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII).j()
+                        this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.j()
                            + lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
                                  .c(
                                     this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.l()
@@ -1276,151 +1184,48 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
       this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = System.currentTimeMillis();
    }
 
-   private final Pair<Float, Float> e(float var1) { float var11 = 0.0f; // PX-FIX hoist
-        
-      int var14 = 0; // PX-FIX
-      Object var12 = null; // PX-FIX
-      Object var10000 = null; // PX-FIX
-      int var2;
-      Pair var13;
-      label89: {
-         label92: {
-            var2 = IIIIIIIIIIllllIlIIllIlllllIIIlIlIlIllllIIIIllIlIIlllIlllllIlIIIIlIIIIIllllIIIlIlIlllI.e();
-            var10000 = this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl;
-            label87:
-            if (var2 != 0) {
-               if (this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl) {
-                  float var17;
-                  var10000 = (var17 = var1 - 0.1F) == 0.0F ? 0 : (var17 < 0.0F ? -1 : 1);
-                  if (var2 == 0) {
-                     break label87;
-                  }
-
-                  if (((Boolean)var10000)) {
-                     float var18;
-                     var10000 = (var18 = var1 - 0.9F) == 0.0F ? 0 : (var18 < 0.0F ? -1 : 1);
-                     if (var2 == 0) {
-                        break label87;
-                     }
-
-                     if (((Boolean)var10000)) {
-                        return TuplesKt.to(
-                           this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl * 0.3F,
-                           this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI * 0.3F
-                        );
-                     }
-                  }
-               }
-
-               var12 = this;
-               if (var2 == 0) {
-                  break label92;
-               }
-
-               var10000 = this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll;
-            }
-
-            if (!((Boolean)var10000)) {
-               label71: {
-                  label94: {
-                     float var4 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                        .c(
-                           this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.l()
-                              - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.j()
-                        );
-                     int var5 = lIIllIlIIllIIIlIIlIIlIIllIIllIIIllIIIlIlIIlIlIlIlIlIllIllIlIIlIIIllIlIIIlIIlIIlIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .a();
-                     var14 = var5;
-                     if (var2 != 0) {
-                        if (var5 > 0) {
-                           float var19;
-                           var14 = (var19 = var4 - 0.0F) == 0.0F ? 0 : (var19 < 0.0F ? -1 : 1);
-                           if (var2 == 0) {
-                              break label71;
-                           }
-
-                           if (var14 > 0) {
-                              break label94;
-                           }
-                        }
-
-                        var14 = var5;
-                     }
-
-                     label95: {
-                        if (var2 != 0) {
-                           if (var14 >= 0) {
-                              break label95;
-                           }
-
-                           float var20;
-                           var14 = (var20 = var4 - 0.0F) == 0.0F ? 0 : (var20 < 0.0F ? -1 : 1);
-                        }
-
-                        if (var2 == 0) {
-                           break label71;
-                        }
-
-                        if (var14 < 0) {
-                           break label94;
-                        }
-                     }
-
-                     var14 = 0;
-                     break label71;
-                  }
-
-                  var14 = 1;
-               }
-
-               int var6 = var14;
-               var13 = var6 != 0
-                  ? TuplesKt.to(
-                     this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl * 0.9F,
-                     this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI * 0.9F
-                  )
-                  : TuplesKt.to(
-                     this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl * 1.1F,
-                     this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI * 1.1F
-                  );
-               break label89;
-            }
-
-            var12 = this;
+   private final Pair<Float, Float> e(float var1) {
+      int guard = IIIIIIIIIIllllIlIIllIlllllIIIlIlIlIllllIIIIllIlIIlllIlllllIlIIIIlIIIIIllllIIIlIlIlllI.e();
+      boolean scaled = this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl;
+      if (guard != 0) {
+         if (scaled && var1 > 0.1F && var1 < 0.9F) {
+            return TuplesKt.to(
+               this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl * 0.3F,
+               this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI * 0.3F
+            );
          }
+         scaled = this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll;
+      }
 
-         var13 = TuplesKt.to(
+      Pair<Float, Float> pair;
+      if (scaled) {
+         float delta = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(
+            this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.l()
+               - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.j()
+         );
+         int direction = lIIllIlIIllIIIlIIlIIlIIllIIllIIIllIIIlIlIIlIlIlIlIlIllIllIlIIlIIIllIlIIIlIIlIIlIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+         boolean aligned = guard == 0 ? direction != 0 : (direction > 0 && delta > 0.0F) || (direction < 0 && delta < 0.0F);
+         float factor = aligned ? 0.9F : 1.1F;
+         pair = TuplesKt.to(
+            this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl * factor,
+            this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI * factor
+         );
+      } else {
+         pair = TuplesKt.to(
             this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl,
             this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI
          );
       }
 
-      Pair var3 = var13;
-      float var9 = ((Number)var3.component1()).floatValue();
-      float var10 = ((Number)var3.component2()).floatValue();
-      int var15 = ((this.lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI) ? 1 : 0);
-      if (var2 != 0) {
-         if (!this.lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI) {
-            return TuplesKt.to(var9 * (1.0F - var1 * var1), var10 * (1.0F - var1 * var1));
-         }
-
-         float var16 = this.a().nextFloat();
-         if (var2 == 0) {
-            return TuplesKt.to(var16 * 0.2F, var10 * (1.0F - var1 * var1));
-         }
-
-         float var21;
-         var15 = (var21 = var16 - 0.2F) == 0.0F ? 0 : (var21 < 0.0F ? -1 : 1);
+      float x = ((Number)pair.component1()).floatValue();
+      float y = ((Number)pair.component2()).floatValue();
+      if (this.lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI && guard != 0 && this.a().nextFloat() < 0.2F) {
+         float amplitude = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII * (1.0F - var1 * 0.8F) * 0.2F;
+         float offsetX = (this.a().nextFloat() * 2.0F - 1.0F) * amplitude;
+         float offsetY = (this.a().nextFloat() * 2.0F - 1.0F) * amplitude * 0.6F;
+         return TuplesKt.to((x + offsetX) * (1.0F - var1 * var1), (y + offsetY) * (1.0F - var1 * var1));
       }
-
-      if (var15 < 0) {
-          var11 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII * (1.0F - var1 * 0.8F) * 0.2F;
-         float var7 = (this.a().nextFloat() * 2.0F - 1.0F) * var11;
-         float var8 = (this.a().nextFloat() * 2.0F - 1.0F) * var11 * 0.6F;
-         return TuplesKt.to((var9 + var7) * (1.0F - var1 * var1), (var10 + var8) * (1.0F - var1 * var1));
-      } else {
-         return TuplesKt.to(var9 * (1.0F - var1 * var1), var10 * (1.0F - var1 * var1));
-      }
+      return TuplesKt.to(x * (1.0F - var1 * var1), y * (1.0F - var1 * var1));
    }
 
    private final float a(boolean var1, float var2) {

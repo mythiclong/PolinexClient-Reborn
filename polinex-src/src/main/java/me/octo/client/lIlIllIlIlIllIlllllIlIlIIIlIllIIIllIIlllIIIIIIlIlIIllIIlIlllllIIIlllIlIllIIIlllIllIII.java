@@ -81,8 +81,8 @@ public final class lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIllll
       while (true) {
          if (v3.hasNext()) {
             Object v4 = v3.next();
-            Object v5 = (IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)v4;
-            Object name = String.valueOf(v5);
+            IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll v5 = (IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)v4;
+            String name = v5.aj();
             me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("Loading module " + name);
             int i6 =(( false) ? 1 : 0);
             // PX-FIX r724: jar bytecode (loader offsets 78-83) is `aload 5 / invokestatic
@@ -329,7 +329,7 @@ while (true) {
                         lllIlIlIIIIIllIlllIIIIIlIllIIlllllIlIIlIlIIllIllIIllIIlIIllIIllIIlllIlIIlIIIllllllllI.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl,
                         IllllIIIIlllIIllIIIIlIlIlllIIIllIIlIIIIllIIIlIllllllIIlllllIIlIIlIlIlIIlllIIIIlIIlllI.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl,
                         lllllllIIlIIlIlllllIIIIllllIIIllIlIlllIllIllIIIllIIIlIlIIIlllIlIIllIllllIllllIlIIIIIl.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl,
-                        lllIlIIIIllIIIIlIIIllIllIIlllIIlIIIIIIllIllllIlIIIIllIIIllIlIIIlIIllIlIllIllllIIIlIll.PXEvMid.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI
+                        lllIlIIIIllIIIIlIIIllIllIIlllIIlIIIIIIllIllllIlIIIIllIIIllIlIIIlIIllIlIllIllllIIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI
                            .a(),
                         IIlIIllIIlIIIIllIIIIllllIIIIIIlllIIllIllllIlIlIIllIlIlIIIIIlllIIllIIIlllIlIllIIIllIlI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI,
                         IIllIIlllIIIIIllIllIIIIllIlIlIIIIIllllIlIIIIIlIlIIllIllIlIIIlIIllIIIIIlIlIIIllIIIIIlI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,

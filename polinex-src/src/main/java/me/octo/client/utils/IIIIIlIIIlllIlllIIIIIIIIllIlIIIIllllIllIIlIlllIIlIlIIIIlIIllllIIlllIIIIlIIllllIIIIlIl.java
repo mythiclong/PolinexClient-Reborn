@@ -42,30 +42,22 @@ public final class IIIIIlIIIlllIlllIIIIIIIIllIlIIIIllllIllIIlIlllIIlIlIIIIlIIlll
    @NotNull
    public final ByteBuffer c() {
       String var1 = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j();
-      if (var1 != null) {
-         InputStream var10000 = this.getClass().getResourceAsStream(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
-         if (var10000 != null) {
-            InputStream var2 = var10000;
-            byte[] var3 = ByteStreamsKt.readBytes(var2);
-            try {
-               var2.close();
-            }
-            catch (java.io.IOException iOException) {
-               throw new RuntimeException(iOException);
-            }
-            ByteBuffer var4 = ByteBuffer.allocateDirect(var3.length).order(ByteOrder.nativeOrder()).put(var3);
-            var4.flip();
-            Intrinsics.checkNotNull(var4);
-            return var4;
-         }
+      InputStream var2 = var1 == null ? null : this.getClass().getResourceAsStream(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
+      if (var2 == null) {
+         kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(new FileNotFoundException(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII)));
       }
 
+      byte[] var3 = ByteStreamsKt.readBytes(var2);
       try {
-         throw new FileNotFoundException(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
+         var2.close();
+      } catch (java.io.IOException failure) {
+         kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(failure));
       }
-      catch (java.io.FileNotFoundException exception) {
-         throw new RuntimeException(exception);
-      }
+
+      ByteBuffer var4 = ByteBuffer.allocateDirect(var3.length).order(ByteOrder.nativeOrder()).put(var3);
+      var4.flip();
+      Intrinsics.checkNotNull(var4);
+      return var4;
    }
 
    @Override

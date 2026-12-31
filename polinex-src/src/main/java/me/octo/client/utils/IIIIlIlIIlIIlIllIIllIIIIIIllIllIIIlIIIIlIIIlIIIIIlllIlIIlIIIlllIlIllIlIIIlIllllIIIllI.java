@@ -24,6 +24,23 @@ public final class IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIl
 
 // PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, Vec3 p1, float p2, boolean p3, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIl
 
+   // The original bridges can pass the integer mask through a Z slot when o() is null.
+   static void a(AABB box, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, float width, int raw) {
+      int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+      Intrinsics.checkNotNullParameter(box, "box");
+      Intrinsics.checkNotNullParameter(color, "color");
+      int index = state == null ? raw : (raw != 0 ? 0 : 1);
+      IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g().c().get(index).add(new IllIIIIlIIIIIllllIlIIllIIllllIIIIlllIllIllllIIlIIlIIIIlIlIIlIIlIIlIIIlllIIllllllIIlIl(box, color.q(), color.r(), color.s(), color.t(), width));
+   }
+
+   static void a(AABB box, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, int raw) {
+      int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+      Intrinsics.checkNotNullParameter(box, "box");
+      Intrinsics.checkNotNullParameter(color, "color");
+      int index = state == null ? raw : (raw != 0 ? 0 : 1);
+      IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g().b().get(index).add(new IllIIIIlIIIIIllllIlIIllIIllllIIIIlllIllIllllIIlIIlIIIIlIlIIlIIlIIlIIIlllIIllllllIIlIl(box, color.q(), color.r(), color.s(), color.t(), 3.0F));
+   }
+
    private static int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private static int lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
    @NotNull
@@ -80,7 +97,7 @@ public final class IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIl
          .a();
       var10001 =(( var3) ? 1 : 0);
       if (var5 != null) {
-         var10001 = !var3 ? 0 : 1;
+         var10001 = var3 ? 0 : 1;
       }
 
       List var8 = (List)var13.get(var10001);
@@ -141,7 +158,7 @@ public final class IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIl
          .a();
       var10001 =(( var3) ? 1 : 0);
       if (var9 != null) {
-         var10001 = !var3 ? 0 : 1;
+         var10001 = var3 ? 0 : 1;
       }
 
       List var25 = (List)var33.get(var10001);
@@ -182,7 +199,7 @@ public final class IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIl
          .c();
       var10001 =(( var3) ? 1 : 0);
       if (var4 != null) {
-         var10001 = !var3 ? 0 : 1;
+         var10001 = var3 ? 0 : 1;
       }
 
       ((List)var5.get(var10001))
@@ -205,7 +222,7 @@ public final class IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIl
          .b();
       var10001 =(( var2) ? 1 : 0);
       if (var3 != null) {
-         var10001 = !var2 ? 0 : 1;
+         var10001 = var2 ? 0 : 1;
       }
 
       ((List)var4.get(var10001))
@@ -245,14 +262,14 @@ public final class IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIl
             }
          }
 
-         a(var0, var1, 0.0F, var3);
+         a(var0, var1, 0.0F, var3, 4, null);
          if (var4 != null) {
             return;
          }
       }
 
       a(var0, var1.a(0.5F), var3);
-      a(var0, var1, 0.0F, var3);
+      a(var0, var1, 0.0F, var3, 4, null);
    }
 
    public static final void a(@NotNull BlockPos var0, @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1) {
@@ -320,7 +337,7 @@ public final class IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIl
 
       Vec3 var9;
       label36: {
-         var9 = ((var19 != 0) ? new Vec3(var1.x, var1.y + var6, var1.z) : var1);
+         var9 = var19 != 0 ? var1 : new Vec3(var1.x, var1.y + var6, var1.z);
          Float var20 = var7;
          if (var8 != null) {
             if (var7 == null) {
@@ -355,7 +372,7 @@ public final class IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIl
       }
 
       float var10 =((Float)( var21));
-      lIlIlIllIllIllIllIIIIIlIlllIllIIIIlIlIIlllllIlIllllIIIllllIIIllIlIIlIIlllllIIllIIllll.a(var9, var0, var10, var4, var5, false);
+      lIlIlIllIllIllIllIIIIIlIlllIllIIIIlIlIIlllllIlIllllIIIllllIIIllIlIIlIIlllllIIllIIllll.a(var9, var0, var10, var4, var5, false, 32, null);
    }
 
    public static final void a(
@@ -436,7 +453,7 @@ public final class IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIl
          .a();
       var10001 =(( var6) ? 1 : 0);
       if (var7 != null) {
-         var10001 = !var6 ? 0 : 1;
+         var10001 = var6 ? 0 : 1;
       }
 
       List var8 = (List)var25.get(var10001);
@@ -497,98 +514,168 @@ public final class IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIl
    }
 
    public static void a(net.minecraft.world.phys.Vec3 var0, net.minecraft.world.phys.Vec3 var1, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var2, boolean var3, float var4, double var5, double var6, int var7, java.lang.Object var8) {
-      if ((var7 & 16) != 0) {
-         var4 = 3.0F;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         if ((var7 & 16) != 0) {
+            var6 = 0.85;
+         }
+      } else {
+         if ((var7 & 16) != 0) {
+            var4 = 3.0F;
+         }
+         if ((var7 & 32) != 0) {
+            var5 = 1.0;
+         }
+         if ((var7 & 64) != 0) {
+            var6 = 0.85;
+         }
       }
-
-      if ((var7 & 32) != 0) {
-         var5 = 1.0;
-      }
-
-      if ((var7 & 64) != 0) {
-         var6 = 0.85;
-      }
-
       a(var0, var1, var2, var3, var4, var5, var6);
    }
 
    public static void a(net.minecraft.world.phys.AABB var0, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, float var2, boolean var3, int var4, java.lang.Object var5) {
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         a(var0, var1, var2, var4 & 4);
+         return;
+      }
       if ((var4 & 4) != 0) {
          var2 = 3.0F;
       }
-
       if ((var4 & 8) != 0) {
          var3 = false;
       }
-
       a(var0, var1, var2, var3);
    }
 
    public static void a(net.minecraft.world.phys.AABB var0, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, boolean var2, int var3, java.lang.Object var4) {
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         a(var0, var1, var3 & 4);
+         return;
+      }
       if ((var3 & 4) != 0) {
          var2 = false;
       }
-
       a(var0, var1, var2);
    }
 
    public static void a(net.minecraft.world.phys.AABB var0, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, int var2, boolean var3, int var4, java.lang.Object var5) {
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         if ((var4 & 4) == 0) {
+            a(var0, var1, var2, false);
+            return;
+         }
+         // The original Z slot holds 4 here, including nested calls with a different guard.
+         Intrinsics.checkNotNullParameter(var0, "box");
+         int[] dispatch = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+         Intrinsics.checkNotNullParameter(var1, "color");
+         if (dispatch != null && (var2 < 0 || var2 > 2)) {
+            return;
+         }
+         // Normal modes select fill, outline or both. A null dispatcher visits outline, fill, outline.
+         int start = dispatch == null ? 0 : (var2 == 1 ? 2 : 1);
+         int end = dispatch != null && var2 == 0 ? 1 : 2;
+         for (int pass = start; pass <= end; pass++) {
+            boolean fill = pass == 1;
+            llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color = fill && end == 2 ? var1.a(0.5F) : var1;
+            float width = fill || lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() != null ? 3.0F : 0.0F;
+            if (fill) {
+               a(var0, color, 4);
+            } else {
+               a(var0, color, width, 4);
+            }
+         }
+         return;
+      }
       if ((var4 & 4) != 0) {
          var2 = 0;
       }
-
       if ((var4 & 8) != 0) {
          var3 = true;
       }
-
       a(var0, var1, var2, var3);
    }
 
    public static void a(java.lang.String var0, net.minecraft.world.phys.Vec3 var1, float var2, boolean var3, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var4, IIIIIlIIIlllIlllIIIIIIIIllIlIIIIllllIllIIlIlllIIlIlIIIIlIIllllIIlllIIIIlIIllllIIIIlIl var5, float var6, java.lang.Float var7, int var8, java.lang.Object var9) {
-      if ((var8 & 16) != 0) {
-         var4 = llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         if ((var8 & 16) != 0) {
+            var7 = null;
+         }
+      } else {
+         if ((var8 & 16) != 0) {
+            var4 = llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+         }
+         if ((var8 & 32) != 0) {
+            var5 = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+         }
+         if ((var8 & 64) != 0) {
+            var6 = 0.0F;
+         }
+         if ((var8 & 128) != 0) {
+            var7 = null;
+         }
       }
-
-      if ((var8 & 32) != 0) {
-         var5 = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-      }
-
-      if ((var8 & 64) != 0) {
-         var6 = 0.0F;
-      }
-
-      if ((var8 & 128) != 0) {
-         var7 = null;
-      }
-
       a(var0, var1, var2, var3, var4, var5, var6, var7);
    }
 
    public static void a(java.lang.String var0, net.minecraft.core.BlockPos var1, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var2, boolean var3, boolean var4, int var5, java.lang.Object var6) {
-      if ((var5 & 8) != 0) {
-         var3 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         var4 = (var5 & 8) != 0;
+      } else {
+         if ((var5 & 8) != 0) {
+            var3 = true;
+         }
+         if ((var5 & 16) != 0) {
+            var4 = true;
+         }
       }
-
-      if ((var5 & 16) != 0) {
-         var4 = true;
-      }
-
       a(var0, var1, var2, var3, var4);
    }
 
    public static void a(net.minecraft.world.phys.Vec3 var0, float var1, float var2, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var3, int var4, float var5, boolean var6, int var7, java.lang.Object var8) {
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         if ((var7 & 16) == 0) {
+            a(var0, var1, var2, var3, var4, var5, false);
+            return;
+         }
+         // The null branch forwards mask & 16 through the Z slot without narrowing it.
+         int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+         Intrinsics.checkNotNullParameter(var0, "center");
+         Intrinsics.checkNotNullParameter(var3, "color");
+         var queue = IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g().a().get(state == null ? 16 : 0);
+         double step = (Math.PI * 2) / var4;
+         int packed = var3.o();
+         for (int i = 0; i < var4; i++) {
+            double first = i * step;
+            double second = (i + 1) * step;
+            float firstX = (float)(var1 * Math.cos(first));
+            float firstZ = (float)(var1 * Math.sin(first));
+            float secondX = (float)(var1 * Math.cos(second));
+            float secondZ = (float)(var1 * Math.sin(second));
+            Vec3 top0 = var0.add(firstX, var2, firstZ);
+            Intrinsics.checkNotNullExpressionValue(top0, "add(...)");
+            Vec3 top1 = var0.add(secondX, var2, secondZ);
+            Intrinsics.checkNotNullExpressionValue(top1, "add(...)");
+            Vec3 bottom0 = var0.add(firstX, 0.0, firstZ);
+            Intrinsics.checkNotNullExpressionValue(bottom0, "add(...)");
+            Vec3 bottom1 = var0.add(secondX, 0.0, secondZ);
+            Intrinsics.checkNotNullExpressionValue(bottom1, "add(...)");
+            queue.add(new IlIlllIIllllllIIIIIlIIllllIlIlIIllllIIIIlIlIIlIIIIlIIIlllIlIIIllIlIlIIllllIllllIlIllI(top0, top1, packed, packed, var5));
+            queue.add(new IlIlllIIllllllIIIIIlIIllllIlIlIIllllIIIIlIlIIlIIIIlIIIlllIlIIIllIlIlIIllllIllllIlIllI(bottom0, bottom1, packed, packed, var5));
+            queue.add(new IlIlllIIllllllIIIIIlIIllllIlIlIIllllIIIIlIlIIlIIIIlIIIlllIlIIIllIlIlIIllllIllllIlIllI(bottom0, top0, packed, packed, var5));
+            if (state == null) {
+               break;
+            }
+         }
+         return;
+      }
       if ((var7 & 16) != 0) {
          var4 = 32;
       }
-
       if ((var7 & 32) != 0) {
          var5 = 5.0F;
       }
-
       if ((var7 & 64) != 0) {
          var6 = false;
       }
-
       a(var0, var1, var2, var3, var4, var5, var6);
    }
 

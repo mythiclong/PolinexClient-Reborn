@@ -79,7 +79,7 @@ public final class lIIlIlIllIlIllIIIIllllIIIlIlIIlllIlIIllIllIlIIlIlIIllIIlllIlI
          String var15 = new String(var10002).intern();
          byte var10 = -1;
          var0[var4++] = var15;
-         if (true) {   // PX-FIX: assignment block runs unconditionally (jar reaches it on the final decoded string)
+         if ((var1 += var2) >= var5) {
             IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl(
                var0[0], var0[1], false
             );

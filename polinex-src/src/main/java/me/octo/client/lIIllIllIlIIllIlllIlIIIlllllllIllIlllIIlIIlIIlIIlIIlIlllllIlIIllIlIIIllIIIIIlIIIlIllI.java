@@ -101,7 +101,7 @@ public abstract class lIIllIllIlIIllIlllIlIIIlllllllIllIlllIIlIIlIIlIIlIIlIlllll
       Intrinsics.checkNotNullParameter(var1, "data");
       var10001 = -897;
       var10002 = -24716;
-      var1.a("name", this.aj());
+      var1.a("name", (Object)this.aj());
       var10001 = -904;
       var10002 = 12241;
       var1.a("keybind", Integer.valueOf(this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.b()));

@@ -317,7 +317,7 @@ public final class IIIIIIllIllIlIlllIlllIIIlllIIIlllllIIllllIIIIlIIlIlIIllIIllIl
          var13 = var4;
       }
 
-      String var17 = ((me.octo.client.PXDyn)var13).b();
+      String var17 = var4.b();
       short var21 = 23194;
       short var27 = 1890;
       String var18 = "Stopped script: " + var17;
@@ -330,7 +330,7 @@ public final class IIIIIIllIllIlIlllIlllIIIlllIIIlllllIIllllIIIIlIIlIlIIllIIllIl
 
    @NotNull
    public final String f() {
-      Set var30 = null; // PX-FIX
+      Collection var30;
       Object var29 = null; // PX-FIX
       label58: {
          int var10000 = ((lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll.i()) ? 1 : 0);
@@ -413,7 +413,7 @@ public final class IIIIIIllIllIlIlllIlllIIIlllIIIlllllIIllllIIIIlIIlIlIIllIIllIl
                   }
                }
 
-               var30 = ((Set)(Object)(var22));
+               var30 = var22;
                break;
             }
 
@@ -421,7 +421,7 @@ public final class IIIIIIllIllIlIlllIlllIIIlllIIIlllllIIllllIIIIlIIlIlIIllIIllIl
             short var32 = 23183;
             int var35 = var2.length;
             int var38 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.size();
-            String var17 = CollectionsKt.joinToString(var20, "\n", null, null, 0, null, null);
+            String var17 = CollectionsKt.joinToString(var20, "\n", "", "", -1, "...", null);
             int var18 = var38;
             int var19 = var35;
             short var36 = -32023;
@@ -507,7 +507,7 @@ public final class IIIIIIllIllIlIlllIlllIIIlllIIIlllllIIllllIIIIlIIlIlIIllIIllIl
          var18 = var4;
       }
 
-      lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll var5 = ((me.octo.client.PXDyn)var18).d();
+      lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll var5 = var4.d();
       StringBuilder var13 = new StringBuilder();
       boolean var14 = false;
       String var23 = var5.a();

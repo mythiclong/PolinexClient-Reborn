@@ -13,19 +13,14 @@ import org.jetbrains.annotations.NotNull;
 
 public enum llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll {
 
-   IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-   lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI,
-   IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII,
-   IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
-   IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
-   public static <T> T b(Object p0, Object p1) { return null; } // PX-FIX ovld
+   IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl("u_DistanceFade", IIIllllllllIIlIlIlIIlIllIIIIlIIIlIIlIIlllllIIIIlIlIIlIlIIlllIIIllIIlllllIIlIIlIlIIllI.l(new Std140SizeCalculator()).putIVec4().get()),
+   lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI("ItemChamsData", IIIllllllllIIlIlIlIIlIllIIIIlIIIlIIlIIlllllIIIIlIlIIlIlIIlllIIIllIIlllllIIlIIlIlIIllI.l(new Std140SizeCalculator())
+      .putInt().putFloat().putIVec4().putFloat().putIVec4().putFloat().putInt().get()),
+   IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII("u_JfaParams", IIIllllllllIIlIlIlIIlIllIIIIlIIIlIIlIIlllllIIIIlIlIIlIlIIlllIIIllIIlllllIIlIIlIlIIllI.l(new Std140SizeCalculator()).putIVec4().get()),
+   IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI("MotionBlurUbo", IIIllllllllIIlIlIlIIlIllIIIIlIIIlIIlIIlllllIIIIlIlIIlIlIIlllIIIllIIlllllIIlIIlIlIIllI.l(new Std140SizeCalculator()).putMat4f().putIVec4().get()),
+   IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll("u_BloomParams", IIIllllllllIIlIlIlIIlIllIIIIlIIIlIIlIIlllllIIIIlIlIIlIlIIlllIIIllIIlllllIIlIIlIlIIllI.l(new Std140SizeCalculator()).putIVec4().get());
 
-   public static EnumEntries<llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll> IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
-
-   llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll(Object... pxVarargs) {
-      this("", 0); // PX-FIX: 委托主构造器（final 字段初始化）
-   }
-
+   private static EnumEntries<llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll> IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
 
    @NotNull
    private final String IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -102,19 +97,16 @@ public enum llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlII
    @JvmOverloads
    @NotNull
    public final GpuBufferSlice f() {
-      return (GpuBufferSlice)(Object)a(((Integer)(Object)(this)), 0);
+      return a(this, null, 1, null);
    }
 
    @JvmOverloads
    @NotNull
    public final MappableRingBuffer g() {
-      return b(this, null);
+      return b(this, null, 1, null);
    }
 
-   // $VF: Irreducible bytecode was duplicated to produce valid code
-   // $VF: Failed to inline enum fields
-   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-   private static final llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll[] lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = new llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll[]{IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll};
+   private static llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll[] lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
 
    private static UnsupportedOperationException a(UnsupportedOperationException var0) {
       return var0;
@@ -137,11 +129,7 @@ public enum llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlII
          }
 
          if ((var2 & 1) != 0) {
-            var1 = new Supplier<String>() {
-               public String get() {
-                  return var0.c();
-               }
-            };
+            var1 = var0::c;
          }
       } catch (UnsupportedOperationException var4) {
          throw a(var4);
@@ -157,11 +145,7 @@ public enum llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlII
          }
 
          if ((var2 & 1) != 0) {
-            var1 = new Supplier<String>() {
-               public String get() {
-                  return var0.c();
-               }
-            };
+            var1 = var0::c;
          }
       } catch (UnsupportedOperationException var4) {
          throw a(var4);
@@ -461,9 +445,107 @@ public enum llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlII
       return b[var2];
    }
 
-
-   // PX-FIX: original <clinit> does putstatic IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = EnumEntriesKt.enumEntries(lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll)
    static {
+      String[] var5 = new String[18];
+      int var3 = 0;
+      String var2 = "}\u009ax\u00d6\u0096\u008e\u00bf,\u00b0\u0092\u007f[\u00d6@\u00d5\u00e1M{\u00b7\u00ff\u00fe\u0098\u001a)\u0087)\u00c8b\u0085\u001a\nc\u00a8f_%}\u00c4W\u00f3v\u00f36\u0087\u0080\u008e\u008bwQ\u007f\u00df\u009d\u0004\u009f\u00fe\u0089\u0095\u0090\u0010\"\u00aa\u0010t \u000e\u00b3\u00fc!.&\u00c6\u001b\t\u0094\u009f\u00a2B\u00ddN\u0084\u00df\u0006H>e(\u00d4\u00b5\u008d\t\u0087\u00da\u008f\b\u00ff6\tL\u0099\u00b2u77\n\u00b2\u00fbR\u00f9\u0088dXq5R\r\u00f5+\u00fd\u00a5\u00ce\u00b2\u00d2\u008b\u000f\u00b3\u00ca5\u00db\rPY\u00d3H\u00f97T\u00f1\u0095\u00d3\u0010K\u0080\u000e\u0086\u00aa\t\u00dfee\u0091\u00edw=\u00f0\u00f4Z\u00f7\r\u00de\u00ca\r\u00e5\u00cf8x\u001d\u001bv\u00baki\u000b}\u00d9jD\u00f4\u00a8[\u001b\u00bd\u00bah\u0012UB\u00e32_mJ]\u00b1_\u00c9\u00ed\u0015\u00d4\u008c\u00fdH\\\u000b\u00b93\u00f2\u0019\u00e7\u00039n\u00f1\u0014\u00e1\f\u0001\u00e9#\u00e0tK{I\fG\u0083)\u0002\u00f48\u0010m\u00d3\u00dd\u00c6\u00cfWc\u00d6%\u00d6e\u00e4)\u0005\u001f\u00d7\r\u00e4\u00a7C{\u00f6Op\u00ee\u00c4\u00b3\u00e3\u00dc\u00ec]\u001f\u00c7\u00ec\u0011jeS<b\u00e0\u0089&\u00f5\u00c8\u0086^L\u009d3\u0093\u008fx\u00bb\u00e6\u00e1\u00bc\u00c4\u00fc\u0004\u0012x\u00bbI\t\u00b2\u0087va;^\u0098\u00e7m\u0086\u00e7q^\u001ec\u0097M\u00d0)\u00ad\u0018\u00e2\u00b2^U\u0014{u\u00d1\u009e\u008bZwt\u00f8\u0018\u00ac\u00fd\u00f9PG\u00ba\u00ff\u00e8\u00c9\u00e6F\u008e\u00c6\u00c7.\\m\u007f\u00ea-\u00a1\u00bf\u0087\n\u00ca\tk\u00f4\u00b7\u0017P4\u00a4\u0002";
+      int var4 = "}\u009ax\u00d6\u0096\u008e\u00bf,\u00b0\u0092\u007f[\u00d6@\u00d5\u00e1M{\u00b7\u00ff\u00fe\u0098\u001a)\u0087)\u00c8b\u0085\u001a\nc\u00a8f_%}\u00c4W\u00f3v\u00f36\u0087\u0080\u008e\u008bwQ\u007f\u00df\u009d\u0004\u009f\u00fe\u0089\u0095\u0090\u0010\"\u00aa\u0010t \u000e\u00b3\u00fc!.&\u00c6\u001b\t\u0094\u009f\u00a2B\u00ddN\u0084\u00df\u0006H>e(\u00d4\u00b5\u008d\t\u0087\u00da\u008f\b\u00ff6\tL\u0099\u00b2u77\n\u00b2\u00fbR\u00f9\u0088dXq5R\r\u00f5+\u00fd\u00a5\u00ce\u00b2\u00d2\u008b\u000f\u00b3\u00ca5\u00db\rPY\u00d3H\u00f97T\u00f1\u0095\u00d3\u0010K\u0080\u000e\u0086\u00aa\t\u00dfee\u0091\u00edw=\u00f0\u00f4Z\u00f7\r\u00de\u00ca\r\u00e5\u00cf8x\u001d\u001bv\u00baki\u000b}\u00d9jD\u00f4\u00a8[\u001b\u00bd\u00bah\u0012UB\u00e32_mJ]\u00b1_\u00c9\u00ed\u0015\u00d4\u008c\u00fdH\\\u000b\u00b93\u00f2\u0019\u00e7\u00039n\u00f1\u0014\u00e1\f\u0001\u00e9#\u00e0tK{I\fG\u0083)\u0002\u00f48\u0010m\u00d3\u00dd\u00c6\u00cfWc\u00d6%\u00d6e\u00e4)\u0005\u001f\u00d7\r\u00e4\u00a7C{\u00f6Op\u00ee\u00c4\u00b3\u00e3\u00dc\u00ec]\u001f\u00c7\u00ec\u0011jeS<b\u00e0\u0089&\u00f5\u00c8\u0086^L\u009d3\u0093\u008fx\u00bb\u00e6\u00e1\u00bc\u00c4\u00fc\u0004\u0012x\u00bbI\t\u00b2\u0087va;^\u0098\u00e7m\u0086\u00e7q^\u001ec\u0097M\u00d0)\u00ad\u0018\u00e2\u00b2^U\u0014{u\u00d1\u009e\u008bZwt\u00f8\u0018\u00ac\u00fd\u00f9PG\u00ba\u00ff\u00e8\u00c9\u00e6F\u008e\u00c6\u00c7.\\m\u007f\u00ea-\u00a1\u00bf\u0087\n\u00ca\tk\u00f4\u00b7\u0017P4\u00a4\u0002"
+         .length();
+      char var1 = 11;
+      int var46 = -1;
+
+      label52:
+      while (true) {
+         short var10000 = 96;
+         String var10001 = var2.substring(++var46, var46 + var1);
+         short var10002 = -1;
+
+         while (true) {
+            char[] var125;
+            label47: {
+               char[] var134 = var10001.toCharArray();
+               int var10004 = var134.length;
+               int var6 = 0;
+               byte var137 = (byte)var10000;
+               var125 = var134;
+               int var114 = var10004;
+               byte var147;
+               char[] var151;
+               int var10006;
+               if (var10004 <= 1) {
+                  var151 = var134;
+                  var147 = (byte)var10000;
+                  var10006 = var6;
+               } else {
+                  var137 = (byte)var10000;
+                  var114 = var10004;
+                  if (var10004 <= var6) {
+                     break label47;
+                  }
+
+                  var151 = var134;
+                  var147 = (byte)var10000;
+                  var10006 = var6;
+               }
+
+               while (true) {
+                  var151[var10006] = (char)(var151[var10006] ^ var147 ^ switch (var6 % 7) {
+                     case 0 -> 56;
+                     case 1 -> 106;
+                     case 2 -> 45;
+                     case 3 -> 118;
+                     case 4 -> 50;
+                     case 5 -> 12;
+                     default -> 107;
+                  });
+                  var6++;
+                  if (var137 == 0) {
+                     var10006 = var137;
+                     var151 = var125;
+                     var147 = var137;
+                  } else {
+                     if (var114 <= var6) {
+                        break;
+                     }
+
+                     var151 = var125;
+                     var147 = var137;
+                     var10006 = var6;
+                  }
+               }
+            }
+
+            String var139 = new String(var125).intern();
+            switch (var10002) {
+               case 0:
+                  var5[var3++] = var139;
+                  if ((var46 += var1) >= var4) {
+                     a = var5;
+                     b = new String[18];
+                     break label52;
+                  }
+
+                  var1 = var2.charAt(var46);
+                  break;
+               default:
+                  var5[var3++] = var139;
+                  if ((var46 += var1) < var4) {
+                     var1 = var2.charAt(var46);
+                     continue label52;
+                  }
+
+                  var2 = "\u00ff{\u00f3-\u00ee\u00df\u009f\u0011\u009a\u00c1i\u00991}\u0001\u0016\u00c9U\u0002\u00889";
+                  var4 = "\u00ff{\u00f3-\u00ee\u00df\u009f\u0011\u009a\u00c1i\u00991}\u0001\u0016\u00c9U\u0002\u00889".length();
+                  var1 = 18;
+                  var46 = -1;
+            }
+
+            var10000 = 20;
+            var10001 = var2.substring(++var46, var46 + var1);
+            var10002 = 0;
+         }
+      }
+      lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = h();
       IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = EnumEntriesKt.enumEntries(lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll);
    }
 }

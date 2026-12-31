@@ -6,11 +6,6 @@ import org.jetbrains.annotations.Nullable;
 
 public final class llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI
    extends me.octo.client.events.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI(Object... px) {
-           this((String)null, (Integer)null, (List<? extends Slot>)null); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    @Nullable
    private final String IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
    @Nullable
@@ -23,7 +18,7 @@ public final class llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllII
    ) {
       this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = var1;
       this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = var2;
-      this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = ((List<Slot>)(Object)(var3));
+      this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = (List<Slot>)var3;
    }
 
    @Nullable
@@ -44,7 +39,11 @@ public final class llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllII
    public llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI() {
       this(null, null, null, 7, null);
    }
-      public llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI(java.lang.String p0, java.lang.Integer p1, java.util.List p2, int mask, kotlin.jvm.internal.DefaultConstructorMarker marker) {
-         this((mask & 1) != 0 ? null : p0, (mask & 2) != 0 ? null : p1, (mask & 4) != 0 ? null : p2);
-      }
+
+   public llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI(java.lang.String p0, java.lang.Integer p1, java.util.List p2, int mask, kotlin.jvm.internal.DefaultConstructorMarker marker) {
+      if ((mask & 1) != 0) { p0 = null; }
+      if ((mask & 2) != 0) { p1 = null; }
+      if ((mask & 4) != 0) { p2 = null; }
+      this(p0, p1, p2);
+   }
 }

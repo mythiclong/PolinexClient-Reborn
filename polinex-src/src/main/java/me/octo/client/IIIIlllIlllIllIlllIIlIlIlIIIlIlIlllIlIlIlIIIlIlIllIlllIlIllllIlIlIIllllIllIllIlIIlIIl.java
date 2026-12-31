@@ -62,7 +62,7 @@ public final class IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllll
                )
                .b()
          )
-         .a((kotlin.jvm.functions.Function1)null)
+         .a(var1 -> IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllllIlIlIIllllIllIllIlIIlIIl.a(this, var1))
          .a();
    }
 
@@ -70,9 +70,9 @@ public final class IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllll
       IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllllIlIlIIllllIllIllIlIIlIIl var0,
       llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII var1
    ) {
-      Object var53 = null; // PX-FIX
-      Object var49 = null; // PX-FIX
-      Object var45 = null; // PX-FIX
+      Integer var53;
+      Integer var49;
+      Integer var45;
       short var10001 = -25238;
       short var10002 = 2805;
       Intrinsics.checkNotNullParameter(var1, "context");
@@ -102,12 +102,7 @@ public final class IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllll
                int var14 = var44;
                boolean var15 = false;
                if (var2 != null && Intrinsics.areEqual(var13.a(), var5) && var14 < var4.b().length) {
-                  var10000 = (String[])var4.b()[var14];
-                  if (!((Object)var10000 instanceof Integer)) {
-                     var10000 = null;
-                  }
-
-                  var45 = (Integer)(Object)var10000;
+                  var45 = var4.b()[var14] instanceof Integer var10001Value ? var10001Value : null;
                   break label149;
                }
 
@@ -121,7 +116,7 @@ public final class IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllll
          var45 = null;
       }
 
-      Integer var3 =((Integer)( var45));
+      Integer var3 = var45;
       llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII var19 = var1;
       String var21 = "y";
       boolean var24 = false;
@@ -146,12 +141,7 @@ public final class IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllll
                int var40 = var48;
                boolean var16 = false;
                if (var2 != null && Intrinsics.areEqual(var38.a(), var21) && var40 < var19.b().length) {
-                  var10000 = (String[])var19.b()[var40];
-                  if (!((Object)var10000 instanceof Integer)) {
-                     var10000 = null;
-                  }
-
-                  var49 = (Integer)(Object)var10000;
+                  var49 = var19.b()[var40] instanceof Integer var10001Value ? var10001Value : null;
                   break label132;
                }
 
@@ -165,7 +155,7 @@ public final class IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllll
          var49 = null;
       }
 
-      Integer var18 =((Integer)( var49));
+      Integer var18 = var49;
       llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII var22 = var1;
       String var25 = "z";
       var8 = false;
@@ -190,12 +180,7 @@ public final class IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllll
                int var42 = var52;
                boolean var17 = false;
                if (var2 != null && Intrinsics.areEqual(var41.a(), var25) && var42 < var22.b().length) {
-                  var10000 = (String[])var22.b()[var42];
-                  if (!((Object)var10000 instanceof Integer)) {
-                     var10000 = null;
-                  }
-
-                  var53 = (Integer)(Object)var10000;
+                  var53 = var22.b()[var42] instanceof Integer var10001Value ? var10001Value : null;
                   break label115;
                }
 
@@ -209,7 +194,7 @@ public final class IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlIlIllIlllIlIllll
          var53 = null;
       }
 
-      Integer var20 =((Integer)( var53));
+      Integer var20 = var53;
       Integer var55 = var3;
       if (var2 != null) {
          if (var3 == null) {

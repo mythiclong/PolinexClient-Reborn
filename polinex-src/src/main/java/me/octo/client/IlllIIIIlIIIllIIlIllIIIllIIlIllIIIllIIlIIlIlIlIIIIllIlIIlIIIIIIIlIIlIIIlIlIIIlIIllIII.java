@@ -18,11 +18,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIIIIIIlIIlIIIlIlIIIlIIllIII {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIIIIIIlIIlIIIlIlIIIlIIllIII(Object... px) {
-           this((Minecraft)null, 0L); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    @NotNull
    private final Minecraft IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private final long lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
@@ -141,8 +136,8 @@ public final class IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIII
 
    private final Vec3 d(LivingEntity var1) {
       int var2 = c();
-      if (var2 == 0 && this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.player != null) {
-         LocalPlayer var3 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.player;
+      LocalPlayer var3 = var2 == 0 ? this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.player : null;
+      if (var3 != null) {
          double var4 = var1.getEyePosition().distanceTo(var3.getEyePosition());
          double var6 = RangesKt.coerceIn(2.0 + var4 * 0.6, 2.0, 8.0);
          Vec3 var9 = var1.getDeltaMovement();
@@ -155,7 +150,7 @@ public final class IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIII
          Vec3 var10000 = Vec3.ZERO;
          short var10002 = -17957;
          short var10003 = 26257;
-         Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
+         Intrinsics.checkNotNullExpressionValue(var10000, "ZERO");
          return var10000;
       }
    }
@@ -174,7 +169,7 @@ public final class IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIII
          short var10003 = 29835;
          Intrinsics.checkNotNullExpressionValue(var13, "getBoundingBox(...)");
          var6 = var13;
-         Object var14 = var4;
+         LivingEntity var14 = var4;
          if (var3 == 0) {
             if (var4 != null) {
                var15 = var4.getEyePosition().y - 0.25;
@@ -184,17 +179,17 @@ public final class IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIII
             var14 = var1;
          }
 
-         var15 = (Double)((net.minecraft.world.entity.LivingEntity)(var14)).getY() + var6.getYsize() * 0.5;
+         var15 = var14.getY() + var6.getYsize() * 0.5;
       }
 
       double var7 = var15;
       double var9 = RangesKt.coerceIn(var7, var6.minY + 0.15, var6.maxY - 0.15);
       Vec3 var11 = new Vec3(var1.getX() + var5.x + var2.x, var9 + var2.y, var1.getZ() + var5.z + var2.z);
-      me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var12 = me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.a(
+      me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var12 = me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.a(
          me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
          var11,
          CollectionsKt.listOf(var1.getClass()),
-         null);
+         null, 4, null);
       if (var12.b()
          != me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          )
@@ -225,7 +220,7 @@ public final class IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIII
          short var10003 = 17047;
          Intrinsics.checkNotNullExpressionValue(var13, "getBoundingBox(...)");
          var6 = var13;
-         Object var14 = var4;
+         LivingEntity var14 = var4;
          if (var3 != 0) {
             if (var4 != null) {
                var15 = var4.getEyePosition().y - 0.25;
@@ -235,18 +230,18 @@ public final class IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIII
             var14 = var1;
          }
 
-         var15 = (Double)((net.minecraft.world.entity.LivingEntity)(var14)).getY() + var6.getYsize() * 0.5;
+         var15 = var14.getY() + var6.getYsize() * 0.5;
       }
 
       double var7 = var15;
       double var9 = RangesKt.coerceIn(var7, var6.minY + 0.15, var6.maxY - 0.15);
       Vec3 var11 = new Vec3(var1.getX() + var5.x + var2.x, var9 + var2.y, var1.getZ() + var5.z + var2.z);
-      me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var12 = me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.a(
+      me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var12 = me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.a(
          me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
          var11,
          CollectionsKt.listOf(var1.getClass()),
-         null);
-      me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var16 = var12;
+         null, 4, null);
+      me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var16 = var12;
       if (var3 != 0) {
          if (var12.b()
             != me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
@@ -336,11 +331,11 @@ public final class IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIII
          Vec3 var11;
          do {
             var11 = var16;
-            me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.PXEvMid var12 = me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.a(
+            me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var12 = me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.a(
                me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
                var11,
                CollectionsKt.listOf(var1.getClass()),
-               null);
+               null, 4, null);
             if (var12.b()
                != me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                )
@@ -770,6 +765,14 @@ while (true) {
    }
 
    public IlllIIIIlIIIllIIlIllIIIllIIlIllIIIllIIlIIlIlIlIIIIllIlIIlIIIIIIIlIIlIIIlIlIIIlIIllIII(net.minecraft.client.Minecraft p0, long p1, int p2, kotlin.jvm.internal.DefaultConstructorMarker p3) {
+      if ((p2 & 1) != 0) {
+         Minecraft client = Minecraft.getInstance();
+         Intrinsics.checkNotNullExpressionValue(client, "getInstance(...)");
+         p0 = client;
+      }
+      if ((p2 & 2) != 0) {
+         p1 = 100L;
+      }
       this(p0, p1);
    }
 }

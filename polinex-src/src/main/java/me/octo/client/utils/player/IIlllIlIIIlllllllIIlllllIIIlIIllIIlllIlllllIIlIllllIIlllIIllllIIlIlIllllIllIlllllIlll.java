@@ -47,9 +47,9 @@ public final class IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIlll
    public final List<Entity> a(@NotNull List<? extends Class<? extends Entity>> var1, @NotNull List<String> var2) {
        List<Entity> var43 = null; // PX-FIX decl var43
       boolean var45 = false; // PX-FIX
-      Object var44 = null; // PX-FIX
+      Collection<?> var44;
       boolean var41 = false; // PX-FIX
-      Object var39 = null; // PX-FIX
+      Collection<?> var39;
       short var10001 = 6752;
       short var10002 = 30374;
       Intrinsics.checkNotNullParameter(var1, "mobClasses");
@@ -126,7 +126,7 @@ public final class IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIlll
                         break label117;
                      }
 
-                     if (((me.octo.client.PXDyn)var39).isEmpty()) {
+                     if (var39.isEmpty()) {
                         var41 = false;
                         break label141;
                      }
@@ -135,7 +135,7 @@ public final class IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIlll
                   var39 = var13;
                }
 
-               Iterator var15 = ((me.octo.client.PXDyn)var39).iterator();
+               Iterator var15 = ((Iterable<?>)var39).iterator();
 
                label109:
                while (true) {
@@ -203,7 +203,7 @@ public final class IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIlll
                         break label83;
                      }
 
-                     if (((me.octo.client.PXDyn)var44).isEmpty()) {
+                     if (var44.isEmpty()) {
                         var45 = false;
                         break label145;
                      }
@@ -212,7 +212,7 @@ public final class IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIlll
                   var44 = var29;
                }
 
-               Iterator var31 = ((me.octo.client.PXDyn)var44).iterator();
+               Iterator var31 = ((Iterable<?>)var44).iterator();
 
                label76:
                while (true) {
@@ -461,20 +461,11 @@ public final class IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIlll
          var10003 = -23927;
          Regex var5 = new Regex("\"url\"\\s*:\\s*\"http://textures\\.minecraft\\.net/texture/([a-f0-9]+)\"");
          if (var1 != null) {
-            MatchResult var9 = (var5).find( var3, 0);
+            MatchResult var9 = var5.find(var3, 0);
             if (var9 != null) {
-               Object var10 = var9.getGroupValues();
-               if (var1 != null) {
-                  if (var10 == null) {
-                     return null;
-                  }
-
-                  var10 = ((me.octo.client.PXDyn)var10).get(1);
-               }
-
-               String var11 = (String)var10;
-               if (var1 != null) {
-                  return var11;
+               List<String> var10 = var9.getGroupValues();
+               if (var10 != null) {
+                  return var10.get(1);
                }
             }
          }

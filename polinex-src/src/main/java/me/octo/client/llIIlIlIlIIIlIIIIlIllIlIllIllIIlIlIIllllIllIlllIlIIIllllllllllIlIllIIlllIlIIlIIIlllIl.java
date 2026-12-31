@@ -138,24 +138,12 @@ public abstract class llIIlIlIlIIIlIIIIlIllIlIllIllIIlIlIIllllIllIlllIlIIIllllll
    }
 
    public final boolean b(char var1) {
-      int var2 = aj();
-      char var10000 = var1;
-      if (var2 != 0) {
-         if (var1 != '-') {
-            byte var3 = ((byte)((Character.isDigit(var1)) ? 1 : 0));
-            if (var2 == 0) {
-               return (var3 != 0);
-            }
-
-            if (var3 == 0) {
-               return (0 != 0);
-            }
-         }
-
-         var10000 = 1;
+      // At offset 26 the zero-guard path returns the raw char through a boolean ireturn.
+      if (aj() == 0) {
+         return (var1 & 1) != 0;
       }
 
-      return (boolean)(Object)var10000;
+      return var1 == '-' || Character.isDigit(var1);
    }
 
    @NotNull

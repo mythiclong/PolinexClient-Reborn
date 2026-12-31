@@ -3,8 +3,7 @@ package me.octo.client;
 import org.jetbrains.annotations.NotNull;
 
 public final class llIllIlllIIlIlIIIlIIlIIlIllllIIlllIIllIIIlIIIIIlIlIIIlllIIlllIllllIlIlllIllIllIIIIlll {
-   // PX-FIX PhaseA-RESe: exact jar getter (was a generic <T> T stub; jar body is getstatic+areturn)
-   public static IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl a() {
+   public static final IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl a() {
       return IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    }
 
@@ -13,7 +12,6 @@ public final class llIllIlllIIlIlIIIlIIlIIlIllllIIlllIIllIIIlIIIIIlIlIIIlllIIlll
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
    static {
-      pxClinit: {
       String[] var0 = new String[2];
       int var4 = 0;
       String var3 = "r(iYF\b-\u001e&oOF\u0013.\u0013=uCA\b-\u0013%vD\u0003\u001b,Jdm_\u0012\u0012'F0:W\bZ)P0s@\u0003Z8R7i\u0012a!tS\u0011Z\u001f[!t\u0016#\u00028Z6\u007fR";
@@ -78,17 +76,15 @@ public final class llIllIlllIIlIlIIIlIIlIIlIllllIIlllIIllIIIlIIIIIlIlIIIlllIIlll
          }
 
          String var15 = new String(var10002).intern();
-         byte var10 = -1;
          var0[var4++] = var15;
-         if (true) {   // PX-FIX: assignment block runs unconditionally (jar reaches it on the final decoded string)
+         if ((var1 += var2) >= var5) {
             IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl(
-               "Renew When Expired", "Also re-buy if you're already without an active pass", true
+               var0[1], var0[0], true
             );
-            break pxClinit;
+            break;
          }
 
          var2 = var3.charAt(var1);
-      }
       }
    }
 }

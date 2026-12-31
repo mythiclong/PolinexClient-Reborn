@@ -1,18 +1,18 @@
-// PX-FIX PhaseA: jar-only nested type restored as SIGNATURE-ONLY STUB (round 12).
-// jar class: me.octo.client.lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll
 package me.octo.client;
 
 public final class lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll extends me.octo.client.lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII {
     private static java.lang.String[] f;
     private static java.lang.String[] g;
-     lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(java.lang.String[] p0) {
-        super(null, null, new java.lang.String[0]);
+    lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(java.lang.String[] p0) {
+        super("Preset", "Pick a common aspect ratio.", 1, p0);
     }
+
+    @Override
     public void C() {
        String var1 = me.octo.client.lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
        int var2 = this.z();
        if (var1 != null) {
-          me.octo.client.lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.a(var2 != 0);
+          me.octo.client.lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.a((var2 & 1) != 0);
           return;
        }
        if (var2 == 7) {
@@ -22,6 +22,7 @@ public final class lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlI
        me.octo.client.lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.b().b(me.octo.client.lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.d()[this.z()]);
        me.octo.client.lIllIIIIIlIllllllIllIlIllllllIIlllIIlIIIIllIlllIllIIIIIllIIlIIIIIlIIIlIlIlllIlIlIIIII.a(false);
     }
+
     private static String c(int n, int n2) {
         int n3 = (n ^ 0x6FA) & 0xFFFF;
         if (g[n3] == null) {

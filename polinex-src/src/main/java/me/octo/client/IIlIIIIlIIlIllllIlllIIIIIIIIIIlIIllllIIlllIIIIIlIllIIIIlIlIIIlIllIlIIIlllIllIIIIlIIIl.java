@@ -153,35 +153,53 @@ public abstract class IIlIIIIlIIlIllllIlllIIIIIIIIIIlIIllllIIlllIIIIIlIllIIIIlIl
    }
 
    public final void a(@NotNull RenderTarget param1) {
-      final boolean bl = lIlIlIllIIlIIlIIIIlIIlIIlIIIllIIIIllIllIIllIlllIIIlllIIIIIllIlllIIIIIIIlIIIIllIlIIlIl.f();
+      boolean var2 = lIlIlIllIIlIIlIIIIlIIlIIlIIIllIIIIllIllIIllIlllIIIlllIIIIIllIlllIIIIIIIlIIIIllIlIIlIl.f();
       Intrinsics.checkNotNullParameter(param1, "target");
-      if (this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) {
-         throw new IllegalArgumentException("Overlay shader " + this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl + " FBO color texture view is null");
-      }
-      this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = false;
-      this.e();
-      com.mojang.blaze3d.textures.GpuTextureView gpuTextureView = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.c().getColorTextureView();
-      final String string = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-      RenderPass renderPass = lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a(param1, new java.util.function.Supplier<String>() {
-         public String get() {
-            return "Overlay Shader " + string + " blit pass";
+      if (var2) {
+         if (!this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) {
+            return;
          }
-      }, (java.util.OptionalInt)null, (java.util.OptionalDouble)null, false, false, 30, (Object)null);
-      Throwable throwable = null;
+
+         this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = false;
+         this.e();
+      }
+
+      RenderTarget var7 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.c();
+      com.mojang.blaze3d.textures.GpuTextureView var3 = var7 == null ? null : var7.getColorTextureView();
+      AutoCloseable var4;
+      if (var2) {
+         if (var3 == null) {
+            throw new IllegalArgumentException("Overlay shader " + this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl + " FBO color texture view is null");
+         }
+
+         var4 = lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a(
+            param1, () -> a(this), null, null, false, false, 30, null
+         );
+      } else {
+         var4 = var3;
+      }
+
+      Throwable var5 = null;
       try {
-         renderPass.setPipeline(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
-         if (bl) {
-            RenderSystem.bindDefaultUniforms(renderPass);
+         RenderPass var6 = (RenderPass)var4;
+         var6.setPipeline(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
+         if (var2) {
+            if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) {
+               RenderSystem.bindDefaultUniforms(var6);
+            }
+
+            var6.bindTexture("InSampler", var3, this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI);
          }
-         renderPass.bindTexture("InSampler", gpuTextureView, this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI);
-         this.a(renderPass);
-         renderPass.draw(0, 3);
-      } catch (Throwable throwable2) {
-         throwable = throwable2;
-         throw throwable2;
+
+         this.a(var6);
+         var6.draw(0, 3);
+      } catch (Throwable var8) {
+         var5 = var8;
+         throw var8;
       } finally {
-         kotlin.jdk7.AutoCloseableKt.closeFinally(renderPass, throwable);
+         AutoCloseableKt.closeFinally(var4, var5);
       }
+
       this.f();
    }
 

@@ -6,12 +6,6 @@ import org.jetbrains.annotations.Nullable;
 
 public interface IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll
    extends IIIIIIIIIllIIlllIlIllIIllllIIllIIlllIlIIIIIllIllIlIlIlIIIIIIIIlIllIIIllIlIIIlIlllIllI {
-   public static <T> T b(Object p0, Object p1, Object p2, Object p3, Object p4) { return null; } // PX-FIX ovld
-
-   public static <T> T b(Object p0, Object p1, Object p2) { return null; } // PX-FIX ovld
-
-   public static <T> T b(Object p0, Object p1) { return null; } // PX-FIX ovld
-
    int a(@NotNull GuiGraphicsExtractor var1, int var2, int var3, int var4);
 
    default boolean b() {
@@ -40,12 +34,12 @@ public interface IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIl
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
       @Deprecated
       public static boolean a(@NotNull IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var0) {
-         return var0.b();
+         return IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll.a(var0);
       }
 
       @Deprecated
       public static boolean b(@NotNull IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var0) {
-         return var0.c();
+         return IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll.b(var0);
       }
 
       @Deprecated
@@ -53,7 +47,7 @@ public interface IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIl
       public static lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll c(
          @NotNull IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var0
       ) {
-         return var0.f();
+         return IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll.c(var0);
       }
 
       @Deprecated
@@ -61,23 +55,25 @@ public interface IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIl
       public static IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl d(
          @NotNull IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var0
       ) {
-         return var0.h();
+         return IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll.d(var0);
       }
    }
 
+   // Kotlin calls the interface default directly. The null branch preserves the JVM's receiver diagnostic.
+   // b(), c() and f() are constants in the original. Only h() calls the receiver's g().
    public static boolean a(IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var0) {
-      return var0.b();
+      return var0 == null ? var0.b() : true;
    }
 
    public static boolean b(IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var0) {
-      return var0.c();
+      return var0 == null ? var0.c() : false;
    }
 
    public static lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll c(IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var0) {
-      return var0.f();
+      return var0 == null ? var0.f() : null;
    }
 
    public static IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl d(IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var0) {
-      return var0.h();
+      return var0 == null ? var0.h() : var0.g();
    }
 }

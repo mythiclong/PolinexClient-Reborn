@@ -96,7 +96,7 @@ public record IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlI
 
    @Override
    public boolean equals(@Nullable Object var1) {
-      boolean var2 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.c();
+      boolean var2 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
       Object var10000 = this;
       if (!var2) {
          if (this == var1) {
@@ -537,18 +537,24 @@ while (true) {
       return e[var2];
    }
 
-   public static final IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl a(
+   public static IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl a(
       IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl var0,
       RenderPipeline var1, Map var2, Map var3, int var4, Object var5
    ) {
-      if ((var4 & 2) != 0) {
-         var2 = var0.b;
+      boolean var6 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
+      int var7 = var4 & 1;
+      if (!var6) {
+         if (var7 != 0) {
+            var1 = var0.a;
+         }
+         if ((var4 & 2) != 0) {
+            var2 = var0.b;
+         }
+         var7 = var4 & 4;
       }
-
-      if ((var4 & 4) != 0) {
+      if (var7 != 0) {
          var3 = var0.c;
       }
-
       return var0.a(var1, var2, var3);
    }
 }

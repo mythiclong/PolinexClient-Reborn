@@ -62,7 +62,6 @@ import me.octo.client.utils.lIIIIIlIIllIlIIIlIllIIlIIlllllIIIlIlllIlIllllIlIlIlI
 public final class lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll
    extends llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIIIIIIIIIIIlIlIl {
    public static me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll = null; // PX-FIX missing field (typed to WhenMappings)
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld
 
    @NotNull
    public static lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
@@ -129,12 +128,20 @@ public final class lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllI
    }
 
    private final lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl ag() {
-      String var1 = System.getProperty("os.name").toLowerCase(java.util.Locale.ROOT);
-      if (((CharSequence)var1).charAt(0) == 0) { throw null; }
-      if (kotlin.text.StringsKt.contains((CharSequence)var1, (CharSequence)"win", false)) { return llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl; }
-      if (kotlin.text.StringsKt.contains((CharSequence)var1, (CharSequence)"mac", false)) { return llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl; }
-      if (kotlin.text.StringsKt.contains((CharSequence)var1, (CharSequence)"darwin", false)) { return llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII; }
-      return llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      int[] guard = lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      String name = System.getProperty("os.name");
+      Intrinsics.checkNotNullExpressionValue(name, "getProperty(...)");
+      String lower = name.toLowerCase(java.util.Locale.ROOT);
+      Intrinsics.checkNotNullExpressionValue(lower, "toLowerCase(...)");
+      boolean windows = StringsKt.contains(lower, "win", false);
+      if (guard != null) {
+         return windows ? lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl : lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      }
+      if (windows) {
+         return lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      }
+      return StringsKt.contains(lower, "mac", false) || StringsKt.contains(lower, "darwin", false)
+         ? lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl : lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
    }
 
    public void aB() {
@@ -143,24 +150,23 @@ public final class lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllI
       this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = false;
       if (var1 == null) {
          if (this.ag() == me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) {
-            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("cClipping: macOS is not supported due to Apple's privacy restrictions.");
-            c(this, false, 1, null);
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("§cClipping: macOS is not supported due to Apple's privacy restrictions.");
+            this.c(false);
             return;
          }
       }
       this.as();
-      com.mojang.blaze3d.platform.Window var2 = null;
+      com.mojang.blaze3d.platform.Window var2;
       try {
          var2 = net.minecraft.client.Minecraft.getInstance().getWindow();
       } catch (Throwable var4) {
+         var2 = null;
       }
-      if (var1 == null) {
-         if (var2 == null || var2.handle() == 0L) {
-            this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = true;
-         }
+      if (var1 == null && (var2 == null || var2.handle() == 0L)) {
+         this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = true;
          return;
       }
-      a(this, false, 1, (Object)null);
+      a(this, false, 1, null);
    }
 
    public void aC() {
@@ -172,476 +178,106 @@ public final class lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllI
 
    @SubscribeEvent
    public final void a(@NotNull me.octo.client.events.impl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll param1) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b ()[I
-      // 003: aload 1
-      // 004: sipush 23530
-      // 007: sipush 3079
-      // 00a: pop2
-      // 00b: ldc_w "event"
-      // 00e: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 011: astore 2
-      // 012: aload 0
-      // 013: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI Z
-      // 016: aload 2
-      // 017: ifnonnull 02f
-      // 01a: ifeq 032
-      // 01d: goto 024
-      // 020: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 023: athrow
-      // 024: aload 0
-      // 025: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll Z
-      // 028: goto 02f
-      // 02b: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 02e: athrow
-      // 02f: ifeq 033
-      // 032: return
-      // 033: invokestatic java/lang/System.nanoTime ()J
-      // 036: lstore 3
-      // 037: ldc2_w 1000000000
-      // 03a: invokestatic me/octo/client/IllIllllIIIIIIIIIllllIIlIlIlIlIIIIlIIllIlIlIlIIIllllIlIIIIIlIIlIIIlIIlIIlIlIllllIlIll.b ()Lme/octo/client/IllIllllIIIIIIIIIllllIIlIlIlIlIIIIlIIllIlIlIlIIIllllIlIIIIIlIIlIIIlIIlIIlIlIllllIlIll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 03d: invokevirtual me/octo/client/IllIllllIIIIIIIIIllllIIlIlIlIlIIIIlIIllIlIlIlIIIllllIlIIIIIlIIlIIIlIIlIIlIlIllllIlIll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.O ()I
-      // 040: i2l
-      // 041: ldiv
-      // 042: lstore 5
-      // 044: aload 2
-      // 045: ifnonnull 065
-      // 048: lload 3
-      // 049: aload 0
-      // 04a: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll J
-      // 04d: lsub
-      // 04e: lload 5
-      // 050: lcmp
-      // 051: ifge 060
-      // 054: goto 05b
-      // 057: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 05a: athrow
-      // 05b: return
-      // 05c: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 05f: athrow
-      // 060: aload 0
-      // 061: lload 3
-      // 062: putfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll J
-      // 065: invokestatic net/minecraft/client/Minecraft.getInstance ()Lnet/minecraft/client/Minecraft;
-      // 068: dup
-      // 069: sipush 23268
-      // 06c: sipush 1950
-      // 06f: pop2
-      // 070: ldc_w "getInstance(...)"
-      // 073: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 076: astore 7
-      // 078: aload 2
-      // 079: ifnonnull 094
-      // 07c: aload 7
-      // 07e: invokevirtual net/minecraft/client/Minecraft.getMainRenderTarget ()Lcom/mojang/blaze3d/pipeline/RenderTarget;
-      // 081: dup
-      // 082: ifnonnull 095
-      // 085: goto 08c
-      // 088: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 08b: athrow
-      // 08c: pop
-      // 08d: goto 094
-      // 090: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 093: athrow
-      // 094: return
-      // 095: astore 8
-      // 097: aload 8
-      // 099: getfield com/mojang/blaze3d/pipeline/RenderTarget.width I
-      // 09c: istore 9
-      // 09e: aload 8
-      // 0a0: getfield com/mojang/blaze3d/pipeline/RenderTarget.height I
-      // 0a3: istore 10
-      // 0a5: iload 9
-      // 0a7: aload 2
-      // 0a8: ifnonnull 0b7
-      // 0ab: ifle 0c5
-      // 0ae: goto 0b5
-      // 0b1: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0b4: athrow
-      // 0b5: iload 10
-      // 0b7: aload 2
-      // 0b8: ifnonnull 0c8
-      // 0bb: ifgt 0c6
-      // 0be: goto 0c5
-      // 0c1: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0c4: athrow
-      // 0c5: return
-      // 0c6: iload 9
-      // 0c8: aload 0
-      // 0c9: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl I
-      // 0cc: aload 2
-      // 0cd: ifnonnull 100
-      // 0d0: if_icmpne 0f5
-      // 0d3: goto 0da
-      // 0d6: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0d9: athrow
-      // 0da: iload 10
-      // 0dc: aload 0
-      // 0dd: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI I
-      // 0e0: aload 2
-      // 0e1: ifnonnull 100
-      // 0e4: goto 0eb
-      // 0e7: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0ea: athrow
-      // 0eb: if_icmpeq 127
-      // 0ee: goto 0f5
-      // 0f1: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0f4: athrow
-      // 0f5: iload 9
-      // 0f7: iload 10
-      // 0f9: goto 100
-      // 0fc: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0ff: athrow
-      // 100: sipush 23244
-      // 103: sipush -31903
-      // 106: pop2
-      // 107: ldc_w "Clipping: Framebuffer resized to "
-      // 10a: dup_x2
-      // 10b: pop
-      // 10c: ldc_w "x"
-      // 10f: swap
-      // 110: sipush 23215
-      // 113: sipush 23337
-      // 116: pop2
-      // 117: ldc_w ", restarting capture"
-      // 11a: invokedynamic makeConcatWithConstants (Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001\u0001\u0001" ]
-      // 11f: invokestatic me/octo/client/utils/lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d (Ljava/lang/String;)V
-      // 122: aload 0
-      // 123: invokespecial me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.aN ()V
-      // 126: return
-      // 127: aload 8
-      // 129: invokevirtual com/mojang/blaze3d/pipeline/RenderTarget.getColorTexture ()Lcom/mojang/blaze3d/textures/GpuTexture;
-      // 12c: astore 11
-      // 12e: aload 11
-      // 130: instanceof com/mojang/blaze3d/opengl/GlTexture
-      // 133: aload 2
-      // 134: ifnonnull 148
-      // 137: ifne 142
-      // 13a: goto 141
-      // 13d: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 140: athrow
-      // 141: return
-      // 142: ldc_w 32873
-      // 145: invokestatic org/lwjgl/opengl/GL11.glGetInteger (I)I
-      // 148: istore 12
-      // 14a: sipush 3553
-      // 14d: aload 11
-      // 14f: checkcast com/mojang/blaze3d/opengl/GlTexture
-      // 152: invokevirtual com/mojang/blaze3d/opengl/GlTexture.glId ()I
-      // 155: invokestatic org/lwjgl/opengl/GL11.glBindTexture (II)V
-      // 158: sipush 3553
-      // 15b: bipush 0
-      // 15c: sipush 4096
-      // 15f: invokestatic org/lwjgl/opengl/GL11.glGetTexLevelParameteri (III)I
-      // 162: istore 13
-      // 164: sipush 3553
-      // 167: bipush 0
-      // 168: sipush 4097
-      // 16b: invokestatic org/lwjgl/opengl/GL11.glGetTexLevelParameteri (III)I
-      // 16e: istore 14
-      // 170: iload 13
-      // 172: iload 9
-      // 174: aload 2
-      // 175: ifnonnull 1a7
-      // 178: if_icmpne 19b
-      // 17b: goto 182
-      // 17e: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 181: athrow
-      // 182: iload 14
-      // 184: iload 10
-      // 186: aload 2
-      // 187: ifnonnull 1b1
-      // 18a: goto 191
-      // 18d: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 190: athrow
-      // 191: if_icmpeq 1ab
-      // 194: goto 19b
-      // 197: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 19a: athrow
-      // 19b: sipush 3553
-      // 19e: iload 12
-      // 1a0: goto 1a7
-      // 1a3: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1a6: athrow
-      // 1a7: invokestatic org/lwjgl/opengl/GL11.glBindTexture (II)V
-      // 1aa: return
-      // 1ab: iload 9
-      // 1ad: iload 10
-      // 1af: imul
-      // 1b0: bipush 4
-      // 1b1: imul
-      // 1b2: istore 15
-      // 1b4: nop
-      // 1b5: aload 0
-      // 1b6: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll [I
-      // 1b9: astore 16
-      // 1bb: aload 16
-      // 1bd: aload 2
-      // 1be: ifnonnull 20d
-      // 1c1: ifnull 20b
-      // 1c4: goto 1cb
-      // 1c7: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1ca: athrow
-      // 1cb: aload 0
-      // 1cc: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI I
-      // 1cf: iload 15
-      // 1d1: aload 2
-      // 1d2: ifnonnull 207
-      // 1d5: goto 1dc
-      // 1d8: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1db: athrow
-      // 1dc: if_icmpeq 20b
-      // 1df: goto 1e6
-      // 1e2: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1e5: athrow
-      // 1e6: aload 16
-      // 1e8: invokestatic org/lwjgl/opengl/GL15.glDeleteBuffers ([I)V
-      // 1eb: aload 0
-      // 1ec: aconst_null
-      // 1ed: putfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll [I
-      // 1f0: aload 0
-      // 1f1: bipush 0
-      // 1f2: putfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll Z
-      // 1f5: aload 0
-      // 1f6: bipush 0
-      // 1f7: putfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI I
-      // 1fa: nop
-      // 1fb: ldc_w 35051
-      // 1fe: bipush 0
-      // 1ff: invokestatic org/lwjgl/opengl/GL15.glBindBuffer (II)V
-      // 202: sipush 3553
-      // 205: iload 12
-      // 207: invokestatic org/lwjgl/opengl/GL11.glBindTexture (II)V
-      // 20a: return
-      // 20b: aload 16
-      // 20d: aload 2
-      // 20e: ifnonnull 227
-      // 211: ifnonnull 282
-      // 214: goto 21b
-      // 217: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 21a: athrow
-      // 21b: bipush 2
-      // 21c: newarray 10
-      // 21e: astore 16
-      // 220: aload 16
-      // 222: invokestatic org/lwjgl/opengl/GL15.glGenBuffers ([I)V
-      // 225: aload 16
-      // 227: astore 17
-      // 229: bipush 0
-      // 22a: istore 18
-      // 22c: aload 17
-      // 22e: arraylength
-      // 22f: istore 19
-      // 231: iload 18
-      // 233: iload 19
-      // 235: if_icmpge 265
-      // 238: aload 17
-      // 23a: iload 18
-      // 23c: iaload
-      // 23d: istore 20
-      // 23f: ldc_w 35051
-      // 242: iload 20
-      // 244: invokestatic org/lwjgl/opengl/GL15.glBindBuffer (II)V
-      // 247: ldc_w 35051
-      // 24a: iload 15
-      // 24c: i2l
-      // 24d: ldc_w 35041
-      // 250: invokestatic org/lwjgl/opengl/GL15.glBufferData (IJI)V
-      // 253: iinc 18 1
-      // 256: aload 2
-      // 257: ifnonnull 27d
-      // 25a: aload 2
-      // 25b: ifnull 231
-      // 25e: goto 265
-      // 261: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 264: athrow
-      // 265: ldc_w 35051
-      // 268: bipush 0
-      // 269: invokestatic org/lwjgl/opengl/GL15.glBindBuffer (II)V
-      // 26c: aload 0
-      // 26d: aload 16
-      // 26f: putfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll [I
-      // 272: aload 0
-      // 273: iload 15
-      // 275: putfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI I
-      // 278: aload 0
-      // 279: bipush 0
-      // 27a: putfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII I
-      // 27d: aload 0
-      // 27e: bipush 0
-      // 27f: putfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll Z
-      // 282: sipush 3333
-      // 285: bipush 1
-      // 286: invokestatic org/lwjgl/opengl/GL11.glPixelStorei (II)V
-      // 289: sipush 3330
-      // 28c: bipush 0
-      // 28d: invokestatic org/lwjgl/opengl/GL11.glPixelStorei (II)V
-      // 290: sipush 3331
-      // 293: bipush 0
-      // 294: invokestatic org/lwjgl/opengl/GL11.glPixelStorei (II)V
-      // 297: sipush 3332
-      // 29a: bipush 0
-      // 29b: invokestatic org/lwjgl/opengl/GL11.glPixelStorei (II)V
-      // 29e: ldc_w 35051
-      // 2a1: aload 16
-      // 2a3: aload 0
-      // 2a4: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII I
-      // 2a7: iaload
-      // 2a8: invokestatic org/lwjgl/opengl/GL15.glBindBuffer (II)V
-      // 2ab: sipush 3553
-      // 2ae: bipush 0
-      // 2af: ldc_w 32993
-      // 2b2: sipush 5121
-      // 2b5: lconst_0
-      // 2b6: invokestatic org/lwjgl/opengl/GL11.glGetTexImage (IIIIJ)V
-      // 2b9: aload 0
-      // 2ba: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll Z
-      // 2bd: aload 2
-      // 2be: ifnonnull 3ad
-      // 2c1: ifeq 394
-      // 2c4: goto 2cb
-      // 2c7: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 2ca: athrow
-      // 2cb: ldc_w 35051
-      // 2ce: aload 16
-      // 2d0: bipush 1
-      // 2d1: aload 0
-      // 2d2: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII I
-      // 2d5: isub
-      // 2d6: iaload
-      // 2d7: invokestatic org/lwjgl/opengl/GL15.glBindBuffer (II)V
-      // 2da: ldc_w 35051
-      // 2dd: ldc_w 35000
-      // 2e0: iload 15
-      // 2e2: i2l
-      // 2e3: aconst_null
-      // 2e4: invokestatic org/lwjgl/opengl/GL15.glMapBuffer (IIJLjava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
-      // 2e7: astore 17
-      // 2e9: aload 2
-      // 2ea: ifnonnull 3b2
-      // 2ed: aload 17
-      // 2ef: ifnull 394
-      // 2f2: goto 2f9
-      // 2f5: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 2f8: athrow
-      // 2f9: aload 0
-      // 2fa: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl Ljava/util/concurrent/LinkedBlockingQueue;
-      // 2fd: invokevirtual java/util/concurrent/LinkedBlockingQueue.poll ()Ljava/lang/Object;
-      // 300: checkcast [B
-      // 303: dup
-      // 304: ifnull 347
-      // 307: goto 30e
-      // 30a: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 30d: athrow
-      // 30e: astore 21
-      // 310: aload 21
-      // 312: astore 22
-      // 314: bipush 0
-      // 315: istore 23
-      // 317: aload 22
-      // 319: arraylength
-      // 31a: aload 2
-      // 31b: ifnonnull 332
-      // 31e: iload 15
-      // 320: if_icmpne 335
-      // 323: goto 32a
-      // 326: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 329: athrow
-      // 32a: bipush 1
-      // 32b: goto 332
-      // 32e: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 331: athrow
-      // 332: goto 336
-      // 335: bipush 0
-      // 336: ifeq 342
-      // 339: aload 21
-      // 33b: goto 343
-      // 33e: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 341: athrow
-      // 342: aconst_null
-      // 343: dup
-      // 344: ifnonnull 353
-      // 347: pop
-      // 348: iload 15
-      // 34a: newarray 8
-      // 34c: goto 353
-      // 34f: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 352: athrow
-      // 353: astore 18
-      // 355: aload 17
-      // 357: aload 18
-      // 359: invokevirtual java/nio/ByteBuffer.get ([B)Ljava/nio/ByteBuffer;
-      // 35c: pop
-      // 35d: ldc_w 35051
-      // 360: invokestatic org/lwjgl/opengl/GL15.glUnmapBuffer (I)Z
-      // 363: pop
-      // 364: aload 0
-      // 365: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll Ljava/util/concurrent/LinkedBlockingQueue;
-      // 368: new me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll
-      // 36b: dup
-      // 36c: aload 18
-      // 36e: lload 3
-      // 36f: invokespecial me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.<init> ([BJ)V
-      // 372: invokevirtual java/util/concurrent/LinkedBlockingQueue.offer (Ljava/lang/Object;)Z
-      // 375: aload 2
-      // 376: ifnonnull 3ad
-      // 379: ifne 394
-      // 37c: goto 383
-      // 37f: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 382: athrow
-      // 383: aload 0
-      // 384: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl Ljava/util/concurrent/LinkedBlockingQueue;
-      // 387: aload 18
-      // 389: invokevirtual java/util/concurrent/LinkedBlockingQueue.offer (Ljava/lang/Object;)Z
-      // 38c: pop
-      // 38d: goto 394
-      // 390: invokestatic me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 393: athrow
-      // 394: aload 0
-      // 395: bipush 1
-      // 396: aload 0
-      // 397: getfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII I
-      // 39a: isub
-      // 39b: putfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII I
-      // 39e: aload 0
-      // 39f: bipush 1
-      // 3a0: putfield me/octo/client/lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll Z
-      // 3a3: ldc_w 35051
-      // 3a6: bipush 0
-      // 3a7: invokestatic org/lwjgl/opengl/GL15.glBindBuffer (II)V
-      // 3aa: sipush 3553
-      // 3ad: iload 12
-      // 3af: invokestatic org/lwjgl/opengl/GL11.glBindTexture (II)V
-      // 3b2: goto 3f2
-      // 3b5: astore 16
-      // 3b7: aload 16
-      // 3b9: sipush 23228
-      // 3bc: sipush -16366
-      // 3bf: pop2
-      // 3c0: ldc_w "Clipping: Failed to read framebuffer: "
-      // 3c3: swap
-      // 3c4: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 3c9: invokestatic me/octo/client/utils/lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b (Ljava/lang/String;)V
-      // 3cc: ldc_w 35051
-      // 3cf: bipush 0
-      // 3d0: invokestatic org/lwjgl/opengl/GL15.glBindBuffer (II)V
-      // 3d3: sipush 3553
-      // 3d6: iload 12
-      // 3d8: invokestatic org/lwjgl/opengl/GL11.glBindTexture (II)V
-      // 3db: goto 3f2
-      // 3de: astore 16
-      // 3e0: ldc_w 35051
-      // 3e3: bipush 0
-      // 3e4: invokestatic org/lwjgl/opengl/GL15.glBindBuffer (II)V
-      // 3e7: sipush 3553
-      // 3ea: iload 12
-      // 3ec: invokestatic org/lwjgl/opengl/GL11.glBindTexture (II)V
-      // 3ef: aload 16
-      // 3f1: athrow
-      // 3f2: return
+      int[] guard = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      Intrinsics.checkNotNullParameter(param1, "event");
+      if (guard == null ? !this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI || this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll : this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI) {
+         return;
+      }
+
+      long now = System.nanoTime();
+      long interval = 1000000000L / (long)IllIllllIIIIIIIIIllllIIlIlIlIlIIIIlIIllIlIlIlIIIllllIlIIIIIlIIlIIIlIIlIIlIlIllllIlIll.b().O();
+      if (guard == null) {
+         if (now - this.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll < interval) {
+            return;
+         }
+         this.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll = now;
+      }
+
+      Minecraft client = Minecraft.getInstance();
+      Intrinsics.checkNotNullExpressionValue(client, "getInstance(...)");
+      if (guard != null) {
+         return;
+      }
+      RenderTarget target = client.getMainRenderTarget();
+      if (target == null) {
+         return;
+      }
+      int width = target.width;
+      int height = target.height;
+      if (width <= 0 || height <= 0) {
+         return;
+      }
+      if (width != this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl || height != this.llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI) {
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("Clipping: Framebuffer resized to " + width + "x" + height + ", restarting capture");
+         this.aN();
+         return;
+      }
+      if (!(target.getColorTexture() instanceof GlTexture texture)) {
+         return;
+      }
+
+      int savedTexture = GL11.glGetInteger(32873);
+      GL11.glBindTexture(3553, texture.glId());
+      int textureWidth = GL11.glGetTexLevelParameteri(3553, 0, 4096);
+      int textureHeight = GL11.glGetTexLevelParameteri(3553, 0, 4097);
+      if (textureWidth != width || textureHeight != height) {
+         GL11.glBindTexture(3553, savedTexture);
+         return;
+      }
+
+      int size = width * height * 4;
+      try {
+         int[] buffers = this.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll;
+         if (buffers != null && this.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI != size) {
+            GL15.glDeleteBuffers(buffers);
+            this.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = null;
+            this.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll = false;
+            this.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI = 0;
+            return;
+         }
+         if (buffers == null) {
+            buffers = new int[2];
+            GL15.glGenBuffers(buffers);
+            for (int buffer : buffers) {
+               GL15.glBindBuffer(35051, buffer);
+               GL15.glBufferData(35051, (long)size, 35041);
+            }
+            GL15.glBindBuffer(35051, 0);
+            this.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = buffers;
+            this.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI = size;
+            this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = 0;
+            this.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll = false;
+         }
+
+         GL11.glPixelStorei(3333, 1);
+         GL11.glPixelStorei(3330, 0);
+         GL11.glPixelStorei(3331, 0);
+         GL11.glPixelStorei(3332, 0);
+         GL15.glBindBuffer(35051, buffers[this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII]);
+         GL11.glGetTexImage(3553, 0, 32993, 5121, 0L);
+         if (this.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll) {
+            GL15.glBindBuffer(35051, buffers[1 - this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII]);
+            java.nio.ByteBuffer data = GL15.glMapBuffer(35051, 35000, (long)size, null);
+            if (data != null) {
+               byte[] bytes = this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.poll();
+               if (bytes == null || bytes.length != size) {
+                  bytes = new byte[size];
+               }
+               data.get(bytes);
+               GL15.glUnmapBuffer(35051);
+               if (!this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll.offer(new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(bytes, now))) {
+                  this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.offer(bytes);
+               }
+            }
+         }
+         this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = 1 - this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII;
+         this.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll = true;
+      } catch (Exception failure) {
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Clipping: Failed to read framebuffer: " + failure);
+      } finally {
+         GL15.glBindBuffer(35051, 0);
+         GL11.glBindTexture(3553, savedTexture);
+      }
    }
 
    @SubscribeEvent
@@ -852,7 +488,11 @@ public final class lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllI
    }
 
    public static void a(lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll param0, boolean param1, int param2, Object param3) {
-      if ((param2 & 1) != 0) {
+      int[] var4 = me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      int var5 = param2 & 1;
+      if (var4 != null) {
+         param1 = var5 != 0;
+      } else if (var5 != 0) {
          param1 = false;
       }
 
@@ -1315,17 +955,13 @@ public final class lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllI
    }
 
    private final void aM() {
-      long var1 = 1000000000L / (Long)((me.octo.client.PXDyn)(Object)(IllIllllIIIIIIIIIllllIIlIlIlIlIIIIlIIllIlIlIlIIIllllIlIIIIIlIIlIIIlIIlIIlIlIllllIlIll.b())).O();
-      Runnable var10003 = null;
-      short var10004 = 23122;
-      short var10005 = -32437;
-      Thread var3 = new Thread(var10003, "Clipping-FrameWriter");
-      boolean var5 = false;
-      var3.setDaemon(true);
-      this.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll = var3;
-      Thread var10000 = this.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll;
-      Intrinsics.checkNotNull(this.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll);
-      var10000.start();
+      long interval = 1000000000L / (long)IllIllllIIIIIIIIIllllIIlIlIlIlIIIIlIIllIlIlIlIIIllllIlIIIIIlIIlIIIlIIlIIlIlIllllIlIll.b().O();
+      Thread writer = new Thread(() -> a(this, interval), "Clipping-FrameWriter");
+      writer.setDaemon(true);
+      this.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll = writer;
+      Thread assigned = this.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll;
+      Intrinsics.checkNotNull(assigned);
+      assigned.start();
    }
 
     private final void aN() {
@@ -1516,15 +1152,17 @@ public final class lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllI
    }
 
    public final void a(int var1) {
-      a(String.valueOf(this), var1, false, null, 6, null);
+      a(this, var1, false, null, 6, null);
    }
 
    public static CompletableFuture a(lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll param0, int param1, boolean param2, String param3, int param4, Object param5) {
-      if ((param4 & 2) != 0) {
-         param2 = true;
+      int[] var6 = me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      int var7 = param4 & 2;
+      if (var6 == null) {
+         if (var7 != 0) param2 = true;
+         var7 = param4 & 4;
       }
-
-      if ((param4 & 4) != 0) {
+      if (var7 != 0) {
          param3 = "clip";
       }
 
@@ -2885,7 +2523,7 @@ public final class lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllI
       super.a(var1);
       var10001 = 23532;
       var10002 = -739;
-      var1.a("consentPromptShown", this.lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI);
+      var1.a("consentPromptShown", Boolean.valueOf(this.lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI));
    }
 
    public void b(@NotNull llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll var1) {
@@ -2896,7 +2534,7 @@ public final class lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllI
       var10002 = 23103;
       short var10003 = 20699;
       this.lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI =
-         var1.a("consentPromptShown", false);
+         llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll.a(var1, "consentPromptShown", false, 2, null);
    }
 
    private static final boolean a(long param0, File param2) {
@@ -2968,63 +2606,90 @@ public final class lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllI
    }
 
    private static final boolean a(lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll param0, byte[] param1) {
-      int[] var2 = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
-      if (var2 != null) {
-         try {
-            OutputStream var3 = param0.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.getOutputStream();
-            var3.write(param1);
-            var3.flush();
-            return true;
-         } catch (Exception var4) {
+      int[] guard = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      try {
+         if (guard != null) {
             return false;
          }
+         Process current = param0.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
+         if (current == null) {
+            return false;
+         }
+         OutputStream stream = current.getOutputStream();
+         if (stream == null) {
+            return false;
+         }
+         stream.write(param1);
+         stream.flush();
+         return true;
+      } catch (Exception failure) {
+         // Original handler 63 returns false so the caller recycles both arrays.
+         return false;
       }
-      return false;
    }
 
    private static final void a(lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll param0, long param1) {
-      me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
-      java.lang.Object var3 = null;
-      me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var4 = null;
-      java.lang.Long var5 = null;
-      while (param0.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI
-            || ((java.util.Collection) param0.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll).isEmpty()) {
-         me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var8 = null;
+      int[] guard = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll previous = null;
+      Long deadline = null;
+      while (true) {
+         boolean active = param0.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI;
+         if (guard == null) {
+            if (!active && param0.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll.isEmpty()) {
+               break;
+            }
+         } else {
+            // The non-null guard branches from offset 30 back to 14 with isEmpty() on the stack.
+            while (!active) {
+               active = param0.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll.isEmpty();
+            }
+         }
+
+         llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll frame;
          try {
-            var8 = (me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll) param0.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll.poll(100L, java.util.concurrent.TimeUnit.MILLISECONDS);
-         } catch (java.lang.InterruptedException var9) {
+            frame = param0.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll.poll(100L, TimeUnit.MILLISECONDS);
+         } catch (InterruptedException interrupted) {
             break;
          }
-
-         if (var8 == null) {
+         if (frame == null) {
+            continue;
+         }
+         if (guard != null) {
+            deadline = previous.b();
+         } else if (previous == null) {
+            previous = frame;
+            deadline = frame.b();
             continue;
          }
 
-         me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var6 = var8;
-         me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var7 = var4;
-         if (var7 != null) {
-            var4 = var6;
-            var5 = java.lang.Long.valueOf(var6.b());
+         long next = deadline != null ? deadline : previous.b();
+         boolean recycle = true;
+         while (next <= frame.b()) {
+            boolean written = a(param0, previous.a());
+            if (guard != null) {
+               recycle = false;
+               break;
+            }
+            if (!written) {
+               param0.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.offer(previous.a());
+               param0.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.offer(frame.a());
+               return;
+            }
+            next += param1;
          }
-
-         long var10 = var5 != null ? var5.longValue() : var7.b();
-         if (var10 > var6.b()) {
-            var10 += param1;
-            param0.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.offer(var7.a());
-            var4 = var6;
-            var5 = java.lang.Long.valueOf(var10);
-            continue;
+         if (recycle) {
+            param0.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.offer(previous.a());
          }
-
-         a(param0, var7.a());
-         param0.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.offer(var7.a());
-         param0.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.offer(var6.a());
-         return;
+         previous = frame;
+         deadline = next;
+         if (guard != null) {
+            break;
+         }
       }
 
-      if (var4 != null) {
-         a(param0, var4.a());
-         param0.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.offer(var4.a());
+      if (previous != null) {
+         a(param0, previous.a());
+         param0.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.offer(previous.a());
       }
    }
 
@@ -4287,16 +3952,16 @@ public final class lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllI
          }
 
          MatchResult var5 = var7;
-         var10000 = (int[])(Object)var5;
+         Object var10 = var5;
          if (var2 == null) {
             if (var5 == null) {
                return StringsKt.toIntOrNull(var3);
             }
 
-            var10000 = (int[])(Object)(var5.getGroupValues().get(1));
+            var10 = var5.getGroupValues().get(1);
          }
 
-         return StringsKt.toIntOrNull((String)(Object)var10000);
+         return StringsKt.toIntOrNull((String)var10);
       }
 
       public static void b(int[] var0) {

@@ -10,7 +10,6 @@ import org.lwjgl.opengl.GL30;
 import org.lwjgl.system.MemoryUtil;
 
 public final class IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllIIIIIIlIIllIllIIlIllIllIll {
-    public static <T> T a(Object p0, Object p1) { return null; } // PX-FIX mr3
    @NotNull
    public static IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllIIIIIIlIIllIllIIlIllIllIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private static int lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
@@ -205,7 +204,7 @@ public final class IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllII
          IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = var2;
          IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = GL11.glGenTextures();
          GL11.glBindTexture(3553, IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI);
-         GL11.glTexImage2D(3553,  0,  6408,  var1,  var2,  0,  6408,  5121, (float [])null);;
+         GL11.glTexImage2D(3553, 0, 6408, var1, var2, 0, 6408, 5121, (ByteBuffer)null);
          GL11.glTexParameteri(3553, 10241, 9729);
          GL11.glTexParameteri(3553, 10240, 9729);
          GL11.glBindTexture(3553, 0);
@@ -232,7 +231,7 @@ public final class IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllII
 
    @Nullable
    public final ByteBuffer a(float var1, float var2, float var3, @NotNull float[] var4, @NotNull float[] var5, @NotNull float[] var6, @NotNull float[] var7) {
-      Object var27 = null; // PX-FIX
+      int var27;
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = d();
       short var10002 = 32121;
       short var10003 = 31343;
@@ -249,7 +248,7 @@ public final class IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllII
       Intrinsics.checkNotNullParameter(var7, "color4");
       int var24 =(( IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) ? 1 : 0);
       if (var8 == null) {
-         if (!IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) {
+         if (var24 == 0) {
             this.b();
          }
 
@@ -283,16 +282,16 @@ public final class IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllII
             int var15 = var9 * var10 * 4;
             ByteBuffer var25 = llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
             if (var8 == null) {
-               if (llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI != null) {
+               if (var25 != null) {
                   ByteBuffer var26 = llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-                  Intrinsics.checkNotNull(llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
+                  Intrinsics.checkNotNull(var26);
                   var27 = var26.capacity();
                   var10001 = var15;
                   if (var8 != null) {
                      break label87;
                   }
 
-                  if ((Boolean)var27 == ((var15 == 0))) {
+                  if (var27 == var15) {
                      break label93;
                   }
                }
@@ -314,7 +313,7 @@ public final class IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllII
          var10001 = 0;
       }
 
-      GL11.glViewport((Integer)var27, var10001, var9, var10);
+      GL11.glViewport(var27, var10001, var9, var10);
       GL11.glClearColor(0.0F, 0.0F, 0.0F, 1.0F);
       GL11.glClear(16384);
       GL11.glDisable(2929);
@@ -388,18 +387,18 @@ public final class IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllII
          GL11.glDrawArrays(5, 0, 4);
          GL30.glBindVertexArray(var13);
          ByteBuffer var29 = llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-         Intrinsics.checkNotNull(llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
+         Intrinsics.checkNotNull(var29);
          var29.position(0);
          ByteBuffer var30 = llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-         Intrinsics.checkNotNull(llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
+         Intrinsics.checkNotNull(var30);
          ByteBuffer var41 = llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-         Intrinsics.checkNotNull(llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
+         Intrinsics.checkNotNull(var41);
          var30.limit(var41.capacity());
          ByteBuffer var10006 = llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-         Intrinsics.checkNotNull(llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
+         Intrinsics.checkNotNull(var10006);
          GL11.glReadPixels(0, 0, var9, var10, 6408, 5121, var10006);
          ByteBuffer var31 = llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-         Intrinsics.checkNotNull(llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
+         Intrinsics.checkNotNull(var31);
          var31.position(0);
          GL20.glUseProgram(var12);
          GL30.glBindFramebuffer(36160, var11);

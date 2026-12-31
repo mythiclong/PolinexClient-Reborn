@@ -7,109 +7,58 @@ import org.jetbrains.annotations.NotNull;
 
 public final class lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl
    implements IllIIIIlIIIIIllllIlIIllIIllllIIIIlllIllIllllIIlIIlIIIIlIlIIlIIlIIlIIIlllIIllllllIIlIl {
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, Object p1, float p2, float p3, Object p4, float p5) { return null; 
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, Object p1, float p2, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlII
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, String p1, boolean p2, float p3, int p4, Object p5) { return null; 
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, float p1, Object p2, float p3, float p4, Object p5) { return null; 
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, float p1, Object p2, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlII
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, float p1, float p2, Object p3, float p4, float p5) { return null; }
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8, Object p9, Object p10, Object p11) { return null; } // PX-FIX ovld
-
    private static String[] b;
    private static String[] c;
 
    @Override
    public void a(@NotNull lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI var1) {
-      Object var11 = null; // PX-FIX
-      Object var10 = null; // PX-FIX
-      int[] var10000 = IIIIlIlIlllllIlllIllIIIIllllllIllllIlIlIllllIlIIlIlIIIlIlIllIIlllIIIIlIIIIIlIIIllIIll.c();
-      short var10002 = 30096;
-      short var10003 = 22321;
+      int[] var2 = IIIIlIlIlllllIlllIllIIIIllllllIllllIlIlIllllIlIIlIlIIIlIlIllIIlllIIIIlIIIIIlIIIllIIll.c();
       Intrinsics.checkNotNullParameter(var1, "context");
-      int[] var2 = var10000;
       List var3 = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(
-         me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI);
-      if (!var3.isEmpty()) {
-         me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var9 = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .n();
-         if (var9 != null) {
-            me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var4 = var9;
-            BlockPos var5 = (BlockPos)var3.get(var1.a(0, var3.size()));
-            boolean var6 = var1.a();
-            if (var2 == null) {
-               if (var6) {
-                  var1.p();
-               }
+         me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, 0, 1, null);
+      if (var3.isEmpty()) {
+         return;
+      }
 
-               try {
-                  var1.a((long)150 + var1.a(0, 50));
-               }
-               catch (InterruptedException interruptedException) {
-                  throw new RuntimeException(interruptedException);
-               }
+      me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var4 = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.n();
+      if (var4 == null) {
+         return;
+      }
+      BlockPos var5 = (BlockPos)var3.get(var1.a(0, var3.size()));
+      boolean var6 = var1.a();
+      try {
+         if (var2 == null) {
+            if (var6) {
+               var1.p();
             }
-
-            long var7 = System.currentTimeMillis();
-
-            label53: {
-               while (true) {
-                  if (System.currentTimeMillis() - var7 < 750L) {
-                     var10 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl
-                        .f()
-                        .a(var5, var4.b());
-                     if (var2 != null || var2 != null) {
-                        break;
-                     }
-
-                     if (!(me.octo.client.PxTruth.truth(var10))) {
-                        try {
-                           var1.a(50L);
-                        }
-                        catch (InterruptedException interruptedException) {
-                           throw new RuntimeException(interruptedException);
-                        }
-                        if (var2 == null) {
-                           continue;
-                        }
-                     }
-                  }
-
-                  var11 = var1;
-                  if (var2 != null) {
-                     break label53;
-                  }
-
-                  try {
-                     var1.a((long)100 + var1.a(0, 100));
-                  }
-                  catch (InterruptedException interruptedException) {
-                     throw new RuntimeException(interruptedException);
-                  }
-                  var10 = var6;
-                  break;
-               }
-
-               if (!(me.octo.client.PxTruth.truth(var10))) {
-                  return;
-               }
-
-               var11 = var1;
-            }
-
-            ((me.octo.client.PXDyn)var11).n();
+            var1.a(150L + var1.a(0, 50));
          }
+
+         long var7 = System.currentTimeMillis();
+         while (System.currentTimeMillis() - var7 < 750L) {
+            boolean var9 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.f().a(var5, Integer.valueOf(var4.b()));
+            if (var2 != null) {
+               if (var9) {
+                  var1.n();
+               }
+               return;
+            }
+            if (var9) {
+               break;
+            }
+            var1.a(50L);
+         }
+
+         if (var2 == null) {
+            var1.a(100L + var1.a(0, 100));
+            if (!var6) {
+               return;
+            }
+         }
+         var1.n();
+      } catch (InterruptedException var10) {
+         // The Kotlin caller propagates the original interruption through a non-throwing interface.
+         kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(var10));
       }
    }
 

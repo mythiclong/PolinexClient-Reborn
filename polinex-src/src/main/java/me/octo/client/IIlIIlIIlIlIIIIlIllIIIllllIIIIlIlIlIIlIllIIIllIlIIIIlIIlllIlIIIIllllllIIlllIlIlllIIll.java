@@ -16,8 +16,6 @@ import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.NotNull;
 
 public final class IIlIIlIIlIlIIIIlIllIIIllllIIIIlIlIlIIlIllIIIllIlIIIIlIIlllIlIIIIllllllIIlllIlIlllIIll {
-    public static <T> T b(Object p0) { return null; } // PX-FIX mr3
-    public static <T> T a(Object p0) { return null; } // PX-FIX mr3
    @NotNull
    public static IIlIIlIIlIlIIIIlIllIIIllllIIIIlIlIlIIlIllIIIllIlIIIIlIIlllIlIIIIllllllIIlllIlIlllIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private static String[] a;
@@ -345,7 +343,7 @@ public final class IIlIIlIIlIlIIIIlIllIIIllllIIIIlIlIlIIlIllIIIllIlIIIIlIIlllIlI
          )
       };
       List var7 = CollectionsKt.listOf(var2);
-      List var10010 = CollectionsKt.listOf((kotlin.jvm.functions.Function1)(IIlIIlIIlIlIIIIlIllIIIllllIIIIlIlIlIIlIllIIIllIlIIIIlIIlllIlIIIIllllllIIlllIlIlllIIll::a));
+      List var10010 = CollectionsKt.listOf((kotlin.jvm.functions.Function1<Entity, Boolean>) (IIlIIlIIlIlIIIIlIllIIIllllIIIIlIlIlIIlIllIIIllIlIIIIlIIlllIlIIIIllllllIIlllIlIlllIIll::a));
       AABB[] var3 = new AABB[]{
          new AABB(-625.0, 6.0, -249.0, -633.0, 6.0, -241.0),
          new AABB(-650.0, 4.0, -264.0, -641.0, 4.0, -273.0),
@@ -422,7 +420,7 @@ public final class IIlIIlIIlIlIIIIlIllIIIllllIIIIlIlIlIIlIllIIIllIlIIIIlIIlllIlI
          var10007,
          var6,
          CollectionsKt.listOf(var3),
-         CollectionsKt.listOf((kotlin.jvm.functions.Function1)(IIlIIlIIlIlIIIIlIllIIIllllIIIIlIlIlIIlIllIIIllIlIIIIlIIlllIlIIIIllllllIIlllIlIlllIIll::b)),
+         CollectionsKt.listOf((kotlin.jvm.functions.Function1<Entity, Boolean>) (IIlIIlIIlIlIIIIlIllIIIllllIIIIlIlIlIIlIllIIIllIlIIIIlIIlllIlIIIIllllllIIlllIlIlllIIll::b)),
          null,
          null,
          1536,

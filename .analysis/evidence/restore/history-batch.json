@@ -1,0 +1,3395 @@
+{
+  "scope": "Condensed build records for the accumulated source batch. Distinct historical trees, mixed probe coverage. Results do not transfer automatically to the current jar. Full local reports and client logs were not published. A zero build exit alone is not acceptance of an in-world scenario. Missing fields remain unknown.",
+  "earlier_records": {
+    "r2031-startup-registration": "f1a0c2baf7191f1a097da2d75315648633d8bcc22c76d08993e98e8af959b8aa",
+    "r2032-player-cache-init": "b20340a6b89b1e75b3c8950d2e7f2834f5353b8fb8fc5fd210f95e270ef4058e",
+    "r2033-player-movement-tick": "f6d290c62bd723795d64d985420b136ed0496294c1c3fd5947aaa0c6ee5965dc",
+    "r2034-sidebar-balance": "d0f38a5daf89e75f666b3dd4cf41dddcc92481e4155515f9928527b9c6420132",
+    "r2037-watcher-shutdown": "9cc64dfb3691c0c5e82fbc367b976054e4fbf42abf5e56b2f442eec419a99974",
+    "r2057-walk-render": "79ca0a5ad067c31095bdca93639ba4888b23ec7720626308edb2a0a4909d4e2f",
+    "r2069-walk-local-lifecycle": "fa58b9e7db59b4b3a7b6698a587654e285d281b2872fbd334bbf04f60f069e19",
+    "r2071-ghost-route-dispatch": "7d5b7eedec5be6e469e1e19f88d100f8c856e3551d15ddcdc1907bf1af20c791",
+    "r2073-route-file-preservation": "cd9bd6ae66e421792b8b76e8ba78473400d1d05731cf09bef98e2adc93b5a453"
+  },
+  "criteria": "R2031-R2034 were held after initial integration. The specific type and initialization regressions were revisited in R2037 and later world fixtures. Movement tick and balance retain the reviewed bodies. Cache and startup were subsequently extended. No full original-client parity asserted.",
+  "records": [
+    {
+      "id": "R2077 / R2078",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "a417ad152b7101faf6e767efc6dc50d9b14ef484fcc34f1b9c9196a6fa72fbbc",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T09:29:39+00:00",
+        "end_utc": "2026-12-26T09:30:04+00:00",
+        "log_sha256": "d0d8fd2b77944d26f506a0af16cd9acfc9538bf114c415892561f9891d9907fd",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T09:30:05+00:00",
+        "end_utc": "2026-12-26T09:30:25+00:00",
+        "jar_sha256": "8cf2c0697bc51845e21a0dbf30c4ae2a3ac3d887cd383d3b2dd2cced4622777e",
+        "log_sha256": "495aaaa47046645a111f7b5655879ac8ae8af0af8f427b9e63ac71034f8a8c20",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "area": "hotbar/manifest",
+      "local_evidence_sha256": "dc61c2fa1c3ed05ff35fa934449b61dfe28a13d60f3f97ea35464da53686ac12"
+    },
+    {
+      "id": "R2079",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "362af681a6b612668bc0db3b9c6baa624c0fbc20386246e426078483612e6adb",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T09:36:39+00:00",
+        "end_utc": "2026-12-26T09:37:04+00:00",
+        "log_sha256": "04f75933d4e95628c28e863ff2c3afaae1a85a57247dfefb31682ca499dfe78c",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T09:37:05+00:00",
+        "end_utc": "2026-12-26T09:37:21+00:00",
+        "jar_sha256": "5c0012a3b9f8899044d8eae42b109b0c9b8c29bf0ca1647140a545c3138ab5da",
+        "log_sha256": "7d8d2fc15605f01a5c5ba5feb7147ee6bba380bce93f4fb16df51ddd896d2a81",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "area": "session-info/manifest",
+      "local_evidence_sha256": "bcaa8d61fbf231c1d57c57b99ab7ba2fbc6288890a6c0771732b0079399bb478"
+    },
+    {
+      "id": "R2080",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "4031f76516f94d41cb3f0a9618e10305106f572c1fcef6b691ade8772bf1bb01",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T09:41:23+00:00",
+        "end_utc": "2026-12-26T09:41:57+00:00",
+        "log_sha256": "645b17cbafdfd5aae41d59be0fdcbf1a5af72261f606bed183a48c6b140d10a6",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T09:41:58+00:00",
+        "end_utc": "2026-12-26T09:42:20+00:00",
+        "jar_sha256": "dc2fe7edd5a9a6155f39d3c6b6c393b00760d495a448b12ad8663fde40290d9b",
+        "log_sha256": "1bdb9df7fa157d0e4414e3226872fa6e1cee386e45579842b2f3faa1aab4d923",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "area": "session-task/manifest",
+      "local_evidence_sha256": "6a46265a1d148633cfb90797ee9b5e87beb312610762d2e3886d6a00e02d1716"
+    },
+    {
+      "id": "R2081",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "4031f76516f94d41cb3f0a9618e10305106f572c1fcef6b691ade8772bf1bb01",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T09:41:23+00:00",
+        "end_utc": "2026-12-26T09:41:57+00:00",
+        "log_sha256": "645b17cbafdfd5aae41d59be0fdcbf1a5af72261f606bed183a48c6b140d10a6",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T09:41:58+00:00",
+        "end_utc": "2026-12-26T09:42:20+00:00",
+        "jar_sha256": "dc2fe7edd5a9a6155f39d3c6b6c393b00760d495a448b12ad8663fde40290d9b",
+        "log_sha256": "1bdb9df7fa157d0e4414e3226872fa6e1cee386e45579842b2f3faa1aab4d923",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "area": "ghost-walk/manifest",
+      "local_evidence_sha256": "d20adc7b8213bab5bc7310932e996f417801d86e6473435dfc2aae659df9f3ec"
+    },
+    {
+      "id": "R2082 / R2083",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "66b208069df8fd5c9850e011dc3eb5993378844f58680455266bdc0c0b4eabdf",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T10:08:06+00:00",
+        "end_utc": "2026-12-26T10:08:38+00:00",
+        "log_sha256": "8b5f3e97b108d86c0c96d45e19bea9ec7d2af436bfcc3d3606936fb7f9dc0d54",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T10:08:39+00:00",
+        "end_utc": "2026-12-26T10:08:52+00:00",
+        "jar_sha256": "fbb300ae2eef4dc83b152395cba970a1922b7804bf3de150ba5a5fb599764fae",
+        "log_sha256": "fa50e645accd318368f843ab1a6ff9afcfccfe336629d60d38d388f391a2b17c",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "area": "dwarven/manifest",
+      "local_evidence_sha256": "507871b3d16d37346dc517ea9e2f7e2a3608822ed36778876102382daf305cc2"
+    },
+    {
+      "id": "R2084",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "169152be96fe3d833b78c63bfb012c0d9efe705db3abd972e35ab9ce6d0728d2",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T10:20:24+00:00",
+        "end_utc": "2026-12-26T10:21:27+00:00",
+        "log_sha256": "82f1fbd55b1e4d626c945d861dfe376a8be8ded40db42d662b2f9b16bf2d28ac",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T10:21:30+00:00",
+        "end_utc": "2026-12-26T10:22:08+00:00",
+        "jar_sha256": "ee719ecc62172b406d6fbeaacc356fc6c8f15695077055d047e1e5b130efcf3f",
+        "log_sha256": "1d3b17ca606324afc2f99c35c7df6f343562ef05b2f739f23c004eb4bdb748d1",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "area": "dwarven/anchors",
+      "local_evidence_sha256": "fcf98d36b8ac15927a917442999d305c2cad03fe14f816a222947a77ee30cb5d"
+    },
+    {
+      "id": "R2085",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "739de394ebc3e4a4dd7f880b9d5dd0c0586228db69c39474366c9be2ff3d7a26",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T10:35:39+00:00",
+        "end_utc": "2026-12-26T10:37:32+00:00",
+        "log_sha256": "0e54f6f6683fd6aec8394d685679deac3d70dc25153d22074c9584d18450a627",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T10:37:34+00:00",
+        "end_utc": "2026-12-26T10:38:29+00:00",
+        "jar_sha256": "65f4c28ec394eaacc68ca6d325660087e268ce9c79b3ad5b038d3d2543244ecb",
+        "log_sha256": "43f1786b0a9d1a870dd1816a72e3a032872db22fc6022f08985c27685f139267",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "area": "dwarven/terrain",
+      "local_evidence_sha256": "f9fc2b4c69ff2c706ce7c7c3b281555d034a11b2c4341a00f3c2d5e98824865b"
+    },
+    {
+      "id": "R2086",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "ad6d8b660aabe858811e6b172eda4148700f57582f5dd8243543346a5eef006e",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T10:55:36+00:00",
+        "end_utc": "2026-12-26T10:56:25+00:00",
+        "log_sha256": "9f581d83572941f9a0034f845fbef2b4121b8fe958fbb4d328d05ef40c579445",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T10:56:26+00:00",
+        "end_utc": "2026-12-26T10:56:55+00:00",
+        "jar_sha256": "beed87c1903137e69f01c6718d4aa95e58918dbf00c34520d399f0842ffa022f",
+        "log_sha256": "14f8f46173851061b886d8b340e766720523ca206f991c946a2623a682c66e62",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "area": "dwarven/planner",
+      "local_evidence_sha256": "591f43bd1e98aae491a53ecbaa79123690898c0d9a3a62e290468b23574ce9d1"
+    },
+    {
+      "id": "R2087",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "925a4c4728d7c5e339c5a57a4e5a12740573674575f46cb714e210230da27621",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T11:15:45+00:00",
+        "end_utc": "2026-12-26T11:16:47+00:00",
+        "log_sha256": "036b2938d2e424109349de3835a3f0b16dda597b30d5a2a2f144bc1932aae19c",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T11:16:49+00:00",
+        "end_utc": "2026-12-26T11:17:49+00:00",
+        "jar_sha256": "0e0cd6c81a6453065b0748132cbfdc305200c34a4ec951e6d3200d276928560c",
+        "log_sha256": "bcaea49b603aa47c69ea0a9982daec576fef7284a5dffa4676c677cb93dbfdf0",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "area": "dwarven/dispatch",
+      "local_evidence_sha256": "953b65b314bab774d8e691211ad10c7820ee82c2d7c6699d7c67c7093f0f4256"
+    },
+    {
+      "id": "R2088",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "0d5413177b08b5fcc328aec5806c6a38363b8fb31bd11c2f3e25029768905f38",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T11:27:37+00:00",
+        "end_utc": "2026-12-26T11:28:30+00:00",
+        "log_sha256": "e95fdec210b64a46123147698acdee7ff0620ef1d9d3893da95b969ab5027fa1",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T11:28:31+00:00",
+        "end_utc": "2026-12-26T11:28:57+00:00",
+        "jar_sha256": "b0aa9b49e460a0638c8a85472a3a90cec37e5f03dc72f61a2288b4b79afe02a6",
+        "log_sha256": "9a7ec29be916229f76ac8bc8958cb93468330d9ebf318c4722e572bed1a56adf",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "area": "dwarven/target",
+      "local_evidence_sha256": "ddfd159bc8244e3f7322b59b0772f9fff8e15c3f64d8b936a84af117fca62e76"
+    },
+    {
+      "id": "R2089",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "949f669a47fde3dd9c8f9b554ca46fc562a7e029cb20bfec975a19ee49c2b408",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T11:49:39+00:00",
+        "end_utc": "2026-12-26T11:50:43+00:00",
+        "log_sha256": "7e5319f60522435c4f5fed1ba61369f61777ca4e12cc4e75e643559fae7068e6",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T11:50:47+00:00",
+        "end_utc": "2026-12-26T11:51:34+00:00",
+        "jar_sha256": "4b6ec40af8639429335a9cddc106964d587463c676e9baecb6a87305b5ca444e",
+        "log_sha256": "ca52148cee4c2ed1940374f261a01a5e1a6057f81c9d66b8c79ae4c0acacc818",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "area": "dwarven/route",
+      "local_evidence_sha256": "49bd6cc08c643309706a8fef2b934c071ae3de2ad86cd35df62ca12aa024e72d"
+    },
+    {
+      "id": "R2090",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "cb3c6208755f2921fa19a8c24018e3e6381ed4e4c7865af89869b88285496e69",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T11:59:30+00:00",
+        "end_utc": "2026-12-26T12:00:31+00:00",
+        "log_sha256": "06e20c9e031df297db3bb23e15329a580d48526921b42834eb23dd186ec1db31",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T12:00:34+00:00",
+        "end_utc": "2026-12-26T12:01:05+00:00",
+        "jar_sha256": "bf5adfe188bc355f98f98a491c6fa4e55147adacb78d780a71e1a558bb7f0849",
+        "log_sha256": "893d75f963eff95dd148247629526dfd2bb8b4e9d7c98aeb1543ae817146cd27",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "world_fixture": {
+        "started": "2026-12-26T12:02:41+00:00",
+        "ended": "2026-12-26T12:04:12+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "5ad6ea6c2a93b65c12ee3f1417842961b11068a06079032159693a9834275539",
+        "fixture_jar_sha256": "8e0eaf86080b48ebc1d42b4a7f935dbe033a4d9752c59ea6a73b365acf6fb1ed",
+        "log_sha256": "c1965467c7ef0f068cb403b0bd5baea61107ce83d608e32865b131e7f2183690",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2090-world/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST result checkpoint=true reset=true repeat=true passthrough=true",
+          "DWARVEN-TEST selection list=true nearest=true filtered=true empty=true retry=true"
+        ]
+      },
+      "area": "dwarven/selection",
+      "local_evidence_sha256": "7327b84ba9601e9f4f33d73347c7be05aa401bfc2b82b1175da2f65a1596bc69"
+    },
+    {
+      "id": "R2091",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "fc8f50d6350cea241f123f3d34a52082028ce5ac26d86882a086c48740cc5f42",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T12:43:42+00:00",
+        "end_utc": "2026-12-26T12:44:09+00:00",
+        "log_sha256": "e1fef36a5d0b02bb8b4f101273411360128d2da477347b30b8a6579a8271b8b5",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T12:44:10+00:00",
+        "end_utc": "2026-12-26T12:44:30+00:00",
+        "jar_sha256": "2086f6cea1b0f7997ea13bb6b9f0b6f7280af58288d2aee4dd759989ddb8a70a",
+        "log_sha256": "0e161162111dadddc681a4ac5058ce7ec6c7af5ab0064c3febbfabb1a4bca78e",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "world_fixture": {
+        "started": "2026-12-26T12:50:52+00:00",
+        "ended": "2026-12-26T12:51:36+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "0850708acf4e53f4adf3a9bbf3fc9d9b3b13d36536c6cb6d0b87e86a9a032112",
+        "fixture_jar_sha256": "ef73c57376b53f998d148b1f27ddc7fe3d2e1903515d233c91f3e61596f9abfd",
+        "log_sha256": "4457d653a957a1c1bca0d7dd850f9f97fe1fd1d2a37d2ba356dde7690dc7db79",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2091-claim-world2/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST result checkpoint=true reset=true repeat=true passthrough=true",
+          "DWARVEN-TEST selection list=true nearest=true filtered=true empty=true retry=true",
+          "DWARVEN-TEST claim absent=true found=true legacy=true ready=true hold=true opened=true released=true"
+        ]
+      },
+      "area": "commission/claim",
+      "local_evidence_sha256": "5575bc45aa2ff8ea39ad575a190878cfa72c80886bd3f9d1d777072bd73ae60f"
+    },
+    {
+      "id": "R2092",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "288590f67d48337a17446577c3d15ebab7dd97c5900278c3a1eddb4d3fc00365",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T13:09:52+00:00",
+        "end_utc": "2026-12-26T13:10:35+00:00",
+        "log_sha256": "96c0fe813c8ba42426d64eeb6f84730c88b340864ee6761eae6ffed1725ec16a",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T13:10:36+00:00",
+        "end_utc": "2026-12-26T13:11:56+00:00",
+        "jar_sha256": "da52976b63e8a69903c23224eabf9c322d26769b2ea214a138b008d4ffb9032c",
+        "log_sha256": "222bdc563dd49a599303b73c566024ac8c2a033d749617ca48faae643335b5a4",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "world_fixture": {
+        "started": "2026-12-26T13:13:00+00:00",
+        "ended": "2026-12-26T13:15:11+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "65fba63edabcc0500c9f0cfd6d710c606e97ad2ec36ac7706a4ed438821d9280",
+        "fixture_jar_sha256": "fe6f922937a09b97d0171cc1a37ec5c023668c1df0c8a98e2c9f075a65c85af7",
+        "log_sha256": "fe36ed66cee1fa75e56f59e3ccea872aadd9608316d60560266e4fd390fb7561",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2092-commission-world/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST commission long=true begin=true claim=true cold=true hot=true",
+          "DWARVEN-TEST result checkpoint=true reset=true repeat=true passthrough=true",
+          "DWARVEN-TEST selection list=true nearest=true filtered=true empty=true retry=true"
+        ]
+      },
+      "area": "commission/tick",
+      "local_evidence_sha256": "98705c1630bb27156dd7cd9e6d3a1e1e3cd32a9092271d3328f343ae34dda97c"
+    },
+    {
+      "id": "R2093",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "d92b1cc78e2320ca2933cc581569618c8c9b0e34038b1f5da4202dae19afb73b",
+        "java_files": 1602,
+        "source_files": 1728,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T13:25:47+00:00",
+        "end_utc": "2026-12-26T13:26:44+00:00",
+        "log_sha256": "8a610d9a44ac72a3755e31b9e4b2e73e37eb018793f19a2245fde8f2955e59e7",
+        "source_count": 1602,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T13:26:46+00:00",
+        "end_utc": "2026-12-26T13:27:52+00:00",
+        "jar_sha256": "edf06ebde8a76eedde6e337134c1aa6a53f8eee0bd43672ee98f2f0df27c7d5c",
+        "log_sha256": "fff3eb3c6ed56c77abf2f23611cf96497bf25bcac99b94677fba9f9c4e348299",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "world_fixture": {
+        "started": "2026-12-26T13:30:20+00:00",
+        "ended": "2026-12-26T13:31:30+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": false,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "a6435fe8800081078a3e5ee74092748afce60f4cd5df9427e03a1464b782411b",
+        "fixture_jar_sha256": "246de61c28fd614765237a9855f9720b3caeff01edb717d3f68bfd9b2811f6ff",
+        "log_sha256": "56d15536f5583fdf129416f4b0763576598f93d6f6f7f4ea430834560c3aca87",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2093-world/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST ore initial=true position=true tick=true cleared=true",
+          "DWARVEN-TEST warp fresh=true reached=true complete=true repeat=true transition=true",
+          "DWARVEN-TEST commission long=true begin=true claim=true cold=true hot=true"
+        ]
+      },
+      "area": "etherwarp/guard",
+      "local_evidence_sha256": "e5431b74569809d3d4708715804445ee02cb32528f26ad6a2c3b14d7206f7d1e"
+    },
+    {
+      "id": "R2094",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "d9cc320d94299e2540114583ec213da47bc05aa91ceae17963e536590fa88e08",
+        "java_files": 1594,
+        "source_files": 1720,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T13:49:09+00:00",
+        "end_utc": "2026-12-26T13:50:06+00:00",
+        "log_sha256": "e130495573e21e8b779ead159d0f0af825a093d9c9d332b5e60e3f09a5186ec7",
+        "source_count": 1594,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T13:50:07+00:00",
+        "end_utc": "2026-12-26T13:50:54+00:00",
+        "jar_sha256": "565950a0050190477be635869bc6bead684f50473300f6a09eb79d3ba3e62ac6",
+        "log_sha256": "3404ca9ae3f97324f1f97e4de78bed17097b2562bfc3e6970f05db5d112b7f09",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "world_fixture": {
+        "started": "2026-12-26T13:51:40+00:00",
+        "ended": "2026-12-26T13:53:59+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "a6435fe8800081078a3e5ee74092748afce60f4cd5df9427e03a1464b782411b",
+        "fixture_jar_sha256": "bb1be5e2b88feafdcd60b06e43236c4e814cfd30958f3284a0056fa32bca6213",
+        "log_sha256": "b3ac18c057dcd29f9e2987cbc144e6acb7258efc924b56a9711b43590572e5da",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2094-world/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST ore initial=true position=true tick=true cleared=true",
+          "DWARVEN-TEST warp fresh=true reached=true complete=true repeat=true transition=true",
+          "DWARVEN-TEST commission long=true begin=true claim=true cold=true hot=true"
+        ]
+      },
+      "area": "etherwarp/faces",
+      "local_evidence_sha256": "ed7b682e122276306032787b6bfa7071211f52047b5bf908a1eefd90d26ae00f"
+    },
+    {
+      "id": "R2095",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "89fd487ae2e291909ae6599a2326787aef74fab5ed19fc08373a501385ef84be",
+        "java_files": 1592,
+        "source_files": 1718,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T14:09:18+00:00",
+        "end_utc": "2026-12-26T14:09:42+00:00",
+        "log_sha256": "9a105e209643b3cd6ab68fa4695fed035bb3e3f29637c7974950eebd073d4ca3",
+        "source_count": 1592,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T14:09:43+00:00",
+        "end_utc": "2026-12-26T14:10:21+00:00",
+        "jar_sha256": "2fc5f62803ae5a5a58b53d2e2728691387f1eeaa1861b29a0c17410bdc69a6fc",
+        "log_sha256": "08c358ada9735b26cf3865cf8fc04b75777ac0c02dd90071e6f092448b5f15e4",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "world_fixture": {
+        "started": "2026-12-26T14:15:24+00:00",
+        "ended": "2026-12-26T14:16:38+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "a6435fe8800081078a3e5ee74092748afce60f4cd5df9427e03a1464b782411b",
+        "fixture_jar_sha256": "a3a21e7568c7a890da8774e09cb0ca6fcb43d91573bf2ca0db2728b80f6386be",
+        "log_sha256": "7e411f87bcf6987f2c0f82cca28532a2cf83ab546757afba45c0672cb1ca181f",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2095-world/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST ore initial=true position=true tick=true cleared=true",
+          "DWARVEN-TEST warp fresh=true reached=true complete=true repeat=true transition=true",
+          "DWARVEN-TEST commission long=true begin=true claim=true cold=true hot=true"
+        ]
+      },
+      "area": "names/recovery",
+      "local_evidence_sha256": "4ce3c54e33ad702ff3f5f4375e6fa3f693bad22e090752eb55fd40460d374fa9"
+    },
+    {
+      "id": "R2096",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "90a5bf9cfcd905f610d5bd0533c730b4ed2a31d5f38d2b936d3403f87cfe4cec",
+        "java_files": 1579,
+        "source_files": 1705,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T14:42:40+00:00",
+        "end_utc": "2026-12-26T14:43:07+00:00",
+        "log_sha256": "57341210ba79764be5f3036a3358ce6100da0859a89dd945690b64f553501463",
+        "source_count": 1579,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T14:43:08+00:00",
+        "end_utc": "2026-12-26T14:43:54+00:00",
+        "jar_sha256": "ecd96236892fdc8e0747631966099445a3d09a65497abea61b899aac9932b7b0",
+        "log_sha256": "29006ed4364f0afd4d86727ef758255627c27402830091dafe4f725bc6dd8525",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "world_fixture": {
+        "started": "2026-12-26T14:48:22+00:00",
+        "ended": "2026-12-26T14:49:57+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "cf80232094a24f12aa2145b757866c8b3c4c59760edcba3dc7da4abc89696c8e",
+        "fixture_jar_sha256": "794178817b9c09a809608a1e1c81bb15f589eb4fe93f799a3423d5c62a935aeb",
+        "log_sha256": "16c105c68ca7c4da12dbef23e5486524880d3d6269c0120a542df8ef22f75171",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2096-world/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST scheduler once=true later=true repeated=true cancelled=true workers=true",
+          "DWARVEN-TEST ore initial=true position=true tick=true cleared=true",
+          "DWARVEN-TEST warp fresh=true reached=true complete=true repeat=true transition=true"
+        ]
+      },
+      "area": "commission/scheduler",
+      "local_evidence_sha256": "d22aa7ac00c11f4b0fe86be9a59143e6a00d4f8cf01c8ad1ce56ed0e2debd06a"
+    },
+    {
+      "id": "R2097",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "41afebda084d6319867060945203dc5e7ede3531bec7d50c3cf959869a3d1e73",
+        "java_files": 1579,
+        "source_files": 1705,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T15:03:15+00:00",
+        "end_utc": "2026-12-26T15:03:50+00:00",
+        "log_sha256": "f1a7aa2165ee1f0170a5d4e5fdd4da52ccb934693d0610de1c8cc343089fec67",
+        "source_count": 1579,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T15:03:51+00:00",
+        "end_utc": "2026-12-26T15:05:07+00:00",
+        "jar_sha256": "d9a399f012e4e57ad85827fea396894d2cf4139593e26c3067603d05379c79e2",
+        "log_sha256": "7d14c2c8c97237816d394123e7ceb132c63f19645d61e8acc4d690b96babd6b0",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "world_fixture": {
+        "started": "2026-12-26T15:08:07+00:00",
+        "ended": "2026-12-26T15:10:20+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "3190665d7ce2b7a7ae296c9793a5dfcd7af502ae219bed84d426d66c353d5516",
+        "fixture_jar_sha256": "905f5a9b838a5dcd12cb0c5b4e39a5ece39b76f7cd6ab707e066bd9328303a71",
+        "log_sha256": "870e5d5625bbc4a204af88b0fbb54bcfdb9518c96129bdd75ac588a54a40d867",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2097-world/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST dashboard cache=true restored=true",
+          "DWARVEN-TEST scheduler once=true later=true repeated=true cancelled=true workers=true",
+          "DWARVEN-TEST ore initial=true position=true tick=true cleared=true"
+        ]
+      },
+      "area": "dashboard/recovery",
+      "local_evidence_sha256": "1d6ee6b7a15f348c2346a2e4eabcfcd84aa391b570cd8f361a91552819ae46c1"
+    },
+    {
+      "id": "R2098",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "af0f13196a971d6d61c221245c51d1dd8efbe3be79af48d0b5b60afbb0ec9b6d",
+        "java_files": 1548,
+        "source_files": 1674,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T15:22:47+00:00",
+        "end_utc": "2026-12-26T15:23:18+00:00",
+        "log_sha256": "96399d37cff8a030b90bbe4d161f82538dd375cd61c428574ad05387a0794b2b",
+        "source_count": 1548,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T15:23:19+00:00",
+        "end_utc": "2026-12-26T15:24:33+00:00",
+        "jar_sha256": "cd79731c514ef091dee5303396c3c0b24790bdbacac7ff95cb28e2799109c51a",
+        "log_sha256": "97e4e9fc810db9ab0c1b6b8bd84b40cf5a559c98a986cbdf99ae12b503edf253",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-26T15:24:44+00:00",
+        "end": "2026-12-26T15:26:02+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "809a7e07eff4be8d53ff92150c34c3adc588532d91cd0fb2e2e5ca5352f729a1",
+        "completed": 74,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-26T15:35:53+00:00",
+        "ended": "2026-12-26T15:36:39+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "5b03e63f5e2dbd1a010f5005680f0178860d121cae4db151033f8eef224dcd5a",
+        "fixture_jar_sha256": "35b0401e6f855f04fa3b7306960031af4de1af9b30d5f970dfdc252510ac46c0",
+        "log_sha256": "9543a4e88c727f04738b6c53ee68d90012904ce804c38115a646f5087afd6188",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2098-world3/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST rotation fields=44 getters=44 children=41 unbound=0 orePredicates=2",
+          "DWARVEN-TEST dashboard cache=true restored=true",
+          "DWARVEN-TEST scheduler once=true later=true repeated=true cancelled=true workers=true"
+        ]
+      },
+      "area": "ore/start-tick",
+      "local_evidence_sha256": "2b87cf007394de4aca660b0f77b46ea96fb09cfd9d9a7c2d04eaedae0ee17d22"
+    },
+    {
+      "id": "R2099",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "b192825e6db01248e54227b95f1fafc386c91c573e647ae1a9f326d394aff928",
+        "java_files": 1534,
+        "source_files": 1660,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T16:01:00+00:00",
+        "end_utc": "2026-12-26T16:01:26+00:00",
+        "log_sha256": "b2c9a30db2c14a33d99c99cdf039761616de21ce5825fcc27f6f7a3462aa2eba",
+        "source_count": 1534,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T16:01:27+00:00",
+        "end_utc": "2026-12-26T16:02:39+00:00",
+        "jar_sha256": "b3137f845360cff40c0a67a1b2680c9148fb45332dbf605828f2c510c24aabda",
+        "log_sha256": "9530eebc39afc1f4970fa0e6db78032090173b7b335e70d89822753f1076aaef",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-26T16:02:53+00:00",
+        "end": "2026-12-26T16:04:12+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "0ee2369a49117a10dd5f18f9183caae2b60746544fc3bef635db015463f3e792",
+        "completed": 81,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-26T16:05:21+00:00",
+        "ended": "2026-12-26T16:06:57+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": false,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "06eb459582dc0519fdf90ce9bf35f26fbb032ee5cb47da711a2df6f83ad297d4",
+        "fixture_jar_sha256": "0427425b273814daeb13d859ba1aa2b2d1315b2e52acb5586e32334c6922506d",
+        "log_sha256": "3ff0128b9892fe6f57d6e1595aebcd08f7d2cad0c2c2e3d0b34e2c4b846f4d0b",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2099-world/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST route export=true count=2 active=true noMetadata=true",
+          "DWARVEN-TEST route macro=true picker=true confirm=true cancel=true",
+          "DWARVEN-TEST rotation fields=44 getters=44 children=41 unbound=0 orePredicates=2"
+        ]
+      },
+      "area": "routes/panel",
+      "local_evidence_sha256": "491d1b2b1526a6ba7e44c3357ad25d22e22b3e9f8aac7335861f8d02e7da77e3"
+    },
+    {
+      "id": "R2100",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "c1e1c9e82729f314cb347325d7a3180994a016fca137fce33efe1bf52c66ad7e",
+        "java_files": 1531,
+        "source_files": 1657,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T16:28:22+00:00",
+        "end_utc": "2026-12-26T16:28:58+00:00",
+        "log_sha256": "09a1e557163331af899526aab4121dd093cc3daf87de4e8da4d8acb6222912a6",
+        "source_count": 1531,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T16:29:00+00:00",
+        "end_utc": "2026-12-26T16:29:55+00:00",
+        "jar_sha256": "2fbc1e12f565cb97943db7237d97639169ed4d709b97d254fb9d5158fb512405",
+        "log_sha256": "786768dc67935825157f4e7d1fc5ea92a1aec81a33878b475599907852e8298b",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-26T16:30:06+00:00",
+        "end": "2026-12-26T16:31:19+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "3e81a766483ea6a2cf8b8f5bbb3fcbe9e8974d5198f7a0b10f830bfcdd71208a",
+        "completed": 86,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-26T16:33:32+00:00",
+        "ended": "2026-12-26T16:34:38+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "f220279248bc10bdf4ea3b7dbd2eee85f5bb61f1592371b0c18d5c424b159fc6",
+        "fixture_jar_sha256": "c96197aa288cc3824a2f6ba3bb7e708de6d00a0f7a8aa16d7986610dcff8a50d",
+        "log_sha256": "f6f4fad65e061d2ab472948f24e262a191ed9bec3d12a44c8ee7c35c4d88ea27",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2100-world/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST route choices cached=true distinct=true ore=true",
+          "DWARVEN-TEST route rows cached=true matched=true",
+          "DWARVEN-TEST route export=true count=2 active=true noMetadata=true"
+        ]
+      },
+      "area": "routes/popups",
+      "local_evidence_sha256": "62c9e03057100a34f1caf39cc6ea050a64c630e910515dbcbb696fb8be9bd750"
+    },
+    {
+      "id": "R2101",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "25b67224d4a3ae6b351a52b581c6529c4533a68d61c82829d4504df78c23a6bd",
+        "java_files": 1516,
+        "source_files": 1642,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T16:38:57+00:00",
+        "end_utc": "2026-12-26T16:39:21+00:00",
+        "log_sha256": "c1ade93154077967ed1589bf6f8e75ed4d78dc860abe8ecf98b7f31066648930",
+        "source_count": 1516,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T16:39:22+00:00",
+        "end_utc": "2026-12-26T16:39:52+00:00",
+        "jar_sha256": "de33d46723fffcbafdcbcf3c5974407a354fd386de95156999f3129e6f716cea",
+        "log_sha256": "13ce4e582349ff1d9cce925d6b4430df9d9b6f38ed50707b2671330e665cfc98",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-26T16:42:24+00:00",
+        "end": "2026-12-26T16:43:44+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "3458453349455033f7b9045e6655cd3c0e32dce23f15ff22b317b9ba490a4309",
+        "completed": 104,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-26T16:46:44+00:00",
+        "ended": "2026-12-26T16:48:05+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": false,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "7be2a5ee0b5f1c7e38121a16ccb80f0a6fa09d7100af1779be3d4ef8fa2cd988",
+        "fixture_jar_sha256": "a58d99c351c3ffc6f264f3e7f0588e335424804233abdedef973704605f2e014",
+        "log_sha256": "f5ab15c8df74bbcd3083e732c0d775fb00cf4805a325bff2bc383cd66898cfad",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2101-world/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST fishing registry=true size=73 mapped=true",
+          "DWARVEN-TEST route choices cached=true distinct=true ore=true",
+          "DWARVEN-TEST route rows cached=true matched=true"
+        ]
+      },
+      "area": "fishing/integration",
+      "local_evidence_sha256": "d1f9830c44e6637ffe41383cbb4367748cce280e1e9ce644912aed20a5932136"
+    },
+    {
+      "id": "R2102",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "25b67224d4a3ae6b351a52b581c6529c4533a68d61c82829d4504df78c23a6bd",
+        "java_files": 1516,
+        "source_files": 1642,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T17:00:46+00:00",
+        "end_utc": "2026-12-26T17:01:40+00:00",
+        "log_sha256": "3b0c2630be8dc7da0a105cb9564e921217cba36c528ed28563f30ff4ef365f46",
+        "source_count": 1516,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T17:01:43+00:00",
+        "end_utc": "2026-12-26T17:03:13+00:00",
+        "jar_sha256": "5215a6a19cd4beb57ab0bad9d51d21cbf089751cfd62fc800cc7e6485a5de2ac",
+        "log_sha256": "8a60b5f3af502ae679fad7e3e2ead29bc0b4750e5ad266082cb2233162e36a55",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-26T17:07:53+00:00",
+        "end": "2026-12-26T17:11:24+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "5a0110030d593381e6351dc5b4d2ec342050c40e0ae922d4b124b10fc4e34a03",
+        "completed": 105,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-26T17:07:45+00:00",
+        "ended": "2026-12-26T17:11:48+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "7be2a5ee0b5f1c7e38121a16ccb80f0a6fa09d7100af1779be3d4ef8fa2cd988",
+        "fixture_jar_sha256": "5696080b5e74400b044efb895f0c7add6763b4088734868fa9edb67ece842813",
+        "log_sha256": "fc9002a2bca47c6d5f2a0d90a7bf6e43c56e706ccbea4108fb445adb67715799",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2102-world/run.init.gradle",
+          "runClient",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST fishing registry=true size=73 mapped=true",
+          "DWARVEN-TEST route choices cached=true distinct=true ore=true",
+          "DWARVEN-TEST route rows cached=true matched=true"
+        ]
+      },
+      "area": "names/enum-identity",
+      "local_evidence_sha256": "beda1c19596c743861094bc341d9ee228a66d4fc16773a24ac59b211d42e626c"
+    },
+    {
+      "id": "R2103",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "02cb1cadb1381afefe8eaa5e0520786beb40950c036a465660af76e685b5cf60",
+        "java_files": 1513,
+        "source_files": 1639,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T17:16:02+00:00",
+        "end_utc": "2026-12-26T17:16:43+00:00",
+        "log_sha256": "12993512b14a3421b565cb726c2ec83cf2260e903637cb53373f0f8b895eae55",
+        "source_count": 1513,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T17:16:44+00:00",
+        "end_utc": "2026-12-26T17:17:22+00:00",
+        "jar_sha256": "f16122f93bcfcede0c08ee78b2b5f74b8b48455318b7d2ca55292d98f354b851",
+        "log_sha256": "74ca95e8a607ed0efd8bd1760027957c6ebfd01afb40e585ef0531df371396b5",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-26T17:17:36+00:00",
+        "end": "2026-12-26T17:19:32+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "3114f38a593cc848cbc6c64f774805eabc394751b8ce288774b7f7984bcb078a",
+        "completed": 112,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-26T17:21:02+00:00",
+        "ended": "2026-12-26T17:21:37+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "7be2a5ee0b5f1c7e38121a16ccb80f0a6fa09d7100af1779be3d4ef8fa2cd988",
+        "fixture_jar_sha256": "1ae2d6677b2a36b9dd89f82c168ab753bc82c75ff772e13f30275143ae4f063e",
+        "log_sha256": "21186ddf196d9692767adaabfe3f1075f1e4619be300cc909b3e0dc5defa06b7",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2103-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST fishing registry=true size=73 mapped=true",
+          "DWARVEN-TEST route choices cached=true distinct=true ore=true",
+          "DWARVEN-TEST route rows cached=true matched=true"
+        ]
+      },
+      "area": "ore/obsidian",
+      "local_evidence_sha256": "d26ad0776ba72e2f3153ae159263b8e19796b56fa4d18e409a1bffaf86decd91"
+    },
+    {
+      "id": "R2104",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "02cb1cadb1381afefe8eaa5e0520786beb40950c036a465660af76e685b5cf60",
+        "java_files": 1513,
+        "source_files": 1639,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T17:27:11+00:00",
+        "end_utc": "2026-12-26T17:27:31+00:00",
+        "log_sha256": "1bce4f1cab19d5cdf0100055f27db78a80fd583feb90f31ef46b5531ae408efb",
+        "source_count": 1513,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T17:27:32+00:00",
+        "end_utc": "2026-12-26T17:27:59+00:00",
+        "jar_sha256": "e5d264d6f3cbf97c7922c02ed37dba29bb46471df33e5445f4c2b1500dd3a9e6",
+        "log_sha256": "4d7db6f6b2e69f9c32c57e101e0b6d30bc230ed0d4847fe1d3c2dbed3c37f018",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-26T17:28:07+00:00",
+        "end": "2026-12-26T17:29:25+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "3114f38a593cc848cbc6c64f774805eabc394751b8ce288774b7f7984bcb078a",
+        "completed": 112,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-26T17:30:33+00:00",
+        "ended": "2026-12-26T17:31:15+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "7be2a5ee0b5f1c7e38121a16ccb80f0a6fa09d7100af1779be3d4ef8fa2cd988",
+        "fixture_jar_sha256": "162b4146602cc8d1eb47782e66f72ad08e9e493f4139c6eb1b99fb77f5f2b5fa",
+        "log_sha256": "a5607bba83ed0297e367d1e31dd581b329fa9bbfef054b32a90025f1b85c994b",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2104-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST fishing registry=true size=73 mapped=true",
+          "DWARVEN-TEST route choices cached=true distinct=true ore=true",
+          "DWARVEN-TEST route rows cached=true matched=true"
+        ]
+      },
+      "area": "names/enum-api",
+      "local_evidence_sha256": "b18ed0c619c6d33297d722d7cf9249d000d5e1c7e98002d106f0b76659d786d8"
+    },
+    {
+      "id": "R2105",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "e47ca0fb92c1d51756446f52fd3970ca6938f34c2e621a1712caa0d6580e5652",
+        "java_files": 1503,
+        "source_files": 1629,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T17:47:08+00:00",
+        "end_utc": "2026-12-26T17:47:40+00:00",
+        "log_sha256": "faa34c8a1e877dcd666045f73bbdbb9df9eb0600e7f4163f6d615d1894615956",
+        "source_count": 1503,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T17:47:41+00:00",
+        "end_utc": "2026-12-26T17:48:31+00:00",
+        "jar_sha256": "690db4026b9ff9806a3edc8ffcdb234773fa7c5ab90bd7ef0e0e527918c20715",
+        "log_sha256": "6a1fbcf07b1307f35b961a0520e8d6c2de269db1da2a741f7408eac356c29418",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-26T17:48:48+00:00",
+        "end": "2026-12-26T17:52:38+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "ac29040936ad0903c73a5e8dda97e38d68975110f54d2bcb1c6b13d565a872e5",
+        "completed": 123,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-26T17:53:46+00:00",
+        "ended": "2026-12-26T17:54:51+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "7be2a5ee0b5f1c7e38121a16ccb80f0a6fa09d7100af1779be3d4ef8fa2cd988",
+        "fixture_jar_sha256": "06f0cc5a01dfeeb17ddc37af8970e8573f47dc3b1043e682096b3a3d73bbf18d",
+        "log_sha256": "e971caf30ebaeaf2a55c3ad6271b0b0803e797c1670029fd729a7237c574715b",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2105-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST fishing registry=true size=73 mapped=true",
+          "DWARVEN-TEST route choices cached=true distinct=true ore=true",
+          "DWARVEN-TEST route rows cached=true matched=true"
+        ]
+      },
+      "area": "routes/theme-header",
+      "local_evidence_sha256": "990dff4e0c170a5cb3651d68c9ce23f6c1353f04f2daf3c75c7e683112c2a98c"
+    },
+    {
+      "id": "R2106",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "2284846e0d3f5aa21f6ea746e03127d737a0e9cee6876625f035dd8d2690793f",
+        "java_files": 1482,
+        "source_files": 1608,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T18:22:11+00:00",
+        "end_utc": "2026-12-26T18:22:50+00:00",
+        "log_sha256": "888d4f7da3a749d6113ae97aaca93533fa8db4ef773ee04c426d2e347ee603c2",
+        "source_count": 1482,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T18:22:51+00:00",
+        "end_utc": "2026-12-26T18:24:42+00:00",
+        "jar_sha256": "8396014c68737dfef564a867858f26bc9fefb539feec217f32395c5e68be77f8",
+        "log_sha256": "3390231db61df805210bbc3076bdf9a9166f78d78ed00a40469f972c1e346f72",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-26T18:24:56+00:00",
+        "end": "2026-12-26T18:28:03+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "fbc03e6743774125727b6202060935988551e2ab0ef875ad1a0ab603b9f80c72",
+        "completed": 135,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-26T18:29:31+00:00",
+        "ended": "2026-12-26T18:30:59+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "1a9fe9e587958ae8568c832147da5edd001a350f621dc872691d88e1249dd1e8",
+        "fixture_jar_sha256": "96cc254d8b07cacb08200d44bc90176e717af7b057917d752b21968d9347e3c9",
+        "log_sha256": "306c4899384777fae93f0032a15b5672781e26eb86f3e8d44e21539a2e0ce183",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2106-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST preview buttons=true",
+          "DWARVEN-TEST preview depth=true",
+          "DWARVEN-TEST preview bound=true"
+        ]
+      },
+      "area": "routes/preview",
+      "local_evidence_sha256": "145818993da3e79fb759eeba45b762287e6c3807295e5397906cf1790dddacfd"
+    },
+    {
+      "id": "R2107",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "2c578c25c1c1eede4b8c1fd5902635d1e3886b6f8ad25bd86d65c42e6fec4c48",
+        "java_files": 1480,
+        "source_files": 1606,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T18:51:20+00:00",
+        "end_utc": "2026-12-26T18:51:45+00:00",
+        "log_sha256": "2fdb090465be76b8cdbc6dc82abdadae2c2def20740dc77d1a15968a62c94e7c",
+        "source_count": 1480,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T18:51:46+00:00",
+        "end_utc": "2026-12-26T18:52:39+00:00",
+        "jar_sha256": "f9c7142aaa845385dc913310cc4087594a6224ef00c81a19bb9481e2d806596b",
+        "log_sha256": "b0c20d4163e702ec67205eada81bd8ac858d456a3217807194e52d2fed024bc7",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-26T18:52:56+00:00",
+        "end": "2026-12-26T18:57:05+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "fe49304aaf2b9445a5f7eb79547ac809aacc51077499862f46ee137ace4e6d5f",
+        "completed": 143,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-26T18:59:01+00:00",
+        "ended": "2026-12-26T19:01:47+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "41db3dde08cc67b8ced8350a491b0f4fd97ea31871841df67e7ad7a4b7848193",
+        "fixture_jar_sha256": "3b8aba39371912670e215c17519e638039ee18f87b933c6bc77309990acab8c1",
+        "log_sha256": "ceaacbe605ca67b6467fa4fd42040449875d1a695abf9fada4aacb301f8a3a81",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2107-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST detail vector=true names=true",
+          "DWARVEN-TEST detail cold=true curve=true open=true shown=true back=true clear=true",
+          "DWARVEN-TEST detail clean=true"
+        ]
+      },
+      "area": "routes/detail",
+      "local_evidence_sha256": "856d92ab399b46173ef6749d365ce17fac909e32e4fbb2e3a728c0d9d3a11fc5"
+    },
+    {
+      "id": "R2108",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "94ee4b47c235a97a46f69c3599ec83886970816de75f8d1c7bba2c26ced6f2be",
+        "java_files": 1474,
+        "source_files": 1600,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-26T19:24:45+00:00",
+        "end_utc": "2026-12-26T19:25:21+00:00",
+        "log_sha256": "97e2df36e65ce48ea073ff63a812b6fcbc61bca459d24b89d181c55ac68679af",
+        "source_count": 1474,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-26T19:25:23+00:00",
+        "end_utc": "2026-12-26T19:26:23+00:00",
+        "jar_sha256": "c43e0b97ab70fc4a35ea455c63ebce1b23f05dbfc2f158f8ffbb23a0c48e32c9",
+        "log_sha256": "8c9dca06dea31cc79032f270a5b174e65ea18ca25c9b8b66709b36db0b39d9d6",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-26T19:31:28+00:00",
+        "end": "2026-12-26T19:34:37+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "8c48a93436b0f09836b6c4d589ca85b4083c0b2a73858cb23cab96da5c2bd0a3",
+        "completed": 154,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-26T19:35:22+00:00",
+        "ended": "2026-12-26T19:36:19+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "52ef9a78840865f3fae9e1eb7ba1e1cf6e8aa1631ac5e6758aa1c1f71020d016",
+        "fixture_jar_sha256": "7e607b5f6491ecdf85bda702c1666773f68b750e07ecf13c537c260996638a02",
+        "log_sha256": "994b73e5fc224ca5fc24cd216303a37fd2c5e9c5260fdbc658c52022543d6569",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2108-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST canvas registry=true presets=6 parts=12 points=163 matches=true sha256=c4590f4846c202bb6b73bd301033c4b8cec26e6bd3fd974c8ab84d3907731ffb",
+          "DWARVEN-TEST canvas flat=true ordered=true selected=true bounds=true depth=true",
+          "DWARVEN-TEST canvas clean=true"
+        ]
+      },
+      "area": "routes/canvas",
+      "local_evidence_sha256": "78b3c035921d2efdc5e31dff721febf7589bfc5ecfb77b70503e1a204c3788c9"
+    },
+    {
+      "id": "R2109",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "377bb6f757b743d9c21859f0f74dd11c92d9ab07092883995761deb5c0812fae",
+        "java_files": 1471,
+        "source_files": 1597,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-27T04:02:48+00:00",
+        "end_utc": "2026-12-27T04:03:07+00:00",
+        "log_sha256": "3c71d7b654cac2c363004307da4befb6a2ea342f0f2e7e703b8ecc3f59a63d3c",
+        "source_count": 1471,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-27T04:03:07+00:00",
+        "end_utc": "2026-12-27T04:03:39+00:00",
+        "jar_sha256": "9d9eb12cf0f2f64c90dadd59100b103a3a480454d9a19d3e557e10aaaf4ea46f",
+        "log_sha256": "598dbdc98b58aa600eb4fdcb4157ee97b581c44d31fd6cd4e08553b348efded6",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-27T04:03:47+00:00",
+        "end": "2026-12-27T04:05:43+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "7a7ed3e44709c89d9fe42326e960575c92c9921448d4f20738317b91df9ed4fc",
+        "completed": 164,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-27T04:07:50+00:00",
+        "ended": "2026-12-27T04:08:15+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "6b6c15cc40508c6f16024af4f286b276bf141f0cd2a86ae0798d811d4407d2ae",
+        "fixture_jar_sha256": "534d4705dc31cf78bec9ab54c7556683f95a1d04a9d68bb7220ea0f0ca23a9d8",
+        "log_sha256": "c6c5454d45b84312d1610fe9b75fb2985703fdd9c81c326959b988c9ee29cda5",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2109-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST input cold=true active=true typed=true deleted=true selection=true cleared=true escape=true clean=true",
+          "DWARVEN-TEST input balance=true forward=true reverse=true stationary=true",
+          "DWARVEN-TEST canvas registry=true presets=6 parts=12 points=163 matches=true sha256=c4590f4846c202bb6b73bd301033c4b8cec26e6bd3fd974c8ab84d3907731ffb"
+        ]
+      },
+      "area": "routes/input",
+      "local_evidence_sha256": "804fdfc1e2f69e04f2f5757041d74dff7e5945266a8ddb2a5aef0b7af1aca8fd"
+    },
+    {
+      "id": "R2110",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "50e1fed7de023a152fb0b4bc98aed8e842fd74789b0cd59f319eed3ab7f43981",
+        "java_files": 1470,
+        "source_files": 1596,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-27T04:20:43+00:00",
+        "end_utc": "2026-12-27T04:21:03+00:00",
+        "log_sha256": "65e793401e832248c218999293bbc585914d8acf175be59e2ecbef3288874a09",
+        "source_count": 1470,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-27T04:21:04+00:00",
+        "end_utc": "2026-12-27T04:21:26+00:00",
+        "jar_sha256": "589dfff730bf2f137c75b5f4570c04923deb7f0c11912a3c91188fc5a42a56e0",
+        "log_sha256": "284e7cf839ddd3dcab0fb15a24d191f4c5cf6b5775d5b949c1123551a31ad3f0",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-27T04:21:35+00:00",
+        "end": "2026-12-27T04:23:45+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "bef5e6f5f1caf65b19233452f4e2f26d25384ffe1047f3c9f101681ed1e0e314",
+        "completed": 179,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-27T04:30:23+00:00",
+        "ended": "2026-12-27T04:30:58+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "aa7820ef6a66ddcdb3408fe9fc3711223ea800c98d391c0fe9d1fddb9095373c",
+        "fixture_jar_sha256": "dde5915bef0d88fcfd4ff9ded9d857322ba814c54e674348ece866622149e314",
+        "log_sha256": "4a8a2edd91843d8465b26b4ba161155185f89d2a6f38f1b9782750f867899625",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2110-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST block sets=true solved=true repeated=true forward=true reverse=true stationary=true",
+          "DWARVEN-TEST block empty=4",
+          "DWARVEN-TEST input cold=true active=true typed=true deleted=true selection=true cleared=true escape=true clean=true"
+        ]
+      },
+      "area": "routes/voxel",
+      "local_evidence_sha256": "83299c7c054e016f60e1b4403b858bcf547edd5829a6cc66d6a20b7366b32e2a"
+    },
+    {
+      "id": "R2111",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "599d3f55021b3dfd7673ca9d851382df9798f5751168c608ed7fd1075fcede4d",
+        "java_files": 1459,
+        "source_files": 1585,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-27T04:38:59+00:00",
+        "end_utc": "2026-12-27T04:39:17+00:00",
+        "log_sha256": "4581ef84ba234f28fcb3da4261c8af6ac43d7503b1f143d119f28380130a353f",
+        "source_count": 1459,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-27T04:39:18+00:00",
+        "end_utc": "2026-12-27T04:39:42+00:00",
+        "jar_sha256": "01adc2e43ec8c2392ccefe4d7c52f365709d0a6a2b2534517726bd87a0636d71",
+        "log_sha256": "b20512673c9364ab4e19e27716da5e6ed0745b21373d6c540d874a075caa2cde",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-27T04:39:53+00:00",
+        "end": "2026-12-27T04:43:41+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "78ce7dee13bab8b8a2184692fca8141e8f490e8b316e1a9ca9950941f9ca0484",
+        "completed": 221,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-27T04:44:22+00:00",
+        "ended": "2026-12-27T04:44:50+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "acc7c66df6b027107809eecfcd07c288c1480862a31f5e8ff3a41c912fa07089",
+        "fixture_jar_sha256": "7b363b6e0d8faee5c7a3163e880018442f6d9c4ea0f09ff73c68c7368972144a",
+        "log_sha256": "d3f8cdd6d6d71ee6b64dc542a007635f8ebe2d2226c16b0896bb18403a3a0f41",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2111-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST edit default=true empty=true typed=true trim=true cancel=true range=true reset=true",
+          "DWARVEN-TEST edit cached=true values=true",
+          "DWARVEN-TEST edit shape=true same=true cleared=true size=20"
+        ]
+      },
+      "area": "routes/stages",
+      "local_evidence_sha256": "ebe6cd7bb360d7da06bd5e41b55f43377d0e53c7588de5b84ee3d71d434643dc"
+    },
+    {
+      "id": "R2112",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "e05d1434605c977dd85249267d1d8f516a8761f36e66c154c6bcb98e69bbbb5f",
+        "java_files": 1452,
+        "source_files": 1578,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-27T05:04:42+00:00",
+        "end_utc": "2026-12-27T05:05:12+00:00",
+        "log_sha256": "8a5a88f964b3ad399fe39ef62dd8e4a6341e698c2cfda9b3c3f62979d0d3e05d",
+        "source_count": 1452,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-27T05:05:13+00:00",
+        "end_utc": "2026-12-27T05:05:47+00:00",
+        "jar_sha256": "1193422d9ec7950f2e84702090d13a1641685e07197a57445d29e326dbe62156",
+        "log_sha256": "8fa6cb173045100775ef2b63cf08df59eeeb67a17c25187d32ed4f7719072724",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-27T05:05:57+00:00",
+        "end": "2026-12-27T05:09:52+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "1b4a64359fe0d29b76e67bb794a8c206fe1a7bbb374d0c3080eecf45bda31793",
+        "completed": 270,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-27T05:10:30+00:00",
+        "ended": "2026-12-27T05:11:08+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "41d20672bd22541d5df02b53cddb92b46d9d90342393dd5c2ae6a20bdfd92480",
+        "fixture_jar_sha256": "02707a013fdaefc84b61c8144f50602697f9e5804cf8f709cf81d3a71c9593bb",
+        "log_sha256": "68502c266bb6f34b05f817098c296e2b9db0def916c4adc9019cdccf4e16d400",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2112-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST labels routes=25 other=true",
+          "DWARVEN-TEST labels abilities=7 copies=true",
+          "DWARVEN-TEST edit default=true empty=true typed=true trim=true cancel=true range=true reset=true"
+        ]
+      },
+      "area": "routes/labels",
+      "local_evidence_sha256": "9c3432db2160e96272303b7475eec17bb24d9b46d4c759697ce42bbde62797f1"
+    },
+    {
+      "id": "R2113",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "281e88c452c18b79b4076ea424034b796286c08ab8d7c0bc00631e4a633da814",
+        "java_files": 1452,
+        "source_files": 1578,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-27T05:24:50+00:00",
+        "end_utc": "2026-12-27T05:25:06+00:00",
+        "log_sha256": "d00440e4099b74ec769afad28f38c4fd6d44448d226b4c2cb0667f6bacd21dc6",
+        "source_count": 1452,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-27T05:25:07+00:00",
+        "end_utc": "2026-12-27T05:25:29+00:00",
+        "jar_sha256": "72bd8e8a9f0af9e2ecabc0016f6fffb1684fd2c804f4e6899adc0987aa8e2f20",
+        "log_sha256": "0d13dd0a9f6eefe7ab018bde2e81821686af8c199590bb7b185716541ce10933",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-27T05:25:37+00:00",
+        "end": "2026-12-27T05:29:33+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "8148c0d440015ebbba800d1826af10ef3d16c6e908853768e90afbb69c8f85da",
+        "completed": 313,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-27T05:35:03+00:00",
+        "ended": "2026-12-27T05:35:46+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "57417894dbc1409976bb620c1036ed3852b74f52f88ff7f084fbc65c749b1b31",
+        "fixture_jar_sha256": "53f1a7301bb8f4d1b4c98064dc50557adb4154f7da5ad627e3213c12b5f53dcd",
+        "log_sha256": "2e94ff65c8078c69ad32706f1cc9dee6453d1eae9a9dac615fad1e2675788f9a",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2113-commands/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST commands total=26 names=25 reaction=[0, 1]",
+          "DWARVEN-TEST queue fossils=8 cells=97 transforms=42 names=true first=true second=true helix=true",
+          "DWARVEN-TEST queue palette=true commands=true"
+        ]
+      },
+      "area": "routes/queue",
+      "local_evidence_sha256": "c3fbf56c2ed33da61f0335dcc4f4fb47015b6cee8901e23aab794e2469e70532"
+    },
+    {
+      "id": "R2114",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "c52fb4718a7b3a9ac3888f6f228568b4b927d76b0d1cde2e360020da4addac50",
+        "java_files": 1443,
+        "source_files": 1569,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-27T05:50:39+00:00",
+        "end_utc": "2026-12-27T05:51:14+00:00",
+        "log_sha256": "44579a4775733a7755c2cfd215d7852f0471c4a77b4ae7f189e1de801e13d93d",
+        "source_count": 1443,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-27T05:51:15+00:00",
+        "end_utc": "2026-12-27T05:52:00+00:00",
+        "jar_sha256": "fc0a1e8fcd2138bc3ec8cb351523d1a46d63c9a83bdc66494de0f98f89d7896a",
+        "log_sha256": "bdb20abc6aeb18aa9c9c0de7b67c7a5cbd58c3789e536a4f099cc385b564a322",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-27T05:52:13+00:00",
+        "end": "2026-12-27T05:59:56+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "17dfffd65d27503242b86aedf62364e017d35e8fb82f04d33fff3180119cef42",
+        "completed": 338,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-27T06:04:48+00:00",
+        "ended": "2026-12-27T06:05:23+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": false,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "7a36d38d50edd09f5c235c4b67b69fd2c73df6fca3ab68a8d8b1ab2809a9563d",
+        "fixture_jar_sha256": "214be5e50ce3bda606d6722e0602506c5be77bc6fa2eddf2429700edd462e4b6",
+        "log_sha256": "6b2f9d673f4227e89830de1c1624bdcdcb4ba51535af3aba5916b2eec55aadc8",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2114-catalog/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST controls enum=true reflectionAbsent=true originalRejections=5",
+          "DWARVEN-TEST controls tools=true blocks=true names=true independent=true vertical=true horizontal=true",
+          "DWARVEN-TEST controls bound=true decimal=58 integer=58 nested=9"
+        ]
+      },
+      "area": "routes/controls",
+      "local_evidence_sha256": "aaff95bbcb1b0304a394319404978667ed571cc9bcb2d069d1682dc59b8a738e"
+    },
+    {
+      "id": "R2115",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "47431e952d6a0188df2a07413a6a0f9c96427e68ec6553fca1ec37e6bccd8741",
+        "java_files": 1435,
+        "source_files": 1561,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-27T11:46:39+00:00",
+        "end_utc": "2026-12-27T11:47:08+00:00",
+        "log_sha256": "676116a1b26693056dd3b7897f9cca4a4926d4a56d9ebbbe31af468a7701b382",
+        "source_count": 1435,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-27T11:47:09+00:00",
+        "end_utc": "2026-12-27T11:48:03+00:00",
+        "jar_sha256": "3151a202fd67fe3033546782a24bb6891f27edc9baf006d080114fbee3c3eaa2",
+        "log_sha256": "63b9fe408a428ebcce7ccf97dcb173f29f2087de78f289276ab205068ea1411f",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-27T12:05:32+00:00",
+        "end": "2026-12-27T12:16:34+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "24ba648b4a9bb38289bb42476dd0dd01248b67d6313d86d94e811b4794605b7a",
+        "completed": 383,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-27T12:18:57+00:00",
+        "ended": "2026-12-27T12:21:01+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "7a36d38d50edd09f5c235c4b67b69fd2c73df6fca3ab68a8d8b1ab2809a9563d",
+        "fixture_jar_sha256": "7437cb516dd59d93ab3f4cbdd6c2fdfc8e298039dd9c379fe53514915aa7f15b",
+        "log_sha256": "741b3e9c91201e4ba4523ad432646835f2ea4f6acd3a7ac591e938458a9444b5",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2115-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST controls enum=true reflectionAbsent=true originalRejections=5",
+          "DWARVEN-TEST controls tools=true blocks=true names=true independent=true vertical=true horizontal=true",
+          "DWARVEN-TEST controls bound=true decimal=58 integer=58 nested=9"
+        ]
+      },
+      "area": "routes/catalog",
+      "local_evidence_sha256": "015ef8e8c7823a2643f6c91602cf7d04f4550b68dd0be7ee5b2af58e9fad7d5e"
+    },
+    {
+      "id": "R2116",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "3d169af20fff0a92fc38062b707362781107abf67f6d8cf4f1c1d1dacbb5f461",
+        "java_files": 1415,
+        "source_files": 1541,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-27T12:27:52+00:00",
+        "end_utc": "2026-12-27T12:29:07+00:00",
+        "log_sha256": "97fa78086901ceb4b402eb6b9715c30ec423e172829faa241db4a888a78944dc",
+        "source_count": 1415,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-27T12:29:10+00:00",
+        "end_utc": "2026-12-27T12:31:16+00:00",
+        "jar_sha256": "b386b767a11f3274808074296b988538fb16dad35ffee71865de5e180942a72c",
+        "log_sha256": "e2abef324acf7ce3079f7671981fd1b421fe90f30e16f99ef6179508f41a19c6",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-27T12:31:34+00:00",
+        "end": "2026-12-27T12:40:31+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "a851a1e54b27423fdb69dc313a853d8ec7402207aee88d1fc8fe50d2165fcb90",
+        "completed": 406,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-27T12:41:32+00:00",
+        "ended": "2026-12-27T12:42:35+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "fc4716b62ea7df03d4e9225a09f338091af0eb3a538949aa66dce446c0a4c009",
+        "fixture_jar_sha256": "380488203a7a3fdbda4e39b8c7ba23fef9e9683b769dd84bf727f06712e8bf8c",
+        "log_sha256": "a17c56db637e610c312f9c49545656d31af1ac58f659e331fffeab879285d6d5",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2116-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST constructors menu=true count=18 sort=true museum=true copies=true",
+          "DWARVEN-TEST constructors defaults=true full=true masks=32",
+          "DWARVEN-TEST controls enum=true reflectionAbsent=true originalRejections=5"
+        ]
+      },
+      "area": "routes/constructors",
+      "local_evidence_sha256": "ce055639f847e6f1e97505c0d3a1e3874f11369d6b8de51d6708a4ea1a463213"
+    },
+    {
+      "id": "R2117",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "94e19a5997eae7de52cdc01b2378f924693ceafb1fe816080aa234a9744f3cd5",
+        "java_files": 1407,
+        "source_files": 1533,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-27T12:57:12+00:00",
+        "end_utc": "2026-12-27T12:57:41+00:00",
+        "log_sha256": "c9def93ce54089606d82012a906a65d98664517af883a1235a738411be55d921",
+        "source_count": 1407,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-27T12:57:42+00:00",
+        "end_utc": "2026-12-27T12:58:36+00:00",
+        "jar_sha256": "b8d4ce84a5a409423cf0fe3194c4a1dec9ac9f3cab5a66d114b69fc9e1a0577f",
+        "log_sha256": "0b57d5e782cf12e0dfb47faa13584bed3113b9fbb6b4e96d44d79919ab75e567",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-28T00:49:34+00:00",
+        "end": "2026-12-28T01:01:40+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "cf339366a5273daa9b678b28676e1ce3a4677748fd4ae9838bd2c1139759c2d2",
+        "completed": 440,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-28T00:45:12+00:00",
+        "ended": "2026-12-28T00:46:17+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "ce2f376d79a89fb9c68fd2ac033901cea578c8770121f3fb91c098a27db27070",
+        "fixture_jar_sha256": "bdfb8516533803afd2c1d978557beab848f52302162508315185e5b47a5eaa00",
+        "log_sha256": "fbc7dba3d378df63ca50645229d332df7000491600e028b770c6caf8a8b3fc17",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2117-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST occlusion mod=true resources=7 matched=7 api=true vector=true",
+          "DWARVEN-TEST constructors menu=true count=18 sort=true museum=true copies=true",
+          "DWARVEN-TEST constructors defaults=true full=true masks=32"
+        ]
+      },
+      "area": "routes/dependencies",
+      "local_evidence_sha256": "b9b9bb1d7bc035521f11d320b6452ae62e46cad358f345a55716d77006f19267"
+    },
+    {
+      "id": "R2118",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "cd26501494bdb2cdbd86923568d6da71f150be185935a437aa12e8e3f3ac9972",
+        "java_files": 1405,
+        "source_files": 1531,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-28T01:09:25+00:00",
+        "end_utc": "2026-12-28T01:10:59+00:00",
+        "log_sha256": "eca6cc91cd6f54c2518619f0f1ecf9b3940d32bf5e4d5d2886255958355a68a2",
+        "source_count": 1405,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-28T01:11:01+00:00",
+        "end_utc": "2026-12-28T01:12:18+00:00",
+        "jar_sha256": "76437a6f7fee893419a9eb8fde42933c31c75e535f0794ea6c86caca88789ed2",
+        "log_sha256": "b502c56ee8a6fdc4acf90deabe829a0defd55e495b3df30f5cba8e4b1e99c2d8",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-28T01:12:32+00:00",
+        "end": "2026-12-28T01:20:07+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "797845fb68badee0707ab28c3aabe4925e4f0062c5fdae0f24b7cecd6e13dd65",
+        "completed": 473,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-28T01:17:33+00:00",
+        "ended": "2026-12-28T01:19:58+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "9d153a5a04cf825de67986e7402fa8ca369e5d6643650bfa144def87d92a83dc",
+        "fixture_jar_sha256": "4a7cf0381b7103f7eec576ebb989aa2a5af08eeeba63e9eb04e4f388d7899a46",
+        "log_sha256": "23f97f0c52337bcfe3b7b76c9bf605e6b8af4b6bc33ad603ca9aa96951d7bdcf",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2118-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST menus descriptors=true defaults=true data=true rows=true",
+          "DWARVEN-TEST menus records=3 masks=20",
+          "DWARVEN-TEST menus palettes=12 swatches=48 fresh=true"
+        ]
+      },
+      "area": "routes/menus",
+      "local_evidence_sha256": "7a4b0e155d06a807edc8159d7c5c60098b0b3b3a37e32c18cc2a8d580aa25477"
+    },
+    {
+      "id": "R2119",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "76380958d95b38047aa04c600255b3e1831769315f982c22877f65dafb7bf01b",
+        "java_files": 1405,
+        "source_files": 1531,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-28T01:27:23+00:00",
+        "end_utc": "2026-12-28T01:27:57+00:00",
+        "log_sha256": "58364d0fd7d19cfc4fb0775ba46b33779c3e176510417e54a42951121c53638d",
+        "source_count": 1405,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-28T01:27:58+00:00",
+        "end_utc": "2026-12-28T01:28:55+00:00",
+        "jar_sha256": "c8b8937f657a2772622f9cb4ecbf52fe4eed35760c1f1bd9dbd7dae79c815ec7",
+        "log_sha256": "f025440da6a24c7bd195335d82f07828bc18ee84196dece18ea46cbd7112518c",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-28T01:39:17+00:00",
+        "end": "2026-12-28T01:44:28+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "529c5f87ffeea4166a94ac18367c2fbb9fb6996f7b1dabeb5637c9ccdd83d31b",
+        "completed": 497,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-28T01:31:01+00:00",
+        "ended": "2026-12-28T01:34:28+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "0c3eb6130ba7f51b54e539887f5e0bf1202820a658353a85d4c64e03ee8ee927",
+        "fixture_jar_sha256": "c647e86d7cf27df16106ca852d93b0b299ad5d4f1ae1b95b172c86290f7bb804",
+        "log_sha256": "2ec0a991b809bf162e4abff9a08a3753c7b3137b0c05f05ad1172eca9e7d0da0",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2119-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST dispatch defaults=true dynamic=true",
+          "DWARVEN-TEST dispatch idle=true parent=26 typed=true erased=true",
+          "DWARVEN-TEST dispatch captured=2 numeric=true"
+        ]
+      },
+      "area": "routes/dispatch",
+      "local_evidence_sha256": "a77ccf495221f04fb5a3b78e3a713120e4f4113ea8b2dde3a3d1adf479aba61b"
+    },
+    {
+      "id": "R2120",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "da3a41b7a7991f27cde57214c3c8945842a20b327cf25238b690dea23f0be898",
+        "java_files": 1400,
+        "source_files": 1526,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-28T01:53:35+00:00",
+        "end_utc": "2026-12-28T01:54:04+00:00",
+        "log_sha256": "2cdca238f885a2f0113158a5eaa55a7119c0ea885e7f8e274fb1a34d6156e2b6",
+        "source_count": 1400,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-28T01:54:05+00:00",
+        "end_utc": "2026-12-28T01:54:45+00:00",
+        "jar_sha256": "d3faf3aa2df22f0e61d5b4cbeccf31ef4dc70ceec455aa504a6e3cb20fe26d7f",
+        "log_sha256": "d0013281f35de4b63095e32ef2247b9c16353fc5d296f39722f7a9d8be34d1bd",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-28T01:55:01+00:00",
+        "end": "2026-12-28T02:01:10+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "825f6fc67ed2432785cf528c43282c9db0878d61f482f063e728d3274e6184a5",
+        "completed": 518,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-28T01:57:35+00:00",
+        "ended": "2026-12-28T01:59:52+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "05a4ea91f7ea98680de7222f28e872543fc8e586eac80058a5f3a9e363bd06f1",
+        "fixture_jar_sha256": "0bd23eff8cde9627379d79651b0c423e531bd3af40604444c98d22bc8c14e1a5",
+        "log_sha256": "8e2f31ff4b5a47836aedfea4771bf85cb4947ef932e77d72eb6173071ed49ebf",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2120-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST defaults state=true shared=true sizes=true opened=true closed=true clean=true",
+          "DWARVEN-TEST defaults groups=17 colors=64 gradients=4 radii=2 clean=true",
+          "DWARVEN-TEST dispatch defaults=true dynamic=true"
+        ]
+      },
+      "area": "dashboard/defaults",
+      "local_evidence_sha256": "c8fa0280d43b8f553b07566a71fb8999a0171f073fbfe484e29a1ad508c9e1ba"
+    },
+    {
+      "id": "R2121",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "0728f9cbc1092550e618dc275f470da59cb8f1dd52e9a4b14ef78ac6ba4cf673",
+        "java_files": 1399,
+        "source_files": 1525,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-28T02:10:57+00:00",
+        "end_utc": "2026-12-28T02:11:27+00:00",
+        "log_sha256": "e3958fbb15df5adc505088bb945efda0a620ff562c94530913cf556185090cb2",
+        "source_count": 1399,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-28T02:11:28+00:00",
+        "end_utc": "2026-12-28T02:12:16+00:00",
+        "jar_sha256": "2c26ed65faed7d7f4badc4d8c721ce9af1505feb50cb1f269247df621f89bb0c",
+        "log_sha256": "dee23fd4491744bda4eb9c88d7921704eda04315c49bc3bdba703fb91de55438",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-28T02:12:28+00:00",
+        "end": "2026-12-28T02:19:05+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "80e7cf571700357e0da38fb14b46353f00cf2a5e561d976f2d169627816184bc",
+        "completed": 536,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-28T02:16:58+00:00",
+        "ended": "2026-12-28T02:19:07+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "85080ab38dea92145bcd0d94b7c23366caa366a7a57d9368dcf03b00fe3f9085",
+        "fixture_jar_sha256": "f42fb590ebf632140518f276260f7858f2fe9d0182c1787b33265282c703221b",
+        "log_sha256": "24539f461179be9b4754d34bfc4451d173d091bafd96ddeecc6a64d47cad590f",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2121-phase/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST isolation events initial=true receiver=true held=true repeated=true independent=true",
+          "DWARVEN-TEST isolation nodes split=true updated=true heights=true",
+          "DWARVEN-TEST isolation terrain entries=16 exact=16 directions=4 linked=true"
+        ]
+      },
+      "area": "routes/isolation",
+      "local_evidence_sha256": "b68c65bc2bceb00f0c68cf88aff324d77d4a16f53c96e8d5535b342aed176401"
+    },
+    {
+      "id": "R2122",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "a0a72c7348c2b16252f32584d6e9c0a633c8358230879778493e8bc99e4ebbdc",
+        "java_files": 1398,
+        "source_files": 1524,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-28T02:34:05+00:00",
+        "end_utc": "2026-12-28T02:34:32+00:00",
+        "log_sha256": "1ce44b4d40ded2f19f4cf7686932eed4b0c8e36c1f9df61186b6a4414ac2e2c1",
+        "source_count": 1398,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-28T02:34:33+00:00",
+        "end_utc": "2026-12-28T02:35:22+00:00",
+        "jar_sha256": "3775ab5b8d5cfd721b0745f6c143b1ff30e3c670c86f161e21174daa1c76fd9e",
+        "log_sha256": "dee23fd4491744bda4eb9c88d7921704eda04315c49bc3bdba703fb91de55438",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-28T02:35:38+00:00",
+        "end": "2026-12-28T02:42:12+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "d375eb5370b290e8c33be0667ef55c8bf20d14998997909091b8bb7e7ecac26f",
+        "completed": 561,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-28T02:37:54+00:00",
+        "ended": "2026-12-28T02:40:15+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "26ab93cd12431eabe4959719b553ea199e12980d1cffc702a1f558456a4ea4ad",
+        "fixture_jar_sha256": "e06aa810f3627a09e34ae52ee4e756caa4c7d871fa84f85f1193f338a154325f",
+        "log_sha256": "1f19c0f3211411be571a29243ac39215780d84cd908fa2baf36fb28baed479b6",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2122-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST callbacks bus priorities=true count=3 order=true detached=true",
+          "DWARVEN-TEST callbacks route=true variants=3 args=true identities=true",
+          "DWARVEN-TEST callbacks noWork=true"
+        ]
+      },
+      "area": "routes/callbacks",
+      "local_evidence_sha256": "ffc5aae153f63da20a2e7c6703fde1b7cc175fc3361188b14ed28ae7717c0666"
+    },
+    {
+      "id": "R2123",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "d48a2bf6ba1aba169abff99e739c54267710ac6e7067020e7e753d41e0adfbfb",
+        "java_files": 1398,
+        "source_files": 1524,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-28T02:58:25+00:00",
+        "end_utc": "2026-12-28T02:58:56+00:00",
+        "log_sha256": "0880b2b155da9b11166421ea0fe447a5719159f7c126a617ffb588a715af93b4",
+        "source_count": 1398,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-28T02:58:57+00:00",
+        "end_utc": "2026-12-28T02:59:42+00:00",
+        "jar_sha256": "54708fe0ce3966108eb4c343a1a654c1527851c464aa4dbe7d29f3767a42c470",
+        "log_sha256": "8bc6492abea748596f4014e0a605a3571b9d20a095142c5f8035d5e7cb70d5c7",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-28T03:00:00+00:00",
+        "end": "2026-12-28T03:07:11+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "a68a9d5937620c0692744218e8223e85d90b9f83dfd8dcc661688a7d2cc0bef0",
+        "completed": 585,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-29T06:27:21+00:00",
+        "ended": "2026-12-29T06:28:10+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "d44b83d0def781bf7a987255d16db1a272be3df41bec8f4c91fd8748a6fc8694",
+        "fixture_jar_sha256": "873091cb24b307d759a717cb13f6ba10d5095347c40afceeb01e81484232e2ea",
+        "log_sha256": "cb627322259e95a56109fc5475a633b209e8beb4d22513120ab9f7062bb20c3f",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2123-world3/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST layout ordinary=true empty=1 rows=3 writes=3 capped=64 shifts=96 positions=true",
+          "DWARVEN-TEST layout types=12 fresh=true shared=true names=true rejections=12",
+          "DWARVEN-TEST callbacks bus priorities=true count=3 order=true detached=true"
+        ]
+      },
+      "area": "dashboard/layout",
+      "local_evidence_sha256": "6cbc47bd4ba27198088ae33c7285392a191ce509c0cd6f042e7861b3ed0d8cd9"
+    },
+    {
+      "id": "R2124",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "cbc40a4a5886117d3b5d2a59abe4f50cfe9dbc621feebe75697325e3d5528ed1",
+        "java_files": 1398,
+        "source_files": 1524,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-29T06:48:16+00:00",
+        "end_utc": "2026-12-29T06:48:58+00:00",
+        "log_sha256": "49fe97feb5d5218dd029345f943e2c4385fbaef8833dc15f2b63f9ca677191b7",
+        "source_count": 1398,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-29T06:49:00+00:00",
+        "end_utc": "2026-12-29T06:50:16+00:00",
+        "jar_sha256": "376b71e10e6335bec7a36358166679ea8edf052972fbcb4e8fac008a2352f49f",
+        "log_sha256": "1b49998b670ca5cdfe0a63153b8a85a98b645fd2c0a6d08217f93275fc7137be",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-29T07:09:16+00:00",
+        "end": "2026-12-29T07:19:51+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "8c4e46c604ebb281fb3f45c2e0fd87014375bcd0515d290da76c22fd5fee07f2",
+        "completed": 613,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-29T07:08:30+00:00",
+        "ended": "2026-12-29T07:11:05+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "53e497834b7fe270a0fc40b657adb3944ee1a0429e6124373f17199593195fba",
+        "fixture_jar_sha256": "4ac17cb08bcabb6a63c79b433fcf0712cc1d223ba43494751a837e063074acae",
+        "log_sha256": "64794e46201b1ffacb0ec5382ee9283682611f7f60a0154d585f97c0c7e002ef",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2124-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST lifecycle events=true listeners=true",
+          "DWARVEN-TEST lifecycle presetCount=7 custom=true restored=true",
+          "DWARVEN-TEST layout ordinary=true empty=1 rows=3 writes=3 capped=64 shifts=96 positions=true"
+        ]
+      },
+      "area": "dashboard/lifecycle",
+      "local_evidence_sha256": "5d59472fb54feeb7449368c0cfc20781b5ba43c01721e677fba4e8a01f018ac3"
+    },
+    {
+      "id": "R2125",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "6334c3d07d6a6ff77707a3a9f30807a88f715bfb17dbbec21405d9f104fc9117",
+        "java_files": 1398,
+        "source_files": 1524,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-29T07:35:18+00:00",
+        "end_utc": "2026-12-29T07:36:03+00:00",
+        "log_sha256": "6d8b94698bce2e7239d09dab0a51492580ac62151d340a441e9fe73f35848196",
+        "source_count": 1398,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-29T07:36:05+00:00",
+        "end_utc": "2026-12-29T07:37:23+00:00",
+        "jar_sha256": "69965fa5836721c88208d9be89e122a0325bdf6f2b8f8413049160d7d35a3a83",
+        "log_sha256": "5c7e1c78f538466f3cf82ab6548204a333ab9a01c9582be2bb1d07b102f46676",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-29T07:51:19+00:00",
+        "end": "2026-12-29T07:59:52+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "b112b976d706c1f55443a7e8872091e7d054e9ab123138ed4751a227f2644b2e",
+        "completed": 638,
+        "observed_failures": 0
+      },
+      "world_fixture": {
+        "started": "2026-12-29T07:48:27+00:00",
+        "ended": "2026-12-29T07:50:14+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "scenario_pass": true,
+        "macro_exceptions": 0,
+        "polinex_errors": 0,
+        "event_errors": 0,
+        "stable_inputs": true,
+        "integrated": true,
+        "saved": true,
+        "fixture_source_sha256": "80de98c4abc16dda9478d1e18d8d27e8a2db7b17cddbf2e0dc50dec13013a84c",
+        "fixture_jar_sha256": "1df901f88067650bd4504d541e23203e94042a73f023009bc1847e3d2f4efa66",
+        "log_sha256": "31a8c30a763317e29bcd1fc1a1a6f4a8cbc53e97ba83fa82f67f3e81ea6b51d9",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "-I",
+          "$ROOT/.analysis/tmp-r2125-world/run.init.gradle",
+          "runClient",
+          "-x",
+          "compileJava",
+          "--offline",
+          "--console=plain",
+          "--no-daemon",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ],
+        "sample_assertions": [
+          "DWARVEN-TEST museum rows=7 empty=true reset=true miss=true",
+          "DWARVEN-TEST lifecycle events=true listeners=true",
+          "DWARVEN-TEST lifecycle presetCount=7 custom=true restored=true"
+        ]
+      },
+      "area": "dashboard/museum",
+      "local_evidence_sha256": "8f041323bbf97b90786a6b41bff42586ecf99e37a95192286868150e4a09eef4"
+    },
+    {
+      "id": "R2126",
+      "source": {
+        "head": "5107c1f7ea1e7f8a481e5439a89d7f304008cb45",
+        "source_sha256": "ded2ce9bb1f76a2e9106c4393947eedc9b54918656d9bb5ba60bcfb798ba27ff",
+        "java_files": 1398,
+        "source_files": 1524,
+        "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230"
+      },
+      "inputs_unchanged": true,
+      "javac": {
+        "exit": 0,
+        "errors": 0,
+        "start_utc": "2026-12-29T08:07:05+00:00",
+        "end_utc": "2026-12-29T08:07:38+00:00",
+        "log_sha256": "a3a33886b8e566c17512364938bd37312e69d9f75df2647ccc48455ec08b70f1",
+        "source_count": 1398,
+        "command": [
+          "$GIT/bin/bash.EXE",
+          ".analysis/fastjavac.sh"
+        ]
+      },
+      "gradle": {
+        "exit": 0,
+        "start_utc": "2026-12-29T08:07:39+00:00",
+        "end_utc": "2026-12-29T08:08:22+00:00",
+        "jar_sha256": "7564145057115e19b920d040427caf27adf05ae74b8376e1e484bc4b9afd800a",
+        "log_sha256": "5c1471aa07820149eef774e2d8107791301792147329c6c5f11a53f0dcf2c4ad",
+        "command": [
+          "$ROOT/polinex-src/gradlew.bat",
+          "build",
+          "--offline",
+          "--console=plain",
+          "--max-workers=2",
+          "-Dorg.gradle.jvmargs=-Xmx1100m"
+        ]
+      },
+      "probes": {
+        "start": "2026-12-29T08:08:35+00:00",
+        "end": "2026-12-29T08:13:33+00:00",
+        "pass": true,
+        "stable_inputs": true,
+        "script_sha256": "8629e1d4a0e7d344d77f02c2571d14ec7173017bdffb0435b0fe95da5c7ca3d1",
+        "completed": 659,
+        "observed_failures": 0
+      },
+      "area": "routes/timers",
+      "local_evidence_sha256": "1d4cab0ef556351228177016c19a77fd39d190b943faa571b97f9c212bf25516"
+    }
+  ]
+}

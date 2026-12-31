@@ -227,7 +227,7 @@ public final class lIllllIIlllIllIlIllIIIlIIlIIllIllIIIlIIlIIIlIllIIlIIIlIIllIIl
          var4 = (Collection)var4;
       }
 
-      boolean var5 = ((me.octo.client.PXDyn)var4).isEmpty();
+      boolean var5 = ((Collection<?>)var4).isEmpty();
       if (var2 != null) {
          var5 = !var5;
       }
@@ -1101,20 +1101,30 @@ public final class lIllllIIlllIllIlIllIIIlIIlIIllIllIIIlIIlIIIlIllIIlIIIlIIllIIl
          return b[var2];
       }
    
-    public static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0, int var1, int var2, int var3, Object var4) {
-        if ((var3 & 1) != 0) {
-            var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-        }
-        if ((var3 & 2) != 0) {
-            var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-        }
-        return var0.a(var1, var2);
-    }}
+      public static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0, int var1, int var2, int var3, Object var4) {
+         int[] var5 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+         if (var5 == null) {
+            var2 = var3 & 1;
+         } else {
+            if ((var3 & 1) != 0) {
+               var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+            }
+            if ((var3 & 2) != 0) {
+               var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+            }
+         }
+         return var0.a(var1, var2);
+      }
+   }
 
    // PX-FIX synth restored from jar bytecode
   public static void a(me.octo.client.utils.lIllllIIlllIllIlIllIIIlIIlIIllIllIIIlIIlIIIlIllIIlIIIlIIllIIlllIllIIlIllllIlIIllIllIl p0, net.minecraft.client.gui.GuiGraphicsExtractor p1, net.minecraft.client.gui.screens.inventory.AbstractContainerScreen p2, net.minecraft.world.inventory.Slot p3, int p4, int p5, int p6, java.lang.Object p7) {
       int[] pxmask = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
-      if ((pxmask != null) || (p6 & 16) != 0) { p5 = 1; }
+      if (pxmask == null) {
+         p5 = p6 & 16;
+      } else if ((p6 & 16) != 0) {
+         p5 = 1;
+      }
       p0.a(p1, p2, p3, p4, p5);
    }
 }

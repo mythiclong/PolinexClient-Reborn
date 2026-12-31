@@ -222,67 +222,33 @@ public final class IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIII
 
    @SubscribeEvent
    public final void a(@NotNull me.octo.client.events.impl.llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII var1) {
-      Object var10000 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
-      short var10002 = 25994;
-      short var10003 = 1369;
+      int[] guard = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
       Intrinsics.checkNotNullParameter(var1, "event");
-      Object var2 = var10000;
-      byte var4 = ((byte)((me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m()) ? 1 : 0));
-      if (var2 != null) {
-         if (var4 == 0) {
+      boolean active = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m();
+      if (guard == null) {
+         llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = active ? 1 : 0;
+      } else {
+         if (!active) {
             return;
          }
-
-         var4 = ((java.util.function.Supplier<Byte>)(() -> { lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.a(10000); return 0; })).get();
-      }
-
-      label44: {
-         if (var2 != null) {
-            if (var4 == 0) {
-               break label44;
-            }
-
-            var4 = 0;
+         if (lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.a((Number)Integer.valueOf(10000))) {
+            llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = 0;
          }
-
-         llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = var4;
       }
-
-      var10000 = this.a().player;
-      if (var2 != null) {
-         if (var10000 == null) {
-            return;
-         }
-
-         var10000 = (Entity)var10000;
+      Entity player = this.a().player;
+      if (guard != null && player == null) {
+         return;
       }
-
-      Vec3 var6 = me.octo.client.utils.player.llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII.a((Entity)var10000);
-      if (var6 != null) {
-         Vec3 var3 = var6;
-         if (IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .g()
-            == me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl
-            )
-          {
-            double var8;
-            int var7 = (
-                     var8 = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .b(var3, new Vec3(0.5, 127.0, 200.5))
-                        - 36.0
-                  )
-                  == 0.0
-               ? 0
-               : (var8 < 0.0 ? -1 : 1);
-            if (var2 != null) {
-               if (var7 >= 0) {
-                  return;
-               }
-
-               var7 = 0;
-            }
-
-            IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = var7;
+      Vec3 position = me.octo.client.utils.player.llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII.a(player);
+      if (position == null) {
+         return;
+      }
+      if (IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g() == me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl) {
+         double distance = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(position, new Vec3(0.5, 127.0, 200.5));
+         if (guard == null) {
+            IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = distance < 36.0 ? -1 : distance == 36.0 ? 0 : 1;
+         } else if (distance < 36.0) {
+            IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = 0;
          }
       }
    }
@@ -306,99 +272,44 @@ public final class IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIII
    }
 
    @SubscribeEvent
-   public final void a(@NotNull me.octo.client.events.impl.IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll var1) { String var13 = null; // PX-FIX hoist
-        
-      Object var8 = null; // PX-FIX
-      short var10001 = 26000;
-      short var10002 = 26282;
+   public final void a(@NotNull me.octo.client.events.impl.IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll var1) {
       Intrinsics.checkNotNullParameter(var1, "event");
-      int[] var10000 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
-      Packet var3 = var1.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-      int[] var2 = var10000;
-      boolean var6 = var3 instanceof ClientboundSystemChatPacket;
-      if (var2 != null) {
-         if (!var6) {
+      int[] guard = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
+      Packet packet = var1.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      boolean overlay = packet instanceof ClientboundSystemChatPacket;
+      if (guard != null) {
+         if (!overlay) {
             return;
          }
-
-         var6 = ((ClientboundSystemChatPacket)var3).overlay();
+         overlay = ((ClientboundSystemChatPacket)packet).overlay();
       }
-
-      if (var6) {
-         this.a((ClientboundSystemChatPacket)var3);
-         this.b((ClientboundSystemChatPacket)var3);
-         if (var2 != null) {
+      if (overlay) {
+         this.a((ClientboundSystemChatPacket)packet);
+         this.b((ClientboundSystemChatPacket)packet);
+         if (guard != null) {
             return;
          }
       }
-
-      String var4;
-      IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll var7 = IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-       var13 = ((ClientboundSystemChatPacket)var3).content().getString();
-      short var10003 = 25989;
-      short var10004 = 29290;
-      Intrinsics.checkNotNullExpressionValue(var13, "getString(...)");
-      var4 = var7.a(var13);
-      var10001 = 26010;
-      var10002 = -3910;
-      var8 = StringsKt.startsWith(var4, "Your", false);
-      label38:
-      if (var2 != null) {
-         label46:
-         if (!((Boolean)var8)) {
-            CharSequence var9 = var4;
-            var10001 = 26009;
-            var10002 = -12318;
-            boolean var10 = StringsKt.contains(var9, "is empty! Refuel it by talking to a Drill Mechanic!", false);
-            if (var2 != null) {
-               if (!var10) {
-                  CharSequence var11 = var4;
-                  var10001 = 25988;
-                  var10002 = -29479;
-                  var8 = StringsKt.contains(var11, "is close to empty! Refuel it by talking to a Drill Mechanic!", false);
-                  if (var2 == null) {
-                     break label38;
-                  }
-
-                  if (((Boolean)(var8))) {
-                     break label46;
-                  }
-               }
-
-               var10 = true;
-            }
-
-            IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = var10;
+      IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll formatter = IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      String raw = ((ClientboundSystemChatPacket)packet).content().getString();
+      Intrinsics.checkNotNullExpressionValue(raw, "getString(...)");
+      String text = formatter.a(raw);
+      boolean own = StringsKt.startsWith(text, "Your", false);
+      int count;
+      if (guard == null) {
+         count = own ? 1 : 0;
+      } else {
+         if (own && (StringsKt.contains(text, "is empty! Refuel it by talking to a Drill Mechanic!", false)
+            || StringsKt.contains(text, "is close to empty! Refuel it by talking to a Drill Mechanic!", false))) {
+            IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = true;
          }
-
-         var8 = StringsKt.startsWith(var4, "[", false);
-      }
-
-      if (var2 != null) {
-         if (!((Boolean)var8)) {
+         if (StringsKt.startsWith(text, "[", false) || !StringsKt.contains(text, " Commission Complete! ", false)) {
             return;
          }
-
-         CharSequence var12 = var4;
-         var10001 = 26011;
-         var10002 = -8663;
-         var8 = StringsKt.contains(var12, " Commission Complete! ", false);
+         count = IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll;
       }
-
-      if (var2 != null) {
-         if (((Boolean)(var8))) {
-            return;
-         }
-
-         var8 = IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll;
-      }
-
-      int var5 =((Integer)( var8));
-      IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = var5 + 1;
-      var10001 = 26012;
-      var10002 = 6376;
-      IlllllllIlIIIlIlIIIlIIllIllIIIlllIlllIIIlIlIlIIIlIlIlIIlIlllIIlIllIlIlIlIlIllIllIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .a("commissions", 1L);
+      IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = count + 1;
+      IlllllllIlIIIlIlIIIlIIllIllIIIlllIlllIIIlIlIlIIIlIlIlIIlIlllIIlIllIlIlIlIlIllIllIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a("commissions", 1L);
    }
 
    @SubscribeEvent
@@ -413,552 +324,173 @@ public final class IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIII
    }
 
    @SubscribeEvent
-   public final void a(@NotNull me.octo.client.events.impl.IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI var1) { ArrayList var13 = null; // PX-FIX hoist
-        
-      double var39 = 0; // PX-FIX
-      Object var36 = null; // PX-FIX
-      int[] var2 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
-      me.octo.client.events.impl.IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI var10000 = var1;
-      if (var2 != null) {
-         short var10001 = 25994;
-         short var10002 = 1369;
+   public final void a(@NotNull me.octo.client.events.impl.IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI var1) {
+      int[] guard = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
+      if (guard != null) {
          Intrinsics.checkNotNullParameter(var1, "event");
          if (this.a().player == null) {
             return;
          }
-
-         var10000 = var1;
+      }
+      BlockPos position = var1.k();
+      if (position == null || guard == null) {
+         return;
+      }
+      BlockState current = var1.m();
+      if (current == null) {
+         return;
+      }
+      BlockState previous = var1.l();
+      if (previous == null) {
+         return;
+      }
+      BlockPos player = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.r();
+      int dx = position.getX() - player.getX();
+      int dy = position.getY() - player.getY();
+      int dz = position.getZ() - player.getZ();
+      if (dx * dx + dy * dy + dz * dz > 36) {
+         return;
       }
 
-      BlockPos var32 = var10000.k();
-      if (var32 != null) {
-         BlockPos var3 = var32;
-         if (var2 != null) {
-            BlockState var33 = var1.m();
-            if (var33 != null) {
-               BlockState var4 = var33;
-               if (var2 != null) {
-                  BlockState var34 = var1.l();
-                  if (var34 != null) {
-                     BlockState var5 = var34;
-                     BlockPos var6 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                        .r();
-                     int var7 = var3.getX() - var6.getX();
-                     int var8 = var3.getY() - var6.getY();
-                     int var9 = var3.getZ() - var6.getZ();
-                     int var35 = var7 * var7 + var8 * var8 + var9 * var9;
-                     if (var2 != null) {
-                        if (var35 > 36) {
-                           return;
-                        }
-
-                        var35 = ((IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .e(var5)) ? 1 : 0);
-                     }
-
-                     label256: {
-                        if (var2 != null) {
-                           if (var35 != 0) {
-                              var35 = ((var4.is(Blocks.SANDSTONE)) ? 1 : 0);
-                              break label256;
-                           }
-
-                           var35 = ((IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .f(var5)) ? 1 : 0);
-                        }
-
-                        if (var2 != null) {
-                           if (var35 != 0) {
-                              var35 = ((var4.is(Blocks.RED_SANDSTONE)) ? 1 : 0);
-                              break label256;
-                           }
-
-                           var35 = ((IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .g(var5)) ? 1 : 0);
-                        }
-
-                        if (var2 != null) {
-                           var35 = var35 != 0 ? (var4.is(Blocks.BROWN_TERRACOTTA) ? 1 : 0) : 0;
-                        }
-                     }
-
-                     int var10 = var35;
-                     var36 = var4.isAir();
-                     label229:
-                     if (var2 != null) {
-                        if (((Boolean)(var36))) {
-                           var36 = var4.is(Blocks.BEDROCK);
-                           if (var2 == null) {
-                              break label229;
-                           }
-
-                           if (((Boolean)(var36))) {
-                              var36 = var10;
-                              if (var2 == null) {
-                                 break label229;
-                              }
-
-                              if (var10 == 0) {
-                                 return;
-                              }
-                           }
-                        }
-
-                        var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .a(var5);
-                     }
-
-                     label258: {
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var11 = IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .b(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var17 = IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .p(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var18 = lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .k(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var19 = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .D(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var20 = lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .l(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var21 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .m(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var22 = llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .n(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var23 = IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .o(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var24 = IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .c(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var25 = llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .d(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var26 = IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .e(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var27 = lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .f(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (!((Boolean)var36)) {
-                              int var28 = llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl++;
-                              if (var2 != null) {
-                                 break label258;
-                              }
-                           }
-
-                           var36 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .g(var5);
-                        }
-
-                        if (var2 != null) {
-                           if (((Boolean)(var36))) {
-                              return;
-                           }
-
-                           var36 = lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll;
-                        }
-
-                        int var29 =((Integer)( var36));
-                        lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll = var29 + 1;
-                        if (var2 == null) {
-                           return;
-                        }
-                     }
-
-                     ArrayList var14 = lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .b();
-                     boolean var16 = false;
-                     boolean var37 = var14.isEmpty();
-                     if (var2 != null) {
-                        var37 = !var37;
-                     }
-
-                     label141: {
-                         var13 = var37 ? var14 : null;
-                        Object var38 = var13;
-                        if (var2 != null) {
-                           if (var13 == null) {
-                              var39 = 0.0;
-                              break label141;
-                           }
-
-                           var38 = var13;
-                        }
-
-                        var39 = CollectionsKt.averageOfDouble((Iterable)var38);
-                     }
-
-                     double var30 = var39;
-                     double var41;
-                     int var40 = (var41 = Math.abs(var30) - (Double.MAX_VALUE)) == 0.0 ? 0 : (var41 < 0.0 ? -1 : 1);
-                     if (var2 != null) {
-                        var40 = var40 <= 0 ? 1 : 0;
-                     }
-
-                     if (var40 != 0) {
-                        lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .a(
-                              lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .c()
-                                 + var30
-                           );
-                     }
-
-                     int var31 = llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI++;
-                     lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.f();
-                     return;
-                  }
-               }
-
-               return;
-            }
-         }
+      boolean replaced;
+      if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e(previous)) {
+         replaced = current.is(Blocks.SANDSTONE);
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.f(previous)) {
+         replaced = current.is(Blocks.RED_SANDSTONE);
+      } else {
+         replaced = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g(previous) && current.is(Blocks.BROWN_TERRACOTTA);
       }
+      if (!current.isAir() && !current.is(Blocks.BEDROCK) && !replaced) {
+         return;
+      }
+
+      if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(previous)) {
+         IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(previous)) {
+         IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.p(previous)) {
+         lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.k(previous)) {
+         lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.D(previous)) {
+         lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.l(previous)) {
+         IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.m(previous)) {
+         llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.n(previous)) {
+         IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.o(previous)) {
+         IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(previous)) {
+         llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d(previous)) {
+         IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e(previous)) {
+         lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.f(previous)) {
+         llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl++;
+      } else if (IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g(previous)) {
+         lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll++;
+      } else {
+         return;
+      }
+
+      ArrayList<Double> history = lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b();
+      double average = history.isEmpty() ? 0.0 : CollectionsKt.averageOfDouble(history);
+      if (Math.abs(average) <= Double.MAX_VALUE) {
+         lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c() + average);
+      }
+      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI++;
+      lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.f();
    }
 
-   private final void a(ClientboundSystemChatPacket var1) { MatchResult var13 = null; // PX-FIX hoist
-        
-      int var22 = 0; // PX-FIX
-      Object var21 = null; // PX-FIX
-      Object var19 = null; // PX-FIX
-      Object var10 = null; // PX-FIX
-      int[] var10000 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
-      IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll var10001 = IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-      String var10002 = var1.content().getString();
-      short var10004 = 25996;
-      short var10005 = -3243;
-      Intrinsics.checkNotNullExpressionValue(var10002, "getString(...)");
-      String var3 = var10001.a(var10002);
-      int[] var2 = var10000;
-      if (var3.length() >= 3) {
-         short var23 = 26014;
-         short var10003 = -23729;
-         MatchResult var5 = (new Regex("(\\d{1,3}(?:,\\d{3})*)/\\d+k?\\s+Drill Fuel")).find( var3, 0);
-          var13 = var5;
-         if (var2 != null) {
-            if (var5 == null) {
-               return;
-            }
-
-            var13 = var5;
+   private final void a(ClientboundSystemChatPacket var1) {
+      int[] guard = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
+      IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll formatter = IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      String raw = var1.content().getString();
+      Intrinsics.checkNotNullExpressionValue(raw, "getString(...)");
+      String text = formatter.a(raw);
+      if (text.length() < 3) {
+         return;
+      }
+      MatchResult match = new Regex("(\\d{1,3}(?:,\\d{3})*)/\\d+k?\\s+Drill Fuel").find(text, 0);
+      if (guard != null && match == null) {
+         return;
+      }
+      List<String> groups = match.getGroupValues();
+      if (guard != null && groups == null) {
+         return;
+      }
+      String first = guard == null ? (String)(Object)groups : groups.get(1);
+      if (guard != null && first == null) {
+         return;
+      }
+      String digits = guard == null ? first : StringsKt.replace(first, ",", "", false);
+      if (guard != null && digits == null) {
+         return;
+      }
+      Integer parsed = StringsKt.toIntOrNull(digits);
+      if (guard != null && parsed == null) {
+         return;
+      }
+      int fuel = parsed;
+      var main = guard == null ? null : lIIllIlIIllIIIlIIlIIlIIllIIllIIIllIIIlIlIIlIlIlIlIlIllIllIlIIlIIIllIlIIIlIIlIIlIIIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.q();
+      Integer mainIndex = main == null ? null : main.b();
+      var other = guard == null ? null : lIIllIlIIllIIIlIIlIIlIIllIIllIIIllIIIlIlIIlIlIlIlIlIllIllIlIIlIIIllIlIIIlIIlIIlIIIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.o();
+      Integer otherIndex = other == null ? null : other.b();
+      int current = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.K();
+      if (guard != null) {
+         if (mainIndex != null && otherIndex != null && current == otherIndex && !Intrinsics.areEqual(otherIndex, mainIndex)) {
+            return;
          }
-
-         List var6 = var13.getGroupValues();
-         var10000 = (int[])(Object)var6;
-         if (var2 != null) {
-            if (var6 == null) {
-               return;
-            }
-
-            var10000 = (int[])var6.get(1);
-         }
-
-         String var7 = (String)(Object)var10000;
-         String var15 = var7;
-         if (var2 != null) {
-            if (var7 == null) {
-               return;
-            }
-
-            var15 = StringsKt.replace(var7, ",", "", false);
-         }
-
-         String var8 = var15;
-         String var16 = var8;
-         if (var2 != null) {
-            if (var8 == null) {
-               return;
-            }
-
-            var16 = var8;
-         }
-
-         Integer var9 = StringsKt.toIntOrNull(var16);
-         Integer var17 = var9;
-         if (var2 != null) {
-            if (var9 == null) {
-               return;
-            }
-
-            var17 = var9;
-         }
-
-         int var4;
-         label68: {
-            var4 = var17;
-            if (var2 != null) {
-               me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var18 = lIIllIlIIllIIIlIIlIIlIIllIIllIIIllIIIlIlIIlIlIlIlIlIllIllIlIIlIIIllIlIIIlIIlIIlIIIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .q();
-               if (var18 != null) {
-                  var19 = var18.b();
-                  break label68;
-               }
-            }
-
-            var19 = null;
-         }
-
-         label62: {
-            var10 = var19;
-            if (var2 != null) {
-               me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var20 = lIIllIlIIllIIIlIIlIIlIIllIIllIIIllIIIlIlIIlIlIlIlIlIllIllIlIIlIIIllIlIIIlIIlIIlIIIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .o();
-               if (var20 != null) {
-                  var21 = var20.b();
-                  break label62;
-               }
-            }
-
-            var21 = null;
-         }
-
-         Integer var11 =((Integer)( var21));
-         int var12 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .K();
-         if (var2 != null) {
-            label54: {
-               if (var10 != null && var11 != null) {
-                  var22 = var12;
-                  if (var2 == null) {
-                     break label54;
-                  }
-
-                  if (var12 == var11) {
-                     var22 = ((Intrinsics.areEqual(var11, var10)) ? 1 : 0);
-                     if (var2 == null) {
-                        break label54;
-                     }
-
-                     if (var22 == 0) {
-                        return;
-                     }
-                  }
-               }
-
-               var22 = var4;
-            }
-
-            IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = var22;
-         }
+         IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = fuel;
       }
    }
-
    // $VF: Irreducible bytecode was duplicated to produce valid code
-   private final void b(ClientboundSystemChatPacket var1) { short var13 = (short)0; // PX-FIX hoist
-        
-      Object var10 = null; // PX-FIX
-      int[] var10000 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
-      IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll var10001 = IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-      String var10002 = var1.content().getString();
-      short var10004 = 25996;
-      short var10005 = -3243;
-      Intrinsics.checkNotNullExpressionValue(var10002, "getString(...)");
-      String var3 = var10001.a(var10002);
-      int[] var2 = var10000;
-      if (var3.length() >= 3) {
-         short var14 = 25985;
-         short var10003 = -1242;
-         Regex var4 = new Regex("\\+([0-9,.]+(?:\\.[0-9]+)?)\\sMining", RegexOption.IGNORE_CASE);
-         MatchResult var5 = (var4).find( var3, 0);
-         var10000 = (int[])(Object)var5;
-         if (var2 != null) {
-            if (var5 == null) {
-               return;
-            }
-
-            var10000 = (int[])(Object)(var5.getGroupValues().get(1));
-         }
-
-         label53: {
-            String var6 = (String)(Object)var10000;
-            if (var2 != null) {
-               Double var9 = StringsKt.toDoubleOrNull(StringsKt.replace(var6, ",", "", false));
-               if (var9 != null) {
-                  var10 = (int)var9.doubleValue();
-                  break label53;
-               }
-            }
-
-            var10 = 0;
-         }
-
-         int var7 =((Integer)( var10));
-         int var11 = var7;
-         if (var2 != null) {
-            if (var7 > 0) {
-               lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI var12 = lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a();
-               if (var2 != null) {
-                  final lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI var12f = var12;
-                  if (!((java.util.function.Supplier<Boolean>)(() -> { var12f.a(1500); return false; })).get()) {
-                     return;
-                  }
-
-                  lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a(
-                        lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .c()
-                           + var7
-                     );
-                   var13 = 26003;
-                  short var15 = -4114;
-                  IlllllllIlIIIlIlIIIlIIllIllIIIlllIlllIIIlIlIlIIIlIlIlIIlIlllIIlIllIlIlIlIlIllIllIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a("miningXp", var7);
-                  var12 = lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a();
-               }
-
-               var12.f();
-               return;
-            }
-
-            var11 = lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .b()
-               .size();
-         }
-
-         while (var11 > 10) {
-            lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .b()
-               .remove(0);
-            if (var2 == null) {
-               return;
-            }
-
-            if (var2 == null) {
-               break;
-            }
-
-            var11 = lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .b()
-               .size();
-         }
-
-         lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .b()
-            .add((double)var7);
+   private final void b(ClientboundSystemChatPacket var1) {
+      int[] guard = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
+      IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll formatter = IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      String raw = var1.content().getString();
+      Intrinsics.checkNotNullExpressionValue(raw, "getString(...)");
+      String text = formatter.a(raw);
+      if (text.length() < 3) {
+         return;
       }
+      Regex pattern = new Regex("\\+([0-9,.]+(?:\\.[0-9]+)?)\\sMining", RegexOption.IGNORE_CASE);
+      MatchResult match = pattern.find(text, 0);
+      if (guard != null && match == null) {
+         return;
+      }
+      String first = guard == null ? (String)(Object)match : match.getGroupValues().get(1);
+      int amount = 0;
+      if (guard != null) {
+         Double parsed = StringsKt.toDoubleOrNull(StringsKt.replace(first, ",", "", false));
+         if (parsed != null) {
+            amount = (int)parsed.doubleValue();
+         }
+         if (amount > 0) {
+            if (lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a().a((Number)Integer.valueOf(1500))) {
+               lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c() + amount);
+               IlllllllIlIIIlIlIIIlIIllIllIIIlllIlllIIIlIlIlIIIlIlIlIIlIlllIIlIllIlIlIlIlIllIllIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a("miningXp", (long)amount);
+               lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a().f();
+            }
+            return;
+         }
+         while (lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b().size() > 10) {
+            lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b().remove(0);
+         }
+      }
+      lIIllIlIlllIlIIIIIIIIlIllllIlIlIIlllIllIIIlIllIIlIIlIIlIlIlIIIIlIIIlllIIIlIlIIIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b().add((double)amount);
    }
 
    private final void a(ClientboundSetPlayerTeamPacket param1) {
       int[] var2 = me.octo.client.utils.IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
       java.util.Optional var3 = param1.getParameters();
       kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(var3, "getParameters(...)");
+      if (var2 == null) {
+         return;
+      }
       net.minecraft.network.protocol.game.ClientboundSetPlayerTeamPacket.Parameters var9 = (net.minecraft.network.protocol.game.ClientboundSetPlayerTeamPacket.Parameters) kotlin.jvm.optionals.OptionalsKt.getOrNull(var3);
       if (var9 == null) {
          return;
@@ -1008,6 +540,9 @@ public final class IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIII
       int[] var2 = me.octo.client.utils.IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
       java.util.Optional var3 = param1.getParameters();
       kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(var3, "getParameters(...)");
+      if (var2 == null) {
+         return;
+      }
       net.minecraft.network.protocol.game.ClientboundSetPlayerTeamPacket.Parameters var9 = (net.minecraft.network.protocol.game.ClientboundSetPlayerTeamPacket.Parameters) kotlin.jvm.optionals.OptionalsKt.getOrNull(var3);
       if (var9 == null) {
          return;
@@ -1115,7 +650,7 @@ public final class IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIII
                               this.a(var6, "Gemstone: ", IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIIIlIIlIlIIIIIlIllIIIlIlIlI::a);
                               var10002 = 26008;
                               var10003 = 4719;
-                              this.a(var6, "Mithril: ", IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIIIlIIlIlIIIIIlIllIIIlIlIlI::b);
+                              this.a(var6, "Mithril: ", value -> IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIIIlIIlIlIIIIIlIllIIIlIlIlI.b(value.doubleValue()));
                               var10002 = 25991;
                               var10003 = 27138;
                               this.a(var6, "Glacite: ", IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIIIlIIlIlIIIIIlIllIIIlIlIlI::c);
@@ -1133,46 +668,23 @@ public final class IllllIIIIIlllIIllIIIIIllIlIllllIIIIllIlIlIIllIIIlllllIIIIIIII
    }
 
    private final void a(String var1, String var2, Function1<? super Double, Unit> var3) {
-      int[] var10000 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
-      short var10003 = 25995;
-      short var10004 = -2430;
-      Regex var5 = new Regex("(\\d+)");
-      int[] var4 = var10000;
-      if (StringsKt.contains(var1, var2, false)) {
-         MatchResult var9 = (var5).find( var1, 0);
-         if (var9 == null) {
-            return;
-         }
-
-         Object var10 = var9.getGroupValues();
-         if (var4 != null) {
-            if (var10 == null) {
-               return;
-            }
-
-            var10 = ((me.octo.client.PXDyn)var10).get(1);
-         }
-
-         label38: {
-            String var11 = (String)var10;
-            if ((String)var10 != null) {
-               var10 = StringsKt.toDoubleOrNull(var11);
-               if (var4 == null) {
-                  break label38;
-               }
-
-               if (var10 != null) {
-                  var10 = (Number)var10;
-                  break label38;
-               }
-            }
-
-            return;
-         }
-
-         double var6 = ((me.octo.client.PXDyn)var10).doubleValue();
-         boolean var8 = false;
-         var3.invoke(var6);
+      int[] guard = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
+      Regex pattern = new Regex("(\\d+)");
+      if (!StringsKt.contains(var1, var2, false)) {
+         return;
+      }
+      MatchResult match = pattern.find(var1, 0);
+      if (match == null) {
+         return;
+      }
+      List<String> groups = match.getGroupValues();
+      String first = guard == null ? (String)(Object)groups : groups == null ? null : groups.get(1);
+      if (first == null) {
+         return;
+      }
+      Number value = StringsKt.toDoubleOrNull(first);
+      if (guard == null || value != null) {
+         var3.invoke(value.doubleValue());
       }
    }
 

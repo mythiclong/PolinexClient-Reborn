@@ -32,45 +32,65 @@ public final class lIIIIlIIlIIlIIIIlllIllIlllIIIIIllIIIlIIIllIIlIlllIIlIIIllIlIl
    }
 
    public final int b() {
-      int[] var1 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
-      Iterator var2 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.iterator();
-      int var3 = ((IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)var2.next()).a();
-      while (var2.hasNext()) {
-         int var5 = ((IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)var2.next()).a();
-         if (var5 > var3) {
-            var3 = var5;
+      int[] guard = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
+      Iterator<IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll> upper = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.iterator();
+      Object first = upper;
+      if (guard != null) {
+         if (!upper.hasNext()) {
+            throw new NoSuchElementException();
+         }
+         first = upper.next();
+      }
+      int max = ((IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)first).a();
+      while (upper.hasNext()) {
+         int value = upper.next().a();
+         if (value > max) {
+            max = value;
          }
       }
-      Iterator var4 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.iterator();
-      int var6 = ((IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)var4.next()).a();
-      while (var4.hasNext()) {
-         int var7 = ((IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)var4.next()).a();
-         if (var7 < var6) {
-            var6 = var7;
+      Iterator<IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll> lower = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.iterator();
+      if (!lower.hasNext()) {
+         throw new NoSuchElementException();
+      }
+      int min = lower.next().a();
+      while (lower.hasNext()) {
+         int value = lower.next().a();
+         if (value < min) {
+            min = value;
          }
       }
-      return var3 - var6;
+      return max - min;
    }
 
    public final int c() {
-      int[] var1 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
-      Iterator var2 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.iterator();
-      int var3 = ((IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)var2.next()).b();
-      while (var2.hasNext()) {
-         int var5 = ((IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)var2.next()).b();
-         if (var5 > var3) {
-            var3 = var5;
+      int[] guard = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
+      Iterator<IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll> upper = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.iterator();
+      Object first = upper;
+      if (guard != null) {
+         if (!upper.hasNext()) {
+            throw new NoSuchElementException();
+         }
+         first = upper.next();
+      }
+      int max = ((IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)first).b();
+      while (upper.hasNext()) {
+         int value = upper.next().b();
+         if (value > max) {
+            max = value;
          }
       }
-      Iterator var4 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.iterator();
-      int var6 = ((IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)var4.next()).b();
-      while (var4.hasNext()) {
-         int var7 = ((IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)var4.next()).b();
-         if (var7 < var6) {
-            var6 = var7;
+      Iterator<IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll> lower = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.iterator();
+      if (!lower.hasNext()) {
+         throw new NoSuchElementException();
+      }
+      int min = lower.next().b();
+      while (lower.hasNext()) {
+         int value = lower.next().b();
+         if (value < min) {
+            min = value;
          }
       }
-      return var3 - var6;
+      return max - min;
    }
 
    @NotNull
@@ -108,16 +128,11 @@ public final class lIIIIlIIlIIlIIIIlllIllIlllIIIIIllIIIlIIIllIIlIlllIIlIIIllIlIl
       return new lIIIIlIIlIIlIIIIlllIllIlllIIIIIllIIIlIIIllIIlIlllIIlIIIllIlIlIlIllllIlIIIllIllIIlllIl(var14);
    }
 
-   // $VF: Could not properly define all variable types!
-   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
    @NotNull
    public final lIIIIlIIlIIlIIIIlllIllIlllIIIIIllIIIlIIIllIIlIlllIIlIIIllIlIlIlIllllIlIIIllIllIIlllIl a(int var1) {
+      int[] var2 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
       int var3 = this.b();
       int var4 = this.c();
-      Object /* PX-FIX */ var10000;
-      Object /* PX-FIX */ var2 = null /* PX-FIX */;
-
-      IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
       return switch (var1) {
          case 90 -> {
             Iterable var19 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;

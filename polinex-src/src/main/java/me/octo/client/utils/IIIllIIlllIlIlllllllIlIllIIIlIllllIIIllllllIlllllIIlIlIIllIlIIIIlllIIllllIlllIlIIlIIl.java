@@ -12,8 +12,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class IIIllIIlllIlIlllllllIlIllIIIlIllllIIIllllllIlllllIIlIlIIllIlIIIIlllIIllllIlllIlIIlIIl {
-   public static <T> T a(Object p0) { return null; } // PX-FIX ovld
-
    @NotNull
    public static IIIllIIlllIlIlllllllIlIllIIIlIllllIIIllllllIlllllIIlIlIIllIlIIIIlllIIllllIlllIlIIlIIl IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -76,23 +74,19 @@ public final class IIIllIIlllIlIlllllllIlIllIIIlIllllIIIllllllIlllllIIlIlIIllIlI
    }
 
    public final boolean a(@NotNull llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI var1) {
+      String[] var2 = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.e();
       Intrinsics.checkNotNullParameter(var1, "proxy");
-      // Original bytecode (offsets 17-140): scan the static list, compare names case-insensitively
-      // (StringsKt.equals(a(), a(), true)); on a hit return false, otherwise add and save via f().
-      java.util.List<llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI> var3 =
-         lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-      boolean var10 = false;
-      if (!(var3 instanceof java.util.Collection && ((java.util.Collection<?>)var3).isEmpty())) {
+      Iterable<llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI> var3 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      if (var2 == null || !(var3 instanceof Collection<?> var4) || !var4.isEmpty()) {
          for (llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI var7 : var3) {
-            if (kotlin.text.StringsKt.equals(var7.a(), var1.a(), true)) {
-               var10 = true;
-               break;
+            boolean var10 = StringsKt.equals(var7.a(), var1.a(), true);
+            // The null-guard back edge at 113 revisits the match test without advancing.
+            while (var10) {
+               if (var2 != null) {
+                  return false;
+               }
             }
          }
-      }
-
-      if (var10) {
-         return false;
       }
 
       lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.add(var1);
@@ -223,18 +217,12 @@ public final class IIIllIIlllIlIlllllllIlIllIIIlIllllIIIllllllIlllllIIlIlIIllIlI
 
    public final boolean c(int var1) {
       String[] var2 = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.e();
-      if (IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl != null) {
-         int var10000 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-         if (var2 == null) {
-            return (var10000 != 0);
-         }
-
-         if (var10000 == var1) {
-            return (1 != 0);
-         }
+      Integer var3 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+      if (var3 == null) {
+         return false;
       }
-
-      return (0 != 0);
+      int var10000 = var3.intValue();
+      return var2 == null ? (var10000 & 1) != 0 : var10000 == var1;
    }
 
    public final boolean e() {
@@ -256,32 +244,42 @@ public final class IIIllIIlllIlIlllllllIlIllIIIlIllllIIIllllllIlllllIIlIlIIllIlI
 
    private final void f() {
       String[] var1 = me.octo.client.utils.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.e();
-      if (var1 != null) {
-         java.io.File var7 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.getParentFile();
-         if (var7 != null) {
-            var7.mkdirs();
-         }
-      }
-      com.google.gson.JsonObject var2 = new com.google.gson.JsonObject();
-      var2.addProperty("activeIndex", (Number)IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
-      com.google.gson.JsonArray var3 = new com.google.gson.JsonArray();
-      for (Object var8 : lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
-         me.octo.client.utils.llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI var5 = (me.octo.client.utils.llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI)var8;
-         com.google.gson.JsonObject var6 = new com.google.gson.JsonObject();
-         var6.addProperty("name", var5.a());
-         var6.addProperty("type", var5.b().name());
-         var6.addProperty("ip", var5.c());
-         var6.addProperty("port", (Number)Integer.valueOf(var5.d()));
-         var6.addProperty("username", var5.e());
-         var6.addProperty("password", var5.f());
-         var3.add((com.google.gson.JsonElement)var6);
-      }
-      var2.add("proxies", (com.google.gson.JsonElement)var3);
       try {
+         if (var1 != null) {
+            java.io.File var7 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.getParentFile();
+            if (var7 != null) {
+               var7.mkdirs();
+            }
+         }
+         com.google.gson.JsonObject var2 = new com.google.gson.JsonObject();
+         var2.addProperty("activeIndex", (Number)IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
+         com.google.gson.JsonArray var3 = new com.google.gson.JsonArray();
+         boolean var9 = true;
+         for (Object var8 : lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+            llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI var5 = (llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI)var8;
+            com.google.gson.JsonObject var6 = new com.google.gson.JsonObject();
+            var6.addProperty("name", var5.a());
+            var6.addProperty("type", var5.b().name());
+            var6.addProperty("ip", var5.c());
+            var6.addProperty("port", (Number)Integer.valueOf(var5.d()));
+            var6.addProperty("username", var5.e());
+            var6.addProperty("password", var5.f());
+            var3.add((com.google.gson.JsonElement)var6);
+            if (var1 == null) {
+               var9 = false;
+               break;
+            }
+         }
+         if (var9) {
+            var2.add("proxies", (com.google.gson.JsonElement)var3);
+         }
          java.io.Closeable var4 = (java.io.Closeable)(new java.io.FileWriter(lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI));
          Throwable var5t = null;
          try {
             ((java.io.FileWriter)var4).write(var2.toString());
+         } catch (Throwable var10) {
+            var5t = var10;
+            throw var10;
          } finally {
             kotlin.io.CloseableKt.closeFinally(var4, var5t);
          }
@@ -291,12 +289,13 @@ public final class IIIllIIlllIlIlllllllIlIllIIIlIllllIIIllllllIlllllIIlIlIIllIlI
    }
 
    private final void g() {
-      if (!lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.exists()) {
-         return;
-      }
-
       try {
+         if (!lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.exists()) {
+            return;
+         }
+
          java.io.FileReader var1 = new java.io.FileReader(lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
+         Throwable var2 = null;
          try {
             com.google.gson.JsonObject var5 = com.google.gson.JsonParser.parseReader((java.io.Reader)var1).getAsJsonObject();
             if (var5.has("activeIndex") && !var5.get("activeIndex").isJsonNull()) {
@@ -306,46 +305,51 @@ public final class IIIllIIlllIlIlllllllIlIllIIIlIllllIIIllllllIlllllIIlIlIIllIlI
             if (var5.has("proxies")) {
                com.google.gson.JsonArray var6 = var5.getAsJsonArray("proxies");
                lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.clear();
-               java.util.Iterator<com.google.gson.JsonElement> var7 = var6.iterator();
+               Iterator<com.google.gson.JsonElement> var7 = var6.iterator();
                Intrinsics.checkNotNullExpressionValue(var7, "iterator(...)");
 
                while (var7.hasNext()) {
-                  com.google.gson.JsonObject var9 = ((com.google.gson.JsonElement)var7.next()).getAsJsonObject();
-                  IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var10 =
-                     IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(var9.get("type").getAsString());
+                  com.google.gson.JsonObject var9 = var7.next().getAsJsonObject();
+                  String varName = var9.get("name").getAsString();
+                  Intrinsics.checkNotNullExpressionValue(varName, "getAsString(...)");
+                  IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll varCompanion = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+                  String varType = var9.get("type").getAsString();
+                  Intrinsics.checkNotNullExpressionValue(varType, "getAsString(...)");
+                  IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var10 = varCompanion.a(varType);
                   if (var10 == null) {
                      var10 = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
                   }
-
+                  String varAddress = var9.get("ip").getAsString();
+                  Intrinsics.checkNotNullExpressionValue(varAddress, "getAsString(...)");
+                  int varPort = var9.get("port").getAsInt();
                   String var11 = var9.has("username") ? var9.get("username").getAsString() : "";
                   Intrinsics.checkNotNull(var11);
                   String var12 = var9.has("password") ? var9.get("password").getAsString() : "";
                   Intrinsics.checkNotNull(var12);
-                  lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.add(
-                     new llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI(
-                        var9.get("name").getAsString(),
-                        var10,
-                        var9.get("ip").getAsString(),
-                        var9.get("port").getAsInt(),
-                        var11,
-                        var12
-                     )
-                  );
+                  llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI varEntry = new llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI(varName, var10, varAddress, varPort, var11, var12);
+                  lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.add(varEntry);
                }
-            }
 
-            if (IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl != null) {
-               int var13 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.size();
-               int var14 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.intValue();
-               if (0 <= var14 && var14 < var13) {
-                  IIlllllllIlIlllIIIIllIllIlIIIIIlllIlIIlllllllllIIllIIIlIIlllIIIlIlIllIllllIIIIIllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(
-                     lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.get(var14)
-                  );
-                  IIlllllllIlIlllIIIIllIllIlIIIIIlllIlIIlllllllllIIllIIIlIIlllIIIlIlIllIllllIIIIIllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(true);
+               if (IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl != null) {
+                  int varSize = ((Collection<?>)lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII).size();
+                  Integer varIndex = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+                  Intrinsics.checkNotNull(varIndex);
+                  int varValue = varIndex.intValue();
+                  if (0 <= varValue && varValue < varSize) {
+                     IIlllllllIlIlllIIIIllIllIlIIIIIlllIlIIlllllllllIIllIIIlIIlllIIIlIlIllIllllIIIIIllIlll varHandler = IIlllllllIlIlllIIIIllIllIlIIIIIlllIlIIlllllllllIIllIIIlIIlllIIIlIlIllIllllIIIIIllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+                     List<llllllIlIlIIlIIllIIllllIllIlIlIllIIIlIIlIllllIlIllIIIIlllIIlIllIIlIIlIllIIIlIIIllIllI> varList = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+                     Integer varCurrent = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+                     Intrinsics.checkNotNull(varCurrent);
+                     varHandler.a(varList.get(varCurrent.intValue()));
+                     IIlllllllIlIlllIIIIllIllIlIIIIIlllIlIIlllllllllIIllIIIlIIlllIIIlIlIllIllllIIIIIllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(true);
+                  }
                }
             }
+         } catch (Throwable var13) {
+            var2 = var13;
+            throw var13;
          } finally {
-            kotlin.io.CloseableKt.closeFinally(var1, (Throwable)null);
+            kotlin.io.CloseableKt.closeFinally(var1, var2);
          }
       } catch (Exception var16) {
          var16.printStackTrace();

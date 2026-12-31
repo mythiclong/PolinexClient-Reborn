@@ -6,11 +6,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll(Object... px) {
-           this(false, false, false, false, false, (List<llIIIlIIIlllIIlIIlllIIlIIlIllIlIIlIIIIllllllIllIIIIlIllllIIIlIIlIlIIlIlIIIIIIIIlIlIII>)null); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    private final boolean IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private final boolean lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
    private final boolean IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
@@ -42,45 +37,53 @@ public final class lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllI
    }
 
    public lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll(
-      boolean var1, boolean var2, boolean var3, boolean var4, boolean var5, @NotNull List<llIIIlIIIlllIIlIIlllIIlIIlIllIlIIlIIIIllllllIllIIIIlIllllIIIlIIlIlIIlIlIIIIIIIIlIlIII> var6, int var7, @Nullable kotlin.jvm.internal.DefaultConstructorMarker var8
+      boolean var1, boolean var2, boolean var3, boolean var4, boolean var5, List<llIIIlIIIlllIIlIIlllIIlIIlIllIlIIlIIIIllllllIllIIIIlIllllIIIlIIlIlIIlIlIIIIIIIIlIlIII> var6, int var7, @Nullable kotlin.jvm.internal.DefaultConstructorMarker var8
    ) {
-      if ((var7 & 32) != 0) {
-         var6 = null;
+      if ((var7 & 1) != 0) {
+         var1 = true;
       }
-
+      if ((var7 & 2) != 0) {
+         var2 = true;
+      }
+      if ((var7 & 4) != 0) {
+         var3 = false;
+      }
+      if ((var7 & 8) != 0) {
+         var4 = false;
+      }
+      if ((var7 & 16) != 0) {
+         var5 = false;
+      }
+      if ((var7 & 32) != 0) {
+         var6 = kotlin.collections.CollectionsKt.emptyList();
+      }
       this(var1, var2, var3, var4, var5, var6);
    }
 
-   // PX-FIX PhaseA TOP3d2: Kotlin default-args bridge (jar descriptor ZZZZZLjava/util/List;ILjava/lang/Object;)
-   @Nullable
    public static lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll a(
       lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll var0, boolean var1, boolean var2, boolean var3, boolean var4, boolean var5, List<llIIIlIIIlllIIlIIlllIIlIIlIllIlIIlIIIIllllllIllIIIIlIllllIIIlIIlIlIIlIlIIIIIIIIlIlIII> var6, int var7, @Nullable Object var8
    ) {
       int[] var9 = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
-      if ((var7 & 1) != 0 && var9 != null) {
-         var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      if (var9 == null) {
+         if ((var7 & 1) != 0) {
+            var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         }
+         if ((var7 & 2) != 0) {
+            var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         }
+         if ((var7 & 4) != 0) {
+            var3 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         }
+         if ((var7 & 8) != 0) {
+            var4 = var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+         }
+         if ((var7 & 16) != 0) {
+            var5 = var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+         }
       }
-
-      if ((var7 & 2) != 0 && var9 != null) {
-         var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-      }
-
-      if ((var7 & 4) != 0 && var9 != null) {
-         var3 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-      }
-
-      if ((var7 & 8) != 0 && var9 != null) {
-         var4 = var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-      }
-
-      if ((var7 & 16) != 0 && var9 != null) {
-         var5 = var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-      }
-
-      if ((var7 & 32) != 0) {
+      if ((var7 & (var9 == null ? 32 : 1)) != 0) {
          var6 = var0.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
       }
-
       return var0.a(var1, var2, var3, var4, var5, var6);
    }
 

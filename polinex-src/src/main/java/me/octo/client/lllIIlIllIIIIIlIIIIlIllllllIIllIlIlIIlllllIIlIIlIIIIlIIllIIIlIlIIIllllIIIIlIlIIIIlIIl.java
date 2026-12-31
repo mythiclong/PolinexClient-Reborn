@@ -17,25 +17,6 @@ import org.jetbrains.annotations.Nullable;
 
 public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl
    implements IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII {
-   // PX-FIX r40: decompiler turned int comparison results (0/+-1) into boxed Boolean casts.
-   private static final boolean pxTruth(Object var0) {
-      return var0 instanceof Boolean ? ((Boolean)var0).booleanValue() : var0 instanceof Number && ((Number)var0).doubleValue() != 0.0D;
-   }
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(Object p0, float p1, Object p2, float p3, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIl
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6) { return null; } // PX-FIX ovld
-
-   public static <T> T b(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T b(lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlI
-
    @NotNull
    public static lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -127,7 +108,11 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
 
    public static boolean a(@NotNull lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl var0, @NotNull GuiGraphicsExtractor var1, int var2, int var3, float var4, boolean var5, @NotNull Set<? extends IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> var6, int var7, Object var8) {
       int[] var9 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
-      if ((var7 & 8) != 0) {
+      int var10 = var7 & 8;
+      if (var9 != null) {
+         return (var10 & 1) != 0;
+      }
+      if (var10 != 0) {
          var4 = 1.0F;
       }
 
@@ -150,9 +135,6 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
       boolean var5,
       @NotNull Set<? extends IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> var6
    ) {
-      Object var47 = null; // PX-FIX
-      Object var46 = null; // PX-FIX
-      Object var45 = null; // PX-FIX
       int[] var7;
       label171: {
          int[] var10000 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
@@ -302,49 +284,8 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
                   this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = var26;
                }
 
-               label125: {
-                  if (var26 == this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) {
-                     var46 = var5;
-                     if (var7 != null) {
-                        break label125;
-                     }
-
-                     if (!var5) {
-                        var46 = true;
-                        break label125;
-                     }
-                  }
-
-                  var46 = false;
-               }
-
-               boolean var30;
-               label118: {
-                  label179: {
-                     var30 =pxTruth(var46);
-                     var47 = var5;
-                     if (var7 == null) {
-                        if (!var5) {
-                           break label179;
-                        }
-
-                        var47 = var6.contains(var26);
-                     }
-
-                     if (var7 != null) {
-                        break label118;
-                     }
-
-                     if (pxTruth(var47)) {
-                        var47 = true;
-                        break label118;
-                     }
-                  }
-
-                  var47 = false;
-               }
-
-               boolean var31 =pxTruth(var47);
+               boolean var30 = var26 == this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl && (var7 != null ? var5 : !var5);
+               boolean var31 = var5 && (var7 != null || var6.contains(var26));
                this.a(var28, var27, var26, var32, var30, (var29 != 0), var31, var11);
                if (var7 == null) {
                   float var49;
@@ -398,13 +339,13 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
       boolean var7,
       float var8
    ) {
-      Object var30 = null; // PX-FIX
-      Object var29 = null; // PX-FIX
-      Object var26 = null; // PX-FIX
-      Object var25 = null; // PX-FIX
+      String var30;
+      me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var29;
+      me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl var26;
+      me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var25;
       int[] var9 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       float var10000;
-      if (!var5) {
+      if (var5) {
          float var11 = (float)(System.nanoTime() - this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) / 1000000.0F;
          var10000 = var11;
          if (var9 == null) {
@@ -440,7 +381,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
       label128: {
          byte var24 =((byte)(( var6) ? 1 : 0));
          if (var9 == null) {
-            if (!var6) {
+            if (var6) {
                var25 = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .g();
                break label128;
@@ -472,7 +413,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
       short var35;
       label110: {
          label129: {
-            var18 = ((me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll)(Object)(var25));
+            var18 = var25;
             var26 = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
             var32 = var3.name();
             var35 = 13086;
@@ -480,7 +421,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
             var32 = "cat:" + var32;
             var35 =((short)(( var6) ? 1 : 0));
             if (var9 == null) {
-               if (var6) {
+               if (!var6) {
                   break label129;
                }
 
@@ -501,10 +442,10 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
       }
 
       float var19 = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
-         (me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl)var26, var32, (var35 != 0), 0.0F, 4, null
+         var26, var32, (var35 != 0), 0.0F, 4, null
       );
       float var39;
-      int var27 = (var39 = var19 - 0.01F) == 0.0F ? 0 : (var39 < 0.0F ? -1 : 1);
+      int var27 = (var39 = var19 - 0.01F) == 0.0F ? 0 : (var39 > 0.0F ? 1 : -1);
       if (var9 == null) {
          if (var27 > 0) {
             me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
@@ -518,7 +459,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .ah(),
                var19 * 0.5F,
-               3.0F);
+               3.0F, 0, 256, null);
          }
 
          var27 = var18.d();
@@ -603,7 +544,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
 
       me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var20;
       label84: {
-         var20 = ((me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll)(Object)((var29)));
+         var20 = var29;
          if (var9 == null) {
             var30 = llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.get(var3);
             if (var30 != null) {
@@ -616,7 +557,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
          var30 = "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n        <circle cx=\"12\" cy=\"12\" r=\"10\"/>\n        <path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\"/>\n        <line x1=\"12\" y1=\"17.2\" x2=\"12.01\" y2=\"17.2\"/>\n    </svg>\n";
       }
 
-      String var21 =((String)( var30));
+      String var21 = var30;
       float var22 = var1
          + (
                this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII
@@ -794,7 +735,7 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
                      b = var5;
                      c = new String[20];
                      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
-                        (Object) null
+                        (kotlin.jvm.internal.DefaultConstructorMarker) null
                      );
                      IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = System.currentTimeMillis();
                      Pair[] var7 = new Pair[12];
@@ -1210,9 +1151,6 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
         // PX-FIX DCM: kotlin-synthesized <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
         public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
            this();
@@ -1223,8 +1161,8 @@ public final class lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIl
       }
 
       public final void a() {
-         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = false;
-         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = System.currentTimeMillis();
+         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(false);
+         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(System.currentTimeMillis());
       }
    }
 }

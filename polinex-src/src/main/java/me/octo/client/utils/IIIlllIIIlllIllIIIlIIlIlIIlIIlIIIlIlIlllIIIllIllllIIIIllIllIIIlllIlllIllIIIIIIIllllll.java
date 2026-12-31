@@ -458,8 +458,8 @@ public final class IIIlllIIIlllIllIIIlIIlIlIIlIIlIIIlIlIlllIIIllIllllIIIIllIllII
       static {
       }
 
-      public static final class PXEvListener {
-         PXEvListener(IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var0) {
+      public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
+         llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var0) {
          }
 
          public void onOpen(WebSocket var1, Response var2) {

@@ -13,7 +13,6 @@ public final class IIlllllIlIlIlIIIIIlllIIlIlIlllIIIIlIllIlIIlIlIllIIlllIIIIllII
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
    static {
-      pxClinit: {
       String[] var0 = new String[2];
       int var4 = 0;
       String var3 = "t/\u0003W\u0019X+C.\u0000\u001e\u000fLnT.\u000b\u0012J\\!\u0000%\u0003W\u0019M:\u000e\u0004t.\u000b\u0012";
@@ -77,19 +76,15 @@ public final class IIlllllIlIlIlIIIIIlllIIlIlIlllIIIIlIllIlIIlIlIllIIlllIIIIllII
          }
 
          String var15 = new String(var10002).intern();
-         byte var10 = -1;
          var0[var4++] = var15;
-         if (true) {   // PX-FIX: assignment block runs unconditionally (jar reaches it on the final decoded string)
-            var0[1] = "Time";   // recovered from the original jar at runtime
-            var0[0] = "The specified time to be set.";
+         if ((var1 += var2) >= var5) {
             IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IllIIlIllIIIllIlllllIIlIIIllllIlIllllllIIIllIllIIIIIIIIIIllIIIllIllIlIIllIIlIllIIIIIl(
                var0[1], var0[0], 0, 200, 200, 10
             );
-            break pxClinit;
+            break;
          }
 
          var2 = var3.charAt(var1);
-      }
       }
    }
 }

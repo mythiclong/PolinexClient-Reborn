@@ -73,7 +73,7 @@ public class IllIlIlIlIlIIlIIIlllllIIllIIIlIlIIIIllllIlIllIIIlIlllIlllIlIlIIlIll
       Intrinsics.checkNotNullParameter(var1, "data");
       var10001 = -29778;
       var10002 = 19563;
-      var1.a("name", this.aj());
+      var1.a("name", (Object)this.aj());
       this.c(var1);
    }
 

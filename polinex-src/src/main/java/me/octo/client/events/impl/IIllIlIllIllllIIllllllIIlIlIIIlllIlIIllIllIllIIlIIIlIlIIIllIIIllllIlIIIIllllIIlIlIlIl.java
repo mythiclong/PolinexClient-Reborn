@@ -5,11 +5,6 @@ import org.jetbrains.annotations.Nullable;
 
 public final class IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl
    extends me.octo.client.events.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl(Object... px) {
-           this((GuiGraphicsExtractor)null, (Integer)null, (Integer)null, (Float)null); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    @Nullable
    private final GuiGraphicsExtractor IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
    @Nullable
@@ -54,9 +49,9 @@ public final class IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllII
 
    public IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl(net.minecraft.client.gui.GuiGraphicsExtractor p0, java.lang.Integer p1, java.lang.Integer p2, java.lang.Float p3, int p4, kotlin.jvm.internal.DefaultConstructorMarker p5) {
       if ((p4 & 1) != 0) { p0 = null; }
-      if ((p4 & 2) != 0) { p1 = null; }
-      if ((p4 & 4) != 0) { p2 = null; }
-      if ((p4 & 8) != 0) { p3 = null; }
+      if ((p4 & 2) != 0) { p1 = Integer.valueOf(0); }
+      if ((p4 & 4) != 0) { p2 = Integer.valueOf(0); }
+      if ((p4 & 8) != 0) { p3 = Float.valueOf(0.0F); }
       this(p0, p1, p2, p3);
    }
 }

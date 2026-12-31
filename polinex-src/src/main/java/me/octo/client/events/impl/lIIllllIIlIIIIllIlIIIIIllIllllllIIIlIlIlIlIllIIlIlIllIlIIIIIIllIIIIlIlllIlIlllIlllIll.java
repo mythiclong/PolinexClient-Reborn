@@ -5,11 +5,6 @@ import org.jetbrains.annotations.Nullable;
 
 public final class lIIllllIIlIIIIllIlIIIIIllIllllllIIIlIlIlIlIllIIlIlIllIlIIIIIIllIIIIlIlllIlIlllIlllIll
    extends me.octo.client.events.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public lIIllllIIlIIIIllIlIIIIIllIllllllIIIlIlIlIlIllIIlIlIllIlIIIIIIllIIIIlIlllIlIlllIlllIll(Object... px) {
-           this((GuiGraphicsExtractor)null, 0.0F); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    @Nullable
    private final GuiGraphicsExtractor IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
    private final float IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
@@ -31,7 +26,10 @@ public final class lIIllllIIlIIIIllIlIIIIIllIllllllIIIlIlIlIlIllIIlIlIllIlIIIIII
    public lIIllllIIlIIIIllIlIIIIIllIllllllIIIlIlIlIlIllIIlIlIllIlIIIIIIllIIIIlIlllIlIlllIlllIll() {
       this(null, 0.0F, 3, null);
    }
-      public lIIllllIIlIIIIllIlIIIIIllIllllllIIIlIlIlIlIllIIlIlIllIlIIIIIIllIIIIlIlllIlIlllIlllIll(net.minecraft.client.gui.GuiGraphicsExtractor p0, float p1, int mask, kotlin.jvm.internal.DefaultConstructorMarker marker) {
-         this((mask & 1) != 0 ? null : p0, (mask & 2) != 0 ? 0.0f : p1);
-      }
+
+   public lIIllllIIlIIIIllIlIIIIIllIllllllIIIlIlIlIlIllIIlIlIllIlIIIIIIllIIIIlIlllIlIlllIlllIll(net.minecraft.client.gui.GuiGraphicsExtractor p0, float p1, int mask, kotlin.jvm.internal.DefaultConstructorMarker marker) {
+      if ((mask & 1) != 0) { p0 = null; }
+      if ((mask & 2) != 0) { p1 = 0.0F; }
+      this(p0, p1);
+   }
 }

@@ -1281,7 +1281,7 @@ public final class lllIIIlllIIIIlIllIlIIlllllIIIlIIlIIIllIllllllIllIlIIIlIlIIlll
 
          byte var10001 = ((byte)((var3.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) ? 1 : 0));
          if (var2 != 0) {
-            if (var4 !=( (!var3.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) ? 1 : 0)) {
+            if (var4 != var10001) {
                return false;
             }
 

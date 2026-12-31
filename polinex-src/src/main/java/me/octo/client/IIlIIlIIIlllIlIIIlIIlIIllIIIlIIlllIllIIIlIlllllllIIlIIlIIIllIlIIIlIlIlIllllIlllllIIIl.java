@@ -1622,18 +1622,27 @@ public final class IIlIIlIIIlllIlIIIlIIlIIllIIIlIIlllIllIIIlIlllllllIIlIIlIIIllI
 
    // PX-RESTORED from javap -c; calls the jar's static Kotlin $default bridge verbatim (mask 4 -> default 0.3).
    private final boolean a(BlockPos param1, Vec3 param2) {
-      return llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.b(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, param1, param2, 0.0);
+      return llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.b(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, param1, param2, 0.0, 4, null);
    }
 
    // PX-RESTORED from javap -c (Vineflower could not decompile this method).
    private final boolean b(BlockPos param1, Vec3 param2) {
-      IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
       double var4 = IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.B();
       Vec3 var6 = null;
       double var7 = Double.MAX_VALUE;
-      for (Vec3 var10 : CollectionsKt.drop(this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, 1)) {
-         Vec3 var11 = param2.add(var10);
-         if (!llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(param1, var11.add(0.0, var4, 0.0)).isEmpty()) {
+      for (Object offset : CollectionsKt.drop(this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, 1)) {
+         Intrinsics.checkNotNullExpressionValue(offset, "next(...)");
+         Vec3 var11 = param2.add((Vec3)offset);
+         Intrinsics.checkNotNullExpressionValue(var11, "add(...)");
+         llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll visibility = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         Vec3 eye = var11.add(0.0, var4, 0.0);
+         Intrinsics.checkNotNullExpressionValue(eye, "add(...)");
+         boolean empty = ((Collection<?>)visibility.b(param1, eye)).isEmpty();
+         if (guard == null) {
+            return empty;
+         }
+         if (!empty) {
             double var12 = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d(param2, var11);
             if (var12 < var7) {
                var7 = var12;
@@ -1644,7 +1653,7 @@ public final class IIlIIlIIIlllIlIIIlIIlIIllIIIlIIlllIllIIIlIlllllllIIlIIlIIIllI
       if (var6 == null) {
          return false;
       }
-      llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2, var6, false, 0.0);
+      llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.a(llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, param2, var6, false, 0.0, 12, null);
       return true;
    }
 

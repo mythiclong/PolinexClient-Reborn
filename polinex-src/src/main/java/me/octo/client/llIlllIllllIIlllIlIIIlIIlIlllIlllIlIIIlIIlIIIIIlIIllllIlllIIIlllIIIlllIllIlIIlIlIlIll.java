@@ -78,19 +78,19 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
       int var4,
       int var5
    ) {
-      Object var96 = null; // PX-FIX
-      Object var95 = null; // PX-FIX
-      Object var92 = null; // PX-FIX
-      Object var91 = null; // PX-FIX
+      float var96 = 0.0F;
+      float var95 = 0.0F;
+      float var92 = 0.0F;
+      float var91 = 0.0F;
       float var87 = 0; // PX-FIX
       float var84 = 0; // PX-FIX
       float var82 = 0; // PX-FIX
       float var80 = 0; // PX-FIX
-      Object var78 = null; // PX-FIX
+      float var78 = 0.0F;
       float var77 = 0; // PX-FIX
       float var75 = 0; // PX-FIX
       float var73 = 0; // PX-FIX
-      Object var71 = null; // PX-FIX
+      float var71 = 0.0F;
       Object var65 = null; // PX-FIX
       float var62 = 0; // PX-FIX
       int[] var6;
@@ -112,7 +112,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
       var8 = var3 - 4;
       var9 = var2.e() - 185 - 10;
       var10 = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll
-         .format(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.q());
+         .format((Object)Float.valueOf(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.q()));
       double var86 = var9 - 125;
       me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll var100 = me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
       Intrinsics.checkNotNull(var10);
@@ -135,8 +135,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
                         - this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll
                   )
                   * var17;
-            float var105;
-            var61 = (var105 = var16 - 1.0F) == 0.0F ? 0 : (var105 < 0.0F ? -1 : 1);
+            var61 = var16 > 1.0F ? 1 : var16 == 1.0F ? 0 : -1;
             if (var6 == null) {
                break label237;
             }
@@ -195,8 +194,8 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
                   break label240;
                }
 
-               float var106;
-               var61 = (var106 = var5 - (var2.d() + 100)) == 0.0F ? 0 : (var106 < 0.0F ? -1 : 1);
+               float var106 = var2.d() + 100;
+               var61 = var5 > var106 ? 1 : var5 == var106 ? 0 : -1;
             }
 
             if (var6 == null) {
@@ -278,24 +277,24 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
          var31 - 8,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .a(),
-         false);
+         false, 16, null);
       me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll var66 = me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
       String var88 = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll
-         .format(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.r());
+         .format((Object)Float.valueOf(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.r()));
       short var10003 = 7332;
       short var10004 = 12597;
       Intrinsics.checkNotNullExpressionValue(var88, "format(...)");
-      me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.a(String.valueOf(
-         var66),
+      me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.a(
+         var66,
          var88,
          (int)(var9 + this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl + 15),
          var31 - 8,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .a(),
-         false);
+         false, 16, null);
       me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll var67 = me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
       String var89 = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll
-         .format(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.s());
+         .format((Object)Float.valueOf(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.s()));
       var10003 = 7330;
       var10004 = 25625;
       Intrinsics.checkNotNullExpressionValue(var89, "format(...)");
@@ -308,7 +307,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
       );
       me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll var68 = me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
       String var90 = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll
-         .format(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.t());
+         .format((Object)Float.valueOf(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.t()));
       var10003 = 7330;
       var10004 = 25625;
       Intrinsics.checkNotNullExpressionValue(var90, "format(...)");
@@ -348,8 +347,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
                         break label188;
                      }
 
-                     float var107;
-                     var61 = (var107 = (float)((Double)var71 - (Double)var91)) == 0.0F ? 0 : (var107 < 0.0F ? -1 : 1);
+                     var61 = var71 > var91 ? 1 : var71 == var91 ? 0 : -1;
                   }
 
                   if (var61 > 0) {
@@ -363,8 +361,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
                            var21 = (int)var19;
                         }
 
-                        float var109;
-                        var61 = (var109 = var21 - var20) == 0.0F ? 0 : (var109 < 0.0F ? -1 : 1);
+                        var61 = var21 > var20 ? 1 : var21 == var20 ? 0 : -1;
                      }
 
                      label247: {
@@ -379,8 +376,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
                               break label247;
                            }
 
-                           float var110;
-                           var61 = (var110 = var73 - ((Integer)var92)) == 0.0F ? 0 : (var110 < 0.0F ? -1 : 1);
+                           var61 = var73 > var92 ? 1 : var73 == var92 ? 0 : -1;
                         }
 
                         if (var61 > 0) {
@@ -393,7 +389,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
                      }
 
                      label172: {
-                        float var22 = var73 - ((Integer)var92);
+                        float var22 = var73 - var92;
                         float var23 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
                            / this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI;
                         float var24 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.q() + var22 * var23;
@@ -434,7 +430,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
 
             float var34;
             label163: {
-               var34 = (float)((Double)var71 - (Double)var91);
+               var34 = var71 - var91;
                float var37 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
                   / this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI;
                float var40 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.q() + var34 * var37;
@@ -504,8 +500,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
                   break label148;
                }
 
-               float var111;
-               var61 = (var111 = (float)((Double)var78 - (Double)var95)) == 0.0F ? 0 : (var111 < 0.0F ? -1 : 1);
+               var61 = var78 > var95 ? 1 : var78 == var95 ? 0 : -1;
             }
 
             if (var61 > 0) {
@@ -519,8 +514,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
                      var41 = (int)var35;
                   }
 
-                  float var113;
-                  var61 = (var113 = var41 - var38) == 0.0F ? 0 : (var113 < 0.0F ? -1 : 1);
+                  var61 = var41 > var38 ? 1 : var41 == var38 ? 0 : -1;
                }
 
                label252: {
@@ -535,8 +529,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
                         break label252;
                      }
 
-                     float var114;
-                     var61 = (var114 = var80 - ((Integer)var96)) == 0.0F ? 0 : (var114 < 0.0F ? -1 : 1);
+                     var61 = var80 < var96 ? -1 : var80 == var96 ? 0 : 1;
                   }
 
                   if (var61 < 0) {
@@ -549,7 +542,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
                }
 
                label132: {
-                  float var44 = var80 - ((Integer)var96);
+                  float var44 = var80 - var96;
                   float var47 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
                      / this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI;
                   float var51 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.q() + var44 * var47;
@@ -592,7 +585,7 @@ public final class llIlllIllllIIlllIlIIIlIIlIlllIlllIlIIIlIIlIIIIIlIIllllIlllIII
 
       float var36;
       label121: {
-         var36 = (float)((Double)var78 - (Double)var95);
+         var36 = var78 - var95;
          float var39 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
             / this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI;
          float var42 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.q() + var36 * var39;

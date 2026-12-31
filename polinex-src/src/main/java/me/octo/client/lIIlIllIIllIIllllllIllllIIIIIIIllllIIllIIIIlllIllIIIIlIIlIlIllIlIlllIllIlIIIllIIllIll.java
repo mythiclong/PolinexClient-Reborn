@@ -6,11 +6,6 @@ import org.jetbrains.annotations.NotNull;
 public class lIIlIllIIllIIllllllIllllIIIIIIIllllIIllIIIIlllIllIIIIlIIlIlIllIlIlllIllIlIIIllIIllIll
    extends IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll
    implements IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public lIIlIllIIllIIllllllIllllIIIIIIIllllIIllIIIIlllIllIIIIlIIlIlIllIlIlllIllIlIIIllIIllIll(Object... px) {
-           this((String)null, (String)null, 0, 0, 0, 0, 0, 0); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    private int IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
    public lIIlIllIIllIIllllllIllllIIIIIIIllllIIllIIIIlllIllIIIIlIIlIlIllIlIlllIllIlIIIllIIllIll(
       String var1, int var2, int var3, int var4, int var5, int var6, int var7, int var8,

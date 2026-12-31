@@ -87,9 +87,10 @@ public final class IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIl
 
    public IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII(int var1, String var2, List<String> var3, SerializationConstructorMarker var4) {
       if (3 != (3 & var1)) {
-            PluginExceptionsKt.throwMissingFieldException(var1, 3, ((GeneratedSerializer)IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl).getDescriptor());
+            PluginExceptionsKt.throwMissingFieldException(var1, 3, IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.getDescriptor());
       }
 
+      super();
       this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var2;
       this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var3;
    }
@@ -102,15 +103,18 @@ public final class IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIl
 
    @NotNull
    public static IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII a(@NotNull IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII var0, @NotNull String var1, @NotNull List var2, int var3, Object var4) {
+      if (lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g() == null) {
+         return var0.a(var1, (var3 & 1) != 0 ? var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl : var2);
+      }
       if ((var3 & 1) != 0) {
-         var1 = var0.a();
+         var1 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       }
 
       if ((var3 & 2) != 0) {
-         var2 = var0.c();
+         var2 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
       }
 
-      return new IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII(var1, var2);
+      return var0.a(var1, var2);
    }
 
    public final IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII a(@NotNull String var1, @NotNull List<String> var2) {
@@ -267,10 +271,10 @@ while (true) {
                   if ((var9 += var1) >= var4) {
                      a = var5;
                      b = new String[6];
-                     IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI();
+                     IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI((DefaultConstructorMarker)null);
                      Lazy[] var7 = new Lazy[]{
                         null,
-                        LazyKt.lazy(LazyThreadSafetyMode.PUBLICATION, () -> (KSerializer)(new ArrayListSerializer((KSerializer)StringSerializer.INSTANCE)))
+                        LazyKt.lazy(LazyThreadSafetyMode.PUBLICATION, IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII::g)
                      };
                      lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = var7;
                      break label52;
@@ -601,12 +605,6 @@ while (true) {
       private IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI() {
       }
 
-      // PX-FIX verifier conflict in the jar: the outer field IIIIIIIIIllIlIll... is declared as THIS class
-      // (javap descriptor <Outer>$IllllIIlll...), but the outer <clinit> putstatic's a new <Outer>$llII...
-      // instance, and <Outer>$llII... is final and only extends Object, so the two types are unrelated and
-      // the resulting bytecode violates the verifier. The accessor below therefore needs the unchecked
-      // cast to compile; the recovery emits the outer instance as the class its own type it is consistent
-      // with (unchanged from the recovered source, which is presumably where the error came from).
       @SuppressWarnings("unchecked")
       public final KSerializer<IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII> a() {
          return (KSerializer)llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -617,18 +615,13 @@ while (true) {
       }
    }
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll
-      implements GeneratedSerializer<IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII> {
+      implements GeneratedSerializer {
       public static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       private static SerialDescriptor lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       private static String[] a;
       private static String[] b;
 
       private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
-      }
-
-      @NotNull
-      public SerialDescriptor a() {
-         return lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       }
 
       public final void a(@NotNull Encoder var1, @NotNull IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII var2) {
@@ -642,59 +635,75 @@ while (true) {
 
       @NotNull
       public final IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII a(@NotNull Decoder var1) {
+         String guard = lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g();
          Intrinsics.checkNotNullParameter(var1, "decoder");
          SerialDescriptor var2 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
          int var3 = 0;
          String var4 = null;
          List<String> var5 = null;
          CompositeDecoder var6 = var1.beginStructure(var2);
-
-         while (true) {
-            int var7 = var6.decodeElementIndex(var2);
-            switch (var7) {
-               case -1:
-                  break;
-               case 0:
-                  var4 = var6.decodeStringElement(var2, 0);
-                  var3 |= 1;
-                  continue;
-               case 1:
-                  var5 = (List<String>)var6
-                     .decodeSerializableElement(var2, 1, (DeserializationStrategy)new ArrayListSerializer(StringSerializer.INSTANCE), var5);
-                  var3 |= 2;
-                  continue;
-               default:
-                  throw new UnknownFieldException(var7);
+         Lazy<KSerializer<Object>>[] children = IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII.h();
+         if (guard == null || var6.decodeSequentially()) {
+            var4 = var6.decodeStringElement(var2, 0);
+            var3 |= 1;
+            var5 = (List<String>)var6.decodeSerializableElement(var2, 1, (DeserializationStrategy)children[1].getValue(), var5);
+            var3 |= 2;
+            if (guard == null) {
+               var6.decodeElementIndex(var2);
             }
-
-            break;
+         } else {
+            boolean reading = true;
+            while (reading) {
+               int var7 = var6.decodeElementIndex(var2);
+               switch (var7) {
+                  case -1 -> reading = false;
+                  case 0 -> {
+                     var4 = var6.decodeStringElement(var2, 0);
+                     var3 |= 1;
+                  }
+                  case 1 -> {
+                     var5 = (List<String>)var6.decodeSerializableElement(var2, 1, (DeserializationStrategy)children[1].getValue(), var5);
+                     var3 |= 2;
+                  }
+                  default -> throw new UnknownFieldException(var7);
+               }
+            }
          }
-
-         var6.endStructure(var2);
+         if (guard != null) {
+            var6.endStructure(var2);
+         }
          return new IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII(var3, var4, var5, (SerializationConstructorMarker)null);
       }
 
       @NotNull
-      public SerialDescriptor getDescriptor() {
+      @Override
+      public final SerialDescriptor getDescriptor() {
          return lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       }
 
       @NotNull
-      public KSerializer<?>[] childSerializers() {
+      @Override
+      public final KSerializer<?>[] childSerializers() {
          Lazy<KSerializer<Object>>[] var0 = IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII.h();
-         return new kotlinx.serialization.KSerializer[]{StringSerializer.INSTANCE, (KSerializer)var0[1].getValue()};
+         Object[] values = new KSerializer<?>[2];
+         values[0] = StringSerializer.INSTANCE;
+         values[1] = var0[1].getValue();
+         return (KSerializer<?>[])values;
       }
 
+      @Override
       public KSerializer<?>[] typeParametersSerializers() {
          return GeneratedSerializer.super.typeParametersSerializers();
       }
 
-      public void serialize(@NotNull Encoder var1, @NotNull IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII var2) {
-         this.a(var1, var2);
+      @Override
+      public void serialize(@NotNull Encoder var1, Object var2) {
+         this.a(var1, (IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII)var2);
       }
 
       @NotNull
-      public IIIllllIllIllIlIIIIlIlIlIIllIIIIllIllIlIIIllIlIllIlIIIllllIIlllllIllllIIlllIIIllIlIII deserialize(@NotNull Decoder var1) {
+      @Override
+      public Object deserialize(@NotNull Decoder var1) {
          return this.a(var1);
       }
 

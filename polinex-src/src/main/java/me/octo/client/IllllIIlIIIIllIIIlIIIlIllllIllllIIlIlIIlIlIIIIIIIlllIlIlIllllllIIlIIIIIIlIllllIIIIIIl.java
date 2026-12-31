@@ -97,14 +97,14 @@ public final class IllllIIlIIIIllIIIlIIIlIllllIllllIIlIlIIlIlIIIIIIIlllIlIlIllll
       float var18;
       var10000 = (var18 = Math.abs(this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI - var1) - 10.0F) == 0.0F
          ? 0
-         : (var18 < 0.0F ? -1 : 1);
+         : (var18 > 0.0F ? 1 : -1);
       label47:
       if (var7 == null) {
          if (var10000 <= 0) {
             float var19;
             var10000 = (var19 = Math.abs(this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII - var2) - 10.0F) == 0.0F
                ? 0
-               : (var19 < 0.0F ? -1 : 1);
+               : (var19 > 0.0F ? 1 : -1);
             if (var7 != null) {
                break label47;
             }
@@ -123,14 +123,14 @@ public final class IllllIIlIIIIllIIIlIIIlIllllIllllIIlIlIIlIlIIIIIIIlllIlIlIllll
       float var20;
       var10000 = (var20 = Math.abs(this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI - var1) - 0.5F) == 0.0F
          ? 0
-         : (var20 < 0.0F ? -1 : 1);
+         : (var20 > 0.0F ? 1 : -1);
       label39:
       if (var7 == null) {
          if (var10000 <= 0) {
             float var21;
             var10000 = (var21 = Math.abs(this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII - var2) - 0.5F) == 0.0F
                ? 0
-               : (var21 < 0.0F ? -1 : 1);
+               : (var21 > 0.0F ? 1 : -1);
             if (var7 != null) {
                break label39;
             }
@@ -321,10 +321,6 @@ public final class IllllIIlIIIIllIIIlIIIlIllllIllllIIlIlIIlIlIIIIIIIlllIlIlIllll
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
     // PX-FIX TOP5F: Kotlin synthetic no-arg marker ctor (jar: <init>(DefaultConstructorMarker))
     public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker marker) {
         this();

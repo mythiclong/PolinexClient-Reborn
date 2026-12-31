@@ -81,23 +81,19 @@ public final class lIllIIIIIlIIIlllIlIlIlllllIIIIllIIIllIIIlIlIIllIlIlllIIIIlIll
    }
 
    private final void ah() {
-      String var10000 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
-      OptionInstance var10001 = this.ap().options.gamma();
-      short var10003 = 1932;
-      short var10004 = -7128;
-      Intrinsics.checkNotNullExpressionValue(var10001, "gamma(...)");
-      OptionInstance var2 = var10001;
-      String var1 = var10000;
-      var10000 = String.valueOf(this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl);
+      String var1 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
+      OptionInstance<Double> var2 = this.ap().options.gamma();
+      Intrinsics.checkNotNullExpressionValue(var2, "gamma(...)");
+      Object var10000 = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
       if (var1 == null) {
-         if (this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
-            this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = (Double)var2.get();
+         if (var10000 == null) {
+            this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = var2.get();
          }
 
-         var10000 = (String)(Object)var2;
+         var10000 = var2;
       }
 
-      ((OptionInstanceAccessor)(Object)var10000).setRawValue((double)IIlllIllIIIlIIlIIllIIlllIlIIIlllIIlIIIlIIIlIIllIIlIlllIlllllllIIlllIlIIIIIIIllIIIlIll.b().n());
+      ((OptionInstanceAccessor)var10000).setRawValue((double)IIlllIllIIIlIIlIIllIIlllIlIIIlllIIlIIIlIIIlIIllIIlIlllIlllllllIIlllIlIIIIIIIllIIIlIll.b().n());
    }
 
    private final void ai() {

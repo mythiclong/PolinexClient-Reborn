@@ -19,16 +19,13 @@ import me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIII
 import me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;
 import me.octo.client.utils.llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI;
 import me.octo.client.utils.player.IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl;
-import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.gui.screens.Screen;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII;
 
 public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlllllIIlIlIlIIIIllIIlIlIIIl
    extends llllIIllIIlIIlllllllIIlIIIIllllllllIIIIIlIlIlIIlllIlIIIIIIllIlIlIIlIlIIlllIIIlllllIll {
-    public static <T> T a(Object... args) { return null; } // PX-FIX ovld-var
    @NotNull
    private final IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
    @NotNull
@@ -152,7 +149,7 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
          var10000 = 1;
       }
 
-      return (var10000 != 0);
+      return (var10000 & 1) != 0;
    }
 
    @Override
@@ -198,42 +195,6 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
 
    @Override
    public void a(int var1, int var2) {
-      Object var343 = null; // PX-FIX
-      Object var341 = null; // PX-FIX
-      me.octo.client.utils.llIlllIIlllIlIlIllIllIIIIlllllllIIIIIIlIlIllllIlllllIIllllIIllIIIlIIlIlllIlllllIlllll var339 = null;
-      Object var336 = null; // PX-FIX
-      Object var334 = null; // PX-FIX
-      Object var332 = null; // PX-FIX
-      int var330 = 0; // PX-FIX
-      Object var327 = null; // PX-FIX
-      Object var323 = null; // PX-FIX
-      int var320 = 0; // PX-FIX
-      Object var318 = null; // PX-FIX
-      int var317 = 0; // PX-FIX
-      Object var314 = null; // PX-FIX
-      Object var311 = null; // PX-FIX
-      Object var308 = null; // PX-FIX
-      int var307 = 0; // PX-FIX
-      Object var306 = null; // PX-FIX
-      Object var305 = null; // PX-FIX
-      Object var302 = null; // PX-FIX
-      int var301 = 0; // PX-FIX
-      Collection var300 = null; // PX-FIX
-      Collection var296 = null; // PX-FIX
-      Object var292 = null; // PX-FIX
-      byte var285 = 0; // PX-FIX
-      Object var284 = null; // PX-FIX
-      Object var203 = null; // PX-FIX
-      Object var201 = null; // PX-FIX
-      Object var197 = null; // PX-FIX
-      float var185 = 0; // PX-FIX
-      Object var168 = null; // PX-FIX
-      Object var166 = null; // PX-FIX
-      Object var148 = null; // PX-FIX
-      Object var147 = null; // PX-FIX
-      Object var146 = null; // PX-FIX
-      Object var145 = null; // PX-FIX
-      Object var143 = null; // PX-FIX
       me.octo.client.lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var139 = null;
       String[] var3 = f();
       if (var3 != null && this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl != null) {
@@ -479,105 +440,18 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
          float var24 = 160.0F;
          float var25 = 60.0F;
          float var26 = var23 + var25 / 2.0F;
-         byte var283 = ((byte)((this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI
-            .a(var4, var1, var2, (int)var22 - 35, (int)var26 - 17)) ? 1 : 0));
-         if (var3 != null) {
-            label1067: {
-               if (var283 != 0) {
-                  llIIlIlllllIllIllllIlllIllIIlllllIllllllIlIIllIIIIlllIIIlllllIIIlIllllIllIIlllIlIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a(true);
-                  var284 = this;
-                  if (var3 == null) {
-                     break label1067;
-                  }
-
-                  if (this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
-                     this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = (IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII)this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-                  }
-               }
-
-               var284 = this;
+         if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.a(var4, var1, var2, (int)var22 - 35, (int)var26 - 17)) {
+            llIIlIlllllIllIllllIlllIllIIlllllIllllllIlIIllIIIIlllIIIlllllIIIlIllllIllIIlllIlIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(true);
+            if (this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
+               this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = (IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII)this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
             }
-
-            var283 = (byte)(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.d(false) ? 1 : 0);
          }
 
-         byte var27;
-         label1061: {
-            label1113: {
-               var27 = var283;
-               var285 = var27;
-               if (var3 != null) {
-                  if (var27 == 0) {
-                     break label1113;
-                  }
-
-                  float var406;
-                  var285 = (byte)((var406 = ((byte)((var1 - var22 != 0.0) ? 1 : 0))) == (byte)((0.0F != 0) ? 0 : (var406 < 0.0F ? -1 : 1)) ? 1 : 0);
-               }
-
-               if (var3 != null) {
-                  if (var285 < 0) {
-                     break label1113;
-                  }
-
-                  float var407;
-                  var285 = (byte)((var407 = ((byte)((var1 - (var22 + var24) != 0.0) ? 1 : 0))) == (byte)((0.0F != 0) ? 0 : (var407 < 0.0F ? -1 : 1)) ? 1 : 0);
-               }
-
-               if (var3 != null) {
-                  if (var285 > 0) {
-                     break label1113;
-                  }
-
-                  float var408;
-                  var285 = (byte)((var408 = ((byte)((var2 - var23 != 0.0) ? 1 : 0))) == (byte)((0.0F != 0) ? 0 : (var408 < 0.0F ? -1 : 1)) ? 1 : 0);
-               }
-
-               if (var3 != null) {
-                  if (var285 < 0) {
-                     break label1113;
-                  }
-
-                  float var409;
-                  var285 = (byte)((var409 = ((byte)((var2 - (var23 + var25) != 0.0) ? 1 : 0))) == (byte)((0.0F != 0) ? 0 : (var409 < 0.0F ? -1 : 1)) ? 1 : 0);
-               }
-
-               if (var3 != null) {
-                  if (var285 > 0) {
-                     break label1113;
-                  }
-
-                  var285 = ((byte)((llIIlIlllllIllIllllIlllIllIIlllllIllllllIlIIllIIIIlllIIIlllllIIIlIllllIllIIlllIlIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a()) ? 1 : 0));
-               }
-
-               if (var3 == null) {
-                  break label1061;
-               }
-
-               if (var285 == 0) {
-                  var285 = 1;
-                  break label1061;
-               }
-            }
-
-            var285 = 0;
-         }
-
-         int var28 = var285;
+         byte var27 = (byte)(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.d(false) ? 1 : 0);
+         int var28 = var27 != 0 && var1 >= var22 && var1 <= var22 + var24
+            && var2 >= var23 && var2 <= var23 + var25 && !llIIlIlllllIllIllllIlllIllIIlllllIllllllIlIIllIIIIlllIIIlllllIIIlIllllIllIIlllIlIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() ? 1 : 0;
          if (var28 != 0) {
-            this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = new IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII(
-               
-            ) {
-               public void e() {
-                  lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlllllIIlIlIlIIIIllIIlIlIIIl.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                     .E();
-               }
-
-               public void a(char var1, int var2x) {
-               }
-            };
+            this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = new lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlllllIIlIlIlIIIIllIIlIlIIIl$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll(this);
          }
 
          llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var405;
@@ -761,164 +635,48 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
             var271 /= var357;
          }
 
-         float var29;
-         label998: {
-            label1114: {
-               var128 = var271;
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .b(var13, var14 + var19);
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a(var18, var18);
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .b(-var13, -var14);
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .b(var128);
-               var134 = false;
-               this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = null;
-               var139 = null;
-               var23 = var5.h() - 200.0F;
-               var143 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.d();
-               var145 = (int)var5.d() + 105 + ((Integer)var143);
-               var146 = this.e();
-               var147 = var5.c() + 12.5F;
-               var148 = var5.g() - 47.5F;
-               var29 = var5.d() + 95;
-               float var30 = var29 + var23;
-               float var410;
-               var292 = (var410 = var1 - ((Integer)var147)) == 0.0F ? 0 : (var410 < 0.0F ? -1 : 1);
-               if (var3 != null) {
-                  if (((Boolean)var292)) {
-                     break label1114;
-                  }
-
-                  float var411;
-                  var292 = (var411 = (float)(var1 - ((Double)var147 + (Double)var148))) == 0.0F ? 0 : (var411 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 != null) {
-                  if (((Boolean)var292)) {
-                     break label1114;
-                  }
-
-                  float var412;
-                  var292 = (var412 = var2 - var29) == 0.0F ? 0 : (var412 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 != null) {
-                  if (((Boolean)var292)) {
-                     break label1114;
-                  }
-
-                  float var413;
-                  var292 = (var413 = var2 - var30) == 0.0F ? 0 : (var413 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 == null) {
-                  break label998;
-               }
-
-               if (((Boolean)var292)) {
-                  var292 = 1;
-                  break label998;
-               }
-            }
-
-            var292 = 0;
+         var128 = var271;
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            .b(var13, var14 + var19);
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            .a(var18, var18);
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            .b(-var13, -var14);
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            .b(var128);
+         var134 = false;
+         this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = null;
+         var139 = null;
+         var23 = var5.h() - 200.0F;
+         int var143 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.d();
+         int var145 = (int)var5.d() + 105 + var143;
+         IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[] var146 = this.e();
+         float var147 = var5.c() + 12.5F;
+         float var148 = var5.g() - 47.5F;
+         float var29 = var5.d() + 95;
+         float var30 = var29 + var23;
+         int var31 = var1 >= var147 && var1 <= var147 + var148 && var2 >= var29 && var2 <= var30 ? 1 : 0;
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var147, var29, var148, var23);
+         List var34 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.K();
+         if (var34.isEmpty()) {
+            var34 = CollectionsKt.listOf("No tips to offer. There is no specific stuff we wanna cover!");
          }
 
-         int var31;
-         label977: {
-            var31 =((Integer)( var292));
-            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .a(var147, var29, var148, var23);
-            Collection var32 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.K();
-            boolean var293 = var32.isEmpty();
-            if (var3 != null) {
-               if (!var293) {
-                  var296 = var32;
-                  break label977;
-               }
-
-               boolean var294 = false;
-            }
-
-            short var295 = 6006;
-            short var358 = 3281;
-            var296 = CollectionsKt.listOf("No tips to offer. There is no specific stuff we wanna cover!");
+         List var149 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.J();
+         if (var149.isEmpty()) {
+            var149 = CollectionsKt.listOf("No instructions needed. Macro is very straight-forward!");
          }
 
-         List var34;
-         label971: {
-            var34 = (List)var296;
-            Collection var33 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.J();
-            boolean var297 = var33.isEmpty();
-            if (var3 != null) {
-               if (!var297) {
-                  var300 = var33;
-                  break label971;
-               }
-
-               boolean var298 = false;
-            }
-
-            short var299 = 6012;
-            short var359 = 7626;
-            var300 = CollectionsKt.listOf("No instructions needed. Macro is very straight-forward!");
-         }
-
-         float var35;
-         float var36;
-         float var37;
-         float var39;
-         float var40;
-         float var41;
-         List var149;
-         float var150;
-         label965: {
-            label1115: {
-               var149 = (List)var300;
-               var150 = 50.0F;
-               var35 = 30.0F;
-               var36 = 8.0F;
-               var37 = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll.f();
-               float var38 = var34.size() * var35 + var36 * 2;
-               var39 = var38 * var37;
-               var40 = var150 + var39;
-               var41 =((Float)( var145));
-               var301 = var31;
-               if (var3 != null) {
-                  if (var31 == 0) {
-                     break label1115;
-                  }
-
-                  float var414;
-                  var301 = (var414 = var2 - var41) == 0.0F ? 0 : (var414 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 != null) {
-                  if (var301 < 0) {
-                     break label1115;
-                  }
-
-                  float var415;
-                  var301 = (var415 = var2 - (var41 + var40)) == 0.0F ? 0 : (var415 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 == null) {
-                  break label965;
-               }
-
-               if (var301 <= 0) {
-                  var301 = 1;
-                  break label965;
-               }
-            }
-
-            var301 = 0;
-         }
-
-         int var42 = var301;
+         float var150 = 50.0F;
+         float var35 = 30.0F;
+         float var36 = 8.0F;
+         float var37 = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll.f();
+         float var38 = var34.size() * var35 + var36 * 2;
+         float var39 = var38 * var37;
+         float var40 = var150 + var39;
+         float var41 = var145;
+         int var42 = var31 != 0 && var2 >= var41 && var2 <= var41 + var40 ? 1 : 0;
          llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var43 = var42 != 0
             ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                .j()
@@ -940,7 +698,7 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
          lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
             lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
             "Tips",
-            ((Integer)var147) + 20,
+            var147 + 20,
             var41 + 14,
             IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                .a()
@@ -952,17 +710,17 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
          float var44 = var37 * 90.0F;
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .b((float)((Double)var147 + (Double)var148 - 30.0F), var41 + 25.0F);
+            .b((float)(var147 + var148 - 30.0F), var41 + 25.0F);
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .a((float)Math.toRadians(var44));
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .b(-(float)((Double)var147 + (Double)var148 - 30.0F), -(var41 + 25.0F));
+            .b(-(float)(var147 + var148 - 30.0F), -(var41 + 25.0F));
          short var361 = 6015;
          var384 = 7732;
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .b(
                "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <polyline points=\"9,18 15,12 9,6\"/>\n    </svg>\n",
-               (float)((Double)var147 + (Double)var148 - 38.0F),
+               (float)(var147 + var148 - 38.0F),
                var41 + 17.0F,
                16.0F,
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
@@ -970,168 +728,66 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
                var9
             );
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
-         float var416;
-         var302 = (var416 = var39 - 1.0F) == 0.0F ? 0 : (var416 < 0.0F ? -1 : 1);
-         label948:
-         if (var3 != null) {
-            if (((Boolean)var302)) {
-               float var45 = var41 + var150;
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a(var147, var45, var148, var39);
-               float var46 = 0.0F;
-               var46 = var45 + var36;
-               Iterable var47 = var34;
-               boolean var48 = false;
-               int var49 = 0;
-
-               for (Object var51 : var47) {
-                  int var52 = var49++;
-                  var302 = var52;
-                  if (var3 == null) {
-                     break label948;
-                  }
-
-                  if (var3 != null) {
-                     if (var52 < 0) {
-                        CollectionsKt.throwIndexOverflow();
-                     }
-
-                     var302 = var52;
-                  }
-
-                  String var53 = (String)var51;
-                  int var54 =((Integer)( var302));
-                  boolean var55 = false;
-                  float var56 = var54 * 0.08F;
-                  float var57 = RangesKt.coerceIn((var37 - var56) / (1.0F - var56), 0.0F, 1.0F);
-                  var271 = var57;
-                  float var362 = 0.01F;
-                  if (var3 != null) {
-                     if (var57 > 0.01F) {
-                        float var58 = IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .D(var57);
-                        float var59 = 0.7F + 0.3F * var58;
-                        float var60 = var57 * var9;
-                        float var61 = (1.0F - var58) * 15.0F;
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
-                        float var62 = (Float)var147 + ((Float)var148) / 2.0F;
-                        float var63 = var46 + 10.0F;
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .b(var62, var63);
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .a(var59, var59);
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .b(0.0F, var61);
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .b(-var62, -var63);
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .b(var60);
-                        lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
-                           lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl,
-                           var53,
-                           ((Integer)var147) + 20,
-                           var46,
-                           IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .a(),
-                           false,
-                           16,
-                           null
-                        );
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
-                     }
-
-                     var271 = var46;
-                     var362 = var35;
-                  }
-
-                  var46 = var271 + var362;
-                  if (var3 == null) {
-                     break;
-                  }
+         if (var39 > 1.0F) {
+            float var45 = var41 + var150;
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var147, var45, var148, var39);
+            float var46 = var45 + var36;
+            int var49 = 0;
+            for (Object var51 : var34) {
+               int var54 = var49++;
+               if (var54 < 0) {
+                  CollectionsKt.throwIndexOverflow();
                }
-
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .i();
+               String var53 = (String)var51;
+               float var56 = var54 * 0.08F;
+               float var57 = RangesKt.coerceIn((var37 - var56) / (1.0F - var56), 0.0F, 1.0F);
+               if (var57 > 0.01F) {
+                  float var58 = IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .D(var57);
+                  float var59 = 0.7F + 0.3F * var58;
+                  float var60 = var57 * var9;
+                  float var61 = (1.0F - var58) * 15.0F;
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
+                  float var62 = var147 + var148 / 2.0F;
+                  float var63 = var46 + 10.0F;
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .b(var62, var63);
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .a(var59, var59);
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .b(0.0F, var61);
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .b(-var62, -var63);
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .b(var60);
+                  lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
+                     lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl,
+                     var53,
+                     var147 + 20,
+                     var46,
+                     IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                        .a(),
+                     false,
+                     16,
+                     null
+                  );
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
+               }
+               var46 += var35;
             }
-
-            var302 = var42;
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.i();
          }
 
-         label931: {
-            label930: {
-               if (var3 != null) {
-                  if (!((Boolean)var302)) {
-                     var305 = this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll;
-                     if (var3 == null) {
-                        break label931;
-                     }
-
-                     if (this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll == null) {
-                        var306 = this;
-                        if (var3 == null) {
-                           break label930;
-                        }
-
-                        if (this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
-                           this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll;
-                        }
-                     }
-                  }
-
-                  var302 = ((Integer)var145) + (int)var40 + 10;
-               }
-
-               var145 = var302;
-               var306 = this;
-            }
-
-            var305 = this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl;
+         if (var42 != 0 && this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll == null && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
+            this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll;
          }
-
-         float var151;
-         float var154;
-         float var155;
-         float var156;
-         label918: {
-            label1118: {
-               var151 = this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll.f();
-               float var153 = var149.size() * var35 + var36 * 2;
-               var154 = var153 * var151;
-               var155 = var150 + var154;
-               var156 =((Float)( var145));
-               var307 = var31;
-               if (var3 != null) {
-                  if (var31 == 0) {
-                     break label1118;
-                  }
-
-                  float var417;
-                  var307 = (var417 = var2 - var156) == 0.0F ? 0 : (var417 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 != null) {
-                  if (var307 < 0) {
-                     break label1118;
-                  }
-
-                  float var418;
-                  var307 = (var418 = var2 - (var156 + var155)) == 0.0F ? 0 : (var418 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 == null) {
-                  break label918;
-               }
-
-               if (var307 <= 0) {
-                  var307 = 1;
-                  break label918;
-               }
-            }
-
-            var307 = 0;
-         }
-
-         int var157 = var307;
+         var145 += (int)var40 + 10;
+         float var151 = this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl.f();
+         float var153 = var149.size() * var35 + var36 * 2;
+         float var154 = var153 * var151;
+         float var155 = var150 + var154;
+         float var156 = var145;
+         int var157 = var31 != 0 && var2 >= var156 && var2 <= var156 + var155 ? 1 : 0;
          llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var158 = var157 != 0
             ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                .j()
@@ -1153,7 +809,7 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
          lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
             lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
             "Instructions",
-            ((Integer)var147) + 20,
+            var147 + 20,
             var156 + 14,
             IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                .a()
@@ -1165,17 +821,17 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
          float var159 = var151 * 90.0F;
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .b((float)((Double)var147 + (Double)var148 - 30.0F), var156 + 25.0F);
+            .b((float)(var147 + var148 - 30.0F), var156 + 25.0F);
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .a((float)Math.toRadians(var159));
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .b(-(float)((Double)var147 + (Double)var148 - 30.0F), -(var156 + 25.0F));
+            .b(-(float)(var147 + var148 - 30.0F), -(var156 + 25.0F));
          short var364 = 5987;
          var384 = -9268;
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .b(
                "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <polyline points=\"9,18 15,12 9,6\"/>\n    </svg>\n",
-               (float)((Double)var147 + (Double)var148 - 38.0F),
+               (float)(var147 + var148 - 38.0F),
                var156 + 17.0F,
                16.0F,
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
@@ -1183,1277 +839,502 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
                var9
             );
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
-         float var419;
-         var308 = (var419 = var154 - 1.0F) == 0.0F ? 0 : (var419 < 0.0F ? -1 : 1);
-         label901:
-         if (var3 != null) {
-            if (((Boolean)var308)) {
-               float var160 = var156 + var150;
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a(var147, var160, var148, var154);
-               float var163 = 0.0F;
-               var163 = var160 + var36;
-               Iterable var170 = var149;
-               boolean var178 = false;
-               int var183 = 0;
-
-               for (Object var194 : var170) {
-                  int var199 = var183++;
-                  var308 = var199;
-                  if (var3 == null) {
-                     break label901;
-                  }
-
-                  if (var3 != null) {
-                     if (var199 < 0) {
-                        CollectionsKt.throwIndexOverflow();
-                     }
-
-                     var308 = var199;
-                  }
-
-                  String var206 = (String)var194;
-                  int var212 =((Integer)( var308));
-                  boolean var216 = false;
-                  float var64 = var212 * 0.08F;
-                  float var65 = RangesKt.coerceIn((var151 - var64) / (1.0F - var64), 0.0F, 1.0F);
-                  var271 = var65;
-                  float var365 = 0.01F;
-                  if (var3 != null) {
-                     if (var65 > 0.01F) {
-                        float var66 = IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .D(var65);
-                        float var67 = 0.7F + 0.3F * var66;
-                        float var68 = var65 * var9;
-                        float var69 = (1.0F - var66) * 15.0F;
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
-                        float var70 = (Float)var147 + ((Float)var148) / 2.0F;
-                        float var71 = var163 + 10.0F;
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .b(var70, var71);
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .a(var67, var67);
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .b(0.0F, var69);
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .b(-var70, -var71);
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .b(var68);
-                        lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
-                           lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl,
-                           var206,
-                           ((Integer)var147) + 20,
-                           var163,
-                           IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .a(),
-                           false,
-                           16,
-                           null
-                        );
-                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
-                     }
-
-                     var271 = var163;
-                     var365 = var35;
-                  }
-
-                  var163 = var271 + var365;
-                  if (var3 == null) {
-                     break;
-                  }
+         if (var154 > 1.0F) {
+            float var160 = var156 + var150;
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var147, var160, var148, var154);
+            float var163 = var160 + var36;
+            int var183 = 0;
+            for (Object var194 : var149) {
+               int var212 = var183++;
+               if (var212 < 0) {
+                  CollectionsKt.throwIndexOverflow();
                }
-
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .i();
-            }
-
-            var308 = var157;
-         }
-
-         if (var3 != null) {
-            label882: {
-               if (!((Boolean)var308)) {
-                  var311 = this;
-                  if (var3 == null) {
-                     break label882;
-                  }
-
-                  if (this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll == null) {
-                     var311 = this;
-                     if (var3 == null) {
-                        break label882;
-                     }
-
-                     if (this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
-                        this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl;
-                     }
-                  }
-               }
-
-               var145 = (Integer)((Integer)var145 + (int)var155 + 10);
-               var311 = this;
-            }
-
-            var308 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.L();
-         }
-
-         IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[] var179;
-         ArrayList var184;
-         int var195;
-         label873: {
-            if (!((Boolean)var308)) {
-               short var171 = 0;
-               var179 = ((IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[])(Object)(((IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl)( var146))));
-               var184 = new ArrayList();
-               int var189 = 0;
-               var195 = 0;
-               int var200 = var179.length;
-
-               while (var195 < var200) {
-                  IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var207 = var179[var195];
-                  boolean var217 = false;
-                  IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var222 = var207.c();
-                  String var312 = var222.aa().toLowerCase(Locale.ROOT);
-                  var384 = 5994;
-                  short var10003 = -16973;
-                  Intrinsics.checkNotNullExpressionValue(var312, "toLowerCase(...)");
-                  String var227 = var312;
-                  String var313 = var222.getClass().getSimpleName();
-                  short var366 = 5996;
-                  var384 = 31333;
-                  var314 = Intrinsics.areEqual(var313, "DynamicRouteSetting");
-                  if (var3 == null) {
-                     break label873;
-                  }
-
-                  label866:
-                  if (var3 != null) {
-                     if (((Boolean)(var314))) {
-                        CharSequence var315 = var227;
-                        short var367 = 5991;
-                        var384 = -17501;
-                        var314 = StringsKt.contains(var315, "route", false);
-                        if (var3 == null) {
-                           break label866;
-                        }
-
-                        if (((Boolean)(var314))) {
-                           var314 = 0;
-                           break label866;
-                        }
-                     }
-
-                     var314 = 1;
-                  }
-
-                  if (!((Boolean)var314)) {
-                     var184.add(var207);
-                  }
-
-                  var195++;
-                  if (var3 == null) {
-                     break;
-                  }
-               }
-
-               var var165 = var184;
-               var171 = (short)((0 != 0) ? 1 : 0);
-               IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[] var161 = (IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[])var165.toArray(
-                  new IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[0]
-               );
-               int var316 = var161.length;
-               if (var3 != null) {
-                  var316 = var316 == 0 ? 1 : 0;
-               }
-
-               if (var316 == 0) {
-                  float var208;
-                  float var213;
-                  label848: {
-                     label1124: {
-                        var166 = this.llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI.f();
-                        var171 = -10000;
-                        lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var180 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                           .au()
-                           .a(var4, var161, var5, var171, var1, var2, 1.0F);
-                        var185 = 60.0F;
-                        var189 = var180.a() - var171;
-                        float var196 = var189 + var36 + var185;
-                        var201 = var196 * ((Float)var166);
-                        var208 = var150 + ((Float)var201);
-                        var213 =((Float)( var145));
-                        var317 = var31;
-                        if (var3 != null) {
-                           if (var31 == 0) {
-                              break label1124;
-                           }
-
-                           float var420;
-                           var317 = (var420 = var2 - var213) == 0.0F ? 0 : (var420 < 0.0F ? -1 : 1);
-                        }
-
-                        if (var3 != null) {
-                           if (var317 < 0) {
-                              break label1124;
-                           }
-
-                           float var421;
-                           var317 = (var421 = var2 - (var213 + var208)) == 0.0F ? 0 : (var421 < 0.0F ? -1 : 1);
-                        }
-
-                        if (var3 == null) {
-                           break label848;
-                        }
-
-                        if (var317 <= 0) {
-                           var317 = 1;
-                           break label848;
-                        }
-                     }
-
-                     var317 = 0;
-                  }
-
-                  int var218 = var317;
-                  llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var223 = var218 != 0
-                     ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .j()
-                        .a(var9)
-                     : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .d()
-                        .a(var9 * 0.7F);
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-                     var147,
-                     var213,
-                     var148,
-                     var208,
-                     var223,
-                     IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .aq()
-                  );
-                  short var368 = 5992;
-                  var384 = -25701;
+               String var206 = (String)var194;
+               float var64 = var212 * 0.08F;
+               float var65 = RangesKt.coerceIn((var151 - var64) / (1.0F - var64), 0.0F, 1.0F);
+               if (var65 > 0.01F) {
+                  float var66 = IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .D(var65);
+                  float var67 = 0.7F + 0.3F * var66;
+                  float var68 = var65 * var9;
+                  float var69 = (1.0F - var66) * 15.0F;
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
+                  float var70 = var147 + var148 / 2.0F;
+                  float var71 = var163 + 10.0F;
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .b(var70, var71);
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .a(var67, var67);
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .b(0.0F, var69);
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .b(-var70, -var71);
+                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .b(var68);
                   lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
-                     lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
-                     "Routes",
-                     ((Integer)var147) + 20,
-                     var213 + 14,
+                     lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl,
+                     var206,
+                     var147 + 20,
+                     var163,
                      IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .a()
-                        .a(var9),
+                        .a(),
                      false,
                      16,
                      null
                   );
-                  float var228 = ((Float)var166) * 90.0F;
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .b((float)((Double)var147 + (Double)var148 - 30.0F), var213 + 25.0F);
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a((float)Math.toRadians(var228));
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .b(-(float)((Double)var147 + (Double)var148 - 30.0F), -(var213 + 25.0F));
-                  short var369 = 5987;
-                  var384 = -9268;
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .b(
-                        "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <polyline points=\"9,18 15,12 9,6\"/>\n    </svg>\n",
-                        (float)((Double)var147 + (Double)var148 - 38.0F),
-                        var213 + 17.0F,
-                        16.0F,
-                        IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .a(),
-                        var9
-                     );
                   me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
-                  float var422;
-                  var318 = (var422 = ((Float)var201) - 1.0F) == 0.0F ? 0 : (var422 < 0.0F ? -1 : 1);
-                  label756:
-                  if (var3 != null) {
-                     if (((Boolean)var318)) {
-                        float var232 = var213 + var150;
-                        int var235 = (int)(var232 + var36);
-                        int var237 = 0;
-                        float var239 = var237 * 0.08F;
-                        float var242 = RangesKt.coerceIn((((Float)var166) - var239) / (1.0F - var239), 0.0F, 1.0F);
-                        float var423;
-                        int var319 = (var423 = var242 - 0.01F) == 0.0F ? 0 : (var423 < 0.0F ? -1 : 1);
-                        if (var3 != null) {
-                           if (var319 > 0) {
-                              float var77;
-                              float var78;
-                              float var79;
-                              float var80;
-                              label823: {
-                                 label1129: {
-                                    float var245 = IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                       .D(var242);
-                                    float var72 = 0.7F + 0.3F * var245;
-                                    float var73 = var242 * var9;
-                                    float var74 = (1.0F - var245) * 15.0F;
-                                    me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
-                                    float var75 = (Float)var147 + ((Float)var148) / 2.0F;
-                                    float var76 = var235 + var185 / 2.0F;
-                                    me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                       .b(var75, var76);
-                                    me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                       .a(var72, var72);
-                                    me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                       .b(0.0F, var74);
-                                    me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                       .b(-var75, -var76);
-                                    me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                       .b(var73);
-                                    short var370 = 6004;
-                                    var384 = 7601;
-                                    lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
-                                       lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl,
-                                       "Route browser",
-                                       ((Integer)var147) + 20,
-                                       var235 + 8,
-                                       llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
-                                       false,
-                                       16,
-                                       null
-                                    );
-                                    short var371 = 5985;
-                                    var384 = 15935;
-                                    lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
-                                       lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI,
-                                       "This macro requires routes. Make one or grab it here!",
-                                       ((Integer)var147) + 20,
-                                       var235 + 28,
-                                       llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI
-                                          .a(0.6F),
-                                       false,
-                                       16,
-                                       null
-                                    );
-                                    var77 = (float)((Double)var147 + (Double)var148 - 175.0F);
-                                    var78 = var235 + 10.0F;
-                                    var79 = 160.0F;
-                                    var80 = 35.0F;
-                                    var320 = var31;
-                                    if (var3 != null) {
-                                       if (var31 == 0) {
-                                          break label1129;
-                                       }
-
-                                       float var424;
-                                       var320 = (var424 = var1 - var77) == 0.0F ? 0 : (var424 < 0.0F ? -1 : 1);
-                                    }
-
-                                    if (var3 != null) {
-                                       if (var320 < 0) {
-                                          break label1129;
-                                       }
-
-                                       float var425;
-                                       var320 = (var425 = var1 - (var77 + var79)) == 0.0F ? 0 : (var425 < 0.0F ? -1 : 1);
-                                    }
-
-                                    if (var3 != null) {
-                                       if (var320 > 0) {
-                                          break label1129;
-                                       }
-
-                                       float var426;
-                                       var320 = (var426 = var2 - var78) == 0.0F ? 0 : (var426 < 0.0F ? -1 : 1);
-                                    }
-
-                                    if (var3 != null) {
-                                       if (var320 < 0) {
-                                          break label1129;
-                                       }
-
-                                       float var427;
-                                       var320 = (var427 = var2 - (var78 + var80)) == 0.0F ? 0 : (var427 < 0.0F ? -1 : 1);
-                                    }
-
-                                    if (var3 == null) {
-                                       break label823;
-                                    }
-
-                                    if (var320 <= 0) {
-                                       var320 = 1;
-                                       break label823;
-                                    }
-                                 }
-
-                                 var320 = 0;
-                              }
-
-                              int var81;
-                              var81 = var320;
-                              label796:
-                              if (var81 != 0) {
-                                 lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlllllIIlIlIlIIIIllIIlIlIIIl var321 = this;
-                                 if (var3 != null) {
-                                    if (this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl != null) {
-                                       break label796;
-                                    }
-
-                                    var321 = this;
-                                 }
-
-                                 var321.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = new IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII() {
-                                    public void e() {
-                                       Minecraft.getInstance().execute(null /* PX-FIX */);
-                                    }
-
-                                    public void a(char var1, int var2) {
-                                    }
-
-                                    private static final void a() {
-                                       IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                          .a(
-                                             IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll,
-                                             0.0F
-                                          );
-                                       Minecraft.getInstance()
-                                          .setScreen((Screen)(new lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIIIIIIll()));
-                                    }
-                                 };
-                              }
-
-                              me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-                                 var77,
-                                 var78,
-                                 var79,
-                                 var80,
-                                 var81 != 0
-                                    ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                       .C()
-                                    : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                       .B(),
-                                 6.0F
-                              );
-                              me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-                                 var77,
-                                 var78,
-                                 var79,
-                                 var80,
-                                 1.0F,
-                                 IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .N(),
-                                 6.0F
-                              );
-                              short var372 = 6009;
-                              var384 = 16271;
-                              lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.e(
-                                 lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl,
-                                 "Open Browser",
-                                 var77 + var79 / 2.0F,
-                                 var78 + var80 / 2.0F,
-                                 IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .a(),
-                                 false, 16, null);
-                              me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
-                           }
-
-                           var235 += (int)var185;
-                           var237++;
-                           var319 = 0;
-                        }
-
-                        int var246 = var319;
-                        int var248 = var161.length;
-
-                        while (var246 < var248) {
-                           IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var250 = var161[var246];
-                           if (var3 != null) {
-                              var318 = var250.c().b();
-                              if (var3 == null) {
-                                 break label756;
-                              }
-
-                              if (!((Boolean)var318)) {
-                                 label779: {
-                                    label1180: {
-                                       float var253 = var237 * 0.08F;
-                                       float var256 = RangesKt.coerceIn((((Float)var166) - var253) / (1.0F - var253), 0.0F, 1.0F);
-                                       var271 = var256;
-                                       if (var3 != null) {
-                                          if (!(var256 > 0.01F)) {
-                                             break label1180;
-                                          }
-
-                                          var271 = IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                             .D(var256);
-                                       }
-
-                                       float var258;
-                                       var258 = var271;
-                                       float var261 = 0.7F + 0.3F * var258;
-                                       float var264 = var256 * var9;
-                                       float var266 = (1.0F - var258) * 15.0F;
-                                       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
-                                       float var268 = (Float)var147 + ((Float)var148) / 2.0F;
-                                       float var270 = var235 + 20.0F;
-                                       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                          .b(var268, var270);
-                                       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                          .a(var261, var261);
-                                       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                          .b(0.0F, var266);
-                                       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                          .b(-var268, -var270);
-                                       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                          .b(var264);
-                                       lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var82 = var250.a(
-                                          var4, var5, var235, var1, var2
-                                       );
-                                       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
-                                       var323 = var82.c();
-                                       label771:
-                                       if (var3 != null) {
-                                          if (!((Boolean)var323 && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null
-                                             ))
-                                           {
-                                             var323 = var31;
-                                             if (var3 == null) {
-                                                break label771;
-                                             }
-
-                                             if (var31 != 0) {
-                                                this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = var82.b();
-                                             }
-                                          }
-
-                                          var323 = var82.a() - var235;
-                                       }
-
-                                       int var83 =((Integer)( var323));
-                                       var235 += (int)(var83 * var258) + 10;
-                                       if (var3 != null) {
-                                          break label779;
-                                       }
-                                    }
-
-                                    lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var259 = var250.a(var4, var5, 0, 0, 0);
-                                    int var262 = var259.a();
-                                    var235 += var262 + 10;
-                                 }
-
-                                 var237++;
-                              }
-
-                              var246++;
-                           }
-
-                           if (var3 == null) {
-                              break;
-                           }
-                        }
-                     }
-
-                     var318 = var218;
-                  }
-
-                  if (var3 != null) {
-                     label750:
-                     if (!((Boolean)var318)) {
-                        lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlllllIIlIlIlIIIIllIIlIlIIIl var324 = this;
-                        if (var3 != null) {
-                           if (this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll != null) {
-                              break label750;
-                           }
-
-                           var324 = this;
-                        }
-
-                        if (var3 != null) {
-                           if (var324.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl != null) {
-                              break label750;
-                           }
-
-                           var324 = this;
-                        }
-
-                        var324.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = this.llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI;
-                     }
-
-                     var318 = ((Integer)var145) + (int)var208 + 10;
-                  }
-
-                  var145 = var318;
                }
+               var163 += var35;
             }
-
-            boolean var174 = false;
-            var179 = ((IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[])(Object)(((IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl)( var146))));
-            var184 = new ArrayList();
-            boolean var191 = false;
-            var195 = 0;
-            var314 = var179.length;
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.i();
          }
 
-         int var202 =((Integer)( var314));
-
-         while (var195 < var202) {
-            IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var209;
-            label730: {
-               label1139: {
-                  var209 = var179[var195];
-                  boolean var219 = false;
-                  IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var224 = var209.c();
-                  String var325 = var224.aa().toLowerCase(Locale.ROOT);
-                  var384 = 5994;
-                  short var404 = -16973;
-                  Intrinsics.checkNotNullExpressionValue(var325, "toLowerCase(...)");
-                  String var229 = var325;
-                  String var326 = var224.getClass().getSimpleName();
-                  short var373 = 5957;
-                  var384 = -2453;
-                  var327 = Intrinsics.areEqual(var326, "DynamicRouteSetting");
-                  if (var3 != null) {
-                     if (((Boolean)(var327))) {
-                        break label1139;
-                     }
-
-                     CharSequence var328 = var229;
-                     short var374 = 6000;
-                     var384 = -12261;
-                     var327 = StringsKt.contains(var328, "route", false);
-                  }
-
-                  if (var3 == null) {
-                     break label730;
-                  }
-
-                  if (!((Boolean)var327)) {
-                     var327 = true;
-                     break label730;
-                  }
+         if (var157 != 0 && this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll == null && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
+            this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl;
+         }
+         var145 += (int)var155 + 10;
+         if (this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.L()) {
+            ArrayList<IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl> var184 = new ArrayList<>();
+            for (IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var207 : var146) {
+               IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var222 = var207.c();
+               String var227 = var222.aa().toLowerCase(Locale.ROOT);
+               Intrinsics.checkNotNullExpressionValue(var227, "toLowerCase(...)");
+               if (Intrinsics.areEqual(var222.getClass().getSimpleName(), "DynamicRouteSetting") || StringsKt.contains(var227, "route", false)) {
+                  var184.add(var207);
                }
-
-               var327 = false;
             }
 
-            if (((Boolean)(var327))) {
+            IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[] var161 = var184.toArray(new IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[0]);
+            if (var161.length != 0) {
+               float var166 = this.llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI.f();
+               int var171 = -10000;
+               lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var180 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.au().a(var4, var161, var5, var171, var1, var2, 1.0F);
+               float var185 = 60.0F;
+               int var189 = var180.a() - var171;
+               float var196 = var189 + var36 + var185;
+               float var201 = var196 * var166;
+               float var208 = var150 + var201;
+               float var213 = var145;
+               int var218 = var31 != 0 && var2 >= var213 && var2 <= var213 + var208 ? 1 : 0;
+               llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var223 = var218 != 0
+                  ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .j()
+                     .a(var9)
+                  : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .d()
+                     .a(var9 * 0.7F);
+               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
+                  var147,
+                  var213,
+                  var148,
+                  var208,
+                  var223,
+                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .aq()
+               );
+               short var368 = 5992;
+               var384 = -25701;
+               lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
+                  lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
+                  "Routes",
+                  var147 + 20,
+                  var213 + 14,
+                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .a()
+                     .a(var9),
+                  false,
+                  16,
+                  null
+               );
+               float var228 = var166 * 90.0F;
+               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
+               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                  .b((float)(var147 + var148 - 30.0F), var213 + 25.0F);
+               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                  .a((float)Math.toRadians(var228));
+               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                  .b(-(float)(var147 + var148 - 30.0F), -(var213 + 25.0F));
+               short var369 = 5987;
+               var384 = -9268;
+               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                  .b(
+                     "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <polyline points=\"9,18 15,12 9,6\"/>\n    </svg>\n",
+                     (float)(var147 + var148 - 38.0F),
+                     var213 + 17.0F,
+                     16.0F,
+                     IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                        .a(),
+                     var9
+                  );
+               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
+               if (var201 > 1.0F) {
+                  float var232 = var213 + var150;
+                  int var235 = (int)(var232 + var36);
+                  int var237 = 0;
+                  float var239 = var237 * 0.08F;
+                  float var242 = RangesKt.coerceIn((var166 - var239) / (1.0F - var239), 0.0F, 1.0F);
+                  if (var242 > 0.01F) {
+                     float var245 = IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                        .D(var242);
+                     float var72 = 0.7F + 0.3F * var245;
+                     float var73 = var242 * var9;
+                     float var74 = (1.0F - var245) * 15.0F;
+                     me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
+                     float var75 = var147 + var148 / 2.0F;
+                     float var76 = var235 + var185 / 2.0F;
+                     me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                        .b(var75, var76);
+                     me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                        .a(var72, var72);
+                     me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                        .b(0.0F, var74);
+                     me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                        .b(-var75, -var76);
+                     me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                        .b(var73);
+                     short var370 = 6004;
+                     var384 = 7601;
+                     lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
+                        lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl,
+                        "Route browser",
+                        var147 + 20,
+                        var235 + 8,
+                        llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
+                        false,
+                        16,
+                        null
+                     );
+                     short var371 = 5985;
+                     var384 = 15935;
+                     lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
+                        lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI,
+                        "This macro requires routes. Make one or grab it here!",
+                        var147 + 20,
+                        var235 + 28,
+                        llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI
+                           .a(0.6F),
+                        false,
+                        16,
+                        null
+                     );
+                     float var77 = var147 + var148 - 175.0F;
+                     float var78 = var235 + 10.0F;
+                     float var79 = 160.0F;
+                     float var80 = 35.0F;
+                     int var81 = var31 != 0 && var1 >= var77 && var1 <= var77 + var79 && var2 >= var78 && var2 <= var78 + var80 ? 1 : 0;
+                     if (var81 != 0 && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
+                        this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = new lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlllllIIlIlIlIIIIllIIlIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll();
+                     }
+                     me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
+                        var77,
+                        var78,
+                        var79,
+                        var80,
+                        var81 != 0
+                           ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                              .C()
+                           : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                              .B(),
+                        6.0F
+                     );
+                     me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
+                        var77,
+                        var78,
+                        var79,
+                        var80,
+                        1.0F,
+                        IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                           .N(),
+                        6.0F
+                     );
+                     short var372 = 6009;
+                     var384 = 16271;
+                     lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.e(
+                        lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl,
+                        "Open Browser",
+                        var77 + var79 / 2.0F,
+                        var78 + var80 / 2.0F,
+                        IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                           .a(),
+                        false, 16, null);
+                     me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
+                  }
+
+                  var235 += (int)var185;
+                  var237++;
+                  for (IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var250 : var161) {
+                     if (var250.c().b()) {
+                        float var253 = var237 * 0.08F;
+                        float var256 = RangesKt.coerceIn((var166 - var253) / (1.0F - var253), 0.0F, 1.0F);
+                        if (var256 > 0.01F) {
+                           float var258 = IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.D(var256);
+                           float var261 = 0.7F + 0.3F * var258;
+                           float var264 = var256 * var9;
+                           float var266 = (1.0F - var258) * 15.0F;
+                           me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
+                           float var268 = var147 + var148 / 2.0F;
+                           float var270 = var235 + 20.0F;
+                           me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                              .b(var268, var270);
+                           me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                              .a(var261, var261);
+                           me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                              .b(0.0F, var266);
+                           me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                              .b(-var268, -var270);
+                           me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                              .b(var264);
+                           lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var82 = var250.a(
+                              var4, var5, var235, var1, var2
+                           );
+                           me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
+                           if (var82.c() && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null && var31 != 0) {
+                              this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = var82.b();
+                           }
+                           int var83 = var82.a() - var235;
+                           var235 += (int)(var83 * var258) + 10;
+                        } else {
+                           lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var259 = var250.a(var4, var5, 0, 0, 0);
+                           var235 += var259.a() + 10;
+                        }
+                        var237++;
+                     }
+                  }
+               }
+               if (var218 != 0 && this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll == null && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
+                  this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = this.llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI;
+               }
+               var145 += (int)var208 + 10;
+            }
+         }
+
+         ArrayList<IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl> var184 = new ArrayList<>();
+         for (IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var209 : var146) {
+            IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll var224 = var209.c();
+            String var229 = var224.aa().toLowerCase(Locale.ROOT);
+            Intrinsics.checkNotNullExpressionValue(var229, "toLowerCase(...)");
+            if (!Intrinsics.areEqual(var224.getClass().getSimpleName(), "DynamicRouteSetting") && !StringsKt.contains(var229, "route", false)) {
                var184.add(var209);
             }
-
-            var195++;
-            if (var3 == null) {
-               break;
-            }
          }
 
-         var var167 = var184;
-         int var175 = 0;
-         IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[] var162 = (IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[])var167.toArray(
-            new IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[0]
-         );
-         int var329 = var162.length;
-         if (var3 != null) {
-            var329 = var329 == 0 ? 1 : 0;
-         }
-
-         if (var329 == 0) {
-            float var210;
-            label710: {
-               label1141: {
-                  var168 = this.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll.f();
-                  var175 = (short)-10000;
-                  lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var181 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                     .au()
-                     .a(var4, var162, var5, var175, var1, var2, 1.0F);
-                  int var186 = var181.a() - var175;
-                  float var192 = var186 + var36;
-                  var197 = var192 * ((Float)var168);
-                  var203 = var150 + ((Float)var197);
-                  var210 =((Float)( var145));
-                  var330 = var31;
-                  if (var3 != null) {
-                     if (var31 == 0) {
-                        break label1141;
-                     }
-
-                     float var428;
-                     var330 = (var428 = var2 - var210) == 0.0F ? 0 : (var428 < 0.0F ? -1 : 1);
-                  }
-
-                  if (var3 != null) {
-                     if (var330 < 0) {
-                        break label1141;
-                     }
-
-                     float var429;
-                     var330 = (var429 = var2 - (var210 + ((Float)var203))) == 0.0F ? 0 : (var429 < 0.0F ? -1 : 1);
-                  }
-
-                  if (var3 == null) {
-                     break label710;
-                  }
-
-                  if (var330 <= 0) {
-                     var330 = 1;
-                     break label710;
-                  }
-               }
-
-               var330 = 0;
-            }
-
-            label693: {
-               int var214;
-               label1142: {
-                  var214 = var330;
-                  llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var220 = var214 != 0
-                     ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .j()
-                        .a(var9)
-                     : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .d()
-                        .a(var9 * 0.7F);
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-                     var147,
-                     var210,
-                     var148,
-                     var203,
-                     var220,
-                     IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .aq()
-                  );
-                  short var375 = 6013;
-                  var384 = 4951;
-                  lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
-                     lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
-                     "Settings",
-                     ((Integer)var147) + 20,
-                     var210 + 14,
-                     IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .a()
-                        .a(var9),
-                     false,
-                     16,
-                     null
-                  );
-                  float var225 = ((Float)var168) * 90.0F;
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .b((float)((Double)var147 + (Double)var148 - 30.0F), var210 + 25.0F);
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a((float)Math.toRadians(var225));
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .b(-(float)((Double)var147 + (Double)var148 - 30.0F), -(var210 + 25.0F));
-                  short var376 = 5987;
-                  var384 = -9268;
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .b(
-                        "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <polyline points=\"9,18 15,12 9,6\"/>\n    </svg>\n",
-                        (float)((Double)var147 + (Double)var148 - 38.0F),
-                        var210 + 17.0F,
-                        16.0F,
-                        IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .a(),
-                        var9
-                     );
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
-                  var271 =((Float)( var197));
-                  float var377 = 1.0F;
-                  if (var3 != null) {
-                     if (!(((Float)var197) > 1.0F)) {
-                        break label1142;
-                     }
-
-                     var271 = var210;
-                     var377 = var150;
-                  }
-
-                  float var230 = var271 + var377;
-                  int var233 = (int)(var230 + var36);
-                  int var236 = 0;
-                  int var238 = 0;
-                  int var240 = var162.length;
-
-                  while (var238 < var240) {
-                     IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var243 = var162[var238];
-                     if (var3 != null) {
-                        var332 = var243.c().b();
-                        if (var3 == null) {
-                           break label693;
+         IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[] var162 = var184.toArray(new IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[0]);
+         if (var162.length != 0) {
+            float var168 = this.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll.f();
+            int var175 = -10000;
+            lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var181 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.au().a(var4, var162, var5, var175, var1, var2, 1.0F);
+            int var186 = var181.a() - var175;
+            float var192 = var186 + var36;
+            float var197 = var192 * var168;
+            float var203 = var150 + var197;
+            float var210 = var145;
+            int var214 = var31 != 0 && var2 >= var210 && var2 <= var210 + var203 ? 1 : 0;
+            llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var220 = var214 != 0
+               ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                  .j()
+                  .a(var9)
+               : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                  .d()
+                  .a(var9 * 0.7F);
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
+               var147,
+               var210,
+               var148,
+               var203,
+               var220,
+               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                  .aq()
+            );
+            short var375 = 6013;
+            var384 = 4951;
+            lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(
+               lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
+               "Settings",
+               var147 + 20,
+               var210 + 14,
+               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                  .a()
+                  .a(var9),
+               false,
+               16,
+               null
+            );
+            float var225 = var168 * 90.0F;
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+               .b((float)(var147 + var148 - 30.0F), var210 + 25.0F);
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+               .a((float)Math.toRadians(var225));
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+               .b(-(float)(var147 + var148 - 30.0F), -(var210 + 25.0F));
+            short var376 = 5987;
+            var384 = -9268;
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+               .b(
+                  "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <polyline points=\"9,18 15,12 9,6\"/>\n    </svg>\n",
+                  (float)(var147 + var148 - 38.0F),
+                  var210 + 17.0F,
+                  16.0F,
+                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                     .a(),
+                  var9
+               );
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
+            if (var197 > 1.0F) {
+               float var230 = var210 + var150;
+               int var233 = (int)(var230 + var36);
+               int var236 = 0;
+               for (IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var243 : var162) {
+                  if (var243.c().b()) {
+                     float var247 = var236 * 0.08F;
+                     float var249 = RangesKt.coerceIn((var168 - var247) / (1.0F - var247), 0.0F, 1.0F);
+                     if (var249 > 0.01F) {
+                        float var251 = IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.D(var249);
+                        float var254 = 0.7F + 0.3F * var251;
+                        float var257 = var249 * var9;
+                        float var260 = (1.0F - var251) * 15.0F;
+                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
+                        float var263 = var147 + var148 / 2.0F;
+                        float var265 = var233 + 20.0F;
+                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                           .b(var263, var265);
+                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                           .a(var254, var254);
+                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                           .b(0.0F, var260);
+                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                           .b(-var263, -var265);
+                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                           .b(var257);
+                        lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var267 = var243.a(
+                           var4, var5, var233, var1, var2
+                        );
+                        me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
+                        if (var267.c() && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null && var31 != 0) {
+                           var139 = var267;
+                           this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = var267.b();
                         }
-
-                        if (!((Boolean)var332)) {
-                           label678: {
-                              label1183: {
-                                 float var247 = var236 * 0.08F;
-                                 float var249 = RangesKt.coerceIn((((Float)var168) - var247) / (1.0F - var247), 0.0F, 1.0F);
-                                 var271 = var249;
-                                 if (var3 != null) {
-                                    if (!(var249 > 0.01F)) {
-                                       break label1183;
-                                    }
-
-                                    var271 = IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                       .D(var249);
-                                 }
-
-                                 float var251;
-                                 var251 = var271;
-                                 float var254 = 0.7F + 0.3F * var251;
-                                 float var257 = var249 * var9;
-                                 float var260 = (1.0F - var251) * 15.0F;
-                                 me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
-                                 float var263 = (Float)var147 + ((Float)var148) / 2.0F;
-                                 float var265 = var233 + 20.0F;
-                                 me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .b(var263, var265);
-                                 me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .a(var254, var254);
-                                 me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .b(0.0F, var260);
-                                 me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .b(-var263, -var265);
-                                 me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .b(var257);
-                                 lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var267 = var243.a(
-                                    var4, var5, var233, var1, var2
-                                 );
-                                 me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
-                                 var334 = var267.c();
-                                 label670:
-                                 if (var3 != null) {
-                                    if (!((Boolean)var334 && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null)) {
-                                       var334 = var31;
-                                       if (var3 == null) {
-                                          break label670;
-                                       }
-
-                                       if (var31 != 0) {
-                                          var139 = var267;
-                                          this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = var267.b();
-                                       }
-                                    }
-
-                                    var334 = var267.a() - var233;
-                                 }
-
-                                 int var269 =((Integer)( var334));
-                                 var233 += (int)(var269 * var251) + 10;
-                                 if (var3 != null) {
-                                    break label678;
-                                 }
-                              }
-
-                              lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var252 = var243.a(var4, var5, 0, 0, 0);
-                              int var255 = var252.a();
-                              var233 += var255 + 10;
-                           }
-
-                           var236++;
-                        }
-
-                        var238++;
+                        int var269 = var267.a() - var233;
+                        var233 += (int)(var269 * var251) + 10;
+                     } else {
+                        lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll var252 = var243.a(var4, var5, 0, 0, 0);
+                        var233 += var252.a() + 10;
                      }
-
-                     if (var3 == null) {
-                        break;
-                     }
+                     var236++;
                   }
                }
-
-               var332 = var214;
             }
-
-            if (var3 != null) {
-               label650:
-               if (!((Boolean)var332)) {
-                  lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlllllIIlIlIlIIIIllIIlIlIIIl var335 = this;
-                  if (var3 != null) {
-                     if (this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll != null) {
-                        break label650;
-                     }
-
-                     var335 = this;
-                  }
-
-                  if (var3 != null) {
-                     if (var335.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl != null) {
-                        break label650;
-                     }
-
-                     var335 = this;
-                  }
-
-                  var335.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = this.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll;
-               }
-
-               var332 = ((Integer)var145) + (int)var203 + 10;
+            if (var214 != 0 && this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll == null && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
+               this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = this.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll;
             }
-
-            var145 = var332;
+            var145 += (int)var203 + 10;
          }
 
-         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .i();
-         int var169 = ((Integer)var145) + 25;
-         var175 = var169 - ((int)var5.d() + 105 + ((Integer)var143));
-         float var430;
-         int var378 = (var430 = var175 - var23) == 0.0F ? 0 : (var430 < 0.0F ? -1 : 1);
-         if (var3 != null) {
-            var378 = var378 > 0 ? -(var175 - (int)var23) : 0;
-         }
-
-         this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = var378;
-         var336 = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll.e();
-         label635:
-         if (var3 != null) {
-            if (((Boolean)(var336))) {
-               var336 = this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl.e();
-               if (var3 == null) {
-                  break label635;
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.i();
+         int var169 = var145 + 25;
+         int var175 = var169 - ((int)var5.d() + 105 + var143);
+         this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = var175 > var23 ? -(var175 - (int)var23) : 0;
+         boolean var182 = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll.e() || this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl.e() || this.llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI.e() || this.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll.e();
+         if (!var182) {
+            this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
+            if (this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI < 0) {
+               if (this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.h() > 0.0F) {
+                  this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.a(0.0F);
+               } else if (this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.h() < this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI) {
+                  this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.a(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
                }
-
-               if (((Boolean)(var336))) {
-                  var336 = this.llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI.e();
-                  if (var3 == null) {
-                     break label635;
-                  }
-
-                  if (((Boolean)(var336))) {
-                     var336 = this.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll.e();
-                     if (var3 == null) {
-                        break label635;
-                     }
-
-                     if (((Boolean)(var336))) {
-                        var336 = 0;
-                        break label635;
-                     }
-                  }
-               }
-            }
-
-            var336 = 1;
-         }
-
-         label1150: {
-            byte var182 =((Byte)( var336));
-            int var337 = var182;
-            if (var3 != null) {
-               if (var182 != 0) {
-                  break label1150;
-               }
-
-               this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-               var337 = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-            }
-
-            if (var3 != null) {
-               if (var337 < 0) {
-                  label1152: {
-                     float var431;
-                     int var338 = (var431 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.h() - 0.0F) == 0.0F
-                        ? 0
-                        : (var431 < 0.0F ? -1 : 1);
-                     if (var3 != null) {
-                        if (var338 > 0) {
-                           this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.a(0.0F);
-                           if (var3 != null) {
-                              break label1150;
-                           }
-                        }
-
-                        var339 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
-                        if (var3 == null) {
-                           break label1152;
-                        }
-
-                        float var432;
-                        var338 = (
-                                 var432 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.h()
-                                    - this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI
-                              )
-                              == 0.0F
-                           ? 0
-                           : (var432 < 0.0F ? -1 : 1);
-                     }
-
-                     if (var338 >= 0) {
-                        break label1150;
-                     }
-
-                     var339 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
-                  }
-
-                  var339.a(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
-                  if (var3 != null) {
-                     break label1150;
-                  }
-               }
-
-               float var433;
-               var337 = (var433 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.h() - 0.0F) == 0.0F
-                  ? 0
-                  : (var433 < 0.0F ? -1 : 1);
-            }
-
-            if (var3 != null) {
-               var337 = var337 == 0 ? 1 : 0;
-            }
-
-            if (var337 == 0) {
+            } else if (this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.h() != 0.0F) {
                this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.a(0.0F);
             }
          }
 
-         if (var139 != null) {
-            boolean var204 = false;
-            if (var3 != null && var139.c() && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null && var31 != 0) {
-               this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = var139.b();
-            }
-         } else {
-            Object var340 = null;
+         if (var139 != null && var139.c() && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null && var31 != 0) {
+            this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = var139.b();
          }
 
-         label595: {
-            label1154: {
-               short var379 = 5954;
-               var384 = 28813;
-               lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(
-                  lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
-                  "Polinex",
-                  var5.c() + 93.0,
-                  var5.d() + 35.0,
-                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-                     .a(var9),
-                  false, 16, null);
-               lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(
-                  lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl,
-                  lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIIIIIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                     .a(),
-                  var5.c() + 93.0,
-                  var5.d() + 55.0,
-                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a()
-                     .a(var9),
-                  false, 16, null);
-               float var187 = var5.c() + 14;
-               float var193 = var5.d() + 8;
-               float var198 = 172.0F;
-               float var205 = 72.0F;
-               short var380 = 5990;
-               var384 = -22913;
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .b(
-                     "\n        <svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1000 1000\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xml:space=\"preserve\" xmlns:serif=\"http://www.serif.com/\" style=\"fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;\">\n    <g id=\"Circles\">\n        <g transform=\"matrix(1,0,0,1,-2.25144,-6.552205)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n        <g transform=\"matrix(1,0,0,1,584.806935,456.451612)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n        <g transform=\"matrix(0.82218,0,0,0.82218,222.150739,559.882122)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n        <g transform=\"matrix(1.574519,0,0,1.574519,-29.287141,-357.025146)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n        <g transform=\"matrix(1.574519,0,0,1.574519,630.504469,94.034301)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n        <g transform=\"matrix(0.747066,0,0,0.747066,545.885729,-137.813619)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n    </g>\n    <g id=\"Top\">\n        <path id=\"Top-Big\" serif:id=\"Top Big\" d=\"M570.165,259.847C570.165,259.847 632.989,289.24 670.928,341.694C671.152,342.004 677.997,337.709 683.361,331.034C688.725,324.359 615.639,251.994 583.949,247.118C582.4,246.88 573.46,246.999 574.413,246.88C575.367,246.761 569.493,256.246 570.165,259.847Z\" style=\"fill:none;stroke:currentColor;stroke-width:1px;\"/>\n        <path d=\"M402.904,514.909C402.904,514.909 404.99,533.533 410.354,533.235C415.718,532.937 453.917,514.704 457.587,511.035C458.034,510.588 454.435,497.142 452.223,493.602C451.478,492.41 402.904,514.909 402.904,514.909Z\" style=\"fill:none;stroke:currentColor;stroke-width:1px;\"/>\n        <g>\n            <path d=\"M269.436,319.737C269.436,319.737 336.262,207.094 500,204.285C661.479,201.514 746.785,319.369 772.1,380.128C772.899,382.046 769.351,390.736 737.424,424.837C699.641,465.194 484.252,636.917 245.047,635.628C243.263,635.619 230.418,631.098 221.664,604.464C212.911,577.831 220.36,582.115 220.919,580.066C221.478,578.017 234.702,581.928 267.854,579.88C301.006,577.831 373.36,554.46 385.376,542.444C385.655,542.164 387.604,531.549 386.307,527.171C384.817,522.143 327.595,554.208 251.091,561.441C246.238,561.9 219.802,562.745 214.959,561.441C210.117,560.137 205.833,550.825 206.392,545.238C206.951,539.65 201.391,510.34 206.578,464.034C206.906,461.107 212.579,454.53 219.627,454.22C228.304,453.838 242.799,463.47 304.115,453.171C332.396,448.421 490.326,396.76 546.095,314.676C547.59,312.475 544.513,311.898 537.726,315.462C530.94,319.026 404.044,425.119 275.254,434.992C266.957,435.628 242.508,435.281 242.508,435.281C242.508,435.281 215.712,435.377 217.715,414.302C219.717,393.228 249.946,347.551 250.423,346.598C250.9,345.644 253.366,343.165 259.1,343.165C260.722,343.165 259.048,349.489 284.561,354.226C313.836,359.662 404.822,334.819 461.628,271.206C463.797,268.777 455.673,268.398 451.889,271.084C448.105,273.769 385.574,327.086 315.159,332.115C312.551,332.301 267.524,335.131 269.436,319.737ZM402.904,514.909C402.904,514.909 404.99,533.533 410.354,533.235C415.718,532.937 453.917,514.704 457.587,511.035C458.034,510.588 454.435,497.142 452.223,493.602C451.478,492.41 402.904,514.909 402.904,514.909ZM574.499,246.915C574.482,246.887 574.454,246.875 574.413,246.88C574.291,246.895 574.332,246.906 574.499,246.915ZM574.499,246.915C574.881,247.554 569.522,256.398 570.165,259.847C570.165,259.847 632.989,289.24 670.928,341.694C671.152,342.004 677.997,337.709 683.361,331.034C688.725,324.359 615.639,251.994 583.949,247.118C582.599,246.91 575.634,246.974 574.499,246.915Z\" fill=\"currentColor\"/>\n            <path id=\"Main-Top\" serif:id=\"Main Top\" d=\"M269.436,319.737C269.436,319.737 336.262,207.094 500,204.285C661.479,201.514 746.785,319.369 772.1,380.128C772.899,382.046 769.351,390.736 737.424,424.837C699.641,465.194 484.252,636.917 245.047,635.628C243.263,635.619 230.418,631.098 221.664,604.464C212.911,577.831 220.36,582.115 220.919,580.066C221.478,578.017 234.702,581.928 267.854,579.88C301.006,577.831 373.36,554.46 385.376,542.444C385.655,542.164 387.604,531.549 386.307,527.171C384.817,522.143 327.595,554.208 251.091,561.441C246.238,561.9 219.802,562.745 214.959,561.441C210.117,560.137 205.833,550.825 206.392,545.238C206.951,539.65 201.391,510.34 206.578,464.034C206.906,461.107 212.579,454.53 219.627,454.22C228.304,453.838 242.799,463.47 304.115,453.171C332.396,448.421 490.326,396.76 546.095,314.676C547.59,312.475 544.513,311.898 537.726,315.462C530.94,319.026 404.044,425.119 275.254,434.992C266.957,435.628 242.508,435.281 242.508,435.281C242.508,435.281 215.712,435.377 217.715,414.302C219.717,393.228 249.946,347.551 250.423,346.598C250.9,345.644 253.366,343.165 259.1,343.165C260.722,343.165 259.048,349.489 284.561,354.226C313.836,359.662 404.822,334.819 461.628,271.206C463.797,268.777 455.673,268.398 451.889,271.084C448.105,273.769 385.574,327.086 315.159,332.115C312.551,332.301 267.524,335.131 269.436,319.737Z\" style=\"fill:none;stroke:currentColor;stroke-width:1px;\"/>\n        </g>\n    </g>\n    <g id=\"Middle\">\n        <g transform=\"matrix(1,0,0,1,3.005268,5.110119)\">\n            <path d=\"M549.076,603.525C549.076,603.525 669.009,552.288 789.524,438.74C789.955,438.334 823.354,459.839 732.777,515.494C715.297,526.235 514.82,670.053 302.808,701.742C301.054,702.004 289.532,704.908 268.145,681.145C267.072,679.953 351.25,680.668 429.777,651.107C508.305,621.546 482.919,631.876 549.076,603.525Z\" fill=\"currentColor\"/>\n            <path id=\"Small-ring\" serif:id=\"Small ring\" d=\"M549.076,603.525C549.076,603.525 669.009,552.288 789.524,438.74C789.955,438.334 823.354,459.839 732.777,515.494C715.297,526.235 514.82,670.053 302.808,701.742C301.054,702.004 289.532,704.908 268.145,681.145C267.072,679.953 351.25,680.668 429.777,651.107C508.305,621.546 482.919,631.876 549.076,603.525Z\" style=\"fill:none;stroke:currentColor;stroke-width:1.04px;\"/>\n        </g>\n        <g>\n            <path d=\"M553.455,572.592C553.455,572.592 732.261,493.331 826.988,348.082C837.646,331.741 853.276,287.691 818.463,262.114C783.649,236.537 727.468,243.25 699.849,241.03C693.075,240.486 667.954,219.845 720.103,219.612C767.363,219.401 793.671,219.612 816.951,230.321C840.232,241.03 865.25,270.6 864.212,303.19C863.048,339.741 843.593,376.654 788.782,434.728C730.864,496.093 498.732,668.516 265.096,678.839C244.501,679.749 84.167,674.121 126.866,546.519C130.7,535.062 134.183,524 152.249,500.084C170.315,476.168 179.069,495.351 171.06,506.34C163.051,517.328 146.848,553.646 145.358,564.076C143.868,574.506 120.587,655.896 269.585,655.524C291.025,655.47 438.525,637.816 553.455,572.592Z\" fill=\"currentColor\"/>\n            <path id=\"Big-Ring-2\" serif:id=\"Big Ring 2\" d=\"M553.455,572.592C553.455,572.592 732.261,493.331 826.988,348.082C837.646,331.741 853.276,287.691 818.463,262.114C783.649,236.537 727.468,243.25 699.849,241.03C693.075,240.486 667.954,219.845 720.103,219.612C767.363,219.401 793.671,219.612 816.951,230.321C840.232,241.03 865.25,270.6 864.212,303.19C863.048,339.741 843.593,376.654 788.782,434.728C730.864,496.093 498.732,668.516 265.096,678.839C244.501,679.749 84.167,674.121 126.866,546.519C130.7,535.062 134.183,524 152.249,500.084C170.315,476.168 179.069,495.351 171.06,506.34C163.051,517.328 146.848,553.646 145.358,564.076C143.868,574.506 120.587,655.896 269.585,655.524C291.025,655.47 438.525,637.816 553.455,572.592Z\" style=\"fill:none;stroke:currentColor;stroke-width:1.04px;\"/>\n        </g>\n        <g>\n            <path d=\"M172.542,421.374C189.382,421.294 181.679,441.787 171.344,450.192C138.241,477.11 76.765,549.863 66.943,571.567C-5.297,731.205 180.628,722.774 222.271,725.803C320.193,732.925 491.002,665.502 553.022,639.614C615.043,613.726 677.435,571.634 680.602,569.771C703.937,556.045 757.708,518.553 783.969,496.576C810.23,474.599 803.152,481.922 862.565,422.162C921.978,362.402 943.252,310.441 945.259,304.826C957.022,271.91 950.846,224.368 909.499,204.237C859.765,180.022 786.768,184.347 776.767,185.597C702.088,194.927 682.126,206.352 654.586,209.414C629.161,212.24 630.888,196.559 638.239,193.518C643.617,191.294 736.069,159.826 826.865,161.455C917.66,163.085 943.885,202.067 948.589,206.981C1013.775,275.078 939.21,368.958 934.659,374.875C714.472,661.176 321.981,741.78 309.317,742.807C282.398,744.989 197.718,767.918 98.179,730.799C-10.224,690.374 32.353,597.46 37.672,582.686C62.075,514.907 172.542,421.374 172.542,421.374Z\" fill=\"currentColor\"/>\n            <path id=\"Big-Ring\" serif:id=\"Big Ring\" d=\"M172.542,421.374C172.542,421.374 62.075,514.907 37.672,582.686C32.353,597.46 -10.224,690.374 98.179,730.799C197.718,767.918 282.398,744.989 309.317,742.807C321.981,741.78 714.472,661.176 934.659,374.875C939.21,368.958 1013.775,275.078 948.589,206.981C943.885,202.067 917.66,163.085 826.865,161.455C736.069,159.826 643.617,191.294 638.239,193.518C630.888,196.559 629.161,212.24 654.586,209.414C682.126,206.352 702.088,194.927 776.767,185.597C786.768,184.347 859.765,180.022 909.499,204.237C950.846,224.368 957.022,271.91 945.259,304.826C943.252,310.441 921.978,362.402 862.565,422.162C803.152,481.922 810.23,474.599 783.969,496.576C757.708,518.553 703.937,556.045 680.602,569.771C677.435,571.634 615.043,613.726 553.022,639.614C491.002,665.502 320.193,732.925 222.271,725.803C180.628,722.774 -5.297,731.205 66.943,571.567C76.765,549.863 138.241,477.11 171.344,450.192C181.679,441.787 189.382,421.294 172.542,421.374Z\" style=\"fill:none;stroke:currentColor;stroke-width:1.04px;\"/>\n        </g>\n    </g>\n    <g id=\"Bottom\">\n        <path id=\"Bottom-Hole\" serif:id=\"Bottom Hole\" d=\"M634.286,696.705C634.286,696.705 645.199,708.71 653.202,709.437C661.205,710.165 668.844,693.795 670.662,691.976C672.481,690.158 657.931,672.697 651.019,674.152C644.108,675.607 633.195,688.339 634.286,696.705Z\" style=\"fill:none;stroke:currentColor;stroke-width:1.04px;\"/>\n        <g>\n            <path d=\"M358.606,759.376C349.201,750.386 362.573,743.726 366.556,742.903C592.089,696.342 783.21,541.627 785.976,540.651C792.16,538.468 795.705,546.094 795.891,553.019C796.348,570.115 766.909,636.005 764.566,639.698C592.169,911.542 358.606,759.376 358.606,759.376ZM634.286,696.705C634.286,696.705 645.199,708.71 653.202,709.437C661.205,710.165 668.844,693.795 670.662,691.976C672.481,690.158 657.931,672.697 651.019,674.152C644.108,675.607 633.195,688.339 634.286,696.705Z\" fill=\"currentColor\"/>\n            <path id=\"Bototm\" d=\"M358.606,759.376C358.606,759.376 592.169,911.542 764.566,639.698C766.909,636.005 796.348,570.115 795.891,553.019C795.705,546.094 792.16,538.468 785.976,540.651C783.21,541.627 592.089,696.342 366.556,742.903C362.573,743.726 349.201,750.386 358.606,759.376Z\" style=\"fill:none;stroke:currentColor;stroke-width:1.04px;\"/>\n        </g>\n    </g>\n</svg>\n    ",
-                     var187,
-                     var193,
-                     var205,
-                     IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII,
-                     var8
-                  );
-               float var434;
-               var341 = (var434 = var1 - var187) == 0.0F ? 0 : (var434 < 0.0F ? -1 : 1);
-               if (var3 != null) {
-                  if (((Boolean)var341)) {
-                     break label1154;
-                  }
-
-                  float var435;
-                  var341 = (var435 = var1 - (var187 + var198)) == 0.0F ? 0 : (var435 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 != null) {
-                  if (((Boolean)var341)) {
-                     break label1154;
-                  }
-
-                  float var436;
-                  var341 = (var436 = var2 - var193) == 0.0F ? 0 : (var436 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 != null) {
-                  if (((Boolean)var341)) {
-                     break label1154;
-                  }
-
-                  float var437;
-                  var341 = (var437 = var2 - (var193 + var205)) == 0.0F ? 0 : (var437 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 == null) {
-                  break label595;
-               }
-
-               if (((Boolean)var341)) {
-                  var341 = 1;
-                  break label595;
-               }
-            }
-
-            var341 = 0;
+         short var379 = 5954;
+         var384 = 28813;
+         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(
+            lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
+            "Polinex",
+            var5.c() + 93.0,
+            var5.d() + 35.0,
+            IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
+               .a(var9),
+            false, 16, null);
+         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.d(
+            lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl,
+            lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIIIIIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
+               .a(),
+            var5.c() + 93.0,
+            var5.d() + 55.0,
+            IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+               .a()
+               .a(var9),
+            false, 16, null);
+         float var187 = var5.c() + 14;
+         float var193 = var5.d() + 8;
+         float var198 = 172.0F;
+         float var205 = 72.0F;
+         short var380 = 5990;
+         var384 = -22913;
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            .b(
+               "\n        <svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1000 1000\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xml:space=\"preserve\" xmlns:serif=\"http://www.serif.com/\" style=\"fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;\">\n    <g id=\"Circles\">\n        <g transform=\"matrix(1,0,0,1,-2.25144,-6.552205)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n        <g transform=\"matrix(1,0,0,1,584.806935,456.451612)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n        <g transform=\"matrix(0.82218,0,0,0.82218,222.150739,559.882122)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n        <g transform=\"matrix(1.574519,0,0,1.574519,-29.287141,-357.025146)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n        <g transform=\"matrix(1.574519,0,0,1.574519,630.504469,94.034301)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n        <g transform=\"matrix(0.747066,0,0,0.747066,545.885729,-137.813619)\">\n            <circle cx=\"142.393\" cy=\"367.484\" r=\"18.984\" fill=\"currentColor\"/>\n        </g>\n    </g>\n    <g id=\"Top\">\n        <path id=\"Top-Big\" serif:id=\"Top Big\" d=\"M570.165,259.847C570.165,259.847 632.989,289.24 670.928,341.694C671.152,342.004 677.997,337.709 683.361,331.034C688.725,324.359 615.639,251.994 583.949,247.118C582.4,246.88 573.46,246.999 574.413,246.88C575.367,246.761 569.493,256.246 570.165,259.847Z\" style=\"fill:none;stroke:currentColor;stroke-width:1px;\"/>\n        <path d=\"M402.904,514.909C402.904,514.909 404.99,533.533 410.354,533.235C415.718,532.937 453.917,514.704 457.587,511.035C458.034,510.588 454.435,497.142 452.223,493.602C451.478,492.41 402.904,514.909 402.904,514.909Z\" style=\"fill:none;stroke:currentColor;stroke-width:1px;\"/>\n        <g>\n            <path d=\"M269.436,319.737C269.436,319.737 336.262,207.094 500,204.285C661.479,201.514 746.785,319.369 772.1,380.128C772.899,382.046 769.351,390.736 737.424,424.837C699.641,465.194 484.252,636.917 245.047,635.628C243.263,635.619 230.418,631.098 221.664,604.464C212.911,577.831 220.36,582.115 220.919,580.066C221.478,578.017 234.702,581.928 267.854,579.88C301.006,577.831 373.36,554.46 385.376,542.444C385.655,542.164 387.604,531.549 386.307,527.171C384.817,522.143 327.595,554.208 251.091,561.441C246.238,561.9 219.802,562.745 214.959,561.441C210.117,560.137 205.833,550.825 206.392,545.238C206.951,539.65 201.391,510.34 206.578,464.034C206.906,461.107 212.579,454.53 219.627,454.22C228.304,453.838 242.799,463.47 304.115,453.171C332.396,448.421 490.326,396.76 546.095,314.676C547.59,312.475 544.513,311.898 537.726,315.462C530.94,319.026 404.044,425.119 275.254,434.992C266.957,435.628 242.508,435.281 242.508,435.281C242.508,435.281 215.712,435.377 217.715,414.302C219.717,393.228 249.946,347.551 250.423,346.598C250.9,345.644 253.366,343.165 259.1,343.165C260.722,343.165 259.048,349.489 284.561,354.226C313.836,359.662 404.822,334.819 461.628,271.206C463.797,268.777 455.673,268.398 451.889,271.084C448.105,273.769 385.574,327.086 315.159,332.115C312.551,332.301 267.524,335.131 269.436,319.737ZM402.904,514.909C402.904,514.909 404.99,533.533 410.354,533.235C415.718,532.937 453.917,514.704 457.587,511.035C458.034,510.588 454.435,497.142 452.223,493.602C451.478,492.41 402.904,514.909 402.904,514.909ZM574.499,246.915C574.482,246.887 574.454,246.875 574.413,246.88C574.291,246.895 574.332,246.906 574.499,246.915ZM574.499,246.915C574.881,247.554 569.522,256.398 570.165,259.847C570.165,259.847 632.989,289.24 670.928,341.694C671.152,342.004 677.997,337.709 683.361,331.034C688.725,324.359 615.639,251.994 583.949,247.118C582.599,246.91 575.634,246.974 574.499,246.915Z\" fill=\"currentColor\"/>\n            <path id=\"Main-Top\" serif:id=\"Main Top\" d=\"M269.436,319.737C269.436,319.737 336.262,207.094 500,204.285C661.479,201.514 746.785,319.369 772.1,380.128C772.899,382.046 769.351,390.736 737.424,424.837C699.641,465.194 484.252,636.917 245.047,635.628C243.263,635.619 230.418,631.098 221.664,604.464C212.911,577.831 220.36,582.115 220.919,580.066C221.478,578.017 234.702,581.928 267.854,579.88C301.006,577.831 373.36,554.46 385.376,542.444C385.655,542.164 387.604,531.549 386.307,527.171C384.817,522.143 327.595,554.208 251.091,561.441C246.238,561.9 219.802,562.745 214.959,561.441C210.117,560.137 205.833,550.825 206.392,545.238C206.951,539.65 201.391,510.34 206.578,464.034C206.906,461.107 212.579,454.53 219.627,454.22C228.304,453.838 242.799,463.47 304.115,453.171C332.396,448.421 490.326,396.76 546.095,314.676C547.59,312.475 544.513,311.898 537.726,315.462C530.94,319.026 404.044,425.119 275.254,434.992C266.957,435.628 242.508,435.281 242.508,435.281C242.508,435.281 215.712,435.377 217.715,414.302C219.717,393.228 249.946,347.551 250.423,346.598C250.9,345.644 253.366,343.165 259.1,343.165C260.722,343.165 259.048,349.489 284.561,354.226C313.836,359.662 404.822,334.819 461.628,271.206C463.797,268.777 455.673,268.398 451.889,271.084C448.105,273.769 385.574,327.086 315.159,332.115C312.551,332.301 267.524,335.131 269.436,319.737Z\" style=\"fill:none;stroke:currentColor;stroke-width:1px;\"/>\n        </g>\n    </g>\n    <g id=\"Middle\">\n        <g transform=\"matrix(1,0,0,1,3.005268,5.110119)\">\n            <path d=\"M549.076,603.525C549.076,603.525 669.009,552.288 789.524,438.74C789.955,438.334 823.354,459.839 732.777,515.494C715.297,526.235 514.82,670.053 302.808,701.742C301.054,702.004 289.532,704.908 268.145,681.145C267.072,679.953 351.25,680.668 429.777,651.107C508.305,621.546 482.919,631.876 549.076,603.525Z\" fill=\"currentColor\"/>\n            <path id=\"Small-ring\" serif:id=\"Small ring\" d=\"M549.076,603.525C549.076,603.525 669.009,552.288 789.524,438.74C789.955,438.334 823.354,459.839 732.777,515.494C715.297,526.235 514.82,670.053 302.808,701.742C301.054,702.004 289.532,704.908 268.145,681.145C267.072,679.953 351.25,680.668 429.777,651.107C508.305,621.546 482.919,631.876 549.076,603.525Z\" style=\"fill:none;stroke:currentColor;stroke-width:1.04px;\"/>\n        </g>\n        <g>\n            <path d=\"M553.455,572.592C553.455,572.592 732.261,493.331 826.988,348.082C837.646,331.741 853.276,287.691 818.463,262.114C783.649,236.537 727.468,243.25 699.849,241.03C693.075,240.486 667.954,219.845 720.103,219.612C767.363,219.401 793.671,219.612 816.951,230.321C840.232,241.03 865.25,270.6 864.212,303.19C863.048,339.741 843.593,376.654 788.782,434.728C730.864,496.093 498.732,668.516 265.096,678.839C244.501,679.749 84.167,674.121 126.866,546.519C130.7,535.062 134.183,524 152.249,500.084C170.315,476.168 179.069,495.351 171.06,506.34C163.051,517.328 146.848,553.646 145.358,564.076C143.868,574.506 120.587,655.896 269.585,655.524C291.025,655.47 438.525,637.816 553.455,572.592Z\" fill=\"currentColor\"/>\n            <path id=\"Big-Ring-2\" serif:id=\"Big Ring 2\" d=\"M553.455,572.592C553.455,572.592 732.261,493.331 826.988,348.082C837.646,331.741 853.276,287.691 818.463,262.114C783.649,236.537 727.468,243.25 699.849,241.03C693.075,240.486 667.954,219.845 720.103,219.612C767.363,219.401 793.671,219.612 816.951,230.321C840.232,241.03 865.25,270.6 864.212,303.19C863.048,339.741 843.593,376.654 788.782,434.728C730.864,496.093 498.732,668.516 265.096,678.839C244.501,679.749 84.167,674.121 126.866,546.519C130.7,535.062 134.183,524 152.249,500.084C170.315,476.168 179.069,495.351 171.06,506.34C163.051,517.328 146.848,553.646 145.358,564.076C143.868,574.506 120.587,655.896 269.585,655.524C291.025,655.47 438.525,637.816 553.455,572.592Z\" style=\"fill:none;stroke:currentColor;stroke-width:1.04px;\"/>\n        </g>\n        <g>\n            <path d=\"M172.542,421.374C189.382,421.294 181.679,441.787 171.344,450.192C138.241,477.11 76.765,549.863 66.943,571.567C-5.297,731.205 180.628,722.774 222.271,725.803C320.193,732.925 491.002,665.502 553.022,639.614C615.043,613.726 677.435,571.634 680.602,569.771C703.937,556.045 757.708,518.553 783.969,496.576C810.23,474.599 803.152,481.922 862.565,422.162C921.978,362.402 943.252,310.441 945.259,304.826C957.022,271.91 950.846,224.368 909.499,204.237C859.765,180.022 786.768,184.347 776.767,185.597C702.088,194.927 682.126,206.352 654.586,209.414C629.161,212.24 630.888,196.559 638.239,193.518C643.617,191.294 736.069,159.826 826.865,161.455C917.66,163.085 943.885,202.067 948.589,206.981C1013.775,275.078 939.21,368.958 934.659,374.875C714.472,661.176 321.981,741.78 309.317,742.807C282.398,744.989 197.718,767.918 98.179,730.799C-10.224,690.374 32.353,597.46 37.672,582.686C62.075,514.907 172.542,421.374 172.542,421.374Z\" fill=\"currentColor\"/>\n            <path id=\"Big-Ring\" serif:id=\"Big Ring\" d=\"M172.542,421.374C172.542,421.374 62.075,514.907 37.672,582.686C32.353,597.46 -10.224,690.374 98.179,730.799C197.718,767.918 282.398,744.989 309.317,742.807C321.981,741.78 714.472,661.176 934.659,374.875C939.21,368.958 1013.775,275.078 948.589,206.981C943.885,202.067 917.66,163.085 826.865,161.455C736.069,159.826 643.617,191.294 638.239,193.518C630.888,196.559 629.161,212.24 654.586,209.414C682.126,206.352 702.088,194.927 776.767,185.597C786.768,184.347 859.765,180.022 909.499,204.237C950.846,224.368 957.022,271.91 945.259,304.826C943.252,310.441 921.978,362.402 862.565,422.162C803.152,481.922 810.23,474.599 783.969,496.576C757.708,518.553 703.937,556.045 680.602,569.771C677.435,571.634 615.043,613.726 553.022,639.614C491.002,665.502 320.193,732.925 222.271,725.803C180.628,722.774 -5.297,731.205 66.943,571.567C76.765,549.863 138.241,477.11 171.344,450.192C181.679,441.787 189.382,421.294 172.542,421.374Z\" style=\"fill:none;stroke:currentColor;stroke-width:1.04px;\"/>\n        </g>\n    </g>\n    <g id=\"Bottom\">\n        <path id=\"Bottom-Hole\" serif:id=\"Bottom Hole\" d=\"M634.286,696.705C634.286,696.705 645.199,708.71 653.202,709.437C661.205,710.165 668.844,693.795 670.662,691.976C672.481,690.158 657.931,672.697 651.019,674.152C644.108,675.607 633.195,688.339 634.286,696.705Z\" style=\"fill:none;stroke:currentColor;stroke-width:1.04px;\"/>\n        <g>\n            <path d=\"M358.606,759.376C349.201,750.386 362.573,743.726 366.556,742.903C592.089,696.342 783.21,541.627 785.976,540.651C792.16,538.468 795.705,546.094 795.891,553.019C796.348,570.115 766.909,636.005 764.566,639.698C592.169,911.542 358.606,759.376 358.606,759.376ZM634.286,696.705C634.286,696.705 645.199,708.71 653.202,709.437C661.205,710.165 668.844,693.795 670.662,691.976C672.481,690.158 657.931,672.697 651.019,674.152C644.108,675.607 633.195,688.339 634.286,696.705Z\" fill=\"currentColor\"/>\n            <path id=\"Bototm\" d=\"M358.606,759.376C358.606,759.376 592.169,911.542 764.566,639.698C766.909,636.005 796.348,570.115 795.891,553.019C795.705,546.094 792.16,538.468 785.976,540.651C783.21,541.627 592.089,696.342 366.556,742.903C362.573,743.726 349.201,750.386 358.606,759.376Z\" style=\"fill:none;stroke:currentColor;stroke-width:1.04px;\"/>\n        </g>\n    </g>\n</svg>\n    ",
+               var187,
+               var193,
+               var205,
+               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII,
+               var8
+            );
+         if (var1 >= var187 && var1 <= var187 + var198 && var2 >= var193 && var2 <= var193 + var205 && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
+            this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = new lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlllllIIlIlIlIIIIllIIlIlIIIl$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll();
          }
 
-         int var211 =((Integer)( var341));
-         label574:
-         if (var211 != 0) {
-            lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlllllIIlIlIlIIIIllIIlIlIIIl var342 = this;
-            if (var3 != null) {
-               if (this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl != null) {
-                  break label574;
-               }
-
-               var342 = this;
-            }
-
-            var342.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = new IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII() {
-               public void e() {
-                  Minecraft.getInstance().execute(null /* PX-FIX */);
-               }
-
-               public void a(char var1, int var2) {
-               }
-
-               private static final void a() {
-                  Minecraft.getInstance().setScreen((Screen)(new lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIIIIIIll()));
-               }
-            };
+         float var215 = var5.e() - 72.5F;
+         float var221 = var5.d() + 17.5F;
+         float var226 = 55.0F;
+         float var231 = 55.0F;
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
+            var215,
+            var221,
+            var226,
+            var231,
+            IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+               .d()
+               .a(var8 * 0.7F)
+               .b(2.0F, 2.0F, 2.0F),
+            8.0F
+         );
+         if (var1 >= var215 && var1 <= var215 + var226 && var2 >= var221 && var2 <= var221 + var231) {
+            this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = new lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlllllIIlIlIlIIIIllIIlIlIIIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI();
          }
-
-         float var215;
-         float var221;
-         label567: {
-            label1155: {
-               var215 = var5.e() - 72.5F;
-               var221 = var5.d() + 17.5F;
-               float var226 = 55.0F;
-               float var231 = 55.0F;
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-                  var215,
-                  var221,
-                  var226,
-                  var231,
-                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .d()
-                     .a(var8 * 0.7F)
-                     .b(2.0F, 2.0F, 2.0F),
-                  8.0F
-               );
-               float var438;
-               var343 = (var438 = var1 - var215) == 0.0F ? 0 : (var438 < 0.0F ? -1 : 1);
-               if (var3 != null) {
-                  if (((Boolean)var343)) {
-                     break label1155;
-                  }
-
-                  float var439;
-                  var343 = (var439 = var1 - (var215 + var226)) == 0.0F ? 0 : (var439 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 != null) {
-                  if (((Boolean)var343)) {
-                     break label1155;
-                  }
-
-                  float var440;
-                  var343 = (var440 = var2 - var221) == 0.0F ? 0 : (var440 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 != null) {
-                  if (((Boolean)var343)) {
-                     break label1155;
-                  }
-
-                  float var441;
-                  var343 = (var441 = var2 - (var221 + var231)) == 0.0F ? 0 : (var441 < 0.0F ? -1 : 1);
-               }
-
-               if (var3 == null) {
-                  break label567;
-               }
-
-               if (((Boolean)var343)) {
-                  var343 = 1;
-                  break label567;
-               }
-            }
-
-            var343 = 0;
-         }
-
-         int var234 =((Integer)( var343));
-         int var344 = var234;
-         if (var3 != null) {
-            if (var234 != 0) {
-               this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = new IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII() {
-                  public void e() {
-                     Minecraft.getInstance().execute(null /* PX-FIX */);
-                  }
-
-                  public void a(char var1, int var2) {
-                  }
-
-                  private static final void a() {
-                     IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .a(
-                           IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
-                           0.0F
-                        );
-                     Minecraft.getInstance().setScreen((Screen)(new lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIIIIIIll()));
-                  }
-               };
-            }
-
-            short var381 = 6010;
-            var384 = 16813;
-            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .b(
-                  "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <polyline points=\"15,18 9,12 15,6\"/>\n    </svg>\n",
-                  var215 + 12.0F,
-                  var221 + 12.0F,
-                  30.0F,
-                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a(),
-                  var8
-               );
-            lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.c(
-               lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
-               this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.aa(),
-               var5.c() + 620.0,
-               var5.d() + 35.0,
-               llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
-               false, 16, null);
-            if (var3 == null) {
-               return;
-            }
-
-            float var442;
-            var344 = (var442 = var8 - 0.6F) == 0.0F ? 0 : (var442 < 0.0F ? -1 : 1);
-         }
-
-         if (var344 >= 0) {
-            if (this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll != null) {
-               IllllIIllIlIlIllllIlIIlIIlllIllllIlIIllIIlllllIlllllIIlllIIIIllIlIIlIllllllIlllIllIll var241 = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
-               boolean var244 = false;
-               var241.a(
-                  var5.e() - 25.0F,
-                  var5.d() + 105.0F,
-                  var23 - 15.0F,
-                  this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl,
-                  this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII
-               );
-               label527:
-               if (var3 != null && var241.a(var4, var1, var2, var8)) {
-                  lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlllllIIlIlIlIIIIllIIlIlIIIl var345 = this;
-                  if (var3 != null) {
-                     if (this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll) {
-                        break label527;
-                     }
-
-                     var345 = this;
-                  }
-
-                  var345.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = (IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII)var241;
-               }
-            } else {
-               Object var346 = null;
+         short var381 = 6010;
+         var384 = 16813;
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            .b(
+               "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <polyline points=\"15,18 9,12 15,6\"/>\n    </svg>\n",
+               var215 + 12.0F,
+               var221 + 12.0F,
+               30.0F,
+               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                  .a(),
+               var8
+            );
+         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.c(
+            lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
+            this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.aa(),
+            var5.c() + 620.0,
+            var5.d() + 35.0,
+            llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
+            false, 16, null);
+         if (var8 >= 0.6F && this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll != null) {
+            IllllIIllIlIlIllllIlIIlIIlllIllllIlIIllIIlllllIlllllIIlllIIIIllIlIIlIllllllIlllIllIll var241 = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
+            var241.a(var5.e() - 25.0F, var5.d() + 105.0F, var23 - 15.0F, this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl, this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII);
+            if (var241.a(var4, var1, var2, var8) && !this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll) {
+               this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = (IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII)var241;
             }
          }
-
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
       }
    }
@@ -2540,7 +1421,7 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
                1100.0F, 750.0F
             );
             float var16;
-            int var20 = (var16 = var11 - (var14.c() + 10)) == 0.0F ? 0 : (var16 < 0.0F ? -1 : 1);
+            int var20 = (var16 = var11 - (var14.c() + 10)) == 0.0F ? 0 : (var16 > 0.0F ? 1 : -1);
             if (var9 == null) {
                return (var20 != 0);
             }
@@ -2554,7 +1435,7 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
 
                if (var21 <= 0) {
                   float var18;
-                  int var22 = (var18 = var12 - (var14.d() + 95)) == 0.0F ? 0 : (var18 < 0.0F ? -1 : 1);
+                  int var22 = (var18 = var12 - (var14.d() + 95)) == 0.0F ? 0 : (var18 > 0.0F ? 1 : -1);
                   if (var9 == null) {
                      return (var22 != 0);
                   }
@@ -2579,7 +1460,7 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
          var15 = ((super.mouseScrolled(var1, var3, var5, var7)) ? 1 : 0);
       }
 
-      return (var15 != 0);
+      return (var15 & 1) != 0;
    }
 
    public boolean a(double var1, double var3, int var5, double var6, double var8) {
@@ -2666,10 +1547,10 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
             var11 = this;
          }
 
-         var10 = this.a(var1, var3, var5) ? 1 : 0;
+         var10 = super.a(var1, var3, var5) ? 1 : 0;
       }
 
-      return (var10 != 0);
+      return (var10 & 1) != 0;
    }
 
    @Override
@@ -2848,7 +1729,7 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
          boolean var13 = false;
          int var19 =(( var4) ? 1 : 0);
          if (var7 != null) {
-            if (!var4) {
+            if (var4) {
                var16 = (int)((float)var5 * var0 / var3.guiWidth());
                var17 = (int)((float)var6 * var1 / var3.guiHeight());
                if (var7 != null) {
@@ -3282,11 +2163,6 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
    }
 
    private static final class llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll(Object... px) {
-           this("", false, 0L, 0.0F); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
       @NotNull
       private final String IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       private boolean lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
@@ -3480,7 +2356,7 @@ public final class lllIlIIlIIIllIlllIllIIlllIlIlIlIlIllIIlIlIIlIIlIlIIIIlIllIlll
          }
 
          if (var2 != null) {
-            if (var4 !=( (!var3.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) ? 1 : 0)) {
+            if (var4 != (var3.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII ? 1 : 0)) {
                return false;
             }
 

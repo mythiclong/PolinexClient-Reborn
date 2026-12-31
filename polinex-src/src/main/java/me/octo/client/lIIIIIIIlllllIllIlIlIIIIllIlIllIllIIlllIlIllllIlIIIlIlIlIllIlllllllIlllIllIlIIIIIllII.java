@@ -3,9 +3,8 @@ package me.octo.client;
 import org.jetbrains.annotations.NotNull;
 
 public final class lIIIIIIIlllllIllIlIlIIIIllIlIllIllIIlllIlIllllIlIIIlIlIlIllIlllllllIlllIllIlIIIIIllII {
-   // PX-FIX missing no-arg method
-   public static final IllIIlIllIIIllIlllllIIlIIIllllIlIllllllIIIllIllIIIIIIIIIIllIIIllIllIlIIllIIlIllIIIIIl a() { // PX-FIX sig per jar (a:()LIllIIlIllIIIllIlllllIIlIIIllllIlIllllllIIIllIllIIIIIIIIIIllIIIllIllIlIIllIIlIllIIIIIl;)
-      return null;
+   public static final IllIIlIllIIIllIlllllIIlIIIllllIlIllllllIIIllIllIIIIIIIIIIllIIIllIllIlIIllIIlIllIIIIIl a() {
+      return IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    }
 
    @NotNull
@@ -80,7 +79,7 @@ public final class lIIIIIIIlllllIllIlIlIIIIllIlIllIllIIlllIlIllllIlIIIlIlIlIllIl
          String var15 = new String(var10002).intern();
          byte var10 = -1;
          var0[var4++] = var15;
-         if (true) {   // PX-FIX: assignment block runs unconditionally (jar reaches it on the final decoded string)
+         if ((var1 += var2) >= var5) {
             IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IllIIlIllIIIllIlllllIIlIIIllllIlIllllllIIIllIllIIIIIIIIIIllIIIllIllIlIIllIIlIllIIIIIl(
                var0[1], var0[0], 100, 1000, 300, 50
             );

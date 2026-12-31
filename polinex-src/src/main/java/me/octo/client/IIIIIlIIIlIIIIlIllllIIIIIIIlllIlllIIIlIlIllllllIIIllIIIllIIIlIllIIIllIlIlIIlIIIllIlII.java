@@ -102,7 +102,7 @@ public final class IIIIIlIIIlIIIIlIllllIIIIIIIlllIlllIIIlIlIllllllIIIllIIIllIIIl
             f = var5;
             g = new String[3];
             IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = new IIIIIlIIIlIIIIlIllllIIIIIIIlllIlllIIIlIlIllllllIIIllIIIllIIIlIllIIIllIlIlIIlIIIllIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
-               (Object) null
+               null
             );
             llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = new IIIIIlIIIlIIIIlIllllIIIIIIIlllIlllIIIlIlIllllllIIIllIIIllIIIlIllIIIllIlIlIIlIIIllIlII();
             break pxClinit; // PX-FIX
@@ -409,9 +409,6 @@ public final class IIIIIlIIIlIIIIlIllllIIIIIIIlllIlllIIIlIlIllllllIIIllIIIllIIIl
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
         // PX-FIX DCM: kotlin-synthesized <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
         public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
            this();

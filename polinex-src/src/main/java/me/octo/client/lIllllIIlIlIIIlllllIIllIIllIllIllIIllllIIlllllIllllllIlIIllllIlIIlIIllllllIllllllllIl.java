@@ -100,21 +100,16 @@ public final class lIllllIIlIlIIIlllllIIllIIllIllIllIIllllIIlllllIllllllIlIIllll
 
    @Override
    public int c(@NotNull llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll var1) {
-      boolean var10000 = IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll.az();
-      short var10002 = 16322;
-      short var10003 = -20918;
+      boolean var2 = IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll.az();
       Intrinsics.checkNotNullParameter(var1, "resolution");
-      boolean var2 = var10000;
-      lIllllIIlIlIIIlllllIIllIIllIllIllIIllllIIlllllIllllllIlIIllllIlIIlIIllllllIllllllllIl var3 = this;
       if (var2) {
-         if (this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl != null) {
-            return this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.c(var1);
+         IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl var3 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         if (var3 != null) {
+            return var3.c(var1);
          }
-
-         var3 = this;
       }
 
-      return var3.c(var1);
+      return IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl.super.c(var1);
    }
 
    @Override

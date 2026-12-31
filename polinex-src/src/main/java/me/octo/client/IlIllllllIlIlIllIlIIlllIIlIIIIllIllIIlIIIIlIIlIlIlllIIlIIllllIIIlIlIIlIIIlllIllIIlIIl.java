@@ -6,8 +6,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class IlIllllllIlIlIllIlIIlllIIlIIIIllIllIIlIIIIlIIlIlIlllIIlIIllllIIIlIlIIlIIIlllIllIIlIIl {
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8, Object p9, Object p10) { return null; } // PX-FIX ovld
-
    @SerializedName("id")
    @NotNull
    private final String IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -43,37 +41,42 @@ public final class IlIllllllIlIlIllIlIIlllIIlIIIIllIllIIlIIIIlIIlIlIlllIIlIIllll
    }
 
    public static IlIllllllIlIlIllIlIIlllIIlIIIIllIllIIlIIIIlIIlIlIlllIIlIIllllIIIlIlIIlIIIlllIllIIlIIl a(IlIllllllIlIlIllIlIIlllIIlIIIIllIllIIlIIIIlIIlIlIlllIIlIIllllIIIlIlIIlIIIlllIllIIlIIl var0, String var1, String var2, String var3, int var4, boolean var5, String var6, int var7, long var8, Long var10, Integer var11, int var12, Object var13) {
-      if ((var12 & 1) != 0) {
+      boolean var14 = w();
+      if (var14 && (var12 & 1) != 0) {
          var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       }
-      if ((var12 & 2) != 0) {
+      if (var14 && (var12 & 2) != 0) {
          var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       }
-      if ((var12 & 4) != 0) {
+      if (var14 && (var12 & 4) != 0) {
          var3 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
       }
-      if ((var12 & 8) != 0) {
+      if (var14 && (var12 & 8) != 0) {
          var4 = var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
       }
-      if ((var12 & 16) != 0) {
+      if (var14 && (var12 & 16) != 0) {
          var5 = var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
       }
-      if ((var12 & 32) != 0) {
+      if (var14 && (var12 & 32) != 0) {
          var6 = var0.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
       }
-      if ((var12 & 64) != 0) {
+      if (var14 && (var12 & 64) != 0) {
          var7 = var0.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
       }
-      if ((var12 & 128) != 0) {
+      if (var14 && (var12 & 128) != 0) {
          var8 = var0.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
       }
-      if ((var12 & 256) != 0) {
+      if (var14 && (var12 & 256) != 0) {
          var10 = var0.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
       }
-      if ((var12 & 512) != 0) {
+      if ((var12 & (var14 ? 512 : 1)) != 0) {
          var11 = var0.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
       }
-      return var0.a(var1, var2, var3, var4, var5, var6, var7, var8, var10, var11);
+      IlIllllllIlIlIllIlIIlllIIlIIIIllIllIIlIIIIlIIlIlIlllIIlIIllllIIIlIlIIlIIIlllIllIIlIIl var15 = var0.a(var1, var2, var3, var4, var5, var6, var7, var8, var10, var11);
+      if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
+         b(!var14);
+      }
+      return var15;
    }
 
    public IlIllllllIlIlIllIlIIlllIIlIIIIllIllIIlIIIIlIIlIlIlllIIlIIllllIIIlIlIIlIIIlllIllIIlIIl(

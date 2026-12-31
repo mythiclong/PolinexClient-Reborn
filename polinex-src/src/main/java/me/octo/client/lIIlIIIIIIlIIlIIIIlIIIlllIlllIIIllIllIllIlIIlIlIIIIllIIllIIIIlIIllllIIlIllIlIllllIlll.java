@@ -2,7 +2,6 @@ package me.octo.client;
 
 import java.util.ArrayList;
 import java.util.Collection;
-import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -23,7 +22,7 @@ import org.jetbrains.annotations.Nullable;
 public final class lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll {
    @NotNull
    private final Json IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = JsonKt.Json(
-      null, lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll::a);
+      Json.Default, lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll::a);
    @Nullable
    private lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
    @NotNull
@@ -47,7 +46,9 @@ public final class lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIII
 
    public final <T extends lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll> T b(@NotNull String var1) {
       Intrinsics.checkNotNullParameter(var1, "id");
-      return (T)this.c().get(var1);
+      Object value = this.c().get(var1);
+      Intrinsics.reifiedOperationMarker(2, "T");
+      return (T)value;
    }
 
    public final void a(@Nullable lIlIlllIIIlllIIIllllIIlIIIllIlllllIIllIIlIIIlllIlIIIllIIIllIllllIllIIIIIIIllIlIIlIIIl var1) {
@@ -87,112 +88,33 @@ public final class lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIII
    }
 
    private final void e() {
-      Object var26 = null; // PX-FIX
-      String var10000 = g();
-      Iterable var3 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-         .c()
-         .c()
-         .a();
-      String var1 = var10000;
-      boolean var4 = false;
-      var var6 = new ArrayList();
-      boolean var7 = false;
-      Iterator var8 = var3.iterator();
-
-      while (true) {
-         if (var8.hasNext()) {
-            Object var9 = var8.next();
-            IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI var10 = (IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI)var9;
-            boolean var11 = false;
-            Iterable var19 = var10.f();
-            var10000 = String.valueOf(var6);
-            if (var1 == null) {
-               break;
-            }
-
-            CollectionsKt.addAll(var6, var19);
-            if (var1 != null) {
-               continue;
-            }
-         }
-
-         var10000 = String.valueOf(var6);
-         break;
-      }
-
-      Set var2 = CollectionsKt.toSet((Iterable)var6);
-      if (!var2.isEmpty()) {
-         var3 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-         var4 = false;
-         Collection var15 = new ArrayList();
-         var7 = false;
-         var8 = var3.iterator();
-
-         while (true) {
-            if (var8.hasNext()) {
-               Object var18 = var8.next();
-               lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll var20 = (lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll)var18;
-               boolean var21 = false;
-               var10000 = String.valueOf(var2);
-               if (var1 == null) {
-                  break;
-               }
-
-               label52: {
-                  label51:
-                  if (var2.contains(var20.b())) {
-                     lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll var24 = var20;
-                     if (var1 != null) {
-                        if (var20.c() == null) {
-                           break label51;
-                        }
-
-                        var24 = var20;
-                     }
-
-                     var10000 = var24.a();
-                     short var10001 = 1469;
-                     short var10002 = 6872;
-                     var26 = Intrinsics.areEqual(var10000, "NUTCRACKER");
-                     if (var1 != null) {
-                        if ((me.octo.client.PxTruth.truth(var26))) {
-                           break label51;
-                        }
-
-                        var26 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI
-                           .g()
-                           .contains(var20.a());
-                     }
-
-                     if (var1 == null) {
-                        break label52;
-                     }
-
-                     if (!(me.octo.client.PxTruth.truth(var26))) {
-                        var26 = true;
-                        break label52;
-                     }
-                  }
-
-                  var26 = false;
-               }
-
-               if (!(me.octo.client.PxTruth.truth(var26))) {
-                  continue;
-               }
-
-               var15.add(var18);
-               if (var1 != null) {
-                  continue;
-               }
-            }
-
-            var10000 = String.valueOf(var15);
+      String var1 = g();
+      Iterable var3 = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.c().c().a();
+      Collection<String> var6 = new ArrayList<>();
+      for (Object var9 : var3) {
+         Iterable<String> var19 = ((IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI)var9).f();
+         if (var1 == null) {
             break;
          }
-
-         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = (List<? extends lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll>)(Object)(var10000);
+         CollectionsKt.addAll(var6, var19);
       }
+
+      Set<String> var2 = CollectionsKt.toSet(var6);
+      if (var2.isEmpty()) {
+         return;
+      }
+
+      Iterable var13 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+      List<lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll> var15 = new ArrayList<>();
+      for (Object var18 : var13) {
+         lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll var20 = (lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll)var18;
+         if (var2.contains(var20.b()) && var20.c() != null && !Intrinsics.areEqual(var20.a(), "NUTCRACKER")
+            && !lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.g().contains(var20.a())) {
+            var15.add(var20);
+         }
+      }
+
+      this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = var15;
    }
 
    @Nullable

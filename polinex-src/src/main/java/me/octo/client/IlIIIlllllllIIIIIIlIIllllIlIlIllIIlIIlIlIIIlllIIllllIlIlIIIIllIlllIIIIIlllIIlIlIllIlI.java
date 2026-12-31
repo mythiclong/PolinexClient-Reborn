@@ -32,11 +32,10 @@ public final class IlIIIlllllllIIIIIIlIIllllIlIlIllIIlIIlIlIIIlllIIllllIlIlIIIIl
       @NotNull IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[] var13,
       @NotNull lllllIIIllllllIIlIlIIIIIIIllIIIIIlIlIlIlIlIlIlIIIlIlIIIlIllIIlIllllIlllIlIIllllIlIIIl var14
    ) {
-      Object IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI = null; // PX-FIX
       short var10001 = 10136;
       short var10002 = -3450;
       Intrinsics.checkNotNullParameter(var1, "scriptName");
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = ((me.octo.client.PXDyn)IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI).b();
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI.b();
       var10002 = 10134;
       short var10003 = 23829;
       Intrinsics.checkNotNullParameter(var2, "name");

@@ -42,22 +42,12 @@ import me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllI
 
 public final class llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll
    extends me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll {
-   public static me.octo.client.PXDyn IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX missing field v2
-   
-   public static <T> T a(Object p0) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2) { return null; } // PX-FIX ovld
-
-   public static <T> T b(Object p0, Object p1, Object p2, Object p3) { return null; } // PX-FIX ovld
-
-   public static me.octo.client.PXDyn IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll = null; // PX-FIX missing field
-
    public static final Pair<Float, Float>[] m() { return llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI; }
 
    @NotNull
    public static llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
    @NotNull
-   private static HashMap<Pair<BlockPos, Vec3>, llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid> IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+   private static HashMap<Pair<BlockPos, Vec3>, llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
    private static long lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
    @NotNull
    private static lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
@@ -148,349 +138,257 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
    }
 
    @Nullable
-   public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid a(
+   public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
       @NotNull BlockPos param1, @NotNull Vec3 param2
    ) {
-me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var3 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-if (var3 != null) { Intrinsics.checkNotNullParameter(param1, "pos"); Intrinsics.checkNotNullParameter(param2, "from"); if (System.currentTimeMillis() - lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll > 500L) { IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.clear(); lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = System.currentTimeMillis(); } }
-Pair<BlockPos, Vec3> var4 = TuplesKt.to(param1, param2);
-if (var3 == null) { return (llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid)IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.get(var4); }
-if (IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.containsKey(var4)) { return (llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid)IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.get(var4); }
-List var5 = this.a(param1, param2, llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(this, param1, param2, 0.0, 4, (Object)null));
-ArrayList var10 = new ArrayList();
-for (Object var13 : var5) { llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid var14 = (llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid)var13; if (var14.e() >= 5 && IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var14.d(), param1) >= 0.17) { var10.add(var13); } }
-List var6 = var10;
-List var7 = var6.isEmpty() ? var5 : var6;
-if (var7.isEmpty()) { IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.put(var4, null); return null; }
-llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid var8 = this.a(var7, param1);
-IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.put(var4, var8);
-return var8;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      if (guard != null) {
+         Intrinsics.checkNotNullParameter(param1, "pos");
+         Intrinsics.checkNotNullParameter(param2, "from");
+         if (System.currentTimeMillis() - lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll > 500L) {
+            IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.clear();
+            lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = System.currentTimeMillis();
+         }
+      }
+      Pair<BlockPos, Vec3> key = TuplesKt.to(param1, param2);
+      HashMap<Pair<BlockPos, Vec3>, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> cache = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+      if (guard == null || cache.containsKey(key)) {
+         return (guard == null ? cache : IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll).get(key);
+      }
+
+      ArrayList<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> hits = this.a(param1, param2, llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(this, param1, param2, 0.0, 4, null));
+      Iterable<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> candidates = hits;
+      Collection<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> preferred = new ArrayList<>();
+      for (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit : candidates) {
+         if (hit.e() >= 5) {
+            Vec3 point = hit.d();
+            if (point != null && IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(point, param1) >= 0.17) {
+               preferred.add(hit);
+            }
+         }
+      }
+      List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> eligible = preferred.isEmpty() ? hits : (List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>)preferred;
+      if (eligible.isEmpty()) {
+         ((Map<Pair<BlockPos, Vec3>, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>)IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll).put(key, null);
+         return null;
+      }
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI best = this.a(eligible, param1);
+      ((Map<Pair<BlockPos, Vec3>, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>)IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll).put(key, best);
+      return best;
    }
 
-   @Nullable
    public final boolean a(@NotNull BlockPos pos, @NotNull Vec3 playerPos, double var3, double var5) {
       Intrinsics.checkNotNullParameter(pos, "pos");
       Intrinsics.checkNotNullParameter(playerPos, "playerPos");
-      double var8 = playerPos.x - ((double)pos.getX() + 0.5);
-      double var10 = playerPos.z - ((double)pos.getZ() + 0.5);
-      if (var8 * var8 + var10 * var10 > var3 * var3) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      double x = playerPos.x - (pos.getX() + 0.5);
+      double z = playerPos.z - (pos.getZ() + 0.5);
+      double distanceSquared = x * x + z * z;
+      double radiusSquared = var3 * var3;
+      if (guard == null) {
+         return distanceSquared != radiusSquared;
+      }
+      if (distanceSquared > radiusSquared) {
          return false;
       }
       return Math.abs(this.c(pos) - playerPos.y) <= var5;
    }
 
+   @Nullable
    public final Vec3 b(@NotNull BlockPos param1, @NotNull Vec3 param2) {
-        Vec3 vec32;
-        block11: {
-            double d;
-            Vec3 vec33;
-            BlockPos blockPos2;
-            llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll2;
-            block10: {
-                Vec3 vec34;
-                block8: {
-                    lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray;
-                    block9: {
-                        lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray2 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-                        Intrinsics.checkNotNullParameter((Object)param1, (String)"pos");
-                        Intrinsics.checkNotNullParameter((Object)param2, (String)"from");
-                        lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray = lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray2;
-                        try {
-                            try {
-                                vec32 = param2;
-                                vec34 = Vec3.ZERO;
-                                if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray == null) break block8;
-                                if (!Intrinsics.areEqual((Object)vec32, (Object)vec34)) break block9;
-                            }
-                            catch (NoWhenBranchMatchedException noWhenBranchMatchedException) {
-                                throw llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(noWhenBranchMatchedException);
-                            }
-                            return null;
-                        }
-                        catch (NoWhenBranchMatchedException noWhenBranchMatchedException) {
-                            throw llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(noWhenBranchMatchedException);
-                        }
-                    }
-                    try {
-                        llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll2 = this;
-                        blockPos2 = param1;
-                        vec33 = param2;
-                        d = 0.0667;
-                        if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray == null) break block10;
-                        Vec3 vec35 = llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll2.a(blockPos2, vec33, d);
-                        vec34 = vec35;
-                        vec32 = vec35;
-                    }
-                    catch (NoWhenBranchMatchedException noWhenBranchMatchedException) {
-                        throw llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(noWhenBranchMatchedException);
-                    }
-                }
-                try {
-                    if (vec34 != null) break block11;
-                    llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll2 = this;
-                    blockPos2 = param1;
-                    vec33 = param2;
-                    d = 0.025;
-                }
-                catch (NoWhenBranchMatchedException noWhenBranchMatchedException) {
-                    throw llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(noWhenBranchMatchedException);
-                }
-            }
-            vec32 = llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll2.a(blockPos2, vec33, d);
-        }
-        return vec32;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      Intrinsics.checkNotNullParameter(param1, "pos");
+      Intrinsics.checkNotNullParameter(param2, "from");
+      Vec3 zero = Vec3.ZERO;
+      Vec3 candidate = param2;
+      if (guard != null) {
+         if (Intrinsics.areEqual(param2, zero)) {
+            return null;
+         }
+         candidate = this.a(param1, param2, 0.0667);
+         zero = candidate;
+      }
+      return zero != null ? candidate : this.a(param1, param2, 0.025);
    }
 
    public final boolean a(@NotNull BlockPos param1, @NotNull Vec3 param2, @Nullable int[] param3) {
-me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var4 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-Intrinsics.checkNotNullParameter(param1, "pos");
-Intrinsics.checkNotNullParameter(param2, "from");
-if (Intrinsics.areEqual(param2, net.minecraft.world.phys.Vec3.ZERO)) { return false; }
-List var5 = llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(this, param1, param2, 0.0, 4, (Object)null);
-for (Object var6o : var5) { net.minecraft.world.phys.Vec3 var6 = (net.minecraft.world.phys.Vec3)var6o; if (param3 != null) { if (param3[0] <= 0) { return false; } param3[0] = param3[0] - 1; } llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid var7 = this.a(param2, var6); if (var7.a() && Intrinsics.areEqual(var7.b(), param1)) { return true; } }
-return false;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      Intrinsics.checkNotNullParameter(param1, "pos");
+      Intrinsics.checkNotNullParameter(param2, "from");
+      boolean zero = Intrinsics.areEqual(param2, Vec3.ZERO);
+      if (guard == null) {
+         return zero;
+      }
+      if (zero) {
+         return false;
+      }
+      for (Vec3 point : llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(this, param1, param2, 0.0, 4, null)) {
+         if (param3 != null) {
+            if (param3[0] <= 0) {
+               return false;
+            }
+            --param3[0];
+         }
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(param2, point);
+         if (hit.a() && Intrinsics.areEqual(hit.b(), param1)) {
+            return true;
+         }
+      }
+      return false;
    }
 
    private final Vec3 a(BlockPos param1, Vec3 param2, double param3) {
-lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var5 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-double var6 = this.i();
-ArrayList var8 = new ArrayList();
-ArrayList var9 = new ArrayList();
-List var7 = this.b(param1, param2, param3);
-Iterator var10 = var7.iterator();
-while (var10.hasNext()) { Vec3 var11 = (Vec3)var10.next(); llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid var12 = this.a(param2, var11); if (var12.a() && Intrinsics.areEqual(var12.b(), param1)) { var12.a(var11); if (var6 > 0.0) { me.octo.client.utils.player.lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var13 = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2, var11); me.octo.client.utils.player.lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var14 = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(var13.a(), var13.b()); if (this.a(param2, var6, param1, var14.a(), var14.b())) { int var15 = 0; Pair<Float, Float>[] var16 = IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl; for (int var17 = 0; var17 < var16.length; var17++) { Pair<Float, Float> var19 = var16[var17]; float var20 = ((Number)var19.component1()).floatValue(); float var21 = ((Number)var19.component2()).floatValue(); if (this.a(param2, var6, param1, var14.a() + var20, var14.b() + var21)) { var15++; } } var12.a(var15); var8.add(var12); } else { var9.add(var12); } } else { var9.add(var12); } } }
-if (!var8.isEmpty()) { llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid var22 = this.a((List)var8, param1); return var22 == null ? null : var22.d(); }
-if (var9.isEmpty()) { return null; }
-Iterator var23 = var9.iterator();
-while (var23.hasNext()) { llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid var24 = (llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid)var23.next(); Vec3 var25 = var24.d(); var24.a(IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(param1, param2, var25)); }
-llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid var26 = this.a((List)var9, param1);
-return var26 == null ? null : var26.d();
-   }
-
-   private final ArrayList<llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid> a(
-      BlockPos var1, Vec3 var2, List<? extends Vec3> var3
-   ) {
-      Object var11 = null; // PX-FIX
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      ArrayList var5 = new ArrayList();
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var4 = var10000;
-
-      for (Vec3 var7 : var3) {
-         llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid var8 = this.a(
-            var2, var7
-         );
-
-         label38: {
-            try {
-               var11 = var8.a();
-               if (var4 == null) {
-                  break label38;
-               }
-
-               if (!((Boolean)var11)) {
-                  continue;
-               }
-            } catch (NoWhenBranchMatchedException var10) {
-               throw (RuntimeException)a(var10);
-            }
-
-            var11 = Intrinsics.areEqual(var8.b(), var1);
-         }
-
-         label32: {
-            try {
-               if (var4 == null) {
-                  break label32;
-               }
-
-               if (!((Boolean)var11)) {
-                  continue;
-               }
-            } catch (NoWhenBranchMatchedException var9) {
-               throw (RuntimeException)a(var9);
-            }
-
-            var8.a(var7);
-            var8.a(this.b(var1, var2, var7));
-            var5.add(var8);
-         }
-
-         if (var4 == null) {
+      double reach = this.i();
+      ArrayList<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> preferred = new ArrayList<>();
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      ArrayList<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> fallback = new ArrayList<>();
+      boolean usePreferred = true;
+      for (Vec3 point : this.b(param1, param2, param3)) {
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(param2, point);
+         boolean matches = hit.a();
+         if (guard == null) {
+            usePreferred = matches;
             break;
          }
+         if (!matches || !Intrinsics.areEqual(hit.b(), param1)) {
+            continue;
+         }
+         hit.a(point);
+         if (reach > 0.0) {
+            lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI angles = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2, point);
+            lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI rounded = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(angles.a(), angles.b());
+            if (a(param2, reach, param1, rounded.a(), rounded.b())) {
+               int score = 0;
+               for (Pair<Float, Float> delta : IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl) {
+                  float yaw = ((Number)delta.component1()).floatValue();
+                  float pitch = ((Number)delta.component2()).floatValue();
+                  if (a(param2, reach, param1, rounded.a() + yaw, rounded.b() + pitch)) {
+                     ++score;
+                  }
+               }
+               hit.a(score);
+               preferred.add(hit);
+               continue;
+            }
+         }
+         fallback.add(hit);
       }
 
-      return var5;
+      if (guard != null) {
+         usePreferred = !((Collection<?>)preferred).isEmpty();
+      }
+      if (usePreferred) {
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI best = this.a(preferred, param1);
+         return best == null ? null : best.d();
+      }
+      if (guard != null && fallback.isEmpty()) {
+         return null;
+      }
+      Iterator<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> iterator = fallback.iterator();
+      Intrinsics.checkNotNullExpressionValue(iterator, "iterator(...)");
+      while (iterator.hasNext()) {
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = iterator.next();
+         Intrinsics.checkNotNullExpressionValue(hit, "next(...)");
+         Vec3 point = hit.d();
+         if (point != null) {
+            hit.a(IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(param1, param2, point));
+         }
+      }
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI best = this.a(fallback, param1);
+      return best == null ? null : best.d();
+   }
+
+   private final ArrayList<llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> a(
+      BlockPos var1, Vec3 var2, List<? extends Vec3> var3
+   ) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      ArrayList<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> results = new ArrayList<>();
+      for (Vec3 point : var3) {
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(var2, point);
+         boolean valid = hit.a();
+         if (guard == null) {
+            break;
+         }
+         if (valid && Intrinsics.areEqual(hit.b(), var1)) {
+            hit.a(point);
+            hit.a(this.b(var1, var2, point));
+            results.add(hit);
+         }
+      }
+      return results;
    }
 
    private final List<Vec3> b(BlockPos var1, Vec3 var2, double var3) {
-      Object IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX
-      ArrayList var6 = new ArrayList();
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      Vec3 var10001 = Vec3.atCenterOf(var1);
-      short var10003 = -4912;
-      short var10004 = 17069;
-      Intrinsics.checkNotNullExpressionValue(var10001, "atCenterOf(...)");
-      Vec3 var7 = var10001;
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var5 = var10000;
-      var6.add(var7);
+      ArrayList<Vec3> points = new ArrayList<>();
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      Vec3 center = Vec3.atCenterOf(var1);
+      Intrinsics.checkNotNullExpressionValue(center, "atCenterOf(...)");
+      points.add(center);
 
-      label83:
-      for (Direction var9 : (net.minecraft.core.Direction[])(Object)( // PX-FIX switchmap-conflict
-      llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl)) {
-         double var10 = var2.subtract(var7).dot(new Vec3(var9.getStepX(), var9.getStepY(), var9.getStepZ()));
-         double var24 = var10;
-
-         while (true) {
-            double var26 = 0.0;
-            if (var5 != null) {
-               if (var24 <= 0.0) {
-                  break;
-               }
-
-               var24 = var3;
-               var26 = 2;
+      for (Direction face : llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+         double dot = var2.subtract(center).dot(new Vec3(face.getStepX(), face.getStepY(), face.getStepZ()));
+         if (guard != null && dot <= 0.0) {
+            continue;
+         }
+         double u = guard == null ? dot / 0.0 : var3 / 2;
+         while (u < 1.0) {
+            double v = var3 / 2;
+            if (guard == null) {
+               // The original repeats the division at offset 115 with the new half-step.
+               u = v / 0.0;
+               continue;
             }
-
-            double var12 = var24 / var26;
-
-            while (true) {
-               if (!(var12 < 1.0)) {
-                  continue label83;
-               }
-
-               var24 = var3 / 2;
-               if (var5 == null || var5 == null) {
-                  break;
-               }
-
-               double var14 = var24;
-
-               label76: {
-                  while (var14 < 1.0) {
-                     var6.add(this.a(var1, var9, var12, var14, 0.05));
-                     var14 += var3;
-
-                     try {
-                        if (var5 == null) {
-                           break label76;
-                        }
-
-                        if (var5 == null) {
-                           break;
-                        }
-                     } catch (NoWhenBranchMatchedException var17) {
-                        throw (RuntimeException)a(var17);
-                     }
-                  }
-
-                  var12 += var3;
-               }
-
-               if (var5 == null) {
-                  break label83;
-               }
+            while (v < 1.0) {
+               points.add(this.a(var1, face, u, v, 0.05));
+               v += var3;
             }
+            u += var3;
          }
       }
 
-      Iterable var18 = var6;
-      boolean var19 = false;
-      HashSet var20 = new HashSet();
-      ArrayList var11 = new ArrayList();
-
-      for (Object var13 : var18) {
-         Vec3 var22 = (Vec3)var13;
-         boolean var15 = false;
-         Triple var23 = new Triple(MathKt.roundToInt(var22.x * 1000.0), MathKt.roundToInt(var22.y * 1000.0), MathKt.roundToInt(var22.z * 1000.0));
-
-         label45: {
-            try {
-               boolean var25 = var20.add(var23);
-               if (var5 == null) {
-                  break label45;
-               }
-
-               if (!var25) {
-                  continue;
-               }
-            } catch (NoWhenBranchMatchedException var16) {
-               throw (RuntimeException)a(var16);
-            }
-
-            var11.add(var13);
-         }
-
-         if (var5 == null) {
+      Iterable<Vec3> candidates = points;
+      HashSet<Triple<Integer, Integer, Integer>> seen = new HashSet<>();
+      ArrayList<Vec3> distinct = new ArrayList<>();
+      for (Vec3 point : candidates) {
+         Triple<Integer, Integer, Integer> key = new Triple<>(
+            MathKt.roundToInt(point.x * 1000.0),
+            MathKt.roundToInt(point.y * 1000.0),
+            MathKt.roundToInt(point.z * 1000.0)
+         );
+         boolean fresh = seen.add(key);
+         if (guard == null) {
             break;
          }
+         if (fresh) {
+            distinct.add(point);
+         }
       }
-
-      return var11;
+      return distinct;
    }
 
    private final Vec3 a(BlockPos var1, Direction var2, double var3, double var5, double var7) {
-      Vec3 var14 = null; // PX-FIX
-      Object IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll = null; // PX-FIX
-      Object IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX
-      double var10000;
-      label39: {
-         try {
-            if (var2.getAxisDirection() == AxisDirection.POSITIVE) {
-               var10000 = 1.0 - var7;
-               break label39;
-            }
-         } catch (NoWhenBranchMatchedException var13) {
-            throw (RuntimeException)a(var13);
-         }
-
-         var10000 = var7;
-      }
-
-      double var9 = var10000;
-
-      label30: {
-         label29: {
-            try {
-               switch (((int[])llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl)[var2.getAxis()
-                  .ordinal()]) {
-                  case 1:
-                     var14 = new Vec3(var9, var3, var5);
-                     break label30;
-                  case 2:
-                     break label29;
-                  case 3:
-                     break;
-                  default:
-                     throw new NoWhenBranchMatchedException();
-               }
-            } catch (NoWhenBranchMatchedException var12) {
-               throw (RuntimeException)a(var12);
-            }
-
-            var14 = new Vec3(var3, var5, var9);
-            break label30;
-         }
-
-         var14 = new Vec3(var3, var9, var5);
-      }
-
-      Vec3 var11 = var14;
-      Vec3 var15 = var11.add(var1.getX(), var1.getY(), var1.getZ());
-      short var10002 = -4875;
-      short var10003 = -10469;
-      Intrinsics.checkNotNullExpressionValue(var15, "add(...)");
-      return var15;
+      double offset = var2.getAxisDirection() == AxisDirection.POSITIVE ? 1.0 - var7 : var7;
+      Direction.Axis axis = var2.getAxis();
+      Vec3 local = switch (IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[axis.ordinal()]) {
+         case 1 -> new Vec3(offset, var3, var5);
+         case 2 -> new Vec3(var3, offset, var5);
+         case 3 -> new Vec3(var3, var5, offset);
+         default -> throw new NoWhenBranchMatchedException();
+      };
+      Vec3 result = local.add(var1.getX(), var1.getY(), var1.getZ());
+      Intrinsics.checkNotNullExpressionValue(result, "add(...)");
+      return result;
    }
 
-   private final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid a(
-      List<llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid> param1,
+   private final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
+      List<llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> param1,
       BlockPos param2
    ) {
-me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var3 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-if (var3 != null && param1.isEmpty()) { return null; }
-List var4 = CollectionsKt.sortedWith(param1, (java.util.Comparator)new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll(param2));
-return (llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid)CollectionsKt.firstOrNull(var4);
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() != null && param1.isEmpty()) {
+         return null;
+      }
+      List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> sorted = CollectionsKt.sortedWith(param1, new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>(param2));
+      return CollectionsKt.firstOrNull(sorted);
    }
 
    private final double a(Vec3 var1, BlockPos var2) {
@@ -502,31 +400,52 @@ return (llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlII
    }
 
    private final int b(BlockPos param1, Vec3 param2, Vec3 param3) {
-lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var4 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-me.octo.client.utils.player.lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var5 = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2, param3);
-double var6 = Math.max(this.i(), me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param2, param3) + 2.0);
-int var8 = 0;
-Pair<Float, Float>[] var9 = llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI;
-for (int var10 = 0; var10 < var9.length; var10++) { Pair<Float, Float> var12 = var9[var10]; float var13 = ((Number)var12.component1()).floatValue(); float var14 = ((Number)var12.component2()).floatValue(); net.minecraft.world.phys.Vec3 var15 = me.octo.client.utils.lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var5.a() + var13, var5.b() + var14).normalize().scale(var6).add(param2); llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid var16 = this.a(param2, var15); if (var16.a() && Intrinsics.areEqual(var16.b(), param1)) { var8++; } }
-return var8;
+      lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI angles = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2, param3);
+      double reach = Math.max(this.i(), IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param2, param3) + 2.0);
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      int score = 0;
+      for (Pair<Float, Float> delta : llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI) {
+         float yaw = ((Number)delta.component1()).floatValue();
+         float pitch = ((Number)delta.component2()).floatValue();
+         Vec3 end = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(angles.a() + yaw, angles.b() + pitch)
+            .normalize().scale(reach).add(param2);
+         Intrinsics.checkNotNullExpressionValue(end, "add(...)");
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(param2, end);
+         if (guard == null) {
+            break;
+         }
+         if (hit.a() && Intrinsics.areEqual(hit.b(), param1)) {
+            ++score;
+         }
+      }
+      return score;
    }
 
    @NotNull
-   public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid a(
+   public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
       float param1, float param2, double param3, boolean param5
    ) {
-      Object IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX
-lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var6 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-Vec3 var7 = this.j();
-if (Intrinsics.areEqual(var7, Vec3.ZERO)) { return PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(); }
-Vec3 var8 = me.octo.client.utils.lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1, param2).normalize().scale(param3).add(var7);
-PXEvMid var9 = this.a(var7, var8);
-if ((!Intrinsics.areEqual(var9, PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a()) || !param5) && var9 != null) { return var9; }
-return new PXEvMid(true, me.octo.client.utils.lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.f(var8), (BlockState)null);
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      Vec3 from = this.j();
+      Vec3 zero = Vec3.ZERO;
+      Vec3 end = from;
+      if (guard != null) {
+         if (Intrinsics.areEqual(from, zero)) {
+            return IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+         }
+         end = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1, param2).normalize().scale(param3).add(from);
+      }
+      Intrinsics.checkNotNullExpressionValue(guard == null ? zero : end, "add(...)");
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(from, end);
+      boolean fallback = Intrinsics.areEqual(hit, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a()) && (guard == null || param5);
+      if (!fallback && hit != null) {
+         return hit;
+      }
+      return new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(true, lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.f(end), null);
    }
 
    @NotNull
-   public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid a(
+   public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
       double param1
    ) {
       // R2025: a(D) invokes the static mask-8 bridge with the explicit singleton receiver.
@@ -534,80 +453,110 @@ return new PXEvMid(true, me.octo.client.utils.lIIlIIlllIllIlIIIlIlIIlIlIIllllIII
       if (var3 != null) {
          LocalPlayer var4 = this.a().player;
          if (var4 != null) {
-            PXEvMid var5 = llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, var4.getYRot(), var4.getXRot(), param1, false, 8, (Object)null);
+            IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var5 = llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, var4.getYRot(), var4.getXRot(), param1, false, 8, (Object)null);
             if (var5 != null) {
                return var5;
             }
          }
       }
-      return PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+      return IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
    }
 
    @NotNull
-   public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid a(
+   public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
       @NotNull Vec3 param1, float param2, float param3, double param4
    ) {
-Intrinsics.checkNotNullParameter(param1, "from");
-if (Intrinsics.areEqual(param1, Vec3.ZERO)) { return PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(); }
-Vec3 var7 = me.octo.client.utils.lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2, param3).normalize().scale(param4).add(param1);
-return this.a(param1, var7);
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      Intrinsics.checkNotNullParameter(param1, "from");
+      Vec3 zero = Vec3.ZERO;
+      Vec3 end = param1;
+      if (guard != null) {
+         if (Intrinsics.areEqual(param1, zero)) {
+            return IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+         }
+         end = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2, param3).normalize().scale(param4).add(param1);
+      }
+      Intrinsics.checkNotNullExpressionValue(guard == null ? zero : end, "add(...)");
+      return this.a(param1, end);
    }
 
-   private final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid a(
+   private final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
       Vec3 param1, Vec3 param2
    ) {
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var3 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      me.octo.client.utils.lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII var1 = me.octo.client.utils.lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-      double var4 = var1.a(param1);
-      double var6 = var1.b(param1);
-      double var8 = var1.c(param1);
-      double var10 = var1.a(param2);
-      double var12 = var1.b(param2);
-      double var14 = var1.c(param2);
-      Vec3 var16 = var1.e(param1);
-      double var56 = var1.a(var16);
-      double var58 = var1.b(var16);
-      double var60 = var1.c(var16);
-      Vec3 var17 = var1.e(param2);
-      double var18 = var1.a(var17);
-      double var20 = var1.b(var17);
-      double var22 = var1.c(var17);
-      double var24 = var10 - var4;
-      double var26 = var12 - var6;
-      double var28 = var14 - var8;
-      int var30 = RangesKt.coerceAtMost((int)(me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param1, param2) * 3.0), 200);
-      int var31 = (int)Math.signum(var24);
-      int var32 = (int)Math.signum(var26);
-      int var33 = (int)Math.signum(var28);
-      double var34 = var24 == 0.0 ? Double.MAX_VALUE : 1.0 / var24;
-      double var36 = var26 == 0.0 ? Double.MAX_VALUE : 1.0 / var26;
-      double var38 = var28 == 0.0 ? Double.MAX_VALUE : 1.0 / var28;
-      double var40 = Math.abs(var34 * (double)var31);
-      double var42 = Math.abs(var36 * (double)var32);
-      double var44 = Math.abs(var38 * (double)var33);
-      double var62 = Math.abs((var56 + (double)Math.max(var31, 0) - var4) * var34);
-      double var64 = Math.abs((var58 + (double)Math.max(var32, 0) - var6) * var36);
-      double var66 = Math.abs((var60 + (double)Math.max(var33, 0) - var8) * var38);
-      for (int var48 = 0; var48 < var30; var48++) {
-         BlockPos var51 = new BlockPos((int)var56, (int)var58, (int)var60);
-         if (var3 != null) {
-            net.minecraft.client.Minecraft var52 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a();
-            net.minecraft.client.multiplayer.ClientLevel var53 = var52.level;
-            if (var53 == null) { return PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(); }
-            net.minecraft.world.level.chunk.LevelChunk var54 = var53.getChunk(SectionPos.blockToSectionCoord(var51.getX()), SectionPos.blockToSectionCoord(var51.getZ()));
-            if (var54 == null) { return PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(); }
-            BlockState var55 = var54.getBlockState(var51);
-            if (!var55.isAir() && !this.a(var55)) {
-               BlockState var57 = var54.getBlockState(var51.above());
-               if (!this.b(var57)) { return new PXEvMid(false, var51, var55); }
-               BlockState var59 = var54.getBlockState(var51.above(2));
-               if (!this.b(var59)) { return new PXEvMid(false, var51, var55); }
-               return new PXEvMid(true, var51, var55); } }
-         if (var56 > var18 && var58 > var20 && var60 > var22) { return PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(); }
-         if (var62 <= var64 && var62 <= var66) { var62 += var40; var56 += (double)var31; }
-         else if (var64 <= var66) { var64 += var42; var58 += (double)var32; }
-         else { var66 += var44; var60 += (double)var33; } }
-      return PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+      double fromX = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1);
+      double fromY = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(param1);
+      double fromZ = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(param1);
+      double toX = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2);
+      double toY = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(param2);
+      double toZ = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(param2);
+      Vec3 start = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(param1);
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      double x = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(start);
+      double y = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(start);
+      double z = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(start);
+      Vec3 end = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(param2);
+      double endX = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(end);
+      double endY = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(end);
+      double endZ = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(end);
+
+      double dx = toX - fromX;
+      double dy = toY - fromY;
+      double dz = toZ - fromZ;
+      int limit = RangesKt.coerceAtMost((int)(IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param1, param2) * 3.0), 200);
+      int stepX = (int)Math.signum(dx);
+      int stepY = (int)Math.signum(dy);
+      int stepZ = (int)Math.signum(dz);
+      double invX = (dx == 0.0) == (guard != null) ? Double.MAX_VALUE : 1.0 / dx;
+      double invY = (dy == 0.0) == (guard != null) ? Double.MAX_VALUE : 1.0 / dy;
+      double invZ = (dz == 0.0) == (guard != null) ? Double.MAX_VALUE : 1.0 / dz;
+      double deltaX = Math.abs(invX * stepX);
+      double deltaY = Math.abs(invY * stepY);
+      double deltaZ = Math.abs(invZ * stepZ);
+      double nextX = Math.abs((x + Math.max(stepX, 0) - fromX) * invX);
+      double nextY = Math.abs((y + Math.max(stepY, 0) - fromY) * invY);
+      double nextZ = Math.abs((z + Math.max(stepZ, 0) - fromZ) * invZ);
+
+      for (int i = 0; i < limit; ++i) {
+         BlockPos pos = new BlockPos((int)x, (int)y, (int)z);
+         net.minecraft.client.multiplayer.ClientLevel level = guard == null ? null : IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().level;
+         net.minecraft.world.level.chunk.LevelChunk chunk = level == null ? null : level.getChunk(
+            SectionPos.blockToSectionCoord(pos.getX()), SectionPos.blockToSectionCoord(pos.getZ())
+         );
+         if (chunk == null) {
+            return IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+         }
+
+         BlockState state = chunk.getBlockState(pos);
+         Intrinsics.checkNotNullExpressionValue(state, "getBlockState(...)");
+         if (!state.isAir() && !IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(state)) {
+            BlockState above = chunk.getBlockState(pos.above());
+            Intrinsics.checkNotNullExpressionValue(above, "getBlockState(...)");
+            if (!IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(above)) {
+               return new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(false, pos, state);
+            }
+            BlockState upper = chunk.getBlockState(pos.above(2));
+            Intrinsics.checkNotNullExpressionValue(upper, "getBlockState(...)");
+            if (!IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(upper)) {
+               return new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(false, pos, state);
+            }
+            return new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(true, pos, state);
+         }
+
+         if (x == endX && y == endY && z == endZ) {
+            return IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+         }
+         if (nextX <= nextY && nextX <= nextZ) {
+            nextX += deltaX;
+            x += stepX;
+         } else if (nextY <= nextZ) {
+            nextY += deltaY;
+            y += stepY;
+         } else {
+            nextZ += deltaZ;
+            z += stepZ;
+         }
+      }
+      return IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
    }
 
    public final boolean a(@NotNull BlockState var1) {
@@ -618,10 +567,10 @@ return this.a(param1, var7);
    }
 
    public final boolean b(@NotNull BlockState param1) {
-lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-Intrinsics.checkNotNullParameter(param1, "state");
-int var3 = Block.getId(param1);
-return IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl.get(var3) && IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll.get(var3);
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      Intrinsics.checkNotNullParameter(param1, "state");
+      int id = Block.getId(param1);
+      return IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl.get(id) && (guard == null || !IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll.get(id));
    }
 
    @NotNull
@@ -633,11 +582,16 @@ return IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIll
    }
 
    private final double c(BlockPos param1) {
-lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-BlockState var3 = null;
-if (var2 != null) { net.minecraft.client.Minecraft var4 = this.a(); net.minecraft.client.multiplayer.ClientLevel var5 = var4.level; if (var5 != null) { var3 = var5.getBlockState(param1); } }
-if (var3 != null && (var3.getBlock() instanceof net.minecraft.world.level.block.SnowLayerBlock || var3.getBlock() instanceof net.minecraft.world.level.block.CarpetBlock)) { return (double)param1.getY() + 1.0; }
-return lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(param1).y;
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() == null) {
+         return 1.0;
+      }
+      net.minecraft.client.multiplayer.ClientLevel level = this.a().level;
+      BlockState state = level == null ? null : level.getBlockState(param1);
+      if (state != null && (state.getBlock() instanceof net.minecraft.world.level.block.SnowLayerBlock
+         || state.getBlock() instanceof net.minecraft.world.level.block.CarpetBlock)) {
+         return param1.getY() + 1.0;
+      }
+      return lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(param1).y;
    }
 
    @NotNull
@@ -647,36 +601,66 @@ return lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlII
 
    @NotNull
    public final List<BlockPos> b(int param1) {
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      if (var2 == null) { return CollectionsKt.emptyList(); }
-      net.minecraft.client.player.LocalPlayer var3 = this.a().player;
-      if (var3 == null) { return CollectionsKt.emptyList(); }
-      net.minecraft.client.multiplayer.ClientLevel var4 = this.a().level;
-      if (var4 == null) { return CollectionsKt.emptyList(); }
-      List<BlockPos> var5 = new ArrayList<>();
-      List<BlockPos> var6 = new ArrayList<>();
-      BlockPos var7 = BlockPos.containing(var3.getX(), var3.getY(), var3.getZ());
-      Vec3 var8 = this.j();
-      for (int var9 = -param1; var9 <= param1; var9++) {
-         for (int var10 = -param1 / 4; var10 <= param1 / 4; var10++) {
-            for (int var12 = -param1; var12 <= param1; var12++) {
-               BlockPos var13 = var7.offset(var9, var10, var12);
-               BlockState var14 = var4.getBlockState(var13);
-               if (!var14.isAir()) {
-                  BlockState var15 = var4.getBlockState(var13.above());
-                  BlockState var16 = var4.getBlockState(var13.above(2));
-                  if (this.b(var15) && this.b(var16) && Math.sqrt(var13.distToLowCornerSqr((double)var7.getX(), (double)var7.getY(), (double)var7.getZ())) <= (double)param1) {
-                     PXEvMid var19 = this.a(var13, var8);
-                     if (var19 != null && var19.d() != null) {
-                        var5.add(var13);
-                        if (var13.getY() == var7.getY()) { var6.add(var13); } } } } } } }
-      return var6.isEmpty() ? var5 : var6;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      LocalPlayer player = guard == null ? null : this.a().player;
+      if (player == null) {
+         return CollectionsKt.emptyList();
+      }
+      net.minecraft.client.multiplayer.ClientLevel level = this.a().level;
+      if (level == null) {
+         return CollectionsKt.emptyList();
+      }
+
+      List<BlockPos> all = new ArrayList<>();
+      List<BlockPos> sameHeight = new ArrayList<>();
+      BlockPos origin = BlockPos.containing(player.getX(), player.getY(), player.getZ());
+      Intrinsics.checkNotNullExpressionValue(origin, "containing(...)");
+      Vec3 eyes = this.j();
+      for (int x = -param1; x <= param1; ++x) {
+         int high = param1 / 4;
+         for (int y = -param1 / 4; y <= high; ++y) {
+            for (int z = -param1; z <= param1; ++z) {
+               BlockPos pos = origin.offset(x, y, z);
+               Intrinsics.checkNotNullExpressionValue(pos, "offset(...)");
+               BlockState state = level.getBlockState(pos);
+               Intrinsics.checkNotNullExpressionValue(state, "getBlockState(...)");
+               if (!state.isAir()) {
+                  BlockState lower = level.getBlockState(pos.above());
+                  Intrinsics.checkNotNullExpressionValue(lower, "getBlockState(...)");
+                  BlockState upper = level.getBlockState(pos.above(2));
+                  Intrinsics.checkNotNullExpressionValue(upper, "getBlockState(...)");
+                  if (this.b(lower) && this.b(upper)) {
+                     double distance = Math.sqrt(pos.distToLowCornerSqr(origin.getX(), origin.getY(), origin.getZ()));
+                     if (!(distance > param1)) {
+                        IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(pos, eyes);
+                        if (hit != null && hit.d() != null) {
+                           all.add(pos);
+                           if (pos.getY() == origin.getY()) {
+                              sameHeight.add(pos);
+                           }
+                        }
+                     }
+                  }
+               }
+               if (z == param1) {
+                  break;
+               }
+            }
+            if (y == high) {
+               break;
+            }
+         }
+         if (x == param1) {
+            break;
+         }
+      }
+      return ((Collection<?>)sameHeight).isEmpty() ? all : sameHeight;
    }
 
    private static final boolean a(Vec3 param0, double param1, BlockPos param3, float param4, float param5) {
-lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var6 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid var7 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param0, param4, RangesKt.coerceIn(param5, -90.0f, 90.0f), param1);
-return var7.a() && Intrinsics.areEqual(var7.b(), param3);
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param0, param4, RangesKt.coerceIn(param5, -90.0F, 90.0F), param1);
+      return hit.a() && (guard == null || Intrinsics.areEqual(hit.b(), param3));
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -1279,142 +1263,61 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
 
    /* ===== PhaseA RET2: jar-exact members restored from bytecode ===== */
 
-    public final String c(@NotNull BlockPos blockPos, @NotNull Vec3 vec3) {
-        String string;
-        String string2;
-        int n;
-        int n2;
-        int n3;
-        int n4;
-        PXEvMid illllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;
-        block9: {
-            block8: {
-                BlockPos blockPos2;
-                LocalPlayer localPlayer;
-                lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray;
-                block7: {
-                    block6: {
-                        lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray2 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-                        Intrinsics.checkNotNullParameter((Object)blockPos, (String)"pos");
-                        lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray = lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray2;
-                        try {
-                            try {
-                                Intrinsics.checkNotNullParameter((Object)vec3, (String)"from");
-                                if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray == null) break block6;
-                                localPlayer = this.a().player;
-                                if (localPlayer != null) break block7;
-                            }
-                            catch (NoWhenBranchMatchedException noWhenBranchMatchedException) {
-                                throw llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(noWhenBranchMatchedException);
-                            }
-                        }
-                        catch (NoWhenBranchMatchedException noWhenBranchMatchedException) {
-                            throw llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(noWhenBranchMatchedException);
-                        }
-                    }
-                    return "no player";
-                }
-                LocalPlayer localPlayer2 = localPlayer;
-                Vec3 vec32 = IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)localPlayer2);
-                Vec3 vec33 = localPlayer2.getEyePosition();
-                Intrinsics.checkNotNullExpressionValue((Object)vec33, (String)"getEyePosition(...)");
-                Vec3 vec34 = vec33;
-                Vec3 vec35 = Vec3.atCenterOf((Vec3i)((Vec3i)blockPos));
-                Intrinsics.checkNotNullExpressionValue((Object)vec35, (String)"atCenterOf(...)");
-                illllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = this.a(vec34, vec35);
-                Vec3 vec36 = vec32.add(0.0, 1.27, 0.0);
-                Intrinsics.checkNotNullExpressionValue((Object)vec36, (String)"add(...)");
-                Vec3 vec37 = vec36;
-                n4 = llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(blockPos, vec37, 0.0, 4, null);
-                n3 = llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.d(blockPos, vec37, 0.025);
-                Vec3 vec38 = vec32.add(0.0, 1.62, 0.0);
-                Intrinsics.checkNotNullExpressionValue((Object)vec38, (String)"add(...)");
-                n2 = llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(blockPos, vec38, 0.0, 4, null);
-                n = llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(blockPos, vec34, 0.0, 4, null);
-                String string3 = "%.2f";
-                Object[] objectArray = new Object[]{vec34.y};
-                try {
-                    String string4 = String.format(string3, Arrays.copyOf(objectArray, objectArray.length));
-                    string2 = string4;
-                    Intrinsics.checkNotNullExpressionValue((Object)string4, (String)"format(...)");
-                    if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray == null || (blockPos2 = illllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b()) == null) break block8;
-                }
-                catch (NoWhenBranchMatchedException noWhenBranchMatchedException) {
-                    throw llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(noWhenBranchMatchedException);
-                }
-                BlockPos blockPos3 = blockPos2;
-                String string5 = string2;
-                int n5 = n;
-                int n6 = n2;
-                int n7 = n3;
-                int n8 = n4;
-                boolean bl = false;
-                String string6 = blockPos3.getX() + "," + blockPos3.getY() + "," + blockPos3.getZ();
-                n4 = n8;
-                n3 = n7;
-                n2 = n6;
-                n = n5;
-                string2 = string5;
-                string = string6;
-                break block9;
-            }
-            string = null;
-        }
-        int n9 = blockPos.getZ();
-        int n10 = blockPos.getY();
-        int n11 = blockPos.getX();
-        String string7 = llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.c(illllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c());
-        String string8 = string;
-        String string9 = string2;
-        int n12 = n;
-        int n13 = n2;
-        int n14 = n3;
-        int n15 = n4;
-        return "vis127=" + n15 + " fine127=" + n14 + " vis162=" + n13 + " visReal=" + n12 + " realEyeY=" + string9 + " ctrHit=" + string8 + "/" + string7 + " tgt=" + n11 + "," + n10 + "," + n9;
-    }
+   public final String c(@NotNull BlockPos blockPos, @NotNull Vec3 vec3) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      Intrinsics.checkNotNullParameter(blockPos, "pos");
+      Intrinsics.checkNotNullParameter(vec3, "from");
+      LocalPlayer player = guard == null ? null : this.a().player;
+      if (player == null) {
+         return "no player";
+      }
 
-    private static final int d(BlockPos blockPos, Vec3 vec3, double d) {
-        int n;
-        block6: {
-            int n2 = 0;
-            Iterator<Vec3> iterator = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(blockPos, vec3, d).iterator();
-            lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-            block4: while (true) {
-                boolean bl = iterator.hasNext();
-                while (bl) {
-                    block7: {
-                        Vec3 vec32 = iterator.next();
-                        PXEvMid illllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(vec3, vec32);
-                        try {
-                            try {
-                                n = illllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a() ? 1 : 0;
-                                if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray == null) break block6;
-                                if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray == null) break block7;
-                            }
-                            catch (NoWhenBranchMatchedException noWhenBranchMatchedException) {
-                                throw llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(noWhenBranchMatchedException);
-                            }
-                            if (n == 0) continue block4;
-                        }
-                        catch (NoWhenBranchMatchedException noWhenBranchMatchedException) {
-                            throw llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.a(noWhenBranchMatchedException);
-                        }
-                        bl = Intrinsics.areEqual((Object)illllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b(), (Object)blockPos);
-                    }
-                    if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray == null) continue;
-                    if (!bl) continue block4;
-                    ++n2;
-                    if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray == null) break block4;
-                    continue block4;
-                }
-                break;
-            }
-            n = n2;
-        }
-        return n;
-    }
+      Vec3 base = IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
+      Vec3 eyes = player.getEyePosition();
+      Intrinsics.checkNotNullExpressionValue(eyes, "getEyePosition(...)");
+      Vec3 center = Vec3.atCenterOf(blockPos);
+      Intrinsics.checkNotNullExpressionValue(center, "atCenterOf(...)");
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(eyes, center);
+      Vec3 low = base.add(0.0, 1.27, 0.0);
+      Intrinsics.checkNotNullExpressionValue(low, "add(...)");
+      int visibleLow = a(blockPos, low, 0.0, 4, null);
+      int fineLow = d(blockPos, low, 0.025);
+      Vec3 high = base.add(0.0, 1.62, 0.0);
+      Intrinsics.checkNotNullExpressionValue(high, "add(...)");
+      int visibleHigh = a(blockPos, high, 0.0, 4, null);
+      int visibleEyes = a(blockPos, eyes, 0.0, 4, null);
+      String pattern = "%.2f";
+      Object[] values = {eyes.y};
+      String height = String.format(pattern, Arrays.copyOf(values, values.length));
+      Intrinsics.checkNotNullExpressionValue(height, "format(...)");
 
-   public static PXEvMid a(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0, @NotNull BlockPos blockPos, @NotNull Vec3 vec3, int var3, Object var4) {
+      BlockPos actual = hit.b();
+      String coordinates = actual == null ? null : actual.getX() + "," + actual.getY() + "," + actual.getZ();
+      String block = c(hit.c());
+      int x = blockPos.getX();
+      int y = blockPos.getY();
+      int z = blockPos.getZ();
+      return "vis127=" + visibleLow + " fine127=" + fineLow + " vis162=" + visibleHigh + " visReal=" + visibleEyes
+         + " realEyeY=" + height + " ctrHit=" + coordinates + "/" + block + " tgt=" + x + "," + y + "," + z;
+   }
+
+   private static final int d(BlockPos blockPos, Vec3 vec3, double d) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      int count = 0;
+      for (Vec3 point : IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(blockPos, vec3, d)) {
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(vec3, point);
+         boolean valid = hit.a();
+         if (guard == null) {
+            return valid ? 1 : 0;
+         }
+         if (valid && Intrinsics.areEqual(hit.b(), blockPos)) {
+            ++count;
+         }
+      }
+      return count;
+   }
+
+   public static IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0, @NotNull BlockPos blockPos, @NotNull Vec3 vec3, int var3, Object var4) {
       if ((var3 & 2) != 0) {
          vec3 = var0.j();
       }
@@ -1422,6 +1325,10 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
    }
 
    public static boolean a(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0, @NotNull BlockPos blockPos, @NotNull Vec3 vec3, int[] var3, int var4, Object var5) {
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() == null) {
+         // ireturn narrows the unconsumed mask bit (var4 & 4) to its low bit.
+         return false;
+      }
       if ((var4 & 4) != 0) {
          var3 = null;
       }
@@ -1429,42 +1336,48 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
    }
 
    public final boolean a(@NotNull BlockPos pos, @NotNull Vec3 from, @NotNull Vec3 point) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
       Intrinsics.checkNotNullParameter(pos, "pos");
       Intrinsics.checkNotNullParameter(from, "from");
       Intrinsics.checkNotNullParameter(point, "point");
-      double var4 = this.i();
-      if (var4 <= 0.0) {
-         return false;
-      } else if (Intrinsics.areEqual(from, Vec3.ZERO)) {
-         return false;
-      } else {
-         PXEvMid var5 = this.a(from, point);
-         if (!var5.a() || !Intrinsics.areEqual(var5.b(), pos)) {
-            return false;
-         } else {
-            lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var6 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(from, point);
-            lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var7 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(var6.a(), var6.b());
-            PXEvMid var8 = this.a(from, var7.a(), var7.b(), var4);
-            return var8.a() && Intrinsics.areEqual(var8.b(), pos);
-         }
+      double reach = this.i();
+      if (guard == null) {
+         return reach != 0.0;
       }
+      if (reach <= 0.0 || Intrinsics.areEqual(from, Vec3.ZERO)) {
+         return false;
+      }
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI direct = this.a(from, point);
+      if (!direct.a() || !Intrinsics.areEqual(direct.b(), pos)) {
+         return false;
+      }
+      lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI angles = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(from, point);
+      lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI rounded = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(angles.a(), angles.b());
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(from, rounded.a(), rounded.b(), reach);
+      return hit.a() && Intrinsics.areEqual(hit.b(), pos);
    }
 
-   static List a(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0, @NotNull BlockPos blockPos, @NotNull Vec3 vec3, double var3, int var5, Object var6) {
+   static List<Vec3> a(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0, @NotNull BlockPos blockPos, @NotNull Vec3 vec3, double var3, int var5, Object var6) {
       if ((var5 & 4) != 0) {
          var3 = 0.0667;
       }
       return var0.b(blockPos, vec3, var3);
    }
 
-   public static PXEvMid a(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0, float var1, float var2, double var3, boolean var5, int var6, Object var7) {
-      if ((var6 & 8) != 0) {
+   public static IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0, float var1, float var2, double var3, boolean var5, int var6, Object var7) {
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() == null) {
+         var5 = (var6 & 8) != 0;
+      } else if ((var6 & 8) != 0) {
          var5 = false;
       }
       return var0.a(var1, var2, var3, var5);
    }
 
    public static boolean b(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0, @NotNull BlockPos blockPos, @NotNull Vec3 vec3, double var3, int var5, Object var6) {
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() == null) {
+         // ireturn narrows the unconsumed mask bit (var5 & 4) to its low bit.
+         return false;
+      }
       if ((var5 & 4) != 0) {
          var3 = 0.3;
       }
@@ -1472,29 +1385,35 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
    }
 
    public static List a(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0, int var1, int var2, Object var3) {
-      if ((var2 & 1) != 0) {
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() == null) {
+         var1 = var2 & 1;
+      } else if ((var2 & 1) != 0) {
          var1 = 6;
       }
       return var0.b(var1);
    }
 
    static int a(@NotNull BlockPos blockPos, @NotNull Vec3 vec3, double var2, int var4, Object var5) {
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() == null) {
+         return var4 & 4;
+      }
       if ((var4 & 4) != 0) {
          var2 = 0.0667;
       }
       return d(blockPos, vec3, var2);
    }
 
-   private static final String c(@NotNull BlockState blockState) {
-      Block var1 = null;
-      if (blockState != null) {
-         var1 = blockState.getBlock();
+   private static final String c(@Nullable BlockState blockState) {
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() != null && blockState != null) {
+         Block block = blockState.getBlock();
+         if (block != null) {
+            String name = BuiltInRegistries.BLOCK.getKey(block).getPath();
+            if (name != null) {
+               return name;
+            }
+         }
       }
-      String var2 = null;
-      if (var1 != null) {
-         var2 = BuiltInRegistries.BLOCK.getKey(var1).getPath();
-      }
-      return var2 != null ? var2 : "?";
+      return "?";
    }
 
    public static final double a(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0, @NotNull Vec3 vec3, @NotNull BlockPos blockPos) {
@@ -1503,30 +1422,62 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
 
    public final boolean c(@NotNull BlockPos blockPos, @NotNull Vec3 playerPos, double var3) {
       Intrinsics.checkNotNullParameter(blockPos, "pos");
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
       Intrinsics.checkNotNullParameter(playerPos, "playerPos");
-      double var5 = (double)blockPos.getX() + 0.5;
-      double var7 = (double)blockPos.getZ() + 0.5;
-      if (playerPos.x < var5 - var3) {
-         return false;
-      } else if (playerPos.x >= var5 + var3) {
-         return false;
-      } else if (playerPos.z < var7 - var3) {
-         return false;
-      } else if (playerPos.z >= var7 + var3) {
-         return false;
-      } else if (Intrinsics.areEqual(BlockPos.containing(playerPos.x, playerPos.y - 0.01, playerPos.z), blockPos)) {
-         return true;
-      } else if (Intrinsics.areEqual(BlockPos.containing(playerPos.x, playerPos.y - 0.51, playerPos.z), blockPos)) {
-         return true;
-      } else {
-         return Math.abs(this.c(blockPos) - playerPos.y) <= 0.65;
+      double centerX = blockPos.getX() + 0.5;
+      double centerZ = blockPos.getZ() + 0.5;
+      double x = playerPos.x;
+      double left = centerX - var3;
+      if (guard == null) {
+         return x != left;
       }
+      if (x < left || playerPos.x >= centerX + var3 || playerPos.z < centerZ - var3 || playerPos.z >= centerZ + var3) {
+         return false;
+      }
+      if (Intrinsics.areEqual(BlockPos.containing(playerPos.x, playerPos.y - 0.01, playerPos.z), blockPos)
+         || Intrinsics.areEqual(BlockPos.containing(playerPos.x, playerPos.y - 0.51, playerPos.z), blockPos)) {
+         return true;
+      }
+      return Math.abs(this.c(blockPos) - playerPos.y) <= 0.65;
    }
 
    /* ===== end PhaseA RET2 insert ===== */
-   public static final class PXEvMid {
+   public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
+      public static kotlin.enums.EnumEntries<Direction> IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+
+      static {
+         IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = kotlin.enums.EnumEntriesKt.enumEntries(Direction.values());
+      }
+   }
+
+   public static final class IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll {
+      public static int[] IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+
+      static {
+         int[] axes = new int[Direction.Axis.values().length];
+         // Each enum lookup has an independent NoSuchFieldError handler in the original.
+         try {
+            axes[Direction.Axis.X.ordinal()] = 1;
+         } catch (NoSuchFieldError missingX) {
+            // Continue with the remaining axes.
+         }
+         try {
+            axes[Direction.Axis.Y.ordinal()] = 2;
+         } catch (NoSuchFieldError missingY) {
+            // Continue with the remaining axes.
+         }
+         try {
+            axes[Direction.Axis.Z.ordinal()] = 3;
+         } catch (NoSuchFieldError missingZ) {
+            // Retain the entries already resolved.
+         }
+         IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = axes;
+      }
+   }
+
+   public static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI {
       @NotNull
-      public static llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      public static llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       private final boolean lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       @Nullable
       private final BlockPos IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
@@ -1536,11 +1487,11 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
       private Vec3 IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
       private int IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
       @NotNull
-      private static llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+      private static llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
       private static String[] a;
       private static String[] b;
 
-      public PXEvMid(
+      public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
          boolean var1, @Nullable BlockPos var2, @Nullable BlockState var3
       ) {
          this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var1;
@@ -1594,10 +1545,10 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
       }
 
       @NotNull
-      public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid a(
+      public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
          boolean var1, @Nullable BlockPos var2, @Nullable BlockState var3
       ) {
-         return new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid(
+         return new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
             var1, var2, var3
          );
       }
@@ -1668,7 +1619,7 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
 
          if (var2 != null) {
             if (!(
-               var10000 instanceof llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid
+               var10000 instanceof llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
             )) {
                return false;
             }
@@ -1676,7 +1627,7 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
             var10000 = var1;
          }
 
-         llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid var3 = (llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid)var10000;
+         llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var3 = (llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)var10000;
          boolean var4 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
          if (var2 != null) {
             if (this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
@@ -1784,8 +1735,8 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
                a = var5;
                b = new String[3];
                // R2025: original result <clinit> stores both the companion and the miss singleton.
-               IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll((kotlin.jvm.internal.DefaultConstructorMarker) null);
-               IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid(
+               IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll((kotlin.jvm.internal.DefaultConstructorMarker) null);
+               IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
                   false, null, null
                );
                break pxClinit;
@@ -2087,11 +2038,11 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
          return b[var2];
       }
 
-      public static final PXEvMid i() {
+      public static final IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI i() {
          return IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
       }
 
-      public static PXEvMid a(PXEvMid var0, boolean var1, BlockPos var2, BlockState var3, int var4, Object var5) {
+      public static IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var0, boolean var1, BlockPos var2, BlockState var3, int var4, Object var5) {
          // PX-FIX default-bridge prologue simplified: the jar also null-checks the obfuscator's
          // static array (arr = <sibling>.h()) before each mask assignment; that array is built in
          // <clinit> and is never null, so the three mask tests below are the observable behaviour.
@@ -2117,8 +2068,8 @@ return var7.a() && Intrinsics.areEqual(var7.b(), param3);
          }
 
          @NotNull
-         public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid a() {
-            return llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.PXEvMid.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+         public final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a() {
+            return llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
          }
       }
    }

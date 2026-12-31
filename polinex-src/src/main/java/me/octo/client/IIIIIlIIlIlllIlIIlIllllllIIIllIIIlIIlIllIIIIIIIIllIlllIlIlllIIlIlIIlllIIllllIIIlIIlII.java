@@ -81,132 +81,53 @@ public final class IIIIIlIIlIlllIlIIlIllllllIIIllIIIlIIlIllIIIIIIIIllIlllIlIlllI
 
    @SubscribeEvent
    public final void a(@NotNull llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII var1) {
-      int[] var2;
-      BlockPos var5;
-      BlockState var7;
-      int var16;
-      label88: {
-         int[] var10000 = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
-         short var10002 = -18721;
-         short var10003 = 22164;
-         Intrinsics.checkNotNullParameter(var1, "event");
-         var2 = var10000;
-         if (var2 != null && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl != null) {
-            var5 = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
-            boolean var6 = false;
-            ClientLevel var13 = this.ap().level;
-            Intrinsics.checkNotNull(var13);
-            BlockState var14 = var13.getBlockState(var5);
-            var10002 = -18728;
-            var10003 = 20070;
-            Intrinsics.checkNotNullExpressionValue(var14, "getBlockState(...)");
-            var7 = var14;
-            Block var15 = var7.getBlock();
-            var10002 = -18722;
-            var10003 = 1224;
-            Intrinsics.checkNotNullExpressionValue(var15, "getBlock(...)");
-            Block var8 = var15;
-            label64:
-            if (var2 != null) {
-               label73: {
-                  if (Intrinsics.areEqual(var8, Blocks.GOLD_BLOCK)) {
-                     var16 = ((java.util.function.Supplier<Integer>)(() -> { this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.a(1); return 0; })).get();
-                     if (var2 == null) {
-                        break label88;
-                     }
-
-                     if ((var16 != 0)) {
-                        break label73;
-                     }
-
-                     var16 = ((me.octo.client.PXDyn)(Object)(lllllIIllIlllIIIlIlIlllIIllllIlIllllIlIllIIllIIlllIllIIlIlllIllllIIIlllIlIlIIIlIIlIIl.a())).al();
-                     if (var2 == null) {
-                        break label88;
-                     }
-
-                     if ((var16 == 0)) {
-                        break label73;
-                     }
-                  }
-                  break label64;
-               }
-
-               var16 = ((me.octo.client.utils.lIIllIlIIllIIIlIIlIIlIIllIIllIIIllIIIlIlIIlIlIlIlIlIllIllIlIIlIIIllIlIIIlIIlIIlIIIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .m()) ? 1 : 0);
-               break label88;
-            }
-         }
-
-         long var3 = System.currentTimeMillis();
-         List var9 = new ArrayList();
-         Iterator var10 = this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.iterator();
-
-         label57:
-         while (true) {
-            var16 = ((var10.hasNext()) ? 1 : 0);
-
-            while (var16 != 0) {
-               IIIIIlIIlIlllIlIIlIllllllIIIllIIIlIIlIllIIIIIIIIllIlllIlIlllIIlIlIIlllIIllllIIIlIIlII.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var11 = (IIIIIlIIlIlllIlIIlIllllllIIIllIIIlIIlIllIIIIIIIIllIlllIlIlllIIlIlIIlllIIllllIIIlIIlII.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)var10.next();
-               long var29;
-               var16 = (var29 = var3 - (Long)var11.c() - ((Long)((me.octo.client.PXDyn)(Object)(lllllIIllIlllIIIlIlIlllIIllllIlIllllIlIllIIllIIlllIllIIlIlllIllllIIIlllIlIlIIIlIIlIIl.b())).M())) == 0L
-                  ? 0
-                  : (var29 < 0L ? -1 : 1);
-               if (var2 == null) {
+      int[] guard = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
+      Intrinsics.checkNotNullParameter(var1, "event");
+      if (guard != null) {
+         BlockPos pos = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
+         if (pos != null) {
+            ClientLevel level = this.ap().level;
+            Intrinsics.checkNotNull(level);
+            BlockState state = level.getBlockState(pos);
+            Intrinsics.checkNotNullExpressionValue(state, "getBlockState(...)");
+            Block block = state.getBlock();
+            Intrinsics.checkNotNullExpressionValue(block, "getBlock(...)");
+            if (Intrinsics.areEqual(block, Blocks.GOLD_BLOCK)
+               && (this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.a((Number)Integer.valueOf(1)) || !lllllIIllIlllIIIlIlIlllIIllllIlIllllIlIllIIllIIlllIllIIlIlllIllllIIIlllIlIlIIIlIIlIIl.a().al())) {
+               if (!me.octo.client.utils.lIIllIlIIllIIIlIIlIIlIIllIIllIIIllIIIlIlIIlIlIlIlIlIllIllIlIIlIIIllIlIIIlIIlIIlIIIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.m()) {
                   return;
                }
-
-               if (var2 != null) {
-                  if (var16 < 0) {
-                     continue label57;
-                  }
-
-                  ClientLevel var18 = this.ap().level;
-                  Intrinsics.checkNotNull(var18);
-                  BlockState var19 = var18.getBlockState(var11.a());
-                  var10002 = -18724;
-                  var10003 = 28960;
-                  Intrinsics.checkNotNullExpressionValue(var19, "getBlockState(...)");
-                  BlockState var12 = var19;
-                  boolean var20 = Intrinsics.areEqual(var12.getBlock(), Blocks.AIR);
-                  if (var2 != null) {
-                     if (!var20) {
-                        ClientLevel var21 = this.ap().level;
-                        Intrinsics.checkNotNull(var21);
-                        var21.setBlock(var11.a(), var11.b(), 3);
-                     }
-
-                     var9.add(var11);
-                  }
-
-                  if (var2 != null) {
-                     continue label57;
-                  }
-                  break;
-               }
+               this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.add(new IIIIIlIIlIlllIlIIlIllllllIIIllIIIlIIlIllIIIIIIIIllIlllIlIlllIIlIlIIlllIIllllIIIlIIlII.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(pos, state, System.currentTimeMillis()));
+               ClientLevel current = this.ap().level;
+               Intrinsics.checkNotNull(current);
+               current.setBlock(pos, Blocks.AIR.defaultBlockState(), 3);
+               this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = null;
+               return;
             }
-
-            this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.removeAll(var9);
-            return;
          }
       }
 
-      if (var2 != null) {
-         if ((var16 == 0)) {
+      long now = System.currentTimeMillis();
+      List<IIIIIlIIlIlllIlIIlIllllllIIIllIIIlIIlIllIIIIIIIIllIlllIlIlllIIlIlIIlllIIllllIIIlIIlII.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> expired = new ArrayList<>();
+      for (IIIIIlIIlIlllIlIIlIllllllIIIllIIIlIIlIllIIIIIIIIllIlllIlIlllIIlIlIIlllIIllllIIIlIIlII.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI entry : this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl) {
+         boolean due = now - entry.c() >= (long)lllllIIllIlllIIIlIlIlllIIllllIlIllllIlIllIIllIIlllIllIIlIlllIllllIIIlllIlIlIIIlIIlIIl.b().M();
+         if (guard == null) {
             return;
          }
-
-         this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
-            .add(
-               new IIIIIlIIlIlllIlIIlIllllllIIIllIIIlIIlIllIIIIIIIIllIlllIlIlllIIlIlIIlllIIllllIIIlIIlII.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-                  var5, var7, System.currentTimeMillis()
-               )
-            );
-         ClientLevel var22 = this.ap().level;
-         Intrinsics.checkNotNull(var22);
-         var22.setBlock(var5, Blocks.AIR.defaultBlockState(), 3);
+         if (due) {
+            ClientLevel level = this.ap().level;
+            Intrinsics.checkNotNull(level);
+            BlockState state = level.getBlockState(entry.a());
+            Intrinsics.checkNotNullExpressionValue(state, "getBlockState(...)");
+            if (!Intrinsics.areEqual(state.getBlock(), Blocks.AIR)) {
+               ClientLevel current = this.ap().level;
+               Intrinsics.checkNotNull(current);
+               current.setBlock(entry.a(), entry.b(), 3);
+            }
+            expired.add(entry);
+         }
       }
-
-      this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = null;
+      this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.removeAll(expired);
    }
 
    @Override

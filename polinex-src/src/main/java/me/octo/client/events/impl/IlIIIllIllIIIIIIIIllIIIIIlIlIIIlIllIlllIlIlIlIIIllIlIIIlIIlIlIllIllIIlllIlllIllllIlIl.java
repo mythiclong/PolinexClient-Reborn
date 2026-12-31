@@ -7,20 +7,6 @@ import org.jetbrains.annotations.NotNull;
 
 public final class IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl
    extends me.octo.client.events.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-   public static <T> T a(Object p0, Object p1) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(Vec3 p0, PXDyn p1) { return null; } // PX-FIX ovld
-
-   public static <T> T b(Object p0, Object p1) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T b(Vec3 p0, PXDyn p1) { return null; } // PX-FIX ovld
-
-   public static <T> T d(Object p0, Object p1) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(Vec3 p0, String p1) { return null; } // PX-FIX ovld
-
-   public static <T> T c(Object p0, Object p1) { return null; } // PX-FIX ovld
-
    @NotNull
    private final PoseStack IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
    @NotNull

@@ -25,9 +25,6 @@ import org.jetbrains.annotations.Nullable;
 
 public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIIIIlIIIlIIIlllIIlllllIIllI
    extends llIllIIlllIIIlIIIIlIIIIIllIllIIIlIIIlllIlIllIlIIIllIllllIIlIllIIllIIllIIIlIIIIlIlllll {
-   public static <T> T a(Object p0) { return null; } // PX-FIX mr5
-    public static <T> T impl(Object... args) { return null; } // PX-FIX ovld-var
-   
 
    private final boolean lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
    @NotNull
@@ -163,7 +160,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          "Quit to menu",
          "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n        <path d=\"M12 15L15 12L12 9\"/>\n        <line x1=\"15\" y1=\"12\" x2=\"4\" y2=\"12\"/>\n        <path d=\"M4 7.2 C 4 5.5 4.4 4.7 5.1 4.2 C 5.5 4 6.1 4 7.2 4 H 16.8 C 17.9 4 18.5 4 18.9 4.2 C 19.6 4.7 20 5.5 20 7.2 V 16.8 C 20 18.5 19.6 19.3 18.9 19.8 C 18.5 20 17.9 20 16.8 20 H 7.2 C 6.1 20 5.5 20 5.1 19.8 C 4.4 19.3 4 18.5 4 16.8\"/>\n    </svg>\n",
          null,
-         (kotlin.jvm.functions.Function0)(lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIIIIlIIIlIIIlllIIlllllIIllI::b),
+            () -> b(this),
          64,
          null
       );
@@ -202,7 +199,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
 
          IllIIlIIlIlIlIIIlIlIllIlllIIIllIIIIlllIllIlIIIlIllIIIlIlIlIIIIIIIlllIIIIlIIIIIIlIlIlI.a(
             IllIIlIIlIlIlIIIlIlIllIlllIIIllIIIIlllIllIlIIIlIllIIIlIlIlIIIIIIIlllIIIIlIIIIIIlIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-            null);
+            null, 1, null);
          IlllIIIIlIIlIlIlIIlIIlllIlIIIllllIlIlllIIlIIllIIllIlIIlIllIlllIIIlIIIIlllIIlllIIllIlI.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII
             .a(false);
          var10000 = this;
@@ -312,6 +309,8 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var14 = var3 * var12;
       }
 
+      final float var10 = var13;
+      final float var11 = var14;
       me.octo.client.utils.llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .a(
             var1,
@@ -321,7 +320,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
             var1.guiHeight(),
             lllllIllIIlIlIlIllIlIIlllIlIlIllIlIlIlIIIIlllllIllllIIllIllIllIlllIlIIIlIlIlllIIlllll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                .o(),
-            null
+            () -> a(this, var9, var10, var11, var4)
          );
       super.extractRenderState(var1, var2, var3, var4);
       if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
@@ -345,7 +344,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var1.e(),
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII,
          0.0F,
-         0.0F);
+         0.0F, 192, null);
       short var10000 = -19856;
       float var4 = var2 + var1.e() + var1.e() * 0.15F;
       var10001 = 350;
@@ -358,7 +357,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var5,
          var6,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII,
-         null);
+         null, 32, null);
       var10000 = -19882;
       var10001 = -28201;
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
@@ -367,14 +366,12 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var5 + var6 * 0.9F,
          var7,
          new me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(13421772),
-         null);
+         null, 32, null);
    }
 
    private final void d(
       lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIIIIlIIIlIIIlllIIlllllIIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var1
    ) {
-      Object var23 = null; // PX-FIX
-      Object constructor = null; // PX-FIX
       int[] var10000 = o();
       lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIIIIlIIIlIIIlllIIlllllIIllI var5 = this;
       int[] var2 = var10000;
@@ -410,29 +407,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
       Intrinsics.checkNotNullExpressionValue(var10000x, "getOrDefault(...)");
       String var3 = var10000x;
 
-      label40: {
-         label39: {
-            try {
-               var23 = var3.length();
-               if (var2 != null) {
-                  break label40;
-               }
-
-               if (((Boolean)(var23))) {
-                  break label39;
-               }
-            } catch (Throwable var14) {
-               throw (RuntimeException)a(var14);
-            }
-
-            var23 = 0;
-            break label40;
-         }
-
-         var23 = 1;
-      }
-
-      if (((Boolean)(var23))) {
+      if (var2 == null ? !var3.isEmpty() : var3.isEmpty()) {
          float var4 = var1.f() * 2.4F;
          float var17 = var1.f() * 0.6F;
          float var20 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
@@ -482,7 +457,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
             var1.f(),
             IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                .a(),
-            null);
+            null, 32, null);
       }
    }
 
@@ -494,7 +469,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
       float var5 = RangesKt.coerceAtMost(780.0F * var3, var1.a() - var1.d() * 2.0F);
       float var6 = (var1.a() - var5) / 2.0F;
       List var7 = this.d();
-      List var8 = this.e();
+      List<String> var8 = this.e();
       int var9 = Math.min(Math.max(var7.size(), var8.size()), 8);
       float var10 = var1.g() * 0.9F;
       float var11 = var1.f() * 1.15F;
@@ -540,7 +515,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var10,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .c(),
-         null);
+         null, 32, null);
       var10001 = -19846;
       var10002 = -14856;
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
@@ -550,7 +525,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var11,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .a(),
-         null);
+         null, 32, null);
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
          this.f(),
          var23,
@@ -558,7 +533,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var12,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .b(),
-         null);
+         null, 32, null);
       String var25 = this.k();
       float var26 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
          var25,
@@ -572,7 +547,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var13,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .a(),
-         null);
+         null, 32, null);
       float var27 = var22 + var4 + var17 + 22.0F * var3;
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
          var23,
@@ -599,7 +574,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var14,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .b(),
-         null);
+         null, 32, null);
       short var40 = -19850;
       var10001 = -25786;
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
@@ -609,7 +584,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var14,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .b(),
-         null);
+         null, 32, null);
       float var32 = var23 + var29 + var28 / 2.0F;
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
          var32,
@@ -642,7 +617,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          break;
       }
 
-      for (String var38 : ((String[])(Object)(CollectionsKt.take(var8, var9)))) {
+      for (String var38 : CollectionsKt.take(var8, var9)) {
          this.a(var38, var31, var33, var29, var15);
          var33 += var16;
          if (var2 != null) {
@@ -683,7 +658,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
                var5,
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .c(),
-               null);
+                  null, 32, null);
             float var10 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
                var9,
                var5,
@@ -696,7 +671,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
                var5,
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .a(),
-               null);
+                  null, 32, null);
             if (var6 == null) {
                return;
             }
@@ -710,7 +685,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var5,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .b(),
-         null);
+         null, 32, null);
    }
 
    private final void a(
@@ -766,7 +741,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var1.g(),
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .c(),
-         null);
+         null, 32, null);
       String var22 = this.n();
       float var23 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
          var22,
@@ -780,7 +755,7 @@ public final class lllIlIIllIIIIIIlllIllIlIIIllllIlIIlIIIIIlIlIlIlIIIIlIIIlllIII
          var1.g(),
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .c(),
-         null);
+         null, 32, null);
       float var24 = var21 + var1.g() + 11.0F * var6;
       float var25 = this.l();
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(

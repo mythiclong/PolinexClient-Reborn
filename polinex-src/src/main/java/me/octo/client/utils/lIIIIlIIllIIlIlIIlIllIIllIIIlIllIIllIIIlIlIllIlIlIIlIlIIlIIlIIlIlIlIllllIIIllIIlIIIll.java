@@ -12,161 +12,156 @@ import org.jetbrains.annotations.NotNull;
 
 public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll {
 
-   // Reconstructed from jar method a(String,int,boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double a(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, int var2, boolean var3, int mask, Object marker) {
-      if ((mask & 2) != 0) { var2 = var1.length(); }
-      if ((mask & 4) != 0) { var3 = false; }
-      return self.a(var1, var2, var3);
+   public static double a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, int length, boolean shadow, int mask, Object marker) {
+      boolean normal = f();
+      if (normal) {
+         if ((mask & 2) != 0) {
+            length = text.length();
+         }
+         if ((mask & 4) != 0) {
+            shadow = false;
+         }
+      } else {
+         shadow = (mask & 2) != 0;
+      }
+      return self.a(text, length, shadow);
    }
-   // Reconstructed from jar method a(boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double a(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, boolean var1, int mask, Object marker) {
-      if ((mask & 1) != 0) { var1 = false; }
-      return self.a(var1);
+
+   public static double a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, boolean shadow, int mask, Object marker) {
+      if (!f()) {
+         shadow = (mask & 1) != 0;
+      } else if ((mask & 1) != 0) {
+         shadow = false;
+      }
+      return self.a(shadow);
    }
-   // Reconstructed from jar method a(String,double,double,X,boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double a(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, double var2, double var4, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6, boolean var7, int mask, Object marker) {
-      if ((mask & 16) != 0) { var7 = false; }
-      return self.a(var1, var2, var4, var6, var7);
-   }
-   // Preserve the original bridge's e()/mask branch before forwarding the shadow argument.
-   public static double b(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, double var2, double var4, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6, boolean var7, int mask, Object marker) {
-      boolean var10 = e();
-      if (var10) {
-         var7 = (mask & 16) != 0;
+
+   public static double a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow, int mask, Object marker) {
+      if (e()) {
+         return self.a(text, x, y, color, mask & 16);
       } else if ((mask & 16) != 0) {
-         var7 = true;
+         shadow = false;
       }
-      return self.b(var1, var2, var4, var6, var7);
-   }
-   // Reconstructed from jar method a(String,int,int,X,boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double a(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, int var2, int var3, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var4, boolean var5, int mask, Object marker) {
-      if ((mask & 16) != 0) { var5 = true; }
-      return self.a(var1, var2, var3, var4, var5);
-   }
-   // Reconstructed from jar method a(String,float,float,X,boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double a(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, float var2, float var3, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var4, boolean var5, int mask, Object marker) {
-      if ((mask & 16) != 0) { var5 = true; }
-      return self.a(var1, var2, var3, var4, var5);
-   }
-   // Reconstructed from jar method c(String,double,double,X,boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double c(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, double var2, double var4, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6, boolean var7, int mask, Object marker) {
-      if ((mask & 16) != 0) { var7 = false; }
-      return self.c(var1, var2, var4, var6, var7);
-   }
-   // Reconstructed from jar method d(String,double,double,X,boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double d(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, double var2, double var4, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6, boolean var7, int mask, Object marker) {
-      if ((mask & 16) != 0) { var7 = false; }
-      return self.d(var1, var2, var4, var6, var7);
-   }
-   // Reconstructed from jar method e(String,double,double,X,boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double e(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, double var2, double var4, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6, boolean var7, int mask, Object marker) {
-      if ((mask & 16) != 0) { var7 = false; }
-      return self.e(var1, var2, var4, var6, var7);
-   }
-   // Reconstructed from jar method f(String,double,double,X,boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double f(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, double var2, double var4, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6, boolean var7, int mask, Object marker) {
-      if ((mask & 16) != 0) { var7 = false; }
-      return self.f(var1, var2, var4, var6, var7);
-   }
-   // Reconstructed from jar method a(String,boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double a(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, boolean var2, int mask, Object marker) {
-      boolean var5 = f();
-      int var6 = mask & 2;
-      if (!var5) {
-         var2 = var6 != 0;
-      } else if (var6 != 0) {
-         var2 = false;
-      }
-      return self.a(var1, var2);
-   }
-   // Reconstructed from jar method b(String,boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static int b(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, boolean var2, int mask, Object marker) {
-      boolean var5 = f();
-      int var6 = mask & 2;
-      if (!var5) {
-         var2 = var6 != 0;
-      } else if (var6 != 0) {
-         var2 = false;
-      }
-      return self.b(var1, var2);
-   }
-   // Reconstructed from jar method b(boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double b(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, boolean var1, int mask, Object marker) {
-      if ((mask & 1) != 0) { var1 = false; }
-      return self.b(var1);
-   }
-   // Reconstructed from jar method c(boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static int c(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, boolean var1, int mask, Object marker) {
-      if ((mask & 1) != 0) { var1 = false; }
-      return self.c(var1);
-   }
-   // Reconstructed from jar method a(String,double,boolean,int,Object) ; defaults transcribed from javap -p -c -s bytecode.
-   public static double a(me.octo.client.utils.lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String var1, double var2, boolean var4, int mask, Object marker) {
-      if ((mask & 4) != 0) { var4 = false; }
-      return self.a(var1, var2, var4);
+      return self.a(text, x, y, color, shadow);
    }
 
-    public static <T> T d(Object p0) { return null; } // PX-FIX ovld2
-    public static <T> T a(Object p0) { return null; } // PX-FIX ovld2
+   public static double b(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow, int mask, Object marker) {
+      if (e()) {
+         return self.b(text, x, y, color, mask & 16);
+      } else if ((mask & 16) != 0) {
+         shadow = true;
+      }
+      return self.b(text, x, y, color, shadow);
+   }
+
+   public static double a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, int x, int y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow, int mask, Object marker) {
+      if (e()) {
+         return self.a(text, x, y, color, mask & 16);
+      } else if ((mask & 16) != 0) {
+         shadow = true;
+      }
+      return self.a(text, x, y, color, shadow);
+   }
+
+   public static double a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, float x, float y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow, int mask, Object marker) {
+      if (!f()) {
+         return self.a(text, x, y, color, mask & 16);
+      } else if ((mask & 16) != 0) {
+         shadow = true;
+      }
+      return self.a(text, x, y, color, shadow);
+   }
+
+   public static double c(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow, int mask, Object marker) {
+      if (!f()) {
+         return self.c(text, x, y, color, mask & 16);
+      } else if ((mask & 16) != 0) {
+         shadow = false;
+      }
+      return self.c(text, x, y, color, shadow);
+   }
+
+   public static double d(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow, int mask, Object marker) {
+      if (!f()) {
+         return self.d(text, x, y, color, mask & 16);
+      } else if ((mask & 16) != 0) {
+         shadow = false;
+      }
+      return self.d(text, x, y, color, shadow);
+   }
+
+   public static double e(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow, int mask, Object marker) {
+      if (!f()) {
+         return self.e(text, x, y, color, mask & 16);
+      } else if ((mask & 16) != 0) {
+         shadow = false;
+      }
+      return self.e(text, x, y, color, shadow);
+   }
+
+   public static double f(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow, int mask, Object marker) {
+      if (!f()) {
+         return self.f(text, x, y, color, mask & 16);
+      } else if ((mask & 16) != 0) {
+         shadow = false;
+      }
+      return self.f(text, x, y, color, shadow);
+   }
+
+   public static double a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, boolean shadow, int mask, Object marker) {
+      if (!f()) {
+         shadow = (mask & 2) != 0;
+      } else if ((mask & 2) != 0) {
+         shadow = false;
+      }
+      return self.a(text, shadow);
+   }
+
+   public static int b(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, boolean shadow, int mask, Object marker) {
+      if (!f()) {
+         return mask & 2;
+      }
+      if ((mask & 2) != 0) {
+         shadow = false;
+      }
+      return self.b(text, shadow);
+   }
+
+   public static double b(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, boolean shadow, int mask, Object marker) {
+      if (e()) {
+         shadow = (mask & 1) != 0;
+      } else if ((mask & 1) != 0) {
+         shadow = false;
+      }
+      return self.b(shadow);
+   }
+
+   public static int c(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, boolean shadow, int mask, Object marker) {
+      if (e()) {
+         return mask & 1;
+      }
+      if ((mask & 1) != 0) {
+         shadow = false;
+      }
+      return self.c(shadow);
+   }
+
+   public static double a(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll self, String text, double width, boolean shadow, int mask, Object marker) {
+      if (!f()) {
+         shadow = (mask & 4) != 0;
+      } else if ((mask & 4) != 0) {
+         shadow = false;
+      }
+      return self.a(text, width, shadow);
+   }
+
    public static <T> T b(Object p0, Object p1, Object p2, Object p3, Object p4) { return null; } // PX-FIX ovld
-
    public static <T> T b(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld
-
-
-
-
-
-
-
-
-
-   public static me.octo.client.PXDyn var20 = null; // PX-FIX missing field v2
-   
    public static <T> T a(Object p0, Object p1, Object p2) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4) { return null; } // PX-FIX ovld
-
    public static <T> T a(Object p0, Object p1, Object p2, Object p3) { return null; } // PX-FIX ovld
-
    public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, String p1, float p2, boolean p3) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, String p1, float p2, float p3, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIl
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, String p1, int p2, boolean p3) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, String p1, int p2, boolean p3, int p4, Object p5) { return null; } 
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, String p1, int p2, int p3, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIl
-
-   public static <T> T c(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T c(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllI
-
-   public static <T> T c(Object p0, Object p1) { return null; } // PX-FIX ovld
-
    public static <T> T d(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T d(Object p0, String p1, float p2, double p3, llIIIIlIIIllIIllIllIIllIlIIlIlIlllI
-
-// PX-DEDUP removed duplicate ovld: public static <T> T d(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllI
-
-// PX-DEDUP removed duplicate ovld: public static <T> T d(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllI
-
-   public static <T> T e(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T e(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllI
-
-   public static <T> T f(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld
-
    public static <T> T b(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T b(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllI
-
-// PX-DEDUP removed duplicate ovld: public static <T> T b(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllI
-
-   public static <T> T d(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7) { return null; } // PX-FIX ovld
 
    @NotNull
    public static lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -288,72 +283,41 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
       return var2 + (var1 ? 1.0 : 0.0);
    }
 
-   public final double a(
-      @NotNull String var1,
-      double var2,
-      double var4,
-      @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6,
-      boolean var7
-   ) {
-      int var10000 = ((f()) ? 1 : 0);
-      short var10002 = -28701;
-      short var10003 = -3712;
-      Intrinsics.checkNotNullParameter(var1, "text");
-      var10002 = -28690;
-      var10003 = 13702;
-      Intrinsics.checkNotNullParameter(var6, "color");
-      boolean var8 = (var10000 != 0);
-      float var9 = this.b();
-      var10000 =(( var7) ? 1 : 0);
-      if (var8) {
-         if (!var7) {
-            lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-               var1,
-               (float)(var2 + 1),
-               (float)(var4 + 1),
-               var9,
-               new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(0, 0, 0, (int)(var6.d() * 0.25)).o(),
-               lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-            );
+   public final double a(@NotNull String text, double x, double y, @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow) {
+      return this.a(text, x, y, color, shadow ? 1 : 0);
+   }
+
+   // The original alternative branch passes mask & 16 through a JVM Z parameter.
+   // Keep the integer operand until offset 122, where it becomes the paint color.
+   private final double a(String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, int shadow) {
+      boolean normal = f();
+      Intrinsics.checkNotNullParameter(text, "text");
+      Intrinsics.checkNotNullParameter(color, "color");
+      float size = this.b();
+      int rgba = shadow;
+      if (normal) {
+         if (shadow != 0) {
+            lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(text, (float)(x + 1), (float)(y + 1), size, new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(0, 0, 0, (int)(color.d() * 0.25)).o(), lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
          }
-
-         var10000 = new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(var6.a(), var6.b(), var6.c(), var6.d()).o();
+         rgba = new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(color.a(), color.b(), color.c(), color.d()).o();
       }
-
-      int var10 = var10000;
-      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         var1,
-         (float)var2,
-         (float)var4,
-         var9,
-         var10,
-         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-      );
-      double var12 = this.a(var1, var1.length(), (boolean)var7);
-      if (!var8) {
-         lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(
-            new lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[1]
-         );
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(text, (float)x, (float)y, size, rgba, lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
+      double width = this.a(text, text.length(), shadow != 0);
+      if (!normal) {
+         lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(new lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[1]);
       }
-
-      return var12;
+      return width;
    }
 
    @JvmOverloads
-   public final double b(
-      @NotNull String var1,
-      double var2,
-      double var4,
-      @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6,
-      boolean var7
-   ) {
-      short var10001 = -28701;
-      short var10002 = -3712;
-      Intrinsics.checkNotNullParameter(var1, "text");
-      var10001 = -28690;
-      var10002 = 13702;
-      Intrinsics.checkNotNullParameter(var6, "color");
-      return this.a(var1, var2, var4, var6, var7);
+   public final double b(@NotNull String text, double x, double y, @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow) {
+      return this.b(text, x, y, color, shadow ? 1 : 0);
+   }
+
+   private final double b(String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, int shadow) {
+      Intrinsics.checkNotNullParameter(text, "text");
+      Intrinsics.checkNotNullParameter(color, "color");
+      return this.a(text, x, y, color, shadow);
    }
 
    public final double a(@NotNull String var1, double var2, double var4) {
@@ -449,21 +413,15 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
    }
 
    @JvmOverloads
-   public final double c(
-      @NotNull String var1,
-      double var2,
-      double var4,
-      @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6,
-      boolean var7
-   ) {
-      short var10001 = -28701;
-      short var10002 = -3712;
-      Intrinsics.checkNotNullParameter(var1, "text");
-      var10001 = -28690;
-      var10002 = 13702;
-      Intrinsics.checkNotNullParameter(var6, "color");
-      double var8 = this.a(var1, var1.length(), var7);
-      return this.b(var1, var2 - var8 / 2, var4, var6, var7);
+   public final double c(@NotNull String text, double x, double y, @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow) {
+      return this.c(text, x, y, color, shadow ? 1 : 0);
+   }
+
+   private final double c(String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, int shadow) {
+      Intrinsics.checkNotNullParameter(text, "text");
+      Intrinsics.checkNotNullParameter(color, "color");
+      double width = this.a(text, text.length(), shadow != 0);
+      return this.b(text, x - width / 2, y, color, shadow);
    }
 
    public final double b(@NotNull String var1, double var2, double var4, int var6) {
@@ -506,47 +464,33 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
    }
 
    @JvmOverloads
-   public final double d(
-      @NotNull String var1,
-      double var2,
-      double var4,
-      @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6,
-      boolean var7
-   ) {
-      short var10001 = -28701;
-      short var10002 = -3712;
-      Intrinsics.checkNotNullParameter(var1, "text");
-      var10001 = -28690;
-      var10002 = 13702;
-      Intrinsics.checkNotNullParameter(var6, "color");
-      double var8 = this.a(var7);
-      return this.b(var1, var2, var4 - var8 / 2, var6, var7);
+   public final double d(@NotNull String text, double x, double y, @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow) {
+      return this.d(text, x, y, color, shadow ? 1 : 0);
+   }
+
+   private final double d(String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, int shadow) {
+      Intrinsics.checkNotNullParameter(text, "text");
+      Intrinsics.checkNotNullParameter(color, "color");
+      double height = this.a(shadow != 0);
+      return this.b(text, x, y - height / 2, color, shadow);
    }
 
    @JvmOverloads
-   public final double e(
-      @NotNull String var1,
-      double var2,
-      double var4,
-      @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6,
-      boolean var7
-   ) {
-      boolean var10000 = f();
-      short var10002 = -28701;
-      short var10003 = -3712;
-      Intrinsics.checkNotNullParameter(var1, "text");
-      var10002 = -28690;
-      var10003 = 13702;
-      Intrinsics.checkNotNullParameter(var6, "color");
-      boolean var8 = var10000;
-      double var9 = this.a(var1, var1.length(), var7);
-      double var11 = this.a(var7);
-      double var13 = this.b(var1, var2 - var9 / 2, var4 - var11 / 2, var6, var7);
-      if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
-         d(!var8);
-      }
+   public final double e(@NotNull String text, double x, double y, @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow) {
+      return this.e(text, x, y, color, shadow ? 1 : 0);
+   }
 
-      return var13;
+   private final double e(String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, int shadow) {
+      boolean normal = f();
+      Intrinsics.checkNotNullParameter(text, "text");
+      Intrinsics.checkNotNullParameter(color, "color");
+      double width = this.a(text, text.length(), shadow != 0);
+      double height = this.a(shadow != 0);
+      double result = this.b(text, x - width / 2, y - height / 2, color, shadow);
+      if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
+         d(!normal);
+      }
+      return result;
    }
 
    public final double b(@NotNull String var1, double var2, double var4) {
@@ -634,21 +578,15 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
    }
 
    @JvmOverloads
-   public final double f(
-      @NotNull String var1,
-      double var2,
-      double var4,
-      @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var6,
-      boolean var7
-   ) {
-      short var10001 = -28701;
-      short var10002 = -3712;
-      Intrinsics.checkNotNullParameter(var1, "text");
-      var10001 = -28690;
-      var10002 = 13702;
-      Intrinsics.checkNotNullParameter(var6, "color");
-      double var8 = this.a(var1, var1.length(), var7);
-      return this.b(var1, var2 - var8, var4, var6, var7);
+   public final double f(@NotNull String text, double x, double y, @NotNull llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, boolean shadow) {
+      return this.f(text, x, y, color, shadow ? 1 : 0);
+   }
+
+   private final double f(String text, double x, double y, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color, int shadow) {
+      Intrinsics.checkNotNullParameter(text, "text");
+      Intrinsics.checkNotNullParameter(color, "color");
+      double width = this.a(text, text.length(), shadow != 0);
+      return this.b(text, x - width, y, color, shadow);
    }
 
    @JvmOverloads
@@ -678,64 +616,41 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
    }
 
    @NotNull
-   public final String a(@NotNull String var1, double var2) {
-      int var10000 = ((e()) ? 1 : 0);
-      short var10002 = -28701;
-      short var10003 = -3712;
-      Intrinsics.checkNotNullParameter(var1, "text");
-      boolean var4 = (var10000 != 0);
-      double var17;
-      var10000 = (var17 = (Double)a(this, var1, 0, false, 6, null) - var2) == 0.0 ? 0 : (var17 < 0.0 ? -1 : 1);
-      if (!var4) {
-         if (var10000 <= 0) {
-            return var1;
-         }
-
-         var10000 = var1.length();
-      }
-
-      int var5 = var10000;
-
-      while (true) {
-         if (var5 > 0) {
-            String var10001 = var1.substring(0, var5);
-            var10003 = -28692;
-            short var10004 = 32047;
-            Intrinsics.checkNotNullExpressionValue(var10001, "substring(...)");
-            var10002 = -28695;
-            var10003 = 27095;
-            double var18;
-            var10000 = (var18 = (Double)a(this, var10001 + "...", 0, false, 6, null) - var2) == 0.0 ? 0 : (var18 < 0.0 ? -1 : 1);
-            if (var4 || var4) {
-               break;
-            }
-
-            if (var10000 > 0) {
-               var5--;
-               if (!var4) {
-                  continue;
-               }
-            }
-         }
-
-         var10000 = var5;
-         break;
-      }
-
-      String var9;
-      if (var10000 > 0) {
-         String var8 = var1.substring(0, var5);
-         var10002 = -28692;
-         var10003 = 32047;
-         Intrinsics.checkNotNullExpressionValue(var8, "substring(...)");
-         short var10 = -28702;
-         var10002 = 28874;
-         var9 = var8 + "...";
+   public final String a(@NotNull String text, double limit) {
+      boolean alternate = e();
+      Intrinsics.checkNotNullParameter(text, "text");
+      double width = a(this, text, 0, false, 6, null);
+      int length;
+      if (alternate) {
+         length = width < limit ? -1 : width == limit ? 0 : 1;
       } else {
-         var9 = "";
+         if (width <= limit) {
+            return text;
+         }
+         length = text.length();
       }
 
-      return var9;
+      while (length > 0) {
+         String prefix = text.substring(0, length);
+         Intrinsics.checkNotNullExpressionValue(prefix, "substring(...)");
+         double shortened = a(this, prefix + "...", 0, false, 6, null);
+         if (alternate) {
+            if (!(shortened > limit)) {
+               return "";
+            }
+            break;
+         }
+         if (!(shortened > limit)) {
+            break;
+         }
+         length--;
+      }
+      if (length <= 0) {
+         return "";
+      }
+      String prefix = text.substring(0, length);
+      Intrinsics.checkNotNullExpressionValue(prefix, "substring(...)");
+      return prefix + "...";
    }
 
    public final double a(@NotNull String var1, double var2, double var4, double var6) {
@@ -1000,7 +915,7 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
                      label96: {
                         String var13 = var17 + " " + var12;
                         double var26;
-                        var10000 = (var26 = (Double)a(this, var13, 0, false, 6, null) - var2) == 0.0 ? 0 : (var26 < 0.0 ? -1 : 1);
+                        var10000 = (var26 = a(this, var13, 0, false, 6, null)) == var2 ? 0 : (var26 < var2 ? -1 : 1);
                         if (var4) {
                            if (var10000 <= 0) {
                               var17.append(" ").append(var12);
@@ -1060,7 +975,7 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
       var10001 = -28690;
       var10002 = 13702;
       Intrinsics.checkNotNullParameter(var6, "color");
-      return b(String.valueOf(this), Double.parseDouble(var1), var2, var4, var6, false);
+      return b(this, var1, var2, var4, var6, false, 16, null);
    }
 
    @JvmOverloads
@@ -1073,7 +988,7 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
       var10001 = -28690;
       var10002 = 13702;
       Intrinsics.checkNotNullParameter(var6, "color");
-      return c(this, var1, var2, var4, var6, false);
+      return c(this, var1, var2, var4, var6, false, 16, null);
    }
 
    @JvmOverloads
@@ -1086,7 +1001,7 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
       var10001 = -28691;
       var10002 = 13277;
       Intrinsics.checkNotNullParameter(var6, "color");
-      return d(this, var1, var2, var4, var6, false);
+      return d(this, var1, var2, var4, var6, false, 16, null);
    }
 
    @JvmOverloads
@@ -1099,7 +1014,7 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
       var10001 = -28690;
       var10002 = 13702;
       Intrinsics.checkNotNullParameter(var6, "color");
-      return e(this, var1, var2, var4, var6, false);
+      return e(this, var1, var2, var4, var6, false, 16, null);
    }
 
    @JvmOverloads
@@ -1112,7 +1027,7 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
       var10001 = -28690;
       var10002 = 13702;
       Intrinsics.checkNotNullParameter(var6, "color");
-      return f(this, var1, var2, var4, var6, false);
+      return f(this, var1, var2, var4, var6, false, 16, null);
    }
 
    @JvmOverloads
@@ -1120,7 +1035,7 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
       short var10001 = -28701;
       short var10002 = -3712;
       Intrinsics.checkNotNullParameter(var1, "text");
-      return a(this, var1, false);
+      return a(this, var1, false, 2, null);
    }
 
    @JvmOverloads
@@ -1128,17 +1043,17 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
       short var10001 = -28701;
       short var10002 = -3712;
       Intrinsics.checkNotNullParameter(var1, "text");
-      return b(String.valueOf(this), Double.parseDouble(var1), false, 2, null);
+      return b(this, var1, false, 2, null);
    }
 
    @JvmOverloads
    public final double c() {
-      return b(String.valueOf(this), false);
+      return b(this, false, 1, null);
    }
 
    @JvmOverloads
    public final int d() {
-      return c(this, false);
+      return c(this, false, 1, null);
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -1608,9 +1523,6 @@ public final class lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlI
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
       public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
          this();
       }

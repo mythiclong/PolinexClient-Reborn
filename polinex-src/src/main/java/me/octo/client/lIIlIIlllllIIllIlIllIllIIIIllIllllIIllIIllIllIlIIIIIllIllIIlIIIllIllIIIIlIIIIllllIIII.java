@@ -31,209 +31,68 @@ public final class lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlI
 
    @SubscribeEvent
    public final void a(@NotNull lIllIllIIlIIlllIIIIIlIIlIlIIIIlIIlIllIIIIIIIIIlIIIIlIIlIlllIIIIIlIIIlIIIIIllIllIlIIIl var1) {
-      Object var9 = null; // PX-FIX
-      Object var8 = null; // PX-FIX
-      String[] var10000 = llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
-      short var10002 = 774;
-      short var10003 = 10662;
+      String[] var2 = llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
       Intrinsics.checkNotNullParameter(var1, "event");
-      String[] var2 = var10000;
-      int var7 = ((IIIlIlllllllIlIlIllIlIIIlIlIlIIIIIIllllIIIlIlIlIIIlIlllllIlIIllIIllllIlIIIllllIllllll.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl
-         .ae()) ? 1 : 0);
+      boolean var3 = IIIlIlllllllIlIlIllIlIIIlIlIlIIIIIIllllIIIlIlIlIIIlIlllllIlIIllIIllllIlIIIllllIllllll.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.ae();
       if (var2 == null) {
-         if (var7 == 0) {
+         if (!var3 || !var1.n() || !(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.screen instanceof ChatScreen)) {
             return;
          }
 
-         var7 = ((var1.n()) ? 1 : 0);
-      }
-
-      if (var2 == null) {
-         if (var7 == 0) {
+         if (var1.k() != 0 && var1.k() != 1) {
             return;
          }
 
-         var7 = ((lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .screen instanceof ChatScreen) ? 1 : 0);
+         var3 = (var1.m() & 2) != 0
+            || GLFW.glfwGetKey(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.getWindow().handle(), 341) == 1
+            || GLFW.glfwGetKey(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.getWindow().handle(), 345) == 1;
       }
 
+      boolean var4 = (var1.m() & 1) != 0;
       if (var2 == null) {
-         if (var7 == 0) {
+         var4 = var4
+            || GLFW.glfwGetKey(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.getWindow().handle(), 340) == 1
+            || GLFW.glfwGetKey(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.getWindow().handle(), 344) == 1;
+      }
+
+      if (!var3 && (var2 != null || !var4)) {
+         return;
+      }
+
+      String var5 = this.a();
+      if (var5 == null) {
+         return;
+      }
+
+      var1.a(true);
+      if (var2 == null) {
+         if (var1.k() == 0) {
+            String var6 = var5;
+            if (!IIIlIlllllllIlIlIllIlIIIlIlIlIIIIIIllllIIIlIlIlIIIlIlllllIlIIllIIllllIlIIIllllIllllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.a().ae() && !var4) {
+               var6 = ChatFormatting.stripFormatting(var5);
+               if (var6 == null) {
+                  var6 = var5;
+               }
+            }
+
+            llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var6);
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Copied chat message to clipboard!");
             return;
          }
 
-         var7 = var1.k();
+         llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var5);
       }
 
-      if (var2 == null) {
-         byte var10001;
-         label124: {
-            if (var7 != 0) {
-               var8 = var1.k();
-               var10001 = 1;
-               if (var2 != null) {
-                  break label124;
-               }
-
-               if ((me.octo.client.PxTruth.truth(var8))) {
-                  return;
-               }
-            }
-
-            var8 = var1.m();
-            var10001 = 2;
-         }
-
-         var7 = ((Byte)var8) & var10001;
-      }
-
-      label118:
-      if (var2 == null) {
-         if (var7 == 0) {
-            var7 = GLFW.glfwGetKey(
-               lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                  .getWindow()
-                  .handle(),
-               341
-            );
-            if (var2 != null) {
-               break label118;
-            }
-
-            if (var7 != 1) {
-               var7 = GLFW.glfwGetKey(
-                  lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                     .getWindow()
-                     .handle(),
-                  345
-               );
-               if (var2 != null) {
-                  break label118;
-               }
-
-               if (var7 != 1) {
-                  var7 = 0;
-                  break label118;
-               }
-            }
-         }
-
-         var7 = 1;
-      }
-
-      int var3;
-      var3 = var7;
-      var9 = var1.m() & 1;
-      label107:
-      if (var2 == null) {
-         if ((me.octo.client.PxTruth.truth(var9))) {
-            var9 = GLFW.glfwGetKey(
-               lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                  .getWindow()
-                  .handle(),
-               340
-            );
-            if (var2 != null) {
-               break label107;
-            }
-
-            if ((me.octo.client.PxTruth.truth(var9))) {
-               var9 = GLFW.glfwGetKey(
-                  lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                     .getWindow()
-                     .handle(),
-                  344
-               );
-               if (var2 != null) {
-                  break label107;
-               }
-
-               if ((me.octo.client.PxTruth.truth(var9))) {
-                  var9 = 0;
-                  break label107;
-               }
-            }
-         }
-
-         var9 = 1;
-      }
-
-      int var4;
-      label96: {
-         var4 =((Integer)( var9));
-         int var10 = var3;
-         if (var2 == null) {
-            if (var3 != 0) {
-               break label96;
-            }
-
-            var10 = var4;
-         }
-
-         if (var10 == 0) {
-            return;
-         }
-      }
-
-      String var11 = this.a();
-      if (var11 != null) {
-         String var5 = var11;
-         var1.a(true);
-         if (var2 == null) {
-            if (var1.k() == 0) {
-               label84: {
-                  label83: {
-                     int var12 = ((IIIlIlllllllIlIlIllIlIIIlIlIlIIIIIIllllIIIlIlIlIIIlIlllllIlIIllIIllllIlIIIllllIllllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI
-                        .a()
-                        .ae()) ? 1 : 0);
-                     if (var2 == null) {
-                        if (var12 != 0) {
-                           break label83;
-                        }
-
-                        var12 = var4;
-                     }
-
-                     if (var12 == 0) {
-                        var10000 = ((String[])(Object)(ChatFormatting.stripFormatting(var5)));
-                        if (var10000 == null) {
-                           var10000 = ((String[])(Object)(var5));
-                        }
-                        break label84;
-                     }
-                  }
-
-                  var10000 = ((String[])(Object)(var5));
-               }
-
-               String var6 = String.valueOf(var10000);
-               short var14 = 768;
-               llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .a(var6);
-               short var16 = -19085;
-               me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c(
-                  "Copied chat message to clipboard!"
-               );
-               if (var2 == null) {
-                  return;
-               }
-            }
-
-            llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .a(var5);
-         }
-
-         short var15 = 780;
-         short var17 = -26334;
-         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c(
-            "Copied raw chat line to clipboard!"
-         );
-      }
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Copied raw chat line to clipboard!");
    }
 
    private final String a() {
+      String[] var1 = llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
       try {
-         var var1 = llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
+         if (var1 != null) {
+            return null;
+         }
+
          var var2 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.gui;
          if (var2 == null) {
             return null;
@@ -277,399 +136,84 @@ public final class lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlI
          if (var15 >= var16.size()) {
             return null;
          }
-         return this.a(var16.get(var15));
+         Object var17 = var16.get(var15);
+         Intrinsics.checkNotNullExpressionValue(var17, "get(...)");
+         return this.a(var17);
       } catch (Throwable var17) {
          return null;
       }
    }
 
    private final String a(Object param1) {
-      List var3 = java.util.Arrays.asList("content", "getContent", "text", "getText", "message", "getMessage", "string", "getString");
-      for (Object var16 : var3) {
-         String var5 = (String)var16;
+      String[] var2 = llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
+      List<String> var3 = CollectionsKt.listOf("content", "getContent", "text", "getText", "message", "getMessage", "string", "getString");
+      Object fieldOwner = param1;
+      for (String var5 : var3) {
          Method[] var8 = param1.getClass().getMethods();
          Intrinsics.checkNotNullExpressionValue(var8, "getMethods(...)");
+         if (var2 != null) {
+            fieldOwner = var8;
+            break;
+         }
+
          Method var6 = null;
-         for (int var10 = 0; var10 < var8.length; var10++) {
-            Method var13 = var8[var10];
+         for (Method var13 : var8) {
             if (Intrinsics.areEqual(var13.getName(), var5) && var13.getParameterCount() == 0) {
                var6 = var13;
                break;
             }
          }
-         if (var6 == null) {
-            continue;
-         }
-         try {
-            Object var7 = var6.invoke(param1, new Object[0]);
-            if (var7 == null) {
+
+         if (var6 != null) {
+            try {
+               Object var7 = var6.invoke(param1);
+               if (var7 == null) {
+                  continue;
+               }
+               if (var7 instanceof String) {
+                  return (String)var7;
+               }
+               if (var7 instanceof Component) {
+                  return ((Component)var7).getString();
+               }
+               if (var7 instanceof FormattedCharSequence) {
+                  return this.a((FormattedCharSequence)var7);
+               }
+               return var7.toString();
+            } catch (Exception var9) {
                continue;
             }
-            if (var7 instanceof String) {
-               return (String)var7;
-            }
-            if (var7 instanceof Component) {
-               return ((Component)var7).getString();
-            }
-            if (var7 instanceof FormattedCharSequence) {
-               return this.a((FormattedCharSequence)var7);
-            }
-            return var7.toString();
-         } catch (Exception var9) {
-            continue;
          }
       }
-      Field[] var4 = param1.getClass().getDeclaredFields();
+
+      Field[] var4 = fieldOwner.getClass().getDeclaredFields();
       Intrinsics.checkNotNullExpressionValue(var4, "getDeclaredFields(...)");
-      for (int var5i = 0; var5i < var4.length; var5i++) {
-         Field var7f = var4[var5i];
+      for (Field var7 : var4) {
          try {
-            var7f.setAccessible(true);
-            Object var8f = var7f.get(param1);
-            if (var8f == null) {
+            var7.setAccessible(true);
+            if (var2 != null) {
+               break;
+            }
+            Object var8 = var7.get(param1);
+            if (var8 instanceof String) {
+               return (String)var8;
+            }
+            if (var8 instanceof Component) {
+               return ((Component)var8).getString();
+            }
+            if (var8 instanceof FormattedCharSequence) {
+               return this.a((FormattedCharSequence)var8);
+            }
+            if (var8 instanceof Style) {
                continue;
             }
-            if (var8f instanceof String) {
-               return (String)var8f;
+         } catch (Exception var9) {
+            if (var2 != null) {
+               break;
             }
-            if (var8f instanceof Component) {
-               return ((Component)var8f).getString();
-            }
-            if (var8f instanceof FormattedCharSequence) {
-               return this.a((FormattedCharSequence)var8f);
-            }
-         } catch (Exception var10f) {
-            continue;
          }
       }
       return param1.toString();
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: bipush 8
-      // 002: anewarray 89
-      // 005: astore 4
-      // 007: invokestatic me/octo/client/IIIlIlllllllIlIlIllIlIIIlIlIlIIIIIIllllIIIlIlIlIIIlIlllllIlIIllIIllllIlIIIllllIllllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b ()[Ljava/lang/String;
-      // 00a: aload 4
-      // 00c: bipush 0
-      // 00d: sipush 770
-      // 010: sipush 6496
-      // 013: pop2
-      // 014: ldc "content"
-      // 016: aastore
-      // 017: aload 4
-      // 019: bipush 1
-      // 01a: sipush 772
-      // 01d: sipush -17078
-      // 020: pop2
-      // 021: ldc "getContent"
-      // 023: aastore
-      // 024: aload 4
-      // 026: bipush 2
-      // 027: sipush 773
-      // 02a: sipush -7388
-      // 02d: pop2
-      // 02e: ldc "text"
-      // 030: aastore
-      // 031: aload 4
-      // 033: bipush 3
-      // 034: sipush 776
-      // 037: sipush 15394
-      // 03a: pop2
-      // 03b: ldc "getText"
-      // 03d: aastore
-      // 03e: aload 4
-      // 040: bipush 4
-      // 041: sipush 775
-      // 044: sipush -27270
-      // 047: pop2
-      // 048: ldc "message"
-      // 04a: aastore
-      // 04b: astore 2
-      // 04c: aload 4
-      // 04e: bipush 5
-      // 04f: sipush 781
-      // 052: sipush 32074
-      // 055: pop2
-      // 056: ldc "getMessage"
-      // 058: aastore
-      // 059: aload 4
-      // 05b: bipush 6
-      // 05d: sipush 778
-      // 060: sipush -3791
-      // 063: pop2
-      // 064: ldc "string"
-      // 066: aastore
-      // 067: aload 4
-      // 069: bipush 7
-      // 06b: sipush 769
-      // 06e: sipush -14841
-      // 071: pop2
-      // 072: ldc "getString"
-      // 074: aastore
-      // 075: aload 4
-      // 077: invokestatic kotlin/collections/CollectionsKt.listOf ([Ljava/lang/Object;)Ljava/util/List;
-      // 07a: astore 3
-      // 07b: aload 3
-      // 07c: invokeinterface java/util/List.iterator ()Ljava/util/Iterator; 1
-      // 081: astore 4
-      // 083: aload 4
-      // 085: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 08a: ifeq 1d1
-      // 08d: aload 4
-      // 08f: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 094: checkcast java/lang/String
-      // 097: astore 5
-      // 099: aload 1
-      // 09a: invokevirtual java/lang/Object.getClass ()Ljava/lang/Class;
-      // 09d: invokevirtual java/lang/Class.getMethods ()[Ljava/lang/reflect/Method;
-      // 0a0: dup
-      // 0a1: sipush 783
-      // 0a4: sipush 5982
-      // 0a7: pop2
-      // 0a8: ldc_w "getMethods(...)"
-      // 0ab: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 0ae: checkcast [Ljava/lang/Object;
-      // 0b1: astore 8
-      // 0b3: bipush 0
-      // 0b4: istore 9
-      // 0b6: bipush 0
-      // 0b7: istore 10
-      // 0b9: aload 8
-      // 0bb: aload 2
-      // 0bc: ifnonnull 1d2
-      // 0bf: arraylength
-      // 0c0: istore 11
-      // 0c2: iload 10
-      // 0c4: iload 11
-      // 0c6: if_icmpge 128
-      // 0c9: aload 8
-      // 0cb: iload 10
-      // 0cd: aaload
-      // 0ce: astore 12
-      // 0d0: aload 12
-      // 0d2: checkcast java/lang/reflect/Method
-      // 0d5: astore 13
-      // 0d7: bipush 0
-      // 0d8: istore 14
-      // 0da: aload 13
-      // 0dc: invokevirtual java/lang/reflect/Method.getName ()Ljava/lang/String;
-      // 0df: aload 5
-      // 0e1: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 0e4: aload 2
-      // 0e5: ifnonnull 08a
-      // 0e8: aload 2
-      // 0e9: ifnonnull 102
-      // 0ec: ifeq 114
-      // 0ef: goto 0f6
-      // 0f2: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0f5: athrow
-      // 0f6: aload 13
-      // 0f8: invokevirtual java/lang/reflect/Method.getParameterCount ()I
-      // 0fb: goto 102
-      // 0fe: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 101: athrow
-      // 102: aload 2
-      // 103: ifnonnull 111
-      // 106: ifne 114
-      // 109: goto 110
-      // 10c: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 10f: athrow
-      // 110: bipush 1
-      // 111: goto 115
-      // 114: bipush 0
-      // 115: ifeq 121
-      // 118: aload 12
-      // 11a: goto 129
-      // 11d: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 120: athrow
-      // 121: iinc 10 1
-      // 124: aload 2
-      // 125: ifnull 0c2
-      // 128: aconst_null
-      // 129: checkcast java/lang/reflect/Method
-      // 12c: dup
-      // 12d: ifnonnull 138
-      // 130: pop
-      // 131: goto 083
-      // 134: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 137: athrow
-      // 138: astore 6
-      // 13a: nop
-      // 13b: aload 2
-      // 13c: ifnonnull 15c
-      // 13f: aload 6
-      // 141: aload 1
-      // 142: bipush 0
-      // 143: anewarray 4
-      // 146: invokevirtual java/lang/reflect/Method.invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-      // 149: dup
-      // 14a: ifnonnull 15f
-      // 14d: goto 154
-      // 150: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 153: athrow
-      // 154: pop
-      // 155: goto 15c
-      // 158: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 15b: athrow
-      // 15c: goto 083
-      // 15f: astore 7
-      // 161: aload 7
-      // 163: astore 8
-      // 165: aload 8
-      // 167: instanceof java/lang/String
-      // 16a: aload 2
-      // 16b: ifnonnull 187
-      // 16e: ifeq 182
-      // 171: goto 178
-      // 174: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 177: athrow
-      // 178: aload 7
-      // 17a: checkcast java/lang/String
-      // 17d: areturn
-      // 17e: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 181: athrow
-      // 182: aload 8
-      // 184: instanceof net/minecraft/network/chat/Component
-      // 187: aload 2
-      // 188: ifnonnull 1b4
-      // 18b: ifeq 1a4
-      // 18e: goto 195
-      // 191: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 194: athrow
-      // 195: aload 7
-      // 197: checkcast net/minecraft/network/chat/Component
-      // 19a: invokeinterface net/minecraft/network/chat/Component.getString ()Ljava/lang/String; 1
-      // 19f: areturn
-      // 1a0: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1a3: athrow
-      // 1a4: aload 8
-      // 1a6: aload 2
-      // 1a7: ifnonnull 1c7
-      // 1aa: instanceof net/minecraft/util/FormattedCharSequence
-      // 1ad: goto 1b4
-      // 1b0: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1b3: athrow
-      // 1b4: ifeq 1c5
-      // 1b7: aload 0
-      // 1b8: aload 7
-      // 1ba: checkcast net/minecraft/util/FormattedCharSequence
-      // 1bd: invokespecial me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Lnet/minecraft/util/FormattedCharSequence;)Ljava/lang/String;
-      // 1c0: areturn
-      // 1c1: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1c4: athrow
-      // 1c5: aload 7
-      // 1c7: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-      // 1ca: areturn
-      // 1cb: astore 7
-      // 1cd: aload 2
-      // 1ce: ifnull 083
-      // 1d1: aload 1
-      // 1d2: invokevirtual java/lang/Object.getClass ()Ljava/lang/Class;
-      // 1d5: invokevirtual java/lang/Class.getDeclaredFields ()[Ljava/lang/reflect/Field;
-      // 1d8: dup
-      // 1d9: sipush 782
-      // 1dc: sipush 20816
-      // 1df: pop2
-      // 1e0: ldc_w "getDeclaredFields(...)"
-      // 1e3: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 1e6: astore 4
-      // 1e8: bipush 0
-      // 1e9: istore 5
-      // 1eb: aload 4
-      // 1ed: arraylength
-      // 1ee: istore 6
-      // 1f0: iload 5
-      // 1f2: iload 6
-      // 1f4: if_icmpge 2aa
-      // 1f7: aload 4
-      // 1f9: iload 5
-      // 1fb: aaload
-      // 1fc: astore 7
-      // 1fe: nop
-      // 1ff: aload 7
-      // 201: bipush 1
-      // 202: invokevirtual java/lang/reflect/Field.setAccessible (Z)V
-      // 205: aload 2
-      // 206: ifnonnull 22d
-      // 209: aload 7
-      // 20b: aload 1
-      // 20c: invokevirtual java/lang/reflect/Field.get (Ljava/lang/Object;)Ljava/lang/Object;
-      // 20f: aload 2
-      // 210: ifnonnull 2ab
-      // 213: goto 21a
-      // 216: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 219: athrow
-      // 21a: dup
-      // 21b: ifnonnull 230
-      // 21e: goto 225
-      // 221: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 224: athrow
-      // 225: pop
-      // 226: goto 22d
-      // 229: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 22c: athrow
-      // 22d: goto 2a3
-      // 230: astore 8
-      // 232: aload 8
-      // 234: astore 9
-      // 236: aload 9
-      // 238: instanceof java/lang/String
-      // 23b: aload 2
-      // 23c: ifnonnull 258
-      // 23f: ifeq 253
-      // 242: goto 249
-      // 245: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 248: athrow
-      // 249: aload 8
-      // 24b: checkcast java/lang/String
-      // 24e: areturn
-      // 24f: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 252: athrow
-      // 253: aload 9
-      // 255: instanceof net/minecraft/network/chat/Component
-      // 258: aload 2
-      // 259: ifnonnull 27a
-      // 25c: ifeq 275
-      // 25f: goto 266
-      // 262: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 265: athrow
-      // 266: aload 8
-      // 268: checkcast net/minecraft/network/chat/Component
-      // 26b: invokeinterface net/minecraft/network/chat/Component.getString ()Ljava/lang/String; 1
-      // 270: areturn
-      // 271: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 274: athrow
-      // 275: aload 9
-      // 277: instanceof net/minecraft/util/FormattedCharSequence
-      // 27a: aload 2
-      // 27b: ifnonnull 29b
-      // 27e: ifeq 296
-      // 281: goto 288
-      // 284: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 287: athrow
-      // 288: aload 0
-      // 289: aload 8
-      // 28b: checkcast net/minecraft/util/FormattedCharSequence
-      // 28e: invokespecial me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Lnet/minecraft/util/FormattedCharSequence;)Ljava/lang/String;
-      // 291: areturn
-      // 292: invokestatic me/octo/client/lIIlIIlllllIIllIlIllIllIIIIllIllllIIllIIllIllIlIIIIIllIllIIlIIIllIllIIIIlIIIIllllIIII.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 295: athrow
-      // 296: aload 9
-      // 298: instanceof net/minecraft/network/chat/Style
-      // 29b: ifeq 2a3
-      // 29e: goto 2a3
-      // 2a1: astore 8
-      // 2a3: iinc 5 1
-      // 2a6: aload 2
-      // 2a7: ifnull 1f0
-      // 2aa: aload 1
-      // 2ab: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-      // 2ae: areturn
    }
 
    private final String a(FormattedCharSequence var1) {

@@ -13,7 +13,6 @@ import org.lwjgl.opengl.GL20;
 import org.lwjgl.opengl.GL30;
 
 public final class llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII {
-    public static <T> T a(Object... args) { return null; } // PX-FIX ovld-var
    @NotNull
    public static llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private static boolean lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
@@ -34,74 +33,35 @@ public final class llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIl
 
    @JvmStatic
    @JvmOverloads
-   public static final boolean a(@NotNull String var0, boolean var1) { int[] var2 = null; // PX-FIX hoist
-        
-      int[] var10000 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
-      short var10002 = 21859;
-      short var10003 = 22391;
+   public static final boolean a(@NotNull String var0, boolean var1) {
+      int[] var2 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
       Intrinsics.checkNotNullParameter(var0, "operation");
-       var2 = var10000;
       int var3 = GL11.glGetError();
-      int var6 = var3;
-      if (var2 != null) {
-         if (var3 != 0) {
-            int var7 =(( var1) ? 1 : 0);
-            if (var2 != null) {
-               if (!var1) {
-                  if (var2 == null) {
-                     return lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-                  }
-
-                  if (!lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
-                     return true;
-                  }
-               }
-
-               var7 = var3;
-            }
-
-            String var4 = a(var7);
-            int var9 = var0.length();
-            if (var2 != null) {
-               var9 = var9 > 0 ? 1 : 0;
-            }
-
-            String var10;
-            if (var9 != 0) {
-               var10002 = 21869;
-               var10003 = -12805;
-               var10003 = 21858;
-               short var10004 = 3842;
-               var10 = "GL Error " + var4 + " during " + var0;
-            } else {
-               short var10001 = 21877;
-               var10002 = -17070;
-               var10 = "GL Error " + var4;
-            }
-
-            String var5 = var10;
-            lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c(var5);
-            return true;
-         }
-
-         var6 = 0;
+      if (var2 == null) {
+         return (var3 & 1) != 0;
       }
-
-      return (var6 != 0);
+      if (var3 == 0) {
+         return false;
+      }
+      if (!var1 || lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+         String var4 = a(var3);
+         String var5 = var0.length() > 0 ? "GL Error " + var4 + " during " + var0 : "GL Error " + var4;
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c(var5);
+      }
+      return true;
    }
 
-   public static boolean a(@NotNull String var0, boolean var1, int var2, Object var3) {
+   public static boolean a(String var0, boolean var1, int var2, Object var3) {
       int[] var4 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
-      if (var4 != null) {
-         if ((var2 & 1) != 0) {
-            var0 = "";
-         }
-
-         if ((var2 & 2) != 0) {
-            var1 = false;
-         }
+      if (var4 == null) {
+         return (var2 & 1) != 0;
       }
-
+      if ((var2 & 1) != 0) {
+         var0 = "";
+      }
+      if ((var2 & 2) != 0) {
+         var1 = false;
+      }
       return a(var0, var1);
    }
 
@@ -262,74 +222,49 @@ public final class llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIl
    }
 
    @JvmStatic
-   public static final boolean c(int var0) { int var2 = 0; // PX-FIX hoist
-        
-      String var6 = null; // PX-FIX
-      int[] var10000 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
-       var2 = GL30.glCheckFramebufferStatus(36160);
-      int[] var1 = var10000;
-      int var4 = var2;
-      if (var1 != null) {
-         if (var2 != 36053) {
-            label18: {
-               int var5 = var0;
-               if (var1 != null) {
-                  if (var0 < 0) {
-                     var6 = "";
-                     break label18;
-                  }
-
-                  var5 = var0;
-               }
-
-               short var10001 = 21873;
-               short var10002 = 3388;
-               var6 = " (FBO " + var5 + ")";
-            }
-
-            String var3 = var6;
-            String var7 = b(var2);
-            short var8 = 21871;
-            short var10003 = -31909;
-            var10003 = 21881;
-            short var10004 = 3992;
-            lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("Framebuffer incomplete" + var3 + ": " + var7);
-            return false;
-         }
-
-         var4 = 1;
+   public static final boolean c(int var0) {
+      int[] var1 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+      int var2 = GL30.glCheckFramebufferStatus(36160);
+      if (var1 == null) {
+         return (var2 & 1) != 0;
       }
-
-      return (var4 != 0);
+      if (var2 == 36053) {
+         return true;
+      }
+      String var3 = var0 < 0 ? "" : " (FBO " + var0 + ")";
+      lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("Framebuffer incomplete" + var3 + ": " + b(var2));
+      return false;
    }
 
    public static boolean a(int var0, int var1, Object var2) {
       int[] var3 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
-      if (var3 != null) {
-         if ((var1 & 1) != 0) {
-            var0 = -1;
-         }
+      if (var3 == null) {
+         return (var1 & 1) != 0;
       }
-
+      if ((var1 & 1) != 0) {
+         var0 = -1;
+      }
       return c(var0);
    }
 
    @JvmStatic
    @JvmOverloads
    @NotNull
-   public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid a(
+   public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(
       boolean var0, boolean var1
    ) {
-      return llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+      return llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .a(var0, var1);
    }
 
    @NotNull
-   public static llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid a(
+   public static llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(
       boolean var0, boolean var1, int var2, Object var3
    ) {
       int[] var4 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
-      if (var4 != null) {
+      if (var4 == null) {
+         var0 = (var2 & 1) != 0;
+      } else {
          if ((var2 & 1) != 0) {
             var0 = true;
          }
@@ -387,14 +322,13 @@ public final class llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIl
    }
 
    @JvmStatic
-   public static final void a(@NotNull Function0<Unit> var0) { llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid var2 = null; // PX-FIX hoist
+   public static final void a(@NotNull Function0<Unit> var0) { llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var2 = null; // PX-FIX hoist
         
       short var10001 = 21879;
       short var10002 = -24916;
       Intrinsics.checkNotNullParameter(var0, "block");
       boolean var1 = false;
-       var2 = a(
-         false, false);
+       var2 = a(false, false, 3, null);
 
       try {
          var0.invoke();
@@ -419,7 +353,7 @@ public final class llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIl
        var2 = var10000;
       b();
       var1.invoke();
-      boolean var4 = a(var0, false);
+      boolean var4 = a(var0, false, 2, null);
       if (var2 != null) {
          var4 = !var4;
       }
@@ -433,29 +367,29 @@ public final class llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIl
       short var10001 = 21883;
       short var10002 = -769;
       Intrinsics.checkNotNullParameter(var0, "operation");
-      return a(var0, false);
+      return a(var0, false, 2, null);
    }
 
    @JvmStatic
    @JvmOverloads
    public static final boolean d() {
-      return a(null, false);
+      return a(null, false, 3, null);
    }
 
    @JvmStatic
    @JvmOverloads
    @NotNull
-   public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid b(
+   public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll b(
       boolean var0
    ) {
-      return a(var0, false);
+      return a(var0, false, 2, null);
    }
 
    @JvmStatic
    @JvmOverloads
    @NotNull
-   public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid e() {
-      return a(false, false);
+   public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll e() {
+      return a(false, false, 3, null);
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -857,10 +791,10 @@ public final class llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIl
       return b[var2];
    }
 
-   public static final class PXEvMid {
+   public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
         // PX-RESTORE X1: jar row50 = ...$llIIllll(85) synthetic Kotlin default-args ctor
         // jar descriptor ([IIIII[FIIIZZZZZIZZLkotlin/jvm/internal/DefaultConstructorMarker;)V
-        public PXEvMid(
+        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
            int[] var1, int var2, int var3, int var4, int var5, float[] var6, int var7, int var8, int var9,
            boolean var10, boolean var11, boolean var12, boolean var13, boolean var14, int var15, boolean var16,
            boolean var17, DefaultConstructorMarker var18
@@ -869,7 +803,7 @@ public final class llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIl
         }
 
       @NotNull
-      public static llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      public static llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       @NotNull
       private final int[] lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       private final int IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
@@ -891,7 +825,7 @@ public final class llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIl
       private final boolean IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl;
       private static String a;
 
-      private PXEvMid(
+      private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
          int[] var1,
          int var2,
          int var3,
@@ -972,7 +906,7 @@ try {
       org.lwjgl.opengl.GL11.glReadBuffer(this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll);
       org.lwjgl.opengl.GL11.glDrawBuffer(this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII);
    }
-   org.lwjgl.opengl.GL20.glUseProgram(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
+   org.lwjgl.opengl.GL20.glUseProgram(var1 == null ? (this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl ? 1 : 0) : this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI);
 } catch (Exception var2) {
    me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c(a + var2.getMessage());
 }
@@ -981,7 +915,7 @@ try {
       @JvmStatic
       @JvmOverloads
       @NotNull
-      public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid a(
+      public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(
          boolean var0, boolean var1
       ) {
          return IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var0, var1);
@@ -990,7 +924,7 @@ try {
       @JvmStatic
       @JvmOverloads
       @NotNull
-      public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid a(
+      public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(
          boolean var0
       ) {
          return IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var0);
@@ -999,7 +933,7 @@ try {
       @JvmStatic
       @JvmOverloads
       @NotNull
-      public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid b() {
+      public static final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll b() {
          return IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
       }
 
@@ -1026,7 +960,7 @@ try {
                String var9 = new String(var10003).intern();
                byte var4 = -1;
                a = var9;
-               IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI((kotlin.jvm.internal.DefaultConstructorMarker) null);
+               IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI((kotlin.jvm.internal.DefaultConstructorMarker) null);
                break pxClinit;
             }
 
@@ -1055,7 +989,7 @@ try {
                   String var8 = new String(var10002).intern();
                   byte var3 = -1;
                   a = var8;
-                  IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI((kotlin.jvm.internal.DefaultConstructorMarker) null);
+                  IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI((kotlin.jvm.internal.DefaultConstructorMarker) null);
                   break pxClinit;
                }
 
@@ -1074,30 +1008,34 @@ try {
       public static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI {
         // PX-RESTORE X1: jar row51 = ...$llIIllll(85)$IllllIIlll(85); ctor from DefaultConstructorMarker
         public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(DefaultConstructorMarker var1) {
+           this();
         }
 
         private IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI() {
         }
 
         // PX-RESTORE X1: jar row51 static $default for a(ZZ) - mask bit1 -> var1, bit2 -> var2 (Kotlin defaults true)
-        public static llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid a(
+        public static llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(
            IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var0, boolean var1, boolean var2, int var3, Object var4
         ) {
-           if ((var3 & 1) != 0) {
-              var1 = true;
+           int[] var5 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+           if (var5 == null) {
+              var2 = (var3 & 1) != 0;
+           } else {
+              if ((var3 & 1) != 0) {
+                 var1 = true;
+              }
+              if ((var3 & 2) != 0) {
+                 var2 = true;
+              }
            }
-
-           if ((var3 & 2) != 0) {
-              var2 = true;
-           }
-
            return var0.a(var1, var2);
         }
 
          @JvmStatic
          @JvmOverloads
          @NotNull
-         public final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid a(
+         public final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(
             boolean var1, boolean var2
          ) {
             int[] var10000 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
@@ -1143,13 +1081,13 @@ try {
             boolean var16 = var23;
             int var24 =(( var2) ? 1 : 0);
             if (var3 != null) {
-               var24 = !var2 ? GL11.glGetInteger(34229) : 0;
+               var24 = var2 ? GL11.glGetInteger(34229) : 0;
             }
 
             int var17 = var24;
             float[] var18 = new float[4];
             GL11.glGetFloatv(3106, var18);
-            llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid var25 = new llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid(
+            llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var25 = new llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
                var4, var5, var6, var7, var8, var18, var9, var10, var11, var12, var13, var14, var15, var16, var17, var1, (boolean)var2, null
             );
             if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
@@ -1162,17 +1100,17 @@ try {
          @JvmStatic
          @JvmOverloads
          @NotNull
-         public final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid a(
+         public final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(
             boolean var1
          ) {
-            return a(var1, true);
+            return a(this, var1, false, 2, null);
          }
 
          @JvmStatic
          @JvmOverloads
          @NotNull
-         public final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.PXEvMid a() {
-            return a(true, true);
+         public final llIIlIIIIIIIIlIIlllIlllIIllIIIlIIlllIllllllIIlllllIIIIllIIIIllIlllIIIllIIIIIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a() {
+            return a(this, false, false, 3, null);
          }
       }
    }

@@ -84,34 +84,25 @@ public final class IllllIllIllllIlllllIlIlIlllIIIIIllllllIIlllIlIIIlIlIIlIIIlIll
 
    public static Pair<Vector3f, Vector3f> a(@NotNull Vec3 var0, @NotNull Vec3 var1, Vec3 var2, int var3, Object var4) {
       if ((var3 & 4) != 0) {
-         var2 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .gameRenderer
-            .getMainCamera()
-            .position();
+         var2 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.gameRenderer.getMainCamera().position();
+         Intrinsics.checkNotNullExpressionValue(var2, "position(...)");
       }
-
       return a(var0, var1, var2);
    }
 
    public static Vector3f a(@NotNull Vec3 var0, Vec3 var1, int var2, Object var3) {
       if ((var2 & 2) != 0) {
-         var1 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .gameRenderer
-            .getMainCamera()
-            .position();
+         var1 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.gameRenderer.getMainCamera().position();
+         Intrinsics.checkNotNullExpressionValue(var1, "position(...)");
       }
-
       return a(var0, var1);
    }
 
    public static lllIlIIIIlllIlIIIIIIIllIIllIllIlllIIlIllIllIllIIlIlIlIIlllIlIIIllIIIlIlIIIIIIllllIIII b(@NotNull Vec3 var0, Vec3 var1, int var2, Object var3) {
       if ((var2 & 2) != 0) {
-         var1 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .gameRenderer
-            .getMainCamera()
-            .position();
+         var1 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.gameRenderer.getMainCamera().position();
+         Intrinsics.checkNotNullExpressionValue(var1, "position(...)");
       }
-
       return b(var0, var1);
    }
 
@@ -379,7 +370,7 @@ public final class IllllIllIllllIlllllIlIlIlllIIIIIllllllIIlllIlIIIlIlIIlIIIlIll
       short var10001 = 10230;
       short var10002 = -7030;
       Intrinsics.checkNotNullParameter(var0, "pos");
-      return a(var0, null);
+      return a(var0, null, 2, null);
    }
 
    @JvmStatic
@@ -402,98 +393,36 @@ public final class IllllIllIllllIlllllIlIlIlllIIIIIllllllIIlllIlIIIlIlIIlIIIlIll
       short var10001 = 10230;
       short var10002 = -7030;
       Intrinsics.checkNotNullParameter(var0, "pos");
-      return b(var0, null);
+      return b(var0, null, 2, null);
    }
 
-   private static final boolean a(float var0, FloatRef var1, FloatRef var2, float var3, float var4) { int var10 = 0; // PX-FIX hoist
-        
-      Object var10000 = null; // PX-FIX
-      String[] var5;
-      float var8;
-      float var10001;
-      label66: {
-         var5 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.b();
-         float var12;
-         var10000 = (var12 = var3 - -var0) == 0.0F ? 0 : (var12 < 0.0F ? -1 : 1);
-         label62:
-         if (var5 == null) {
-            if ((me.octo.client.PxTruth.truth(var10000))) {
-               float var13;
-               var10000 = (var13 = var4 - -var0) == 0.0F ? 0 : (var13 < 0.0F ? -1 : 1);
-               if (var5 != null) {
-                  break label62;
-               }
-
-               if ((me.octo.client.PxTruth.truth(var10000))) {
-                  return true;
-               }
-            }
-
-            var8 = var3;
-            var10001 = -var0;
-            if (var5 != null) {
-               break label66;
-            }
-
-            float var14;
-            var10000 = (var14 = var3 - var10001) == 0.0F ? 0 : (var14 < 0.0F ? -1 : 1);
-         }
-
-         if ((me.octo.client.PxTruth.truth(var10000))) {
-            var8 = var4;
-            var10001 = -var0;
-            if (var5 != null) {
-               break label66;
-            }
-
-            if (var4 < var10001) {
-               return false;
-            }
-         }
-
-         var8 = var4;
-         var10001 = var3;
+   private static final boolean a(float var0, FloatRef var1, FloatRef var2, float var3, float var4) {
+      String[] var5 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.b();
+      if (var5 != null) {
+         float var6 = var4 - (var3 >= -var0 ? var3 : -var0);
+         float var7 = Math.abs(var6) / var0;
+         var2.element = Math.min(var2.element, var7);
+         return var1.element != var2.element;
       }
 
-      float var6 = var8 - var10001;
-      var8 = Math.abs(var6);
-      var10001 = var0;
-      if (var5 == null) {
-         if (var8 < var0) {
-            return false;
-         }
-
-         var8 = -var3;
-         var10001 = var6;
+      if (var3 >= -var0 && var4 >= -var0) {
+         return true;
+      }
+      if (var3 < -var0 && var4 < -var0) {
+         return false;
       }
 
-      label46: {
-         float var7;
-         label45: {
-            var7 = var8 / var10001;
-            if (var5 == null) {
-               if (!(var3 < -var0)) {
-                  break label45;
-               }
-
-               var1.element = Math.max(var1.element, var7);
-            }
-
-            if (var5 == null) {
-               break label46;
-            }
-         }
-
+      float var6 = var4 - var3;
+      if (Math.abs(var6) < var0) {
+         return false;
+      }
+      float var7 = -var3 / var6;
+      if (var3 < -var0) {
+         var1.element = Math.max(var1.element, var7);
+      } else {
          var2.element = Math.min(var2.element, var7);
       }
-
-      float var15;
-       var10 = (var15 = var1.element - var2.element) == 0.0F ? 0 : (var15 < 0.0F ? -1 : 1);
-      if (var5 == null) {
-         var10 = var10 <= 0 ? 1 : 0;
-      }
-
-      return (var10 != 0);
+      return var1.element <= var2.element;
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code

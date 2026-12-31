@@ -22,86 +22,27 @@ public final class lIllIllIIlIIlllIIIIIlIIlIlIIIIlIIlIllIIIIIIIIIlIIIIlIIlIlllII
 
    @Override
    public void a(float var1, float var2, float var3, float var4) {
-      Object var13 = null; // PX-FIX
-      Object var11 = null; // PX-FIX
-      int var5;
-      float var6;
-      float var12;
-      label58: {
-         int var10000 = IIIIIIIIIIllllIlIIllIlllllIIIlIlIlIllllIIIIllIlIIlllIlllllIlIIIIlIIIIIllllIIIlIlIlllI.e();
-         var6 = RangesKt.coerceIn(var2, -89.9F, 89.9F);
-         var5 = var10000;
-         float var14;
-         int var10 = (var14 = Math.abs(var6) - 87.5F) == 0.0F ? 0 : (var14 < 0.0F ? -1 : 1);
-         if (var5 != 0) {
-            if (var10 <= 0) {
-               var12 = var1;
-               break label58;
-            }
-
-            var10 = ((this.a().h()) ? 1 : 0);
-         }
-
-         label49: {
-            label48: {
-               if (var5 != 0) {
-                  if (var10 == 0) {
-                     break label48;
-                  }
-
-                  var11 = this.a();
-                  if (var5 == 0) {
-                     break label49;
-                  }
-
-                  var10 = ((me.octo.client.PXDyn)var11).i();
-               }
-
-               if (var10 == 0) {
-                  var11 = this.a();
-                  break label49;
-               }
-            }
-
-            var12 = var3;
-            break label58;
-         }
-
-         var12 = ((me.octo.client.PXDyn)var11).l();
-      }
-
+      int var5 = IIIIIIIIIIllllIlIIllIlllllIIIlIlIlIllllIIIIllIlIIlllIlllllIlIIIIlIIIIIllllIIIlIlIlllI.e();
+      float var6 = RangesKt.coerceIn(var2, -89.9F, 89.9F);
       float var7;
-      var7 = var12;
-      var13 = this.a();
-      label36:
-      if (var5 != 0) {
-         if (((me.octo.client.PXDyn)var13).h()) {
-            var13 = this.a();
-            if (var5 == 0) {
-               break label36;
-            }
-
-            if (!(Boolean)((me.octo.client.PXDyn)var13).i()) {
-               float var8 = Math.abs(
-                  lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                     .c(var7 - this.a().l())
-               );
-               float var9 = Math.abs(var6 - this.a().m());
-               if (var5 == 0) {
-                  return;
-               }
-
-               if (var8 + var9 < 1.5F) {
-                  this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.b(var7, var6);
-                  return;
-               }
-            }
-         }
-
-         var13 = this.a();
+      if (var5 == 0) {
+         var7 = Math.abs(var6) == 87.5F ? this.a().l() : var3;
+      } else if (Math.abs(var6) > 87.5F) {
+         var7 = this.a().h() && !this.a().i() ? this.a().l() : var3;
+      } else {
+         var7 = var1;
       }
 
-      ((me.octo.client.PXDyn)var13).a(var3, var4, var7, var6, this);
+      if (var5 != 0 && this.a().h() && !this.a().i()) {
+         float var8 = Math.abs(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(var7 - this.a().l()));
+         float var9 = Math.abs(var6 - this.a().m());
+         if (var8 + var9 < 1.5F) {
+            this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.b(var7, var6);
+            return;
+         }
+      }
+
+      this.a().a(var3, var4, var7, var6, this);
    }
 
    @Override

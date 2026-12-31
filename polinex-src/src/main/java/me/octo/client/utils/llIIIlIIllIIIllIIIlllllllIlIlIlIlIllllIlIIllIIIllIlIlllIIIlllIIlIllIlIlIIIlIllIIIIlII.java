@@ -33,7 +33,6 @@ import org.jetbrains.annotations.Nullable;
 
 public final class llIIIlIIllIIIllIIIlllllllIlIlIlIlIllllIlIIllIIIllIlIlllIIIlllIIlIllIlIlIIIlIllIIIIlII {
     public static <T> T withStyle(Object... args) { return null; } // PX-FIX ovld-var
-   public static me.octo.client.PXDyn var13 = null; // PX-FIX missing field v2
    
    @NotNull
    public static llIIIlIIllIIIllIIIlllllllIlIlIlIlIllllIlIIllIIIllIlIlllIIIlllIIlIllIlIlIIIlIllIIIIlII IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -91,7 +90,7 @@ public final class llIIIlIIllIIIllIIIlllllllIlIlIlIlIllllIlIIllIIIllIlIlllIIIlll
          var4 = var3;
       }
 
-      var4.execute(null);
+      var4.execute(() -> b(var1));
    }
 
    @JvmStatic
@@ -3337,104 +3336,38 @@ public final class llIIIlIIllIIIllIIIlllllllIlIlIlIlIllllIlIIllIIIllIlIlllIIIlll
    }
 
    private final String d(String var1) {
-      boolean var2;
-      int var11;
-      label54: {
-         label57: {
-            var2 = IllIIIIIIIllIlIlIllIlIlllllllIlIIlIllIlIlIIIIlIlIllllIIIIIllIllIIlIIIllllIIlllllIIllI.i();
-            CharSequence var3 = var1;
-            CharSequence var10000 = var3;
-            if (var2) {
-               if (var3 == null) {
-                  break label57;
-               }
-
-               var10000 = var3;
-            }
-
-            var11 = var10000.length();
-            if (!var2) {
-               break label54;
-            }
-
-            if (var11 != 0) {
-               var11 = 0;
-               break label54;
-            }
-         }
-
-         var11 = 1;
+      boolean var2 = IllIIIIIIIllIlIlIllIlIlllllllIlIIlIllIlIlIIIIlIlIllllIIIIIllIllIIlIIIllllIIlllllIIllI.i();
+      CharSequence var3 = var1;
+      if (var2 && var3 == null) {
+         return "§f";
+      }
+      int length = var3.length();
+      if (var2 ? length == 0 : length != 0) {
+         return "§f";
       }
 
-      label34:
-      if (var11 == 0) {
-         String var20;
-         label59: {
-            short var10001 = 25999;
-            short var10002 = 3951;
-            boolean var12 = Intrinsics.areEqual(var1, "null");
-            if (var2) {
-               if (var12) {
-                  break label34;
-               }
-
-               var13 = ((me.octo.client.PXDyn)(Object)(Object)(var1));
-               var20 = "#";
-               if (!var2) {
-                  break label59;
-               }
-
-               var12 = StringsKt.startsWith(var1, "#", false);
-            }
-
-            if (!var12) {
-               return var1;
-            }
-
-            String var14 = var1.substring(1);
-            var10002 = 26020;
-            short var10003 = 28978;
-            Intrinsics.checkNotNullExpressionValue(var14, "substring(...)");
-            var13 = ((me.octo.client.PXDyn)(Object)(Object)(var14.toLowerCase(Locale.ROOT)));
-            var20 = ((String)(Object)(var13));
+      boolean prefix = Intrinsics.areEqual(var1, "null");
+      if (var2) {
+         if (prefix) {
+            return "§f";
          }
-
-         short var26 = 26108;
-         short var28 = -9658;
-         Intrinsics.checkNotNullExpressionValue(var20, "toLowerCase(...)");
-         String var10 = ((String)(Object)(var13));
-         if (var2) {
-            String var15;
-            if (var10.length() == 6) {
-               char var16 = var10.charAt(0);
-               char var21 = var10.charAt(1);
-               char var27 = var10.charAt(2);
-               char var29 = var10.charAt(3);
-               char var10004 = var10.charAt(4);
-               char var4 = var10.charAt(5);
-               char var5 = var10004;
-               char var6 = var29;
-               char var7 = var27;
-               char var8 = var21;
-               char var9 = var16;
-               short var17 = 26023;
-               short var22 = 17330;
-               var15 = "§x§" + var9 + "§" + var8 + "§" + var7 + "§" + var6 + "§" + var5 + "§" + var4;
-            } else {
-               short var18 = 25991;
-               short var23 = 20136;
-               var15 = "§f";
-            }
-
-            return var15;
-         }
-
-         return var10;
+         prefix = StringsKt.startsWith(var1, "#", false);
       }
-
-      short var19 = 26072;
-      short var24 = 11220;
-      return "§f";
+      if (!prefix) {
+         return var1;
+      }
+      String var4 = var1.substring(1);
+      Intrinsics.checkNotNullExpressionValue(var4, "substring(...)");
+      String var5 = var4.toLowerCase(Locale.ROOT);
+      Intrinsics.checkNotNullExpressionValue(var5, "toLowerCase(...)");
+      if (!var2) {
+         return var5;
+      }
+      if (var5.length() != 6) {
+         return "§f";
+      }
+      return "§x§" + var5.charAt(0) + "§" + var5.charAt(1) + "§" + var5.charAt(2)
+         + "§" + var5.charAt(3) + "§" + var5.charAt(4) + "§" + var5.charAt(5);
    }
 
    private final void c(JsonObject var1) {

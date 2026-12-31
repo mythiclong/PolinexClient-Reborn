@@ -110,30 +110,9 @@ public final class IIIIlllIlIlIIllllIlIlIIlIlIllIlIllllIIIIIlIIIIIIIlIIIlIIIlIll
    @Nullable
    @Override
    public String D() {
-        String string;
-        block4: {
-            String string2;
-            block5: {
-                string2 = IIlIlIllllIlllIIlIIlIlIlllIIIIlllllllIIIIIIIIllIIllIlllllIIIllIlIlIIIlIlIlllIllIllIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g().V();
-                lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e();
-                try {
-                    try {
-                        string = string2;
-                        if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray != null) break block4;
-                        if (!Intrinsics.areEqual((Object)string, (Object)"Polinex-Routes")) break block5;
-                    }
-                    catch (NoSuchElementException noSuchElementException) {
-                        throw IIIIlllIlIlIIllllIlIlIIlIlIllIlIllllIIIIIlIIIIIIIlIIIlIIIlIllIlIIlIIllllIlIlllllIllIl.a(noSuchElementException);
-                    }
-                    return null;
-                }
-                catch (NoSuchElementException noSuchElementException) {
-                    throw IIIIlllIlIlIIllllIlIlIIlIlIllIlIllllIIIIIlIIIIIIIlIIIlIIIlIllIlIIlIIllllIlIlllllIllIl.a(noSuchElementException);
-                }
-            }
-            string = string2;
-        }
-        return string;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e();
+      String folder = IIlIlIllllIlllIIlIIlIlIlllIIIIlllllllIIIIIIIIllIIllIlllllIIIllIlIlIIIlIlIlllIllIllIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g().V();
+      return guard == null && Intrinsics.areEqual(folder, "Polinex-Routes") ? null : folder;
    }
 
    @Nullable
@@ -157,6 +136,9 @@ public final class IIIIlllIlIlIIllllIlIlIIlIlIllIlIllllIIIIIlIIIIIIIlIIIlIIIlIll
    @NotNull
    @Override
    public ArrayList<IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll> B() {
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e() != null) {
+         return new ArrayList<>();
+      }
       String var2 = this.E();
       if (var2 == null) {
          return new ArrayList();
@@ -176,6 +158,9 @@ public final class IIIIlllIlIlIIllllIlIlIIlIlIllIlIllllIIIIIlIIIIIIIlIIIlIIIlIll
    @Nullable
    @Override
    public ArrayList<IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll> b(int param1) {
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e() != null) {
+         return null;
+      }
       String var2 = CollectionsKt.getOrNull(this.i(), param1);
       if (var2 == null) {
          return null;
@@ -204,69 +189,89 @@ public final class IIIIlllIlIlIIllllIlIlIIlIlIllIlIllllIIIIIlIIIIIIIlIIIlIIIlIll
    }
 
    @Nullable
-   public final IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII o(@NotNull String param1) {
-      Intrinsics.checkNotNullParameter(param1, "commissionName");
-      java.util.Iterator var2 = CollectionsKt.withIndex((Iterable)this.i()).iterator();
-      Integer var3 = null;
-      while (var2.hasNext()) {
-         kotlin.collections.IndexedValue var4 = (kotlin.collections.IndexedValue)var2.next();
-         if (param1.contains((CharSequence)var4.getValue())) {
-            var3 = var4.getIndex();
-            break;
+   public final IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII o(@NotNull String commissionName) {
+      Intrinsics.checkNotNullParameter(commissionName, "commissionName");
+      var indexed = CollectionsKt.withIndex(this.i());
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e();
+      Integer index = null;
+      search:
+      for (kotlin.collections.IndexedValue<?> entry : indexed) {
+         // Offsets 88..94 check this entry again while the alternate guard is set.
+         while (StringsKt.contains(commissionName, (CharSequence)entry.getValue(), false)) {
+            if (guard == null) {
+               index = entry.getIndex();
+               break search;
+            }
          }
       }
-      if (var3 == null) {
+      if (index == null) {
          return null;
       }
-      String var6 = IIlIlIllllIlllIIlIIlIlIlllIIIIlllllllIIIIIIIIllIIllIlllllIIIllIlIlIIIlIlIlllIllIllIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g().V();
-      IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII var7 = lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.get(this.i().get(var3));
-      Intrinsics.checkNotNull((Object)var7);
-      var7.j();
-      if (Intrinsics.areEqual((Object)var6, (Object)"Polinex-Routes")) {
-         return var7;
+
+      String folder = IIlIlIllllIlllIIlIIlIlIlllIIIIlllllllIIIIIIIIllIIllIlllllIIIllIlIlIIIlIlIlllIllIllIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g().V();
+      Object value = lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.get(this.i().get(index));
+      Intrinsics.checkNotNull(value);
+      IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII commission = (IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII)value;
+      commission.j();
+      if (Intrinsics.areEqual(folder, "Polinex-Routes")) {
+         return commission;
       }
-      ArrayList<IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll> var8 = this.a(var3);
-      List<BlockPos> var9 = new ArrayList<BlockPos>();
-      for (IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var10 : var8) {
-         var9.add(var10.a());
+
+      ArrayList<IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll> route = this.a(index);
+      List<BlockPos> positions = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(route, 10));
+      for (IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll waypoint : route) {
+         positions.add(waypoint.a());
       }
-      boolean var11 = var9.isEmpty();
-      return new IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII(var7.a(), var7.b(), var11 ? var7.c() : var9, var11 ? var7.d() : CollectionsKt.<BlockPos>emptyList(), var7.e());
+      boolean empty = positions.isEmpty();
+      return new IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII(
+         commission.a(), commission.b(), empty ? commission.c() : positions,
+         empty ? commission.d() : CollectionsKt.emptyList(), commission.e()
+      );
    }
 
    @NotNull
    public final IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll S() {
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var1 = me.octo.client.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e();
-      double var2 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.w().y;
-      java.util.Collection var3 = lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.values();
-      Intrinsics.checkNotNullExpressionValue(var3, "<get-values>(...)");
-      java.lang.Iterable var4 = var3;
-      java.util.Collection var5 = new java.util.ArrayList();
-      for (java.lang.Object var6 : var4) {
-         me.octo.client.utils.IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII var7 = (me.octo.client.utils.IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII)var6;
-         me.octo.client.utils.IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll var8 = var7.b();
-         if (var8 != null) {
-            var5.add(var8);
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.e();
+      double y = IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.w().y;
+      java.util.Collection<IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII> commissions = lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.values();
+      Intrinsics.checkNotNullExpressionValue(commissions, "<get-values>(...)");
+      List<IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll> anchors = new ArrayList<>();
+      Iterable<?> candidates = anchors;
+      for (IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII commission : commissions) {
+         if (guard != null) {
+            candidates = commissions;
+            break;
+         }
+         IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll anchor = commission.b();
+         if (anchor != null) {
+            anchors.add(anchor);
          }
       }
-      java.util.Iterator var9 = var5.iterator();
-      if (!var9.hasNext()) {
-         throw new NoSuchElementException();
-      }
-      me.octo.client.utils.IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll var10 = (me.octo.client.utils.IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll)var9.next();
-      if (!var9.hasNext()) {
-         return var10;
-      }
-      double var11 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var10.b(), true) + Math.abs(var2 - var10.b().y) * 3.0;
-      do {
-         me.octo.client.utils.IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll var12 = (me.octo.client.utils.IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll)var9.next();
-         double var13 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var12.b(), true) + Math.abs(var2 - var12.b().y) * 3.0;
-         if (Double.compare(var11, var13) > 0) {
-            var10 = var12;
-            var11 = var13;
+
+      // The jump at 112 leaves the initial collection in slot 7 until 227.
+      java.util.Iterator<?> iterator = candidates.iterator();
+      Object best = anchors;
+      boolean more = iterator.hasNext();
+      if (guard == null) {
+         if (!more) {
+            throw new NoSuchElementException();
          }
-      } while (var9.hasNext());
-      return var10;
+         best = iterator.next();
+         more = iterator.hasNext();
+      }
+      if (more) {
+         IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll first = (IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll)best;
+         double score = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(first.b(), true) + Math.abs(y - first.b().y) * 3.0;
+         do {
+            IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll next = (IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll)iterator.next();
+            double candidate = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(next.b(), true) + Math.abs(y - next.b().y) * 3.0;
+            if (Double.compare(score, candidate) > 0) {
+               best = next;
+               score = candidate;
+            }
+         } while (iterator.hasNext());
+      }
+      return (IllllIIlIIIlIIIIlIlIIlIIIllIllIIIIIlIIIllIlIIlIllllllIIIlllllIIIIlIllIlIlllIllIIIIIll)best;
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code

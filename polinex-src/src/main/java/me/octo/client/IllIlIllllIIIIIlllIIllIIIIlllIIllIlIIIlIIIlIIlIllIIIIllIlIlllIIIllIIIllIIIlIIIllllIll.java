@@ -358,7 +358,7 @@ public final class IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlll
       label88: {
          byte var10001 = ((byte)((var3.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) ? 1 : 0));
          if (var2 == null) {
-            if (var4 !=( (!var3.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) ? 1 : 0)) {
+            if (var4 != var10001) {
                return false;
             }
 

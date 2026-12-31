@@ -124,7 +124,9 @@ public final class lIlIlIIlIlIllIllIlIlIIlIllIllIlIlIlIlIlIIIllIIIlIIllllIlIllIl
 
   // PX-FIX synth restored from jar bytecode
   public static void a(me.octo.client.lIlIlIIlIlIllIllIlIlIIlIllIllIlIlIlIlIlIIIllIIIlIIllllIlIllIlllIIllIlllIIIIIIIIllIlIl p0, java.lang.String p1, float p2, float p3, float p4, boolean p5, int p6, java.lang.Object p7) {
-    if ((p6 & 16) != 0) { p5 = true; }
+    int[] guard = IlIlIllIlIlllIllIlIIIIllIIIIIIIIlIlllllIlIlllIIIlIllIIIllIlIIlllllIllllIIllIllllIllII.f();
+    boolean defaultAbove = (p6 & 16) != 0;
+    if (guard != null || defaultAbove) { p5 = defaultAbove; }
     p0.a(p1, p2, p3, p4, p5);
   }
 }

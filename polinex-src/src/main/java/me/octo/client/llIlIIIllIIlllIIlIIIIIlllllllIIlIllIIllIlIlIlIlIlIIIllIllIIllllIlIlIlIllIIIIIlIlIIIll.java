@@ -42,10 +42,10 @@ public final class llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIll
       llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIllllIlIlIlIllIIIIIlIlIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var2 = this.y();
       boolean var1 = var10000;
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         0.0F, 0.0F, var2.e(), var2.f(), IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.b(), 10.0F
+         0.0F, 0.0F, var2.e(), var2.f(), llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIllllIlIlIlIllIIIIIlIlIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a(IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII), 10.0F
       );
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         0.0F, 0.0F, var2.e(), var2.f(), 1.0F, IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.c(), 10.0F
+         0.0F, 0.0F, var2.e(), var2.f(), 1.0F, llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIllllIlIlIlIllIIIIIlIlIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b(IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII), 10.0F
       );
       float var6 = var2.g();
       float var10001 = 0.0F;
@@ -61,7 +61,7 @@ public final class llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIll
       float var3 = var6 - var10001;
       float var4 = var2.d() + 4.0F;
       float var5 = var2.e() - var2.d() - 4.0F;
-      this.a(var4, var3, var5, IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.d());
+      this.a(var4, var3, var5, llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIllllIlIlIlIllIIIIIlIlIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c(IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII));
    }
 
    private final void a(
@@ -104,108 +104,38 @@ public final class llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIll
    private final void a(
       llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIllllIlIlIlIllIIIIIlIlIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var1
    ) {
-      Object var20 = null; // PX-FIX
-      boolean var2 = lIllIIIlllIllllIIlIlllIIIlIlllllIIllIIlIIIlIllIIlIlIIlllIlllIIllllllIIllllIIIllllIlII.w();
-      if (var2) {
-         LocalPlayer var10000 = this.a().player;
-         if (var10000 != null) {
-            LocalPlayer var3 = var10000;
-            byte var4 = ((me.octo.client.PXDyn)(Object)(IlllIIlIIIllIIIllIlIllIlIlIIIIllIIIllIIlIIIlllIllIlIllIllIIIIlIIIlIIlIlIIIIIIlIlllIlI.a())).ae();
-            int var5 = 9;
-
-            while (true) {
-               if (var5 < 36) {
-                  int var6 = var5 - 9;
-                  ItemStack var19 = var3.getInventory().getItem(var5);
-                  short var10002 = 21922;
-                  short var10003 = 7899;
-                  Intrinsics.checkNotNullExpressionValue(var19, "getItem(...)");
-                  ItemStack var7 = var19;
-                  if (var2) {
-                     var20 = var7.isEmpty();
-                     if (!var2) {
-                        break;
-                     }
-
-                     label68:
-                     if (((Boolean)(var20))) {
-                        int var21 = var7.getCount();
-                        int var10001 = 1;
-                        if (var2) {
-                           if (var21 <= 1) {
-                              break label68;
-                           }
-
-                           var21 = var6;
-                           var10001 = var1.b();
-                        }
-
-                        int var8 = var21 / var10001;
-                        int var9 = var6 % var1.b();
-                        float var10 = var1.d() + var9 * var1.a();
-                        float var11 = var1.d() + var8 * var1.a();
-                        this.a(String.valueOf(var7.getCount()), var10, var11, var1.a());
-                     }
-
-                     var5++;
-                  }
-
-                  if (var2) {
-                     continue;
-                  }
-               }
-
-               var20 = var4;
-               break;
+      if (!lIllIIIlllIllllIIlIlllIIIlIlllllIIllIIlIIIlIllIIlIlIIlllIlllIIllllllIIllllIIIllllIlII.w()) {
+         return;
+      }
+      LocalPlayer var3 = this.a().player;
+      if (var3 == null) {
+         return;
+      }
+      boolean var4 = IlllIIlIIIllIIIllIlIllIlIlIIIIllIIIllIIlIIIlllIllIlIllIllIIIIlIIIlIIlIlIIIIIIlIlllIlI.a().ae();
+      for (int var5 = 9; var5 < 36; var5++) {
+         int var6 = var5 - 9;
+         ItemStack var7 = var3.getInventory().getItem(var5);
+         Intrinsics.checkNotNullExpressionValue(var7, "getItem(...)");
+         if (!var7.isEmpty() && var7.getCount() > 1) {
+            int var8 = var6 / var1.b();
+            int var9 = var6 % var1.b();
+            float var10 = var1.d() + var9 * var1.a();
+            float var11 = var1.d() + var8 * var1.a();
+            this.a(String.valueOf(var7.getCount()), var10, var11, var1.a());
+         }
+      }
+      if (!var4) {
+         for (int var5 = 0; var5 < 9; var5++) {
+            ItemStack var6 = var3.getInventory().getItem(var5);
+            Intrinsics.checkNotNullExpressionValue(var6, "getItem(...)");
+            if (!var6.isEmpty() && var6.getCount() > 1) {
+               int var7 = var5 + var1.c();
+               int var8 = var7 / var1.b();
+               int var9 = var7 % var1.b();
+               float var10 = var1.d() + var9 * var1.a();
+               float var11 = var1.d() + var8 * var1.a() + var1.g();
+               this.a(String.valueOf(var6.getCount()), var10, var11, var1.a());
             }
-
-            if (var2) {
-               if (!((Boolean)var20)) {
-                  return;
-               }
-
-               var20 = 0;
-            }
-
-            var5 =((Integer)( var20));
-
-            while (var5 < 9) {
-               ItemStack var22 = var3.getInventory().getItem(var5);
-               short var25 = 21922;
-               short var26 = 7899;
-               Intrinsics.checkNotNullExpressionValue(var22, "getItem(...)");
-               ItemStack var13 = var22;
-               if (var2) {
-                  label43:
-                  if (!var13.isEmpty()) {
-                     int var23 = var13.getCount();
-                     int var24 = 1;
-                     if (var2) {
-                        if (var23 <= 1) {
-                           break label43;
-                        }
-
-                        var23 = var5;
-                        var24 = var1.c();
-                     }
-
-                     int var14 = var23 + var24;
-                     int var15 = var14 / var1.b();
-                     int var16 = var14 % var1.b();
-                     float var17 = var1.d() + var16 * var1.a();
-                     float var18 = var1.d() + var15 * var1.a() + var1.g();
-                     this.a(String.valueOf(var13.getCount()), var17, var18, var1.a());
-                  }
-
-                  var5++;
-               }
-
-               if (!var2) {
-                  break;
-               }
-            }
-
-            return;
          }
       }
    }
@@ -319,85 +249,46 @@ public final class llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIll
       float var5,
       float var6
    ) {
-      boolean var10000 = lIllIIIlllIllllIIlIlllIIIlIlllllIIllIIlIIIlIllIIlIlIIlllIlllIIllllllIIllllIIIllllIlII.x();
-      boolean var8 = ((me.octo.client.PXDyn)(Object)(IlllIIlIIIllIIIllIlIllIlIlIIIIllIIIllIIlIIIlllIllIlIllIllIIIIlIIIlIIlIlIIIIIIlIlllIlI.a())).ae();
-      boolean var7 = var10000;
-      if (!var7) {
-         LocalPlayer var31 = this.a().player;
-         if (var31 != null) {
-            LocalPlayer var9 = var31;
-            float var10 = var3 + var2.d() * var5;
-            float var11 = var4 + var2.d() * var5;
-            float var12 = var2.a() * var5;
-            float var13 = RangesKt.coerceAtLeast(2.5F * var5 / var6, 0.1F);
-            float var14 = 16.0F * var6 * var13;
-            float var15 = RangesKt.coerceAtLeast((var12 - var14) * 0.5F, 0.0F);
-            int var16 = 9;
-
-            while (true) {
-               if (var16 < 36) {
-                  int var17 = var16 - 9;
-                  int var18 = var17 / var2.b();
-                  int var19 = var17 % var2.b();
-                  float var20 = var10 + var19 * var12 + var15;
-                  float var21 = var11 + var18 * var12 + var15;
-                  ItemStack var32 = var9.getInventory().getItem(var16);
-                  short var10002 = 21932;
-                  short var10003 = 30935;
-                  Intrinsics.checkNotNullExpressionValue(var32, "getItem(...)");
-                  ItemStack var22 = var32;
-                  if (!var7) {
-                     var10000 = var22.isEmpty();
-                     if (var7) {
-                        break;
-                     }
-
-                     if (!var10000) {
-                        this.a(var1, var22, var20 / var6, var21 / var6, var13);
-                     }
-
-                     var16++;
-                  }
-
-                  if (!var7) {
-                     continue;
-                  }
-               }
-
-               var10000 = var8;
-               break;
+      boolean var7 = lIllIIIlllIllllIIlIlllIIIlIlllllIIllIIlIIIlIllIIlIlIIlllIlllIIllllllIIllllIIIllllIlII.x();
+      boolean var8 = IlllIIlIIIllIIIllIlIllIlIlIIIIllIIIllIIlIIIlllIllIlIllIllIIIIlIIIlIIlIlIIIIIIlIlllIlI.a().ae();
+      if (var7) {
+         return;
+      }
+      LocalPlayer var9 = this.a().player;
+      if (var9 == null) {
+         return;
+      }
+      float var10 = var3 + var2.d() * var5;
+      float var11 = var4 + var2.d() * var5;
+      float var12 = var2.a() * var5;
+      float var13 = RangesKt.coerceAtLeast(2.5F * var5 / var6, 0.1F);
+      float var14 = 16.0F * var6 * var13;
+      float var15 = RangesKt.coerceAtLeast((var12 - var14) * 0.5F, 0.0F);
+      for (int var16 = 9; var16 < 36; var16++) {
+         int var17 = var16 - 9;
+         int var18 = var17 / var2.b();
+         int var19 = var17 % var2.b();
+         float var20 = var10 + var19 * var12 + var15;
+         float var21 = var11 + var18 * var12 + var15;
+         ItemStack var22 = var9.getInventory().getItem(var16);
+         Intrinsics.checkNotNullExpressionValue(var22, "getItem(...)");
+         if (!var22.isEmpty()) {
+            this.a(var1, var22, var20 / var6, var21 / var6, var13);
+         }
+      }
+      if (!var8) {
+         float var16 = var2.g() * var5;
+         for (int var17 = 0; var17 < 9; var17++) {
+            int var18 = var17 + var2.c();
+            int var19 = var18 / var2.b();
+            int var20 = var18 % var2.b();
+            float var21 = var10 + var20 * var12 + var15;
+            float var22 = var11 + var19 * var12 + var15 + var16;
+            ItemStack var23 = var9.getInventory().getItem(var17);
+            Intrinsics.checkNotNullExpressionValue(var23, "getItem(...)");
+            if (!var23.isEmpty()) {
+               this.a(var1, var23, var21 / var6, var22 / var6, var13);
             }
-
-            if (!var10000) {
-               float var24 = var2.g() * var5;
-               int var25 = 0;
-
-               while (var25 < 9) {
-                  int var26 = var25 + var2.c();
-                  int var27 = var26 / var2.b();
-                  int var28 = var26 % var2.b();
-                  float var29 = var10 + var28 * var12 + var15;
-                  float var30 = var11 + var27 * var12 + var15 + var24;
-                  ItemStack var34 = var9.getInventory().getItem(var25);
-                  short var35 = 21922;
-                  short var36 = 7899;
-                  Intrinsics.checkNotNullExpressionValue(var34, "getItem(...)");
-                  ItemStack var23 = var34;
-                  if (!var7) {
-                     if (!var23.isEmpty()) {
-                        this.a(var1, var23, var29 / var6, var30 / var6, var13);
-                     }
-
-                     var25++;
-                  }
-
-                  if (var7) {
-                     break;
-                  }
-               }
-            }
-
-            return;
          }
       }
    }
@@ -414,9 +305,9 @@ public final class llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIll
       int var9 = (int)(var4 / var6);
       int var10 = (int)((var3 + var2.e() * var5) / var6);
       int var11 = (int)((var4 + var2.f() * var5) / var6);
-      int var12 = IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.b().o();
+      int var12 = llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIllllIlIlIlIllIIIIIlIlIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a(IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII).o();
       boolean var10000 = lIllIIIlllIllllIIlIlllIIIlIlllllIIllIIlIIIlIllIIlIlIIlllIlllIIllllllIIllllIIIllllIlII.w();
-      int var13 = IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.c().o();
+      int var13 = llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIllllIlIlIlIllIIIIIlIlIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b(IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII).o();
       var1.fill(var8, var9, var10, var11, var12);
       boolean var7 = var10000;
       int var14 = RangesKt.coerceAtLeast((int)(1.0F * var5 / var6), 1);
@@ -448,7 +339,7 @@ public final class llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIll
       boolean var1 = (var10000 != 0);
       byte var3 = 9;
       byte var4 = 27;
-      var10000 = ((me.octo.client.PXDyn)(Object)(IlllIIlIIIllIIIllIlIllIlIlIIIIllIIIllIIlIIIlllIllIlIllIllIIIIlIIIlIIlIlIIIIIIlIlllIlI.a())).ae();
+      var10000 = IlllIIlIIIllIIIllIlIllIlIlIIIIllIIIllIIlIIIlllIllIlIllIllIIIIlIIIlIIlIlIIIIIIlIlllIlI.a().ae() ? 1 : 0;
       if (var1) {
          var10000 = var10000 == 0 ? 1 : 0;
       }
@@ -574,7 +465,7 @@ while (true) {
                      c = var5;
                      d = new String[11];
                      IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = new llIlIIIllIIlllIIlIIIIIlllllllIIlIllIIllIlIlIlIlIlIIIllIllIIllllIlIlIlIllIIIIIlIlIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
-                        (Object[]) null
+                        (kotlin.jvm.internal.DefaultConstructorMarker) null
                      );
                      var10002 = 21920;
                      short var32 = 9927;
@@ -1544,15 +1435,16 @@ while (true) {
       }
    
     public static IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var0, float var1, int var2, int var3, float var4, float var5, float var6, float var7, int var8, Object var9) {
-        if ((var8 & 1) != 0) {
-            var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+        boolean var10 = lIllIIIlllIllllIIlIlllIIIlIlllllIIllIIlIIIlIllIIlIlIIlllIlllIIllllllIIllllIIIllllIlII.x();
+        if (!var10) {
+            if ((var8 & 1) != 0) var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+            if ((var8 & 2) != 0) var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+            if ((var8 & 4) != 0) var3 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+            if ((var8 & 8) != 0) var4 = var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+            if ((var8 & 16) != 0) var5 = var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+            if ((var8 & 32) != 0) var6 = var0.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
         }
-        if ((var8 & 2) != 0) {
-            var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-        }
-        if ((var8 & 4) != 0) {
-            var3 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-        }
+        if ((var8 & (var10 ? 1 : 64)) != 0) var7 = var0.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
         return var0.a(var1, var2, var3, var4, var5, var6, var7);
     }}
 
@@ -1569,10 +1461,6 @@ while (true) {
    public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
       this();
    }
-
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
 
       private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
       }

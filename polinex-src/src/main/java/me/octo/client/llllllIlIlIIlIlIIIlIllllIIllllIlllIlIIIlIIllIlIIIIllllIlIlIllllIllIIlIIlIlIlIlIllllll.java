@@ -318,7 +318,7 @@ public class llllllIlIlIIlIlIIIlIllllIIllllIlllIlIIIlIIllIlIIIIllllIlIlIllllIllI
       Intrinsics.checkNotNullParameter(var1, "data");
       var10001 = -5351;
       var10002 = -30659;
-      var1.a("name", this.aj());
+      var1.a("name", (Object)this.aj());
       var10001 = -5352;
       var10002 = -4556;
       var1.a("minValue", Integer.valueOf(this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl));

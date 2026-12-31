@@ -12,11 +12,6 @@ import org.joml.Vector2f;
 
 public final class lIlIIllIllIIllIllllIllllIlIIIIllIIlIIIIlIlIlIlIllIllIIlllIlIlIIIIlIlIlIlIIlIllIIIllII
    extends me.octo.client.events.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public lIlIIllIllIIllIllllIllllIlIIIIllIIlIIIIlIlIlIlIllIllIIlllIlIlIIIIlIlIlIlIIlIllIIIllII(Object... px) {
-           this((GuiGraphicsExtractor)null); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    @Nullable
    private final GuiGraphicsExtractor IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
    @NotNull
@@ -461,6 +456,7 @@ public final class lIlIIllIllIIllIllllIllllIlIIIIllIIlIIIIlIlIlIlIllIllIIlllIlIl
    }
 
    public lIlIIllIllIIllIllllIllllIlIIIIllIIlIIIIlIlIlIlIllIllIIlllIlIlIIIIlIlIlIlIIlIllIIIllII(net.minecraft.client.gui.GuiGraphicsExtractor p0, int p1, kotlin.jvm.internal.DefaultConstructorMarker p2) {
+      if ((p1 & 1) != 0) { p0 = null; }
       this(p0);
    }
 }

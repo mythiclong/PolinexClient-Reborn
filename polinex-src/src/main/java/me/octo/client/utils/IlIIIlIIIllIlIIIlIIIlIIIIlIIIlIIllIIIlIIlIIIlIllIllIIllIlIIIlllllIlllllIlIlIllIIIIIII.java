@@ -147,123 +147,65 @@ public final class IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIl
       }
    }
 
-   // $VF: Irreducible bytecode was duplicated to produce valid code
    public final void b(@NotNull ArrayList<BlockPos> var1) {
-      short var10001 = 22961;
-      short var10002 = -21250;
       Intrinsics.checkNotNullParameter(var1, "blacklistedVeins");
-      int[] var10000 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
-      Iterable var3 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
-      IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII var14 = this;
-      boolean var4 = false;
-      int[] var2 = var10000;
-      var var6 = new ArrayList();
-      boolean var7 = false;
-      Iterator var9 = var3.iterator();
+      int[] var2 = IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.c();
+      List<BlockPos> var3 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
+      ArrayList<BlockPos> var6 = new ArrayList<>();
 
-      while (true) {
-         if (var9.hasNext()) {
-            Object var10 = var9.next();
-            BlockPos var12 = (BlockPos)var10;
-            boolean var13 = false;
-            boolean var24 = var1.contains(var12);
+      // At offset 94 the alternate guard jumps straight to 142 with the original iterable.
+      filter: {
+         for (BlockPos var12 : var3) {
+            boolean blocked = var1.contains(var12);
             if (var2 == null) {
-               break;
+               break filter;
             }
-
-            if (var2 != null) {
-               var24 = !var24;
-            }
-
-            if (!var24) {
-               continue;
-            }
-
-            var6.add(var10);
-            if (var2 != null) {
-               continue;
+            if (!blocked) {
+               var6.add(var12);
             }
          }
-
-         var3 = (Iterable & List)var6;
-         var14 = this;
-         boolean var25 = false;
-         break;
+         var3 = var6;
       }
 
-      label84: {
-         Iterator var5;
-         label85: {
-            var5 = var3.iterator();
-            boolean var26 = var5.hasNext();
-            if (var2 != null) {
-               if (!var26) {
-                  var10000 = null;
-                  break label84;
-               }
-
-               var6 = ((ArrayList)(var5.next()));
-               var10000 = (int[])(Object)var5;
-               if (var2 == null) {
-                  break label85;
-               }
-
-               var26 = var5.hasNext();
-            }
-
-            if (!var26) {
-               var10000 = (int[])(Object)var6;
-               break label84;
-            }
-
-            var10000 = (int[])(Object)var6;
+      Iterator<BlockPos> var5 = var3.iterator();
+      boolean hasNext = var5.hasNext();
+      // The null guard keeps slot 6 as the collection until the original BlockPos cast.
+      Object selected = var6;
+      if (var2 != null) {
+         if (hasNext) {
+            selected = var5.next();
+            hasNext = var5.hasNext();
+         } else {
+            selected = null;
          }
-
-         BlockPos var17 = (BlockPos)(Object)var10000;
-         boolean var19 = false;
+      }
+      if (hasNext) {
+         BlockPos var7 = (BlockPos)selected;
          IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl var29 = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-         Vec3 var31 = var17.getCenter();
-         short var10003 = 22963;
-         short var10004 = 32121;
+         Vec3 var31 = var7.getCenter();
          Intrinsics.checkNotNullExpressionValue(var31, "getCenter(...)");
-         double var18 = var29.b(var31, false);
-
-         label55:
-         while (true) {
-            Object var20 = var5.next();
-            BlockPos var21 = (BlockPos)var20;
-            boolean var23 = false;
+         double best = var29.b(var31, false);
+         do {
+            BlockPos var10 = var5.next();
             IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl var30 = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            Vec3 var32 = var21.getCenter();
-            var10003 = 22962;
-            var10004 = 839;
+            Vec3 var32 = var10.getCenter();
             Intrinsics.checkNotNullExpressionValue(var32, "getCenter(...)");
-            double var22 = var30.b(var32, false);
-            if (Double.compare(var18, var22) > 0) {
-               var6 =((ArrayList)( var20));
-               var18 = var22;
+            double score = var30.b(var32, false);
+            if (Double.compare(best, score) > 0) {
+               selected = var10;
+               best = score;
             }
-
-            while (!var5.hasNext()) {
-               if (var2 != null) {
-                  var10000 = (int[])(Object)var6;
-                  break label55;
-               }
-
-               var18 = var22;
-            }
-         }
+         } while (var5.hasNext());
       }
 
-      var14.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = (BlockPos)(Object)var10000;
-      if (var2 != null && this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll != null) {
+      this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = (BlockPos)selected;
+      if (var2 != null) {
          BlockPos var15 = this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
-         boolean var16 = false;
-         this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = (BlockPos)PolinexDwarvenRouteRecovery.resolveNearby(
-            var15,
-            me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .a(var15)
-         );
+         if (var15 != null) {
+            this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = (BlockPos)PolinexDwarvenRouteRecovery.resolveNearby(
+               var15, me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var15)
+            );
+         }
       }
    }
 

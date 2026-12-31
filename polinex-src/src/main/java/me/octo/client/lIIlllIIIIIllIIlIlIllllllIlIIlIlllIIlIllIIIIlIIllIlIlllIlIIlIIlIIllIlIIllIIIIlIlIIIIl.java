@@ -21,8 +21,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl {
-   public static me.octo.client.PXDyn var31 = null; // PX-FIX missing field v2
-   
    @NotNull
    public static lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -251,146 +249,53 @@ public final class lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlI
    }
 
    // $VF: Extended synchronized range to monitorexit
-   public final void a(@NotNull String var1, int var2) { Object var14 = null; // PX-FIX hoist
-        
-      Integer var16 = null; // PX-FIX
-       var14 = null; // PX-FIX
-      int[] var3 = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
-      lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var10000 = ((IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)(Object)(var1));
-      if (var3 == null) {
-         short var10001 = 1766;
-         short var10002 = -24422;
+   public final void a(@NotNull String var1, int var2) {
+      int[] gate = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
+      if (gate == null) {
          Intrinsics.checkNotNullParameter(var1, "id");
-         if (var2 <= 0) {
-            return;
-         }
-
-         var10000 = (lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         if (var2 <= 0) return;
       }
-
-      Object var4 = var10000;
-      synchronized (var4) {
-         int var6;
-         label54: {
-            label62: {
-               boolean var5 = false;
-               var6 = var2;
-               lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var7 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI
-                  .get(var1);
-               var10000 = var7;
-               if (var3 == null) {
-                  if (var7 == null) {
-                     break label62;
-                  }
-
-                  var10000 = var7;
-               }
-
-               var14 = var10000.a();
-               if (var3 != null) {
-                  break label54;
-               }
-
-               if (((Boolean)var14)) {
-                  int var8 = Math.min(var2, var7.a());
-                  var7.a(var7.a() - var8);
-                  var6 = var2 - var8;
-                  var14 = var7.a();
-                  if (var3 != null) {
-                     break label54;
-                  }
-
-                  if (((Boolean)var14)) {
-                     this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.remove(var1);
-                  }
-               }
-            }
-
-            var14 = var6;
+      Object lock = gate == null ? this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII : var1;
+      synchronized (lock) {
+         int remaining = var2;
+         IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll pending = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.get(var1);
+         int test = remaining;
+         if (gate != null) {
+            test = pending.a();
+         } else if (pending != null && pending.a() > 0) {
+            int covered = Math.min(remaining, pending.a());
+            pending.a(pending.a() - covered);
+            remaining -= covered;
+            if (pending.a() <= 0) this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.remove(var1);
+            test = remaining;
          }
-
-         if (((Boolean)var14)) {
-            Map var12;
-            label39: {
-               var12 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-               if (var3 == null) {
-                  Integer var15 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.get(var1);
-                  if (var15 != null) {
-                     var16 = var15;
-                     break label39;
-                  }
-               }
-
-               var16 = 0;
-            }
-
-            Integer var9 = var16 + var6;
-            var12.put(var1, var9);
+         if (test > 0) {
+            Integer current = gate == null ? this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.get(var1) : null;
+            this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(var1, (current == null ? 0 : current) + remaining);
          }
-
-         Unit var11 = Unit.INSTANCE;
       }
    }
 
-   // $VF: Extended synchronized range to monitorexit
-   public final void b(@NotNull String var1, int var2) { lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var14 = null; // PX-FIX hoist
-        
-      Integer var18 = null; // PX-FIX
-      int[] var3 = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
-      Integer var10000 = ((Integer)(Object)(var1));
-      if (var3 == null) {
-         short var10001 = 1765;
-         short var10002 = -2168;
+   public final void b(@NotNull String var1, int var2) {
+      int[] gate = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
+      if (gate == null) {
          Intrinsics.checkNotNullParameter(var1, "id");
-         if (var2 <= 0) {
-            return;
-         }
-
-         var10000 = (Integer)this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         if (var2 <= 0) return;
       }
-
-      Object var4 = var10000;
-      synchronized (var4) {
-         Map var6;
-         label32: {
-            boolean var5 = false;
-            var6 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-            if (var3 == null) {
-               var10000 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.get(var1);
-               if (var10000 != null) {
-                  var18 = var10000;
-                  break label32;
-               }
-            }
-
-            var18 = 0;
+      Object lock = gate == null ? this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII : var1;
+      synchronized (lock) {
+         Integer current = gate == null ? this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.get(var1) : null;
+         this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.put(var1, (current == null ? 0 : current) + var2);
+         IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll pending = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.get(var1);
+         if (pending == null) {
+            pending = new IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(0, 0L);
+            this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.put(var1, pending);
          }
-
-         Integer var7 = var18 + var2;
-         var6.put(var1, var7);
-         Map var15 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-         boolean var9 = false;
-         Object var10 = var15.get(var1);
-         Object var10005 = null; // PX-FIX var-split (宏表 var10000 Integer/Object 双用途拆分)
-         if (var10 == null) {
-            boolean var11 = false;
-            lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var16 = new lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(
-               0, 0L
-            );
-            var15.put(var1, var16);
-            var10005 = var16;
-         } else {
-            var10005 = var10;
-         }
-
-          var14 = (lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var10005;
-         var14.a(var14.a() + var2);
-         var14.a(System.currentTimeMillis());
-         Unit var13 = Unit.INSTANCE;
+         pending.a(pending.a() + var2);
+         pending.a(System.currentTimeMillis());
       }
    }
 
-   // $VF: Extended synchronized range to monitorexit
    public final void a(int var1) {
       Object var2 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       synchronized (var2) {
@@ -403,73 +308,20 @@ public final class lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlI
    // $VF: Could not create synchronized statement, marking monitor enters and exits
    // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
    private final void b(long var1) {
-      int[] var10000 = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
-      Object var4 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-      synchronized (var4){} // $VF: monitorenter 
-      int[] var3 = var10000;
-
-      try {
-         boolean var5 = false;
-         Iterator var6 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.entrySet().iterator();
-
-         label70:
-         while (true) {
-            int var11 = ((var6.hasNext()) ? 1 : 0);
-
-            while (true) {
-               if (var11 == 0) {
-                  break label70;
-               }
-
-               var10000 = (int[])var6.next();
-               short var10002 = 1761;
-               short var10003 = -32037;
-               Intrinsics.checkNotNullExpressionValue(var10000, "next(...)");
-               Entry var7 = (Entry)(Object)var10000;
-               if (var3 != null) {
-                  break label70;
-               }
-
-               if (var3 == null) {
-                  if (((lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var7.getValue())
-                        .a()
-                     > 0) {
-                     long var13;
-                     var11 = (
-                              var13 = var1
-                                 - ((lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var7.getValue())
-                                    .b()
-                                 - 45000L
-                           )
-                           == 0L
-                        ? 0
-                        : (var13 < 0L ? -1 : 1);
-                     if (var3 != null) {
-                        continue;
-                     }
-
-                     if (var11 <= 0) {
-                        break;
-                     }
-                  }
-
-                  var6.remove();
-               }
-
-               if (var3 == null) {
-                  break;
-               }
-               break label70;
+      int[] gate = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
+      synchronized (this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+         Iterator<Entry<String, IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll>> iterator = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.entrySet().iterator();
+         while (iterator.hasNext()) {
+            Entry<String, IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> entry = iterator.next();
+            Intrinsics.checkNotNullExpressionValue(entry, "next(...)");
+            if (gate != null) break;
+            if (entry.getValue().a() <= 0 || var1 - entry.getValue().b() > 45000L) {
+               iterator.remove();
             }
          }
-
-         Unit var10 = Unit.INSTANCE;
-      } finally {
-         // $VF: monitorexit
       }
    }
 
-   // $VF: Extended synchronized range to monitorexit
    public final double c() {
        double var14 = 0.0; // PX-FIX decl var14
       int[] var10000 = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
@@ -536,204 +388,58 @@ public final class lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlI
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
-   public final void e() { lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl var14 = null; // PX-FIX hoist
-        
-      int[] var1;
-      long var2;
-      double var4;
-      label124: {
-         double var6;
-         label120: {
-            int[] var10000 = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
-            var2 = System.currentTimeMillis();
-            this.b(var2);
-            var4 = this.c();
-            var1 = var10000;
-            var6 = this.h();
-             var14 = this;
-            if (var1 == null) {
-               if (this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll) {
-                  break label120;
-               }
-
-               this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = var4;
-               this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = var6;
-               this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = true;
-               var14 = this;
-            }
-
-            var14.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = var2;
-            if (var1 == null) {
-               break label124;
-            }
-         }
-
-         double var8;
-         double var16;
-         label112: {
-            var8 = RangesKt.coerceIn(var2 - this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, 1L, 250L) / 1000.0;
-            this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = var2;
-            this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI
-               + (var4 - this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI) * (1.0 - Math.exp(-var8 / 0.5));
-            double var23;
-            int var15 = (var23 = this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI - var4) == 0.0
-               ? 0
-               : (var23 < 0.0 ? -1 : 1);
-            if (var1 == null) {
-               if (var15 > 0) {
-                  this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = var4;
-               }
-
-               var16 = var6;
-               if (var1 != null) {
-                  break label112;
-               }
-
-               double var24;
-               var15 = (var24 = var6 - this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl) == 0.0
-                  ? 0
-                  : (var24 < 0.0 ? -1 : 1);
-            }
-
-            var16 = var15 >= 0 ? 0.6 : 20.0;
-         }
-
-         double var10 = var16;
-         this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl
-            + (var6 - this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl) * (1.0 - Math.exp(-var8 / var10));
+   public final void e() {
+      int[] gate = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
+      long now = System.currentTimeMillis();
+      this.b(now);
+      double total = this.c();
+      double rate = this.h();
+      if (gate == null && !this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll) {
+         this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = total;
+         this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = rate;
+         this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = true;
+         this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = now;
+      } else {
+         if (gate != null) this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = now;
+         double seconds = RangesKt.coerceIn(now - this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, 1L, 250L) / 1000.0;
+         this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = now;
+         this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI += (total - this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI) * (1.0 - Math.exp(-seconds / 0.5));
+         if (gate == null && this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI > total) this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = total;
+         boolean rising = gate == null ? rate >= this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl : this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI >= total;
+         double timeConstant = rising ? 0.6 : 20.0;
+         this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl += (rate - this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl) * (1.0 - Math.exp(-seconds / timeConstant));
       }
 
-      int var17;
-      long var25;
-      var17 = (var25 = var2 - this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll - 3000L) == 0L
-         ? 0
-         : (var25 < 0L ? -1 : 1);
-      label105:
-      if (var1 == null) {
-         if (var17 >= 0) {
-            this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = var2;
-            this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.add(TuplesKt.to(var2, var4));
-            long var12 = var2 - 960000L;
-
-            do {
-               boolean var18;
-               if (!this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.isEmpty()) {
-                  var18 = true;
-                  if (var1 == null) {
-                  }
-               } else {
-                  var18 = false;
-               }
-
-               if (!var18) {
-                  break;
-               }
-
-               long var26;
-               var17 = (
-                        var26 = ((Number)((Pair)CollectionsKt.first(this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl))
-                                 .getFirst())
-                              .longValue()
-                           - var12
-                     )
-                     == 0L
-                  ? 0
-                  : (var26 < 0L ? -1 : 1);
-               if (var1 != null) {
-                  break label105;
-               }
-
-               if (var17 >= 0) {
-                  break;
-               }
-
+      if (gate == null) {
+         if (now - this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll >= 3000L) {
+            this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = now;
+            this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.add(TuplesKt.to(now, total));
+            long cutoff = now - 960000L;
+            while (!this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.isEmpty() && ((Number)CollectionsKt.first(this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl).getFirst()).longValue() < cutoff) {
                this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.remove(0);
-            } while (var1 == null);
+            }
          }
-
-         long var27;
-         var17 = (var27 = var2 - this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll - 250L) == 0L
-            ? 0
-            : (var27 < 0L ? -1 : 1);
+         if (now - this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll < 250L) return;
+         this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = now;
+         this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.add(TuplesKt.to(now, (float)this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI));
+         this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.add(TuplesKt.to(now, (float)this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl));
       }
 
-      if (var1 == null) {
-         if (var17 < 0) {
-            return;
+      long cutoff = now - 185000L;
+      if (gate != null) {
+         boolean readRate = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.isEmpty()
+            ? !this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.isEmpty()
+            : ((Number)CollectionsKt.first(this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII).getFirst()).longValue() == cutoff;
+         if (readRate) {
+            Number timestamp = (Number)CollectionsKt.first(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI).getFirst();
          }
-
-         this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = var2;
-         this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII
-            .add(TuplesKt.to(var2, (float)this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI));
-         this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI
-            .add(TuplesKt.to(var2, (float)this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl));
+         return;
       }
-
-      long var13 = var2 - 185000L;
-
-      while (true) {
-         boolean var19;
-         if (!this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.isEmpty()) {
-            var19 =( 1 != 0);
-            if (var1 == null) {
-            }
-         } else {
-            var19 =( 0 != 0);
-         }
-
-         if (var19) {
-            long var28;
-            var19 = (
-                     var28 = ((Number)((Pair)CollectionsKt.first(this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII))
-                              .getFirst())
-                           .longValue()
-                        - var13
-                  )
-                  == 0L;
-            if (var1 == null) {
-               if ((var19 ? 1 : 0) < 0) {
-                  this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.remove(0);
-                  if (var1 == null) {
-                     continue;
-                  }
-               }
-
-               var19 = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.isEmpty();
-            }
-         } else {
-            var19 = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.isEmpty();
-         }
-
-         while (true) {
-            boolean var21;
-            if (var19) {
-               var21 = true;
-               if (var1 == null) {
-               }
-            } else {
-               var21 = false;
-            }
-
-            if (!var21) {
-               return;
-            }
-
-            Number var22 = (Number)((Pair)CollectionsKt.first(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI))
-               .getFirst();
-            if (var1 == null) {
-               if (var22.longValue() >= var13) {
-                  return;
-               }
-
-               this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.remove(0);
-            }
-
-            if (var1 != null) {
-               return;
-            }
-
-            var19 = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.isEmpty();
-         }
+      while (!this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.isEmpty() && ((Number)CollectionsKt.first(this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII).getFirst()).longValue() < cutoff) {
+         this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.remove(0);
+      }
+      while (!this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.isEmpty() && ((Number)CollectionsKt.first(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI).getFirst()).longValue() < cutoff) {
+         this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.remove(0);
       }
    }
 
@@ -777,140 +483,36 @@ public final class lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlI
    }
 
    @NotNull
-   public final List<lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> b(
-      int var1
-   ) { double var14 = 0.0; // PX-FIX hoist
-        
-      Object var35 = null; // PX-FIX
-      List var31 = null; // PX-FIX hoist
-      int[] var10000 = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
-      Object var3 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-      int[] var2 = var10000;
-      synchronized (var3) {
-         boolean var4 = false;
-         ArrayList var5 = new ArrayList();
-         Iterator var6 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.entrySet().iterator();
-
-         while (true) {
-            if (var6.hasNext()) {
-               Entry var7 = (Entry)var6.next();
-               String var8 = (String)var7.getKey();
-               int var9 = ((Number)var7.getValue()).intValue();
-               double var10 = var9
-                  * me.octo.client.utils.IlllllIIlIllIIIlIlIllIIIIllIlIlIlllIIIIIlllIlIIIIllIIllIIlllIlIlIllIIlIIllllIIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a(var8);
-               double var43;
-               var35 = (var43 = var10 - 0.0) == 0.0 ? 0 : (var43 < 0.0 ? -1 : 1);
-               if (var2 != null) {
-                  break;
-               }
-
-               if (var2 == null) {
-                  if (((Boolean)var35)) {
-                     continue;
-                  }
-
-                  var5.add(
-                     new lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-                        IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var8), var10
-                     )
-                  );
-               }
-
-               if (var2 == null) {
-                  continue;
-               }
-            }
-
-            long var44;
-            var35 = (var44 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII - 0L) == 0L ? 0 : (var44 < 0L ? -1 : 1);
-            break;
+   public final List<lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> b(int var1) {
+      int[] gate = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
+      synchronized (this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+         ArrayList<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> rows = new ArrayList<>();
+         for (Entry<String, Integer> entry : this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.entrySet()) {
+            String id = entry.getKey();
+            int count = ((Number)entry.getValue()).intValue();
+            double value = count * me.octo.client.utils.IlllllIIlIllIIIlIlIllIIIIllIlIlIlllIIIIIlllIlIIIIllIIllIIlllIlIlIllIIlIIllllIIllIIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(id);
+            if (gate != null) break;
+            if (value > 0.0) rows.add(new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(id), value));
+         }
+         if (gate == null && this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII > 0L) rows.add(new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI("Coins", this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII));
+         int size = rows.size();
+         if (gate == null) {
+            if (size > 1) CollectionsKt.sortWith(rows, new lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>());
+            if (rows.size() <= var1) return rows;
+         } else if (size <= 1) {
+            return rows;
          }
 
-         if (var2 == null && ((Boolean)var35)) {
-            short var10003 = 1767;
-            short var10004 = -13824;
-            var5.add(
-               new lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-                  "Coins", this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-               )
-            );
-         }
-
-         label140: {
-            var31 = var5;
-            boolean var32 = false;
-            int var36 = var31.size();
-            int var10001 = 1;
-            if (var2 == null) {
-               if (var36 > 1) {
-                  CollectionsKt.sortWith(
-                     var31,
-                     new lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll()
-                  );
-               }
-
-               var10000 = (int[])(Object)var5;
-               if (var2 != null) {
-                  break label140;
-               }
-
-               var36 = var5.size();
-               var10001 = var1;
-            }
-
-            if (var36 <= var10001) {
-               return var5;
-            }
-
-            var31 = CollectionsKt.drop(var5, var1);
-            var10000 = (int[])(Object)(CollectionsKt.toMutableList(CollectionsKt.take(var5, var1)));
-         }
-
-         Object var33 = var10000;
-         int var38 = var31.size();
-         short var10002 = 1764;
-         short var40 = -14049;
-         var40 = 1763;
-         short var42 = -22767;
-         String var39 = "and " + var38 + " more";
-         Iterable var34 = ((Iterable)(Object)(var31));
-         String var12 = var39;
-          var14 = 0.0;
-         Iterator var16 = var34.iterator();
-
-         double var19;
-         while (true) {
-            if (var16.hasNext()) {
-               Object var17 = var16.next();
-               lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var18 = (lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)var17;
-               var19 = var14;
-               boolean var21 = false;
-               double var22 = var18.b();
-               var14 += var22;
-               if (var2 != null) {
-                  break;
-               }
-
-               if (var2 == null) {
-                  continue;
-               }
-            }
-
-            var19 = var14;
-            break;
-         }
-
-         ((me.octo.client.PXDyn)var33).add(
-            new lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-               var12, var19
-            )
-         );
-         return (List<lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>)var33;
+         List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> rest = CollectionsKt.drop(rows, var1);
+         List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> result = CollectionsKt.toMutableList(CollectionsKt.take(rows, var1));
+         String label = "and " + rest.size() + " more";
+         double sum = 0.0;
+         for (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI row : rest) sum += row.b();
+         result.add(new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(label, sum));
+         return result;
       }
    }
 
-   // $VF: Irreducible bytecode was duplicated to produce valid code
    static { int var14 = 0; // PX-FIX hoist
         
       char[] var20 = null; // PX-FIX
@@ -1846,7 +1448,7 @@ while (true) {
       if (disc == null && (pxMask & 1) != 0) {
          var0 = px0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       }
-      if (disc == null && (pxMask & 2) != 0) {
+      if ((pxMask & (disc == null ? 2 : 1)) != 0) {
          var1 = px0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       }
       return px0.a(var0, var1);
@@ -1854,9 +1456,6 @@ while (true) {
 }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
       public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
          this();
       }
@@ -1890,65 +1489,20 @@ while (true) {
       }
 
       @NotNull
-      public final String a(double var1) { short var14 = (short)0; // PX-FIX hoist
-        
-         int[] var3 = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
-         double var24;
-         int var10000 = (var24 = var1 - 1.0E9) == 0.0 ? 0 : (var24 < 0.0 ? -1 : 1);
-         if (var3 == null) {
-            if (var10000 >= 0) {
-               short var17 = -946;
-               Locale var8 = Locale.US;
-               short var19 = 8037;
-               String var10 = "%.2fB";
-               Object[] var12 = new Object[]{var1 / 1000000000};
-               String var28 = String.format(var8, var10, Arrays.copyOf(var12, var12.length));
-               short var21 = -948;
-               short var23 = -26912;
-               Intrinsics.checkNotNullExpressionValue(var28, "format(...)");
-               return var28;
-            }
-
-            double var25;
-            var10000 = (var25 = var1 - 1000000.0) == 0.0 ? 0 : (var25 < 0.0 ? -1 : 1);
-         }
-
-         if (var3 == null) {
-            if (var10000 >= 0) {
-               short var16 = -956;
-               Locale var7 = Locale.US;
-               short var18 = 18470;
-               String var9 = "%.2fM";
-               Object[] var11 = new Object[]{var1 / 1000000};
-               String var27 = String.format(var7, var9, Arrays.copyOf(var11, var11.length));
-               short var20 = -949;
-               short var22 = 19390;
-               Intrinsics.checkNotNullExpressionValue(var27, "format(...)");
-               return var27;
-            }
-
-            if (var3 != null) {
-               return String.valueOf((long)var1);
-            }
-
-            double var26;
-            var10000 = (var26 = var1 - 1000.0) == 0.0 ? 0 : (var26 < 0.0 ? -1 : 1);
-         }
-
-         if (var10000 >= 0) {
-             var14 = -955;
-            Locale var4 = Locale.US;
-            short var10001 = -10560;
-            String var5 = "%.1fk";
-            Object[] var6 = new Object[]{var1 / 1000};
-            String var15 = String.format(var4, var5, Arrays.copyOf(var6, var6.length));
-            short var10002 = -949;
-            short var10003 = 19390;
-            Intrinsics.checkNotNullExpressionValue(var15, "format(...)");
-            return var15;
+      public final String a(double var1) {
+         int[] gate = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
+         String formatted;
+         if (gate == null && var1 >= 1.0E9) {
+            formatted = String.format(Locale.US, "%.2fB", var1 / 1000000000);
+         } else if (gate == null && var1 >= 1000000.0) {
+            formatted = String.format(Locale.US, "%.2fM", var1 / 1000000);
+         } else if (var1 >= (gate == null ? 1000.0 : 1.0E9)) {
+            formatted = String.format(Locale.US, "%.1fk", var1 / 1000);
          } else {
             return String.valueOf((long)var1);
          }
+         Intrinsics.checkNotNullExpressionValue(formatted, "format(...)");
+         return formatted;
       }
 
       private static final CharSequence b(String var0) {

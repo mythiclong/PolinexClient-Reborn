@@ -480,18 +480,20 @@ while (true) {
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
       private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
       }
 
       @NotNull
       public final IlIIIlIIIllIlIIIllIIIIIIIIllIIllIIlIlIlllIlIllIllIIIlIlIlllIllIlIlIllIIllIlIIIllIllIl a() {
-         return IlIIIlIIIllIlIIIllIIIIIIIIllIIllIIlIlIlllIlIllIllIIIlIlIlllIllIlIlIllIIllIlIIIllIllIl.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
+         return IlIIIlIIIllIlIIIllIIIIIIIIllIIllIIlIlIlllIlIllIllIIIlIlIlllIllIlIlIllIIllIlIIIllIllIl.D();
       }
-      public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker p0) { this(); }
+
+      public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker p0) {
+         this();
+      }
    }
-   public static IlIIIlIIIllIlIIIllIIIIIIIIllIIllIIlIlIlllIlIllIllIIIlIlIlllIllIlIlIllIIllIlIIIllIllIl D() { return null; }
+
+   public static final IlIIIlIIIllIlIIIllIIIIIIIIllIIllIIlIlIlllIlIllIllIIIlIlIlllIllIlIlIllIIllIlIIIllIllIl D() {
+      return lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
+   }
 }

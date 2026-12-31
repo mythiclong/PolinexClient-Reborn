@@ -149,16 +149,26 @@ public abstract class IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIll
       }
 
       public void h(int param1) {
-         String var2 = me.octo.client.lIlIllIlIlllIIIlllllIlIIIlIIIIIIllllIlIllIIIlllIlIIlIlIllIlIIllIllllllIIIlIIIlIlIlIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.ap();
-         if (var2 != null) {
-           if (IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.a(IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.this)) {
-             return;
-           }
-           IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.a(IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.this, true);
-           this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.h(param1);
+         String var2 = lIlIllIlIlllIIIlllllIlIIIlIIIIIIllllIlIllIIIlllIlIIlIlIllIlIIllIllllllIIIlIIIlIlIlIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.ap();
+         if (var2 != null && IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.a(IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.this)) {
+            return;
          }
-         for (Object var6 : IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.b(IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.this)) {
-           ((IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll) var6).k(param1);
+
+         try {
+            if (var2 != null) {
+               IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.a(IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.this, true);
+               this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.h(param1);
+            }
+
+            for (Object var6 : (Iterable<?>) IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.b(IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.this)) {
+               ((IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll) var6).k(param1);
+               if (var2 == null) {
+                  return;
+               }
+            }
+         } catch (Throwable failure) {
+            IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.a(IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.this, false);
+            throw failure;
          }
          IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.a(IIlIIllIIIlIIIlIllIIIllIIllllIIIlIlIllIlIIIlIllllIlIlIIIllIllIlIlIIllIIlIIlIIlllIIlll.this, false);
       }

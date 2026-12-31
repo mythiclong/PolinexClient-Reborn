@@ -10,8 +10,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class IIIlIllIIIllllllIllllIIIlIllIllIllIIIIlllllllIIIIlllllIllIIIIlIIlIIIIIlIlllllIlIlIlII {
-   public static <T> T a(Object p0, Object p1, Object p2) { return null; } // PX-FIX ovld
-
    @NotNull
    public static IIIlIllIIIllllllIllllIIIlIllIllIllIIIIlllllllIIIIlllllIllIIIIlIIlIIIIIlIlllllIlIlIlII IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @Nullable
@@ -28,8 +26,9 @@ public final class IIIlIllIIIllllllIllllIIIlIllIllIllIIIIlllllllIIIIlllllIllIIII
 
    public final void b() {
       boolean var1 = IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll.az();
-      if (var1 && lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII != null) {
-         lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.invoke();
+      Function0<Unit> var2 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      if (var1 && var2 != null) {
+         var2.invoke();
       }
 
       lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = null;
@@ -107,7 +106,7 @@ public final class IIIlIllIIIllllllIllllIIIlIllIllIllIIIIlllllllIIIIlllllIllIIII
             return;
          }
 
-         lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = null;
+         lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = () -> c(var1, var2, var3);
       }
    }
 
@@ -115,7 +114,7 @@ public final class IIIlIllIIIllllllIllllIIIlIllIllIllIIIIlllllllIIIIlllllIllIIII
       Iterable var10000 = var3;
       short var10001 = -8866;
       short var10002 = 15162;
-      String var12 = CollectionsKt.joinToString(var10000, ", ", null, null, 0, null, null);
+      String var12 = CollectionsKt.joinToString(var10000, ", ", "", "", -1, "...", null);
       var10001 = -8867;
       var10002 = 21940;
       String var4 = "Conflicts with: " + var12;
@@ -158,7 +157,7 @@ public final class IIIlIllIIIllllllIllllIIIlIllIllIllIIIIlllllllIIIIlllllIllIIII
          var5,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .P(),
-         null);
+         null, 32, null);
    }
 
    private final me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll a(

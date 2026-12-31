@@ -223,112 +223,22 @@ public final class llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIII
 
    @Override
    public boolean equals(@Nullable Object var1) {
-      String var2 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.d();
-      llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII var10000 = this;
-      if (var2 != null) {
-         if (this == var1) {
-            return true;
-         }
-
-         var10000 = (llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII)var1;
+      String guard = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.d();
+      llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII other = this;
+      if (guard != null) {
+         if (this == var1) return true;
+         if (!(var1 instanceof llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII)) return false;
+         other = (llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII)var1;
+         if (!Intrinsics.areEqual(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, other.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl)) return false;
       }
-
-      if (var2 != null) {
-         if (!(var10000 instanceof llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII)) {
-            return false;
-         }
-
-         var10000 = (llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII)var1;
+      if (this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII != other.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) return false;
+      if (guard != null && this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl != other.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) return false;
+      if (!Intrinsics.areEqual(this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, other.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI)) return false;
+      if (guard != null) {
+         if (!Intrinsics.areEqual(this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, other.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII)) return false;
+         if (this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI != other.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) return false;
       }
-
-      llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII var3 = var10000;
-      var10000 = this;
-      if (var2 != null) {
-         if (!Intrinsics.areEqual(
-            this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-            var3.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         )) {
-            return false;
-         }
-
-         var10000 = this;
-      }
-
-      label82: {
-         IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var5 = var10000.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-         IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var10001 = var3.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-         if (var2 != null) {
-            if (var10000.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               != var3.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
-               return false;
-            }
-
-            var10000 = this;
-            if (var2 == null) {
-               break label82;
-            }
-
-            var5 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-            var10001 = var3.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-         }
-
-         if (var5 != var10001) {
-            return false;
-         }
-
-         var10000 = this;
-      }
-
-      label84: {
-         boolean var7 = Intrinsics.areEqual(
-            var10000.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI,
-            var3.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI
-         );
-         if (var2 != null) {
-            if (!var7) {
-               return false;
-            }
-
-            var10000 = this;
-            if (var2 == null) {
-               break label84;
-            }
-
-            var7 = Intrinsics.areEqual(
-               this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII,
-               var3.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-            );
-         }
-
-         if (!var7) {
-            return false;
-         }
-
-         var10000 = this;
-      }
-
-      if (var2 != null) {
-         if (var10000.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            != var3.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) {
-            return false;
-         }
-
-         var10000 = this;
-      }
-
-      boolean var9 = Intrinsics.areEqual(
-         var10000.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll,
-         var3.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll
-      );
-      if (var2 != null) {
-         if (!var9) {
-            return false;
-         }
-
-         var9 = true;
-      }
-
-      return var9;
+      return Intrinsics.areEqual(this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, other.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll);
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -725,15 +635,22 @@ while (true) {
       return b[var2];
    }
 
-  // PX-FIX synth restored from jar bytecode
-  public static me.octo.client.llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII a(me.octo.client.llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII p0, java.lang.String p1, me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI p2, me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI p3, net.minecraft.world.phys.Vec3 p4, java.util.List p5, me.octo.client.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII p6, kotlin.Pair p7, int p8, java.lang.Object p9) {
-    if ((p8 & 1) != 0) { p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl; }
-    if ((p8 & 2) != 0) { p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII; }
-    if ((p8 & 4) != 0) { p3 = p0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl; }
-    if ((p8 & 8) != 0) { p4 = p0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI; }
-    if ((p8 & 16) != 0) { p5 = p0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII; }
-    if ((p8 & 32) != 0) { p6 = p0.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI; }
-    if ((p8 & 64) != 0) { p7 = p0.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll; }
-    return p0.a(p1, p2, p3, p4, p5, p6, p7);
-  }
+   public static llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII a(
+      llIlIlIIlIIllIIIlIIIllllllIlIIllllllIIllIIIlIlIlllllIllIIlIIIlIlIIIIIIllIIIlIIIlIIIII source, String name, IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI location, IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI warpLocation,
+      Vec3 fishingSpot, List<IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll> route, lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII rodType,
+      Pair<Float, Float> finalYawPitch, int mask, Object marker
+   ) {
+      if (lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.d() == null) {
+         if ((mask & 1) != 0) finalYawPitch = source.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+      } else {
+         if ((mask & 1) != 0) name = source.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         if ((mask & 2) != 0) location = source.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         if ((mask & 4) != 0) warpLocation = source.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+         if ((mask & 8) != 0) fishingSpot = source.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+         if ((mask & 16) != 0) route = source.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+         if ((mask & 32) != 0) rodType = source.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         if ((mask & 64) != 0) finalYawPitch = source.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+      }
+      return source.a(name, location, warpLocation, fishingSpot, route, rodType, finalYawPitch);
+   }
 }

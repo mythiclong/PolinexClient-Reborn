@@ -22,5 +22,9 @@ public final class lllIllIlIlIIllIlIIIllllIlIlIllIlIlIlIlIIlIllIllIIlIlIIlIlllIl
    public final float l() {
       return this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
    }
-   public lllIllIlIlIIllIlIIIllllIlIlIllIlIlIlIlIIlIllIllIIlIlIIlIlllIlIlIIIIIIlIlllIIIIIIIIIII(net.minecraft.client.gui.GuiGraphicsExtractor p0, float p1, int p2, kotlin.jvm.internal.DefaultConstructorMarker p3) { this(null, 0.0f); }
+
+   public lllIllIlIlIIllIlIIIllllIlIlIllIlIlIlIlIIlIllIllIIlIlIIlIlllIlIlIIIIIIlIlllIIIIIIIIIII(net.minecraft.client.gui.GuiGraphicsExtractor p0, float p1, int p2, kotlin.jvm.internal.DefaultConstructorMarker p3) {
+      if ((p2 & 1) != 0) { p0 = null; }
+      this(p0, p1);
+   }
 }

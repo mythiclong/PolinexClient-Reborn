@@ -13,8 +13,6 @@ import kotlin.TuplesKt;
 import me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;
 
 public final class llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII {
-   public static <T> T a(Object p0, Object p1) { return null; } // PX-FIX ovld
-
    @NotNull
    public static llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -59,15 +57,16 @@ public final class llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlII
    public final void a(@NotNull Function0<String> param1, int param2, int param3) {
       boolean var4 = e();
       kotlin.jvm.internal.Intrinsics.checkNotNullParameter(param1, "textProvider");
-      if (!var4 && this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.isEmpty()) {
+      boolean var5 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.isEmpty();
+      if (!var4 && var5) {
          throw new IllegalArgumentException("Must add at least one subcategory before adding components");
       }
-      if (!var4 && (param3 < 0 || param3 >= this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.size())) {
-         throw new IllegalArgumentException("Subcategory index out of bounds:" + param3);
+      if (!var4 && (param3 >= lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.size() || param3 < 0)) {
+         throw new IllegalArgumentException("Subcategory index out of bounds: " + param3);
       }
-      int var5 = var4 ? param3 : this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.size();
+      int var6 = var4 ? (var5 ? 1 : 0) : IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.size();
       ((java.util.List)this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl).add(new llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(param1, param2));
-      this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.put(Integer.valueOf(var5), Integer.valueOf(param3));
+      lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.put(Integer.valueOf(var6), Integer.valueOf(param3));
    }
 
    public final void a(@NotNull String var1, int var2, int var3) {
@@ -124,23 +123,31 @@ public final class llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlII
    public final List<Pair<Integer, llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>> c(
       int param1
    ) {
-      if (e()) {
-         return new ArrayList<>();
-      }
-
-      Map<Integer, Integer> filtered = new LinkedHashMap<>();
-      for (Map.Entry<Integer, Integer> entry : lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.entrySet()) {
-         if (entry.getValue().intValue() == param1) {
-            filtered.put(entry.getKey(), entry.getValue());
+      Map<?, ?> source = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+      boolean collect = f();
+      Map<Object, Object> matches = new LinkedHashMap<>();
+      Map<?, ?> filtered = matches;
+      for (Map.Entry<?, ?> entry : source.entrySet()) {
+         int category = ((Number)entry.getValue()).intValue();
+         if (!collect) {
+            filtered = source;
+            break;
+         }
+         if (category == param1) {
+            matches.put(entry.getKey(), entry.getValue());
          }
       }
 
-      List<Pair<Integer, llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>> result =
+      java.util.Collection<Pair<Integer, llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>> result =
          new ArrayList<>(filtered.size());
-      for (Map.Entry<Integer, Integer> entry : filtered.entrySet()) {
-         result.add(TuplesKt.to(entry.getKey(), IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.get(entry.getKey().intValue())));
+      for (Map.Entry<?, ?> entry : filtered.entrySet()) {
+         if (!collect) {
+            break;
+         }
+         Pair<?, ?> pair = TuplesKt.to(entry.getKey(), ((List<?>)IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl).get(((Number)entry.getKey()).intValue()));
+         result.add((Pair<Integer, llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>)pair);
       }
-      return result;
+      return (List<Pair<Integer, llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>>)result;
    }
 
    private static final String a(String var0) {
@@ -1615,21 +1622,27 @@ public static me.octo.client.llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllII
       }
    }
     public static void a(me.octo.client.llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII var0, java.lang.String var1, int var2, int var3, int var4, java.lang.Object var5) {
-        if ((var4 & 2) != 0) {
+        if (e()) {
+            var2 = var4 & 2;
+        } else if ((var4 & 2) != 0) {
             var2 = 16777215;
         }
         var0.a(var1, var2, var3);
     }
 
     public static void a(me.octo.client.llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII var0, java.lang.String var1, int var2, int var3, java.lang.Object var4) {
-        if ((var3 & 2) != 0) {
+        if (e()) {
+            var2 = var3 & 2;
+        } else if ((var3 & 2) != 0) {
             var2 = 65535;
         }
         var0.a(var1, var2);
     }
 
     public static void a(me.octo.client.llIlllllIIlllIllllIllIIIlllIIIIlllIIlIlIlIllIlIllIIIlIlllIlIIllllIlIIlIlIIlllIllIIIII var0, kotlin.jvm.functions.Function0 var1, int var2, int var3, int var4, java.lang.Object var5) {
-        if ((var4 & 2) != 0) {
+        if (e()) {
+            var2 = var4 & 2;
+        } else if ((var4 & 2) != 0) {
             var2 = 16777215;
         }
         var0.a(var1, var2, var3);

@@ -7,9 +7,8 @@ import kotlin.collections.CollectionsKt;
 import org.jetbrains.annotations.NotNull;
 
 public final class IlIlIlIlIIIllIlIllIIIIlllIlllllllIIIlIlIIIllllIlIlIIIIIIIIIIllIlllIlllllllIIlIIIIIlll {
-   // PX-FIX missing no-arg method
-   public static java.util.List<kotlin.Pair> a() {
-      return null;
+   public static final List<Pair<String, Double>> a() {
+      return IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    }
 
    @NotNull

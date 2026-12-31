@@ -1,0 +1,145 @@
+import javax.inject.Inject
+import java.nio.file.Files
+import org.gradle.api.file.FileSystemOperations
+import org.gradle.process.ExecOperations
+
+interface SourceBuildServices {
+    @Inject ExecOperations getExecOperations()
+    @Inject FileSystemOperations getFileSystemOperations()
+}
+
+def services = objects.newInstance(SourceBuildServices)
+def mainCompiler = tasks.named('compileJava', JavaCompile)
+def overflow = layout.buildDirectory.file('long-names/main.jar')
+if (!mainCompiler.get().outputs.files.files.contains(overflow.get().asFile)) {
+    apply from: 'gradle/long-names.gradle'
+}
+def compiler = javaToolchains.compilerFor { languageVersion = JavaLanguageVersion.of(25) }
+def launcher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(25) }
+def mapper = file('tools/SourceNames.java')
+def vendor = file('vendor/occlusionculling')
+def vendorSource = new File(vendor, 'src/main/java')
+def libraryName = 'occlusionculling-0.0.8-SNAPSHOT.jar'
+def originalLibrary = file('src/main/resources/META-INF/jars/' + libraryName)
+def resourcePath = 'META-INF/jars/' + libraryName
+
+// The analysis tree can still have the old relocated archive. The source build
+// always gets this dependency from the six MIT sources.
+configurations.implementation.dependencies.removeAll { dep ->
+    dep instanceof FileCollectionDependency && dep.files.files == ([originalLibrary] as Set)
+}
+sourceSets.main.resources.exclude(resourcePath, 'dev/jnic/**')
+
+def registerMapping = { String taskName, File table, File sourceRoot, String direction,
+                        String outputName, boolean useProjectTypes ->
+    def destination = layout.buildDirectory.dir('generated/sources/' + outputName)
+    def supporting = file('src/main/java')
+    def deps = configurations.compileClasspath
+    def action = tasks.register(taskName) { task ->
+        inputs.file(mapper).withPathSensitivity(PathSensitivity.RELATIVE)
+        inputs.file(table).withPathSensitivity(PathSensitivity.RELATIVE)
+        inputs.dir(sourceRoot).withPathSensitivity(PathSensitivity.RELATIVE)
+        inputs.property('direction', direction)
+        if (useProjectTypes) {
+            inputs.dir(supporting).withPathSensitivity(PathSensitivity.RELATIVE)
+            inputs.files(deps).withNormalizer(ClasspathNormalizer)
+        }
+        outputs.dir(destination)
+        doLast {
+            File temporary = Files.createTempDirectory(task.temporaryDir.toPath(), 'map-').toFile()
+            File generated = new File(temporary, 'sources')
+            def argv = [launcher.get().executablePath.asFile, '-Xmx1300m', '-Duser.language=en',
+                        '-Dfile.encoding=UTF-8', mapper, direction, table, sourceRoot, generated]
+            if (useProjectTypes) {
+                File cp = new File(temporary, 'classpath.txt')
+                cp.setText(deps.asPath, 'UTF-8')
+                argv.addAll([cp, supporting])
+            }
+            services.execOperations.exec { commandLine(argv) }
+            services.fileSystemOperations.sync {
+                from(generated)
+                into(destination)
+            }
+        }
+    }
+    return [task:action, dir:destination]
+}
+
+def bind = registerMapping('bindOcclusionSources', new File(vendor, 'runtime.tiny'),
+                           vendorSource, 'forward', 'occlusion', false)
+def occlusion = tasks.register('compileOcclusion', JavaCompile) {
+    dependsOn(bind.task)
+    javaCompiler.set(compiler)
+    source(bind.dir)
+    classpath = files()
+    destinationDirectory = layout.buildDirectory.dir('classes/java/occlusion')
+    options.release = 11
+    options.encoding = 'UTF-8'
+    options.compilerArgs.add('-proc:none')
+}
+def library = tasks.register('occlusionJar', Jar) {
+    dependsOn(occlusion)
+    from(occlusion.flatMap { it.destinationDirectory })
+    from(new File(vendor, 'LICENSE'), new File(vendor,'fabric.mod.json'))
+    archiveFileName = libraryName
+    destinationDirectory = layout.buildDirectory.dir('managed-libs')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+dependencies {
+    implementation files(library.flatMap { it.archiveFile }).builtBy(library)
+}
+tasks.named('processResources') {
+    from(library.flatMap { it.archiveFile }) { into 'META-INF/jars' }
+}
+
+def gridMap = file('mappings/grid.tiny')
+def gridSource = file('readable')
+def runtimeOwner = gridMap.readLines('UTF-8').find { it.startsWith('c\t') }.split('\t')[1]
+def named = registerMapping('generateReadableGrid', gridMap, file('src/main/java'),
+                            'forward', 'readableGrid', true)
+def runtime = registerMapping('bindReadableGrid', gridMap, gridSource,
+                              'reverse', 'runtimeGrid', true)
+if (project.hasProperty('readableGrid')) {
+    if (project.hasProperty('pxSrc')) throw new GradleException('Use readableGrid and pxSrc in separate builds')
+    def remaining = sourceSets.main.java.matching { exclude runtimeOwner + '.java' }
+    mainCompiler.configure {
+        dependsOn(runtime.task)
+        setSource(files(remaining, runtime.dir))
+    }
+}
+
+// Keep all fixtures outside the mod. Load the solver only from the archive under test.
+def gridTests = tasks.register('compileGridChecks', JavaCompile) {
+    javaCompiler.set(compiler)
+    source(file('../.analysis/evidence/restore/routes/GridSolverProbe.java'), file('tools/tests/GridRegression.java'))
+    classpath = configurations.compileClasspath
+    destinationDirectory = layout.buildDirectory.dir('classes/java/gridChecks')
+    options.release = 25
+    options.encoding = 'UTF-8'
+    options.compilerArgs.add('-proc:none')
+}
+def mod = tasks.named('jar', Jar)
+def checkGrid = tasks.register('gridRegression', JavaExec) { task ->
+    group = 'verification'
+    dependsOn(mod, gridTests)
+    javaLauncher.set(launcher)
+    classpath = files(gridTests.flatMap { it.destinationDirectory }, configurations.compileClasspath)
+    mainClass.set('GridRegression')
+    jvmArgs('-Xmx512m', '-XX:-UsePerfData', '-Djava.awt.headless=true', '--enable-native-access=ALL-UNNAMED')
+    doFirst {
+        workingDir(task.temporaryDir)
+        args(mod.get().archiveFile.get().asFile)
+    }
+}
+def checkOcclusion = tasks.register('occlusionRegression') {
+    group = 'verification'
+    dependsOn(library)
+    doLast {
+        services.execOperations.exec {
+            commandLine(launcher.get().executablePath.asFile, '-Xmx256m', file('tools/tests/OcclusionParity.java'),
+                new File(vendor, 'runtime.tiny'), library.get().archiveFile.get().asFile)
+        }
+    }
+}
+tasks.named('check') { dependsOn(checkGrid,checkOcclusion) }

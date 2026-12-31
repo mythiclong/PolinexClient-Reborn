@@ -49,15 +49,6 @@ import me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllI
 
 public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI
    extends IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI {
-    public static <T> T a(Object... args) { return null; } // PX-FIX ovld-var
-    public static <T> T b(Object p0, Object p1, Object p2, Object p3, Object p4) { return null; } // PX-FIX ovld2
-    public static <T> T b(Object p0, Object p1, Object p2) { return null; } // PX-FIX ovld2
-    public static <T> T b(Object p0, Object p1) { return null; } // PX-FIX ovld2
-    public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8, Object p9) { return null; } // PX-FIX ovld2
-    public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6) { return null; } // PX-FIX ovld2
-    public static <T> T a(Object p0) { return null; } // PX-FIX ovld2
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8) { return null; } // PX-FIX ovld
-
    public IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI(
       String var1,
       String var2,
@@ -288,45 +279,47 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
 
    @SubscribeEvent
    public final void a(@NotNull llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII param1) {
-      kotlin.jvm.internal.Intrinsics.checkNotNullParameter(param1, "event");
-      if (!me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m()) {
-         return;
-      }
-
-      if (this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl
-            == IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) {
-         return;
-      }
-
-      if (!this.G()) {
-         return;
-      }
-
-      boolean var3 = this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll.a((Number) Integer.valueOf(1000))
-         && IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl.a((Number) Integer.valueOf(3000))
-         && me.octo.client.llIIlIlllIlIllIllIllIlIlIlllllIlllIIIIlIIllIIIlIllIlIlIlIIIIIIlllIlIlllIlllIllIlIlIIl.a() == null;
-      if (var3) {
-         this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll.f();
-      }
-
-      java.util.Iterator var4 = this.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll.iterator();
-      while (var4.hasNext()) {
-         me.octo.client.llIIIlllIllIIlIlIllllIlIlIIlIIIIIIlIllllIllllIllIIIlIllllIlIlIlllIlIIIIlIIllIlIIIIllI var5 =
-            (me.octo.client.llIIIlllIllIIlIlIllllIlIlIIlIIIIIIlIllllIllllIllIIIlIllllIlIlIlllIlIIIIlIIllIlIIIIllI) var4.next();
-         if (!var3 && !var5.c()) {
-            continue;
+      boolean var2 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
+      Intrinsics.checkNotNullParameter(param1, "event");
+      boolean var3;
+      try {
+         if (!IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m() || !var2 && this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl == IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) {
+            return;
          }
-
-         if (!var5.b().invoke().booleanValue()) {
-            continue;
+         var3 = this.G()
+            && (var2 || this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll.a((Number)Integer.valueOf(1000)) && IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl.a((Number)Integer.valueOf(3000)))
+            && llIIlIlllIlIllIllIllIlIlIlllllIlllIIIIlIIllIIIlIllIlIlIlIIIIIIlllIlIlllIlllIllIlIlIIl.a() == null;
+         if (var3) {
+            this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll.f();
          }
+      } catch (UnsupportedOperationException exception) {
+         throw b(exception);
+      }
 
-         this.a(IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
-         this.ag();
-         me.octo.client.llIIlIlllIlIllIllIllIlIlIlllllIlllIIIIlIIllIIIlIllIlIlIlIIIIIIlllIlIlllIlllIllIlIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .a((java.lang.Runnable) () -> this.a());
-         me.octo.client.llIIlIlllIlIllIllIllIlIlIlllllIlllIIIIlIIllIIIlIllIlIlIlIIIIIIlllIlIlllIlllIllIlIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .a(var5.a());
+      for (llIIIlllIllIIlIlIllllIlIlIIlIIIIIIlIllllIllllIllIIIlIllllIlIlIlllIlIIIIlIIllIlIIIIllI var5 : this.IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll) {
+         if (var2) {
+            if (!var3) {
+               continue;
+            }
+         } else {
+            try {
+               if (!var3 && !var5.c()) {
+                  continue;
+               }
+            } catch (UnsupportedOperationException exception) {
+               throw b(exception);
+            }
+            if (!var5.b().invoke().booleanValue()) {
+               continue;
+            }
+         }
+         do {
+            this.a(IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
+            this.ag();
+            llIIlIlllIlIllIllIllIlIlIlllllIlllIIIIlIIllIIIlIllIlIlIlIIIIIIlllIlIlllIlllIllIlIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a((Runnable)() -> IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a(this));
+            llIIlIlllIlIllIllIllIlIlIlllllIlllIIIIlIIllIIIlIllIlIlIlIIIIIIlllIlIlllIlllIllIlIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var5.a());
+         } while (var2);
+         return;
       }
    }
 
@@ -542,7 +535,7 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
       this.a(
          var1,
          SetsKt.setOf(var2),
-         null,
+         () -> IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a(var3),
          var5,
          IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI::aR,
          var7,
@@ -581,7 +574,7 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
       this.a(
          var1,
          SetsKt.setOf(var2),
-         null,
+         () -> IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b(var3),
          var5,
          var7,
          var8,
@@ -621,7 +614,7 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
          SetsKt.setOf(var2),
          var3,
          var4,
-         null,
+         IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI::aS,
          var6,
          var7,
          var8,
@@ -687,7 +680,7 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
       var10001 = 26698;
       var10002 = -12709;
       Intrinsics.checkNotNullParameter(var11, "onStuck");
-      this.a(var1, var2, null, var5, var7, var8, var9, var10, var11);
+      this.a(var1, var2, () -> IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.c(var3), var5, var7, var8, var9, var10, var11);
    }
 
    protected final void a(
@@ -721,7 +714,7 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
       Intrinsics.checkNotNullParameter(var10, "onStuck");
       this.a(
          new IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll(
-            var1, var2, var3, null, var4, var7, var8, var10
+            var1, var2, var3, () -> IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a(var6, var9), var4, var7, var8, var10
          )
       );
    }
@@ -800,22 +793,29 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
    }
 
    public void a(@NotNull IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI param1, int param2) {
-      boolean var3 = me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
-      kotlin.jvm.internal.Intrinsics.checkNotNullParameter(param1, "location");
-      this.a(me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
+      boolean var3 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
+      Intrinsics.checkNotNullParameter(param1, "location");
+      this.a(IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
       this.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI.f();
-      IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl.f();
-
-      this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII = me.octo.client.utils.IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1, param2);
-
-      if (this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.b() == Integer.MAX_VALUE) {
-         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("Travel waitTime is:" + this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.b() + " report this!");
-         me.octo.client.IllIIlIIlIlIlIIIlIlIllIlllIIIllIIIIlllIllIlIIIlIllIIIlIlIlIIIIIIIlllIIIIlIIIIIIlIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(me.octo.client.IllIIlIIlIlIlIIIlIlIllIlllIIIllIIIIlllIllIlIIIlIllIIIlIlIlIIIIIIIlllIIIIlIIIIIIlIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
-      } else {
-         this.aO();
-         me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.t();
-         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a(this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.d());
+      lIllllIllllIIllIlIllIlIlIIIIlIIlllllllIlIIIIIIlIlIlIIIlIIIIllIllllIllllIIIlllIIIIlIlI var4;
+      try {
+         IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl.f();
+         this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII = IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1, param2);
+         var4 = this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII;
+         if (!var3 && var4.b() == Integer.MAX_VALUE) {
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("Travel waitTime is: " + this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.b() + " report this!");
+            IllIIlIIlIlIlIIIlIlIllIlllIIIllIIIIlllIllIlIIIlIllIIIlIlIlIIIIIIIlllIIIIlIIIIIIlIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(IllIIlIIlIlIlIIIlIlIllIlllIIIllIIIIlllIllIlIIIlIllIIIlIlIlIIIIIIIlllIIIIlIIIIIIlIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
+            return;
+         }
+      } catch (UnsupportedOperationException exception) {
+         throw b(exception);
       }
+      if (!var3) {
+         this.aO();
+         llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.t();
+         var4 = this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII;
+      }
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a((Object)var4.d());
    }
 
    public final boolean aK() {
@@ -838,359 +838,175 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
    }
 
    @SubscribeEvent
-    public final void a(@NotNull lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII param1) {
-       Intrinsics.checkNotNullParameter(param1, "event");
-       if (!this.G()) return;
-       lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll var3 = this.aL();
-       if (var3 == null) return;
-       switch (IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII[param1.m().ordinal()]) {
-          case 1:
-             if (!var3.a()) return;
-             break;
-          case 2:
-             if (!var3.b()) return;
-             break;
-       }
-       this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.a(param1.k(), param1.l());
-    }
+   public final void a(@NotNull lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII param1) {
+      boolean var2 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
+      Intrinsics.checkNotNullParameter(param1, "event");
+      try {
+         if (var2 && !this.G()) {
+            return;
+         }
+         lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll var3 = this.aL();
+         if (var3 == null || !var2) {
+            return;
+         }
+         me.octo.client.events.impl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var4 = param1.m();
+         switch (IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII[var4.ordinal()]) {
+            case 1:
+               if (!var3.a()) {
+                  return;
+               }
+               break;
+            case 2:
+               if (!var3.b()) {
+                  return;
+               }
+               break;
+         }
+      } catch (UnsupportedOperationException exception) {
+         throw b(exception);
+      }
+      this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.a(param1.k(), param1.l());
+   }
 
    @SubscribeEvent
    public final void d(@NotNull llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII param1) {
-      boolean var2 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
+      boolean var2 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
       Intrinsics.checkNotNullParameter(param1, "event");
-      if (var2) {
-        if (!this.G()) {
-          return;
-        }
-      } else {
-        if (this.aL() == null) {
-          return;
-        }
+      try {
+         if (!var2 && (!this.G() || this.aL() == null)) {
+            return;
+         }
+      } catch (UnsupportedOperationException exception) {
+         throw b(exception);
       }
       this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.e();
    }
 
    @SubscribeEvent
    public final void b(@NotNull IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll param1) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d ()Z
-      // 003: aload 1
-      // 004: sipush 26727
-      // 007: sipush 8704
-      // 00a: pop2
-      // 00b: ldc_w "event"
-      // 00e: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 011: istore 2
-      // 012: aload 0
-      // 013: iload 2
-      // 014: ifne 02a
-      // 017: invokevirtual me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.G ()Z
-      // 01a: ifne 029
-      // 01d: goto 024
-      // 020: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 023: athrow
-      // 024: return
-      // 025: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 028: athrow
-      // 029: aload 0
-      // 02a: invokevirtual me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.aL ()Lme/octo/client/lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll;
-      // 02d: dup
-      // 02e: ifnonnull 037
-      // 031: pop
-      // 032: return
-      // 033: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 036: athrow
-      // 037: astore 3
-      // 038: aload 1
-      // 039: getfield me/octo/client/events/impl/IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lnet/minecraft/network/protocol/Packet;
-      // 03c: astore 4
-      // 03e: aload 4
-      // 040: instanceof net/minecraft/network/protocol/game/ClientboundSystemChatPacket
-      // 043: iload 2
-      // 044: ifne 06b
-      // 047: ifeq 06e
-      // 04a: goto 051
-      // 04d: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 050: athrow
-      // 051: aload 4
-      // 053: checkcast net/minecraft/network/protocol/game/ClientboundSystemChatPacket
-      // 056: iload 2
-      // 057: ifne 074
-      // 05a: goto 061
-      // 05d: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 060: athrow
-      // 061: invokevirtual net/minecraft/network/protocol/game/ClientboundSystemChatPacket.overlay ()Z
-      // 064: goto 06b
-      // 067: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 06a: athrow
-      // 06b: ifeq 06f
-      // 06e: return
-      // 06f: aload 4
-      // 071: checkcast net/minecraft/network/protocol/game/ClientboundSystemChatPacket
-      // 074: invokevirtual net/minecraft/network/protocol/game/ClientboundSystemChatPacket.content ()Lnet/minecraft/network/chat/Component;
-      // 077: invokeinterface net/minecraft/network/chat/Component.getString ()Ljava/lang/String; 1
-      // 07c: dup
-      // 07d: sipush 26733
-      // 080: sipush -29538
-      // 083: pop2
-      // 084: ldc_w "getString(...)"
-      // 087: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 08a: astore 5
-      // 08c: aload 3
-      // 08d: invokevirtual me/octo/client/lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll.d ()Z
-      // 090: iload 2
-      // 091: ifne 111
-      // 094: ifeq 10d
-      // 097: goto 09e
-      // 09a: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 09d: athrow
-      // 09e: getstatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI Lkotlin/text/Regex;
-      // 0a1: aload 5
-      // 0a3: checkcast java/lang/CharSequence
-      // 0a6: bipush 0
-      // 0a7: bipush 2
-      // 0a8: aconst_null
-      // 0a9: invokestatic kotlin/text/Regex.find$default (Lkotlin/text/Regex;Ljava/lang/CharSequence;IILjava/lang/Object;)Lkotlin/text/MatchResult;
-      // 0ac: astore 6
-      // 0ae: aload 6
-      // 0b0: iload 2
-      // 0b1: ifne 0c0
-      // 0b4: ifnull 10d
-      // 0b7: goto 0be
-      // 0ba: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 0bd: athrow
-      // 0be: aload 6
-      // 0c0: astore 7
-      // 0c2: bipush 0
-      // 0c3: istore 8
-      // 0c5: iload 2
-      // 0c6: ifne 10b
-      // 0c9: aload 7
-      // 0cb: invokeinterface kotlin/text/MatchResult.getGroupValues ()Ljava/util/List; 1
-      // 0d0: bipush 1
-      // 0d1: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 0d6: checkcast java/lang/String
-      // 0d9: ldc_w ","
-      // 0dc: ldc_w ""
-      // 0df: bipush 0
-      // 0e0: bipush 4
-      // 0e1: aconst_null
-      // 0e2: invokestatic kotlin/text/StringsKt.replace$default (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)Ljava/lang/String;
-      // 0e5: invokestatic kotlin/text/StringsKt.toIntOrNull (Ljava/lang/String;)Ljava/lang/Integer;
-      // 0e8: dup
-      // 0e9: ifnull 10a
-      // 0ec: goto 0f3
-      // 0ef: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 0f2: athrow
-      // 0f3: checkcast java/lang/Number
-      // 0f6: invokevirtual java/lang/Number.intValue ()I
-      // 0f9: istore 9
-      // 0fb: bipush 0
-      // 0fc: istore 10
-      // 0fe: aload 0
-      // 0ff: getfield me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll Lme/octo/client/lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl;
-      // 102: iload 9
-      // 104: invokevirtual me/octo/client/lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.a (I)V
-      // 107: goto 10c
-      // 10a: pop
-      // 10b: nop
-      // 10c: return
-      // 10d: aload 3
-      // 10e: invokevirtual me/octo/client/lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll.e ()Z
-      // 111: iload 2
-      // 112: ifne 1a2
-      // 115: ifeq 196
-      // 118: goto 11f
-      // 11b: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 11e: athrow
-      // 11f: getstatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI Lkotlin/text/Regex;
-      // 122: aload 5
-      // 124: checkcast java/lang/CharSequence
-      // 127: bipush 0
-      // 128: bipush 2
-      // 129: aconst_null
-      // 12a: invokestatic kotlin/text/Regex.find$default (Lkotlin/text/Regex;Ljava/lang/CharSequence;IILjava/lang/Object;)Lkotlin/text/MatchResult;
-      // 12d: astore 6
-      // 12f: aload 6
-      // 131: iload 2
-      // 132: ifne 141
-      // 135: ifnull 196
-      // 138: goto 13f
-      // 13b: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 13e: athrow
-      // 13f: aload 6
-      // 141: astore 7
-      // 143: bipush 0
-      // 144: istore 8
-      // 146: iload 2
-      // 147: ifne 173
-      // 14a: aload 7
-      // 14c: invokeinterface kotlin/text/MatchResult.getGroupValues ()Ljava/util/List; 1
-      // 151: bipush 1
-      // 152: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 157: checkcast java/lang/String
-      // 15a: invokestatic kotlin/text/StringsKt.toIntOrNull (Ljava/lang/String;)Ljava/lang/Integer;
-      // 15d: dup
-      // 15e: ifnull 172
-      // 161: goto 168
-      // 164: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 167: athrow
-      // 168: invokevirtual java/lang/Integer.intValue ()I
-      // 16b: goto 174
-      // 16e: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 171: athrow
-      // 172: pop
-      // 173: bipush 1
-      // 174: istore 9
-      // 176: aload 0
-      // 177: getfield me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll Lme/octo/client/lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl;
-      // 17a: getstatic me/octo/client/utils/lIlIlllllllIIlIlIlllIIllIlllllIlllllllllIIlIlllIlIlIllIlIlIIlIlIIIllllllIIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/utils/lIlIlllllllIIlIlIlllIIllIlllllIlllllllllIIlIlllIlIlIllIlIlIIlIlIIIllllllIIIlIIllllIIl;
-      // 17d: aload 7
-      // 17f: invokeinterface kotlin/text/MatchResult.getGroupValues ()Ljava/util/List; 1
-      // 184: bipush 2
-      // 185: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 18a: checkcast java/lang/String
-      // 18d: invokevirtual me/octo/client/utils/lIlIlllllllIIlIlIlllIIllIlllllIlllllllllIIlIlllIlIlIllIlIlIIlIlIIIllllllIIIlIIllllIIl.b (Ljava/lang/String;)Ljava/lang/String;
-      // 190: iload 9
-      // 192: invokevirtual me/octo/client/lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.b (Ljava/lang/String;I)V
-      // 195: return
-      // 196: aload 3
-      // 197: invokevirtual me/octo/client/lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll.f ()Ljava/util/List;
-      // 19a: checkcast java/util/Collection
-      // 19d: invokeinterface java/util/Collection.isEmpty ()Z 1
-      // 1a2: iload 2
-      // 1a3: ifne 1b1
-      // 1a6: ifne 1b4
-      // 1a9: goto 1b0
-      // 1ac: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 1af: athrow
-      // 1b0: bipush 1
-      // 1b1: goto 1b5
-      // 1b4: bipush 0
-      // 1b5: ifeq 25c
-      // 1b8: getstatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI Lkotlin/text/Regex;
-      // 1bb: aload 5
-      // 1bd: checkcast java/lang/CharSequence
-      // 1c0: bipush 0
-      // 1c1: bipush 2
-      // 1c2: aconst_null
-      // 1c3: invokestatic kotlin/text/Regex.find$default (Lkotlin/text/Regex;Ljava/lang/CharSequence;IILjava/lang/Object;)Lkotlin/text/MatchResult;
-      // 1c6: astore 6
-      // 1c8: aload 6
-      // 1ca: iload 2
-      // 1cb: ifne 1da
-      // 1ce: ifnull 25c
-      // 1d1: goto 1d8
-      // 1d4: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 1d7: athrow
-      // 1d8: aload 6
-      // 1da: astore 7
-      // 1dc: bipush 0
-      // 1dd: istore 8
-      // 1df: aload 3
-      // 1e0: invokevirtual me/octo/client/lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll.f ()Ljava/util/List;
-      // 1e3: checkcast java/lang/Iterable
-      // 1e6: astore 9
-      // 1e8: bipush 0
-      // 1e9: istore 10
-      // 1eb: aload 9
-      // 1ed: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-      // 1f2: astore 11
-      // 1f4: aload 11
-      // 1f6: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 1fb: ifeq 23e
-      // 1fe: aload 11
-      // 200: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 205: astore 12
-      // 207: aload 12
-      // 209: checkcast me/octo/client/llIIIlIIIlllIIlIIlllIIlIIlIllIlIIlIIIIllllllIllIIIIlIllllIIIlIIlIlIIlIlIIIIIIIIlIlIII
-      // 20c: astore 13
-      // 20e: bipush 0
-      // 20f: istore 14
-      // 211: aload 13
-      // 213: invokevirtual me/octo/client/llIIIlIIIlllIIlIIlllIIlIIlIllIlIIlIIIIllllllIllIIIIlIllllIIIlIIlIlIIlIlIIIIIIIIlIlIII.a ()Ljava/lang/String;
-      // 216: aload 7
-      // 218: invokeinterface kotlin/text/MatchResult.getGroupValues ()Ljava/util/List; 1
-      // 21d: bipush 1
-      // 21e: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 223: checkcast java/lang/String
-      // 226: checkcast java/lang/CharSequence
-      // 229: invokestatic kotlin/text/StringsKt.trim (Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
-      // 22c: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-      // 22f: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 232: ifeq 1f4
-      // 235: aload 12
-      // 237: iload 2
-      // 238: ifne 209
-      // 23b: goto 23f
-      // 23e: aconst_null
-      // 23f: checkcast me/octo/client/llIIIlIIIlllIIlIIlllIIlIIlIllIlIIlIIIIllllllIllIIIIlIllllIIIlIIlIlIIlIlIIIIIIIIlIlIII
-      // 242: dup
-      // 243: ifnonnull 24c
-      // 246: pop
-      // 247: return
-      // 248: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 24b: athrow
-      // 24c: astore 15
-      // 24e: aload 0
-      // 24f: getfield me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll Lme/octo/client/lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl;
-      // 252: aload 15
-      // 254: invokevirtual me/octo/client/llIIIlIIIlllIIlIIlllIIlIIlIllIlIIlIIIIllllllIllIIIIlIllllIIIlIIlIlIIlIlIIIIIIIIlIlIII.b ()Ljava/lang/String;
-      // 257: bipush 1
-      // 258: invokevirtual me/octo/client/lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.b (Ljava/lang/String;I)V
-      // 25b: return
-      // 25c: return
+      boolean var2 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
+      Intrinsics.checkNotNullParameter(param1, "event");
+      lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll var3;
+      try {
+         if (!var2 && !this.G()) {
+            return;
+         }
+         var3 = this.aL();
+      } catch (UnsupportedOperationException exception) {
+         throw b(exception);
+      }
+      if (var3 == null) {
+         return;
+      }
+      net.minecraft.network.protocol.Packet<?> var4 = param1.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      try {
+         if (var2 ? var4 instanceof ClientboundSystemChatPacket
+            : !(var4 instanceof ClientboundSystemChatPacket) || ((ClientboundSystemChatPacket)var4).overlay()) {
+            return;
+         }
+      } catch (UnsupportedOperationException exception) {
+         throw b(exception);
+      }
+      String var5 = ((ClientboundSystemChatPacket)var4).content().getString();
+      Intrinsics.checkNotNullExpressionValue(var5, "getString(...)");
+      boolean var16;
+      try {
+         var16 = var3.d();
+      } catch (UnsupportedOperationException exception) {
+         throw b(exception);
+      }
+      if (!var2) {
+         // Regex.find default mask 2 is startIndex 0. StringsKt.replace mask 4 is ignoreCase false.
+         if (var16) {
+            MatchResult var6 = lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI.find(var5, 0);
+            if (var6 != null) {
+               Integer var9;
+               try {
+                  var9 = StringsKt.toIntOrNull(StringsKt.replace(var6.getGroupValues().get(1), ",", "", false));
+               } catch (UnsupportedOperationException exception) {
+                  throw b(exception);
+               }
+               if (var9 != null) {
+                  this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.a(var9.intValue());
+               }
+               return;
+            }
+         }
+         if (var3.e()) {
+            MatchResult var6 = lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI.find(var5, 0);
+            if (var6 != null) {
+               Integer var9;
+               try {
+                  var9 = StringsKt.toIntOrNull(var6.getGroupValues().get(1));
+               } catch (UnsupportedOperationException exception) {
+                  throw b(exception);
+               }
+               int var10 = var9 == null ? 1 : var9.intValue();
+               this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.b(me.octo.client.utils.lIlIlllllllIIlIlIlllIIllIlllllIlllllllllIIlIlllIlIlIllIlIlIIlIlIIIllllllIIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var6.getGroupValues().get(2)), var10);
+               return;
+            }
+         }
+         var16 = !var3.f().isEmpty();
+      }
+      if (var16) {
+         MatchResult var6 = IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI.find(var5, 0);
+         if (var6 != null) {
+            for (llIIIlIIIlllIIlIIlllIIlIIlIllIlIIlIIIIllllllIllIIIIlIllllIIIlIIlIlIIlIlIIIIIIIIlIlIII var13 : var3.f()) {
+               if (Intrinsics.areEqual(var13.a(), StringsKt.trim((CharSequence)var6.getGroupValues().get(1)).toString())) {
+                  this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.b(var13.b(), 1);
+                  return;
+               }
+            }
+         }
+      }
    }
 
    @SubscribeEvent
    public final void a(@NotNull IlllllllIIIlIlllllIIIllIlIIIlIlIlIIllllIlIlIlIlllIIIIlIIlIlllIllllIlIlIIlIIIlIIIIIIll param1) {
-      kotlin.jvm.internal.Intrinsics.checkNotNullParameter(param1, "event");
-      if (!this.G()) {
-         return;
-      }
-      me.octo.client.lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll var3 = this.aL();
-      if (var3 == null) {
-         return;
-      }
-      if (!var3.c()) {
-         return;
-      }
-      if (param1.m() != me.octo.client.events.impl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
-         return;
+      boolean var2 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
+      Intrinsics.checkNotNullParameter(param1, "event");
+      try {
+         if (var2 && !this.G()) {
+            return;
+         }
+         lIIllIIlIllIIllIIlIIIIIlIlIlllIIIlllllllllIlIllIIIIlllllllllIlIllIIIlIlllllllIlllIlll var3 = this.aL();
+         if (var3 == null || !var3.c()) {
+            return;
+         }
+         if (var2 && param1.m() != me.octo.client.events.impl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+            return;
+         }
+      } catch (UnsupportedOperationException exception) {
+         throw b(exception);
       }
       double var4 = param1.k();
-      if (var4 >= 200.0D && var4 <= 15000.0D) {
-         this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.a((int)var4);
+      if (var2 ? 200.0D <= var4 && var4 <= 15000.0D : var4 != 200.0D) {
+         this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.a((int)param1.k());
       }
    }
 
    public void aM() {
-      boolean var1 = me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
+      boolean var1 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
+      this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.a();
       if (var1) {
-        if (this.aL() != null) {
-          me.octo.client.lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll;
-        }
-        this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.g();
-        this.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll.a();
-        this.aD();
-        me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.a(this.aj());
-        me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.a(this.aj(), new java.util.function.BiConsumer<me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI, java.lang.String>() {
-          public void accept(me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var1, java.lang.String var2) {
-            me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a(me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.this, var1, var2);
-          }
-        });
-        me.octo.client.IlllIIIIlIIlIlIlIIlIIlllIlIIIllllIlIlllIIlIIllIIllIlIIlIllIlllIIIlIIIIlllIIlllIIllIlI.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.c();
-        me.octo.client.utils.IIIIIIlIIIlIIIIllIllIlIllIIIIIIlIIIllIllllllIIIllllIlIIlIlIIIlllIIIIllllIIIIlIIIllllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(java.lang.System.currentTimeMillis());
-        me.octo.client.utils.IIIIIIlIIIlIIIIllIllIlIllIIIIIIlIIIllIllllllIIIllllIlIIlIlIIIlllIIIIllllIIIIlIIIllllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(0);
-        this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.n();
+         try {
+            if (this.aL() != null) {
+               lIIlllIIIIIllIIlIlIllllllIlIIlIlllIIlIllIIIIlIIllIlIlllIlIIlIIlIIllIlIIllIIIIlIlIIIIl.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll;
+            }
+         } catch (UnsupportedOperationException exception) {
+            throw b(exception);
+         }
+         this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.g();
+         this.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll.a();
+         this.aD();
+         IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.a(this.aj());
+         IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.a(this.aj(), (IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var2, String var3) -> IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a(this, var2, var3));
+         IlllIIIIlIIlIlIlIIlIIlllIlIIIllllIlIlllIIlIIllIIllIlIIlIllIlllIIIlIIIIlllIIlllIIllIlI.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.c();
+         IIIIIIlIIIlIIIIllIllIlIllIIIIIIlIIIllIllllllIIIllllIlIIlIlIIIlllIIIIllllIIIIlIIIllllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(System.currentTimeMillis());
+         IIIIIIlIIIlIIIIllIllIlIllIIIIIIlIIIllIllllllIIIllllIlIIlIlIIIlllIIIIllllIIIIlIIIllllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(0);
+         this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.n();
       }
-      this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.o();
+      this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.o();
    }
 
    public void aN() {
@@ -1361,90 +1177,31 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
       String param1,
       me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI param2
    ) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 00: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d ()Z
-      // 03: aload 0
-      // 04: invokevirtual me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.aj ()Ljava/lang/String;
-      // 07: aload 1
-      // 08: sipush 26731
-      // 0b: sipush -29476
-      // 0e: pop2
-      // 0f: ldc_w "Macro Safety Status: "
-      // 12: dup_x2
-      // 13: pop
-      // 14: ldc_w " "
-      // 17: swap
-      // 18: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001\u0001" ]
-      // 1d: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c (Ljava/lang/String;)V
-      // 20: istore 3
-      // 21: getstatic me/octo/client/utils/IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/utils/IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII;
-      // 24: ldc2_w 8000
-      // 27: sipush 26732
-      // 2a: sipush 11692
-      // 2d: pop2
-      // 2e: ldc_w "Macro Safety"
-      // 31: aload 0
-      // 32: invokevirtual me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.aj ()Ljava/lang/String;
-      // 35: aload 1
-      // 36: sipush 26701
-      // 39: sipush 27234
-      // 3c: pop2
-      // 3d: ldc_w " is now "
-      // 40: swap
-      // 41: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001" ]
-      // 46: aload 2
-      // 47: getstatic me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lme/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;
-      // 4a: if_acmpne 57
-      // 4d: getstatic me/octo/client/utils/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/utils/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 50: goto 5a
-      // 53: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 56: athrow
-      // 57: getstatic me/octo/client/utils/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lme/octo/client/utils/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 5a: invokevirtual me/octo/client/utils/IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.b (JLjava/lang/String;Ljava/lang/String;Lme/octo/client/utils/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;)V
-      // 5d: aload 0
-      // 5e: invokevirtual me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.ap ()Lnet/minecraft/client/Minecraft;
-      // 61: getfield net/minecraft/client/Minecraft.player Lnet/minecraft/client/player/LocalPlayer;
-      // 64: dup
-      // 65: ifnull b5
-      // 68: aload 2
-      // 69: iload 3
-      // 6a: ifne 97
-      // 6d: goto 74
-      // 70: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 73: athrow
-      // 74: getstatic me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lme/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;
-      // 77: if_acmpne 91
-      // 7a: goto 81
-      // 7d: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 80: athrow
-      // 81: getstatic net/minecraft/sounds/SoundEvents.NOTE_BLOCK_BASS Lnet/minecraft/core/Holder$Reference;
-      // 84: invokevirtual net/minecraft/core/Holder$Reference.value ()Ljava/lang/Object;
-      // 87: checkcast net/minecraft/sounds/SoundEvent
-      // 8a: goto 9a
-      // 8d: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // 90: athrow
-      // 91: getstatic net/minecraft/sounds/SoundEvents.NOTE_BLOCK_PLING Lnet/minecraft/core/Holder$Reference;
-      // 94: invokevirtual net/minecraft/core/Holder$Reference.value ()Ljava/lang/Object;
-      // 97: checkcast net/minecraft/sounds/SoundEvent
-      // 9a: fconst_1
-      // 9b: aload 2
-      // 9c: getstatic me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lme/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;
-      // 9f: if_acmpne ac
-      // a2: ldc_w 0.5
-      // a5: goto af
-      // a8: invokestatic me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.b (Ljava/lang/UnsupportedOperationException;)Ljava/lang/UnsupportedOperationException;
-      // ab: athrow
-      // ac: ldc_w 1.5
-      // af: invokevirtual net/minecraft/client/player/LocalPlayer.playSound (Lnet/minecraft/sounds/SoundEvent;FF)V
-      // b2: goto b6
-      // b5: pop
-      // b6: return
+      boolean var3 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Macro Safety Status: " + param0.aj() + " " + param1);
+      LocalPlayer var4;
+      try {
+         IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIllIIlllllllIIIlllIIIlIllII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(8000L, "Macro Safety", param0.aj() + " is now " + param1,
+            param2 == IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl ? me.octo.client.utils.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII : me.octo.client.utils.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
+         var4 = param0.ap().player;
+      } catch (UnsupportedOperationException exception) {
+         throw b(exception);
+      }
+      if (var4 != null) {
+         net.minecraft.sounds.SoundEvent var5;
+         if (var3) {
+            var5 = (net.minecraft.sounds.SoundEvent)(Object)param2;
+         } else if (param2 == IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) {
+            try {
+               var5 = SoundEvents.NOTE_BLOCK_BASS.value();
+            } catch (UnsupportedOperationException exception) {
+               throw b(exception);
+            }
+         } else {
+            var5 = SoundEvents.NOTE_BLOCK_PLING.value();
+         }
+         var4.playSound(var5, 1.0F, param2 == IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl ? 0.5F : 1.5F);
+      }
    }
 
    private static final void a(
@@ -1452,7 +1209,7 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
       me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var1,
       String var2
    ) {
-      var0.ap().execute(null);
+      var0.ap().execute(() -> IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a(var0, var2, var1));
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -2039,52 +1796,47 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-      public static Object IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX missing field
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
       private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
       }
 
       @NotNull
       public final Regex a() {
-         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI;
+         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.aV();
       }
 
       @NotNull
       public final Regex b() {
-         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI;
+         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.aW();
       }
 
       @NotNull
       public final Regex c() {
-         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI;
+         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.aX();
       }
 
       @NotNull
       public final lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI d() {
-         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl;
+         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.aY();
       }
 
       @NotNull
       public final IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll e() {
-         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IlllIIllIlIllIIllIIIIlIlIllIlIIlllIIIIlIIIIIIIIIIlIlIIlllIllIlIlIlIllIIllIIlIIlIllllI;
+         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.aZ();
       }
 
       @NotNull
       public final llIlIlIIlIIlIlIllIIIIIIIIlIIIIlIIlIIllllllIIIllIIllllIlIlllIIIIllIIIIlllllIlIIllllIIl f() {
-         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI;
+         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a0();
       }
 
       @NotNull
       public final llIIIIlIIIIIIlllIIlIIIIIIlIIIlIIllIlllIlIIIlllIlIIIllIlIIIllIlIlIIlIIlIIIlIlIIllllIll g() {
-         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII;
+         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a1();
       }
 
       @NotNull
       public final lIlIIlIlIllIlIllIlIIlIIlllIlIIIllllllIIllIlIIIIIllIlIIllIlllllIlIIIlIllIIIlIllIllIIIl h() {
-         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII;
+         return IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.a2();
       }
        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker var1) { this(); }
    }
@@ -2101,20 +1853,24 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
       int var10,
       Object var11
    ) {
+      boolean var12 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
       if (var11 != null) {
          throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: addStuckCheck");
       }
 
-      if ((var10 & 8) != 0) {
-         var4 = 3000L;
-      }
-
-      if ((var10 & 16) != 0) {
-         var6 = false;
-      }
-
-      if ((var10 & 32) != 0) {
-         var7 = true;
+      if (var12) {
+         if ((var10 & 8) != 0) {
+            var4 = 3000L;
+         }
+         if ((var10 & 16) != 0) {
+            var6 = false;
+         }
+         if ((var10 & 32) != 0) {
+            var7 = true;
+         }
+      } else {
+         // The alternate path forwards mask & 8 to a boolean field. PUTFIELD retains only its low bit.
+         var7 = false;
       }
 
       var0.a(var1, var2, var3, var4, var6, var7, var8, var9);
@@ -2138,16 +1894,19 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
          throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: addStuckCheck");
       }
 
-      if (!var13 && (var11 & 8) != 0) {
-         var5 = 3000L;
-      }
-
-      if (!var13 && (var11 & 16) != 0) {
-         var7 = false;
-      }
-
-      if (!var13 && (var11 & 32) != 0) {
-         var8 = true;
+      if (!var13) {
+         if ((var11 & 8) != 0) {
+            var5 = 3000L;
+         }
+         if ((var11 & 16) != 0) {
+            var7 = false;
+         }
+         if ((var11 & 32) != 0) {
+            var8 = true;
+         }
+      } else {
+         // The alternate path forwards mask & 8 to a boolean field. PUTFIELD retains only its low bit.
+         var8 = false;
       }
 
       var0.a(var1, var2, var3, var5, var7, var8, var9, var10);
@@ -2172,16 +1931,19 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
          throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: addStuckCheck");
       }
 
-      if (!var14 && (var12 & 8) != 0) {
-         var5 = 3000L;
-      }
-
-      if (!var14 && (var12 & 32) != 0) {
-         var8 = false;
-      }
-
-      if (!var14 && (var12 & 64) != 0) {
-         var9 = true;
+      if (!var14) {
+         if ((var12 & 8) != 0) {
+            var5 = 3000L;
+         }
+         if ((var12 & 32) != 0) {
+            var8 = false;
+         }
+         if ((var12 & 64) != 0) {
+            var9 = true;
+         }
+      } else {
+         // The alternate path forwards mask & 8 to a boolean field. PUTFIELD retains only its low bit.
+         var9 = false;
       }
 
       var0.a(var1, var2, var3, var5, var7, var8, var9, var10, var11);
@@ -2201,20 +1963,24 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
       int var11,
       Object var12
    ) {
+      boolean var13 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
       if (var12 != null) {
          throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: addStuckCheck");
       }
 
-      if ((var11 & 8) != 0) {
-         var4 = 3000L;
-      }
-
-      if ((var11 & 32) != 0) {
-         var7 = false;
-      }
-
-      if ((var11 & 64) != 0) {
-         var8 = true;
+      if (var13) {
+         if ((var11 & 8) != 0) {
+            var4 = 3000L;
+         }
+         if ((var11 & 32) != 0) {
+            var7 = false;
+         }
+         if ((var11 & 64) != 0) {
+            var8 = true;
+         }
+      } else {
+         // The alternate path forwards mask & 8 to a boolean field. PUTFIELD retains only its low bit.
+         var8 = false;
       }
 
       var0.a(var1, var2, var3, var4, var6, var7, var8, var9, var10);
@@ -2234,24 +2000,27 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
       int var12,
       Object var13
    ) {
+      boolean var14 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
       if (var13 != null) {
          throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: addStuckCheck");
       }
 
-      if ((var12 & 8) != 0) {
-         var5 = 3000L;
-      }
-
-      if ((var12 & 16) != 0) {
-         var7 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI::aT;
-      }
-
-      if ((var12 & 32) != 0) {
-         var8 = false;
-      }
-
-      if ((var12 & 64) != 0) {
-         var9 = true;
+      if (var14) {
+         if ((var12 & 8) != 0) {
+            var5 = 3000L;
+         }
+         if ((var12 & 16) != 0) {
+            var7 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI::aT;
+         }
+         if ((var12 & 32) != 0) {
+            var8 = false;
+         }
+         if ((var12 & 64) != 0) {
+            var9 = true;
+         }
+      } else {
+         // The alternate path forwards mask & 8 to a boolean field. PUTFIELD retains only its low bit.
+         var9 = false;
       }
 
       var0.a(var1, var2, var3, var5, var7, var8, var9, var10, var11);
@@ -2271,24 +2040,27 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
       int var11,
       Object var12
    ) {
+      boolean var13 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
       if (var12 != null) {
          throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: addStuckCheck");
       }
 
-      if ((var11 & 8) != 0) {
-         var4 = 3000L;
-      }
-
-      if ((var11 & 16) != 0) {
-         var6 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI::aU;
-      }
-
-      if ((var11 & 32) != 0) {
-         var7 = false;
-      }
-
-      if ((var11 & 64) != 0) {
-         var8 = true;
+      if (!var13) {
+         if ((var11 & 8) != 0) {
+            var4 = 3000L;
+         }
+         if ((var11 & 16) != 0) {
+            var6 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI::aU;
+         }
+         if ((var11 & 32) != 0) {
+            var7 = false;
+         }
+         if ((var11 & 64) != 0) {
+            var8 = true;
+         }
+      } else {
+         // The alternate path forwards mask & 8 to a boolean field. PUTFIELD retains only its low bit.
+         var8 = false;
       }
 
       var0.a(var1, var2, var3, var4, var6, var7, var8, var9, var10);
@@ -2307,11 +2079,14 @@ public class IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIl
    }
 
    static void a(IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI var0, String var1, boolean var2, int var3, Object var4) {
+      boolean var5 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
       if (var4 != null) {
          throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: stopFromSystemMessage");
       }
 
-      if ((var3 & 2) != 0) {
+      if (!var5) {
+         var2 = (var3 & 2) != 0;
+      } else if ((var3 & 2) != 0) {
          var2 = false;
       }
 

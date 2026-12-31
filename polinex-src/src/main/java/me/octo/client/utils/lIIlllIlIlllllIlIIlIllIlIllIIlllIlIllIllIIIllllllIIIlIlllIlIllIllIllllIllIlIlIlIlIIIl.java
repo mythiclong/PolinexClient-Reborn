@@ -589,7 +589,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2, false);
+      a(var0, var1, var2, false, 8, null);
    }
 
    @JvmStatic
@@ -601,7 +601,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, 0.0F, false);
+      a(var0, var1, 0.0F, false, 12, null);
    }
 
    @JvmStatic
@@ -610,7 +610,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21489;
       short var10002 = -18372;
       Intrinsics.checkNotNullParameter(var0, "pos");
-      a(var0, var1, 0.0F);
+      a(var0, var1, 0.0F, 4, null);
    }
 
    @JvmStatic
@@ -624,7 +624,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2, false);
+      a(var0, var1, var2, false, 8, null);
    }
 
    @JvmStatic
@@ -636,7 +636,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, 0.0F, false);
+      a(var0, var1, 0.0F, false, 12, null);
    }
 
    @JvmStatic
@@ -645,7 +645,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21497;
       short var10002 = -15592;
       Intrinsics.checkNotNullParameter(var0, "box");
-      a(var0, var1, 0.0F);
+      a(var0, var1, 0.0F, 4, null);
    }
 
    @JvmStatic
@@ -657,7 +657,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, false);
+      a(var0, var1, false, 4, null);
    }
 
    @JvmStatic
@@ -669,7 +669,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, false);
+      a(var0, var1, false, 4, null);
    }
 
    @JvmStatic
@@ -681,7 +681,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      b(var0, var1, false);
+      b(var0, var1, false, 4, null);
    }
 
    @JvmStatic
@@ -693,7 +693,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, 0.0F);
+      a(var0, var1, 0.0F, 4, null);
    }
 
    @JvmStatic
@@ -702,7 +702,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21489;
       short var10002 = -18372;
       Intrinsics.checkNotNullParameter(var0, "pos");
-      b(var0, var1, 0.0F);
+      b(var0, var1, 0.0F, 4, null);
    }
 
    @JvmStatic
@@ -722,7 +722,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21495;
       var10002 = -19407;
       Intrinsics.checkNotNullParameter(var2, "fillColor");
-      a(var0, var1, var2, var3, false);
+      a(var0, var1, var2, var3, false, 16, null);
    }
 
    @JvmStatic
@@ -741,7 +741,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21500;
       var10002 = 8860;
       Intrinsics.checkNotNullParameter(var2, "fillColor");
-      a(var0, var1, var2, 0.0F, false);
+      a(var0, var1, var2, 0.0F, false, 24, null);
    }
 
    @JvmStatic
@@ -755,7 +755,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2, var3);
+      a(var0, var1, var2, var3, 0, 16, null);
    }
 
    @JvmStatic
@@ -769,7 +769,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2);
+      a(var0, var1, var2, 0, 0, 24, null);
    }
 
    @JvmStatic
@@ -781,7 +781,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1);
+      a(var0, var1, 0, 0, 0, 28, null);
    }
 
    @JvmStatic
@@ -790,7 +790,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21496;
       short var10002 = -20602;
       Intrinsics.checkNotNullParameter(var0, "pos");
-      a(var0, var1, var2, var3);
+      a(var0, var1, var2, var3, 0, 16, null);
    }
 
    @JvmStatic
@@ -799,7 +799,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21489;
       short var10002 = -18372;
       Intrinsics.checkNotNullParameter(var0, "pos");
-      a(var0, var1, var2);
+      a(var0, var1, var2, 0, 0, 24, null);
    }
 
    @JvmStatic
@@ -808,7 +808,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21489;
       short var10002 = -18372;
       Intrinsics.checkNotNullParameter(var0, "pos");
-      a(var0, var1);
+      a(var0, var1, 0, 0, 0, 28, null);
    }
 
    @JvmStatic
@@ -822,7 +822,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2, var3);
+      a(var0, var1, var2, var3, 0, 16, null);
    }
 
    @JvmStatic
@@ -834,7 +834,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2);
+      a(var0, var1, var2, 0, 0, 24, null);
    }
 
    @JvmStatic
@@ -846,7 +846,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1);
+      a(var0, var1, 0, 0, 0, 28, null);
    }
 
    @JvmStatic
@@ -855,7 +855,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21497;
       short var10002 = -15592;
       Intrinsics.checkNotNullParameter(var0, "box");
-      a(var0, var1, var2, var3);
+      a(var0, var1, var2, var3, 0, 16, null);
    }
 
    @JvmStatic
@@ -864,7 +864,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21497;
       short var10002 = -15592;
       Intrinsics.checkNotNullParameter(var0, "box");
-      a(var0, var1, var2);
+      a(var0, var1, var2, 0, 0, 24, null);
    }
 
    @JvmStatic
@@ -873,7 +873,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21497;
       short var10002 = -15592;
       Intrinsics.checkNotNullParameter(var0, "box");
-      a(var0, var1);
+      a(var0, var1, 0, 0, 0, 28, null);
    }
 
    @JvmStatic
@@ -890,7 +890,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2, var3);
+      a(var0, var1, var2, var3, 0, 16, null);
    }
 
    @JvmStatic
@@ -904,7 +904,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21491;
       var10002 = -5128;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1, var2);
+      a(var0, var1, var2, 0, 0, 24, null);
    }
 
    @JvmStatic
@@ -918,7 +918,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       var10001 = -21501;
       var10002 = 28808;
       Intrinsics.checkNotNullParameter(var1, "color");
-      a(var0, var1);
+      a(var0, var1, 0, 0, 0, 28, null);
    }
 
    @JvmStatic
@@ -927,7 +927,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21494;
       short var10002 = 2206;
       Intrinsics.checkNotNullParameter(var0, "positions");
-      a(var0, var1, var2, var3);
+      a(var0, var1, var2, var3, 0, 16, null);
    }
 
    @JvmStatic
@@ -936,7 +936,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21494;
       short var10002 = 2206;
       Intrinsics.checkNotNullParameter(var0, "positions");
-      a(var0, var1, var2);
+      a(var0, var1, var2, 0, 0, 24, null);
    }
 
    @JvmStatic
@@ -945,7 +945,7 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       short var10001 = -21494;
       short var10002 = 2206;
       Intrinsics.checkNotNullParameter(var0, "positions");
-      a(var0, var1);
+      a(var0, var1, 0, 0, 0, 28, null);
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -1345,11 +1345,23 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
       return d[var2];
    }
    public static void a(net.minecraft.core.BlockPos var0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, float var2, boolean var3, int var4, java.lang.Object var5) {
-      if ((var4 & 4) != 0) {
-         var2 = 3.0f;
-      }
-      if ((var4 & 8) != 0) {
-         var3 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         // A null state forwards the raw mask through Z to the queue index.
+         if ((var4 & 4) != 0) {
+            int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+            Intrinsics.checkNotNullParameter(var0, "pos");
+            Intrinsics.checkNotNullParameter(var1, "color");
+            IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIlllIlIllIlIIIlIllllIIIllI.a(new AABB(var0), var1, var2, state == null ? 4 : 0);
+            return;
+         }
+         var3 = false;
+      } else {
+         if ((var4 & 4) != 0) {
+            var2 = 3.0f;
+         }
+         if ((var4 & 8) != 0) {
+            var3 = true;
+         }
       }
       a(var0, var1, var2, var3);
       return;
@@ -1364,11 +1376,23 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
    }
 
    public static void a(net.minecraft.world.phys.AABB var0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, float var2, boolean var3, int var4, java.lang.Object var5) {
-      if ((var4 & 4) != 0) {
-         var2 = 3.0f;
-      }
-      if ((var4 & 8) != 0) {
-         var3 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         // A null state forwards the raw mask through Z to the queue index.
+         if ((var4 & 4) != 0) {
+            int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+            Intrinsics.checkNotNullParameter(var0, "box");
+            Intrinsics.checkNotNullParameter(var1, "color");
+            IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIlllIlIllIlIIIlIllllIIIllI.a(var0, var1, var2, state == null ? 4 : 0);
+            return;
+         }
+         var3 = false;
+      } else {
+         if ((var4 & 4) != 0) {
+            var2 = 3.0f;
+         }
+         if ((var4 & 8) != 0) {
+            var3 = true;
+         }
       }
       a(var0, var1, var2, var3);
       return;
@@ -1383,11 +1407,32 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
    }
 
    public static void a(java.util.List var0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, float var2, boolean var3, int var4, java.lang.Object var5) {
-      if ((var4 & 4) != 0) {
-         var2 = 3.0f;
-      }
-      if ((var4 & 8) != 0) {
-         var3 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         // A null state forwards the raw mask through Z to the queue index.
+         if ((var4 & 4) != 0) {
+            int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+            Intrinsics.checkNotNullParameter(var0, "positions");
+            Intrinsics.checkNotNullParameter(var1, "color");
+            for (Object item : var0) {
+               BlockPos pos = (BlockPos)item;
+               int[] step = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+               Intrinsics.checkNotNullParameter(pos, "pos");
+               Intrinsics.checkNotNullParameter(var1, "color");
+               IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIlllIlIllIlIIIlIllllIIIllI.a(new AABB(pos), var1, var2, step == null ? 4 : 0);
+               if (state == null) {
+                  break;
+               }
+            }
+            return;
+         }
+         var3 = false;
+      } else {
+         if ((var4 & 4) != 0) {
+            var2 = 3.0f;
+         }
+         if ((var4 & 8) != 0) {
+            var3 = true;
+         }
       }
       a(var0, var1, var2, var3);
       return;
@@ -1402,32 +1447,81 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
    }
 
    public static void a(net.minecraft.core.BlockPos var0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, boolean var2, int var3, java.lang.Object var4) {
-      if ((var3 & 4) != 0) {
-         var2 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         // A null state forwards the raw mask through Z to the queue index.
+         if ((var3 & 4) != 0) {
+            int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+            Intrinsics.checkNotNullParameter(var0, "pos");
+            Intrinsics.checkNotNullParameter(var1, "color");
+            IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIlllIlIllIlIIIlIllllIIIllI.a(new AABB(var0), var1, state == null ? 4 : 0);
+            return;
+         }
+         var2 = false;
+      } else {
+         if ((var3 & 4) != 0) {
+            var2 = true;
+         }
       }
       a(var0, var1, var2);
       return;
    }
 
    public static void a(net.minecraft.world.phys.AABB var0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, boolean var2, int var3, java.lang.Object var4) {
-      if ((var3 & 4) != 0) {
-         var2 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         // A null state forwards the raw mask through Z to the queue index.
+         if ((var3 & 4) != 0) {
+            Intrinsics.checkNotNullParameter(var0, "box");
+            int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+            Intrinsics.checkNotNullParameter(var1, "color");
+            IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIlllIlIllIlIIIlIllllIIIllI.a(var0, var1, state == null ? 4 : 0);
+            return;
+         }
+         var2 = false;
+      } else {
+         if ((var3 & 4) != 0) {
+            var2 = true;
+         }
       }
       a(var0, var1, var2);
       return;
    }
 
    public static void a(java.util.List var0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, boolean var2, int var3, java.lang.Object var4) {
-      if ((var3 & 4) != 0) {
-         var2 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         // A null state forwards the raw mask through Z to the queue index.
+         if ((var3 & 4) != 0) {
+            Intrinsics.checkNotNullParameter(var0, "positions");
+            int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+            Intrinsics.checkNotNullParameter(var1, "color");
+            for (Object item : var0) {
+               BlockPos pos = (BlockPos)item;
+               int[] step = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+               Intrinsics.checkNotNullParameter(pos, "pos");
+               Intrinsics.checkNotNullParameter(var1, "color");
+               IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIlllIlIllIlIIIlIllllIIIllI.a(new AABB(pos), var1, step == null ? 4 : 0);
+               if (state == null) {
+                  break;
+               }
+            }
+            return;
+         }
+         var2 = false;
+      } else {
+         if ((var3 & 4) != 0) {
+            var2 = true;
+         }
       }
       a(var0, var1, var2);
       return;
    }
 
    public static void b(net.minecraft.core.BlockPos var0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, boolean var2, int var3, java.lang.Object var4) {
-      if ((var3 & 4) != 0) {
-         var2 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         var2 = (var3 & 4) != 0;
+      } else {
+         if ((var3 & 4) != 0) {
+            var2 = true;
+         }
       }
       b(var0, var1, var2);
       return;
@@ -1450,95 +1544,135 @@ public final class lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIl
    }
 
    public static void a(net.minecraft.core.BlockPos var0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var2, float var3, boolean var4, int var5, java.lang.Object var6) {
-      if ((var5 & 8) != 0) {
-         var3 = 3.0f;
-      }
-      if ((var5 & 16) != 0) {
-         var4 = true;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         // A null state forwards the raw mask through Z to the queue index.
+         if ((var5 & 8) != 0) {
+            int[] state = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+            Intrinsics.checkNotNullParameter(var0, "pos");
+            Intrinsics.checkNotNullParameter(var1, "outlineColor");
+            Intrinsics.checkNotNullParameter(var2, "fillColor");
+            AABB box = new AABB(var0);
+            int raw = state == null ? 8 : 0;
+            IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIlllIlIllIlIIIlIllllIIIllI.a(box, var2, raw);
+            IIIIlIlIIlIIlIllIIllIIIIIIllIllIIIlIIIIlIIIlIIIIIlllIlIIlIIIlllIlIllIlIIIlIllllIIIllI.a(box, var1, var3, raw);
+            return;
+         }
+         var4 = false;
+      } else {
+         if ((var5 & 8) != 0) {
+            var3 = 3.0f;
+         }
+         if ((var5 & 16) != 0) {
+            var4 = true;
+         }
       }
       a(var0, var1, var2, var3, var4);
       return;
    }
 
    public static void a(net.minecraft.core.BlockPos var0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, int var2, int var3, int var4, int var5, java.lang.Object var6) {
-      if ((var5 & 4) != 0) {
-         var2 = 2;
-      }
-      if ((var5 & 8) != 0) {
-         var3 = 3;
-      }
-      if ((var5 & 16) != 0) {
-         var4 = 5;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         var4 = var5 & 4;
+      } else {
+         if ((var5 & 4) != 0) {
+            var2 = 2;
+         }
+         if ((var5 & 8) != 0) {
+            var3 = 3;
+         }
+         if ((var5 & 16) != 0) {
+            var4 = 5;
+         }
       }
       a(var0, var1, var2, var3, var4);
       return;
    }
 
    public static void a(net.minecraft.core.BlockPos var0, int var1, int var2, int var3, int var4, int var5, java.lang.Object var6) {
-      if ((var5 & 4) != 0) {
-         var2 = 2;
-      }
-      if ((var5 & 8) != 0) {
-         var3 = 3;
-      }
-      if ((var5 & 16) != 0) {
-         var4 = 5;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         var4 = var5 & 4;
+      } else {
+         if ((var5 & 4) != 0) {
+            var2 = 2;
+         }
+         if ((var5 & 8) != 0) {
+            var3 = 3;
+         }
+         if ((var5 & 16) != 0) {
+            var4 = 5;
+         }
       }
       a(var0, var1, var2, var3, var4);
       return;
    }
 
    public static void a(net.minecraft.world.phys.AABB var0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, int var2, int var3, int var4, int var5, java.lang.Object var6) {
-      if ((var5 & 4) != 0) {
-         var2 = 2;
-      }
-      if ((var5 & 8) != 0) {
-         var3 = 3;
-      }
-      if ((var5 & 16) != 0) {
-         var4 = 5;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         var4 = var5 & 4;
+      } else {
+         if ((var5 & 4) != 0) {
+            var2 = 2;
+         }
+         if ((var5 & 8) != 0) {
+            var3 = 3;
+         }
+         if ((var5 & 16) != 0) {
+            var4 = 5;
+         }
       }
       a(var0, var1, var2, var3, var4);
       return;
    }
 
    public static void a(net.minecraft.world.phys.AABB var0, int var1, int var2, int var3, int var4, int var5, java.lang.Object var6) {
-      if ((var5 & 4) != 0) {
-         var2 = 2;
-      }
-      if ((var5 & 8) != 0) {
-         var3 = 3;
-      }
-      if ((var5 & 16) != 0) {
-         var4 = 5;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         var4 = var5 & 4;
+      } else {
+         if ((var5 & 4) != 0) {
+            var2 = 2;
+         }
+         if ((var5 & 8) != 0) {
+            var3 = 3;
+         }
+         if ((var5 & 16) != 0) {
+            var4 = 5;
+         }
       }
       a(var0, var1, var2, var3, var4);
       return;
    }
 
    public static void a(java.util.List var0, me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var1, int var2, int var3, int var4, int var5, java.lang.Object var6) {
-      if ((var5 & 4) != 0) {
-         var2 = 2;
-      }
-      if ((var5 & 8) != 0) {
-         var3 = 3;
-      }
-      if ((var5 & 16) != 0) {
-         var4 = 5;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         var4 = var5 & 4;
+      } else {
+         if ((var5 & 4) != 0) {
+            var2 = 2;
+         }
+         if ((var5 & 8) != 0) {
+            var3 = 3;
+         }
+         if ((var5 & 16) != 0) {
+            var4 = 5;
+         }
       }
       a(var0, var1, var2, var3, var4);
       return;
    }
 
    public static void a(java.util.List var0, int var1, int var2, int var3, int var4, int var5, java.lang.Object var6) {
-      if ((var5 & 4) != 0) {
-         var2 = 2;
-      }
-      if ((var5 & 8) != 0) {
-         var3 = 3;
-      }
-      if ((var5 & 16) != 0) {
-         var4 = 5;
+      if (lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o() == null) {
+         var4 = var5 & 4;
+      } else {
+         if ((var5 & 4) != 0) {
+            var2 = 2;
+         }
+         if ((var5 & 8) != 0) {
+            var3 = 3;
+         }
+         if ((var5 & 16) != 0) {
+            var4 = 5;
+         }
       }
       a(var0, var1, var2, var3, var4);
       return;

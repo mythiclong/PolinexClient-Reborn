@@ -80,89 +80,48 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
 
     @NotNull
     public final IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[] a(@Nullable Value value, @NotNull lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll2) {
-        Object object;
-        lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray;
-        block12: {
-            int n;
-            block11: {
-                block10: {
-                    Value value2;
-                    block9: {
-                        lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray2 = IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI.b();
-                        Intrinsics.checkNotNullParameter((Object)lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll2, (String)"script");
-                        lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray = lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray2;
-                        try {
-                            value2 = value;
-                            if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray == null) break block9;
-                            if (value2 == null) break block10;
-                        }
-                        catch (Exception exception) {
-                            throw (RuntimeException)IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI.a(exception);
-                        }
-                        value2 = value;
-                    }
-                    try {
-                        n = ((value2.hasArrayElements()) ? 1 : 0);
-                        if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray == null) break block11;
-                        if (n != 0) break block12;
-                    }
-                    catch (Exception exception) {
-                        throw (RuntimeException)IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI.a(exception);
-                    }
-                }
-                n = 0;
-            }
-            return new IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[n];
+        lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] flags = IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI.b();
+        Intrinsics.checkNotNullParameter(lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll2, "script");
+        if (flags == null) {
+            return new IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[value.hasArrayElements() ? 1 : 0];
         }
-        List list = new ArrayList();
-        long l = value.getArraySize();
-        long l2 = 0L;
-        while (l2 < l) {
-            block13: {
-                block14: {
-                    try {
-                        object = value.getArrayElement(l2);
-                        Intrinsics.checkNotNull((Object)object);
-                        IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll iIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll = this.b((Value)object, lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll2);
-                        try {
-                            if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray == null) break block13;
-                            if (iIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll == null) break block14;
-                        }
-                        catch (Exception exception) {
-                            throw (RuntimeException)IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI.a(exception);
-                        }
-                        list.add(iIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll);
-                    }
-                    catch (Exception exception) {
-                        String string = exception.getMessage();
-                        long l3 = l2;
-                        lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Error building setting at index " + l3 + ": " + string);
-                    }
-                }
-                ++l2;
-            }
-            if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray != null) continue;
+        if (value == null || !value.hasArrayElements()) {
+            return new IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[0];
         }
-        Collection collection = list;
-        boolean bl = false;
-        object = collection;
-        return ((me.octo.client.PXDyn)object).toArray(new IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[0]);
+        List<IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll> list = new ArrayList<>();
+        long size = value.getArraySize();
+        for (long index = 0L; index < size; index++) {
+            try {
+                Value object = value.getArrayElement(index);
+                Intrinsics.checkNotNull(object);
+                IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll setting = this.b(object, lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll2);
+                if (setting != null) {
+                    list.add(setting);
+                }
+            } catch (Exception exception) {
+                String message = exception.getMessage();
+                lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Error building setting at index " + index + ": " + message);
+            }
+        }
+        Collection<IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll> collection = list;
+        return collection.toArray(new IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[0]);
     }
 
-    /*
-     * Unable to fully structure code
-     * Could not resolve type clashes
-     */
     private final IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll b(Value var1_1, lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll var2_2) {
+        lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] flags = IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI.b();
         String var4 = var1_1.getMember("type").asString();
         String var5 = var1_1.getMember("name").asString();
         String var6 = "";
-        if (var1_1.hasMember("description")) {
+        if (flags == null || var1_1.hasMember("description")) {
             Value var8 = var1_1.getMember("description");
             String var9 = var8 != null ? var8.asString() : null;
             if (var9 != null) {
                 var6 = var9;
             }
+        }
+        if (flags == null) {
+            lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b(var4);
+            return null;
         }
         String var7 = var4;
         if (var7 != null) {
@@ -195,7 +154,7 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
      * Unable to fully structure code
      */
     private final IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl a(String var1_1, String var2_2, Value var3_3, final lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll var4_4) {
-       org.graalvm.polyglot.Value var5 = var3_3.getMember("default");
+       org.graalvm.polyglot.Value var5 = IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI.b() == null ? null : var3_3.getMember("default");
        boolean var6 = (var5 != null) ? var5.asBoolean() : false;
        org.graalvm.polyglot.Value var7 = var3_3.getMember("onEnable");
        org.graalvm.polyglot.Value var8 = var3_3.getMember("onDisable");
@@ -207,8 +166,10 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
      * Unable to fully structure code
      */
     private final lIIlIlIIlIIIlIlIlIIlllIllIllllIlllIlIIIllIlIlIllIlIIIIlllIlIlIlIIlIlllIIIIIllIllllIII b(String var1_1, String var2_2, Value var3_3, final lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll var4_4) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] flags;
       Value var6 = var3_3.getMember("options");
-      List var7 = new ArrayList();
+      flags = IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIllIllllIlIIIlIIlIIIIllIIlI.b();
+      List<String> var7 = new ArrayList<>();
       long var8 = 0L;
       long var10 = var6.getArraySize();
       while (var8 < var10) {
@@ -216,13 +177,16 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
          Intrinsics.checkNotNullExpressionValue(var16, "asString(...)");
          var7.add(var16);
          var8++;
+         if (flags == null) {
+            break;
+         }
       }
-      Value var12 = var3_3.getMember("defaultIndex");
+      Value var12 = flags == null && var8 != 0L ? null : var3_3.getMember("defaultIndex");
       int var13 = var12 != null ? var12.asInt() : 0;
       Value var9 = var3_3.getMember("onChange");
       Value var11 = var3_3.getMember("shouldRender");
-      String[] var14 = (String[])var7.toArray(new String[0]);
-      String[] var15 = Arrays.copyOf(var14, var14.length);
+      String[] var14 = ((Collection<String>)var7).toArray(new String[0]);
+      Object[] var15 = Arrays.copyOf(var14, var14.length);
       return new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var1_1, var2_2, var13, var4_4, var9, var11, var15);
     }
 
@@ -581,10 +545,10 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
         private static String[] g;
 
         public IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(String p0, String p1, float p2, float p3, float p4, lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll p5, Value p6, Value p7) {
-            super(p0, p1, p2, p3, p4, 0.01f, 0, 64, null);
             this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = p5;
             this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = p6;
             this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = p7;
+            super(p0, p1, p2, p3, p4, 0.01f, 0, 64, null);
         }
 
         public void r() {
@@ -605,7 +569,7 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
                 if (object == null) {
                     return true;
                 }
-                return me.octo.client.PxTruth.truth(object);
+                return ((Boolean)object).booleanValue();
             } catch (Exception exception) {
                 me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Error in setting shouldRender callback: " + exception.getMessage());
                 return true;
@@ -716,10 +680,10 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
         private static String[] g;
 
         public IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(String p0, String p1, int p2, int p3, int p4, int p5, lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll p6, Value p7, Value p8) {
-            super(p0, p1, p2, p3, p4, p5, 1, 0, 128, null);
             this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = p6;
             this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = p7;
             this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = p8;
+            super(p0, p1, p2, p3, p4, p5, 1, 0, 128, null);
         }
 
         public void U() {
@@ -740,7 +704,7 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
                 if (object == null) {
                     return true;
                 }
-                return me.octo.client.PxTruth.truth(object);
+                return ((Boolean)object).booleanValue();
             } catch (Exception exception) {
                 me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Error in setting shouldRender callback: " + exception.getMessage());
                 return true;
@@ -851,10 +815,10 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
         private static String[] g;
 
         public IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll(String p0, String p1, int p2, int p3, int p4, lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll p5, Value p6, Value p7) {
-            super(p0, p1, p2, p3, p4, 1);
             this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = p5;
             this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = p6;
             this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = p7;
+            super(p0, p1, p2, p3, p4, 1);
         }
 
         public void P() {
@@ -875,7 +839,7 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
                 if (object == null) {
                     return true;
                 }
-                return me.octo.client.PxTruth.truth(object);
+                return ((Boolean)object).booleanValue();
             } catch (Exception exception) {
                 me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Error in setting shouldRender callback: " + exception.getMessage());
                 return true;
@@ -986,10 +950,10 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
         private static String[] g;
 
         public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(String p0, String p1, int p2, lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll p3, Value p4, Value p5, Object[] p6) {
-            super(p0, p1, p2, (java.lang.String[])p6);
             this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = p3;
             this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = p4;
             this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = p5;
+            super(p0, p1, p2, (java.lang.String[])p6);
         }
 
         public void C() {
@@ -1010,7 +974,7 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
                 if (object == null) {
                     return true;
                 }
-                return me.octo.client.PxTruth.truth(object);
+                return ((Boolean)object).booleanValue();
             } catch (Exception exception) {
                 me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Error in setting shouldRender callback: " + exception.getMessage());
                 return true;
@@ -1121,10 +1085,10 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
         private static String[] g;
 
         public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(String p0, String p1, float p2, float p3, float p4, float p5, float p6, lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll p7, Value p8, Value p9) {
-            super(p0, p1, p2, p3, p4, p5, p6, 0.01f);
             this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = p7;
             this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = p8;
             this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = p9;
+            super(p0, p1, p2, p3, p4, p5, p6, 0.01f);
         }
 
         public void w() {
@@ -1145,7 +1109,7 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
                 if (object == null) {
                     return true;
                 }
-                return me.octo.client.PxTruth.truth(object);
+                return ((Boolean)object).booleanValue();
             } catch (Exception exception) {
                 me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Error in setting shouldRender callback: " + exception.getMessage());
                 return true;
@@ -1257,11 +1221,11 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
         private static String[] g;
 
         public llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll(String p0, String p1, boolean p2, lllIIlllIIllIlIIlIlIlIIlIlIllIlIIIIIIIIIllIIlIlllllIIlllIllllIlIllIIIllIIIIlllIIIIlll p3, Value p4, Value p5, Value p6) {
-            super(p0, p1, p2);
             this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = p3;
             this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = p4;
             this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = p5;
             this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = p6;
+            super(p0, p1, p2);
         }
 
         public void am() {
@@ -1290,7 +1254,7 @@ public final class IlIIlllIIlIllIlIIllIIIIIIlllIlIlIllllllIIIlIIIIlllIIllIlllIll
                 if (object == null) {
                     return true;
                 }
-                return me.octo.client.PxTruth.truth(object);
+                return ((Boolean)object).booleanValue();
             } catch (Exception exception) {
                 me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Error in setting shouldRender callback: " + exception.getMessage());
                 return true;

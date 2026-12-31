@@ -25,20 +25,122 @@ public final class PolinexOreForgeRecovery {
    private PolinexOreForgeRecovery() {
    }
 
-   public static native void onMacroStart(Object var0);
+   public static void onMacroStart(Object var0) {
+      STATES.remove(var0);
+      System.out.println(PREFIX + "macro start; cleared stale Forge-route recovery state");
+   }
 
-   public static native void onForgeArrival(Object var0);
+   public static void onForgeArrival(Object var0) {
+      try {
+         long now = System.nanoTime();
+         Snapshot current = snapshot(var0);
+         if (current.routeSize <= 0) {
+            RouteRefresh refresh = refreshRouteFields(var0);
+            invokeNoArg(var0, "bq");
+            invokeNoArg(var0, "ba");
+            current = snapshot(var0);
+            System.out.println(PREFIX + "Forge arrival route refresh: travel=" + refresh.travelSize + ", mine=" + refresh.mineSize
+               + ", active=" + current.routeSize + ", index=" + current.index);
+         }
 
-   public static native void afterTick(Object var0);
+         State previous = STATES.get(var0);
+         if (previous != null && now - previous.armedAt < ARM_NANOS && current.routeSize <= 0 && samePosition(previous, current)) {
+            ++previous.arrivalSignals;
+            System.out.println(PREFIX + "duplicate Forge-arrival signal retained existing recovery timer: " + current.describe()
+               + ", signals=" + previous.arrivalSignals);
+            return;
+         }
+
+         State state = new State();
+         state.armedAt = now;
+         state.lastProgress = now;
+         state.arrivalSignals = 1;
+         copySnapshot(state, current);
+         STATES.put(var0, state);
+         System.out.println(PREFIX + "Forge route initialized from actual landing position: " + current.describe());
+      } catch (Throwable failure) {
+         System.out.println(PREFIX + "Forge arrival diagnostic failed: " + failure);
+      }
+   }
+
+   public static void afterTick(Object var0) {
+      State state = STATES.get(var0);
+      if (state == null) {
+         return;
+      }
+
+      try {
+         long now = System.nanoTime();
+         Snapshot current = snapshot(var0);
+         if (current.routeSize <= 0 && state.emptyRouteRepairs < MAX_EMPTY_ROUTE_REPAIRS
+            && now - state.lastEmptyRouteRepair >= EMPTY_ROUTE_RETRY_NANOS) {
+            state.lastEmptyRouteRepair = now;
+            ++state.emptyRouteRepairs;
+            System.out.println(PREFIX + "active route is empty; rebuilding route list with bq() then selecting nearest index with ba() (attempt "
+               + state.emptyRouteRepairs + "): " + current.describe());
+            RouteRefresh refresh = refreshRouteFields(var0);
+            invokeNoArg(var0, "bq");
+            invokeNoArg(var0, "ba");
+            current = snapshot(var0);
+            System.out.println(PREFIX + "route source refresh result: travel=" + refresh.travelSize + ", mine=" + refresh.mineSize);
+            if (current.routeSize > 0) {
+               state.lastProgress = now;
+               copySnapshot(state, current);
+               System.out.println(PREFIX + "empty route repaired: " + current.describe());
+            } else {
+               System.out.println(PREFIX + "route list is still empty after rebuild: " + current.describe());
+            }
+         }
+
+         double dx = current.x - state.lastX;
+         double dy = current.y - state.lastY;
+         double dz = current.z - state.lastZ;
+         boolean moved = current.havePosition && state.havePosition && dx * dx + dy * dy + dz * dz > 0.09;
+         if (moved || state.lastIndex != current.index || state.lastRouteSize != current.routeSize
+            || !safeEquals(state.lastRouteState, current.routeState)) {
+            state.lastProgress = now;
+            copySnapshot(state, current);
+            if (!state.progressLogged && current.routeSize > 0) {
+               state.progressLogged = true;
+               System.out.println(PREFIX + "Ore route started progressing after Forge arrival: " + current.describe());
+            }
+         }
+
+         long idle = now - state.lastProgress;
+         if (now - state.lastLog >= LOG_NANOS) {
+            state.lastLog = now;
+            System.out.println(PREFIX + "post-Forge route state: " + current.describe() + ", idleMs=" + idle / 1000000L
+               + ", emptyRepairs=" + state.emptyRouteRepairs + ", reselections=" + state.reselections);
+         }
+
+         if (current.routeSize > 0 && idle >= STALL_NANOS && state.reselections < MAX_RESELECTS) {
+            ++state.reselections;
+            System.out.println(PREFIX + "route has entries but made no movement; invoking ba() to reselect nearest index (attempt "
+               + state.reselections + "): " + current.describe());
+            invokeNoArg(var0, "ba");
+            Snapshot selected = snapshot(var0);
+            state.lastProgress = now;
+            copySnapshot(state, selected);
+            System.out.println(PREFIX + "route reselection result: " + selected.describe());
+         }
+
+         if (now - state.armedAt >= ARM_NANOS) {
+            System.out.println(PREFIX + "Forge recovery window finished: " + current.describe());
+            STATES.remove(var0);
+         }
+      } catch (Throwable failure) {
+         System.out.println(PREFIX + "recovery tick failed without interrupting macro: " + failure);
+      }
+   }
 
    private static boolean samePosition(PolinexOreForgeRecovery.State var0, PolinexOreForgeRecovery.Snapshot var1) {
       if (!var0.havePosition || !var1.havePosition) {
          return false;
-      } else {
-         return Math.abs(var0.lastX - var1.x) < 0.2
-            && Math.abs(var0.lastY - var1.y) < 0.2
-            && Math.abs(var0.lastZ - var1.z) < 0.2;
       }
+      double dx = var0.lastX - var1.x;
+      double dy = var0.lastY - var1.y;
+      double dz = var0.lastZ - var1.z;
+      return dx * dx + dy * dy + dz * dz < 0.04;
    }
 
    private static void copySnapshot(PolinexOreForgeRecovery.State var0, PolinexOreForgeRecovery.Snapshot var1) {
@@ -51,9 +153,40 @@ public final class PolinexOreForgeRecovery {
       var0.havePosition = var1.havePosition;
    }
 
-   private static native PolinexOreForgeRecovery.Snapshot snapshot(Object var0) throws Exception;
+   private static PolinexOreForgeRecovery.Snapshot snapshot(Object var0) throws Exception {
+      Snapshot current = new Snapshot();
+      Object index = invokeNoArg(var0, "a9");
+      current.index = index instanceof Number n ? n.intValue() : -1;
+      Object route = invokeNoArg(var0, "ac");
+      current.routeSize = route instanceof java.util.List<?> list ? list.size() : -1;
+      current.routeState = String.valueOf(readField(var0, "IIIlIIllIIlIlIlIlllIIIIlIlIIIIlIllllllIIlllIllIlllIlIllIIllllIIIllllIIlIlIllIIIIllIll"));
 
-   private static native PolinexOreForgeRecovery.RouteRefresh refreshRouteFields(Object var0) throws Exception;
+      try {
+         Object client = invokeNoArg(var0, "ap");
+         Object player = client == null ? null : readField(client, "player");
+         if (player != null) {
+            current.x = number(invokeNoArg(player, "getX"));
+            current.y = number(invokeNoArg(player, "getY"));
+            current.z = number(invokeNoArg(player, "getZ"));
+            current.havePosition = true;
+         }
+      } catch (Throwable failure) {
+         // Position is optional. The original retains any axes read before the failure.
+         current.havePosition = false;
+      }
+      return current;
+   }
+
+   private static PolinexOreForgeRecovery.RouteRefresh refreshRouteFields(Object var0) throws Exception {
+      Class<?> manager = Class.forName(ROUTE_MANAGER_CLASS, true, var0.getClass().getClassLoader());
+      Object editor = findField(manager, ROUTE_MANAGER_SINGLETON).get(null);
+      Method read = findMethod(manager, "a", int.class);
+      ArrayList<?> travel = asArrayList(read.invoke(editor, 0));
+      ArrayList<?> mine = asArrayList(read.invoke(editor, 1));
+      findField(var0.getClass(), TRAVEL_ROUTE_FIELD).set(var0, travel);
+      findField(var0.getClass(), MINE_ROUTE_FIELD).set(var0, mine);
+      return new RouteRefresh(travel.size(), mine.size());
+   }
 
    private static ArrayList<?> asArrayList(Object var0) {
       if (var0 instanceof ArrayList) {
@@ -73,11 +206,11 @@ public final class PolinexOreForgeRecovery {
             Method m = k.getDeclaredMethod(var1);
             m.setAccessible(true);
             return m;
-         } catch (NoSuchMethodException ignored) {
+         } catch (NoSuchMethodException missing) {
+            // Continue with the superclass.
          }
       }
-      String n = var0.getName();
-      throw new NoSuchMethodException(n.substring(n.lastIndexOf(46) + 1) + "." + var1);
+      throw new NoSuchMethodException(var0.getName() + "." + var1);
    }
 
    private static Method findMethod(Class<?> var0, String var1, Class<?>... var2) throws NoSuchMethodException {
@@ -86,11 +219,11 @@ public final class PolinexOreForgeRecovery {
             Method m = k.getDeclaredMethod(var1, var2);
             m.setAccessible(true);
             return m;
-         } catch (NoSuchMethodException ignored) {
+         } catch (NoSuchMethodException missing) {
+            // Continue with the superclass.
          }
       }
-      String n = var0.getName();
-      throw new NoSuchMethodException(n.substring(n.lastIndexOf(46) + 1) + "." + var1);
+      throw new NoSuchMethodException(var0.getName() + "." + var1);
    }
 
    private static Field findField(Class<?> var0, String var1) throws NoSuchFieldException {
@@ -99,11 +232,11 @@ public final class PolinexOreForgeRecovery {
             Field f = k.getDeclaredField(var1);
             f.setAccessible(true);
             return f;
-         } catch (NoSuchFieldException ignored) {
+         } catch (NoSuchFieldException missing) {
+            // Continue with the superclass.
          }
       }
-      String n = var0.getName();
-      throw new NoSuchFieldException(n.substring(n.lastIndexOf(46) + 1) + "." + var1);
+      throw new NoSuchFieldException(var0.getName() + "." + var1);
    }
 
    private static Object readField(Object var0, String var1) throws Exception {
@@ -119,7 +252,6 @@ public final class PolinexOreForgeRecovery {
    }
 
    static {
-      JNICLoader.init();
       $jnicLoader();
       $jnicClinit();
    }
@@ -143,12 +275,18 @@ public final class PolinexOreForgeRecovery {
       double z;
       boolean havePosition;
 
-      native String describe();
+      String describe() {
+         String position = this.havePosition
+            ? String.format(java.util.Locale.ROOT, "(%.2f, %.2f, %.2f)", this.x, this.y, this.z)
+            : "unavailable";
+         return "state=" + this.routeState + ", index=" + this.index + "/" + this.routeSize + ", pos=" + position;
+      }
 
-      private static native void $jnicLoader();
+      public static void $jnicLoader() {
+         JNICLoader.init();
+      }
 
       static {
-         JNICLoader.init();
          $jnicLoader();
       }
    }
@@ -171,11 +309,11 @@ public final class PolinexOreForgeRecovery {
       int arrivalSignals;
    }
 
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicClinit() {
-    }
+   static void $jnicClinit() {
+      STATES = java.util.Collections.synchronizedMap(new java.util.WeakHashMap<>());
+   }
 
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicLoader() {
-    }
+   public static void $jnicLoader() {
+      JNICLoader.init();
+   }
 }

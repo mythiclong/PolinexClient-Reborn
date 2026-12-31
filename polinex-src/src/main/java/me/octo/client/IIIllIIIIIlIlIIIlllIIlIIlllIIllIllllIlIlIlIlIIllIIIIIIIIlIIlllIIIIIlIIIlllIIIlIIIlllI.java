@@ -13,18 +13,13 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public final class IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI(Object... px) {
-           this((String)null, 0, (IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid)null); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    @NotNull
    public static IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
    private final String lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
    private final int IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
    @NotNull
-   private final IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+   private final IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
    @Nullable
    private MappableRingBuffer IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
    private int IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
@@ -37,7 +32,7 @@ public final class IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIll
    public IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI(
       @NotNull String var1,
       int var2,
-      @NotNull IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid var3
+      @NotNull IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var3
    ) {
       short var10001 = 356;
       short var10002 = -17425;
@@ -61,16 +56,16 @@ public final class IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIll
    }
 
    @NotNull
-   public final IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid c() {
+   public final IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI c() {
       return this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
    }
 
    private final void a(int param1) {
-      boolean var2 = me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
+      boolean var2 = me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
       net.minecraft.client.renderer.MappableRingBuffer var3 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-      if (var3.size() >= param1) { return; }
-      int var4 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.a(param1, var3 != null ? var3.size() : 0);
-      if (var3 != null) { IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.add(var3); }
+      if ((var2 || var3 != null) && var3.size() >= param1) { return; }
+      int var4 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.a(param1, !var2 && var3 != null ? var3.size() : 0);
+      if (!var2 && var3 != null) { IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.add(var3); }
       this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = new net.minecraft.client.renderer.MappableRingBuffer(com.google.common.base.Suppliers.ofInstance(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII), this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl | 2, var4);
       this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = 0;
       me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.e(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII + " buffer grown to " + var4 + " bytes");
@@ -78,15 +73,17 @@ public final class IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIll
 
    @NotNull
    public final GpuBufferSlice a(@NotNull ByteBuffer param1) {
+      Intrinsics.checkNotNullParameter(param1, "data");
+      boolean var2 = me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
       int var3 = param1.remaining();
-      if (var3 < 0) {
+      if (var2 ? var3 == 0 : var3 < 0) {
          throw new IllegalArgumentException("byteCount must be non-negative");
       }
       this.a(var3);
-      var var4 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-      if (var4 == null) {
+      if (var2 || this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII == null) {
          throw new IllegalStateException("Ring buffer not initialized");
       }
+      MappableRingBuffer var4 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
       int var5 = var4.size();
       if (this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI + var3 > var5) {
          this.d();
@@ -97,218 +94,27 @@ public final class IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIll
          var5 = var4.size();
       }
       var var6 = var4.currentBuffer();
-      long var7 = (long)this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-      var var9 = var6.slice(var7, (long)var3);
-      try (var var10 = me.octo.client.lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a().createCommandEncoder().mapBuffer(var9, false, true)) {
+      Intrinsics.checkNotNullExpressionValue(var6, "currentBuffer(...)");
+      long var7 = this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      GpuBufferSlice var9 = var6.slice(var7, var3);
+      Intrinsics.checkNotNullExpressionValue(var9, "slice(...)");
+      var var10 = me.octo.client.lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a().createCommandEncoder().mapBuffer(var9, false, true);
+      Intrinsics.checkNotNullExpressionValue(var10, "mapBuffer(...)");
+      Throwable var11 = null;
+      try {
          org.lwjgl.system.MemoryUtil.memCopy(param1, var10.data());
+      } catch (Throwable var13) {
+         var11 = var13;
+         throw var13;
+      } finally {
+         kotlin.jdk7.AutoCloseableKt.closeFinally(var10, var11);
       }
-      this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI + var3;
+      this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI += var3;
       return var9;
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: aload 1
-      // 001: sipush 354
-      // 004: sipush 8446
-      // 007: pop2
-      // 008: ldc "data"
-      // 00a: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 00d: invokestatic me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Z
-      // 010: aload 1
-      // 011: invokevirtual java/nio/ByteBuffer.remaining ()I
-      // 014: istore 3
-      // 015: istore 2
-      // 016: iload 3
-      // 017: iload 2
-      // 018: ifne 026
-      // 01b: iflt 029
-      // 01e: goto 025
-      // 021: invokestatic me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 024: athrow
-      // 025: bipush 1
-      // 026: goto 02a
-      // 029: bipush 0
-      // 02a: ifne 048
-      // 02d: bipush 0
-      // 02e: istore 5
-      // 030: sipush 363
-      // 033: sipush -26965
-      // 036: pop2
-      // 037: ldc "byteCount must be non-negative"
-      // 039: astore 5
-      // 03b: new java/lang/IllegalArgumentException
-      // 03e: dup
-      // 03f: aload 5
-      // 041: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-      // 044: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-      // 047: athrow
-      // 048: aload 0
-      // 049: iload 3
-      // 04a: invokespecial me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.a (I)V
-      // 04d: iload 2
-      // 04e: ifne 068
-      // 051: aload 0
-      // 052: getfield me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lnet/minecraft/client/renderer/MappableRingBuffer;
-      // 055: dup
-      // 056: ifnonnull 083
-      // 059: goto 060
-      // 05c: invokestatic me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 05f: athrow
-      // 060: pop
-      // 061: goto 068
-      // 064: invokestatic me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 067: athrow
-      // 068: bipush 0
-      // 069: istore 6
-      // 06b: sipush 355
-      // 06e: sipush 11017
-      // 071: pop2
-      // 072: ldc "Ring buffer not initialized"
-      // 074: astore 6
-      // 076: new java/lang/IllegalStateException
-      // 079: dup
-      // 07a: aload 6
-      // 07c: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-      // 07f: invokespecial java/lang/IllegalStateException.<init> (Ljava/lang/String;)V
-      // 082: athrow
-      // 083: astore 4
-      // 085: aload 4
-      // 087: invokevirtual net/minecraft/client/renderer/MappableRingBuffer.size ()I
-      // 08a: istore 5
-      // 08c: aload 0
-      // 08d: iload 2
-      // 08e: ifne 0ae
-      // 091: getfield me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI I
-      // 094: iload 3
-      // 095: iadd
-      // 096: iload 5
-      // 098: if_icmple 0e2
-      // 09b: goto 0a2
-      // 09e: invokestatic me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0a1: athrow
-      // 0a2: aload 0
-      // 0a3: invokevirtual me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.d ()V
-      // 0a6: aload 0
-      // 0a7: goto 0ae
-      // 0aa: invokestatic me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0ad: athrow
-      // 0ae: getfield me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lnet/minecraft/client/renderer/MappableRingBuffer;
-      // 0b1: iload 2
-      // 0b2: ifne 0dd
-      // 0b5: dup
-      // 0b6: ifnonnull 0d9
-      // 0b9: goto 0c0
-      // 0bc: invokestatic me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0bf: athrow
-      // 0c0: pop
-      // 0c1: sipush 361
-      // 0c4: sipush 9794
-      // 0c7: pop2
-      // 0c8: ldc "Required value was null."
-      // 0ca: astore 7
-      // 0cc: new java/lang/IllegalStateException
-      // 0cf: dup
-      // 0d0: aload 7
-      // 0d2: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-      // 0d5: invokespecial java/lang/IllegalStateException.<init> (Ljava/lang/String;)V
-      // 0d8: athrow
-      // 0d9: astore 4
-      // 0db: aload 4
-      // 0dd: invokevirtual net/minecraft/client/renderer/MappableRingBuffer.size ()I
-      // 0e0: istore 5
-      // 0e2: aload 4
-      // 0e4: invokevirtual net/minecraft/client/renderer/MappableRingBuffer.currentBuffer ()Lcom/mojang/blaze3d/buffers/GpuBuffer;
-      // 0e7: dup
-      // 0e8: sipush 360
-      // 0eb: sipush -8395
-      // 0ee: pop2
-      // 0ef: ldc "currentBuffer(...)"
-      // 0f1: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 0f4: astore 6
-      // 0f6: aload 0
-      // 0f7: getfield me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI I
-      // 0fa: i2l
-      // 0fb: lstore 7
-      // 0fd: aload 6
-      // 0ff: lload 7
-      // 101: iload 3
-      // 102: i2l
-      // 103: invokevirtual com/mojang/blaze3d/buffers/GpuBuffer.slice (JJ)Lcom/mojang/blaze3d/buffers/GpuBufferSlice;
-      // 106: dup
-      // 107: sipush 353
-      // 10a: sipush -32649
-      // 10d: pop2
-      // 10e: ldc "slice(...)"
-      // 110: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 113: astore 9
-      // 115: aload 9
-      // 117: astore 10
-      // 119: bipush 0
-      // 11a: istore 11
-      // 11c: bipush 1
-      // 11d: istore 12
-      // 11f: bipush 0
-      // 120: istore 13
-      // 122: invokestatic me/octo/client/lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a ()Lcom/mojang/blaze3d/systems/GpuDevice;
-      // 125: invokevirtual com/mojang/blaze3d/systems/GpuDevice.createCommandEncoder ()Lcom/mojang/blaze3d/systems/CommandEncoder;
-      // 128: aload 10
-      // 12a: iload 11
-      // 12c: iload 12
-      // 12e: invokevirtual com/mojang/blaze3d/systems/CommandEncoder.mapBuffer (Lcom/mojang/blaze3d/buffers/GpuBufferSlice;ZZ)Lcom/mojang/blaze3d/buffers/GpuBuffer$MappedView;
-      // 131: dup
-      // 132: sipush 359
-      // 135: sipush -13781
-      // 138: pop2
-      // 139: ldc "mapBuffer(...)"
-      // 13b: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 13e: checkcast java/lang/AutoCloseable
-      // 141: astore 10
-      // 143: aconst_null
-      // 144: astore 11
-      // 146: nop
-      // 147: aload 10
-      // 149: checkcast com/mojang/blaze3d/buffers/GpuBuffer$MappedView
-      // 14c: astore 12
-      // 14e: bipush 0
-      // 14f: istore 13
-      // 151: aload 1
-      // 152: aload 12
-      // 154: invokeinterface com/mojang/blaze3d/buffers/GpuBuffer$MappedView.data ()Ljava/nio/ByteBuffer; 1
-      // 159: invokestatic org/lwjgl/system/MemoryUtil.memCopy (Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;)V
-      // 15c: nop
-      // 15d: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 160: astore 12
-      // 162: aload 10
-      // 164: aload 11
-      // 166: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 169: goto 181
-      // 16c: astore 13
-      // 16e: aload 13
-      // 170: astore 11
-      // 172: aload 13
-      // 174: athrow
-      // 175: astore 13
-      // 177: aload 10
-      // 179: aload 11
-      // 17b: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 17e: aload 13
-      // 180: athrow
-      // 181: aload 0
-      // 182: aload 0
-      // 183: getfield me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI I
-      // 186: iload 3
-      // 187: iadd
-      // 188: putfield me/octo/client/IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI I
-      // 18b: aload 9
-      // 18d: areturn
    }
 
    public final void d() {
-      boolean var1 = me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
+      boolean var1 = me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
       if (!var1) {
          net.minecraft.client.renderer.MappableRingBuffer var2 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
          if (var2 != null) {
@@ -319,7 +125,7 @@ public final class IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIll
    }
 
    public final void e() {
-      boolean var1 = me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
+      boolean var1 = me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
       if (var1) {
          net.minecraft.client.renderer.MappableRingBuffer var2 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
          if (var2 != null) {
@@ -340,8 +146,7 @@ public final class IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIll
 
    @JvmStatic
    public static final void f() {
-      Object IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX
-      ((me.octo.client.PXDyn)IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl).b();
+      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b();
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -350,11 +155,11 @@ public final class IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIll
    public IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI(
       @NotNull String var1,
       int var2,
-      IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid var3,
+      IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var3,
       int var4,
       kotlin.jvm.internal.DefaultConstructorMarker var5
    ) {
-      this(var1, var2, (var4 & 4) != 0 ? IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII : var3);
+      this(var1, var2, (var4 & 4) != 0 ? IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII : var3);
    }
 
    // PX-FIX W7-6: jar static accessor (body = getstatic <field>; areturn)
@@ -365,7 +170,6 @@ public final class IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIll
 
    static {
       char[] var20 = null; // PX-FIX
-      IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX
    pxClinit: {
       String[] var5 = new String[12];
       int var3 = 0;
@@ -765,36 +569,35 @@ public final class IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIll
       return b[var2];
    }
 
-   public interface PXEvMid {
+   public interface IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI {
       @NotNull
-      IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       @JvmField
       @NotNull
-      IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+      IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .a(7, 0);
 
       int a(int var1, int var2);
 
       @JvmStatic
       @NotNull
-      static IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid b(
+      static IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI b(
          int var0, int var1
       ) {
-      Object IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX
-         return ((me.octo.client.PXDyn)IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl).a(var0, var1);
+         return IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var0, var1);
       }
 
       public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-         public static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX companion
+         static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll();
          private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
          }
 
          @JvmStatic
          @NotNull
-         public final IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.PXEvMid a(
+         public final IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
             int var1, int var2
          ) {
-            return null;
+            return (var2x, var3x) -> a(var2, var1, var2x, var3x);
          }
 
          private static final int a(int var0, int var1, int var2, int var3) {
@@ -806,19 +609,13 @@ public final class IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIll
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
       private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
       }
 
       @JvmStatic
       public final void b() {
-         IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll
-            .removeIf(
-               IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll::a
-            );
+         Function1<MappableRingBuffer, Boolean> var1 = IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll::a;
+         IIIllIIIIIlIlIIIlllIIlIIlllIIllIllllIlIlIlIlIIllIIIIIIIIlIIlllIIIIIlIIIlllIIIlIIIlllI.g().removeIf(var2 -> a(var1, var2));
       }
 
       private static final boolean a(MappableRingBuffer var0) {

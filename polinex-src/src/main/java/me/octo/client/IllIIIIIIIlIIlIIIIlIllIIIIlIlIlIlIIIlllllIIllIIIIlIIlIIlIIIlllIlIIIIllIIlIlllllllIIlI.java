@@ -844,893 +844,130 @@ public final class IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIll
 
       @NotNull
       public final IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI a() {
-      var var2 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-      if (var2 == null) {
-         throw new IllegalArgumentException("Command metadata cannot be null");
-      }
-      if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI == null && this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
-         throw new IllegalArgumentException("A command must have either an executor or subcommands");
-      }
-      if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI != null && !this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
-         throw new IllegalArgumentException("A command cannot have both an executor and subcommands (use defaultExecutor for commands with subcommands)");
-      }
-      if (!this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.isEmpty() && !this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
-         throw new IllegalArgumentException("A command cannot have both arguments and subcommands");
-      }
-      if (this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII != null && this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
-         throw new IllegalArgumentException("defaultExecutor can only be used with commands that have subcommands");
-      }
-      boolean var3 = false;
-      for (var var5 : this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
-         if (var5.d()) {
-            var3 = true;
-         } else if (var3) {
-            throw new IllegalArgumentException("Optional arguments must be at the end");
+         // Both entry points reject missing metadata before inspecting arguments or executors.
+         String guard = IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.k();
+         IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll metadata;
+         if (guard == null || (metadata = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) == null) {
+            throw new IllegalArgumentException("Command metadata cannot be null");
          }
-      }
-      return new IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI(
-         var2,
-         kotlin.collections.CollectionsKt.toList(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII),
-         kotlin.collections.CollectionsKt.toList(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl),
-         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI,
-         this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-      );
-         // $VF: Couldn't be decompiled
-         // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-         // java.lang.RuntimeException: parsing failure!
-         //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-         //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-         //
-         // Bytecode:
-         // 000: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.k ()Ljava/lang/String;
-         // 003: astore 1
-         // 004: aload 1
-         // 005: ifnull 01f
-         // 008: aload 0
-         // 009: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll;
-         // 00c: dup
-         // 00d: ifnonnull 03a
-         // 010: goto 017
-         // 013: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 016: athrow
-         // 017: pop
-         // 018: goto 01f
-         // 01b: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 01e: athrow
-         // 01f: bipush 0
-         // 020: istore 4
-         // 022: sipush -3316
-         // 025: sipush -3201
-         // 028: pop2
-         // 029: ldc "Command metadata cannot be null"
-         // 02b: astore 4
-         // 02d: new java/lang/IllegalArgumentException
-         // 030: dup
-         // 031: aload 4
-         // 033: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-         // 036: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 039: athrow
-         // 03a: astore 2
-         // 03b: aload 0
-         // 03c: aload 1
-         // 03d: ifnull 055
-         // 040: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lkotlin/jvm/functions/Function1;
-         // 043: ifnonnull 076
-         // 046: goto 04d
-         // 049: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 04c: athrow
-         // 04d: aload 0
-         // 04e: goto 055
-         // 051: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 054: athrow
-         // 055: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 058: checkcast java/util/Collection
-         // 05b: invokeinterface java/util/Collection.isEmpty ()Z 1
-         // 060: aload 1
-         // 061: ifnull 06f
-         // 064: ifne 072
-         // 067: goto 06e
-         // 06a: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 06d: athrow
-         // 06e: bipush 1
-         // 06f: goto 073
-         // 072: bipush 0
-         // 073: ifeq 07e
-         // 076: bipush 1
-         // 077: goto 07f
-         // 07a: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 07d: athrow
-         // 07e: bipush 0
-         // 07f: ifne 09d
-         // 082: bipush 0
-         // 083: istore 4
-         // 085: sipush -3307
-         // 088: sipush 28114
-         // 08b: pop2
-         // 08c: ldc "A command must have either an executor or subcommands"
-         // 08e: astore 4
-         // 090: new java/lang/IllegalArgumentException
-         // 093: dup
-         // 094: aload 4
-         // 096: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-         // 099: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 09c: athrow
-         // 09d: aload 0
-         // 09e: aload 1
-         // 09f: ifnull 0b7
-         // 0a2: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lkotlin/jvm/functions/Function1;
-         // 0a5: ifnull 0cd
-         // 0a8: goto 0af
-         // 0ab: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0ae: athrow
-         // 0af: aload 0
-         // 0b0: goto 0b7
-         // 0b3: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0b6: athrow
-         // 0b7: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 0ba: invokeinterface java/util/List.isEmpty ()Z 1
-         // 0bf: aload 1
-         // 0c0: ifnull 0ce
-         // 0c3: ifeq 0d1
-         // 0c6: goto 0cd
-         // 0c9: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0cc: athrow
-         // 0cd: bipush 1
-         // 0ce: goto 0d2
-         // 0d1: bipush 0
-         // 0d2: ifne 0f0
-         // 0d5: bipush 0
-         // 0d6: istore 4
-         // 0d8: sipush -3315
-         // 0db: sipush -8599
-         // 0de: pop2
-         // 0df: ldc "A command cannot have both an executor and subcommands (use defaultExecutor for commands with subcommands)"
-         // 0e1: astore 4
-         // 0e3: new java/lang/IllegalArgumentException
-         // 0e6: dup
-         // 0e7: aload 4
-         // 0e9: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-         // 0ec: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 0ef: athrow
-         // 0f0: aload 0
-         // 0f1: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Ljava/util/List;
-         // 0f4: invokeinterface java/util/List.isEmpty ()Z 1
-         // 0f9: aload 1
-         // 0fa: ifnull 126
-         // 0fd: ifne 125
-         // 100: goto 107
-         // 103: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 106: athrow
-         // 107: aload 0
-         // 108: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 10b: invokeinterface java/util/List.isEmpty ()Z 1
-         // 110: aload 1
-         // 111: ifnull 126
-         // 114: goto 11b
-         // 117: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 11a: athrow
-         // 11b: ifeq 129
-         // 11e: goto 125
-         // 121: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 124: athrow
-         // 125: bipush 1
-         // 126: goto 12a
-         // 129: bipush 0
-         // 12a: ifne 148
-         // 12d: bipush 0
-         // 12e: istore 4
-         // 130: sipush -3311
-         // 133: sipush 19691
-         // 136: pop2
-         // 137: ldc "A command cannot have both arguments and subcommands"
-         // 139: astore 4
-         // 13b: new java/lang/IllegalArgumentException
-         // 13e: dup
-         // 13f: aload 4
-         // 141: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-         // 144: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 147: athrow
-         // 148: aload 0
-         // 149: aload 1
-         // 14a: ifnull 162
-         // 14d: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lkotlin/jvm/functions/Function1;
-         // 150: ifnull 183
-         // 153: goto 15a
-         // 156: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 159: athrow
-         // 15a: aload 0
-         // 15b: goto 162
-         // 15e: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 161: athrow
-         // 162: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 165: checkcast java/util/Collection
-         // 168: invokeinterface java/util/Collection.isEmpty ()Z 1
-         // 16d: aload 1
-         // 16e: ifnull 17c
-         // 171: ifne 17f
-         // 174: goto 17b
-         // 177: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 17a: athrow
-         // 17b: bipush 1
-         // 17c: goto 180
-         // 17f: bipush 0
-         // 180: ifeq 18b
-         // 183: bipush 1
-         // 184: goto 18c
-         // 187: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 18a: athrow
-         // 18b: bipush 0
-         // 18c: ifne 1aa
-         // 18f: bipush 0
-         // 190: istore 4
-         // 192: sipush -3303
-         // 195: sipush 3457
-         // 198: pop2
-         // 199: ldc "defaultExecutor can only be used with commands that have subcommands"
-         // 19b: astore 4
-         // 19d: new java/lang/IllegalArgumentException
-         // 1a0: dup
-         // 1a1: aload 4
-         // 1a3: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-         // 1a6: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 1a9: athrow
-         // 1aa: bipush 0
-         // 1ab: istore 3
-         // 1ac: aload 0
-         // 1ad: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Ljava/util/List;
-         // 1b0: invokeinterface java/util/List.iterator ()Ljava/util/Iterator; 1
-         // 1b5: astore 4
-         // 1b7: aload 4
-         // 1b9: invokeinterface java/util/Iterator.hasNext ()Z 1
-         // 1be: ifeq 1ff
-         // 1c1: aload 4
-         // 1c3: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-         // 1c8: checkcast me/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll
-         // 1cb: astore 5
-         // 1cd: aload 5
-         // 1cf: invokevirtual me/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll.d ()Z
-         // 1d2: aload 1
-         // 1d3: ifnull 1e7
-         // 1d6: ifeq 1e6
-         // 1d9: goto 1e0
-         // 1dc: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 1df: athrow
-         // 1e0: bipush 1
-         // 1e1: istore 3
-         // 1e2: aload 1
-         // 1e3: ifnonnull 1b7
-         // 1e6: iload 3
-         // 1e7: aload 1
-         // 1e8: ifnull 1be
-         // 1eb: ifeq 1b7
-         // 1ee: new java/lang/IllegalArgumentException
-         // 1f1: dup
-         // 1f2: sipush -3299
-         // 1f5: sipush -1189
-         // 1f8: pop2
-         // 1f9: ldc "Optional arguments must be at the end"
-         // 1fb: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 1fe: athrow
-         // 1ff: new me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI
-         // 202: dup
-         // 203: aload 2
-         // 204: aload 0
-         // 205: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Ljava/util/List;
-         // 208: checkcast java/lang/Iterable
-         // 20b: invokestatic kotlin/collections/CollectionsKt.toList (Ljava/lang/Iterable;)Ljava/util/List;
-         // 20e: aload 0
-         // 20f: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 212: checkcast java/lang/Iterable
-         // 215: invokestatic kotlin/collections/CollectionsKt.toList (Ljava/lang/Iterable;)Ljava/util/List;
-         // 218: aload 0
-         // 219: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lkotlin/jvm/functions/Function1;
-         // 21c: aload 0
-         // 21d: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lkotlin/jvm/functions/Function1;
-         // 220: invokespecial me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.<init> (Lme/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll;Ljava/util/List;Ljava/util/List;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)V
-         // 223: invokestatic me/octo/client/utils/lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f ()[Lme/octo/client/utils/lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;
-         // 226: ifnonnull 235
-         // 229: ldc "qZLYV"
-         // 22b: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.b (Ljava/lang/String;)V
-         // 22e: goto 235
-         // 231: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 234: athrow
-         // 235: areturn
+         if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI == null && ((java.util.Collection<?>)this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl).isEmpty()) {
+            throw new IllegalArgumentException("A command must have either an executor or subcommands");
+         }
+         if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI != null && !this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
+            throw new IllegalArgumentException("A command cannot have both an executor and subcommands (use defaultExecutor for commands with subcommands)");
+         }
+         if (!this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.isEmpty() && !this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
+            throw new IllegalArgumentException("A command cannot have both arguments and subcommands");
+         }
+         if (this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII != null && ((java.util.Collection<?>)this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl).isEmpty()) {
+            throw new IllegalArgumentException("defaultExecutor can only be used with commands that have subcommands");
+         }
+         boolean optional = false;
+         for (IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll parameter : this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+            if (parameter.d()) {
+               optional = true;
+            } else if (optional) {
+               throw new IllegalArgumentException("Optional arguments must be at the end");
+            }
+         }
+         IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI command = new IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI(
+            metadata, kotlin.collections.CollectionsKt.toList(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII), kotlin.collections.CollectionsKt.toList(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl), this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
+         );
+         if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
+            IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.b("qZLYV");
+         }
+         return command;
       }
 
       @NotNull
       public final List<IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI> b() {
-      var var2 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-      if (var2 == null) {
-         throw new IllegalArgumentException("Command metadata cannot be null");
-      }
-      if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI == null && this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
-         throw new IllegalArgumentException("A command must have either an executor or subcommands");
-      }
-      if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI != null && !this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
-         throw new IllegalArgumentException("A command cannot have both an executor and subcommands (use defaultExecutor for commands with subcommands)");
-      }
-      if (!this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.isEmpty() && !this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
-         throw new IllegalArgumentException("A command cannot have both arguments and subcommands");
-      }
-      if (this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII != null && this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
-         throw new IllegalArgumentException("defaultExecutor can only be used with commands that have subcommands");
-      }
-      boolean var3 = false;
-      for (var var5 : this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
-         if (var5.d()) {
-            var3 = true;
-         } else if (var3) {
-            throw new IllegalArgumentException("Optional arguments must be at the end");
+         // Both entry points reject missing metadata before inspecting arguments or executors.
+         String guard = IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.k();
+         IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll metadata;
+         if (guard == null || (metadata = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) == null) {
+            throw new IllegalArgumentException("Command metadata cannot be null");
          }
-      }
-      boolean var6 = true;
-      for (var var7 : this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
-         if (var7.d()) {
-            var6 = false;
-            break;
+         if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI == null && ((java.util.Collection<?>)this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl).isEmpty()) {
+            throw new IllegalArgumentException("A command must have either an executor or subcommands");
          }
-      }
-      if (var6) {
-         return kotlin.collections.CollectionsKt.listOf(
-            new IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI(var2, kotlin.collections.CollectionsKt.toList(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII), kotlin.collections.CollectionsKt.toList(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl), this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII)
-         );
-      }
-      int var4 = -1;
-      int var8 = 0;
-      for (var var9 : this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
-         if (var9.d()) {
-            var4 = var8;
-            break;
+         if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI != null && !this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
+            throw new IllegalArgumentException("A command cannot have both an executor and subcommands (use defaultExecutor for commands with subcommands)");
          }
-         var8++;
-      }
-      List<IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI> var10 = new ArrayList<>();
-      List<IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll> var11 = kotlin.collections.CollectionsKt.take(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, var4);
-      var10.add(
-         new IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI(var2.a(var2.a(), var2.b(), var2.c()), var11, kotlin.collections.CollectionsKt.toList(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl), this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII)
-      );
-      List<IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll> var12 = kotlin.collections.CollectionsKt.drop(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, var4);
-      int var13 = var12.size();
-      for (int var14 = 1; var14 <= var13; var14++) {
-         List<IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll> var15 = kotlin.collections.CollectionsKt.plus(var11, kotlin.collections.CollectionsKt.take(var12, var14));
-         List<IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll> var16 = new ArrayList<>();
-         for (int var17 = 0; var17 < var15.size(); var17++) {
-            IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll var18 = var15.get(var17);
-            var16.add(var17 == var15.size() - 1 ? var18 : var18.a(var18.a(), var18.b(), var18.c(), false));
+         if (!this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.isEmpty() && !this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
+            throw new IllegalArgumentException("A command cannot have both arguments and subcommands");
          }
-         var10.add(
-            new IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI(var2.a(var2.a(), var2.b(), var2.c()), var16, kotlin.collections.CollectionsKt.toList(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl), this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII)
-         );
-      }
-      return var10;
-         // $VF: Couldn't be decompiled
-         // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-         // java.lang.RuntimeException: parsing failure!
-         //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-         //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-         //
-         // Bytecode:
-         // 000: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.k ()Ljava/lang/String;
-         // 003: astore 1
-         // 004: aload 1
-         // 005: ifnull 01f
-         // 008: aload 0
-         // 009: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll;
-         // 00c: dup
-         // 00d: ifnonnull 03a
-         // 010: goto 017
-         // 013: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 016: athrow
-         // 017: pop
-         // 018: goto 01f
-         // 01b: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 01e: athrow
-         // 01f: bipush 0
-         // 020: istore 4
-         // 022: sipush -3306
-         // 025: sipush -8061
-         // 028: pop2
-         // 029: ldc "Command metadata cannot be null"
-         // 02b: astore 4
-         // 02d: new java/lang/IllegalArgumentException
-         // 030: dup
-         // 031: aload 4
-         // 033: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-         // 036: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 039: athrow
-         // 03a: astore 2
-         // 03b: aload 0
-         // 03c: aload 1
-         // 03d: ifnull 055
-         // 040: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lkotlin/jvm/functions/Function1;
-         // 043: ifnonnull 076
-         // 046: goto 04d
-         // 049: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 04c: athrow
-         // 04d: aload 0
-         // 04e: goto 055
-         // 051: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 054: athrow
-         // 055: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 058: checkcast java/util/Collection
-         // 05b: invokeinterface java/util/Collection.isEmpty ()Z 1
-         // 060: aload 1
-         // 061: ifnull 06f
-         // 064: ifne 072
-         // 067: goto 06e
-         // 06a: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 06d: athrow
-         // 06e: bipush 1
-         // 06f: goto 073
-         // 072: bipush 0
-         // 073: ifeq 07e
-         // 076: bipush 1
-         // 077: goto 07f
-         // 07a: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 07d: athrow
-         // 07e: bipush 0
-         // 07f: ifne 09d
-         // 082: bipush 0
-         // 083: istore 4
-         // 085: sipush -3309
-         // 088: sipush -12970
-         // 08b: pop2
-         // 08c: ldc "A command must have either an executor or subcommands"
-         // 08e: astore 4
-         // 090: new java/lang/IllegalArgumentException
-         // 093: dup
-         // 094: aload 4
-         // 096: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-         // 099: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 09c: athrow
-         // 09d: aload 0
-         // 09e: aload 1
-         // 09f: ifnull 0b7
-         // 0a2: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lkotlin/jvm/functions/Function1;
-         // 0a5: ifnull 0cd
-         // 0a8: goto 0af
-         // 0ab: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0ae: athrow
-         // 0af: aload 0
-         // 0b0: goto 0b7
-         // 0b3: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0b6: athrow
-         // 0b7: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 0ba: invokeinterface java/util/List.isEmpty ()Z 1
-         // 0bf: aload 1
-         // 0c0: ifnull 0ce
-         // 0c3: ifeq 0d1
-         // 0c6: goto 0cd
-         // 0c9: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0cc: athrow
-         // 0cd: bipush 1
-         // 0ce: goto 0d2
-         // 0d1: bipush 0
-         // 0d2: ifne 0f0
-         // 0d5: bipush 0
-         // 0d6: istore 4
-         // 0d8: sipush -3300
-         // 0db: sipush -420
-         // 0de: pop2
-         // 0df: ldc "A command cannot have both an executor and subcommands (use defaultExecutor for commands with subcommands)"
-         // 0e1: astore 4
-         // 0e3: new java/lang/IllegalArgumentException
-         // 0e6: dup
-         // 0e7: aload 4
-         // 0e9: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-         // 0ec: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 0ef: athrow
-         // 0f0: aload 0
-         // 0f1: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Ljava/util/List;
-         // 0f4: invokeinterface java/util/List.isEmpty ()Z 1
-         // 0f9: aload 1
-         // 0fa: ifnull 126
-         // 0fd: ifne 125
-         // 100: goto 107
-         // 103: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 106: athrow
-         // 107: aload 0
-         // 108: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 10b: invokeinterface java/util/List.isEmpty ()Z 1
-         // 110: aload 1
-         // 111: ifnull 126
-         // 114: goto 11b
-         // 117: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 11a: athrow
-         // 11b: ifeq 129
-         // 11e: goto 125
-         // 121: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 124: athrow
-         // 125: bipush 1
-         // 126: goto 12a
-         // 129: bipush 0
-         // 12a: ifne 148
-         // 12d: bipush 0
-         // 12e: istore 4
-         // 130: sipush -3308
-         // 133: sipush -17421
-         // 136: pop2
-         // 137: ldc "A command cannot have both arguments and subcommands"
-         // 139: astore 4
-         // 13b: new java/lang/IllegalArgumentException
-         // 13e: dup
-         // 13f: aload 4
-         // 141: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-         // 144: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 147: athrow
-         // 148: aload 0
-         // 149: aload 1
-         // 14a: ifnull 162
-         // 14d: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lkotlin/jvm/functions/Function1;
-         // 150: ifnull 183
-         // 153: goto 15a
-         // 156: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 159: athrow
-         // 15a: aload 0
-         // 15b: goto 162
-         // 15e: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 161: athrow
-         // 162: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 165: checkcast java/util/Collection
-         // 168: invokeinterface java/util/Collection.isEmpty ()Z 1
-         // 16d: aload 1
-         // 16e: ifnull 17c
-         // 171: ifne 17f
-         // 174: goto 17b
-         // 177: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 17a: athrow
-         // 17b: bipush 1
-         // 17c: goto 180
-         // 17f: bipush 0
-         // 180: ifeq 18b
-         // 183: bipush 1
-         // 184: goto 18c
-         // 187: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 18a: athrow
-         // 18b: bipush 0
-         // 18c: ifne 1aa
-         // 18f: bipush 0
-         // 190: istore 4
-         // 192: sipush -3305
-         // 195: sipush -29241
-         // 198: pop2
-         // 199: ldc "defaultExecutor can only be used with commands that have subcommands"
-         // 19b: astore 4
-         // 19d: new java/lang/IllegalArgumentException
-         // 1a0: dup
-         // 1a1: aload 4
-         // 1a3: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-         // 1a6: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 1a9: athrow
-         // 1aa: bipush 0
-         // 1ab: istore 3
-         // 1ac: aload 0
-         // 1ad: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Ljava/util/List;
-         // 1b0: invokeinterface java/util/List.iterator ()Ljava/util/Iterator; 1
-         // 1b5: astore 4
-         // 1b7: aload 4
-         // 1b9: invokeinterface java/util/Iterator.hasNext ()Z 1
-         // 1be: ifeq 206
-         // 1c1: aload 4
-         // 1c3: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-         // 1c8: checkcast me/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll
-         // 1cb: astore 5
-         // 1cd: aload 5
-         // 1cf: invokevirtual me/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll.d ()Z
-         // 1d2: aload 1
-         // 1d3: ifnull 1ee
-         // 1d6: ifeq 1ed
-         // 1d9: goto 1e0
-         // 1dc: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 1df: athrow
-         // 1e0: bipush 1
-         // 1e1: istore 3
-         // 1e2: aload 1
-         // 1e3: ifnonnull 1b7
-         // 1e6: bipush 5
-         // 1e7: anewarray 154
-         // 1ea: invokestatic me/octo/client/utils/lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b ([Lme/octo/client/utils/lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;)V
-         // 1ed: iload 3
-         // 1ee: aload 1
-         // 1ef: ifnull 1be
-         // 1f2: ifeq 1b7
-         // 1f5: new java/lang/IllegalArgumentException
-         // 1f8: dup
-         // 1f9: sipush -3312
-         // 1fc: sipush -4687
-         // 1ff: pop2
-         // 200: ldc "Optional arguments must be at the end"
-         // 202: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 205: athrow
-         // 206: aload 0
-         // 207: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Ljava/util/List;
-         // 20a: checkcast java/lang/Iterable
-         // 20d: astore 4
-         // 20f: bipush 0
-         // 210: istore 5
-         // 212: aload 4
-         // 214: aload 1
-         // 215: ifnull 24e
-         // 218: instanceof java/util/Collection
-         // 21b: ifeq 24c
-         // 21e: goto 225
-         // 221: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 224: athrow
-         // 225: aload 4
-         // 227: checkcast java/util/Collection
-         // 22a: aload 1
-         // 22b: ifnull 24e
-         // 22e: goto 235
-         // 231: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 234: athrow
-         // 235: invokeinterface java/util/Collection.isEmpty ()Z 1
-         // 23a: ifeq 24c
-         // 23d: goto 244
-         // 240: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 243: athrow
-         // 244: bipush 1
-         // 245: goto 283
-         // 248: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 24b: athrow
-         // 24c: aload 4
-         // 24e: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-         // 253: astore 6
-         // 255: aload 6
-         // 257: invokeinterface java/util/Iterator.hasNext ()Z 1
-         // 25c: ifeq 282
-         // 25f: aload 6
-         // 261: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-         // 266: astore 7
-         // 268: aload 7
-         // 26a: checkcast me/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll
-         // 26d: astore 8
-         // 26f: bipush 0
-         // 270: istore 9
-         // 272: aload 8
-         // 274: invokevirtual me/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll.d ()Z
-         // 277: ifeq 255
-         // 27a: bipush 0
-         // 27b: aload 1
-         // 27c: ifnull 277
-         // 27f: goto 283
-         // 282: bipush 1
-         // 283: ifeq 2b2
-         // 286: new me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI
-         // 289: dup
-         // 28a: aload 2
-         // 28b: aload 0
-         // 28c: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Ljava/util/List;
-         // 28f: checkcast java/lang/Iterable
-         // 292: invokestatic kotlin/collections/CollectionsKt.toList (Ljava/lang/Iterable;)Ljava/util/List;
-         // 295: aload 0
-         // 296: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 299: checkcast java/lang/Iterable
-         // 29c: invokestatic kotlin/collections/CollectionsKt.toList (Ljava/lang/Iterable;)Ljava/util/List;
-         // 29f: aload 0
-         // 2a0: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lkotlin/jvm/functions/Function1;
-         // 2a3: aload 0
-         // 2a4: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lkotlin/jvm/functions/Function1;
-         // 2a7: invokespecial me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.<init> (Lme/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll;Ljava/util/List;Ljava/util/List;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)V
-         // 2aa: invokestatic kotlin/collections/CollectionsKt.listOf (Ljava/lang/Object;)Ljava/util/List;
-         // 2ad: areturn
-         // 2ae: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 2b1: athrow
-         // 2b2: aload 0
-         // 2b3: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Ljava/util/List;
-         // 2b6: astore 5
-         // 2b8: bipush 0
-         // 2b9: istore 6
-         // 2bb: bipush 0
-         // 2bc: istore 7
-         // 2be: aload 5
-         // 2c0: invokeinterface java/util/List.iterator ()Ljava/util/Iterator; 1
-         // 2c5: astore 8
-         // 2c7: aload 8
-         // 2c9: invokeinterface java/util/Iterator.hasNext ()Z 1
-         // 2ce: ifeq 312
-         // 2d1: aload 8
-         // 2d3: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-         // 2d8: astore 9
-         // 2da: aload 9
-         // 2dc: checkcast me/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll
-         // 2df: astore 10
-         // 2e1: bipush 0
-         // 2e2: istore 11
-         // 2e4: aload 1
-         // 2e5: ifnull 30e
-         // 2e8: aload 10
-         // 2ea: invokevirtual me/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll.d ()Z
-         // 2ed: aload 1
-         // 2ee: ifnull 313
-         // 2f1: goto 2f8
-         // 2f4: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 2f7: athrow
-         // 2f8: ifeq 30b
-         // 2fb: goto 302
-         // 2fe: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 301: athrow
-         // 302: iload 7
-         // 304: goto 313
-         // 307: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 30a: athrow
-         // 30b: iinc 7 1
-         // 30e: aload 1
-         // 30f: ifnonnull 2c7
-         // 312: bipush -1
-         // 313: istore 4
-         // 315: new java/util/ArrayList
-         // 318: dup
-         // 319: invokespecial java/util/ArrayList.<init> ()V
-         // 31c: checkcast java/util/List
-         // 31f: astore 5
-         // 321: aload 0
-         // 322: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Ljava/util/List;
-         // 325: checkcast java/lang/Iterable
-         // 328: iload 4
-         // 32a: invokestatic kotlin/collections/CollectionsKt.take (Ljava/lang/Iterable;I)Ljava/util/List;
-         // 32d: astore 6
-         // 32f: aload 5
-         // 331: new me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI
-         // 334: dup
-         // 335: aload 2
-         // 336: aconst_null
-         // 337: aconst_null
-         // 338: aconst_null
-         // 339: bipush 7
-         // 33b: aconst_null
-         // 33c: invokestatic me/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.a (Lme/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ILjava/lang/Object;)Lme/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll;
-         // 33f: aload 6
-         // 341: aload 0
-         // 342: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 345: checkcast java/lang/Iterable
-         // 348: invokestatic kotlin/collections/CollectionsKt.toList (Ljava/lang/Iterable;)Ljava/util/List;
-         // 34b: aload 0
-         // 34c: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lkotlin/jvm/functions/Function1;
-         // 34f: aload 0
-         // 350: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lkotlin/jvm/functions/Function1;
-         // 353: invokespecial me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.<init> (Lme/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll;Ljava/util/List;Ljava/util/List;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)V
-         // 356: invokeinterface java/util/List.add (Ljava/lang/Object;)Z 2
-         // 35b: pop
-         // 35c: aload 0
-         // 35d: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Ljava/util/List;
-         // 360: checkcast java/lang/Iterable
-         // 363: iload 4
-         // 365: invokestatic kotlin/collections/CollectionsKt.drop (Ljava/lang/Iterable;I)Ljava/util/List;
-         // 368: astore 7
-         // 36a: bipush 1
-         // 36b: istore 8
-         // 36d: aload 7
-         // 36f: invokeinterface java/util/List.size ()I 1
-         // 374: istore 9
-         // 376: iload 8
-         // 378: iload 9
-         // 37a: if_icmpgt 48d
-         // 37d: aload 6
-         // 37f: checkcast java/util/Collection
-         // 382: aload 7
-         // 384: checkcast java/lang/Iterable
-         // 387: iload 8
-         // 389: invokestatic kotlin/collections/CollectionsKt.take (Ljava/lang/Iterable;I)Ljava/util/List;
-         // 38c: checkcast java/lang/Iterable
-         // 38f: invokestatic kotlin/collections/CollectionsKt.plus (Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/List;
-         // 392: astore 10
-         // 394: aload 10
-         // 396: checkcast java/lang/Iterable
-         // 399: astore 12
-         // 39b: bipush 0
-         // 39c: istore 13
-         // 39e: aload 12
-         // 3a0: astore 14
-         // 3a2: new java/util/ArrayList
-         // 3a5: dup
-         // 3a6: aload 12
-         // 3a8: bipush 10
-         // 3aa: invokestatic kotlin/collections/CollectionsKt.collectionSizeOrDefault (Ljava/lang/Iterable;I)I
-         // 3ad: invokespecial java/util/ArrayList.<init> (I)V
-         // 3b0: checkcast java/util/Collection
-         // 3b3: astore 15
-         // 3b5: bipush 0
-         // 3b6: istore 16
-         // 3b8: bipush 0
-         // 3b9: istore 17
-         // 3bb: aload 14
-         // 3bd: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-         // 3c2: astore 18
-         // 3c4: aload 18
-         // 3c6: invokeinterface java/util/Iterator.hasNext ()Z 1
-         // 3cb: ifeq 43f
-         // 3ce: aload 18
-         // 3d0: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-         // 3d5: astore 19
-         // 3d7: aload 15
-         // 3d9: iload 17
-         // 3db: iinc 17 1
-         // 3de: istore 20
-         // 3e0: aload 1
-         // 3e1: ifnull 441
-         // 3e4: iload 20
-         // 3e6: aload 1
-         // 3e7: ifnull 400
-         // 3ea: goto 3f1
-         // 3ed: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 3f0: athrow
-         // 3f1: ifge 3fe
-         // 3f4: goto 3fb
-         // 3f7: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 3fa: athrow
-         // 3fb: invokestatic kotlin/collections/CollectionsKt.throwIndexOverflow ()V
-         // 3fe: iload 20
-         // 400: aload 19
-         // 402: checkcast me/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll
-         // 405: astore 21
-         // 407: istore 22
-         // 409: astore 24
-         // 40b: bipush 0
-         // 40c: istore 23
-         // 40e: iload 22
-         // 410: aload 10
-         // 412: invokeinterface java/util/List.size ()I 1
-         // 417: bipush 1
-         // 418: isub
-         // 419: if_icmpne 42f
-         // 41c: aload 21
-         // 41e: aconst_null
-         // 41f: aconst_null
-         // 420: aconst_null
-         // 421: bipush 0
-         // 422: bipush 7
-         // 424: aconst_null
-         // 425: invokestatic me/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll.a (Lme/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll;Ljava/lang/String;Lme/octo/client/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;Lme/octo/client/IllIIlIlIlllIIIIllllIIllIlIIIIIllIllIIIllllIlllllIlIlIIlIIlIlIIIlIlIIIIIIlllIllllIIII;ZILjava/lang/Object;)Lme/octo/client/IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll;
-         // 428: goto 431
-         // 42b: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 42e: athrow
-         // 42f: aload 21
-         // 431: nop
-         // 432: aload 24
-         // 434: swap
-         // 435: invokeinterface java/util/Collection.add (Ljava/lang/Object;)Z 2
-         // 43a: pop
-         // 43b: aload 1
-         // 43c: ifnonnull 3c4
-         // 43f: aload 15
-         // 441: checkcast java/util/List
-         // 444: nop
-         // 445: astore 11
-         // 447: aload 5
-         // 449: aload 1
-         // 44a: ifnull 48f
-         // 44d: new me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI
-         // 450: dup
-         // 451: aload 2
-         // 452: aconst_null
-         // 453: aconst_null
-         // 454: aconst_null
-         // 455: bipush 7
-         // 457: aconst_null
-         // 458: invokestatic me/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.a (Lme/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ILjava/lang/Object;)Lme/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll;
-         // 45b: aload 11
-         // 45d: aload 0
-         // 45e: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/List;
-         // 461: checkcast java/lang/Iterable
-         // 464: invokestatic kotlin/collections/CollectionsKt.toList (Ljava/lang/Iterable;)Ljava/util/List;
-         // 467: aload 0
-         // 468: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lkotlin/jvm/functions/Function1;
-         // 46b: aload 0
-         // 46c: getfield me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lkotlin/jvm/functions/Function1;
-         // 46f: invokespecial me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.<init> (Lme/octo/client/IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll;Ljava/util/List;Ljava/util/List;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)V
-         // 472: invokeinterface java/util/List.add (Ljava/lang/Object;)Z 2
-         // 477: pop
-         // 478: iload 8
-         // 47a: iload 9
-         // 47c: if_icmpeq 48d
-         // 47f: goto 486
-         // 482: invokestatic me/octo/client/IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 485: athrow
-         // 486: iinc 8 1
-         // 489: aload 1
-         // 48a: ifnonnull 37d
-         // 48d: aload 5
-         // 48f: areturn
+         if (this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII != null && ((java.util.Collection<?>)this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl).isEmpty()) {
+            throw new IllegalArgumentException("defaultExecutor can only be used with commands that have subcommands");
+         }
+         boolean optional = false;
+         for (IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll parameter : this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+            if (parameter.d()) {
+               optional = true;
+            } else if (optional) {
+               throw new IllegalArgumentException("Optional arguments must be at the end");
+            }
+         }
+         Iterable<IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll> parameters = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         boolean noOptional = true;
+         if (!(parameters instanceof java.util.Collection<?> collection) || !collection.isEmpty()) {
+            for (IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll parameter : parameters) {
+               if (parameter.d()) {
+                  noOptional = false;
+                  break;
+               }
+            }
+         }
+         if (noOptional) {
+            return kotlin.collections.CollectionsKt.listOf(new IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI(
+               metadata, kotlin.collections.CollectionsKt.toList(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII), kotlin.collections.CollectionsKt.toList(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl), this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
+            ));
+         }
+
+         int boundary = -1;
+         int position = 0;
+         for (IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll parameter : this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+            if (parameter.d()) {
+               boundary = position;
+               break;
+            }
+            position++;
+         }
+         List<IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI> variants = new ArrayList<>();
+         List<IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll> required = kotlin.collections.CollectionsKt.take(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, boundary);
+         variants.add(new IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI(
+            IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.a(metadata, null, null, null, 7, null),
+            required, kotlin.collections.CollectionsKt.toList(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl), this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
+         ));
+         List<IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll> rest = kotlin.collections.CollectionsKt.drop(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, boundary);
+         int count = rest.size();
+         if (count >= 1) {
+            int n = 1;
+            while (true) {
+               List<IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll> prefix = kotlin.collections.CollectionsKt.plus(required, kotlin.collections.CollectionsKt.take(rest, n));
+               List<IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll> args = new ArrayList<>(kotlin.collections.CollectionsKt.collectionSizeOrDefault(prefix, 10));
+               int index = 0;
+               for (Object value : prefix) {
+                  int slot = index++;
+                  if (slot < 0) {
+                     kotlin.collections.CollectionsKt.throwIndexOverflow();
+                  }
+                  IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll parameter = (IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll)value;
+                  // Only the last parameter in each nonempty optional prefix becomes required.
+                  args.add(slot == prefix.size() - 1
+                     ? IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll.a(parameter, null, null, null, false, 7, null)
+                     : parameter);
+               }
+               variants.add(new IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI(
+                  IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.a(metadata, null, null, null, 7, null),
+                  args, kotlin.collections.CollectionsKt.toList(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl), this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
+               ));
+               if (n == count) {
+                  break;
+               }
+               n++;
+            }
+         }
+         return variants;
       }
 
       private static IllegalArgumentException a(IllegalArgumentException var0) {

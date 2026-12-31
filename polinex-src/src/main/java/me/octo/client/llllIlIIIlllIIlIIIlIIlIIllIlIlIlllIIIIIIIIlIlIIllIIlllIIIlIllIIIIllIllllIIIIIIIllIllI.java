@@ -10,10 +10,6 @@ import org.jetbrains.annotations.NotNull;
 
 public final class llllIlIIIlllIIlIIIlIIlIIllIlIlIlllIIIIIIIIlIlIIllIIlllIIIlIllIIIIllIllllIIIIIIIllIllI
    implements lIllIllIIlIIlllIIIIIlIIlIlIIIIlIIlIllIIIIIIIIIlIIIIlIIlIlllIIIIIlIIIlIIIIIllIllIlIIIl {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llllIlIIIlllIIlIIIlIIlIIllIlIlIlllIIIIIIIIlIlIIllIIlllIIIlIllIIIIllIllllIIIIIIIllIllI(Object... px) {
-        }
-
    private final ScheduledExecutorService IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = Executors.newScheduledThreadPool(
       1
    );
@@ -32,7 +28,7 @@ public final class llllIlIIIlllIIlIIIlIIlIIllIlIlIlllIIIIIIIIlIlIIllIIlllIIIlIll
       var10002 = 8773;
       short var10003 = 2598;
       IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI var2 = var10000.a("routesearch", "Opens the Route Browser")
-         .a((kotlin.jvm.functions.Function1)null)
+         .a((kotlin.jvm.functions.Function1<llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII, Unit>)(context -> a(this, context)))
          .a();
       if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
          b(!var1);

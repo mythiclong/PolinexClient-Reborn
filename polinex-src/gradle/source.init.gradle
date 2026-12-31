@@ -1,0 +1,10 @@
+// Opt in with ./gradlew -I gradle/source.init.gradle build
+// Restrict this init script to the project containing it, including composite builds.
+def rootDir = gradle.startParameter.initScripts.find { it.name == 'source.init.gradle' }.parentFile.parentFile.canonicalFile
+gradle.beforeProject { p ->
+    if (p.projectDir.canonicalFile == rootDir) {
+        p.afterEvaluate {
+            p.apply from: p.file('gradle/from-source.gradle')
+        }
+    }
+}

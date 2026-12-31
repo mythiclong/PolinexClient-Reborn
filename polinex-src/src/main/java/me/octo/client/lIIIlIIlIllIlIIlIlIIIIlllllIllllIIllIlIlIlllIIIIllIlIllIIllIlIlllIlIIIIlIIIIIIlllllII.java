@@ -6,11 +6,6 @@ import org.jetbrains.annotations.NotNull;
 public class lIIIlIIlIllIlIIlIlIIIIlllllIllllIIllIlIlIlllIIIIllIlIllIIllIlIlllIlIIIIlIIIIIIlllllII
    extends IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll
    implements IlIIIlIIIllIlIIIlIIIlIIIIlIIIlIIllIIIlIIlIIIlIllIllIIllIlIIIlllllIlllllIlIlIllIIIIIII {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public lIIIlIIlIllIlIIlIlIIIIlllllIllllIIllIlIlIlllIIIIllIlIllIIllIlIlllIlIIIIlIIIIIIlllllII(Object... px) {
-           this((String)null, (String)null, (String)null); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    @NotNull
    private String IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
    private static String[] d;
@@ -125,7 +120,7 @@ public class lIIIlIIlIllIlIIlIlIIIIlllllIllllIIllIlIlIlllIIIIllIlIllIIllIlIlllIl
       Intrinsics.checkNotNullParameter(var1, "data");
       var10001 = -1155;
       var10002 = 30588;
-      var1.a("text", this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
+      var1.a("text", (Object)this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
    }
 
    @Override
@@ -135,7 +130,7 @@ public class lIIIlIIlIllIlIIlIlIIIIlllllIllllIIllIlIlIlllIIIIllIlIllIIllIlIlllIl
       Intrinsics.checkNotNullParameter(var1, "data");
       var10002 = -1155;
       short var10003 = 30588;
-      this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = var1.aString("text", "");
+      this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = var1.a("text", "");
       this.X();
    }
 

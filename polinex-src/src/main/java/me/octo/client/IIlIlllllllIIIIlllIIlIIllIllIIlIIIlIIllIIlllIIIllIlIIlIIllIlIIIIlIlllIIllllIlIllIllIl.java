@@ -111,7 +111,7 @@ public abstract class IIlIlllllllIIIIlllIIlIIllIllIIlIIIlIIllIIlllIIIllIlIIlIIll
       String[] var10000 = IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI.V();
       var10002 = 11985;
       short var10003 = 13657;
-      var1.a("name", this.aj());
+      var1.a("name", (Object)this.aj());
       String[] var2 = var10000;
       if (var2 == null && this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII != null) {
          String var3 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
@@ -138,7 +138,7 @@ public abstract class IIlIlllllllIIIIlllIIlIIllIllIIlIIIlIIllIIlllIIIllIlIIlIIll
          if (var2 == null) {
             var10002 = 11991;
             var10003 = 8944;
-            var10 = var1.aString("selected_preset", "");
+            var10 = var1.a("selected_preset", "");
             if (var10 != null) {
                String var3 = var10;
                boolean var5 = false;

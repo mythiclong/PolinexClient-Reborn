@@ -110,18 +110,11 @@ public final class lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIl
       self.a(var1, var2, var3, var4, var5, var7, var8, var9);
    }
 
-    public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8, Object p9) { return null; } // PX-FIX ovld2
-    public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6) { return null; } // PX-FIX ovld2
-    public static <T> T a(Object p0, Object p1) { return null; } // PX-FIX ovld2
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5) { return null; } // PX-FIX ovld
-
 // PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, Object p1, float p2, Object p3, float p4, float p5) { return null; 
 
 // PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, Object p1, float p2, float p3, Object p4, float p5) { return null; 
 
 // PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, Object p1, float p2, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlII
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3) { return null; } // PX-FIX ovld
 
 // PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, String p1, boolean p2, float p3, int p4, Object p5) { return null; 
 
@@ -130,10 +123,6 @@ public final class lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIl
 // PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, float p1, Object p2, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlII
 
 // PX-DEDUP removed duplicate ovld: public static <T> T a(String p0, float p1, float p2, Object p3, float p4, float p5) { return null; }
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8, Object p9, Object p10, Object p11) { return null; } // PX-FIX ovld
 
    @NotNull
    public static lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -215,113 +204,47 @@ public final class lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIl
    }
 
    public final void a(@NotNull String var1, float var2, float var3, float var4, float var5, float var6) {
-      Object var30 = null; // PX-FIX
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = b();
-      short var10002 = 16257;
-      short var10003 = 5814;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var7 = b();
       Intrinsics.checkNotNullParameter(var1, "id");
-      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var7 = var10000;
-      if (var7 != null) {
-         List var27 = lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.get(var1);
-         if (var27 != null) {
-            List var8 = var27;
-            int var28 = ((var8.isEmpty()) ? 1 : 0);
-            if (var7 != null) {
-               if (var28 != 0) {
-                  return;
-               }
+      if (var7 == null) {
+         return;
+      }
 
-               float var32;
-               var28 = (var32 = var4 - 0.5F) == 0.0F ? 0 : (var32 < 0.0F ? -1 : 1);
-            }
+      List<lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> var8 = lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.get(var1);
+      if (var8 == null || var8.isEmpty() || var4 <= 0.5F || var5 <= 0.5F) {
+         return;
+      }
 
-            if (var7 != null) {
-               if (var28 <= 0) {
-                  return;
-               }
-
-               float var33;
-               var28 = (var33 = var5 - 0.5F) == 0.0F ? 0 : (var33 < 0.0F ? -1 : 1);
-            }
-
-            if (var28 > 0) {
-               long var9 = this.a();
-               llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var11 = new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(
-                  0, 0, 0, 0
-               );
-               Iterator var12 = var8.iterator();
-
-               while (true) {
-                  if (var12.hasNext()) {
-                     lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var13 = (lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var12.next();
-                     long var14 = var9 - var13.e();
-                     long var29 = var14;
-                     if (var7 != null) {
-                        long var34;
-                        var30 = (var34 = var14 - var13.f()) == 0L ? 0 : (var34 < 0L ? -1 : 1);
-                        if (var7 == null) {
-                           break;
-                        }
-
-                        if (me.octo.client.PxTruth.truth(var30)) {
-                           var12.remove();
-                           if (var7 != null) {
-                              continue;
-                           }
-                        }
-
-                        var29 = var14;
-                     }
-
-                     float var16 = RangesKt.coerceIn((float)var29 / (float)var13.f(), 0.0F, 1.0F);
-                     float var19 = 1.0F - var16;
-                     float var23 = 1.0F;
-                     int var20 = 0;
-                     float var24 = var19 * var19 * var19;
-                     float var17 = var23 - var24;
-                     float var18 = var13.d() * var17;
-                     var19 = (1.0F - var16) * (1.0F - var16);
-                     var20 = var13.c().d();
-                     int var21 = RangesKt.coerceIn((int)(var20 * var19), 0, 255);
-                     int var31 = var21;
-                     if (var7 != null) {
-                        if (var21 <= 0) {
-                           continue;
-                        }
-
-                        float var35;
-                        var31 = (var35 = var18 - 0.5F) == 0.0F ? 0 : (var35 < 0.0F ? -1 : 1);
-                     }
-
-                     if (var31 < 0) {
-                        continue;
-                     }
-
-                     llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var22 = var13.c().a(var21);
-                     lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .a(var2, var3, var4, var5, var6, var13.a(), var13.b(), 0.0F, var18, var22, var11);
-                     if (var7 != null) {
-                        continue;
-                     }
-                  }
-
-                  if (var7 == null) {
-                     return;
-                  }
-
-                  var30 = var8.isEmpty();
-                  break;
-               }
-
-               if (!me.octo.client.PxTruth.truth(var30)) {
-                  lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.remove(var1);
-               }
-
-               return;
-            }
-
-            return;
+      long var9 = this.a();
+      llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var11 = new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(0, 0, 0, 0);
+      Iterator<lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> var12 = var8.iterator();
+      while (var12.hasNext()) {
+         lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var13 = var12.next();
+         long var14 = var9 - var13.e();
+         if (var14 >= var13.f()) {
+            var12.remove();
+            continue;
          }
+
+         float var16 = RangesKt.coerceIn((float)var14 / (float)var13.f(), 0.0F, 1.0F);
+         float var19 = 1.0F - var16;
+         float var24 = var19 * var19 * var19;
+         float var17 = 1.0F - var24;
+         float var18 = var13.d() * var17;
+         var19 = (1.0F - var16) * (1.0F - var16);
+         int var20 = var13.c().d();
+         int var21 = RangesKt.coerceIn((int)(var20 * var19), 0, 255);
+         if (var21 <= 0 || var18 < 0.5F) {
+            continue;
+         }
+
+         llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var22 = var13.c().a(var21);
+         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            .a(var2, var3, var4, var5, var6, var13.a(), var13.b(), 0.0F, var18, var22, var11);
+      }
+
+      if (var8.isEmpty()) {
+         lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.remove(var1);
       }
    }
 
@@ -333,7 +256,7 @@ public final class lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIl
    }
 
    public final float a(@NotNull String var1, boolean var2, float var3) {
-      Object var18 = null; // PX-FIX
+      int var18;
       short var10001 = 16257;
       short var10002 = 5814;
       Intrinsics.checkNotNullParameter(var1, "id");
@@ -359,8 +282,8 @@ public final class lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIl
       float var14 = RangesKt.coerceIn((float)(var5 - var7.b()) / 1.0E9F, 0.0F, 0.1F);
       var7.a(var5);
       float var9 = var2 ? 1.0F : 0.0F;
-      float var20;
-      int var17 = (var20 = var7.a() - var9) == 0.0F ? 0 : (var20 < 0.0F ? -1 : 1);
+      float var20 = var7.a();
+      int var17 = var20 == var9 ? 0 : (var20 < var9 ? -1 : 1);
       if (var4 != null) {
          var17 = (((var17 == 0) ? 1 : 0));
       }
@@ -369,26 +292,26 @@ public final class lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIl
          if ((var17 == 0)) {
             float var15 = 1.0F - (float)Math.exp(-var3 * var14);
             var7.a(var7.a() + (var9 - var7.a()) * var15);
-            float var21;
-            var18 = (var21 = Math.abs(var7.a() - var9) - 0.001F) == 0.0F ? 0 : (var21 < 0.0F ? -1 : 1);
+            float var21 = Math.abs(var7.a() - var9);
+            var18 = var21 == 0.001F ? 0 : (var21 < 0.001F ? -1 : 1);
             if (var4 == null) {
                break label55;
             }
 
-            if (me.octo.client.PxTruth.truth(var18)) {
+            if (var18 < 0) {
                var7.a(var9);
             }
          }
 
-         float var22;
-         var18 = (var22 = var7.a() - 0.0F) == 0.0F ? 0 : (var22 < 0.0F ? -1 : 1);
+         float var22 = var7.a();
+         var18 = var22 == 0.0F ? 0 : (var22 < 0.0F ? -1 : 1);
       }
 
       if (var4 != null) {
-         var18 = me.octo.client.PxTruth.truth(var18);
+         var18 = var18 == 0 ? 1 : 0;
       }
 
-      if (!(me.octo.client.PxTruth.truth(var18) && !var2)) {
+      if (var18 != 0 && !var2) {
          lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl.remove(var1);
       }
 
@@ -1045,7 +968,7 @@ public final class lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIl
             return;
          }
 
-         var15 = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var1, var4, null);
+         var15 = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var1, var4, null, 4, null);
       }
 
       float var8 = var15;

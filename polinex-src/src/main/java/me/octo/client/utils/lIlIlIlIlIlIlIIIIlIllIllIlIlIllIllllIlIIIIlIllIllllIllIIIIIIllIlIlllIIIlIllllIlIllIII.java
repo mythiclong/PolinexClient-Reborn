@@ -12,11 +12,6 @@ public final class lIlIlIlIlIlIlIIIIlIllIllIlIlIllIllllIlIIIIlIllIllllIllIIIIIIl
 
 // PX-DEDUP removed duplicate ovld: public static <T> T a(HashMap<String,Object> p0) { return null; } // PX-FIX ovld
 
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public lIlIlIlIlIlIlIIIIlIllIllIlIlIllIllllIlIIIIlIllIllllIllIIIIIIllIlIlllIIIlIllllIlIllIII(Object... px) {
-           this((Function0<? extends T>)null, (Function1<? super T, Unit>)null); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    @NotNull
    private final Function0<T> IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -42,6 +37,15 @@ public final class lIlIlIlIlIlIlIIIIlIllIllIlIlIllIllllIlIIIIlIllIllllIllIIIIIIl
       this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = ((Function0<T>)(Object)(var1));
       this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = ((Function1<T,Unit>)(Object)(var2));
       this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = new ObjectArrayList();
+   }
+
+   public lIlIlIlIlIlIlIIIIlIllIllIlIlIllIllllIlIIIIlIllIllllIllIIIIIIllIlIlllIIIlIllllIlIllIII(
+      Function0 var0, Function1 var1, int var2, kotlin.jvm.internal.DefaultConstructorMarker var3
+   ) {
+      if ((var2 & 2) != 0) {
+         var1 = (Function1<Object, Unit>)lIlIlIlIlIlIlIIIIlIllIllIlIlIllIllllIlIIIIlIllIllllIllIIIIIIllIlIlllIIIlIllllIlIllIII::c;
+      }
+      this(var0, var1);
    }
 
    // $VF: Extended synchronized range to monitorexit
@@ -582,6 +586,4 @@ public final class lIlIlIlIlIlIlIIIIlIllIllIlIlIllIllllIlIIIIlIllIllllIllIIIIIIl
 
       return b[var2];
    }
-    public lIlIlIlIlIlIlIIIIlIllIllIlIlIllIllllIlIIIIlIllIllllIllIIIIIIllIlIlllIIIlIllllIlIllIII(kotlin.jvm.functions.Function0 var0, kotlin.jvm.functions.Function1 var1, int var2, kotlin.jvm.internal.DefaultConstructorMarker var3) { this(var0, (var2 & 2) != 0 ? null : var1); }
-    // UNSUP default@3
 }

@@ -1,16 +1,21 @@
-# OpenPolinex 当前交接
+# OpenPolinex 交接
 
-## Pathfinder 的 WALK 执行器
+## 基线
 
-集成分支 `codex/handoff-progress-2026-11-15`。[R2057](../evidence/r2057-walk-render/manifest.json) 产生于 `2ad23a9` 和工作树，入库提交以 Git 历史为准。工作目录固定在项目仓库。保留预存的 `build.gradle` 与 R2031–R2034 本地候选源码。
+2026-12-31。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。本批证据产生于 `5107c1f` 加工作树，公开父提交为 `47f59b2`。两边的入库提交分别用 `git log --diff-filter=A -- .analysis/evidence/restore/routes/grid-20261231.json` 查询。未提交的本机 `build.gradle` 单独保留。构建使用仓库自带的 `-I gradle/source.init.gradle`。
 
-- 原版 Ghost Macro 的 WALK 使用单独的执行器，通过默认参数桥发出请求。[R2056 测试](../evidence/r2056-walk-worker/WalkWorkerRegression.java) 提取原版和重建的 worker 方法，在同一组替身上对照 8 个场景。异步任务启动、过期结果处理、路线复制、已加载范围和预计算推进已恢复。全树 javac 和本地离线 Gradle 通过。
-- R2057 恢复 WALK 路线渲染事件。方框、连线和状态清理的调用顺序在 8 个隔离场景与原版一致，游戏内画面仍待验证。
-- [R2069](../evidence/r2069-walk-local-lifecycle/manifest.json) 证据基线为 9be8e28 加工作树。恢复失败提示、投影比较和首节点到达回退。单人直接发出两节点 WALK 请求，验证自然完成及持前进键时主动取消，方向与跳跃键已清理。原版清理方法不写冲刺键。下一步恢复 Ghost Macro 启用链并从正常入口验证 WALK。
-- [R2070–R2071](../evidence/r2071-ghost-route-dispatch/manifest.json) 恢复 Ghost Macro 的 WALK/WARP 派发和 Ghost Editor 的路线选择。全树 javac、离线 Gradle 通过。启用仍需恢复宏状态函数，之后验证真实路线文件和正常开关入口。
-- [R2073](../evidence/r2073-route-file-preservation/manifest.json) 恢复空路线回退时的文件存在性检查。使用同一单人夹具确认损坏 JSON 从被覆盖变为保留原文，有效 WALK 坐标与类型不变。
-- [R2046](../evidence/r2046-pathfinder-target-simulation/manifest.json) 对另一个执行器的直接请求验证了近距停止和前进键释放。[R2055](../evidence/r2055-ghost-recovery-gate/manifest.json) 纠正了 Ghost Macro 启用解读，`onEnable` 仍有状态工具原生方法缺失。此问题待单独恢复，当前可推进 WALK 核心。
+## 当前唯一切片
+
+核对[寻路包外层调用](../evidence/restore/pathfinder-entries.tsv)中以 `BlockPos`、`int` 和模块实例为参数、返回 `kotlin.Unit` 的回调。原件调用默认参数桥并读取节点位置，重建调用了普通重载。读取双方完整方法、核对 mask 和结果使用，做同输入的正反例。统计差异本身不能判定行为偏差。
+
+## 有效证据
+
+- [求解器和构建](../evidence/restore/routes/grid-20261231.json)记录了路线目录读写、603 个求解器对照、3,840 个遮挡查询、661 项内部回归。两种源码入口从隔离检出目录构建出同一 JAR。可读版只覆盖网格求解器。隔离改参影响 15 个用例，复原后产物哈希一致。
+- [WALK 直接请求](../evidence/r2069-walk-local-lifecycle/manifest.json)已覆盖单人世界完成、移动中取消与按键清理。[宏派发](../evidence/r2071-ghost-route-dispatch/manifest.json)和[非法路线文件保留](../evidence/r2073-route-file-preservation/manifest.json)单列。网格求解器的六个类未发现其他类直接调用，不能把它的对照结果算到 WALK。
+- [历史构建索引](../evidence/restore/history-batch.json)区分旧版单人夹具和本次打包。R2031 至 R2034 的启动、缓存、移动及余额候选经后续针对性复核一起纳入，仍无完整启动等价结论。
 
 ## 仍开放
 
-完整 Pathfinder 调用图、可读版本的构建回归、ClickGUI、Route Editor、Powder、Commission、空缓存构建以及授权真实服务器测试。公开仓历史树仍有旧归档、DLL 和日志，发布检查尚未完成。
+- 逐项复核寻路入口差异、雪层选点、真实地形及宏正常启用。原版近距停止不要求进入目标方块。
+- [native 清单](../evidence/restore/native-status.tsv)仍有 31 个原生声明、5 个缺失签名。入口初始化可达旧加载器，公开构建的游戏启动未验收。空依赖缓存构建、公开历史中既有二进制和日志的发布审查、授权真实服务器四步验收均待完成。
+- ClickGUI 的五参签名和现有点击坐标转换已有对照。不得按旧候选点扫屏，先识别当前控件和展开状态。各页显示、设置保存重载、Route Editor、Powder、Commission、加载屏及航点维持开放。

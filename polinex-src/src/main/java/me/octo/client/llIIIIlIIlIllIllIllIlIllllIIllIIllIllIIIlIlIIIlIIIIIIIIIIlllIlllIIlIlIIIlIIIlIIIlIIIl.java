@@ -5,17 +5,7 @@ import kotlin.jvm.internal.Intrinsics;
 import org.jetbrains.annotations.NotNull;
 
 public interface llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl {
-   public static <T> T a(Object p0) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(Object p0) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8, Object p9) { return null; } // PX-FIX ovld
-
-// PX-DEDUP removed duplicate ovld: public static <T> T a(IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlII
-
-   public static <T> T a(Object p0, Object p1, Object p2) { return null; } // PX-FIX ovld
-
-   String a = "json"; // PXC golden: probe r1008 == original
+   String a = "json".intern();
 
    void a(@NotNull llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll var1);
 
@@ -35,19 +25,27 @@ public interface llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIll
       this.b(var2);
    }
 
-   // PX-FIX TOP3d2: kotlinc also emits the DefaultImpls static bridges INTO the interface itself (jar access 4105).
-   // Jar body uses invokespecial/InterfaceMethod a:()Lcom/google/gson/JsonElement; - javac emits invokeinterface
-   // for the same call from a static interface method; descriptors and members are otherwise identical.
-   @NotNull
+   // Kotlin's invokespecial bypasses overrides. Only the null path keeps the original
+   // call signature so the JVM reports the receiver failure before checking json.
    public static JsonElement a(llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl var0) {
-      return var0.a();
-   }
-
-   // PX-FIX TOP3d2: sibling bridge of the default a(JsonElement)V (jar access 4105).
-   public static void a(llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl var0, @NotNull JsonElement var1) {
+      if (var0 == null) {
+         return var0.a();
+      }
+      llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll var1 = new llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll();
       var0.a(var1);
+      return var1.a();
    }
 
+   public static void a(llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl var0, JsonElement var1) {
+      if (var0 == null) {
+         var0.a(var1);
+         return;
+      }
+      Intrinsics.checkNotNullParameter(var1, a);
+      llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll var2 = llIlIIlllIllIllIlIIllllIIllIIlIIIlIlIIllIlIllIlIIllIlIlIlIIIlIIIllIlIIlIIlIllIlIIllll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+         .a(var1);
+      var0.b(var2);
+   }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
       private static String a;
@@ -55,13 +53,13 @@ public interface llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIll
       @Deprecated
       @NotNull
       public static JsonElement a(@NotNull llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl var0) {
-         return var0.a();
+         return llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl.a(var0);
       }
 
       @Deprecated
       public static void a(@NotNull llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl var0, @NotNull JsonElement var1) {
          Intrinsics.checkNotNullParameter(var1, a);
-         var0.a(var1);
+         llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl.a(var0, var1);
       }
 
       // $VF: Irreducible bytecode was duplicated to produce valid code

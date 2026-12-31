@@ -120,76 +120,65 @@ public final class IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllII
       int var9 = 0;
 
       while (var9 < 2) {
-         label53: {
-            label64: {
-               label51: {
-                  boolean var49 = ((List)var2.get(var9)).isEmpty();
-                  if (var5 != null) {
-                     if (!var49) {
-                        break label51;
-                     }
-
-                     var49 = ((List)var3.get(var9)).isEmpty();
-                  }
-
-                  if (var49) {
-                     break label64;
-                  }
-               }
-
-               VertexConsumer var50 = var4.getBuffer((RenderType)var6.get(var9));
-               var10002 = 1336;
-               var10003 = -29695;
-               Intrinsics.checkNotNullExpressionValue(var50, "getBuffer(...)");
-               VertexConsumer var10 = var50;
-
-               for (IlIlllIIllllllIIIIIlIIllllIlIlIIllllIIIIlIlIIlIIIIlIIIlllIlIIIllIlIlIIllllIllllIlIllI var12 :((IlIlllIIllllllIIIIIlIIllllIlIlIIllllIIIIlIlIIlIIIIlIIIlllIlIIIllIlIlIIllllIllllIlIllI[])(Object)( (List)var2.get(var9)))) {
-                  double var13 = var12.b().x - var12.a().x;
-                  double var15 = var12.b().y - var12.a().y;
-                  double var17 = var12.b().z - var12.a().z;
-                  double var19 = (var12.a().x + var12.b().x) / 2.0;
-                  double var21 = (var12.a().y + var12.b().y) / 2.0;
-                  double var23 = (var12.a().z + var12.b().z) / 2.0;
-                  double var25 = var19 - var8.x;
-                  double var27 = var21 - var8.y;
-                  double var29 = var23 - var8.z;
-                  double var31 = Math.sqrt(var25 * var25 + var27 * var27 + var29 * var29);
-                  double var33 = RangesKt.coerceIn(1.0 / (1.0 + var31 * 0.01), 0.3, 1.0);
-                  int var35 = this.a(var12.c(), var33);
-                  int var36 = this.a(var12.d(), var33);
-                  IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a(var37, var10, new Vector3f((float)var12.a().x, (float)var12.a().y, (float)var12.a().z), new Vec3(var13, var15, var17), var35, var36);
-                  if (var5 == null || var5 == null) {
-                     break;
-                  }
-               }
-
-               for (IllIIIIlIIIIIllllIlIIllIIllllIIIIlllIllIllllIIlIIlIIIIlIlIIlIIlIIlIIIlllIIllllllIIlIl var38 :((IllIIIIlIIIIIllllIlIIllIIllllIIIIlllIllIllllIIlIIlIIIIlIlIIlIIlIIlIIIlllIIllllllIIlIl[])(Object)( (List)var3.get(var9)))) {
-                  double var39 = (var38.a().minX + var38.a().maxX) / 2.0;
-                  double var40 = (var38.a().minY + var38.a().maxY) / 2.0;
-                  double var41 = (var38.a().minZ + var38.a().maxZ) / 2.0;
-                  double var42 = var39 - var8.x;
-                  double var43 = var40 - var8.y;
-                  double var44 = var41 - var8.z;
-                  double var45 = Math.sqrt(var42 * var42 + var43 * var43 + var44 * var44);
-                  float var46 = RangesKt.coerceIn((float)(var38.e() / (1.0 + var45 * 0.01)), 0.3F, var38.e());
-                  IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a(var1, var10, var38.a(), var38.b(), var38.c(), var38.d(), var46);
-                  if (var5 == null) {
-                     break label53;
-                  }
-
-                  if (var5 == null) {
-                     break;
-                  }
-               }
-
-               var4.endBatch((RenderType)var6.get(var9));
-            }
-
-            var9++;
+         boolean empty = var2.get(var9).isEmpty();
+         if (var5 != null && empty) {
+            empty = var3.get(var9).isEmpty();
          }
 
+         if (!empty) {
+            VertexConsumer var10 = var4.getBuffer((RenderType)var6.get(var9));
+            Intrinsics.checkNotNullExpressionValue(var10, "getBuffer(...)");
+            Iterator<?> var11 = var2.get(var9).iterator();
+
+            while (true) {
+               if (!var11.hasNext()) {
+                  var11 = var3.get(var9).iterator();
+                  break;
+               }
+
+               IlIlllIIllllllIIIIIlIIllllIlIlIIllllIIIIlIlIIlIIIIlIIIlllIlIIIllIlIlIIllllIllllIlIllI var12 = (IlIlllIIllllllIIIIIlIIllllIlIlIIllllIIIIlIlIIlIIIIlIIIlllIlIIIllIlIlIIllllIllllIlIllI)var11.next();
+               double var13 = var12.b().x - var12.a().x;
+               double var15 = var12.b().y - var12.a().y;
+               double var17 = var12.b().z - var12.a().z;
+               double var19 = (var12.a().x + var12.b().x) / 2.0;
+               double var21 = (var12.a().y + var12.b().y) / 2.0;
+               double var23 = (var12.a().z + var12.b().z) / 2.0;
+               double var25 = var19 - var8.x;
+               double var27 = var21 - var8.y;
+               double var29 = var23 - var8.z;
+               double var31 = Math.sqrt(var25 * var25 + var27 * var27 + var29 * var29);
+               double var33 = RangesKt.coerceIn(1.0 / (1.0 + var31 * 0.01), 0.3, 1.0);
+               int var35 = this.a(var12.c(), var33);
+               int var36 = this.a(var12.d(), var33);
+               IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                  .a(var37, var10, new Vector3f((float)var12.a().x, (float)var12.a().y, (float)var12.a().z), new Vec3(var13, var15, var17), var35, var36);
+               // The jump at 495 keeps the current iterator in local slot 11.
+               if (var5 == null) {
+                  break;
+               }
+            }
+
+            while (var11.hasNext()) {
+               IllIIIIlIIIIIllllIlIIllIIllllIIIIlllIllIllllIIlIIlIIIIlIlIIlIIlIIlIIIlllIIllllllIIlIl var38 = (IllIIIIlIIIIIllllIlIIllIIllllIIIIlllIllIllllIIlIIlIIIIlIlIIlIIlIIlIIIlllIIllllllIIlIl)var11.next();
+               double var39 = (var38.a().minX + var38.a().maxX) / 2.0;
+               double var40 = (var38.a().minY + var38.a().maxY) / 2.0;
+               double var41 = (var38.a().minZ + var38.a().maxZ) / 2.0;
+               double var42 = var39 - var8.x;
+               double var43 = var40 - var8.y;
+               double var44 = var41 - var8.z;
+               double var45 = Math.sqrt(var42 * var42 + var43 * var43 + var44 * var44);
+               float var46 = RangesKt.coerceIn((float)(var38.e() / (1.0 + var45 * 0.01)), 0.3F, var38.e());
+               IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+                  .a(var1, var10, var38.a(), var38.b(), var38.c(), var38.d(), var46);
+               if (var5 == null) {
+                  return;
+               }
+            }
+
+            var4.endBatch((RenderType)var6.get(var9));
+         }
+
+         var9++;
          if (var5 == null) {
             break;
          }

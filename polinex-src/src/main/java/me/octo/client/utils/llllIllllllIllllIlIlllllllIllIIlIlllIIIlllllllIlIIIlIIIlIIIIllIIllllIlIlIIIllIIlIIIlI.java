@@ -36,18 +36,22 @@ public final class llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIl
    @Nullable
    public static final Frustum b() {
       int[] var0 = c();
-      if (var0 == null) {
-         net.minecraft.client.Minecraft var1 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-         net.minecraft.client.renderer.GameRenderer var2 = var1.gameRenderer;
-         if (var2 != null) {
-            net.minecraft.client.Camera var3 = var2.getMainCamera();
-            if (var3 != null) {
-               return var3.getCullFrustum();
+      try {
+         if (var0 == null) {
+            net.minecraft.client.Minecraft var1 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+            net.minecraft.client.renderer.GameRenderer var2 = var1.gameRenderer;
+            if (var2 != null) {
+               net.minecraft.client.Camera var3 = var2.getMainCamera();
+               if (var3 != null) {
+                  return var3.getCullFrustum();
+               }
             }
          }
+         return null;
+      } catch (Throwable unavailable) {
+         // The original handler at 67 treats failed camera lookup like a missing frustum.
+         return null;
       }
-
-      return null;
    }
 
    @JvmStatic

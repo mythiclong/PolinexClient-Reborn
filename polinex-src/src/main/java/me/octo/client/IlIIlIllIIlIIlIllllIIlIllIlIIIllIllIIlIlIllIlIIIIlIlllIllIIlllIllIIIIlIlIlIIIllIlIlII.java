@@ -12,7 +12,6 @@ public final class IlIIlIllIIlIIlIllllIIlIllIlIIIllIllIIlIlIllIlIIIIlIlllIllIIll
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
    static {
-      pxClinit: {
       String[] var0 = new String[2];
       int var4 = 0;
       String var3 = "d]Cw\u001c\u0006gHXI)P\u0007y@\u0019CaP\u000fkV\u0019EaH\u0019w@W\u0007e_\u001a{JWT\u0005i\\@mH";
@@ -76,17 +75,15 @@ public final class IlIIlIllIIlIIlIllllIIlIllIlIIIllIllIIlIlIllIlIIIIlIlllIllIIll
          }
 
          String var15 = new String(var10002).intern();
-         byte var10 = -1;
          var0[var4++] = var15;
-         if (true) {   // PX-FIX: assignment block runs unconditionally (jar reaches it on the final decoded string)
+         if ((var1 += var2) >= var5) {
             IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl(
                var0[1], var0[0], true
             );
-            break pxClinit;
+            break;
          }
 
          var2 = var3.charAt(var1);
-      }
       }
    }
 }

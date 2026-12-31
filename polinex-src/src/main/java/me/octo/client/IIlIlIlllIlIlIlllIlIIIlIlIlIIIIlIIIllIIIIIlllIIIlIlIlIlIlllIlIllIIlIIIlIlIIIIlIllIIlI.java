@@ -24,9 +24,9 @@ public final class IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIl
    extends llllIIllIIlIIlllllllIIlIIIIllllllllIIIIIlIlIlIIlllIlIIIIIIllIlIlIIlIlIIlllIIIlllllIll {
    @NotNull
    private IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-   private static int lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = 1;
+   private int lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = 1;
    @Nullable
-   private static me.octo.client.IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+   private me.octo.client.IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
    @NotNull
    private final ArrayList<IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = new ArrayList<>();
    @Nullable
@@ -35,19 +35,28 @@ public final class IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIl
    private float[] lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
    @Nullable
    private float[] IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
-   private int llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = 7;
-   private final int lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = 3;
-   private final float lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = 54.0F;
-   private final float lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = 56.0F;
-   private final float lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = 2.0F;
-   private final float IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = 32.0F;
-   private final float llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = 16.0F;
-   private final float IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = 58.0F;
-   private final float IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = 30.0F;
+   private final int llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
+   private final int lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
+   private final float lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+   private final float lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
+   private final float lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
+   private final float IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
+   private final float llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI;
+   private final float IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
+   private final float IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl;
    private static String[] e;
    private static String[] f;
 
    public IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI() {
+      this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = 7;
+      this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = 3;
+      this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = 54.0F;
+      this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = 56.0F;
+      this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = 2.0F;
+      this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = 32.0F;
+      this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = 16.0F;
+      this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = 58.0F;
+      this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = 30.0F;
       IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .c();
    }
@@ -119,30 +128,23 @@ public final class IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIl
    }
 
    private final int f() {
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2 = me.octo.client.IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
-      int var3;
-      try {
-         var3 = me.octo.client.IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.ordinal()];
-      } catch (NoWhenBranchMatchedException var5) {
-         throw IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a(var5);
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
+      int page = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.ordinal() + 1;
+      if (guard != null) {
+         return page;
       }
-
-      if (var2 != null) { return var3; }
-      int var1;
-      switch (var3) {
+      switch (page) {
          case 1:
-            var1 = 1;
-            break;
+            return 1;
          case 2:
-            var1 = this.a(me.octo.client.IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b().size());
-            break;
+            return this.a(IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b().size());
          case 3:
-            var1 = this.a(this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII != null && this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.c() != null ? this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.c().size() : 0);
-            break;
+            IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll category = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+            java.util.List<?> items = category == null ? null : category.c();
+            return this.a(items == null ? 0 : items.size());
          default:
             throw new NoWhenBranchMatchedException();
       }
-      return var1;
    }
 
    private final float g() {
@@ -170,1317 +172,226 @@ public final class IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIl
       float var12 = (var8 - var10) / 2.0F;
       this.a(var11, var12);
       me.octo.client.utils.llllllIIlIIIIIIlllllllIlIlIlIlIIlllllIlIIIllIIlllIllllIIlllIIIIlIIlIlIIlIlIlIlIIIIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param1, 0, 0, param1.guiWidth(), param1.guiHeight(), (kotlin.jvm.functions.Function0) () -> a(this, var6, var11, var12, var9, var10, param2, param3));
-      for (Object var14o : this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) {
-         me.octo.client.IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var14 = (me.octo.client.IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI) var14o;
-         net.minecraft.world.item.ItemStack var15 = var14.i();
-         if (var15 == null) {
-            continue;
+      Iterator<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> iterator = this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.iterator();
+      Intrinsics.checkNotNullExpressionValue(iterator, "iterator(...)");
+      boolean callParent = true;
+      while (iterator.hasNext()) {
+         Object element = iterator.next();
+         Intrinsics.checkNotNullExpressionValue(element, "next(...)");
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI cell = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)element;
+         if (var5 != null) {
+            callParent = false;
+            break;
          }
-         this.a(param1, var15, var14.e(), var14.f(), this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll);
+         ItemStack item = cell.i();
+         if (item != null) {
+            this.a(param1, item, cell.e(), cell.f(), this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll);
+         }
       }
-      super.extractRenderState(param1, param2, param3, param4);
+      if (callParent) {
+         super.extractRenderState(param1, param2, param3, param4);
+      }
       if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
          me.octo.client.IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.b(new me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[4]);
       }
    }
 
    private final void a(float param1, float param2) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s ()[Lme/octo/client/utils/lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;
-      // 003: aload 0
-      // 004: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Ljava/util/ArrayList;
-      // 007: invokevirtual java/util/ArrayList.clear ()V
-      // 00a: astore 3
-      // 00b: fload 1
-      // 00c: aload 0
-      // 00d: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI F
-      // 010: fadd
-      // 011: fstore 4
-      // 013: fload 2
-      // 014: aload 0
-      // 015: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl F
-      // 018: fadd
-      // 019: fstore 5
-      // 01b: aload 0
-      // 01c: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 01f: getstatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl [I
-      // 022: swap
-      // 023: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.ordinal ()I
-      // 026: iaload
-      // 027: aload 3
-      // 028: ifnonnull 049
-      // 02b: tableswitch 743 1 3 29 374 561
-      // 044: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 047: athrow
-      // 048: bipush 0
-      // 049: istore 6
-      // 04b: iload 6
-      // 04d: bipush 7
-      // 04f: if_icmpge 31a
-      // 052: iload 6
-      // 054: bipush 1
-      // 055: iadd
-      // 056: istore 7
-      // 058: getstatic me/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI;
-      // 05b: iload 7
-      // 05d: invokevirtual me/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.a (I)Ljava/lang/String;
-      // 060: astore 8
-      // 062: aload 3
-      // 063: ifnonnull 084
-      // 066: aload 8
-      // 068: dup
-      // 069: ifnull 083
-      // 06c: goto 073
-      // 06f: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 072: athrow
-      // 073: astore 11
-      // 075: bipush 0
-      // 076: istore 12
-      // 078: getstatic me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl;
-      // 07b: aload 11
-      // 07d: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.a (Ljava/lang/String;)Lme/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;
-      // 080: goto 085
-      // 083: pop
-      // 084: aconst_null
-      // 085: astore 9
-      // 087: aload 3
-      // 088: ifnonnull 0a3
-      // 08b: aload 9
-      // 08d: dup
-      // 08e: ifnull 0a2
-      // 091: goto 098
-      // 094: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 097: athrow
-      // 098: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g ()Lnet/minecraft/world/item/ItemStack;
-      // 09b: goto 0a4
-      // 09e: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 0a1: athrow
-      // 0a2: pop
-      // 0a3: aconst_null
-      // 0a4: astore 10
-      // 0a6: getstatic me/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI;
-      // 0a9: iload 7
-      // 0ab: invokevirtual me/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.b (I)Z
-      // 0ae: istore 11
-      // 0b0: nop
-      // 0b1: iload 11
-      // 0b3: aload 3
-      // 0b4: ifnonnull 0c3
-      // 0b7: ifeq 0e0
-      // 0ba: goto 0c1
-      // 0bd: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 0c0: athrow
-      // 0c1: iload 7
-      // 0c3: sipush 6328
-      // 0c6: sipush -9412
-      // 0c9: pop2
-      // 0ca: ldc_w "Slot #"
-      // 0cd: swap
-      // 0ce: sipush 6332
-      // 0d1: sipush -22832
-      // 0d4: pop2
-      // 0d5: ldc_w "  →  disabled (right-click to enable)"
-      // 0d8: invokedynamic makeConcatWithConstants (Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001" ]
-      // 0dd: goto 135
-      // 0e0: aload 9
-      // 0e2: ifnull 119
-      // 0e5: iload 7
-      // 0e7: aload 9
-      // 0e9: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b ()Ljava/lang/String;
-      // 0ec: sipush 6304
-      // 0ef: sipush 23284
-      // 0f2: pop2
-      // 0f3: ldc_w "Slot #"
-      // 0f6: dup_x2
-      // 0f7: pop
-      // 0f8: sipush 6323
-      // 0fb: sipush -11589
-      // 0fe: pop2
-      // 0ff: ldc_w "  →  "
-      // 102: swap
-      // 103: sipush 6329
-      // 106: sipush 8674
-      // 109: pop2
-      // 10a: ldc_w "  ·  right-click to disable"
-      // 10d: invokedynamic makeConcatWithConstants (Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001\u0001\u0001" ]
-      // 112: goto 135
-      // 115: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 118: athrow
-      // 119: iload 7
-      // 11b: sipush 6304
-      // 11e: sipush 23284
-      // 121: pop2
-      // 122: ldc_w "Slot #"
-      // 125: swap
-      // 126: sipush 6326
-      // 129: sipush 7867
-      // 12c: pop2
-      // 12d: ldc_w "  →  empty (click to set)"
-      // 130: invokedynamic makeConcatWithConstants (Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001" ]
-      // 135: astore 12
-      // 137: aload 0
-      // 138: fload 4
-      // 13a: fload 5
-      // 13c: iload 6
-      // 13e: bipush 0
-      // 13f: iload 7
-      // 141: invokedynamic makeConcatWithConstants (I)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "#\u0001" ]
-      // 146: aload 12
-      // 148: iload 11
-      // 14a: ifeq 155
-      // 14d: aconst_null
-      // 14e: goto 157
-      // 151: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 154: athrow
-      // 155: aload 10
-      // 157: aload 9
-      // 159: ifnull 177
-      // 15c: iload 11
-      // 15e: aload 3
-      // 15f: ifnonnull 174
-      // 162: goto 169
-      // 165: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 168: athrow
-      // 169: ifne 177
-      // 16c: goto 173
-      // 16f: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 172: athrow
-      // 173: bipush 1
-      // 174: goto 178
-      // 177: bipush 0
-      // 178: aload 9
-      // 17a: ifnonnull 185
-      // 17d: bipush 1
-      // 17e: goto 186
-      // 181: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 184: athrow
-      // 185: bipush 0
-      // 186: iload 11
-      // 188: iload 7
-      // 18a: invokedynamic invoke (I)Lkotlin/jvm/functions/Function0; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ ()Ljava/lang/Object;, me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.b (I)Lkotlin/Unit;, ()Lkotlin/Unit; ]
-      // 18f: aload 0
-      // 190: iload 7
-      // 192: invokedynamic invoke (Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI;I)Lkotlin/jvm/functions/Function0; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ ()Ljava/lang/Object;, me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI;I)Lkotlin/Unit;, ()Lkotlin/Unit; ]
-      // 197: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI;FFIILjava/lang/String;Ljava/lang/String;Lnet/minecraft/world/item/ItemStack;ZZZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
-      // 19a: iinc 6 1
-      // 19d: aload 3
-      // 19e: ifnull 04b
-      // 1a1: getstatic me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl;
-      // 1a4: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.b ()Ljava/util/List;
-      // 1a7: checkcast java/lang/Iterable
-      // 1aa: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-      // 1af: astore 6
-      // 1b1: bipush 0
-      // 1b2: istore 7
-      // 1b4: aload 6
-      // 1b6: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 1bb: ifeq 31a
-      // 1be: iload 7
-      // 1c0: istore 8
-      // 1c2: iload 7
-      // 1c4: bipush 1
-      // 1c5: iadd
-      // 1c6: istore 7
-      // 1c8: aload 6
-      // 1ca: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 1cf: checkcast me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll
-      // 1d2: astore 9
-      // 1d4: aload 3
-      // 1d5: ifnonnull 1f9
-      // 1d8: aload 9
-      // 1da: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Ljava/util/List;
-      // 1dd: invokestatic kotlin/collections/CollectionsKt.firstOrNull (Ljava/util/List;)Ljava/lang/Object;
-      // 1e0: checkcast me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
-      // 1e3: dup
-      // 1e4: ifnull 1f8
-      // 1e7: goto 1ee
-      // 1ea: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 1ed: athrow
-      // 1ee: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g ()Lnet/minecraft/world/item/ItemStack;
-      // 1f1: goto 1fa
-      // 1f4: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 1f7: athrow
-      // 1f8: pop
-      // 1f9: aconst_null
-      // 1fa: astore 10
-      // 1fc: aload 0
-      // 1fd: fload 4
-      // 1ff: fload 5
-      // 201: iload 8
-      // 203: aload 0
-      // 204: invokespecial me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.d ()I
-      // 207: irem
-      // 208: iload 8
-      // 20a: aload 0
-      // 20b: invokespecial me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.d ()I
-      // 20e: idiv
-      // 20f: aload 0
-      // 210: aload 9
-      // 212: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a ()Ljava/lang/String;
-      // 215: bipush 16
-      // 217: invokespecial me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Ljava/lang/String;I)Ljava/lang/String;
-      // 21a: aload 9
-      // 21c: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a ()Ljava/lang/String;
-      // 21f: aload 9
-      // 221: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Ljava/util/List;
-      // 224: invokeinterface java/util/List.size ()I 1
-      // 229: sipush 6322
-      // 22c: sipush 29704
-      // 22f: pop2
-      // 230: ldc_w "  ·  "
-      // 233: swap
-      // 234: sipush 6331
-      // 237: sipush -21939
-      // 23a: pop2
-      // 23b: ldc_w " items"
-      // 23e: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001\u0001" ]
-      // 243: aload 10
-      // 245: bipush 0
-      // 246: bipush 0
-      // 247: bipush 0
-      // 248: aconst_null
-      // 249: aload 0
-      // 24a: aload 9
-      // 24c: invokedynamic invoke (Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI;Lme/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Lkotlin/jvm/functions/Function0; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ ()Ljava/lang/Object;, me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI;Lme/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Lkotlin/Unit;, ()Lkotlin/Unit; ]
-      // 251: sipush 3072
-      // 254: aconst_null
-      // 255: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI;FFIILjava/lang/String;Ljava/lang/String;Lnet/minecraft/world/item/ItemStack;ZZZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;ILjava/lang/Object;)V
-      // 258: aload 3
-      // 259: ifnull 1b4
-      // 25c: aload 0
-      // 25d: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 260: dup
-      // 261: ifnonnull 26a
-      // 264: pop
-      // 265: return
-      // 266: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 269: athrow
-      // 26a: astore 6
-      // 26c: aload 6
-      // 26e: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Ljava/util/List;
-      // 271: checkcast java/lang/Iterable
-      // 274: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-      // 279: astore 7
-      // 27b: bipush 0
-      // 27c: istore 8
-      // 27e: aload 7
-      // 280: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 285: ifeq 31a
-      // 288: iload 8
-      // 28a: istore 9
-      // 28c: iload 8
-      // 28e: bipush 1
-      // 28f: iadd
-      // 290: istore 8
-      // 292: aload 7
-      // 294: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 299: checkcast me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
-      // 29c: astore 10
-      // 29e: aload 10
-      // 2a0: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g ()Lnet/minecraft/world/item/ItemStack;
-      // 2a3: astore 11
-      // 2a5: getstatic me/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI;
-      // 2a8: aload 0
-      // 2a9: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI I
-      // 2ac: invokevirtual me/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.a (I)Ljava/lang/String;
-      // 2af: aload 10
-      // 2b1: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()Ljava/lang/String;
-      // 2b4: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 2b7: istore 12
-      // 2b9: iload 12
-      // 2bb: ifeq 2d9
-      // 2be: aload 10
-      // 2c0: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b ()Ljava/lang/String;
-      // 2c3: sipush 6307
-      // 2c6: sipush 20213
-      // 2c9: pop2
-      // 2ca: ldc_w "  ·  click to unbind"
-      // 2cd: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 2d2: goto 2de
-      // 2d5: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 2d8: athrow
-      // 2d9: aload 10
-      // 2db: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b ()Ljava/lang/String;
-      // 2de: astore 13
-      // 2e0: aload 0
-      // 2e1: fload 4
-      // 2e3: fload 5
-      // 2e5: iload 9
-      // 2e7: aload 0
-      // 2e8: invokespecial me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.d ()I
-      // 2eb: irem
-      // 2ec: iload 9
-      // 2ee: aload 0
-      // 2ef: invokespecial me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.d ()I
-      // 2f2: idiv
-      // 2f3: aconst_null
-      // 2f4: aload 13
-      // 2f6: aload 11
-      // 2f8: iload 12
-      // 2fa: bipush 0
-      // 2fb: bipush 0
-      // 2fc: aconst_null
-      // 2fd: iload 12
-      // 2ff: aload 0
-      // 300: aload 10
-      // 302: invokedynamic invoke (ZLme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI;Lme/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;)Lkotlin/jvm/functions/Function0; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ ()Ljava/lang/Object;, me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (ZLme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI;Lme/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;)Lkotlin/Unit;, ()Lkotlin/Unit; ]
-      // 307: sipush 3072
-      // 30a: aconst_null
-      // 30b: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI;FFIILjava/lang/String;Ljava/lang/String;Lnet/minecraft/world/item/ItemStack;ZZZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;ILjava/lang/Object;)V
-      // 30e: aload 3
-      // 30f: ifnull 27e
-      // 312: new kotlin/NoWhenBranchMatchedException
-      // 315: dup
-      // 316: invokespecial kotlin/NoWhenBranchMatchedException.<init> ()V
-      // 319: athrow
-      // 31a: return
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
+      this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.clear();
+      float left = param1 + this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI;
+      float top = param2 + this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
+      int page = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.ordinal() + 1;
+
+      if (guard != null || page == 1) {
+         for (int column = guard == null ? 0 : page; column < 7; column++) {
+            int slot = column + 1;
+            String id = IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(slot);
+            IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI entry = guard == null && id != null ? IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(id) : null;
+            ItemStack icon = entry == null ? null : entry.g();
+            boolean disabled = IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(slot);
+            String detail;
+            if (guard != null || disabled) {
+               int number = guard == null ? slot : (disabled ? 1 : 0);
+               detail = "Slot #" + number + "  →  disabled (right-click to enable)";
+            } else if (entry != null) {
+               detail = "Slot #" + slot + "  →  " + entry.b() + "  ·  right-click to disable";
+            } else {
+               detail = "Slot #" + slot + "  →  empty (click to set)";
+            }
+            a(this, left, top, column, 0, "#" + slot, detail, disabled ? null : icon,
+               entry != null && !disabled, entry == null, disabled, () -> b(slot), () -> a(this, slot));
+            if (guard != null) {
+               break;
+            }
+         }
+         if (guard == null || page >= 7) {
+            return;
+         }
+      }
+
+      if (guard != null || page == 2) {
+         int index = 0;
+         Iterator<IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> categories = IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b().iterator();
+         while (true) {
+            if (!categories.hasNext()) {
+               return;
+            }
+            int position = index++;
+            IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll category = categories.next();
+            IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI first = guard == null ? kotlin.collections.CollectionsKt.firstOrNull(category.c()) : null;
+            ItemStack icon = first == null ? null : first.g();
+            a(this, left, top, position % this.d(), position / this.d(), this.a(category.a(), 16),
+               category.a() + "  ·  " + category.c().size() + " items", icon, false, false, false, null,
+               () -> a(this, category), 3072, null);
+            if (guard != null) {
+               break;
+            }
+         }
+      }
+
+      if (guard == null && page != 3) {
+         throw new NoWhenBranchMatchedException();
+      }
+      IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll category = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+      if (category == null) {
+         return;
+      }
+      int index = 0;
+      for (IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI entry : category.c()) {
+         int position = index++;
+         ItemStack icon = entry.g();
+         boolean selected = Intrinsics.areEqual(IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI), entry.a());
+         String detail = selected ? entry.b() + "  ·  click to unbind" : entry.b();
+         a(this, left, top, position % this.d(), position / this.d(), null, detail, icon, selected,
+            false, false, null, () -> a(selected, this, entry), 3072, null);
+         if (guard != null) {
+            throw new NoWhenBranchMatchedException();
+         }
+      }
    }
 
    private final void a(float param1, float param2, float param3, float param4, int param5, int param6) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: aload 0
-      // 001: bipush 4
-      // 002: newarray 6
-      // 004: astore 8
-      // 006: aload 8
-      // 008: bipush 0
-      // 009: fload 1
-      // 00a: fastore
-      // 00b: aload 8
-      // 00d: bipush 1
-      // 00e: fload 2
-      // 00f: fastore
-      // 010: aload 8
-      // 012: bipush 2
-      // 013: fload 3
-      // 014: fastore
-      // 015: aload 8
-      // 017: bipush 3
-      // 018: fload 4
-      // 01a: fastore
-      // 01b: aload 8
-      // 01d: putfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII [F
-      // 020: fload 1
-      // 021: fload 2
-      // 022: fload 3
-      // 023: fload 4
-      // 025: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 028: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.e ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 02b: ldc_w 0.98
-      // 02e: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 031: ldc_w 14.0
-      // 034: invokestatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a (FFFFLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;F)V
-      // 037: fload 1
-      // 038: fload 2
-      // 039: fload 3
-      // 03a: fload 4
-      // 03c: fconst_1
-      // 03d: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 040: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.y ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 043: ldc_w 0.6
-      // 046: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 049: ldc_w 14.0
-      // 04c: invokestatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a (FFFFFLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;F)V
-      // 04f: invokestatic me/octo/client/IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s ()[Lme/octo/client/utils/lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;
-      // 052: aconst_null
-      // 053: astore 8
-      // 055: astore 7
-      // 057: aconst_null
-      // 058: astore 9
-      // 05a: aload 0
-      // 05b: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 05e: getstatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl [I
-      // 061: swap
-      // 062: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.ordinal ()I
-      // 065: iaload
-      // 066: tableswitch 177 1 3 26 53 100
-      // 080: sipush 6306
-      // 083: sipush 13394
-      // 086: pop2
-      // 087: ldc_w "The Forge"
-      // 08a: astore 8
-      // 08c: sipush 6309
-      // 08f: sipush -1989
-      // 092: pop2
-      // 093: ldc_w "Left-click a slot to set it · right-click to disable."
-      // 096: astore 9
-      // 098: goto 11f
-      // 09b: sipush 6325
-      // 09e: sipush -17885
-      // 0a1: pop2
-      // 0a2: ldc_w "Select Category"
-      // 0a5: astore 8
-      // 0a7: aload 0
-      // 0a8: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI I
-      // 0ab: sipush 6304
-      // 0ae: sipush 23284
-      // 0b1: pop2
-      // 0b2: ldc_w "Slot #"
-      // 0b5: swap
-      // 0b6: sipush 6334
-      // 0b9: sipush -319
-      // 0bc: pop2
-      // 0bd: ldc_w " — choose a category."
-      // 0c0: invokedynamic makeConcatWithConstants (Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001" ]
-      // 0c5: astore 9
-      // 0c7: goto 11f
-      // 0ca: aload 0
-      // 0cb: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 0ce: dup
-      // 0cf: ifnull 0e0
-      // 0d2: invokevirtual me/octo/client/IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a ()Ljava/lang/String;
-      // 0d5: dup
-      // 0d6: ifnonnull 0f2
-      // 0d9: goto 0e0
-      // 0dc: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 0df: athrow
-      // 0e0: pop
-      // 0e1: sipush 6321
-      // 0e4: sipush 18216
-      // 0e7: pop2
-      // 0e8: ldc_w "Forge"
-      // 0eb: goto 0f2
-      // 0ee: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 0f1: athrow
-      // 0f2: astore 8
-      // 0f4: aload 0
-      // 0f5: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI I
-      // 0f8: sipush 6304
-      // 0fb: sipush 23284
-      // 0fe: pop2
-      // 0ff: ldc_w "Slot #"
-      // 102: swap
-      // 103: sipush 6333
-      // 106: sipush 18165
-      // 109: pop2
-      // 10a: ldc_w " — click an item to assign it."
-      // 10d: invokedynamic makeConcatWithConstants (Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001" ]
-      // 112: astore 9
-      // 114: goto 11f
-      // 117: new kotlin/NoWhenBranchMatchedException
-      // 11a: dup
-      // 11b: invokespecial kotlin/NoWhenBranchMatchedException.<init> ()V
-      // 11e: athrow
-      // 11f: getstatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;
-      // 122: aload 8
-      // 124: fload 1
-      // 125: aload 0
-      // 126: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI F
-      // 129: fadd
-      // 12a: f2d
-      // 12b: fload 2
-      // 12c: ldc_w 12.0
-      // 12f: fadd
-      // 130: f2d
-      // 131: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 134: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.ah ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 137: bipush 0
-      // 138: bipush 16
-      // 13a: aconst_null
-      // 13b: invokestatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b (Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;Ljava/lang/String;DDLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;ZILjava/lang/Object;)D
-      // 13e: pop2
-      // 13f: getstatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;
-      // 142: aload 9
-      // 144: fload 1
-      // 145: aload 0
-      // 146: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI F
-      // 149: fadd
-      // 14a: f2d
-      // 14b: fload 2
-      // 14c: ldc 30.0
-      // 14e: fadd
-      // 14f: f2d
-      // 150: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 153: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.c ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 156: bipush 0
-      // 157: bipush 16
-      // 159: aconst_null
-      // 15a: invokestatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b (Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;Ljava/lang/String;DDLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;ZILjava/lang/Object;)D
-      // 15d: pop2
-      // 15e: fload 1
-      // 15f: aload 0
-      // 160: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI F
-      // 163: fadd
-      // 164: fload 2
-      // 165: aload 0
-      // 166: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl F
-      // 169: fadd
-      // 16a: ldc_w 8.0
-      // 16d: fsub
-      // 16e: fload 3
-      // 16f: aload 0
-      // 170: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI F
-      // 173: fconst_2
-      // 174: fmul
-      // 175: fsub
-      // 176: fconst_1
-      // 177: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 17a: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.A ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 17d: ldc_w 0.6
-      // 180: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 183: ldc_w 0.5
-      // 186: invokestatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a (FFFFLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;F)V
-      // 189: ldc_w 18.0
-      // 18c: fstore 10
-      // 18e: fload 1
-      // 18f: fload 3
-      // 190: fadd
-      // 191: aload 0
-      // 192: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI F
-      // 195: fsub
-      // 196: fload 10
-      // 198: fsub
-      // 199: fstore 11
-      // 19b: fload 2
-      // 19c: ldc_w 12.0
-      // 19f: fadd
-      // 1a0: fstore 12
-      // 1a2: iload 5
-      // 1a4: i2f
-      // 1a5: fload 11
-      // 1a7: fcmpl
-      // 1a8: aload 7
-      // 1aa: ifnonnull 1c7
-      // 1ad: iflt 215
-      // 1b0: goto 1b7
-      // 1b3: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 1b6: athrow
-      // 1b7: iload 5
-      // 1b9: i2f
-      // 1ba: fload 11
-      // 1bc: fload 10
-      // 1be: fadd
-      // 1bf: fcmpg
-      // 1c0: goto 1c7
-      // 1c3: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 1c6: athrow
-      // 1c7: aload 7
-      // 1c9: ifnonnull 1e3
-      // 1cc: ifgt 215
-      // 1cf: goto 1d6
-      // 1d2: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 1d5: athrow
-      // 1d6: iload 6
-      // 1d8: i2f
-      // 1d9: fload 12
-      // 1db: fcmpl
-      // 1dc: goto 1e3
-      // 1df: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 1e2: athrow
-      // 1e3: aload 7
-      // 1e5: ifnonnull 202
-      // 1e8: iflt 215
-      // 1eb: goto 1f2
-      // 1ee: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 1f1: athrow
-      // 1f2: iload 6
-      // 1f4: i2f
-      // 1f5: fload 12
-      // 1f7: fload 10
-      // 1f9: fadd
-      // 1fa: fcmpg
-      // 1fb: goto 202
-      // 1fe: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 201: athrow
-      // 202: aload 7
-      // 204: ifnonnull 212
-      // 207: ifgt 215
-      // 20a: goto 211
-      // 20d: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 210: athrow
-      // 211: bipush 1
-      // 212: goto 216
-      // 215: bipush 0
-      // 216: istore 13
-      // 218: fload 11
-      // 21a: fload 12
-      // 21c: fload 10
-      // 21e: fload 10
-      // 220: iload 13
-      // 222: ifeq 232
-      // 225: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 228: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.g ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 22b: goto 238
-      // 22e: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 231: athrow
-      // 232: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 235: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.j ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 238: ldc_w 5.0
-      // 23b: invokestatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a (FFFFLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;F)V
-      // 23e: getstatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;
-      // 241: ldc_w "x"
-      // 244: fload 11
-      // 246: fload 10
-      // 248: fconst_2
-      // 249: fdiv
-      // 24a: fadd
-      // 24b: f2d
-      // 24c: fload 12
-      // 24e: fload 10
-      // 250: fconst_2
-      // 251: fdiv
-      // 252: fadd
-      // 253: f2d
-      // 254: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 257: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.b ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 25a: bipush 0
-      // 25b: bipush 16
-      // 25d: aconst_null
-      // 25e: invokestatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.e (Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;Ljava/lang/String;DDLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;ZILjava/lang/Object;)D
-      // 261: pop2
-      // 262: aload 0
-      // 263: bipush 4
-      // 264: newarray 6
-      // 266: astore 14
-      // 268: aload 14
-      // 26a: bipush 0
-      // 26b: fload 11
-      // 26d: fastore
-      // 26e: aload 14
-      // 270: bipush 1
-      // 271: fload 12
-      // 273: fastore
-      // 274: aload 14
-      // 276: bipush 2
-      // 277: fload 10
-      // 279: fastore
-      // 27a: aload 14
-      // 27c: bipush 3
-      // 27d: fload 10
-      // 27f: fastore
-      // 280: aload 14
-      // 282: putfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll [F
-      // 285: aload 0
-      // 286: aconst_null
-      // 287: putfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll [F
-      // 28a: aload 0
-      // 28b: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 28e: getstatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 291: if_acmpeq 38e
-      // 294: ldc_w 46.0
-      // 297: fstore 14
-      // 299: fload 11
-      // 29b: ldc_w 8.0
-      // 29e: fsub
-      // 29f: fload 14
-      // 2a1: fsub
-      // 2a2: fstore 15
-      // 2a4: iload 5
-      // 2a6: i2f
-      // 2a7: fload 15
-      // 2a9: fcmpl
-      // 2aa: aload 7
-      // 2ac: ifnonnull 2c9
-      // 2af: iflt 317
-      // 2b2: goto 2b9
-      // 2b5: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 2b8: athrow
-      // 2b9: iload 5
-      // 2bb: i2f
-      // 2bc: fload 15
-      // 2be: fload 14
-      // 2c0: fadd
-      // 2c1: fcmpg
-      // 2c2: goto 2c9
-      // 2c5: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 2c8: athrow
-      // 2c9: aload 7
-      // 2cb: ifnonnull 2e5
-      // 2ce: ifgt 317
-      // 2d1: goto 2d8
-      // 2d4: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 2d7: athrow
-      // 2d8: iload 6
-      // 2da: i2f
-      // 2db: fload 12
-      // 2dd: fcmpl
-      // 2de: goto 2e5
-      // 2e1: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 2e4: athrow
-      // 2e5: aload 7
-      // 2e7: ifnonnull 304
-      // 2ea: iflt 317
-      // 2ed: goto 2f4
-      // 2f0: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 2f3: athrow
-      // 2f4: iload 6
-      // 2f6: i2f
-      // 2f7: fload 12
-      // 2f9: fload 10
-      // 2fb: fadd
-      // 2fc: fcmpg
-      // 2fd: goto 304
-      // 300: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 303: athrow
-      // 304: aload 7
-      // 306: ifnonnull 314
-      // 309: ifgt 317
-      // 30c: goto 313
-      // 30f: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 312: athrow
-      // 313: bipush 1
-      // 314: goto 318
-      // 317: bipush 0
-      // 318: istore 16
-      // 31a: fload 15
-      // 31c: fload 12
-      // 31e: fload 14
-      // 320: fload 10
-      // 322: iload 16
-      // 324: ifeq 334
-      // 327: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 32a: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.g ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 32d: goto 33a
-      // 330: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 333: athrow
-      // 334: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 337: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.j ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 33a: ldc_w 5.0
-      // 33d: invokestatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a (FFFFLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;F)V
-      // 340: getstatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;
-      // 343: sipush 6324
-      // 346: sipush 27966
-      // 349: pop2
-      // 34a: ldc_w "‹ Back"
-      // 34d: fload 15
-      // 34f: fload 14
-      // 351: fconst_2
-      // 352: fdiv
-      // 353: fadd
-      // 354: f2d
-      // 355: fload 12
-      // 357: fload 10
-      // 359: fconst_2
-      // 35a: fdiv
-      // 35b: fadd
-      // 35c: f2d
-      // 35d: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 360: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.b ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 363: bipush 0
-      // 364: bipush 16
-      // 366: aconst_null
-      // 367: invokestatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.e (Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;Ljava/lang/String;DDLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;ZILjava/lang/Object;)D
-      // 36a: pop2
-      // 36b: aload 0
-      // 36c: bipush 4
-      // 36d: newarray 6
-      // 36f: astore 17
-      // 371: aload 17
-      // 373: bipush 0
-      // 374: fload 15
-      // 376: fastore
-      // 377: aload 17
-      // 379: bipush 1
-      // 37a: fload 12
-      // 37c: fastore
-      // 37d: aload 17
-      // 37f: bipush 2
-      // 380: fload 14
-      // 382: fastore
-      // 383: aload 17
-      // 385: bipush 3
-      // 386: fload 10
-      // 388: fastore
-      // 389: aload 17
-      // 38b: putfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll [F
-      // 38e: aconst_null
-      // 38f: astore 14
-      // 391: aload 0
-      // 392: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Ljava/util/ArrayList;
-      // 395: invokevirtual java/util/ArrayList.iterator ()Ljava/util/Iterator;
-      // 398: dup
-      // 399: sipush 6330
-      // 39c: sipush 1356
-      // 39f: pop2
-      // 3a0: ldc "iterator(...)"
-      // 3a2: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 3a5: astore 15
-      // 3a7: aload 15
-      // 3a9: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 3ae: ifeq 739
-      // 3b1: aload 15
-      // 3b3: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 3b8: dup
-      // 3b9: sipush 6327
-      // 3bc: sipush -26570
-      // 3bf: pop2
-      // 3c0: ldc "next(...)"
-      // 3c2: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 3c5: checkcast me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
-      // 3c8: astore 16
-      // 3ca: iload 5
-      // 3cc: i2f
-      // 3cd: aload 16
-      // 3cf: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()F
-      // 3d2: fcmpl
-      // 3d3: aload 7
-      // 3d5: ifnonnull 753
-      // 3d8: aload 7
-      // 3da: ifnonnull 404
-      // 3dd: goto 3e4
-      // 3e0: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 3e3: athrow
-      // 3e4: iflt 45b
-      // 3e7: goto 3ee
-      // 3ea: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 3ed: athrow
-      // 3ee: iload 5
-      // 3f0: i2f
-      // 3f1: aload 16
-      // 3f3: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()F
-      // 3f6: aload 16
-      // 3f8: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c ()F
-      // 3fb: fadd
-      // 3fc: fcmpg
-      // 3fd: goto 404
-      // 400: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 403: athrow
-      // 404: aload 7
-      // 406: ifnonnull 423
-      // 409: ifgt 45b
-      // 40c: goto 413
-      // 40f: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 412: athrow
-      // 413: iload 6
-      // 415: i2f
-      // 416: aload 16
-      // 418: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b ()F
-      // 41b: fcmpl
-      // 41c: goto 423
-      // 41f: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 422: athrow
-      // 423: aload 7
-      // 425: ifnonnull 448
-      // 428: iflt 45b
-      // 42b: goto 432
-      // 42e: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 431: athrow
-      // 432: iload 6
-      // 434: i2f
-      // 435: aload 16
-      // 437: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b ()F
-      // 43a: aload 16
-      // 43c: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.d ()F
-      // 43f: fadd
-      // 440: fcmpg
-      // 441: goto 448
-      // 444: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 447: athrow
-      // 448: aload 7
-      // 44a: ifnonnull 458
-      // 44d: ifgt 45b
-      // 450: goto 457
-      // 453: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 456: athrow
-      // 457: bipush 1
-      // 458: goto 45c
-      // 45b: bipush 0
-      // 45c: istore 17
-      // 45e: iload 17
-      // 460: ifeq 46a
-      // 463: aload 16
-      // 465: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h ()Ljava/lang/String;
-      // 468: astore 14
-      // 46a: aload 16
-      // 46c: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()F
-      // 46f: ldc_w 3.0
-      // 472: fadd
-      // 473: fstore 18
-      // 475: aload 16
-      // 477: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b ()F
-      // 47a: ldc_w 3.0
-      // 47d: fadd
-      // 47e: fstore 19
-      // 480: aload 16
-      // 482: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c ()F
-      // 485: ldc_w 6.0
-      // 488: fsub
-      // 489: fstore 20
-      // 48b: aload 16
-      // 48d: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.d ()F
-      // 490: ldc_w 6.0
-      // 493: fsub
-      // 494: fstore 21
-      // 496: nop
-      // 497: aload 16
-      // 499: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.l ()Z
-      // 49c: aload 7
-      // 49e: ifnonnull 4c3
-      // 4a1: ifeq 4be
-      // 4a4: goto 4ab
-      // 4a7: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 4aa: athrow
-      // 4ab: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 4ae: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.e ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 4b1: ldc_w 0.7
-      // 4b4: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 4b7: goto 503
-      // 4ba: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 4bd: athrow
-      // 4be: aload 16
-      // 4c0: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.j ()Z
-      // 4c3: aload 7
-      // 4c5: ifnonnull 4e7
-      // 4c8: ifeq 4e5
-      // 4cb: goto 4d2
-      // 4ce: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 4d1: athrow
-      // 4d2: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 4d5: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.h ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 4d8: ldc_w 0.9
-      // 4db: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 4de: goto 503
-      // 4e1: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 4e4: athrow
-      // 4e5: iload 17
-      // 4e7: ifeq 4f7
-      // 4ea: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 4ed: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.g ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 4f0: goto 503
-      // 4f3: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 4f6: athrow
-      // 4f7: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 4fa: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.j ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 4fd: ldc_w 0.55
-      // 500: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 503: astore 22
-      // 505: fload 18
-      // 507: fload 19
-      // 509: fload 20
-      // 50b: fload 21
-      // 50d: aload 22
-      // 50f: ldc_w 8.0
-      // 512: invokestatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a (FFFFLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;F)V
-      // 515: fload 18
-      // 517: fload 19
-      // 519: fload 20
-      // 51b: fload 21
-      // 51d: fconst_1
-      // 51e: nop
-      // 51f: aload 16
-      // 521: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.l ()Z
-      // 524: aload 7
-      // 526: ifnonnull 54b
-      // 529: ifeq 546
-      // 52c: goto 533
-      // 52f: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 532: athrow
-      // 533: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 536: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.y ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 539: ldc_w 0.2
-      // 53c: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 53f: goto 57e
-      // 542: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 545: athrow
-      // 546: aload 16
-      // 548: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.j ()Z
-      // 54b: aload 7
-      // 54d: ifnonnull 55c
-      // 550: ifne 55f
-      // 553: goto 55a
-      // 556: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 559: athrow
-      // 55a: iload 17
-      // 55c: ifeq 572
-      // 55f: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 562: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.ah ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 565: ldc_w 0.65
-      // 568: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 56b: goto 57e
-      // 56e: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 571: athrow
-      // 572: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 575: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.y ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 578: ldc_w 0.3
-      // 57b: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 57e: ldc_w 8.0
-      // 581: invokestatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a (FFFFFLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;F)V
-      // 584: aload 16
-      // 586: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.l ()Z
-      // 589: aload 7
-      // 58b: ifnonnull 5ed
-      // 58e: ifeq 5dc
-      // 591: goto 598
-      // 594: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 597: athrow
-      // 598: getstatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;
-      // 59b: sipush 6320
-      // 59e: sipush -24714
-      // 5a1: pop2
-      // 5a2: ldc_w "OFF"
-      // 5a5: aload 16
-      // 5a7: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()F
-      // 5aa: aload 16
-      // 5ac: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c ()F
-      // 5af: fconst_2
-      // 5b0: fdiv
-      // 5b1: fadd
-      // 5b2: f2d
-      // 5b3: aload 16
-      // 5b5: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b ()F
-      // 5b8: aload 16
-      // 5ba: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.d ()F
-      // 5bd: fconst_2
-      // 5be: fdiv
-      // 5bf: fadd
-      // 5c0: f2d
-      // 5c1: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 5c4: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.c ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 5c7: ldc_w 0.8
-      // 5ca: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 5cd: bipush 0
-      // 5ce: bipush 16
-      // 5d0: aconst_null
-      // 5d1: invokestatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.e (Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;Ljava/lang/String;DDLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;ZILjava/lang/Object;)D
-      // 5d4: pop2
-      // 5d5: goto 5dc
-      // 5d8: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 5db: athrow
-      // 5dc: aload 16
-      // 5de: aload 7
-      // 5e0: ifnonnull 6b4
-      // 5e3: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.k ()Z
-      // 5e6: goto 5ed
-      // 5e9: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 5ec: athrow
-      // 5ed: ifeq 6b2
-      // 5f0: aload 16
-      // 5f2: aload 7
-      // 5f4: ifnonnull 6b4
-      // 5f7: goto 5fe
-      // 5fa: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 5fd: athrow
-      // 5fe: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.i ()Lnet/minecraft/world/item/ItemStack;
-      // 601: ifnonnull 6b2
-      // 604: goto 60b
-      // 607: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 60a: athrow
-      // 60b: aload 16
-      // 60d: aload 7
-      // 60f: ifnonnull 6b4
-      // 612: goto 619
-      // 615: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 618: athrow
-      // 619: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.l ()Z
-      // 61c: ifne 6b2
-      // 61f: goto 626
-      // 622: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 625: athrow
-      // 626: aload 0
-      // 627: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl F
-      // 62a: ldc_w 0.7
-      // 62d: fmul
-      // 62e: fstore 23
-      // 630: aload 16
-      // 632: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()F
-      // 635: aload 16
-      // 637: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c ()F
-      // 63a: fconst_2
-      // 63b: fdiv
-      // 63c: fadd
-      // 63d: fload 23
-      // 63f: fconst_2
-      // 640: fdiv
-      // 641: fsub
-      // 642: fstore 24
-      // 644: aload 16
-      // 646: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.f ()F
-      // 649: aload 0
-      // 64a: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl F
-      // 64d: fload 23
-      // 64f: fsub
-      // 650: fconst_2
-      // 651: fdiv
-      // 652: fadd
-      // 653: fstore 25
-      // 655: fload 24
-      // 657: fload 25
-      // 659: fload 23
-      // 65b: fload 23
-      // 65d: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 660: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.e ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 663: ldc_w 0.85
-      // 666: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 669: ldc_w 5.0
-      // 66c: invokestatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a (FFFFLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;F)V
-      // 66f: fload 24
-      // 671: fload 25
-      // 673: fload 23
-      // 675: fload 23
-      // 677: fconst_1
-      // 678: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 67b: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.y ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 67e: ldc_w 0.4
-      // 681: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 684: ldc_w 5.0
-      // 687: invokestatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a (FFFFFLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;F)V
-      // 68a: fload 24
-      // 68c: ldc_w 4.0
-      // 68f: fadd
-      // 690: fload 25
-      // 692: fload 23
-      // 694: fadd
-      // 695: ldc_w 7.0
-      // 698: fsub
-      // 699: fload 23
-      // 69b: ldc_w 8.0
-      // 69e: fsub
-      // 69f: ldc_w 3.0
-      // 6a2: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 6a5: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.A ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 6a8: ldc_w 0.7
-      // 6ab: invokevirtual me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.a (F)Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 6ae: fconst_1
-      // 6af: invokestatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a (FFFFLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;F)V
-      // 6b2: aload 16
-      // 6b4: aload 7
-      // 6b6: ifnonnull 6c8
-      // 6b9: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g ()Ljava/lang/String;
-      // 6bc: ifnull 3a7
-      // 6bf: goto 6c6
-      // 6c2: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 6c5: athrow
-      // 6c6: aload 16
-      // 6c8: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.l ()Z
-      // 6cb: aload 7
-      // 6cd: ifnonnull 3ae
-      // 6d0: ifne 3a7
-      // 6d3: getstatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;
-      // 6d6: aload 16
-      // 6d8: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g ()Ljava/lang/String;
-      // 6db: aload 16
-      // 6dd: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()F
-      // 6e0: aload 16
-      // 6e2: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c ()F
-      // 6e5: fconst_2
-      // 6e6: fdiv
-      // 6e7: fadd
-      // 6e8: f2d
-      // 6e9: aload 16
-      // 6eb: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b ()F
-      // 6ee: aload 16
-      // 6f0: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.d ()F
-      // 6f3: fadd
-      // 6f4: ldc_w 12.0
-      // 6f7: fsub
-      // 6f8: f2d
-      // 6f9: iload 17
-      // 6fb: aload 7
-      // 6fd: ifnonnull 716
-      // 700: ifne 719
-      // 703: goto 70a
-      // 706: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 709: athrow
-      // 70a: aload 16
-      // 70c: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.j ()Z
-      // 70f: goto 716
-      // 712: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 715: athrow
-      // 716: ifeq 726
-      // 719: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 71c: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.a ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 71f: goto 72c
-      // 722: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 725: athrow
-      // 726: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 729: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.c ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 72c: bipush 0
-      // 72d: bipush 16
-      // 72f: aconst_null
-      // 730: invokestatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.c (Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;Ljava/lang/String;DDLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;ZILjava/lang/Object;)D
-      // 733: pop2
-      // 734: aload 7
-      // 736: ifnull 3a7
-      // 739: aload 14
-      // 73b: dup
-      // 73c: ifnonnull 78a
-      // 73f: pop
-      // 740: aload 0
-      // 741: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lme/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 744: getstatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl [I
-      // 747: swap
-      // 748: invokevirtual me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.ordinal ()I
-      // 74b: iaload
-      // 74c: goto 753
-      // 74f: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 752: athrow
-      // 753: aload 7
-      // 755: ifnonnull 775
-      // 758: bipush 1
-      // 759: if_icmpne 787
-      // 75c: goto 763
-      // 75f: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 762: athrow
-      // 763: getstatic me/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI;
-      // 766: invokevirtual me/octo/client/IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.b ()Ljava/util/Map;
-      // 769: invokeinterface java/util/Map.size ()I 1
-      // 76e: goto 775
-      // 771: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 774: athrow
-      // 775: sipush 6305
-      // 778: sipush 26946
-      // 77b: pop2
-      // 77c: ldc_w "/7 slots configured"
-      // 77f: invokedynamic makeConcatWithConstants (ILjava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 784: goto 78a
-      // 787: ldc_w ""
-      // 78a: astore 15
-      // 78c: aload 15
-      // 78e: checkcast java/lang/CharSequence
-      // 791: invokeinterface java/lang/CharSequence.length ()I 1
-      // 796: aload 7
-      // 798: ifnonnull 7a6
-      // 79b: ifle 7a9
-      // 79e: goto 7a5
-      // 7a1: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 7a4: athrow
-      // 7a5: bipush 1
-      // 7a6: goto 7aa
-      // 7a9: bipush 0
-      // 7aa: ifeq 7e9
-      // 7ad: getstatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;
-      // 7b0: aload 15
-      // 7b2: fload 1
-      // 7b3: aload 0
-      // 7b4: getfield me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI F
-      // 7b7: fadd
-      // 7b8: f2d
-      // 7b9: fload 2
-      // 7ba: fload 4
-      // 7bc: fadd
-      // 7bd: ldc_w 19.0
-      // 7c0: fsub
-      // 7c1: f2d
-      // 7c2: aload 14
-      // 7c4: ifnull 7db
-      // 7c7: goto 7ce
-      // 7ca: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 7cd: athrow
-      // 7ce: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 7d1: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.a ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 7d4: goto 7e1
-      // 7d7: invokestatic me/octo/client/IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 7da: athrow
-      // 7db: getstatic me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl;
-      // 7de: invokevirtual me/octo/client/IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.c ()Lme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;
-      // 7e1: bipush 0
-      // 7e2: bipush 16
-      // 7e4: aconst_null
-      // 7e5: invokestatic me/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b (Lme/octo/client/utils/lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll;Ljava/lang/String;DDLme/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll;ZILjava/lang/Object;)D
-      // 7e8: pop2
-      // 7e9: return
+      this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = new float[]{param1, param2, param3, param4};
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(param1, param2, param3, param4, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e().a(0.98F), 14.0F);
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(param1, param2, param3, param4, 1.0F, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.y().a(0.6F), 14.0F);
+
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
+      String title;
+      String subtitle;
+      switch (this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.ordinal()) {
+         case 0:
+            title = "The Forge";
+            subtitle = "Left-click a slot to set it · right-click to disable.";
+            break;
+         case 1:
+            title = "Select Category";
+            subtitle = "Slot #" + this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI + " — choose a category.";
+            break;
+         case 2:
+            IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll category = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+            title = category == null ? null : category.a();
+            if (title == null) {
+               title = "Forge";
+            }
+            subtitle = "Slot #" + this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI + " — click an item to assign it.";
+            break;
+         default:
+            throw new NoWhenBranchMatchedException();
+      }
+
+      lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI, title, (double)(param1 + this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI), (double)(param2 + 12.0F), IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.ah(), false, 16, null);
+      lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, subtitle, (double)(param1 + this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI), (double)(param2 + 30.0F), IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(), false, 16, null);
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(param1 + this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI, param2 + this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl - 8.0F, param3 - this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI * 2.0F, 1.0F,
+         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.A().a(0.6F), 0.5F);
+
+      float button = 18.0F;
+      float closeX = param1 + param3 - this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI - button;
+      float buttonY = param2 + 12.0F;
+      boolean closeHover = guard == null
+         ? param5 >= closeX && param5 <= closeX + button && param6 >= buttonY && param6 <= buttonY + button
+         : param5 != closeX;
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(closeX, buttonY, button, button, closeHover ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.j(), 5.0F);
+      lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.e(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, "x", (double)(closeX + button / 2.0F), (double)(buttonY + button / 2.0F),
+         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(), false, 16, null);
+      this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = new float[]{closeX, buttonY, button, button};
+      this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = null;
+      if (this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl != IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+         float backWidth = 46.0F;
+         float backX = closeX - 8.0F - backWidth;
+         boolean backHover = guard == null
+            ? param5 >= backX && param5 <= backX + backWidth && param6 >= buttonY && param6 <= buttonY + button
+            : param5 != backX;
+         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(backX, buttonY, backWidth, button, backHover ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.j(), 5.0F);
+         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.e(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, "‹ Back", (double)(backX + backWidth / 2.0F), (double)(buttonY + button / 2.0F),
+            IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(), false, 16, null);
+         this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = new float[]{backX, buttonY, backWidth, button};
+      }
+
+      String detail = null;
+      Iterator<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> iterator = this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.iterator();
+      Intrinsics.checkNotNullExpressionValue(iterator, "iterator(...)");
+      while (iterator.hasNext()) {
+         Object element = iterator.next();
+         Intrinsics.checkNotNullExpressionValue(element, "next(...)");
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI cell = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)element;
+         float cellX = cell.a();
+         if (guard != null) {
+            int comparison = param5 > cellX ? 1 : (param5 == cellX ? 0 : -1);
+            detail = comparison + "/7 slots configured";
+            break;
+         }
+         boolean hover = param5 >= cellX && param5 <= cell.a() + cell.c() && param6 >= cell.b() && param6 <= cell.b() + cell.d();
+         if (hover) {
+            detail = cell.h();
+         }
+         float x = cell.a() + 3.0F;
+         float y = cell.b() + 3.0F;
+         float width = cell.c() - 6.0F;
+         float height = cell.d() - 6.0F;
+         me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll fill;
+         if (cell.l()) {
+            fill = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e().a(0.7F);
+         } else if (cell.j()) {
+            fill = IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.h().a(0.9F);
+         } else {
+            fill = hover ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.g() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.j().a(0.55F);
+         }
+         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, width, height, fill, 8.0F);
+         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(x, y, width, height, 1.0F,
+            cell.l() ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.y().a(0.2F) : (cell.j() || hover ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.ah().a(0.65F) : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.y().a(0.3F)), 8.0F);
+         if (cell.l()) {
+            lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.e(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, "OFF", (double)(cell.a() + cell.c() / 2.0F), (double)(cell.b() + cell.d() / 2.0F),
+               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c().a(0.8F), false, 16, null);
+         }
+         if (cell.k() && cell.i() == null && !cell.l()) {
+            float size = this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl * 0.7F;
+            float iconX = cell.a() + cell.c() / 2.0F - size / 2.0F;
+            float iconY = cell.f() + (this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl - size) / 2.0F;
+            lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(iconX, iconY, size, size, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e().a(0.85F), 5.0F);
+            lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(iconX, iconY, size, size, 1.0F, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.y().a(0.4F), 5.0F);
+            lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(iconX + 4.0F, iconY + size - 7.0F, size - 8.0F, 3.0F, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.A().a(0.7F), 1.0F);
+         }
+         if (cell.g() != null && !cell.l()) {
+            lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.c(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, cell.g(), (double)(cell.a() + cell.c() / 2.0F), (double)(cell.b() + cell.d() - 12.0F),
+               hover || cell.j() ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(), false, 16, null);
+         }
+      }
+
+      String footer = detail;
+      if (footer == null) {
+         int page = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.ordinal() + 1;
+         if (guard != null || page == 1) {
+            int configured = guard == null ? IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b().size() : page;
+            footer = configured + "/7 slots configured";
+         } else {
+            footer = "";
+         }
+      }
+      if (!footer.isEmpty()) {
+         lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.b(lIIIIlIIllIIlIlIIlIllIIllIIIlIllIIllIIIlIlIllIlIlIIlIlIIlIIlIIlIlIlIllllIIIllIIlIIIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, footer, (double)(param1 + this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI), (double)(param2 + param4 - 19.0F),
+            detail != null && guard == null ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(), false, 16, null);
+      }
    }
 
    private final String a(String param1, int param2) {
@@ -1504,23 +415,87 @@ public final class IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIl
 
    @Override
    public boolean a(double param1, double param3, int param5) {
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var4 = me.octo.client.IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
-      float var7 = (float)param1;
-      float var8 = (float)param3;
-      if (var4 == null && param5 == 0 && this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll != null && this.a(var7, var8, this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll)) { this.i(); Minecraft.getInstance().setScreen((net.minecraft.client.gui.screens.Screen)null); return true; }
-      if (var4 == null && param5 == 0 && this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll != null && this.a(var7, var8, this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll)) { this.i(); this.j(); return true; }
-      for (IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var10 : this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) { if (var4 == null && var7 - var10.a() >= 0.0F && var7 - (var10.a() + var10.c()) <= 0.0F && var8 - var10.b() >= 0.0F && var8 - (var10.b() + var10.d()) <= 0.0F) { if (param5 == 0) { var10.n().invoke(); this.i(); return true; } if (param5 == 1) { kotlin.jvm.functions.Function0 var10000 = var10.m(); if (var10000 != null) { var10000.invoke(); this.i(); } return true; } return true; } }
-      if (var4 == null && param5 == 0 && this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII != null && this.a(var7, var8, this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII)) { Minecraft.getInstance().setScreen((net.minecraft.client.gui.screens.Screen)null); return true; }
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
+      float x = (float)param1;
+      float y = (float)param3;
+      if (param5 == 0) {
+         float[] close = this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+         if (close != null) {
+            boolean hit = this.a(x, y, close);
+            if (guard != null) {
+               return hit;
+            }
+            if (hit) {
+               this.i();
+               Minecraft.getInstance().setScreen(null);
+               return true;
+            }
+         }
+         float[] back = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
+         if (back != null) {
+            boolean hit = this.a(x, y, back);
+            if (guard != null) {
+               return hit;
+            }
+            if (hit) {
+               this.i();
+               this.j();
+               return true;
+            }
+         }
+      }
+
+      Iterator<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> iterator = this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.iterator();
+      Intrinsics.checkNotNullExpressionValue(iterator, "iterator(...)");
+      while (iterator.hasNext()) {
+         Object element = iterator.next();
+         Intrinsics.checkNotNullExpressionValue(element, "next(...)");
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI cell = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)element;
+         float left = cell.a();
+         if (guard != null) {
+            // Offsets 213, 287 and 294 feed the button back into the comparison.
+            int comparison = x > left ? 1 : (x == left ? 0 : -1);
+            while (comparison <= 0) {
+               comparison = param5;
+            }
+            continue;
+         }
+         if (x >= left && x <= cell.a() + cell.c() && y >= cell.b() && y <= cell.b() + cell.d()) {
+            if (param5 == 1) {
+               Function0<Unit> right = cell.m();
+               if (right != null) {
+                  right.invoke();
+                  this.i();
+               }
+            } else if (param5 == 0) {
+               cell.n().invoke();
+               this.i();
+            }
+            return true;
+         }
+      }
+
+      float[] panel = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
+      if (panel != null) {
+         boolean inside = this.a(x, y, panel);
+         if (guard != null) {
+            return inside;
+         }
+         if (!inside) {
+            Minecraft.getInstance().setScreen(null);
+         }
+      }
       return true;
    }
 
    private final boolean a(float param1, float param2, float[] param3) {
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var4 = me.octo.client.IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
-      if (var4 == null && !(param1 - param3[0] >= 0.0F)) { return false; }
-      if (var4 == null && param1 - (param3[0] + param3[2]) > 0.0F) { return false; }
-      if (var4 == null && !(param2 - param3[1] >= 0.0F)) { return false; }
-      if (var4 == null && param2 - (param3[1] + param3[3]) > 0.0F) { return false; }
-      return true;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
+      float left = param3[0];
+      if (guard != null) {
+         return param1 != left;
+      }
+      return param1 >= left && param1 <= param3[0] + param3[2]
+         && param2 >= param3[1] && param2 <= param3[1] + param3[3];
    }
 
    private final void i() {
@@ -1548,27 +523,39 @@ public final class IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIl
          .a(var2, var3);
    }
 
-    private final void j() {
-       switch (me.octo.client.IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.ordinal()]) {
-          case 1:
-          case 2:
-             this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-             break;
-          case 3:
-             this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-             break;
-          default:
-             throw new kotlin.NoWhenBranchMatchedException();
-       }
-    }
+   private final void j() {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
+      IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll page = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+      if (guard == null) {
+         switch (page.ordinal()) {
+            case 0:
+            case 1:
+               page = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+               break;
+            case 2:
+               page = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+               break;
+            default:
+               throw new NoWhenBranchMatchedException();
+         }
+      }
+      this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = page;
+   }
 
    @Override
    public boolean a(int param1, int param2, int param3) {
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var4 = me.octo.client.IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
-      if (var4 != null) { return param1 != 0; }
-      if (param1 != 256) { return super.a(param1, param2, param3); }
-      if (this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl == IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) { Minecraft.getInstance().setScreen(null); }
-      if (var4 != null) { this.j(); }
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
+      if (guard != null) {
+         return (param1 & 1) != 0;
+      }
+      if (param1 != 256) {
+         return super.a(param1, param2, param3);
+      }
+      if (this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl == IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+         Minecraft.getInstance().setScreen(null);
+      } else {
+         this.j();
+      }
       return true;
    }
 
@@ -1679,11 +666,15 @@ public final class IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIl
       int var13,
       Object var14
    ) {
-      int var15 = var13 & 1024;
-      if (var15 != 0) {
-         var10 = false;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
+      int defaults = var13 & 1024;
+      if (guard == null) {
+         if (defaults != 0) {
+            var10 = false;
+         }
+         defaults = var13 & 2048;
       }
-      if ((var13 & 2048) != 0) {
+      if (defaults != 0) {
          var11 = null;
       }
       a(var0, var1, var2, var3, var4, var5, var6, var7, var8, var9, var10, var11, var12);
@@ -1716,8 +707,7 @@ public final class IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIl
       me.octo.client.IIllllIlIIIllllIlIIlIIIIIIlIlIlIIIIllIIIIllllIllIIIlllIllIlIIlllIlIIlIIllIIIIIlllllIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI param2
    ) {
       me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var3 = me.octo.client.IIlIIIIllllllIIlIIIIIIlIllIlllIllIllIlIIllIIlIllIlIIIlIIlIllllllllIIllIllIllIIllIlllI.s();
-      if (var3 == null && param0) { IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param1.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, (String)null); }
-      if (var3 != null || param0) { IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param1.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, param2.a()); }
+      IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIlIIllIlIlIllllllIlIllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param1.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, var3 == null && param0 ? null : param2.a());
       param1.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = IIlIlIlllIlIlIlllIlIIIlIlIlIIIIlIIIllIIIIIlllIIIlIlIlIlIlllIlIllIIlIIIlIlIIIIlIllIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       return Unit.INSTANCE;
    }

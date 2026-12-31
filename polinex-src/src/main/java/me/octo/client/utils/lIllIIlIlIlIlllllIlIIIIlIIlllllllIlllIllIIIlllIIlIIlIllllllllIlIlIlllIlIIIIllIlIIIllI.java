@@ -33,8 +33,6 @@ import java.util.HashSet;
 
 public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI
    extends lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll {
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8, Object p9) { return null; } // PX-FIX ovld
-
    @NotNull
    public static lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
    private static lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
@@ -55,8 +53,6 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
       boolean param9,
       double param10
    ) {
-      // Reconstructed from the original descriptor; the guard controls whether
-      // simulation advances and whether a collision uses the vertical checks.
       Intrinsics.checkNotNullParameter(param1, "from");
       Intrinsics.checkNotNullParameter(param2, "to");
       int guard = me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.c();
@@ -71,23 +67,20 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
 
       while (stepIndex <= param4) {
          stepIndex++;
-         if (guard != 0) {
-            state = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .a(1.0D, 0.0D, state, param9, param10);
-            if (state == null) {
-               continue;
-            }
+         if (guard == 0) {
+            return param5;
          }
-
-         if (guard != 0 && !param5
-            && me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k()) {
+         me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI next =
+            me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(1.0D, 0.0D, state, param9, param10);
+         if (next == null) {
+            continue;
+         }
+         state = next;
+         if (!param5 && me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k()) {
             return false;
          }
 
          boolean collided = this.a(param2, state.a(), 0.5D);
-         if (guard == 0) {
-            return collided;
-         }
          if (collided && (Math.abs(state.a().y - param2.y) < param6 || param8)) {
             return true;
          }
@@ -99,6 +92,7 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
    @Nullable
    public final Vec3 a(@NotNull Vec3 param1, @NotNull Vec3 param2, @NotNull Vec3 param3, int param4, int param5, boolean param6, boolean param7) {
       Intrinsics.checkNotNullParameter(param1, "from");
+      int guard = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d();
       Intrinsics.checkNotNullParameter(param2, "to");
       Intrinsics.checkNotNullParameter(param3, "velocity");
       me.octo.client.utils.player.lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var9 = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1, param2);
@@ -107,10 +101,17 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
       me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var12 = new me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(param1, param3, var9.a(), var9.b(), true);
       while (var10 <= param4) {
          var10++;
-         var12 = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(1.0D, 0.0D, var12, param7, 0.0D);
-         if (var12 == null) {
+         me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll simulator = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         if (guard != 0) {
+            var10 = simulator.k() ? 1 : 0;
             continue;
          }
+         me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI next =
+            me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a(simulator, 1.0D, 0.0D, var12, param7, 0.0D, 16, null);
+         if (next == null) {
+            continue;
+         }
+         var12 = next;
          if (me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k()) {
             var11++;
          }
@@ -131,6 +132,7 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
 
    @Nullable
    public final ArrayList<Vec3> b(@NotNull Vec3 param1, @NotNull Vec3 param2, @NotNull Vec3 param3, int param4, int param5, boolean param6, boolean param7) {
+      int guard = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d();
       Intrinsics.checkNotNullParameter(param1, "from");
       Intrinsics.checkNotNullParameter(param2, "to");
       Intrinsics.checkNotNullParameter(param3, "velocity");
@@ -141,10 +143,17 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
       me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var13 = new me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(param1, param3, var9.a(), var9.b(), true);
       while (var11 <= param4) {
          var11++;
-         var13 = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(1.0D, 0.0D, var13, param7, 0.0D);
-         if (var13 == null) {
+         me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll simulator = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         if (guard != 0) {
+            var11 = simulator.k() ? 1 : 0;
             continue;
          }
+         me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI next =
+            me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a(simulator, 1.0D, 0.0D, var13, param7, 0.0D, 16, null);
+         if (next == null) {
+            continue;
+         }
+         var13 = next;
          if (me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k()) {
             var12++;
             var10.add(var13.a());
@@ -166,18 +175,28 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
 
    @NotNull
    public final ArrayList<Vec3> a(@NotNull Vec3 param1, @NotNull Vec3 param2, int param3) {
+      int guard = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.c();
       Intrinsics.checkNotNullParameter(param1, "from");
       Intrinsics.checkNotNullParameter(param2, "to");
       ArrayList<Vec3> var5 = new ArrayList<Vec3>();
       me.octo.client.utils.player.lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var6 = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1, param2);
       int var7 = 0;
-      me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var8 = new me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(param1, Vec3.ZERO, var6.a(), var6.b(), true);
+      Vec3 initialVelocity = Vec3.ZERO;
+      Intrinsics.checkNotNullExpressionValue(initialVelocity, "ZERO");
+      me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var8 = new me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(param1, initialVelocity, var6.a(), var6.b(), true);
       while (var7 <= 100) {
          var7++;
-         var8 = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(1.0D, 0.0D, var8, false, 0.0D);
-         if (var8 == null) {
+         me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll simulator = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         if (guard == 0) {
+            simulator.k();
+            break;
+         }
+         me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI next =
+            me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a(simulator, 1.0D, 0.0D, var8, false, 0.0D, 24, null);
+         if (next == null) {
             continue;
          }
+         var8 = next;
          if (me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k()) {
             return var5;
          }
@@ -192,8 +211,13 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
    }
 
    public final boolean a(@NotNull Vec3 param1, @NotNull Vec3 param2, double param3) {
+      int guard = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.c();
       Intrinsics.checkNotNullParameter(param1, "point");
       Intrinsics.checkNotNullParameter(param2, "playerPos");
+      if (guard == 0) {
+         // With this guard the JVM returns the low bit of dcmpl.
+         return param2.x != param1.x - param3;
+      }
       return param2.x >= param1.x - param3 && param2.x < param1.x + param3 && param2.z >= param1.z - param3 && param2.z < param1.z + param3;
    }
 
@@ -257,135 +281,108 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
 
    @NotNull
    public final List<BlockPos> a(@NotNull BlockPos param1, int param2, int param3, int param4) {
+      int guard = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.c();
       Intrinsics.checkNotNullParameter(param1, "pos");
       ArrayList<BlockPos> var6 = new ArrayList<BlockPos>();
 
-      for (int var7 = -param2; var7 <= param2; var7++) {
-         for (int var8 = -param4; var8 <= param4; var8++) {
-            for (int var9 = -param3; var9 <= param3; var9++) {
-               if (var7 != 0 || var8 != 0 || var9 != 0) {
-                  var6.add(param1.offset(var7, var8, var9));
+      int x = -param2;
+      if (guard != 0 && x <= param2) {
+         while (true) {
+            int y = -param4;
+            if (y <= param4) {
+               while (true) {
+                  int z = -param3;
+                  if (z <= param3) {
+                     while (true) {
+                        if (x != 0 || y != 0 || z != 0) {
+                           var6.add(param1.offset(x, y, z));
+                        }
+                        if (z == param3) break;
+                        ++z;
+                     }
+                  }
+                  if (y == param4) break;
+                  ++y;
                }
             }
+            if (x == param2) break;
+            ++x;
          }
       }
-
       return var6;
    }
 
    @NotNull
    public final BlockPos a(@NotNull BlockPos param1, @NotNull Direction param2) {
+      if (llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d() != 0) {
+         return param1;
+      }
       Intrinsics.checkNotNullParameter(param1, "pos");
       Intrinsics.checkNotNullParameter(param2, "face");
-      switch (param2) {
-         case NORTH:
-            return param1.north();
-         case SOUTH:
-            return param1.east();
-         case WEST:
-            return param1.west();
-         case EAST:
-            return param1.east();
-         case UP:
-            return param1.above();
-         case DOWN:
-            return param1.below();
+      BlockPos result;
+      switch (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[param2.ordinal()]) {
+         case 1:
+            result = param1.north();
+            Intrinsics.checkNotNullExpressionValue(result, "north(...)");
+            break;
+         case 2:
+            result = param1.east();
+            Intrinsics.checkNotNullExpressionValue(result, "east(...)");
+            break;
+         case 3:
+            result = param1.west();
+            Intrinsics.checkNotNullExpressionValue(result, "west(...)");
+            break;
+         case 4:
+            result = param1.east();
+            Intrinsics.checkNotNullExpressionValue(result, "east(...)");
+            break;
+         case 5:
+            result = param1.above();
+            Intrinsics.checkNotNullExpressionValue(result, "above(...)");
+            break;
+         case 6:
+            result = param1.below();
+            Intrinsics.checkNotNullExpressionValue(result, "below(...)");
+            break;
          default:
             throw new NoWhenBranchMatchedException();
       }
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 00: invokestatic me/octo/client/utils/llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d ()I
-      // 03: istore 3
-      // 04: aload 1
-      // 05: iload 3
-      // 06: ifne 71
-      // 09: sipush -27380
-      // 0c: sipush 23523
-      // 0f: pop2
-      // 10: ldc_w "pos"
-      // 13: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 16: aload 2
-      // 17: sipush -27376
-      // 1a: sipush 11918
-      // 1d: pop2
-      // 1e: ldc_w "face"
-      // 21: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 24: aload 2
-      // 25: getstatic me/octo/client/utils/lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl [I
-      // 28: swap
-      // 29: invokevirtual net/minecraft/core/Direction.ordinal ()I
-      // 2c: iaload
-      // 2d: tableswitch 176 1 6 43 71 92 113 134 155
-      // 54: invokestatic me/octo/client/utils/lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 57: athrow
-      // 58: aload 1
-      // 59: invokevirtual net/minecraft/core/BlockPos.north ()Lnet/minecraft/core/BlockPos;
-      // 5c: dup
-      // 5d: sipush -27333
-      // 60: sipush -12616
-      // 63: pop2
-      // 64: ldc_w "north(...)"
-      // 67: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 6a: goto 71
-      // 6d: invokestatic me/octo/client/utils/lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.a (Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;
-      // 70: athrow
-      // 71: goto e5
-      // 74: aload 1
-      // 75: invokevirtual net/minecraft/core/BlockPos.east ()Lnet/minecraft/core/BlockPos;
-      // 78: dup
-      // 79: sipush -27362
-      // 7c: sipush 21122
-      // 7f: pop2
-      // 80: ldc_w "east(...)"
-      // 83: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 86: goto e5
-      // 89: aload 1
-      // 8a: invokevirtual net/minecraft/core/BlockPos.west ()Lnet/minecraft/core/BlockPos;
-      // 8d: dup
-      // 8e: sipush -27337
-      // 91: sipush -8490
-      // 94: pop2
-      // 95: ldc_w "west(...)"
-      // 98: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 9b: goto e5
-      // 9e: aload 1
-      // 9f: invokevirtual net/minecraft/core/BlockPos.east ()Lnet/minecraft/core/BlockPos;
-      // a2: dup
-      // a3: sipush -27334
-      // a6: sipush -28931
-      // a9: pop2
-      // aa: ldc_w "east(...)"
-      // ad: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // b0: goto e5
-      // b3: aload 1
-      // b4: invokevirtual net/minecraft/core/BlockPos.above ()Lnet/minecraft/core/BlockPos;
-      // b7: dup
-      // b8: sipush -27331
-      // bb: sipush 21925
-      // be: pop2
-      // bf: ldc_w "above(...)"
-      // c2: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // c5: goto e5
-      // c8: aload 1
-      // c9: invokevirtual net/minecraft/core/BlockPos.below ()Lnet/minecraft/core/BlockPos;
-      // cc: dup
-      // cd: sipush -27370
-      // d0: sipush 13741
-      // d3: pop2
-      // d4: ldc_w "below(...)"
-      // d7: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // da: goto e5
-      // dd: new kotlin/NoWhenBranchMatchedException
-      // e0: dup
-      // e1: invokespecial kotlin/NoWhenBranchMatchedException.<init> ()V
-      // e4: athrow
-      // e5: areturn
+      return result;
+   }
+
+   public static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI {
+      public static int[] IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+
+      static {
+         int[] mapping = new int[Direction.values().length];
+         // The original table handles missing enum constants independently.
+         try {
+            mapping[Direction.NORTH.ordinal()] = 1;
+         } catch (NoSuchFieldError ignored) {
+         }
+         try {
+            mapping[Direction.SOUTH.ordinal()] = 2;
+         } catch (NoSuchFieldError ignored) {
+         }
+         try {
+            mapping[Direction.WEST.ordinal()] = 3;
+         } catch (NoSuchFieldError ignored) {
+         }
+         try {
+            mapping[Direction.EAST.ordinal()] = 4;
+         } catch (NoSuchFieldError ignored) {
+         }
+         try {
+            mapping[Direction.UP.ordinal()] = 5;
+         } catch (NoSuchFieldError ignored) {
+         }
+         try {
+            mapping[Direction.DOWN.ordinal()] = 6;
+         } catch (NoSuchFieldError ignored) {
+         }
+         IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = mapping;
+      }
    }
 
    @NotNull
@@ -689,6 +686,7 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
       int var4 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.c();
       for (int var5 = 0; var5 < n; var5++) {
          var3 = var3.offset(dir);
+         Intrinsics.checkNotNullExpressionValue(var3, "offset(...)");
          if (var4 == 0) {
             return var3;
          }
@@ -790,8 +788,14 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
    }
 
    public static boolean a(lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI var0, Vec3 var1, Vec3 var2, Vec3 var3, int var4, boolean var5, double var6, boolean var8, boolean var9, double var10, int var11, Object var12) {
-      if ((var11 & 4) != 0) {
+      int velocityMask = var11 & 4;
+      if (llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.c() == 0) {
+         // ireturn narrows the unconsumed mask value to its low bit.
+         return (velocityMask & 1) != 0;
+      }
+      if (velocityMask != 0) {
          var3 = Vec3.ZERO;
+         Intrinsics.checkNotNullExpressionValue(var3, "ZERO");
       }
       if ((var11 & 8) != 0) {
          var4 = 100;
@@ -815,45 +819,57 @@ public final class lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllll
    }
 
    public static Vec3 a(lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI var0, Vec3 var1, Vec3 var2, Vec3 var3, int var4, int var5, boolean var6, boolean var7, int var8, Object var9) {
-      if ((var8 & 4) != 0) {
-         var3 = Vec3.ZERO;
-      }
-      if ((var8 & 8) != 0) {
-         var4 = 100;
-      }
-      if ((var8 & 16) != 0) {
-         var5 = 1;
-      }
-      if ((var8 & 32) != 0) {
-         var6 = true;
-      }
-      if ((var8 & 64) != 0) {
-         var7 = false;
+      if (llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d() != 0) {
+         var7 = (var8 & 4) != 0;
+      } else {
+         if ((var8 & 4) != 0) {
+            var3 = Vec3.ZERO;
+            Intrinsics.checkNotNullExpressionValue(var3, "ZERO");
+         }
+         if ((var8 & 8) != 0) {
+            var4 = 100;
+         }
+         if ((var8 & 16) != 0) {
+            var5 = 1;
+         }
+         if ((var8 & 32) != 0) {
+            var6 = true;
+         }
+         if ((var8 & 64) != 0) {
+            var7 = false;
+         }
       }
       return var0.a(var1, var2, var3, var4, var5, var6, var7);
    }
 
    public static ArrayList b(lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI var0, Vec3 var1, Vec3 var2, Vec3 var3, int var4, int var5, boolean var6, boolean var7, int var8, Object var9) {
-      if ((var8 & 4) != 0) {
-         var3 = Vec3.ZERO;
-      }
-      if ((var8 & 8) != 0) {
-         var4 = 100;
-      }
-      if ((var8 & 16) != 0) {
-         var5 = 1;
-      }
-      if ((var8 & 32) != 0) {
-         var6 = true;
-      }
-      if ((var8 & 64) != 0) {
-         var7 = false;
+      if (llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.c() == 0) {
+         var7 = (var8 & 4) != 0;
+      } else {
+         if ((var8 & 4) != 0) {
+            var3 = Vec3.ZERO;
+            Intrinsics.checkNotNullExpressionValue(var3, "ZERO");
+         }
+         if ((var8 & 8) != 0) {
+            var4 = 100;
+         }
+         if ((var8 & 16) != 0) {
+            var5 = 1;
+         }
+         if ((var8 & 32) != 0) {
+            var6 = true;
+         }
+         if ((var8 & 64) != 0) {
+            var7 = false;
+         }
       }
       return var0.b(var1, var2, var3, var4, var5, var6, var7);
    }
 
    public static ArrayList a(lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI var0, Vec3 var1, Vec3 var2, int var3, int var4, Object var5) {
-      if ((var4 & 4) != 0) {
+      if (llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.d() != 0) {
+         var3 = var4 & 4;
+      } else if ((var4 & 4) != 0) {
          var3 = 5;
       }
       return var0.a(var1, var2, var3);

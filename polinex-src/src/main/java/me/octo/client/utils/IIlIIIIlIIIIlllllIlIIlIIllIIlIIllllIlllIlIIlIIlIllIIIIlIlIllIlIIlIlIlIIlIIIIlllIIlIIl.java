@@ -21,8 +21,6 @@ import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.NotNull;
 
 public final class IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl {
-   public static me.octo.client.PXDyn llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll = null; // PX-FIX missing field
-
    @NotNull
    public static IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -826,242 +824,79 @@ public final class IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllI
    public final Map<BlockPos, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll> a(
       @NotNull BlockPos var1, int var2, boolean var3, boolean var4, boolean var5, boolean var6, boolean var7, boolean var8, boolean var9
    ) {
-      Object var37 = null; // PX-FIX
-      Object var33 = null; // PX-FIX
-      Block var32 = null; // PX-FIX
-      int var27 = 0; // PX-FIX
-      int[] var10000 = c();
-      short var10002 = 28217;
-      short var10003 = 9090;
+      int[] var10 = c();
       Intrinsics.checkNotNullParameter(var1, "position");
-      HashMap var11 = new HashMap();
-      Vec3 var10001 = lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-         .g(var1)
-         .add(new Vec3(0.0, 1.27, 0.0));
-      var10003 = 28223;
-      short var10004 = -32070;
-      Intrinsics.checkNotNullExpressionValue(var10001, "add(...)");
-      Vec3 var12 = var10001;
+      HashMap<BlockPos, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll> var11 = new HashMap<>();
+      Vec3 var12 = lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(var1).add(new Vec3(0.0, 1.27, 0.0));
+      Intrinsics.checkNotNullExpressionValue(var12, "add(...)");
       double var13 = Math.pow(var2, 2);
-      int[] var10 = var10000;
       int var15 = -var2;
-      int var26 = var15;
-      if (var10 != null) {
-         if (var15 > var2) {
-            return var11;
-         }
-
-         var26 = -var2;
+      if (var10 == null || var15 > var2) {
+         return var11;
       }
 
       while (true) {
-         label148: {
-            int var16 = var26;
-            if (var16 <= var2) {
-               do {
-                  int var17 = -var2;
-                  var27 = var17;
-                  var37 = var2;
-                  if (var10 == null) {
-                     break label148;
-                  }
-
-                  label149: {
-                     if (var17 <= var2) {
-                        do {
-                           var27 = var16;
-                           if (var10 == null) {
-                              var37 = var2;
-                              break label149;
-                           }
-
-                           label125: {
-                              label144: {
-                                 label123:
-                                 if (var16 == 0) {
-                                    var27 = var17;
-                                    if (var10 == null) {
-                                       break label125;
-                                    }
-
-                                    if (var10 != null) {
-                                       if (var17 != 0) {
-                                          break label123;
-                                       }
-
-                                       var27 = var15;
-                                    }
-
-                                    if (var10 == null) {
-                                       break label125;
-                                    }
-
-                                    if ((((var27 != 0) ? 1 : 0)) <= 0) {
-                                       break label144;
-                                    }
-                                 }
-
-                                 BlockPos var28 = var1.offset(var16, var15, var17);
-                                 var10002 = 28219;
-                                 var10003 = -5911;
-                                 Intrinsics.checkNotNullExpressionValue(var28, "offset(...)");
-                                 BlockPos var18 = var28;
-                                 ClientLevel var29 = llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllIlllllIllIIllllIlIIllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                    .a()
-                                    .level;
-                                 Intrinsics.checkNotNull(var29);
-                                 BlockState var30 = var29.getBlockState(var18);
-                                 var10002 = 28210;
-                                 var10003 = -30809;
-                                 Intrinsics.checkNotNullExpressionValue(var30, "getBlockState(...)");
-                                 BlockState var19 = var30;
-                                 var27 = ((this.a(var19, var3, var4, var5, var6, var7, var8, var9)) ? 1 : 0);
-                                 if (var10 == null) {
-                                    break label125;
-                                 }
-
-                                 if ((var27 == 0)) {
-                                    double var47;
-                                    var27 = (
-                                             var47 = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                                   .b(
-                                                      var12,
-                                                      lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                                         .d(var18)
-                                                   )
-                                                - var13
-                                          )
-                                          == 0.0
-                                       ? 0
-                                       : (var47 < 0.0 ? -1 : 1);
-                                    if (var10 == null) {
-                                       break label125;
-                                    }
-
-                                    if ((((var27 != 0) ? 1 : 0)) < 0) {
-                                       label108: {
-                                          label146: {
-                                             Block var21 = var19.getBlock();
-                                             boolean var31 = var21 instanceof StainedGlassBlock;
-                                             if (var10 != null) {
-                                                if (var31) {
-                                                   Block var34 = var19.getBlock();
-                                                   var10002 = 28218;
-                                                   var10003 = 7926;
-                                                   Intrinsics.checkNotNull(
-                                                      var34, "null cannot be cast to non-null type net.minecraft.world.level.block.StainedGlassBlock"
-                                                   );
-                                                   var33 = ((StainedGlassBlock)var34).getColor();
-                                                   break label108;
-                                                }
-
-                                                var32 = var21;
-                                                if (var10 == null) {
-                                                   break label146;
-                                                }
-
-                                                var31 = var21 instanceof StainedGlassPaneBlock;
-                                             }
-
-                                             if (!var31) {
-                                                var33 = null;
-                                                break label108;
-                                             }
-
-                                             var32 = var19.getBlock();
-                                             var10002 = 28222;
-                                             var10003 = 20902;
-                                             Intrinsics.checkNotNull(
-                                                var32, "null cannot be cast to non-null type net.minecraft.world.level.block.StainedGlassPaneBlock"
-                                             );
-                                          }
-
-                                          var33 = ((StainedGlassPaneBlock)var32).getColor();
-                                       }
-
-                                       DyeColor var20 =((DyeColor)( var33));
-                                       if (var10 != null) {
-                                          if (var20 != null) {
-                                             boolean var23 = false;
-                                             if (var10 != null) {
-                                                llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var35 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(
-                                                   var20
-                                                );
-                                                if (var35 != null) {
-                                                   llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var24 = var35;
-                                                   boolean var25 = false;
-                                                   llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var36 = ((llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll)(var11.put(
-                                                      var18, var24
-                                                   )));
-                                                }
-                                             }
-                                          }
-                                       }
-                                    }
-                                 }
-                              }
-
-                              var27 = var17;
-                           }
-
-                           var37 = var2;
-                           if (var10 == null) {
-                              break label149;
-                           }
-
-                           if (var27 ==( ((var2 == 0)) ? 1 : 0)) {
-                              break;
-                           }
-
-                           var17++;
-                        } while (var10 != null);
+         int var16 = -var2;
+         while (true) {
+            int var17 = -var2;
+            while (true) {
+               if (var16 != 0 || var17 != 0 || var15 > 0) {
+                  BlockPos var18 = var1.offset(var16, var15, var17);
+                  Intrinsics.checkNotNullExpressionValue(var18, "offset(...)");
+                  ClientLevel var29 = llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllIlllllIllIIllllIlIIllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a().level;
+                  Intrinsics.checkNotNull(var29);
+                  BlockState var19 = var29.getBlockState(var18);
+                  Intrinsics.checkNotNullExpressionValue(var19, "getBlockState(...)");
+                  if (this.a(var19, var3, var4, var5, var6, var7, var8, var9)
+                     && IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var12, lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(var18)) < var13) {
+                     Block var21 = var19.getBlock();
+                     DyeColor var20;
+                     if (var21 instanceof StainedGlassBlock) {
+                        Block var34 = var19.getBlock();
+                        Intrinsics.checkNotNull(var34, "null cannot be cast to non-null type net.minecraft.world.level.block.StainedGlassBlock");
+                        var20 = ((StainedGlassBlock)var34).getColor();
+                     } else if (var21 instanceof StainedGlassPaneBlock) {
+                        Block var32 = var19.getBlock();
+                        Intrinsics.checkNotNull(var32, "null cannot be cast to non-null type net.minecraft.world.level.block.StainedGlassPaneBlock");
+                        var20 = ((StainedGlassPaneBlock)var32).getColor();
+                     } else {
+                        var20 = null;
                      }
-
-                     var27 = var16;
-                     var37 = var2;
+                     if (var20 != null) {
+                        llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var24 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var20);
+                        if (var24 != null) {
+                           var11.put(var18, var24);
+                        }
+                     }
                   }
-
-                  if (var10 == null) {
-                     break label148;
-                  }
-
-                  if (var27 ==( ((var37 == null)) ? 1 : 0)) {
-                     break;
-                  }
-
-                  var16++;
-               } while (var10 != null);
+               }
+               if (var17 == var2) {
+                  break;
+               }
+               var17++;
             }
-
-            var27 = var15;
-            var37 = var2;
+            if (var16 == var2) {
+               break;
+            }
+            var16++;
          }
-
-         if (var27 ==( ((var37 == null)) ? 1 : 0)) {
+         if (var15 == var2) {
             break;
          }
-
          var15++;
-         if (var10 == null) {
-            break;
-         }
-
-         var26 = -var2;
       }
-
       return var11;
    }
 
    private final llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll a(DyeColor var1) {
-      Object llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll = null; // PX-FIX
-      return switch ((Integer)(((Object[])IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl)[var1.ordinal()])) {
+      return switch (var1.ordinal()) {
          case 1 -> new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(255, 110, 0);
          case 2 -> new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(250, 0, 250);
          case 3 -> new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(102, 178, 255);
          case 4 -> new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(255, 210, 0);
          case 5 -> new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(160, 255, 47);
-         case 6 -> new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(153, 50, 204);
-         case 7 -> new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(200, 15, 45);
+         case 10 -> new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(153, 50, 204);
+         case 14 -> new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(200, 15, 45);
          default -> null;
       };
    }

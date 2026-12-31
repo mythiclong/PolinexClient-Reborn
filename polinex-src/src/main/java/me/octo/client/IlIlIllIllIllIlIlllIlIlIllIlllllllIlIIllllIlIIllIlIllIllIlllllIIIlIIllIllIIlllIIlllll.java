@@ -264,10 +264,7 @@ public final class IlIlIllIllIllIlIlllIlIlIllIlllllllIlIIllllIlIIllIlIllIllIllll
                      break label44;
                   }
 
-                  float var24;
-                  var22 = (var24 = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl - 0.001F) == 0.0F
-                     ? 0
-                     : (var24 < 0.0F ? -1 : 1);
+                  var22 = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl > 0.001F ? 1 : 0;
                }
 
                if (var22 <= 0) {
@@ -296,7 +293,7 @@ public final class IlIlIllIllIllIlIlllIlIlIllIlllllllIlIIllllIlIIllIlIllIllIllll
                var15,
                var12,
                var13,
-               0.0F);
+               0.0F, 32, null);
             me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
             if (var1 == null) {
                break label35;
@@ -310,7 +307,7 @@ public final class IlIlIllIllIllIlIlllIlIlIllIlllllllIlIIllllIlIIllIlIllIllIllll
             var15,
             var12,
             var13,
-            0.0F);
+            0.0F, 32, null);
       }
 
       if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
@@ -338,7 +335,7 @@ public final class IlIlIllIllIllIlIlllIlIlIllIlllllllIlIIllllIlIIllIlIllIllIllll
          var10000 = 0;
       }
 
-      return (var10000 != 0);
+      return (var10000 & 1) != 0;
    }
 
    public final void k() {
@@ -351,23 +348,7 @@ public final class IlIlIllIllIllIlIlllIlIlIllIlllllllIlIIllllIlIIllIlIllIllIllll
 
    public final boolean b(float var1, float var2) {
       int[] var3 = IlIlIllIlIlllIllIlIIIIllIIIIIIIIlIlllllIlIlllIIIlIllIIIllIlIIlllllIllllIIllIllllIllII.f();
-      int var10000 = ((this.a(var1, var2)) ? 1 : 0);
-      if (var3 == null) {
-         if (var10000 == 0) {
-            return (0 != 0);
-         }
-
-         float var4;
-         var10000 = (var4 = this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl - 0.5F) == 0.0F
-            ? 0
-            : (var4 < 0.0F ? -1 : 1);
-      }
-
-      if (var3 != null) {
-         return (var10000 != 0);
-      } else {
-         return (var10000 > 0);
-      }
+      return this.a(var1, var2) && (var3 != null || this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl > 0.5F);
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code

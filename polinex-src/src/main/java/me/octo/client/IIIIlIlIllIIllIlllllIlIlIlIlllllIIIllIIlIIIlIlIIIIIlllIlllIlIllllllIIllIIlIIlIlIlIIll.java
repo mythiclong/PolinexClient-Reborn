@@ -522,7 +522,7 @@ public class IIIIlIlIllIIllIlllllIlIlIlIlllllIIIllIIlIIIlIlIIIIIlllIlllIlIllllll
       Intrinsics.checkNotNullParameter(var1, "data");
       var10001 = 12889;
       var10002 = -29457;
-      var1.a("name", this.aj());
+      var1.a("name", (Object)this.aj());
       var10001 = 12876;
       var10002 = 11057;
       var1.a("index", Integer.valueOf(this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI));

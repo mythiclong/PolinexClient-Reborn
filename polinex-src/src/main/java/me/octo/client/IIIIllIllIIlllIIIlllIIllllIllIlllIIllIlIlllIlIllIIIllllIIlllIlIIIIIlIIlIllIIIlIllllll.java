@@ -140,7 +140,6 @@ public final class IIIIllIllIIlllIIIlllIIllllIllIlllIIllIlIlllIlIllIIIllllIIlllI
    }
 
    private final boolean a(LivingEntity var1) {
-      Object IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = null; // PX-FIX
       int[] var2;
       String var3;
       Object var11;
@@ -149,10 +148,9 @@ public final class IIIIllIllIIlllIIIlllIIllllIllIlllIIllIlIlllIlIllIIIllllIIlllI
       short var10003 = 15636;
       Intrinsics.checkNotNullExpressionValue(var11, "getString(...)");
       var3 = (String)var11;
-      var11 = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
+      var2 = lIIllIIIIIllIIlIlIlIIllIIIlIIIIlllIIlIlIIIIIlIllIlIllIlIIllllIIIlIIlIIIIIlIIIIlIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g();
       var var4 = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
       boolean var5 = false;
-      var2 = (int[])var11;
       var11 = var4;
       label36:
       if (var2 != null) {

@@ -38,50 +38,16 @@ public final class IIllIllIllIlIIlIIIIlllIIIlIIIIIlllIIIllIlIIIllllIIIllllIIlIlI
    @JvmStatic
    @JvmOverloads
    public static final void a(float var0, float var1, float var2, float var3) {
-      int var10000 = ((IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.b()) ? 1 : 0);
+      boolean var4 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
       float var5 = RangesKt.coerceAtLeast(var0, 0.0F);
-      boolean var4 = (var10000 != 0);
       float var6 = RangesKt.coerceAtLeast(var1, var5);
       float var7 = RangesKt.coerceAtLeast(var2, var6);
       float var8 = RangesKt.coerceAtLeast(var3, var7);
-      float var13;
-      var10000 = (var13 = var5 - lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) == 0.0F ? 0 : (var13 < 0.0F ? -1 : 1);
-      if (var4) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
-      }
-
-      if ((var10000 != 0)) {
-         float var14;
-         var10000 = (var14 = var6 - IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) == 0.0F
-            ? 0
-            : (var14 < 0.0F ? -1 : 1);
-         if (var4) {
-            var10000 = (((var10000 == 0) ? 1 : 0));
-         }
-
-         if ((var10000 != 0)) {
-            float var15;
-            var10000 = (var15 = var7 - lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) == 0.0F
-               ? 0
-               : (var15 < 0.0F ? -1 : 1);
-            if (var4) {
-               var10000 = (((var10000 == 0) ? 1 : 0));
-            }
-
-            if ((var10000 != 0)) {
-               float var16;
-               var10000 = (var16 = var8 - IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII) == 0.0F
-                  ? 0
-                  : (var16 < 0.0F ? -1 : 1);
-               if (var4) {
-                  var10000 = (((var10000 == 0) ? 1 : 0));
-               }
-
-               if ((var10000 != 0)) {
-                  return;
-               }
-            }
-         }
+      if ((var5 == lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) == var4
+         && (var6 == IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) == var4
+         && (var7 == lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) == var4
+         && (var8 == IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII) == var4) {
+         return;
       }
 
       lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var5;
@@ -89,6 +55,27 @@ public final class IIllIllIllIlIIlIIIIlllIIIlIIIIIlllIIIllIlIIIllllIIIllllIIlIlI
       lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = var7;
       IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = var8;
       IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = true;
+   }
+
+   public static void a(float p0, float p1, float p2, float p3, int p4, java.lang.Object p5) {
+      boolean var6 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
+      int var7 = p4 & 1;
+      if (!var6) {
+         if (var7 != 0) {
+            p0 = 0.0F;
+         }
+         if ((p4 & 2) != 0) {
+            p1 = 0.0F;
+         }
+         if ((p4 & 4) != 0) {
+            p2 = 512.0F;
+         }
+         var7 = p4 & 8;
+      }
+      if (var7 != 0) {
+         p3 = 512.0F;
+      }
+      a(p0, p1, p2, p3);
    }
 
    @JvmStatic
@@ -168,25 +155,25 @@ public final class IIllIllIllIlIIlIIIIlllIIIlIIIIIlllIIIllIlIIIllllIIIllllIIlIlI
    @JvmStatic
    @JvmOverloads
    public static final void a(float var0, float var1, float var2) {
-      a(var0, var1, var2, 0.0F);
+      a(var0, var1, var2, 0.0F, 8, null);
    }
 
    @JvmStatic
    @JvmOverloads
    public static final void a(float var0, float var1) {
-      a(var0, var1, 0.0F, 0.0F);
+      a(var0, var1, 0.0F, 0.0F, 12, null);
    }
 
    @JvmStatic
    @JvmOverloads
    public static final void a(float var0) {
-      a(var0, 0.0F, 0.0F, 0.0F);
+      a(var0, 0.0F, 0.0F, 0.0F, 14, null);
    }
 
    @JvmStatic
    @JvmOverloads
    public static final void e() {
-      a(0.0F, 0.0F, 0.0F, 0.0F);
+      a(0.0F, 0.0F, 0.0F, 0.0F, 15, null);
    }
 
    private static final String f() {
@@ -603,10 +590,4 @@ while (true) {
 
       return b[var2];
    }
-
-  // PX-FIX synth restored from jar bytecode
-  // PX-FIX synth restored from jar bytecode: Kotlin default-argument bridge
-  public void a(float p0, float p1, float p2, float p3, int p4, java.lang.Object p5) {
-    a(p0, p1, p2, p3);
-  }
 }

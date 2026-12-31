@@ -1,6 +1,10 @@
 package me.octo.client;
 
-import java.util.Arrays;
+import java.lang.reflect.Field;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.List;
+import kotlin.collections.CollectionsKt;
 import kotlin.jvm.internal.Intrinsics;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import org.jetbrains.annotations.NotNull;
@@ -19,12 +23,53 @@ public final class IlIlllIIIllllIllIIIIlIlIllIllIIllIlIllIIIIlIlllIIIIIlIllIIIII
    public IlIlllIIIllllIllIIIIlIlIllIllIIllIlIllIIIIlIlllIIIIIlIllIIIIIlIIIIlIIIIIIlIIIIIIllIlI(
       @NotNull lIIllIllIlIIllIlllIlIIIlllllllIllIlllIIlIIlIIlIIlIIlIlllllIlIIllIlIIIllIIIIIlIIIlIllI param1
    ) {
+      String[] var2 = IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.x();
+      Intrinsics.checkNotNullParameter(param1, "module");
+      super();
       this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = param1;
-      this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = new llIIIlIIllIIllIlIIIIIlIlIlIIIllIlllIllIlllIllIllIlIIIIIIIlllIIIIIlllIllIIllIlllIllIIl(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.z()); // PX-FIX: 按 jar 字节码还原（kotlin .map + 协程簿记已桩化）
-      // Original constructor maps every module setting through g() into the child renderer array.
-      this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = Arrays.stream(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.an())
-         .map(IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll::g)
-         .toArray(IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[]::new);
+      this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = new llIIIlIIllIIllIlIIIIIlIlIlIIIllIlllIllIlllIllIllIlIIIIIIIlllIIIIIlllIllIIllIlllIllIIl(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.z());
+
+      Field var3;
+      try {
+         var3 = IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll.class.getDeclaredField("IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII");
+         var3.setAccessible(true);
+      } catch (Exception var5) {
+         var3 = null;
+      }
+
+      if (var2 != null && var3 == null) {
+         this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = new IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[0];
+         return;
+      }
+      Object var7 = var3;
+      if (var2 != null) {
+         try {
+            var7 = var3.get(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl);
+         } catch (IllegalAccessException failure) {
+            throw sneakyThrow(a(failure));
+         }
+      }
+      // The original tests for List even though the declared module field is an array.
+      List<?> var5 = var2 == null || var7 instanceof List<?> ? (List<?>)var7 : null;
+      if (var5 == null) {
+         var5 = CollectionsKt.emptyList();
+      }
+      Iterable<?> var6 = var5;
+      Collection<IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl> var9 =
+         new ArrayList<>(CollectionsKt.collectionSizeOrDefault(var6, 10));
+      for (Object var12 : var6) {
+         IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll var13 = (IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll)var12;
+         if (var2 == null) {
+            break;
+         }
+         var9.add(var13.g());
+      }
+      this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var9.toArray(new IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl[0]);
+   }
+
+   @SuppressWarnings("unchecked")
+   private static <T extends Throwable> RuntimeException sneakyThrow(Throwable failure) throws T {
+      throw (T)failure;
    }
 
    @NotNull
@@ -57,8 +102,7 @@ public final class IlIlllIIIllllIllIIIIlIlIllIllIIllIlIllIIIIlIlllIIIIIlIllIIIII
                break label57;
             }
 
-            float var26;
-            var10000 = (var26 = var5 - (var2.d() + 5)) == 0.0F ? 0 : (var26 < 0.0F ? -1 : 1);
+            var10000 = var5 > var2.d() + 5.0F ? 1 : 0;
          }
 
          if (var10000 > 0) {
@@ -74,8 +118,7 @@ public final class IlIlllIIIllllIllIIIIlIlIllIllIIllIlIllIIIIlIlllIIIIIlIllIIIII
             .d(
                (IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             );
-         float var27;
-         var23 = (var27 = var13 - 0.0F) == 0.0F ? 0 : (var27 < 0.0F ? -1 : 1);
+         var23 = var13 > 0.0F ? 1 : (var13 == 0.0F ? 0 : -1);
          if (var6 != null) {
             if (var23 <= 0) {
                var23 = var11;

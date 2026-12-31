@@ -3,7 +3,11 @@ package me.octo.client;
 import com.mojang.blaze3d.buffers.GpuBufferSlice;
 import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.pipeline.RenderTarget;
+import com.mojang.blaze3d.systems.RenderPass;
+import com.mojang.blaze3d.systems.RenderSystem;
+import com.mojang.blaze3d.systems.ScissorState;
 import com.mojang.blaze3d.vertex.BufferBuilder;
+import com.mojang.blaze3d.vertex.MeshData;
 import com.mojang.blaze3d.vertex.ByteBufferBuilder;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
@@ -22,10 +26,6 @@ import net.minecraft.client.renderer.texture.AbstractTexture;
 import org.jetbrains.annotations.NotNull;
 
 public final class IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI {
-   public static <T> T a(Object p0, Object p1, Object p2) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4) { return null; } // PX-FIX ovld
-
    @NotNull
    public static IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    @NotNull
@@ -47,47 +47,17 @@ public final class IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIl
    public final IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl a(
       @NotNull RenderPipeline var1, @NotNull Map<String, ? extends AbstractTexture> var2, @NotNull Map<String, GpuBufferSlice> var3
    ) {
-      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.c();
-      short var10002 = -31871;
-      short var10003 = -6790;
+      boolean var4 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
       Intrinsics.checkNotNullParameter(var1, "pipeline");
-      boolean var4 = var10000;
-      short var10001 = -31872;
-      var10002 = 29049;
       Intrinsics.checkNotNullParameter(var2, "textures");
-      var10001 = -31863;
-      var10002 = 30386;
       Intrinsics.checkNotNullParameter(var3, "uniforms");
-      var10000 = var2.isEmpty();
-      if (!var4) {
-         if (!var10000) {
-            return new IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl(
-               var1,
-               lIIIlllIIlIlIllllIllIIIllIIlIllIlllIIllllIIlIlIIIIIIlllllllIlIlllllIlIIlIIlIIIIlIIlII.a(var2),
-               lIIIlllIIlIlIllllIllIIIllIIlIllIlllIIllllIIlIlIIIIIIlllllllIlIlllllIlIIlIIlIIIIlIIlII.a(var3)
-            );
-         }
-
-         if (var4) {
-            return (IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl)(Object)var3;
-         }
-
-         var10000 = var3.isEmpty();
+      if (var2.isEmpty() && (var4 || var3.isEmpty())) {
+         Object var5 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.apply(var1);
+         Intrinsics.checkNotNullExpressionValue(var5, "apply(...)");
+         return (IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl)var5;
       }
 
-      if (var10000) {
-         Object var6 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.apply(var1);
-         var10002 = -31868;
-         var10003 = 21458;
-         Intrinsics.checkNotNullExpressionValue(var6, "apply(...)");
-         return (IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl)var6;
-      } else {
-         return new IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl(
-            var1,
-            lIIIlllIIlIlIllllIllIIIllIIlIllIlllIIllllIIlIlIIIIIIlllllllIlIlllllIlIIlIIlIIIIlIIlII.a(var2),
-            lIIIlllIIlIlIllllIllIIIllIIlIllIlllIIllllIIlIlIIIIIIlllllllIlIlllllIlIIlIIlIIIIlIIlII.a(var3)
-         );
-      }
+      return new IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl(var1, lIIIlllIIlIlIllllIllIIIllIIlIllIlllIIllllIIlIlIIIIIIlllllllIlIlllllIlIIlIIlIIIIlIIlII.a(var2), lIIIlllIIlIlIllllIllIIIllIIlIllIlllIIllllIIlIlIIIIIIlllllllIlIlllllIlIIlIIlIIIIlIIlII.a(var3));
    }
 
    @NotNull
@@ -96,7 +66,7 @@ public final class IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIl
       short var10002 = 27060;
       Intrinsics.checkNotNullParameter(var1, "key");
       Object var10000 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-         .computeIfAbsent(var1, null);
+         .computeIfAbsent(var1, (Function<IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl, BufferBuilder>)(var2 -> a(this, var2)));
       var10002 = -31862;
       short var10003 = 22596;
       Intrinsics.checkNotNullExpressionValue(var10000, "computeIfAbsent(...)");
@@ -104,474 +74,92 @@ public final class IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIl
    }
 
    @JvmOverloads
-   public final void a(@NotNull RenderTarget param1, @NotNull GpuBufferSlice param2) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: aload 1
-      // 001: sipush -31867
-      // 004: sipush -9516
-      // 007: pop2
-      // 008: ldc "renderTarget"
-      // 00a: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 00d: invokestatic me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b ()Z
-      // 010: aload 2
-      // 011: sipush -31866
-      // 014: sipush 8502
-      // 017: pop2
-      // 018: ldc "dynamicTransforms"
-      // 01a: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 01d: istore 3
-      // 01e: nop
-      // 01f: aload 0
-      // 020: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lit/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
-      // 023: iload 3
-      // 024: ifeq 059
-      // 027: invokevirtual it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.isEmpty ()Z
-      // 02a: ifeq 055
-      // 02d: goto 034
-      // 030: invokestatic me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 033: athrow
-      // 034: nop
-      // 035: aload 0
-      // 036: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 039: invokevirtual it/unimi/dsi/fastutil/objects/ObjectArrayList.clear ()V
-      // 03c: aload 0
-      // 03d: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lit/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
-      // 040: invokevirtual it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.clear ()V
-      // 043: aload 0
-      // 044: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 047: checkcast java/lang/Iterable
-      // 04a: invokestatic me/octo/client/lIIllllIIIIIIIIlIllIllIIlIIIlIlIlIIIllIIlIlIIIIIIllllIIIllIllIIIlllIllIIllllllllIllll.a (Ljava/lang/Iterable;)V
-      // 04d: aload 0
-      // 04e: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 051: invokevirtual it/unimi/dsi/fastutil/objects/ObjectArrayList.clear ()V
-      // 054: return
-      // 055: aload 0
-      // 056: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lit/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
-      // 059: astore 4
-      // 05b: bipush 0
-      // 05c: istore 5
-      // 05e: aload 4
-      // 060: invokevirtual it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.object2ObjectEntrySet ()Lit/unimi/dsi/fastutil/objects/Object2ObjectMap$FastEntrySet;
-      // 063: invokeinterface it/unimi/dsi/fastutil/objects/Object2ObjectMap$FastEntrySet.fastIterator ()Lit/unimi/dsi/fastutil/objects/ObjectIterator; 1
-      // 068: dup
-      // 069: sipush -31859
-      // 06c: sipush -19502
-      // 06f: pop2
-      // 070: ldc "fastIterator(...)"
-      // 072: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 075: checkcast java/util/Iterator
-      // 078: astore 4
-      // 07a: nop
-      // 07b: bipush 0
-      // 07c: istore 5
-      // 07e: aload 4
-      // 080: astore 6
-      // 082: aload 6
-      // 084: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 089: ifeq 13a
-      // 08c: aload 6
-      // 08e: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 093: astore 7
-      // 095: aload 7
-      // 097: checkcast java/util/Map$Entry
-      // 09a: astore 8
-      // 09c: bipush 0
-      // 09d: istore 9
-      // 09f: aload 8
-      // 0a1: invokeinterface java/util/Map$Entry.getKey ()Ljava/lang/Object; 1
-      // 0a6: checkcast me/octo/client/IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl
-      // 0a9: astore 10
-      // 0ab: aload 8
-      // 0ad: invokeinterface java/util/Map$Entry.getValue ()Ljava/lang/Object; 1
-      // 0b2: checkcast com/mojang/blaze3d/vertex/BufferBuilder
-      // 0b5: astore 11
-      // 0b7: iload 3
-      // 0b8: ifeq 133
-      // 0bb: aload 11
-      // 0bd: invokevirtual com/mojang/blaze3d/vertex/BufferBuilder.build ()Lcom/mojang/blaze3d/vertex/MeshData;
-      // 0c0: iload 3
-      // 0c1: ifeq 1a5
-      // 0c4: goto 0cb
-      // 0c7: invokestatic me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0ca: athrow
-      // 0cb: dup
-      // 0cc: ifnull 132
-      // 0cf: goto 0d6
-      // 0d2: invokestatic me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0d5: athrow
-      // 0d6: checkcast java/lang/AutoCloseable
-      // 0d9: astore 12
-      // 0db: aconst_null
-      // 0dc: astore 13
-      // 0de: nop
-      // 0df: aload 12
-      // 0e1: checkcast com/mojang/blaze3d/vertex/MeshData
-      // 0e4: astore 14
-      // 0e6: bipush 0
-      // 0e7: istore 15
-      // 0e9: aload 0
-      // 0ea: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 0ed: checkcast java/util/Collection
-      // 0f0: aload 10
-      // 0f2: getstatic me/octo/client/lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 0f5: aload 14
-      // 0f7: aload 10
-      // 0f9: invokevirtual me/octo/client/IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl.a ()Lcom/mojang/blaze3d/pipeline/RenderPipeline;
-      // 0fc: aconst_null
-      // 0fd: aconst_null
-      // 0fe: bipush 6
-      // 100: aconst_null
-      // 101: invokestatic me/octo/client/lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lme/octo/client/lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;Lcom/mojang/blaze3d/vertex/MeshData;Lcom/mojang/blaze3d/pipeline/RenderPipeline;Ljava/util/function/Function;Ljava/util/function/Function;ILjava/lang/Object;)Lme/octo/client/lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII;
-      // 104: invokestatic kotlin/TuplesKt.to (Ljava/lang/Object;Ljava/lang/Object;)Lkotlin/Pair;
-      // 107: invokeinterface java/util/Collection.add (Ljava/lang/Object;)Z 2
-      // 10c: pop
-      // 10d: nop
-      // 10e: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 111: astore 14
-      // 113: aload 12
-      // 115: aload 13
-      // 117: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 11a: goto 134
-      // 11d: astore 15
-      // 11f: aload 15
-      // 121: astore 13
-      // 123: aload 15
-      // 125: athrow
-      // 126: astore 15
-      // 128: aload 12
-      // 12a: aload 13
-      // 12c: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 12f: aload 15
-      // 131: athrow
-      // 132: pop
-      // 133: nop
-      // 134: nop
-      // 135: nop
-      // 136: iload 3
-      // 137: ifne 082
-      // 13a: nop
-      // 13b: aload 0
-      // 13c: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lit/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
-      // 13f: invokevirtual it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.clear ()V
-      // 142: aload 0
-      // 143: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 146: iload 3
-      // 147: ifeq 17f
-      // 14a: invokevirtual it/unimi/dsi/fastutil/objects/ObjectArrayList.isEmpty ()Z
-      // 14d: ifeq 178
-      // 150: goto 157
-      // 153: invokestatic me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 156: athrow
-      // 157: nop
-      // 158: aload 0
-      // 159: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 15c: invokevirtual it/unimi/dsi/fastutil/objects/ObjectArrayList.clear ()V
-      // 15f: aload 0
-      // 160: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lit/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
-      // 163: invokevirtual it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.clear ()V
-      // 166: aload 0
-      // 167: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 16a: checkcast java/lang/Iterable
-      // 16d: invokestatic me/octo/client/lIIllllIIIIIIIIlIllIllIIlIIIlIlIlIIIllIIlIlIIIIIIllllIIIllIllIIIlllIllIIllllllllIllll.a (Ljava/lang/Iterable;)V
-      // 170: aload 0
-      // 171: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 174: invokevirtual it/unimi/dsi/fastutil/objects/ObjectArrayList.clear ()V
-      // 177: return
-      // 178: aload 0
-      // 179: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 17c: checkcast java/util/List
-      // 17f: getstatic me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Ljava/util/Comparator;
-      // 182: dup
-      // 183: sipush -31861
-      // 186: sipush -2406
-      // 189: pop2
-      // 18a: ldc "PAIR_COMPARATOR"
-      // 18c: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 18f: invokestatic kotlin/collections/CollectionsKt.sortWith (Ljava/util/List;Ljava/util/Comparator;)V
-      // 192: aload 1
-      // 193: invokedynamic get ()Ljava/util/function/Supplier; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ ()Ljava/lang/Object;, me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.a ()Ljava/lang/String;, ()Ljava/lang/String; ]
-      // 198: aconst_null
-      // 199: aconst_null
-      // 19a: bipush 0
-      // 19b: bipush 1
-      // 19c: bipush 14
-      // 19e: aconst_null
-      // 19f: invokestatic me/octo/client/lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a (Lcom/mojang/blaze3d/pipeline/RenderTarget;Ljava/util/function/Supplier;Ljava/util/OptionalInt;Ljava/util/OptionalDouble;ZZILjava/lang/Object;)Lcom/mojang/blaze3d/systems/RenderPass;
-      // 1a2: checkcast java/lang/AutoCloseable
-      // 1a5: astore 4
-      // 1a7: aconst_null
-      // 1a8: astore 5
-      // 1aa: nop
-      // 1ab: aload 4
-      // 1ad: checkcast com/mojang/blaze3d/systems/RenderPass
-      // 1b0: astore 6
-      // 1b2: bipush 0
-      // 1b3: istore 7
-      // 1b5: aload 6
-      // 1b7: astore 8
-      // 1b9: bipush 0
-      // 1ba: istore 9
-      // 1bc: invokestatic com/mojang/blaze3d/systems/RenderSystem.getScissorStateForRenderTypeDraws ()Lcom/mojang/blaze3d/systems/ScissorState;
-      // 1bf: dup
-      // 1c0: sipush -31860
-      // 1c3: sipush -4643
-      // 1c6: pop2
-      // 1c7: ldc_w "getScissorStateForRenderTypeDraws(...)"
-      // 1ca: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 1cd: astore 10
-      // 1cf: aload 10
-      // 1d1: invokevirtual com/mojang/blaze3d/systems/ScissorState.enabled ()Z
-      // 1d4: iload 3
-      // 1d5: ifeq 208
-      // 1d8: ifeq 202
-      // 1db: goto 1e2
-      // 1de: invokestatic me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1e1: athrow
-      // 1e2: aload 8
-      // 1e4: aload 10
-      // 1e6: invokevirtual com/mojang/blaze3d/systems/ScissorState.x ()I
-      // 1e9: aload 10
-      // 1eb: invokevirtual com/mojang/blaze3d/systems/ScissorState.y ()I
-      // 1ee: aload 10
-      // 1f0: invokevirtual com/mojang/blaze3d/systems/ScissorState.width ()I
-      // 1f3: aload 10
-      // 1f5: invokevirtual com/mojang/blaze3d/systems/ScissorState.height ()I
-      // 1f8: invokevirtual com/mojang/blaze3d/systems/RenderPass.enableScissor (IIII)V
-      // 1fb: goto 202
-      // 1fe: invokestatic me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 201: athrow
-      // 202: nop
-      // 203: aload 6
-      // 205: astore 8
-      // 207: bipush 0
-      // 208: istore 9
-      // 20a: aload 8
-      // 20c: invokestatic com/mojang/blaze3d/systems/RenderSystem.bindDefaultUniforms (Lcom/mojang/blaze3d/systems/RenderPass;)V
-      // 20f: aload 6
-      // 211: astore 8
-      // 213: aload 2
-      // 214: astore 9
-      // 216: bipush 0
-      // 217: istore 10
-      // 219: aload 8
-      // 21b: sipush -31865
-      // 21e: sipush 23641
-      // 221: pop2
-      // 222: ldc_w "DynamicTransforms"
-      // 225: aload 9
-      // 227: invokevirtual com/mojang/blaze3d/systems/RenderPass.setUniform (Ljava/lang/String;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;)V
-      // 22a: nop
-      // 22b: aload 0
-      // 22c: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 22f: checkcast java/lang/Iterable
-      // 232: astore 8
-      // 234: bipush 0
-      // 235: istore 9
-      // 237: aload 8
-      // 239: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-      // 23e: astore 10
-      // 240: aload 10
-      // 242: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 247: ifeq 394
-      // 24a: aload 10
-      // 24c: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 251: astore 11
-      // 253: aload 11
-      // 255: checkcast kotlin/Pair
-      // 258: astore 12
-      // 25a: bipush 0
-      // 25b: istore 13
-      // 25d: aload 12
-      // 25f: invokevirtual kotlin/Pair.component1 ()Ljava/lang/Object;
-      // 262: checkcast me/octo/client/IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl
-      // 265: astore 14
-      // 267: aload 12
-      // 269: invokevirtual kotlin/Pair.component2 ()Ljava/lang/Object;
-      // 26c: checkcast me/octo/client/lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII
-      // 26f: astore 15
-      // 271: aload 6
-      // 273: aload 14
-      // 275: invokevirtual me/octo/client/IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl.a ()Lcom/mojang/blaze3d/pipeline/RenderPipeline;
-      // 278: invokevirtual com/mojang/blaze3d/systems/RenderPass.setPipeline (Lcom/mojang/blaze3d/pipeline/RenderPipeline;)V
-      // 27b: aload 6
-      // 27d: astore 16
-      // 27f: aload 14
-      // 281: invokevirtual me/octo/client/IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl.c ()Ljava/util/Map;
-      // 284: astore 17
-      // 286: bipush 0
-      // 287: istore 18
-      // 289: aload 17
-      // 28b: astore 19
-      // 28d: bipush 0
-      // 28e: istore 20
-      // 290: iload 3
-      // 291: ifeq 396
-      // 294: aload 19
-      // 296: invokeinterface java/util/Map.entrySet ()Ljava/util/Set; 1
-      // 29b: invokeinterface java/util/Set.iterator ()Ljava/util/Iterator; 1
-      // 2a0: astore 21
-      // 2a2: aload 21
-      // 2a4: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 2a9: ifeq 2e1
-      // 2ac: aload 21
-      // 2ae: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 2b3: checkcast java/util/Map$Entry
-      // 2b6: astore 22
-      // 2b8: aload 22
-      // 2ba: astore 23
-      // 2bc: bipush 0
-      // 2bd: istore 24
-      // 2bf: aload 16
-      // 2c1: aload 23
-      // 2c3: invokeinterface java/util/Map$Entry.getKey ()Ljava/lang/Object; 1
-      // 2c8: checkcast java/lang/String
-      // 2cb: aload 23
-      // 2cd: invokeinterface java/util/Map$Entry.getValue ()Ljava/lang/Object; 1
-      // 2d2: checkcast com/mojang/blaze3d/buffers/GpuBufferSlice
-      // 2d5: invokevirtual com/mojang/blaze3d/systems/RenderPass.setUniform (Ljava/lang/String;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;)V
-      // 2d8: nop
-      // 2d9: iload 3
-      // 2da: ifeq 2f8
-      // 2dd: iload 3
-      // 2de: ifne 2a2
-      // 2e1: nop
-      // 2e2: nop
-      // 2e3: aload 6
-      // 2e5: astore 16
-      // 2e7: aload 14
-      // 2e9: invokevirtual me/octo/client/IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl.b ()Ljava/util/Map;
-      // 2ec: astore 17
-      // 2ee: bipush 0
-      // 2ef: istore 18
-      // 2f1: aload 17
-      // 2f3: astore 19
-      // 2f5: bipush 0
-      // 2f6: istore 20
-      // 2f8: aload 19
-      // 2fa: invokeinterface java/util/Map.entrySet ()Ljava/util/Set; 1
-      // 2ff: invokeinterface java/util/Set.iterator ()Ljava/util/Iterator; 1
-      // 304: astore 21
-      // 306: aload 21
-      // 308: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 30d: ifeq 382
-      // 310: aload 21
-      // 312: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 317: checkcast java/util/Map$Entry
-      // 31a: astore 22
-      // 31c: aload 22
-      // 31e: astore 23
-      // 320: bipush 0
-      // 321: istore 24
-      // 323: aload 16
-      // 325: astore 25
-      // 327: aload 23
-      // 329: invokeinterface java/util/Map$Entry.getKey ()Ljava/lang/Object; 1
-      // 32e: checkcast java/lang/String
-      // 331: astore 26
-      // 333: aload 23
-      // 335: invokeinterface java/util/Map$Entry.getValue ()Ljava/lang/Object; 1
-      // 33a: checkcast net/minecraft/client/renderer/texture/AbstractTexture
-      // 33d: astore 27
-      // 33f: bipush 0
-      // 340: istore 28
-      // 342: aload 25
-      // 344: aload 26
-      // 346: iload 3
-      // 347: ifeq 366
-      // 34a: aload 27
-      // 34c: iload 3
-      // 34d: ifeq 2d2
-      // 350: goto 357
-      // 353: invokestatic me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 356: athrow
-      // 357: dup
-      // 358: ifnull 365
-      // 35b: invokevirtual net/minecraft/client/renderer/texture/AbstractTexture.getTextureView ()Lcom/mojang/blaze3d/textures/GpuTextureView;
-      // 35e: goto 367
-      // 361: invokestatic me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 364: athrow
-      // 365: pop
-      // 366: aconst_null
-      // 367: aload 27
-      // 369: dup
-      // 36a: ifnull 377
-      // 36d: invokevirtual net/minecraft/client/renderer/texture/AbstractTexture.getSampler ()Lcom/mojang/blaze3d/textures/GpuSampler;
-      // 370: goto 379
-      // 373: invokestatic me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 376: athrow
-      // 377: pop
-      // 378: aconst_null
-      // 379: invokevirtual com/mojang/blaze3d/systems/RenderPass.bindTexture (Ljava/lang/String;Lcom/mojang/blaze3d/textures/GpuTextureView;Lcom/mojang/blaze3d/textures/GpuSampler;)V
-      // 37c: nop
-      // 37d: nop
-      // 37e: iload 3
-      // 37f: ifne 306
-      // 382: nop
-      // 383: nop
-      // 384: getstatic me/octo/client/lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 387: aload 6
-      // 389: aload 15
-      // 38b: invokevirtual me/octo/client/lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Lcom/mojang/blaze3d/systems/RenderPass;Lme/octo/client/lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII;)V
-      // 38e: nop
-      // 38f: nop
-      // 390: iload 3
-      // 391: ifne 240
-      // 394: nop
-      // 395: nop
-      // 396: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 399: astore 6
-      // 39b: aload 4
-      // 39d: aload 5
-      // 39f: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 3a2: goto 3ba
-      // 3a5: astore 7
-      // 3a7: aload 7
-      // 3a9: astore 5
-      // 3ab: aload 7
-      // 3ad: athrow
-      // 3ae: astore 7
-      // 3b0: aload 4
-      // 3b2: aload 5
-      // 3b4: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 3b7: aload 7
-      // 3b9: athrow
-      // 3ba: aload 0
-      // 3bb: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 3be: invokevirtual it/unimi/dsi/fastutil/objects/ObjectArrayList.clear ()V
-      // 3c1: aload 0
-      // 3c2: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lit/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
-      // 3c5: invokevirtual it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.clear ()V
-      // 3c8: aload 0
-      // 3c9: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 3cc: checkcast java/lang/Iterable
-      // 3cf: invokestatic me/octo/client/lIIllllIIIIIIIIlIllIllIIlIIIlIlIlIIIllIIlIlIIIIIIllllIIIllIllIIIlllIllIIllllllllIllll.a (Ljava/lang/Iterable;)V
-      // 3d2: aload 0
-      // 3d3: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 3d6: invokevirtual it/unimi/dsi/fastutil/objects/ObjectArrayList.clear ()V
-      // 3d9: goto 400
-      // 3dc: astore 4
-      // 3de: aload 0
-      // 3df: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 3e2: invokevirtual it/unimi/dsi/fastutil/objects/ObjectArrayList.clear ()V
-      // 3e5: aload 0
-      // 3e6: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lit/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
-      // 3e9: invokevirtual it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.clear ()V
-      // 3ec: aload 0
-      // 3ed: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 3f0: checkcast java/lang/Iterable
-      // 3f3: invokestatic me/octo/client/lIIllllIIIIIIIIlIllIllIIlIIIlIlIlIIIllIIlIlIIIIIIllllIIIllIllIIIlllIllIIllllllllIllll.a (Ljava/lang/Iterable;)V
-      // 3f6: aload 0
-      // 3f7: getfield me/octo/client/IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-      // 3fa: invokevirtual it/unimi/dsi/fastutil/objects/ObjectArrayList.clear ()V
-      // 3fd: aload 4
-      // 3ff: athrow
-      // 400: return
+   public final void a(@NotNull RenderTarget var1, @NotNull GpuBufferSlice var2) {
+      Intrinsics.checkNotNullParameter(var1, "renderTarget");
+      boolean var3 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
+      Intrinsics.checkNotNullParameter(var2, "dynamicTransforms");
+      try {
+         if (var3 && this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
+            return;
+         }
+
+         java.util.Iterator<?> var4 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.object2ObjectEntrySet().fastIterator();
+         Intrinsics.checkNotNullExpressionValue(var4, "fastIterator(...)");
+         while (var4.hasNext()) {
+            Map.Entry<?, ?> var8 = (Map.Entry<?, ?>)var4.next();
+            IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl var10 = (IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl)var8.getKey();
+            BufferBuilder var11 = (BufferBuilder)var8.getValue();
+            if (!var3) {
+               break;
+            }
+
+            MeshData var12 = var11.build();
+            if (var12 != null) {
+               Throwable var13 = null;
+               try {
+                  this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.add(kotlin.TuplesKt.to(var10,
+                     lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a(lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, var12, var10.a(), null, null, 6, null)));
+               } catch (Throwable var15) {
+                  var13 = var15;
+                  throw var15;
+               } finally {
+                  kotlin.jdk7.AutoCloseableKt.closeFinally(var12, var13);
+               }
+            }
+         }
+
+         this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.clear();
+         if (var3 && this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.isEmpty()) {
+            return;
+         }
+
+         Comparator<Pair<IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl, ?>> var5 = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+         Intrinsics.checkNotNullExpressionValue(var5, "PAIR_COMPARATOR");
+         kotlin.collections.CollectionsKt.sortWith(this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, var5);
+
+         RenderPass var6 = lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a(var1, IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI::a, null, null, false, true, 14, null);
+         Throwable var7 = null;
+         try {
+            ScissorState var8 = RenderSystem.getScissorStateForRenderTypeDraws();
+            Intrinsics.checkNotNullExpressionValue(var8, "getScissorStateForRenderTypeDraws(...)");
+            if (var8.enabled() && var3) {
+               var6.enableScissor(var8.x(), var8.y(), var8.width(), var8.height());
+            }
+
+            RenderSystem.bindDefaultUniforms(var6);
+            var6.setUniform("DynamicTransforms", var2);
+            for (Pair<IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl, lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII> var12 : this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) {
+               IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl var14 = var12.component1();
+               lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII var15 = var12.component2();
+               var6.setPipeline(var14.a());
+               Map<String, GpuBufferSlice> var17 = var14.c();
+               if (!var3) {
+                  break;
+               }
+
+               for (Map.Entry<String, GpuBufferSlice> var22 : var17.entrySet()) {
+                  var6.setUniform(var22.getKey(), var22.getValue());
+               }
+               for (Map.Entry<String, ? extends AbstractTexture> var23 : var14.b().entrySet()) {
+                  String var26 = var23.getKey();
+                  AbstractTexture var27 = var23.getValue();
+                  var6.bindTexture(var26, var27 == null ? null : var27.getTextureView(), var27 == null ? null : var27.getSampler());
+               }
+
+               lllIIlIlIIllIIIllIlIIIIIIlIIIIlllIllIlIlIIIlIIIIlIIIIIIIIIllIllIllIlIlllIIllIIllIlIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var6, var15);
+            }
+         } catch (Throwable var9) {
+            var7 = var9;
+            throw var9;
+         } finally {
+            kotlin.jdk7.AutoCloseableKt.closeFinally(var6, var7);
+         }
+      } finally {
+         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.clear();
+         this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.clear();
+         lIIllllIIIIIIIIlIllIllIIlIIIlIlIlIIIllIIlIlIIIIIIllllIIIllIllIIIlllIllIIllllllllIllll.a(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
+         this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.clear();
+      }
    }
 
    @JvmOverloads
@@ -579,7 +167,7 @@ public final class IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIl
       short var10001 = -31857;
       short var10002 = 14106;
       Intrinsics.checkNotNullParameter(var1, "renderTarget");
-      a(this, var1, null);
+      a(this, var1, null, 2, null);
    }
 
    private static final IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl a(RenderPipeline var0) {
@@ -720,14 +308,16 @@ public final class IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIl
                      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
                         (kotlin.jvm.internal.DefaultConstructorMarker) null
                      );
-                     IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = Comparator.<IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl>comparingInt(IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI::b)
-                        .thenComparingInt(IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI::c)
-                        .thenComparingInt(IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI::d)
-                        .thenComparingInt(IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI::e);
-                     IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = Comparator.comparing(
-                        (t) -> (IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl)((kotlin.Pair)t).getFirst(),
-                        IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                     );
+                     Function1<IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl, Integer> var7 = IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI::b;
+                     Function1<IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl, Integer> var8x = IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI::c;
+                     Function1<IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl, Integer> var9 = IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI::d;
+                     Function1<IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl, Integer> var10x = IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI::e;
+                     IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = Comparator.<IIIIIlIllIlIllIIIlllIlIlllIllIlIIllllllIlIIIlllllllIIllIlIlllllIlIlIIIIlIllIllIIlIlIl>comparingInt(var0x -> a(var7, var0x))
+                        .thenComparingInt(var0x -> b(var8x, var0x))
+                        .thenComparingInt(var0x -> c(var9, var0x))
+                        .thenComparingInt(var0x -> d(var10x, var0x));
+                     KProperty1 var11x = IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIlIIlIIllIIIllIlIIlIIlIllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+                     IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = Comparator.comparing(var0x -> a(var11x, var0x), IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI);
                      break pxClinit;
                   }
 
@@ -1050,9 +640,6 @@ public final class IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIl
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
       public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
          this();
       }
@@ -1066,5 +653,395 @@ public final class IIlIIlIlIlllIIIlIIllllIlllIlIIlIlIIIlIllIIlIlIllIlIlllIllIlIl
          p2 = me.octo.client.lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a((org.joml.Matrix4fc) null, (me.octo.client.llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll) null, 3, (java.lang.Object) null);
       }
       p0.a(p1, p2);
+   }
+
+   static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
+      extends kotlin.jvm.internal.PropertyReference1Impl {
+      public static IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      private static String[] a;
+      private static String[] b;
+
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI() {
+         short var10002 = 17344;
+         short var10003 = 19887;
+         var10003 = 17345;
+         short var10004 = -5362;
+         super(Pair.class, "first", "getFirst()Ljava/lang/Object;", 0);
+      }
+
+      @Override
+      public Object get(Object var1) {
+         return ((Pair)var1).getFirst();
+      }
+
+      // $VF: Irreducible bytecode was duplicated to produce valid code
+      static {
+         String[] var5 = new String[2];
+         int var3 = 0;
+         String var2 = "\u00b3^\u00e5c\u008e\u001c\u0005\u001e\u0014\u00d3kg`\u00c4v\u00000\u001cC\u00e8$\u00c5\u00ee\u008c(Z\u00b3\u00ef\u0091z\u00e6q\u0080 ";
+         int var4 = "\u00b3^\u00e5c\u008e\u001c\u0005\u001e\u0014\u00d3kg`\u00c4v\u00000\u001cC\u00e8$\u00c5\u00ee\u008c(Z\u00b3\u00ef\u0091z\u00e6q\u0080 "
+            .length();
+         char var1 = 5;
+         int var0 = -1;
+
+         while (true) {
+            char[] var10002;
+            label38: {
+               char[] var10003 = var2.substring(++var0, var0 + var1).toCharArray();
+               int var10004 = var10003.length;
+               int var6 = 0;
+               byte var13 = 89;
+               var10002 = var10003;
+               int var8 = var10004;
+               byte var16;
+               char[] var10005;
+               int var10006;
+               if (var10004 <= 1) {
+                  var10005 = var10003;
+                  var16 = 89;
+                  var10006 = var6;
+               } else {
+                  var13 = 89;
+                  var8 = var10004;
+                  if (var10004 <= var6) {
+                     break label38;
+                  }
+
+                  var10005 = var10003;
+                  var16 = 89;
+                  var10006 = var6;
+               }
+
+               while (true) {
+                  var10005[var10006] = (char)(var10005[var10006] ^ var16 ^ switch (var6 % 7) {
+                     case 0 -> 89;
+                     case 1 -> 29;
+                     case 2 -> 18;
+                     case 3 -> 78;
+                     case 4 -> 74;
+                     case 5 -> 90;
+                     default -> 1;
+                  });
+                  var6++;
+                  if (var13 == 0) {
+                     var10006 = var13;
+                     var10005 = var10002;
+                     var16 = var13;
+                  } else {
+                     if (var8 <= var6) {
+                        break;
+                     }
+
+                     var10005 = var10002;
+                     var16 = var13;
+                     var10006 = var6;
+                  }
+               }
+            }
+
+            String var15 = new String(var10002).intern();
+            byte var10 = -1;
+            var5[var3++] = var15;
+            if ((var0 += var1) >= var4) {
+               a = var5;
+               b = new String[2];
+               IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI();
+               break;
+            }
+
+            var1 = var2.charAt(var0);
+         }
+      }
+
+      private static String a(int var0, int var1) {
+         int var2 = (var0 ^ 17344) & 65535;
+         if (b[var2] == null) {
+            char[] var3 = a[var2].toCharArray();
+
+            short var4 = switch (var3[0] & 0xFF) {
+               case 0 -> 200;
+               case 1 -> 44;
+               case 2 -> 162;
+               case 3 -> 56;
+               case 4 -> 64;
+               case 5 -> 172;
+               case 6 -> 53;
+               case 7 -> 3;
+               case 8 -> 209;
+               case 9 -> 20;
+               case 10 -> 57;
+               case 11 -> 230;
+               case 12 -> 47;
+               case 13 -> 92;
+               case 14 -> 217;
+               case 15 -> 178;
+               case 16 -> 110;
+               case 17 -> 121;
+               case 18 -> 129;
+               case 19 -> 18;
+               case 20 -> 245;
+               case 21 -> 195;
+               case 22 -> 145;
+               case 23 -> 100;
+               case 24 -> 171;
+               case 25 -> 252;
+               case 26 -> 9;
+               case 27 -> 163;
+               case 28 -> 87;
+               case 29 -> 24;
+               case 30 -> 247;
+               case 31 -> 31;
+               case 32 -> 137;
+               case 33 -> 95;
+               case 34 -> 127;
+               case 35 -> 63;
+               case 36 -> 41;
+               case 37 -> 65;
+               case 38 -> 179;
+               case 39 -> 80;
+               case 40 -> 156;
+               case 41 -> 8;
+               case 42 -> 124;
+               case 43 -> 173;
+               case 44 -> 43;
+               case 45 -> 205;
+               case 46 -> 1;
+               case 47 -> 187;
+               case 48 -> 48;
+               case 49 -> 14;
+               case 50 -> 146;
+               case 51 -> 211;
+               case 52 -> 67;
+               case 53 -> 212;
+               case 54 -> 115;
+               case 55 -> 30;
+               case 56 -> 102;
+               case 57 -> 192;
+               case 58 -> 242;
+               case 59 -> 49;
+               case 60 -> 97;
+               case 61 -> 176;
+               case 62 -> 107;
+               case 63 -> 77;
+               case 64 -> 36;
+               case 65 -> 123;
+               case 66 -> 68;
+               case 67 -> 223;
+               case 68 -> 5;
+               case 69 -> 93;
+               case 70 -> 133;
+               case 71 -> 55;
+               case 72 -> 188;
+               case 73 -> 21;
+               case 74 -> 114;
+               case 75 -> 10;
+               case 76 -> 246;
+               case 77 -> 73;
+               case 78 -> 117;
+               case 79 -> 4;
+               case 80 -> 29;
+               case 81 -> 193;
+               case 82 -> 128;
+               case 83 -> 60;
+               case 84 -> 122;
+               case 85 -> 214;
+               case 86 -> 70;
+               case 87 -> 61;
+               case 88 -> 51;
+               case 89 -> 222;
+               case 90 -> 139;
+               case 91 -> 54;
+               case 92 -> 147;
+               case 93 -> 88;
+               case 94 -> 184;
+               case 95 -> 135;
+               case 96 -> 72;
+               case 97 -> 91;
+               case 98 -> 153;
+               case 99 -> 0;
+               case 100 -> 59;
+               case 101 -> 231;
+               case 102 -> 141;
+               case 103 -> 234;
+               case 104 -> 226;
+               case 105 -> 134;
+               case 106 -> 79;
+               case 107 -> 238;
+               case 108 -> 78;
+               case 109 -> 185;
+               case 110 -> 237;
+               case 111 -> 208;
+               case 112 -> 248;
+               case 113 -> 106;
+               case 114 -> 175;
+               case 115 -> 157;
+               case 116 -> 170;
+               case 117 -> 151;
+               case 118 -> 143;
+               case 119 -> 196;
+               case 120 -> 37;
+               case 121 -> 98;
+               case 122 -> 206;
+               case 123 -> 251;
+               case 124 -> 101;
+               case 125 -> 2;
+               case 126 -> 186;
+               case 127 -> 213;
+               case 128 -> 215;
+               case 129 -> 111;
+               case 130 -> 15;
+               case 131 -> 113;
+               case 132 -> 83;
+               case 133 -> 169;
+               case 134 -> 207;
+               case 135 -> 250;
+               case 136 -> 25;
+               case 137 -> 35;
+               case 138 -> 161;
+               case 139 -> 86;
+               case 140 -> 34;
+               case 141 -> 225;
+               case 142 -> 17;
+               case 143 -> 159;
+               case 144 -> 42;
+               case 145 -> 168;
+               case 146 -> 155;
+               case 147 -> 204;
+               case 148 -> 183;
+               case 149 -> 152;
+               case 150 -> 84;
+               case 151 -> 69;
+               case 152 -> 210;
+               case 153 -> 229;
+               case 154 -> 219;
+               case 155 -> 255;
+               case 156 -> 28;
+               case 157 -> 45;
+               case 158 -> 221;
+               case 159 -> 131;
+               case 160 -> 144;
+               case 161 -> 177;
+               case 162 -> 62;
+               case 163 -> 89;
+               case 164 -> 46;
+               case 165 -> 233;
+               case 166 -> 244;
+               case 167 -> 112;
+               case 168 -> 241;
+               case 169 -> 201;
+               case 170 -> 138;
+               case 171 -> 154;
+               case 172 -> 99;
+               case 173 -> 81;
+               case 174 -> 94;
+               case 175 -> 109;
+               case 176 -> 119;
+               case 177 -> 240;
+               case 178 -> 189;
+               case 179 -> 218;
+               case 180 -> 50;
+               case 181 -> 182;
+               case 182 -> 33;
+               case 183 -> 7;
+               case 184 -> 27;
+               case 185 -> 116;
+               case 186 -> 224;
+               case 187 -> 194;
+               case 188 -> 108;
+               case 189 -> 103;
+               case 190 -> 82;
+               case 191 -> 160;
+               case 192 -> 71;
+               case 193 -> 249;
+               case 194 -> 120;
+               case 195 -> 165;
+               case 196 -> 254;
+               case 197 -> 136;
+               case 198 -> 253;
+               case 199 -> 228;
+               case 200 -> 85;
+               case 201 -> 22;
+               case 202 -> 11;
+               case 203 -> 142;
+               case 204 -> 235;
+               case 205 -> 243;
+               case 206 -> 105;
+               case 207 -> 23;
+               case 208 -> 198;
+               case 209 -> 191;
+               case 210 -> 40;
+               case 211 -> 104;
+               case 212 -> 236;
+               case 213 -> 202;
+               case 214 -> 26;
+               case 215 -> 75;
+               case 216 -> 166;
+               case 217 -> 125;
+               case 218 -> 149;
+               case 219 -> 190;
+               case 220 -> 150;
+               case 221 -> 96;
+               case 222 -> 197;
+               case 223 -> 216;
+               case 224 -> 16;
+               case 225 -> 32;
+               case 226 -> 203;
+               case 227 -> 6;
+               case 228 -> 39;
+               case 229 -> 164;
+               case 230 -> 148;
+               case 231 -> 19;
+               case 232 -> 66;
+               case 233 -> 227;
+               case 234 -> 199;
+               case 235 -> 180;
+               case 236 -> 76;
+               case 237 -> 12;
+               case 238 -> 58;
+               case 239 -> 232;
+               case 240 -> 181;
+               case 241 -> 74;
+               case 242 -> 13;
+               case 243 -> 38;
+               case 244 -> 174;
+               case 245 -> 132;
+               case 246 -> 140;
+               case 247 -> 158;
+               case 248 -> 220;
+               case 249 -> 118;
+               case 250 -> 130;
+               case 251 -> 239;
+               case 252 -> 90;
+               case 253 -> 126;
+               case 254 -> 167;
+               default -> 52;
+            };
+            int var5 = (var1 & 0xFF) - var4;
+            if (var5 < 0) {
+               var5 += 256;
+            }
+
+            int var6 = ((var1 & 65535) >>> 8) - var4;
+            if (var6 < 0) {
+               var6 += 256;
+            }
+
+            for (int var7 = 0; var7 < var3.length; var7++) {
+               int var8 = var7 % 2;
+               char var10002 = var3[var7];
+               if (var8 == 0) {
+                  var3[var7] = (char)(var10002 ^ var5);
+                  var5 = ((var5 >>> 3 | var5 << 5) ^ var3[var7]) & 0xFF;
+               } else {
+                  var3[var7] = (char)(var10002 ^ var6);
+                  var6 = ((var6 >>> 3 | var6 << 5) ^ var3[var7]) & 0xFF;
+               }
+            }
+
+            b[var2] = new String(var3).intern();
+         }
+
+         return b[var2];
+      }
    }
 }

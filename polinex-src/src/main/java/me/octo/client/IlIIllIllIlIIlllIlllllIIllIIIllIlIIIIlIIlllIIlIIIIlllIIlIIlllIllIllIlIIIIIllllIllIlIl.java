@@ -225,9 +225,20 @@ public final class IlIIllIllIlIIlllIlllllIIllIIIllIlIIIIlIIlllIIlIIIIlllIIlIIlll
       }
    }
 
-  // PX-FIX synth restored from jar bytecode
-  // PX-FIX synth restored from jar bytecode: Kotlin default-argument bridge
-  public void a(me.octo.client.IlIIllIllIlIIlllIlllllIIllIIIllIlIIIIlIIlllIIlIIIIlllIIlIIlllIllIllIlIIIIIllllIllIlIl p0, boolean p1, boolean p2, boolean p3, int p4, java.lang.Object p5) {
-    p0.a(p1, p2, p3);
-  }
+   public static void a(me.octo.client.IlIIllIllIlIIlllIlllllIIllIIIllIlIIIIlIIlllIIlIIIIlllIIlIIlllIllIllIlIIIIIllllIllIlIl p0, boolean p1, boolean p2, boolean p3, int p4, java.lang.Object p5) {
+      if (lIllIIIlllIllllIIlIlllIIIlIlllllIIllIIlIIIlIllIIlIlIIlllIlllIIllllllIIllllIIIllllIlII.x()) {
+         p3 = (p4 & 1) != 0;
+      } else {
+         if ((p4 & 1) != 0) {
+            p1 = false;
+         }
+         if ((p4 & 2) != 0) {
+            p2 = false;
+         }
+         if ((p4 & 4) != 0) {
+            p3 = true;
+         }
+      }
+      p0.a(p1, p2, p3);
+   }
 }

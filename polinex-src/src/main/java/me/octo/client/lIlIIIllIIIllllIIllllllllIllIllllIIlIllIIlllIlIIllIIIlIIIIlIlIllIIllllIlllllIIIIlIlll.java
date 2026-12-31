@@ -27,104 +27,44 @@ public final class lIlIIIllIIIllllIIllllllllIllIllllIIlIllIIlllIlIIllIIIlIIIIlIl
    }
 
    public final boolean a(@NotNull Vec3 var1, boolean var2, double var3) {
-      int[] var10000 = IIIIIIIIlIlIIIllIlllIIIIlIIIIllIIllIlIIlIIllIlIlIllIIIllIlllIllIlIIlllIIIlIIIIIlllIIl.d();
-      int var10002 = 28625;
-      short var10003 = 4462;
+      int[] var5 = IIIIIIIIlIlIIIllIlllIIIIlIIIIllIIllIlIIlIIllIlIlIllIIIllIlllIllIlIIlllIIIlIIIIIlllIIl.d();
       Intrinsics.checkNotNullParameter(var1, "to");
-      int[] var5 = var10000;
       me.octo.client.utils.lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI var9 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       if (var5 != null) {
-         if (((java.util.function.Supplier<Boolean>)(() -> { this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.a(100); return false; })).get()) {
+         if (var9.a((Number)100)) {
             this.a();
          }
-
          var9 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       }
 
-      double var6;
-      label53: {
-         label57: {
-            var9.f();
-            me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.b(
-               me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
-               this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-               var1,
-               true,
-               0.0);
-            short var10001 = 28630;
-            short var15 = 3450;
-            me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .a("sprint", true);
-            me.octo.client.utils.player.lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl var10 = me.octo.client.utils.player.lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-            Vec3 var13 = var1.add(
-               0.0, me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.x(), 0.0
-            );
-            var10003 = 28628;
-            short var10004 = -27699;
-            Intrinsics.checkNotNullExpressionValue(var13, "add(...)");
-            me.octo.client.utils.player.lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl.a(
-               var10, var13, true, 0.0F);
-            var6 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .b(var1, false);
-            var10001 = 28631;
-            var15 = -13611;
-            var10002 =(( var2) ? 1 : 0);
-            if (var5 != null) {
-               if (var2) {
-                  break label57;
-               }
+      var9.f();
+      me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.b(
+         me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, var1, true, 0.0, 8, null
+      );
+      me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sprint", true);
+      me.octo.client.utils.player.lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl var10 = me.octo.client.utils.player.lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      Vec3 var13 = var1.add(0.0, me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.x(), 0.0);
+      Intrinsics.checkNotNullExpressionValue(var13, "add(...)");
+      me.octo.client.utils.player.lIIlllIlIlllllIlIIlIllIlIllIIlllIlIllIllIIIllllllIIIlIlllIlIllIllIllllIllIlIlIlIlIIIl.a(var10, var13, true, 0.0F, 4, null);
 
-               double var19;
-               var10002 = (var19 = var6 - 4.0) == 0.0 ? 0 : (var19 < 0.0 ? -1 : 1);
-            }
+      double var6 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var1, false);
+      me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(
+         "sneak", var5 == null ? var2 : var2 && var6 < 4.0 && !me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.x()
+      );
 
-            if (var5 != null) {
-               if (var10002 >= 0) {
-                  break label57;
-               }
-
-               var10002 = ((me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .x()) ? 1 : 0);
-            }
-
-            if (var5 == null) {
-               break label53;
-            }
-
-            if (var10002 == 0) {
-               var10002 = 1;
-               break label53;
-            }
-         }
-
-         var10002 = 0;
+      if (var5 == null) {
+         return var6 != var3;
       }
-
-      me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-         .a("sneak", (var10002 != 0));
-      double var20;
-      int var11 = (var20 = var6 - var3) == 0.0 ? 0 : (var20 < 0.0 ? -1 : 1);
-      if (var5 != null) {
-         var11 = var11 < 0 ? 1 : 0;
+      if (var6 < var3) {
+         this.a();
+         return true;
       }
-
-      int var8 = var11;
-      int var12 = var8;
-      if (var5 != null) {
-         if (var8 != 0) {
-            this.a();
-            return true;
-         }
-
-         var12 = 0;
-      }
-
-      return (var12 != 0);
+      return false;
    }
 
    private final void a() {
       LocalPlayer var10001 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.player;
-      Intrinsics.checkNotNull(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.player);
+      Intrinsics.checkNotNull(var10001);
       this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(
          var10001
       );
@@ -527,7 +467,13 @@ while (true) {
 
   // PX-FIX synth restored from jar bytecode
   public static boolean a(me.octo.client.lIlIIIllIIIllllIIllllllllIllIllllIIlIllIIlllIlIIllIIIlIIIIlIlIllIIllllIlllllIIIIlIlll p0, net.minecraft.world.phys.Vec3 p1, boolean p2, double p3, int p4, java.lang.Object p5) {
-    if ((p4 & 2) != 0) { p2 = false; }
+    int[] var7 = IIIIIIIIlIlIIIllIlllIIIIlIIIIllIIllIlIIlIIllIlIlIllIIIllIlllIllIlIIlllIIIlIIIIIlllIIl.d();
+    int var8 = p4 & 2;
+    if (var7 == null) {
+      // ireturn narrows the remaining mask to bit zero for a boolean method.
+      return (var8 & 1) != 0;
+    }
+    if (var8 != 0) { p2 = false; }
     if ((p4 & 4) != 0) { p3 = 2.0; }
     return p0.a(p1, p2, p3);
   }

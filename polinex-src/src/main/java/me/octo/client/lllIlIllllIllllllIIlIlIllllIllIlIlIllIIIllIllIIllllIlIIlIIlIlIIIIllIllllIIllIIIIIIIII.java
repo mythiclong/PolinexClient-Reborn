@@ -161,7 +161,7 @@ public final class lllIlIllllIllllllIIlIlIllllIllIlIlIllIIIllIllIIllllIlIIlIIlIl
                         break label58;
                      }
 
-                     if (!((java.util.function.Supplier<Boolean>)(() -> { this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.a(2000); return false; })).get()) {
+                     if (!((me.octo.client.utils.lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI)var18).a(Integer.valueOf(2000))) {
                         return;
                      }
                   }

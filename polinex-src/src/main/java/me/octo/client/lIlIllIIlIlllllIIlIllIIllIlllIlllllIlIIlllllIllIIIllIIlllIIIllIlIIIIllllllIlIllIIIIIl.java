@@ -106,7 +106,7 @@ public final class lIlIllIIlIlllllIIlIllIIllIlllIlllllIlIIlllllIllIIIllIIlllIIIl
       short var10001 = -8248;
       String var5 = "Polinex Failsafe Active";
       float var6 = 32.0F;
-      float var7 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var5, var6, null);
+      float var7 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var5, var6, null, 4, null);
       int var8 = IllIIIllIIllllIIllIlIllllIlIlIllIlllllIlIIllIIIllIIlIlIIlllIllllIIlIlIlIIllIIIlllIIll.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI
          .a()
          .z()
@@ -128,7 +128,7 @@ public final class lIlIllIIlIlllllIIlIllIIllIlllIlllllIlIIlllllIllIIIllIIlllIIIl
       short var10003 = -1861;
       String var10 = "Press [ " + var9 + " ] to end";
       float var11 = 16.0F;
-      float var12 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var10, var11, null);
+      float var12 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var10, var11, null, 4, null);
       float var13 = Math.max(var7, var12) + 40.0F;
       float var14 = 100.0F;
       float var15 = (var3 - var13) / 2.0F;
@@ -150,7 +150,7 @@ public final class lIlIllIIlIlllllIIlIllIIllIlllIlllllIlIIlllllIllIIIllIIlllIIIl
          var6,
          me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI
             .o(),
-         null);
+         null, 32, null);
       float var19 = var15 + (var13 - var12) / 2.0F;
       float var20 = var16 + 65.0F;
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
@@ -160,7 +160,7 @@ public final class lIlIllIIlIlllllIIlIllIIllIlllIlllllIlIIlllllIllIIIllIIlllIIIl
          var11,
          me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI
             .o(),
-         null);
+         null, 32, null);
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code

@@ -25,7 +25,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
    }
 
    @NotNull
-   public static IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.PXEvMid lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+   public static IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
    @NotNull
    private final IIlIlllllllIIIIlllIIlIIllIllIIlIIIlIIllIIlllIIIllIlIIlIIllIlIIIIlIlllIIllllIlIllIllIl IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
    private boolean lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
@@ -43,22 +43,22 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
    @Nullable
    private static IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
    @NotNull
-   private static HashMap<String, IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
-   private static float llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI;
-   private static float IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
-   private static int IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl;
-   private static int IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll;
-   private static int IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl;
-   private static int llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI;
-   private static int IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll;
-   private static int lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll;
-   private static float llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl;
-   private static float lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll;
-   private static int IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll;
-   private static long IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII;
-   private static int IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll;
-   private static int llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI;
-   private static int lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII;
+   private static HashMap<String, IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
+   private static float llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = 250.0F;
+   private static float IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = 18.0F;
+   private static int IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = 22;
+   private static int IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll = 3;
+   private static int IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl = 24;
+   private static int llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI = 150;
+   private static int IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll = 220;
+   private static int lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = 16;
+   private static float llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl = 5.0F;
+   private static float lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll = 26.0F;
+   private static int IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = 22;
+   private static long IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = 530L;
+   private static int IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll = 8;
+   private static int llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI = 5;
+   private static int lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII = 5;
    private static String[] IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll;
    private static String[] g;
    private static String[] h;
@@ -241,11 +241,11 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       Object var9 = null; // PX-FIX
       String[] var1 = x();
       if (var1 != null) {
-         IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var10000 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.get(
+         IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var10000 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.get(
             this.f()
          );
          if (var10000 != null) {
-            IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var2;
+            IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var2;
             label45: {
                var2 = var10000;
                float var3 = (float)(System.currentTimeMillis() - var2.b());
@@ -298,7 +298,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
    private final void p() {
       String[] var1;
       long var3;
-      IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var5;
+      IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var5;
       label24: {
          String var2 = this.f();
          String[] var10000 = x();
@@ -312,7 +312,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
 
             IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.put(
                var2,
-               new IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
+               new IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
                   true, var3, 0.0F
                )
             );
@@ -338,11 +338,11 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       float var11 = 0; // PX-FIX
       String[] var2 = x();
       if (var2 != null) {
-         IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var10000 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.get(
+         IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var10000 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.get(
             this.f()
          );
          if (var10000 != null) {
-            IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var3;
+            IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var3;
             float var4;
             label33: {
                var3 = var10000;
@@ -406,7 +406,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          var11 = this.a(var8);
          String var12 = this.f();
          if (var6 != null) {
-            IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var26 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.get(
+            IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var26 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.get(
                var12
             );
             if (var26 != null) {
@@ -418,29 +418,12 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          var27 = 0;
       }
 
-      byte var13 = (byte)var27;
-      float var32;
-      var27 = (byte)((var32 = ((byte)((var7 - 0.01F != 0.0) ? 1 : 0))) == (byte)((0.0F != 0) ? 0 : (var32 < 0.0F ? -1 : 1)) ? 1 : 0);
-      label52:
-      if (var6 != null) {
-         if (var27 <= 0) {
-            var27 = var13;
-            if (var6 == null) {
-               break label52;
-            }
-
-            if (var13 == 0) {
-               var27 =(byte)( var10);
-               break label52;
-            }
-         }
-
-         var27 =(byte)( (int)me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.c(
-            (float)var10, (float)var11, var7
-         ));
+      int var14;
+      if (var6 == null) {
+         var14 = var7 > 0.01F ? 1 : var7 == 0.01F ? 0 : -1;
+      } else {
+         var14 = var7 > 0.01F || var27 != 0 ? (int)me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.c((float)var10, (float)var11, var7) : var10;
       }
-
-      int var14 = var27;
       int var15 = (int)var2.e() - 14;
       int var16 = var15 - var14;
       int var17 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.a(var1, (int)var2.c(), var3, var16 - 15);
@@ -456,16 +439,21 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          var23 = this.q();
       }
 
-      if (var7 > 0.01F) {
-         llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl var24 = this.a(
-            var1, var2, var16, var18, var14, var8, var19, var7, var4, var5
-         );
-         if (var24 != null) {
-            var23 = var24;
+      int var25;
+      if (var6 == null) {
+         var25 = var7 > 0.01F ? 1 : var7 == 0.01F ? 0 : -1;
+      } else {
+         if (var7 > 0.01F) {
+            llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl var24 = this.a(
+               var1, var2, var16, var18, var14, var8, var19, var7, var4, var5
+            );
+            if (var24 != null) {
+               var23 = var24;
+            }
          }
-      }
 
-      int var25 = var7 > 0.0F ? (int)((float)(var18 - 15) + var21 + 15.0F) : var17;
+         var25 = var7 > 0.0F ? (int)((float)(var18 - 15) + var21 + 15.0F) : var17;
+      }
       return new lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll(
          var25, (IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII)var23
       );
@@ -492,7 +480,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .ah(),
                var9 * 0.55F,
-               4.0F);
+               4.0F, 0, 256, null);
          }
 
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
@@ -620,7 +608,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       if (var7 != null) {
          if (var8) {
             float var10;
-            int var11 = (var10 = var2 - (var6.d() + 5)) == 0.0F ? 0 : (var10 < 0.0F ? -1 : 1);
+            int var11 = (var10 = var2 - (var6.d() + 5)) == 0.0F ? 0 : (var10 > 0.0F ? 1 : -1);
             if (var7 == null) {
                return (var11 != 0);
             }
@@ -649,91 +637,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       final float var3 = this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
       final float var4 = this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
       final float var5 = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
-      return new llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl() {
-         private static String b;
-
-         @Override
-         public void e() {
-            IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.p();
-            float var1x = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a(var5, 30.0F, var1, var2, var3, var4)
-               + 6.0F;
-            me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
-               me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-               b
-                  + IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                     .Z(),
-               var1,
-               var2,
-               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .ah()
-                  .a(140),
-               var1x,
-               0L);
-         }
-
-         // $VF: Irreducible bytecode was duplicated to produce valid code
-         static {
-            pxClinit: {
-            char[] var10003 = "CSC%{*2".toCharArray();
-            int var10004 = var10003.length;
-            int var0 = 0;
-            byte var6 = 120;
-            char[] var10002 = var10003;
-            int var1x = var10004;
-            byte var10;
-            char[] var10005;
-            int var10006;
-            if (var10004 <= 1) {
-               var10005 = var10003;
-               var10 = 120;
-               var10006 = var0;
-            } else {
-               var6 = 120;
-               var1x = var10004;
-               if (var10004 <= var0) {
-                  String var9 = new String(var10003).intern();
-                  byte var4x = -1;
-                  b = var9;
-                  break pxClinit;
-               }
-
-               var10005 = var10003;
-               var10 = 120;
-               var10006 = var0;
-            }
-
-            while (true) {
-               var10005[var10006] = (char)(var10005[var10006] ^ var10 ^ switch (var0 % 7) {
-                  case 0 -> 75;
-                  case 1 -> 89;
-                  case 2 -> 94;
-                  case 3 -> 46;
-                  case 4 -> 102;
-                  case 5 -> 38;
-                  default -> 112;
-               });
-               var0++;
-               if (var6 == 0) {
-                  var10006 = var6;
-                  var10005 = var10002;
-                  var10 = var6;
-               } else {
-                  if (var1x <= var0) {
-                     String var8 = new String(var10002).intern();
-                     byte var3x = -1;
-                     b = var8;
-                     break pxClinit;
-                  }
-
-                  var10005 = var10002;
-                  var10 = var6;
-                  var10006 = var0;
-               }
-            }
-            }
-         }
-      };
+      return new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var5, var1, var2, var3, var4);
    }
 
    private final llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl a(
@@ -800,7 +704,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          short var10001 = 19074;
          short var10002 = -3274;
          var26 = this.a(
-            "Load", var3, var14, var5, var7, var8, var9, var10, var2, null
+            "Load", var3, var14, var5, var7, var8, var9, var10, var2, () -> a(this)
          );
       }
 
@@ -824,7 +728,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
             var9,
             var10,
             var2,
-            null
+            () -> b(this)
          );
       }
 
@@ -877,7 +781,6 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll var9
    ) {
       me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var30 = null; // PX-FIX
-      Object var28 = null; // PX-FIX
       String[] var10000 = x();
       String var11 = this.a(var1);
       String[] var10 = var10000;
@@ -885,7 +788,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       float var27 = var12;
       float var10001 = 0.02F;
       if (var10 != null) {
-         if (var12 <= 0.02F) {
+         if (!(var12 > 0.02F)) {
             return null;
          }
 
@@ -897,38 +800,12 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       int var14;
       int var16;
       int var17;
-      label77: {
-         label81: {
-            var13 = var27 + var10001;
-            var14 = var4 + (int)((1.0F - var12) * 5.0F);
-            var16 = var3 - 8 + 5;
-            var17 = var5 + 16 - 10;
-            var28 = this.a(var7, var8, var16, var14 - 2, var16 + var17, var14 + 22);
-            if (var10 != null) {
-               if ((me.octo.client.PxTruth.truth(var28))) {
-                  break label81;
-               }
-
-               float var35;
-               var28 = (var35 = var6 - 0.8F) == 0.0F ? 0 : (var35 < 0.0F ? -1 : 1);
-            }
-
-            if (var10 == null) {
-               break label77;
-            }
-
-            if ((me.octo.client.PxTruth.truth(var28))) {
-               var28 = 1;
-               break label77;
-            }
-         }
-
-         var28 = 0;
-      }
-
-      int var18;
+      var13 = var27 + var10001;
+      var14 = var4 + (int)((1.0F - var12) * 5.0F);
+      var16 = var3 - 8 + 5;
+      var17 = var5 + 16 - 10;
+      int var18 = this.a(var7, var8, var16, var14 - 2, var16 + var17, var14 + 22) && (var10 == null || var6 > 0.8F) ? 1 : 0;
       label66: {
-         var18 =((Integer)( var28));
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .b(var12);
@@ -983,7 +860,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          }
 
          float var36;
-         var32 = (var36 = var8 - (var9.d() + 5)) == 0.0F ? 0 : (var36 < 0.0F ? -1 : 1);
+         var32 = (var36 = var8 - (var9.d() + 5)) == 0.0F ? 0 : (var36 > 0.0F ? 1 : -1);
       }
 
       if (var10 != null) {
@@ -1002,95 +879,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       final float var24 = var14 - 2;
       final float var25 = var17;
       final float var26 = 22.0F;
-      return new llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl() {
-         private static String b;
-
-         @Override
-         public void e() {
-            IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-               .e(var1);
-            float var1x = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a(var25, var26, var20, var21, var23, var24)
-               + 4.0F;
-            me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .a(
-                  b
-                     + IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                        .Z()
-                     + ":"
-                     + var2,
-                  var20,
-                  var21,
-                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .ah()
-                     .a(170),
-                  var1x,
-                  420L
-               );
-         }
-
-         // $VF: Irreducible bytecode was duplicated to produce valid code
-         static {
-            pxClinit: {
-            char[] var10003 = "Nb\nFplcJu\u0002\u000f".toCharArray();
-            int var10004 = var10003.length;
-            int var0 = 0;
-            byte var6x = 75;
-            char[] var10002 = var10003;
-            int var1x = var10004;
-            byte var10x;
-            char[] var10005;
-            int var10006;
-            if (var10004 <= 1) {
-               var10005 = var10003;
-               var10x = 75;
-               var10006 = var0;
-            } else {
-               var6x = 75;
-               var1x = var10004;
-               if (var10004 <= var0) {
-                  String var9x = new String(var10003).intern();
-                  byte var4x = -1;
-                  b = var9x;
-                  break pxClinit;
-               }
-
-               var10005 = var10003;
-               var10x = 75;
-               var10006 = var0;
-            }
-
-            while (true) {
-               var10005[var10006] = (char)(var10005[var10006] ^ var10x ^ switch (var0 % 7) {
-                  case 0 -> 117;
-                  case 1 -> 91;
-                  case 2 -> 36;
-                  case 3 -> 126;
-                  case 4 -> 94;
-                  case 5 -> 83;
-                  default -> 65;
-               });
-               var0++;
-               if (var6x == 0) {
-                  var10006 = var6x;
-                  var10005 = var10002;
-                  var10x = var6x;
-               } else {
-                  if (var1x <= var0) {
-                     String var8x = new String(var10002).intern();
-                     byte var3x = -1;
-                     b = var8x;
-                     break pxClinit;
-                  }
-
-                  var10005 = var10002;
-                  var10x = var6x;
-                  var10006 = var0;
-               }
-            }
-            }
-         }
-      };
+      return new IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI(this, var1, var25, var26, var20, var21, var23, var24, var2);
    }
 
    private final llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl a(
@@ -1103,14 +892,13 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       int var7,
       llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll var8
    ) {
-      Object var18 = null; // PX-FIX
       String[] var10000 = x();
       float var10 = this.a(var4);
       String[] var9 = var10000;
       float var17 = var10;
       float var10001 = 0.02F;
       if (var9 != null) {
-         if (var10 <= 0.02F) {
+         if (!(var10 > 0.02F)) {
             return null;
          }
 
@@ -1122,46 +910,13 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       int var12;
       int var14;
       int var15;
-      label68: {
-         label72: {
-            var11 = var17 + var10001;
-            var12 = var2 + (int)((1.0F - var10) * 5.0F) + 2;
-            var14 = var1 - 8 + 5;
-            var15 = var3 + 16 - 10;
-            var18 = this.a(var6, var7, var14, var12 - 2, var14 + var15, var12 + 22);
-            if (var9 != null) {
-               if ((me.octo.client.PxTruth.truth(var18))) {
-                  break label72;
-               }
-
-               float var23;
-               var18 = (var23 = var5 - 0.8F) == 0.0F ? 0 : (var23 < 0.0F ? -1 : 1);
-            }
-
-            if (var9 != null) {
-               if ((me.octo.client.PxTruth.truth(var18))) {
-                  break label72;
-               }
-
-               var18 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-            }
-
-            if (var9 == null) {
-               break label68;
-            }
-
-            if ((me.octo.client.PxTruth.truth(var18))) {
-               var18 = 1;
-               break label68;
-            }
-         }
-
-         var18 = 0;
-      }
-
-      int var16;
+      var11 = var17 + var10001;
+      var12 = var2 + (int)((1.0F - var10) * 5.0F) + 2;
+      var14 = var1 - 8 + 5;
+      var15 = var3 + 16 - 10;
+      int var16 = this.a(var6, var7, var14, var12 - 2, var14 + var15, var12 + 22)
+         && (var9 == null || var5 > 0.8F && !this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) ? 1 : 0;
       label73: {
-         var16 =((Integer)( var18));
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .b(var10);
@@ -1211,24 +966,13 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          }
 
          float var24;
-         var20 = (var24 = var7 - (var8.d() + 5)) == 0.0F ? 0 : (var24 < 0.0F ? -1 : 1);
+         var20 = (var24 = var7 - (var8.d() + 5)) == 0.0F ? 0 : (var24 > 0.0F ? 1 : -1);
       }
 
       if (var20 > 0) {
          llIIlIlllllIllIllllIlllIllIIlllllIllllllIlIIllIIIIlllIIIlllllIIIlIllllIllIIlllIlIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .a(true);
-         return new llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl() {
-            @Override
-            public void e() {
-               IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = true;
-               IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this;
-               IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = "";
-               IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = true;
-               IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = System.currentTimeMillis();
-               IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll
-                  .b();
-            }
-         };
+         return new IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(this);
       } else {
          return null;
       }
@@ -1358,7 +1102,6 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll var9,
       final Function0<Unit> var10
    ) {
-      Object var25 = null; // PX-FIX
       String[] var10000 = x();
       float var12 = this.a(var5);
       String[] var11 = var10000;
@@ -1372,36 +1115,9 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          var24 = var2 - 8 + 5;
       }
 
-      int var13;
-      int var14;
-      label63: {
-         label67: {
-            var13 = var24;
-            var14 = var4 + 16 - 10;
-            var25 = this.a(var7, var8, var13, var3, var13 + var14, var3 + 24);
-            if (var11 != null) {
-               if ((me.octo.client.PxTruth.truth(var25))) {
-                  break label67;
-               }
-
-               float var34;
-               var25 = (var34 = var6 - 0.8F) == 0.0F ? 0 : (var34 < 0.0F ? -1 : 1);
-            }
-
-            if (var11 == null) {
-               break label63;
-            }
-
-            if ((me.octo.client.PxTruth.truth(var25))) {
-               var25 = 1;
-               break label63;
-            }
-         }
-
-         var25 = 0;
-      }
-
-      int var15 =((Integer)( var25));
+      int var13 = var24;
+      int var14 = var4 + 16 - 10;
+      int var15 = this.a(var7, var8, var13, var3, var13 + var14, var3 + 24) && (var11 == null || var6 > 0.8F) ? 1 : 0;
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .b(var12);
@@ -1417,7 +1133,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       float var17 = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(var26, "presetbtn:" + var10001 + ":" + var1, (var15 != 0), 0.0F, 4, null
       );
       float var35;
-      int var27 = (var35 = var17 - 0.01F) == 0.0F ? 0 : (var35 < 0.0F ? -1 : 1);
+      int var27 = (var35 = var17 - 0.01F) == 0.0F ? 0 : (var35 > 0.0F ? 1 : -1);
       if (var11 != null) {
          if (var27 > 0) {
             me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
@@ -1430,7 +1146,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .ah(),
                var17 * 0.55F,
-               3.0F);
+               3.0F, 0, 256, null);
          }
 
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var13, var3, var14, 24.0F, var16, 5.0F);
@@ -1467,7 +1183,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          }
 
          float var36;
-         var27 = (var36 = var8 - (var9.d() + 5)) == 0.0F ? 0 : (var36 < 0.0F ? -1 : 1);
+         var27 = (var36 = var8 - (var9.d() + 5)) == 0.0F ? 0 : (var36 > 0.0F ? 1 : -1);
       }
 
       if (var11 != null) {
@@ -1486,95 +1202,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       final float var21 = var3;
       final float var22 = var14;
       final float var23 = 24.0F;
-      return new llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl() {
-         private static String b;
-
-         @Override
-         public void e() {
-      Object var10 = null; // PX-FIX
-            float var1x = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a(var22, var23, var18, var19, var20, var21)
-               + 4.0F;
-            me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .a(
-                  b
-                     + IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                        .Z()
-                     + ":"
-                     + var1,
-                  var18,
-                  var19,
-                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .ah()
-                     .a(170),
-                  var1x,
-                  460L
-               );
-            ((me.octo.client.PXDyn)var10).invoke();
-         }
-
-         // $VF: Irreducible bytecode was duplicated to produce valid code
-         static {
-            pxClinit: {
-            char[] var10003x = "\b-6\fYL\u000f\f1!\u0016L\u0002".toCharArray();
-            int var10004x = var10003x.length;
-            int var0 = 0;
-            byte var6x = 100;
-            char[] var10002 = var10003x;
-            int var1x = var10004x;
-            byte var10x;
-            char[] var10005;
-            int var10006;
-            if (var10004x <= 1) {
-               var10005 = var10003x;
-               var10x = 100;
-               var10006 = var0;
-            } else {
-               var6x = 100;
-               var1x = var10004x;
-               if (var10004x <= var0) {
-                  String var9x = new String(var10003x).intern();
-                  byte var4x = -1;
-                  b = var9x;
-                  break pxClinit;
-               }
-
-               var10005 = var10003x;
-               var10x = 100;
-               var10006 = var0;
-            }
-
-            while (true) {
-               var10005[var10006] = (char)(var10005[var10006] ^ var10x ^ switch (var0 % 7) {
-                  case 0 -> 28;
-                  case 1 -> 59;
-                  case 2 -> 55;
-                  case 3 -> 27;
-                  case 4 -> 88;
-                  case 5 -> 92;
-                  default -> 9;
-               });
-               var0++;
-               if (var6x == 0) {
-                  var10006 = var6x;
-                  var10005 = var10002;
-                  var10x = var6x;
-               } else {
-                  if (var1x <= var0) {
-                     String var8x = new String(var10002).intern();
-                     byte var3x = -1;
-                     b = var8x;
-                     break pxClinit;
-                  }
-
-                  var10005 = var10002;
-                  var10x = var6x;
-                  var10006 = var0;
-               }
-            }
-            }
-         }
-      };
+      return new IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(var22, var23, var18, var19, var20, var21, this, var1, var10);
    }
 
    private final llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl b(
@@ -1588,8 +1216,6 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll var8
    ) {
       int var40 = 0; // PX-FIX
-      Object var33 = null; // PX-FIX
-      Object var32 = null; // PX-FIX
       String[] var10000 = x();
       float var10 = this.a(var4);
       String[] var9 = var10000;
@@ -1603,65 +1229,13 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          var31 = var1 - 8 + 5;
       }
 
-      int var11;
-      int var12;
-      final float var13;
-      label110: {
-         label114: {
-            var11 = var31;
-            var12 = var3 + 16 - 10;
-            var13 = (float)(var12 / 2) - 3;
-            var32 = this.a(var6, var7, var11, var2, (int)(var11 + var13 + 3), var2 + 24);
-            if (var9 != null) {
-               if ((me.octo.client.PxTruth.truth(var32))) {
-                  break label114;
-               }
-
-               float var56;
-               var32 = (var56 = var5 - 0.8F) == 0.0F ? 0 : (var56 < 0.0F ? -1 : 1);
-            }
-
-            if (var9 == null) {
-               break label110;
-            }
-
-            if ((me.octo.client.PxTruth.truth(var32))) {
-               var32 = 1;
-               break label110;
-            }
-         }
-
-         var32 = 0;
-      }
-
-      int var14;
-      label99: {
-         label115: {
-            var14 =((Integer)( var32));
-            var33 = this.a(var6, var7, (int)(var11 + var13 + 5), var2, var11 + var12, var2 + 24);
-            if (var9 != null) {
-               if ((me.octo.client.PxTruth.truth(var33))) {
-                  break label115;
-               }
-
-               float var57;
-               var33 = (var57 = var5 - 0.8F) == 0.0F ? 0 : (var57 < 0.0F ? -1 : 1);
-            }
-
-            if (var9 == null) {
-               break label99;
-            }
-
-            if ((me.octo.client.PxTruth.truth(var33))) {
-               var33 = 1;
-               break label99;
-            }
-         }
-
-         var33 = 0;
-      }
-
-      int var15 =((Integer)( var33));
+      int var11 = var31;
+      int var12 = var3 + 16 - 10;
+      final float var13 = (float)(var12 / 2) - 3;
+      int var14 = this.a(var6, var7, var11, var2, (int)(var11 + var13 + 3), var2 + 24)
+         && (var9 == null || var5 > 0.8F) ? 1 : 0;
+      int var15 = this.a(var6, var7, (int)(var11 + var13 + 5), var2, var11 + var12, var2 + 24)
+         && (var9 == null || var5 > 0.8F) ? 1 : 0;
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .b(var10);
@@ -1672,7 +1246,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       float var16 = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(var34, "presetdel:" + var10001, (var14 != 0), 0.0F, 4, null
       );
       float var58;
-      int var35 = (var58 = var16 - 0.01F) == 0.0F ? 0 : (var58 < 0.0F ? -1 : 1);
+      int var35 = (var58 = var16 - 0.01F) == 0.0F ? 0 : (var58 > 0.0F ? 1 : -1);
       if (var9 != null) {
          if (var35 > 0) {
             me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
@@ -1685,7 +1259,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .ah(),
                var16 * 0.55F,
-               3.0F);
+               3.0F, 0, 256, null);
          }
 
          var35 = var14;
@@ -1731,7 +1305,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       float var18 = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(var37, "presetreset:" + var10001, (var15 != 0), 0.0F, 4, null
       );
       float var59;
-      int var38 = (var59 = var18 - 0.01F) == 0.0F ? 0 : (var59 < 0.0F ? -1 : 1);
+      int var38 = (var59 = var18 - 0.01F) == 0.0F ? 0 : (var59 > 0.0F ? 1 : -1);
       if (var9 != null) {
          if (var38 > 0) {
             me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
@@ -1744,7 +1318,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .ah(),
                var18 * 0.55F,
-               3.0F);
+               3.0F, 0, 256, null);
          }
 
          var38 = var15;
@@ -1791,7 +1365,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       if (var9 != null) {
          if (var14 != 0) {
             float var60;
-            var40 = (var60 = var7 - (var8.d() + 5)) == 0.0F ? 0 : (var60 < 0.0F ? -1 : 1);
+            var40 = (var60 = var7 - (var8.d() + 5)) == 0.0F ? 0 : (var60 > 0.0F ? 1 : -1);
             if (var9 == null) {
                break label81;
             }
@@ -1804,130 +1378,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
                final float var22 = var11;
                final float var23 = var2;
                final float var25 = 24.0F;
-               return new llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl() {
-                  private static String b;
-
-                  @Override
-                  public void e() {
-                     String var2x;
-                     int var6x;
-                     label26: {
-                        label29: {
-                           String[] var10000x = IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.x();
-                           var2x = IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                              .i();
-                           String[] var1x = var10000x;
-                           CharSequence var3x = var2x;
-                           CharSequence var5x = var3x;
-                           if (var1x != null) {
-                              if (var3x == null) {
-                                 break label29;
-                              }
-
-                              var5x = var3x;
-                           }
-
-                           var6x = var5x.length();
-                           if (var1x == null) {
-                              break label26;
-                           }
-
-                           if (var6x != 0) {
-                              var6x = 0;
-                              break label26;
-                           }
-                        }
-
-                        var6x = 1;
-                     }
-
-                     if (var6x == 0) {
-                        IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                           .i(var2x);
-                        IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                           .e(null);
-                     }
-
-                     float var4x = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .a(var13, var25, var20, var21, var22, var23)
-                        + 4.0F;
-                     me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .a(
-                           b
-                              + IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                                 .Z(),
-                           var20,
-                           var21,
-                           IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .ah()
-                              .a(170),
-                           var4x,
-                           460L
-                        );
-                  }
-
-                  // $VF: Irreducible bytecode was duplicated to produce valid code
-                  static {
-                     pxClinit: {
-                     char[] var10003x = "SlH]\u0010\u0004iFr_G\u0005J".toCharArray();
-                     int var10004 = var10003x.length;
-                     int var0 = 0;
-                     byte var6x = 23;
-                     char[] var10002x = var10003x;
-                     int var1x = var10004;
-                     byte var10x;
-                     char[] var10005;
-                     int var10006;
-                     if (var10004 <= 1) {
-                        var10005 = var10003x;
-                        var10x = 23;
-                        var10006 = var0;
-                     } else {
-                        var6x = 23;
-                        var1x = var10004;
-                        if (var10004 <= var0) {
-                           String var9x = new String(var10003x).intern();
-                           byte var4x = -1;
-                           b = var9x;
-                           break pxClinit;
-                        }
-
-                        var10005 = var10003x;
-                        var10x = 23;
-                        var10006 = var0;
-                     }
-
-                     while (true) {
-                        var10005[var10006] = (char)(var10005[var10006] ^ var10x ^ switch (var0 % 7) {
-                           case 0 -> 52;
-                           case 1 -> 9;
-                           case 2 -> 58;
-                           case 3 -> 57;
-                           case 4 -> 98;
-                           case 5 -> 103;
-                           default -> 26;
-                        });
-                        var0++;
-                        if (var6x == 0) {
-                           var10006 = var6x;
-                           var10005 = var10002x;
-                           var10x = var6x;
-                        } else {
-                           if (var1x <= var0) {
-                              String var8x = new String(var10002x).intern();
-                              byte var3x = -1;
-                              b = var8x;
-                              break pxClinit;
-                           }
-
-                           var10005 = var10002x;
-                           var10x = var6x;
-                           var10006 = var0;
-                        }
-                     }
-                     }
-                  }
-               };
+               return new IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll(this, var13, var25, var20, var21, var22, var23);
             }
          }
 
@@ -1940,7 +1391,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          }
 
          float var61;
-         var40 = (var61 = var7 - (var8.d() + 5)) == 0.0F ? 0 : (var61 < 0.0F ? -1 : 1);
+         var40 = (var61 = var7 - (var8.d() + 5)) == 0.0F ? 0 : (var61 > 0.0F ? 1 : -1);
       }
 
       if (var9 != null) {
@@ -1958,93 +1409,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       final float var28 = var11 + var13 + 5;
       final float var29 = var2;
       final float var30 = 24.0F;
-      return new llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl() {
-         private static String b;
-
-         @Override
-         public void e() {
-            IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-               .m();
-            float var1 = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a(var13, var30, var26, var27, var28, var29)
-               + 4.0F;
-            me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .a(
-                  b
-                     + IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                        .Z(),
-                  var26,
-                  var27,
-                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .ah()
-                     .a(170),
-                  var1,
-                  460L
-               );
-         }
-
-         // $VF: Irreducible bytecode was duplicated to produce valid code
-         static {
-            pxClinit: {
-            char[] var10003 = "2`AY\u0004j\u0002'aA^\u0013w\u0000x".toCharArray();
-            int var10004 = var10003.length;
-            int var0 = 0;
-            byte var6 = 29;
-            char[] var10002 = var10003;
-            int var1 = var10004;
-            byte var10;
-            char[] var10005;
-            int var10006;
-            if (var10004 <= 1) {
-               var10005 = var10003;
-               var10 = 29;
-               var10006 = var0;
-            } else {
-               var6 = 29;
-               var1 = var10004;
-               if (var10004 <= var0) {
-                  String var9 = new String(var10003).intern();
-                  byte var4 = -1;
-                  b = var9;
-                  break pxClinit;
-               }
-
-               var10005 = var10003;
-               var10 = 29;
-               var10006 = var0;
-            }
-
-            while (true) {
-               var10005[var10006] = (char)(var10005[var10006] ^ var10 ^ switch (var0 % 7) {
-                  case 0 -> 95;
-                  case 1 -> 15;
-                  case 2 -> 57;
-                  case 3 -> 55;
-                  case 4 -> 124;
-                  case 5 -> 3;
-                  default -> 109;
-               });
-               var0++;
-               if (var6 == 0) {
-                  var10006 = var6;
-                  var10005 = var10002;
-                  var10 = var6;
-               } else {
-                  if (var1 <= var0) {
-                     String var8 = new String(var10002).intern();
-                     byte var3 = -1;
-                     b = var8;
-                     break pxClinit;
-                  }
-
-                  var10005 = var10002;
-                  var10 = var6;
-                  var10006 = var0;
-               }
-            }
-            }
-         }
-      };
+      return new IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll(this, var13, var30, var26, var27, var28, var29);
    }
 
    private final llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl c(
@@ -2058,8 +1423,6 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll var8
    ) {
       int var40 = 0; // PX-FIX
-      Object var33 = null; // PX-FIX
-      Object var32 = null; // PX-FIX
       String[] var10000 = x();
       float var10 = this.a(var4);
       String[] var9 = var10000;
@@ -2073,65 +1436,13 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          var31 = var1 - 8 + 5;
       }
 
-      int var11;
-      int var12;
-      final float var13;
-      label110: {
-         label114: {
-            var11 = var31;
-            var12 = var3 + 16 - 10;
-            var13 = (float)(var12 / 2) - 3;
-            var32 = this.a(var6, var7, var11, var2, (int)(var11 + var13 + 3), var2 + 24);
-            if (var9 != null) {
-               if ((me.octo.client.PxTruth.truth(var32))) {
-                  break label114;
-               }
-
-               float var56;
-               var32 = (var56 = var5 - 0.8F) == 0.0F ? 0 : (var56 < 0.0F ? -1 : 1);
-            }
-
-            if (var9 == null) {
-               break label110;
-            }
-
-            if ((me.octo.client.PxTruth.truth(var32))) {
-               var32 = 1;
-               break label110;
-            }
-         }
-
-         var32 = 0;
-      }
-
-      int var14;
-      label99: {
-         label115: {
-            var14 =((Integer)( var32));
-            var33 = this.a(var6, var7, (int)(var11 + var13 + 5), var2, var11 + var12, var2 + 24);
-            if (var9 != null) {
-               if ((me.octo.client.PxTruth.truth(var33))) {
-                  break label115;
-               }
-
-               float var57;
-               var33 = (var57 = var5 - 0.8F) == 0.0F ? 0 : (var57 < 0.0F ? -1 : 1);
-            }
-
-            if (var9 == null) {
-               break label99;
-            }
-
-            if ((me.octo.client.PxTruth.truth(var33))) {
-               var33 = 1;
-               break label99;
-            }
-         }
-
-         var33 = 0;
-      }
-
-      int var15 =((Integer)( var33));
+      int var11 = var31;
+      int var12 = var3 + 16 - 10;
+      final float var13 = (float)(var12 / 2) - 3;
+      int var14 = this.a(var6, var7, var11, var2, (int)(var11 + var13 + 3), var2 + 24)
+         && (var9 == null || var5 > 0.8F) ? 1 : 0;
+      int var15 = this.a(var6, var7, (int)(var11 + var13 + 5), var2, var11 + var12, var2 + 24)
+         && (var9 == null || var5 > 0.8F) ? 1 : 0;
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
          .b(var10);
@@ -2142,7 +1453,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       float var16 = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(var34, "presetexport:" + var10001, (var14 != 0), 0.0F, 4, null
       );
       float var58;
-      int var35 = (var58 = var16 - 0.01F) == 0.0F ? 0 : (var58 < 0.0F ? -1 : 1);
+      int var35 = (var58 = var16 - 0.01F) == 0.0F ? 0 : (var58 > 0.0F ? 1 : -1);
       if (var9 != null) {
          if (var35 > 0) {
             me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
@@ -2155,7 +1466,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .ah(),
                var16 * 0.55F,
-               3.0F);
+               3.0F, 0, 256, null);
          }
 
          var35 = var14;
@@ -2201,7 +1512,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       float var18 = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(var37, "presetimport:" + var10001, (var15 != 0), 0.0F, 4, null
       );
       float var59;
-      int var38 = (var59 = var18 - 0.01F) == 0.0F ? 0 : (var59 < 0.0F ? -1 : 1);
+      int var38 = (var59 = var18 - 0.01F) == 0.0F ? 0 : (var59 > 0.0F ? 1 : -1);
       if (var9 != null) {
          if (var38 > 0) {
             me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
@@ -2214,7 +1525,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .ah(),
                var18 * 0.55F,
-               3.0F);
+               3.0F, 0, 256, null);
          }
 
          var38 = var15;
@@ -2261,7 +1572,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       if (var9 != null) {
          if (var14 != 0) {
             float var60;
-            var40 = (var60 = var7 - (var8.d() + 5)) == 0.0F ? 0 : (var60 < 0.0F ? -1 : 1);
+            var40 = (var60 = var7 - (var8.d() + 5)) == 0.0F ? 0 : (var60 > 0.0F ? 1 : -1);
             if (var9 == null) {
                break label81;
             }
@@ -2274,103 +1585,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
                final float var22 = var11;
                final float var23 = var2;
                final float var25 = 24.0F;
-               return new llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl() {
-                  private static String b;
-
-                  @Override
-                  public void e() {
-                     String[] var1x = IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.x();
-                     if (var1x != null) {
-                        String var10000x = IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                           .n();
-                        if (var10000x != null) {
-                           String var3x = var10000x;
-                           boolean var4x = false;
-                           me.octo.client.utils.llIIlllIlIlllIIllIllIIIIIlIlIlIlIlIIlllIlllllIlIIlIIIlIlllllIIIIllIIIIllIIIlllIlllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .a(var3x);
-                        }
-                     }
-
-                     float var2x = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                           .a(var13, var25, var20, var21, var22, var23)
-                        + 4.0F;
-                     me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                        .a(
-                           b
-                              + IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                                 .Z(),
-                           var20,
-                           var21,
-                           IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              .ah()
-                              .a(170),
-                           var2x,
-                           460L
-                        );
-                  }
-
-                  // $VF: Irreducible bytecode was duplicated to produce valid code
-                  static {
-                     pxClinit: {
-                     char[] var10003x = ",1ut\u000ep.$3\u007fu\u001fv\",y".toCharArray();
-                     int var10004 = var10003x.length;
-                     int var0 = 0;
-                     byte var6x = 12;
-                     char[] var10002x = var10003x;
-                     int var1x = var10004;
-                     byte var10x;
-                     char[] var10005;
-                     int var10006;
-                     if (var10004 <= 1) {
-                        var10005 = var10003x;
-                        var10x = 12;
-                        var10006 = var0;
-                     } else {
-                        var6x = 12;
-                        var1x = var10004;
-                        if (var10004 <= var0) {
-                           String var9x = new String(var10003x).intern();
-                           byte var4x = -1;
-                           b = var9x;
-                           break pxClinit;
-                        }
-
-                        var10005 = var10003x;
-                        var10x = 12;
-                        var10006 = var0;
-                     }
-
-                     while (true) {
-                        var10005[var10006] = (char)(var10005[var10006] ^ var10x ^ switch (var0 % 7) {
-                           case 0 -> 80;
-                           case 1 -> 79;
-                           case 2 -> 28;
-                           case 3 -> 11;
-                           case 4 -> 103;
-                           case 5 -> 8;
-                           default -> 71;
-                        });
-                        var0++;
-                        if (var6x == 0) {
-                           var10006 = var6x;
-                           var10005 = var10002x;
-                           var10x = var6x;
-                        } else {
-                           if (var1x <= var0) {
-                              String var8x = new String(var10002x).intern();
-                              byte var3x = -1;
-                              b = var8x;
-                              break pxClinit;
-                           }
-
-                           var10005 = var10002x;
-                           var10x = var6x;
-                           var10006 = var0;
-                        }
-                     }
-                     }
-                  }
-               };
+               return new IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl(this, var13, var25, var20, var21, var22, var23);
             }
          }
 
@@ -2383,7 +1598,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          }
 
          float var61;
-         var40 = (var61 = var7 - (var8.d() + 5)) == 0.0F ? 0 : (var61 < 0.0F ? -1 : 1);
+         var40 = (var61 = var7 - (var8.d() + 5)) == 0.0F ? 0 : (var61 > 0.0F ? 1 : -1);
       }
 
       if (var9 != null) {
@@ -2401,105 +1616,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
       final float var28 = var11 + var13 + 5;
       final float var29 = var2;
       final float var30 = 24.0F;
-      return new llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl() {
-         private static String b;
-
-         @Override
-         public void e() {
-            String[] var10000 = IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.x();
-            String var2 = me.octo.client.utils.llIIlllIlIlllIIllIllIIIIIlIlIlIlIlIIlllIlllllIlIIlIIIlIlllllIIIIllIIIIllIIIlllIlllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .a();
-            String[] var1 = var10000;
-            boolean var4 = StringsKt.isBlank(var2);
-            if (var1 != null) {
-               var4 = !var4;
-            }
-
-            if (var4) {
-               IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                  .j(var2);
-            }
-
-            float var3 = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a(var13, var30, var26, var27, var28, var29)
-               + 4.0F;
-            me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .a(
-                  b
-                     + IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-                        .Z(),
-                  var26,
-                  var27,
-                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .ah()
-                     .a(170),
-                  var3,
-                  460L
-               );
-         }
-
-         // $VF: Irreducible bytecode was duplicated to produce valid code
-         static {
-            pxClinit: {
-            char[] var10003 = "l1\"j_R\u000bq3(kNT\u000bly".toCharArray();
-            int var10004 = var10003.length;
-            int var0 = 0;
-            byte var6 = 102;
-            char[] var10002 = var10003;
-            int var1 = var10004;
-            byte var10;
-            char[] var10005;
-            int var10006;
-            if (var10004 <= 1) {
-               var10005 = var10003;
-               var10 = 102;
-               var10006 = var0;
-            } else {
-               var6 = 102;
-               var1 = var10004;
-               if (var10004 <= var0) {
-                  String var9 = new String(var10003).intern();
-                  byte var4 = -1;
-                  b = var9;
-                  break pxClinit;
-               }
-
-               var10005 = var10003;
-               var10 = 102;
-               var10006 = var0;
-            }
-
-            while (true) {
-               var10005[var10006] = (char)(var10005[var10006] ^ var10 ^ switch (var0 % 7) {
-                  case 0 -> 122;
-                  case 1 -> 37;
-                  case 2 -> 33;
-                  case 3 -> 127;
-                  case 4 -> 92;
-                  case 5 -> 64;
-                  default -> 4;
-               });
-               var0++;
-               if (var6 == 0) {
-                  var10006 = var6;
-                  var10005 = var10002;
-                  var10 = var6;
-               } else {
-                  if (var1 <= var0) {
-                     String var8 = new String(var10002).intern();
-                     byte var3 = -1;
-                     b = var8;
-                     break pxClinit;
-                  }
-
-                  var10005 = var10002;
-                  var10 = var6;
-                  var10006 = var0;
-               }
-            }
-            }
-         }
-      };
+      return new IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll$IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll(this, var13, var30, var26, var27, var28, var29);
    }
 
    private final void a(
@@ -2624,7 +1741,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
    public boolean j() {
       String[] var1 = x();
       if (var1 != null) {
-         IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.PXEvMid.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var10000 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.get(
+         IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var10000 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.get(
             this.f()
          );
          if (var10000 != null) {
@@ -2673,8 +1790,8 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          var10000 = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll
             .a(
                var1,
-               null,
-               null
+               () -> c(this),
+               () -> d(this)
             ) ? 1 : 0;
       }
 
@@ -2718,8 +1835,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
                   switch (var2) {
                      case 1:
                      case 2:
-                        var10000 = ((java.util.function.Supplier<Integer>)(() -> { this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll
-                           .a(String.valueOf((kotlin.jvm.functions.Function1)null)); return 0; })).get();
+                           var10000 = this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.a(() -> e(this)) ? 1 : 0;
                         break label85;
                      default:
                         if (var3 != null) {
@@ -2739,7 +1855,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
 
                      if (var6) {
                         this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll
-                           .b(null);
+                           .b(() -> f(this));
                         this.v();
                         return true;
                      }
@@ -2788,7 +1904,7 @@ public final class IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllII
          }
 
          this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll
-            .b(null);
+            .b(() -> g(this));
          var10000 = var1;
       }
 
@@ -3109,7 +2225,7 @@ while (true) {
                   if ((var8 += var1) >= var4) {
                      g = var5;
                      h = new String[32];
-                     lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = new IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.PXEvMid(
+                     lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = new IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
                         (kotlin.jvm.internal.DefaultConstructorMarker) null
                      );
                      IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = new HashMap<>();
@@ -3534,135 +2650,12 @@ while (true) {
          return me.octo.client.llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl.super.a(var1, var2, var3, var4, var5, var6);
       }
    }
-   public static final class PXEvMid implements me.octo.client.llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl {
-      // PX-FIX RBPORT row24: members of jar IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI (anonymous inner class of IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll) ported here;
-      // the PX-FIX varargs/marker ctors below stay (callers depend on them).
-      final me.octo.client.IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll this$0;
-      final float IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-      final float lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-      final float IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-      final float lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-      final float IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-      private static java.lang.String b;
-
-      public PXEvMid(me.octo.client.IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll var1, float var2, float var3, float var4, float var5, float var6) {
-         this.this$0 = var1;
-         this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = var2;
-         this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var3;
-         this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var4;
-         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = var5;
-         this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = var6;
+   public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
+      private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
       }
 
-      public void e() {
-         me.octo.client.IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.i(this.this$0);
-         float var1 = me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, 30.0F, this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII) + 6.0F;
-         me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.a(
-            me.octo.client.utils.lIIIIIllIIIlIIlIllIlIllllIlIlIIIllIlllllIlIllIIllllIIlIllIIIlllIIIllIIlIlIlIlIIIIIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-            b + me.octo.client.IllllIIIlllllIlIIIIlIIlIIllIIllIIIIllllIlIIllIlIlllIlllllllIIIIllllIIIlllllllllIIlIll.j(this.this$0).Z(),
-            this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII,
-            this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-            me.octo.client.IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.ah().a(140),
-            var1,
-            0L,
-            32,
-            (Object) null
-         );
-      }
-
-      public void a(char var1, int var2) {
-         me.octo.client.llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl.super.a(var1, var2);
-      }
-
-      public void d() {
-         me.octo.client.llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl.super.d();
-      }
-
-      public boolean a(int var1, int var2, int var3, int var4, int var5, int var6) {
-         return me.octo.client.llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl.super.a(var1, var2, var3, var4, var5, var6);
-      }
-
-      static {
-      pxClinit: { // PX-FIX RBPORT row <clinit>: jar string decrypt; constants copied from the
-         // bytecode (cipher 'CSC%{*2', key 120, xor keys [75, 89, 94, 46, 102, 38, 112]) - verified b == "preset:".
-         char[] var10003 = "CSC%{*2".toCharArray();
-         int var10004 = var10003.length;
-         int var0 = 0;
-         byte var6 = (byte)120;
-         char[] var10002 = var10003;
-         int var1 = var10004;
-         byte var10 = (byte)120;
-         char[] var10005 = var10003;
-         int var10006 = var0;
-         if (var10004 <= 1) {
-            var10005 = var10003;
-            var10 = (byte)120;
-            var10006 = var0;
-         } else {
-            var6 = (byte)120;
-            var1 = var10004;
-            if (var10004 <= var0) {
-               String var9 = new String(var10003).intern();
-               b = var9;
-               break pxClinit;
-            }
-            var10005 = var10003;
-            var10 = (byte)120;
-            var10006 = var0;
-         }
-         while (true) {
-            var10005[var10006] = (char)(var10005[var10006] ^ var10 ^ switch (var0 % 7) {
-               case 0 -> 75;
-               case 1 -> 89;
-               case 2 -> 94;
-               case 3 -> 46;
-               case 4 -> 102;
-               case 5 -> 38;
-               default -> 112;
-            });
-            var0++;
-            if (var6 == 0) {
-               var10006 = var6;
-               var10005 = var10002;
-               var10 = var6;
-            } else {
-               if (var1 <= var0) {
-                  String var8 = new String(var10002).intern();
-                  b = var8;
-                  break pxClinit;
-               }
-               var10005 = var10002;
-               var10 = var6;
-               var10006 = var0;
-            }
-         }
-      }
-      }
-
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public PXEvMid(Object... px) {
-         // PX-FIX RBPORT row24: this pre-existing PX-FIX ctor must keep the final ported
-         // fields definitely assigned; its call sites never read them.
-         this.this$0 = null;
-         this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = 0.0F;
-         this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = 0.0F;
-         this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = 0.0F;
-         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = 0.0F;
-         this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = 0.0F;
-        }
-      public PXEvMid(kotlin.jvm.internal.DefaultConstructorMarker px) {
+      public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
          this();
-      }
-
-      private PXEvMid() {
-         // PX-FIX RBPORT row24: this pre-existing PX-FIX ctor must keep the final ported
-         // fields definitely assigned; its call sites never read them.
-         this.this$0 = null;
-         this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = 0.0F;
-         this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = 0.0F;
-         this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = 0.0F;
-         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = 0.0F;
-         this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = 0.0F;
       }
 
       @Nullable

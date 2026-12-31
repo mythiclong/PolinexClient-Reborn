@@ -9,28 +9,38 @@ import org.lwjgl.nanovg.NVGPaint;
 import org.lwjgl.nanovg.NanoVG;
 
 public final class IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl {
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8, Object p9) { return null; } // PX-FIX ovld
-
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8) { return null; } // PX-FIX ovld
    public static void a(IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl p0, String p1, float p2, float p3, float p4, float p5, int p6, Object p7) {
       // SYNB1-defaultarg
       if ((p6 & 16) != 0) { p5 = 1.0F; }
       p0.a(p1, p2, p3, p4, p5);
    }
 
+   // The original null branch forwards the complete mask bit as an image ID.
    public static void a(IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl p0, List p1, String p2, float p3, float p4, float p5, float p6, boolean p7, int p8, Object p9) {
+      if (lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j() == null) {
+         p0.a(p1, p2, p3, p4, p5, p6, p8 & 32);
+         return;
+      }
       if ((p8 & 32) != 0) { p6 = 1.0F; }
       if ((p8 & 64) != 0) { p7 = false; }
       p0.a(p1, p2, p3, p4, p5, p6, p7);
    }
 
    public static void a(IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl p0, String p1, String p2, String p3, float p4, float p5, float p6, float p7, boolean p8, int p9, Object p10) {
+      if (lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j() == null) {
+         p0.a(p1, p2, p3, p4, p5, p6, p7, p9 & 64);
+         return;
+      }
       if ((p9 & 64) != 0) { p7 = 1.0F; }
       if ((p9 & 128) != 0) { p8 = false; }
       p0.a(p1, p2, p3, p4, p5, p6, p7, p8);
    }
 
    static void a(IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl p0, long p1, String p2, float p3, float p4, float p5, int p6, int p7, int p8, float p9, boolean p10, int p11, Object p12) {
+      if (lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j() == null) {
+         p0.a(p1, p2, p3, p4, p5, p6, p7, p8, p9, p11 & 512);
+         return;
+      }
       if ((p11 & 512) != 0) { p10 = false; }
       p0.a(p1, p2, p3, p4, p5, p6, p7, p8, p9, p10);
    }
@@ -56,7 +66,7 @@ public final class IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlII
       short var10001 = 28202;
       short var10002 = 30920;
       Intrinsics.checkNotNullParameter(var1, "texturePath");
-      a(this, var1, var1, var1, var2, var3, var4, var5, false);
+      a(this, var1, var1, var1, var2, var3, var4, var5, false, 128, null);
    }
 
    public final void a(
@@ -67,6 +77,18 @@ public final class IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlII
       float var5,
       float var6,
       boolean var7
+   ) {
+      this.a(var1, var2, var3, var4, var5, var6, var7 ? 1 : 0);
+   }
+
+   private final void a(
+      @NotNull List<IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var1,
+      @Nullable String var2,
+      float var3,
+      float var4,
+      float var5,
+      float var6,
+      int var7
    ) {
       String var10000 = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j();
       short var10002 = 28205;
@@ -82,6 +104,10 @@ public final class IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlII
          float var14 = var4 + var5 * 0.02F;
          float var15 = var3 + var5 * 0.18F;
          float var16 = var4 + var5 * 0.38F;
+         // getOrElse(0) tests the size even though both paths read index zero.
+         if (var8 != null) {
+            var1.size();
+         }
          IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var17 = var1.get(0);
          IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlIIlIIIllIIIIIllIIIIIllllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var18 = var8 == null || var1.size() > 1
             ? var1.get(1)
@@ -102,7 +128,7 @@ public final class IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlII
                if (var8 != null) {
                   lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                      .b(var6);
-                  if (var7) {
+                  if (var7 != 0) {
                      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.b(
                         lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
                         var2,
@@ -130,6 +156,10 @@ public final class IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlII
    }
 
    public final void a(@NotNull String var1, @NotNull String var2, @NotNull String var3, float var4, float var5, float var6, float var7, boolean var8) {
+      this.a(var1, var2, var3, var4, var5, var6, var7, var8 ? 1 : 0);
+   }
+
+   private final void a(@NotNull String var1, @NotNull String var2, @NotNull String var3, float var4, float var5, float var6, float var7, int var8) {
       short var10001 = 28206;
       short var10002 = -24105;
       Intrinsics.checkNotNullParameter(var1, "topTexture");
@@ -160,10 +190,14 @@ public final class IllllllIllllIIIIIlIIlIlIIIllIlIllIIlllIIllIlllllllllIIIllIlII
    }
 
    private final void a(long var1, String var3, float var4, float var5, float var6, int var7, int var8, int var9, float var10, boolean var11) {
+      this.a(var1, var3, var4, var5, var6, var7, var8, var9, var10, var11 ? 1 : 0);
+   }
+
+   private final void a(long var1, String var3, float var4, float var5, float var6, int var7, int var8, int var9, float var10, int var11) {
       String var12 = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.j();
-      int var10000 =(( var11) ? 1 : 0);
+      int var10000 = var11;
       if (var12 != null) {
-         var10000 = !var11
+         var10000 = var11 != 0
             ? lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                .e(var3)
             : lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl

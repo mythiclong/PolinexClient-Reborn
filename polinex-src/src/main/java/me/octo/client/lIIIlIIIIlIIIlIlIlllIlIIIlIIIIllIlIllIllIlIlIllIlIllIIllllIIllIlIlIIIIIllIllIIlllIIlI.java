@@ -17,10 +17,6 @@ import org.lwjgl.nanovg.NanoVG;
 
 public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIllIlIlIIIIIllIllIIlllIIlI
    extends IlIlIllIlIlllIllIlIIIIllIIIIIIIIlIlllllIlIlllIIIlIllIIIllIlIIlllllIllllIIllIllllIllII {
-   public static int var32 = 0; // PX-FIX (retyped int) missing field v2
-   
-   public static me.octo.client.PXDyn var79 = null; // PX-FIX missing field v2
-   
    @NotNull
    private final IlIlllIIIllIIlllIIlIIlIIlIIlIllIllIIIIIIIIIIIlllIlIlIlIIllIlIllIlIIlIIllllIllllllIlll IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
    @NotNull
@@ -108,7 +104,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
 
    @Nullable
    @Override
-   public Float a(float var1, float var2, float var3, float var4, float var5) { String var32 = null; // PX-FIX hoist
+   public Float a(float var1, float var2, float var3, float var4, float var5) {
         
       int[] var6 = IlIlllIIIllIIlllIIlIIlIIlIIlIllIllIIIIIIIIIIIlllIlIlIlIIllIlIllIlIIlIIllllIllllllIlll.g();
       if (var6 == null) {
@@ -192,7 +188,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                         "Add Account",
                         "\n    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n        <line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"19\"/>\n        <line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n    </svg>\n",
                         var28,
-                        null
+                        () -> b(this)
                      );
                      if (var6 == null) {
                         break label412;
@@ -250,7 +246,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                         "Close",
                         "\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n            <line x1=\"18\" y1=\"6\" x2=\"6\" y2=\"18\"/>\n            <line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/>\n        </svg>\n    ",
                         var28,
-                        null
+                        () -> c(this)
                      );
                      if (var6 == null) {
                         break label413;
@@ -345,7 +341,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                lIllIlIlIlllllIIIIIlIlIIIlIIlIIlIIllIlIIIlIlIlIIIIIIIlIlIIlIlIlIIIIlIlIlIlIIIllllIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .c()
             );
-             var32 = "Account Swapper";
+            String var32 = "Account Swapper";
             float var33 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
                var32,
                var63,
@@ -358,7 +354,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                var63,
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .a(),
-               null);
+               null, 32, null);
             float var34 = var19 + var14 + var12 + 2.0F;
             float var35 = var15 - 2.0F;
             me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
@@ -491,8 +487,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                            this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = var46;
                         }
 
-                        float var125;
-                        var97 = (var125 = var3 - var50) == 0.0F ? 0 : (var125 < 0.0F ? -1 : 1);
+                     var97 = var3 >= var50 ? 0 : -1;
                      }
 
                      label272: {
@@ -502,8 +497,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                                  break label402;
                               }
 
-                              float var126;
-                              var97 = (var126 = var3 - (var50 + var8 - var12 * 2)) == 0.0F ? 0 : (var126 < 0.0F ? -1 : 1);
+                              var97 = var3 <= var50 + var8 - var12 * 2 ? 0 : 1;
                            }
 
                            if (var6 == null) {
@@ -511,8 +505,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                                  break label402;
                               }
 
-                              float var127;
-                              var97 = (var127 = var4 - var49) == 0.0F ? 0 : (var127 < 0.0F ? -1 : 1);
+                        var97 = var4 >= var49 ? 0 : -1;
                            }
 
                            if (var6 == null) {
@@ -520,8 +513,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                                  break label402;
                               }
 
-                              float var128;
-                              var97 = (var128 = var4 - (var49 + var9)) == 0.0F ? 0 : (var128 < 0.0F ? -1 : 1);
+                              var97 = var4 <= var49 + var9 ? 0 : 1;
                            }
 
                            if (var6 == null) {
@@ -621,7 +613,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                            ? IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
                            : IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                               .a(),
-                        null);
+                        null, 32, null);
                      int var101 = var53;
                      if (var6 == null) {
                         if (var53 != 0) {
@@ -639,7 +631,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                               var60 + var36 - var37,
                               var37,
                               IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII,
-                              null);
+                              null, 32, null);
                         }
 
                         var101 = 1;
@@ -677,7 +669,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                         var38,
                         var75,
                         0.0F,
-                        0.0F);
+                        0.0F, 192, null);
                   }
 
                   if (var6 == null) {
@@ -765,7 +757,7 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
                            var37,
                            IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                               .aj(),
-                           null);
+                        null, 32, null);
                      }
                   }
 
@@ -781,150 +773,62 @@ public final class lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIl
          }
       }
 
-      boolean var11 = false;
-      Object var76 = null;
+      Function0<Unit> var11 = this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
       return null;
    }
 
    @Override
    public boolean a(float var1, float var2, float var3, float var4, int var5) {
       int[] var6 = IlIlllIIIllIIlllIIlIIlIIlIIlIllIllIIIIIIIIIIIlllIlIlIlIIllIlIllIlIIlIIllllIllllllIlll.g();
-      lIIIlIIIIlIIIlIlIlllIlIIIlIIIIllIlIllIllIlIlIllIlIllIIllllIIllIlIlIIIIIllIllIIlllIIlI var10000 = this;
-      if (var6 == null) {
-         if (this.b()) {
-            return true;
-         }
-
-         var10000 = this;
+      if (var6 == null && this.b()) {
+         return true;
       }
-
-      if (var10000.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl != null) {
-         IIllllIIIIlIlllIIIIIIlIlIIIlIllllIIIIlllllIllIIlIIlIlllIlIIlIllIlIllIlIIlIIllllIIlIIl var9 = var10000.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
-         boolean var10 = false;
-         boolean var29 = var9.a(var3, var4, var5);
-         if (var6 != null) {
-            return var29;
-         }
-
-         if (var29) {
-            return true;
+      IIllllIIIIlIlllIIIIIIlIlIIIlIllllIIIIlllllIllIIlIIlIlllIlIIlIllIlIllIlIIlIIllllIIlIIl var9 = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
+      if (var9 != null) {
+         boolean var10 = var9.a(var3, var4, var5);
+         if (var6 != null || var10) {
+            return var10;
          }
       }
-
-      if (this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll != null) {
-         IIllllIIIIlIlllIIIIIIlIlIIIlIllllIIIIlllllIllIIlIIlIlllIlIIlIllIlIllIlIIlIIllllIIlIIl var22 = this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
-         boolean var24 = false;
-         boolean var30 = var22.a(var3, var4, var5);
-         if (var6 != null) {
-            return var30;
-         }
-
-         if (var30) {
-            return true;
+      var9 = this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
+      if (var9 != null) {
+         boolean var10 = var9.a(var3, var4, var5);
+         if (var6 != null || var10) {
+            return var10;
          }
       }
-
-      int var31 = var5;
-      if (var6 == null) {
-         if (var5 == 0) {
-            label102: {
-               label132: {
-                  float var7 = RangesKt.coerceIn(var1 * 0.35F, 350.0F, 600.0F);
-                  float var8 = RangesKt.coerceIn(var2 * 0.07F, 45.0F, 70.0F);
-                  float var23 = RangesKt.coerceIn(var2 * 0.012F, 6.0F, 14.0F);
-                  float var25 = RangesKt.coerceIn(var2 * 0.03F, 20.0F, 36.0F);
-                  float var11 = RangesKt.coerceIn(var7 * 0.05F, 20.0F, 40.0F);
-                  float var12 = var25 + var11 * 2;
-                  float var13 = 5 * (var8 + var23);
-                  float var14 = var8 + var11 * 2;
-                  float var15 = var12 + var13 + var14 + var11;
-                  float var16 = (var1 - var7) / 2;
-                  float var17 = (var2 - var15) / 2;
-                  float var36;
-                  int var32;
-                  var32 = (var36 = var3 - var16) == 0.0F ? 0 : (var36 < 0.0F ? -1 : 1);
-                  if (var6 == null) {
-                     if (var32 < 0) {
-                        break label132;
-                     }
-
-                     float var37;
-                     var32 = (var37 = var3 - (var16 + var7)) == 0.0F ? 0 : (var37 < 0.0F ? -1 : 1);
-                  }
-
-                  if (var6 == null) {
-                     if (var32 > 0) {
-                        break label132;
-                     }
-
-                     float var38;
-                     var32 = (var38 = var4 - var17) == 0.0F ? 0 : (var38 < 0.0F ? -1 : 1);
-                  }
-
-                  if (var6 == null) {
-                     if (var32 < 0) {
-                        break label132;
-                     }
-
-                     float var39;
-                     var32 = (var39 = var4 - (var17 + var15)) == 0.0F ? 0 : (var39 < 0.0F ? -1 : 1);
-                  }
-
-                  if (var6 != null) {
-                     break label102;
-                  }
-
-                  if (var32 <= 0) {
-                     var32 = 1;
-                     break label102;
-                  }
-               }
-
-               var32 = 0;
-            }
-
-            int var18 = var32;
-            if (var6 != null) {
-               return var18 != 0;
-            }
-
-            if (var18 == 0) {
-               this.d();
-               return true;
-            }
-
-            me.octo.client.utils.lIllIllIIlIIlllIIIIIlIIlIlIIIIlIIlIllIIIIIIIIIlIIIIlIIlIlllIIIIIlIIIlIIIIIllIllIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var19 = this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-            me.octo.client.utils.lIllIllIIlIIlllIIIIIlIIlIlIIIIlIIlIllIIIIIIIIIlIIIIlIIlIlllIIIIIlIIIlIIIIIllIllIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var34 = var19;
-            if (var6 == null) {
-               if (var19 != null) {
-                  boolean var27 = false;
-                  this.b((kotlin.jvm.functions.Function1)null);
-                  return true;
-               }
-
-               var19 = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
-               var34 = var19;
-            }
-
-            if (var6 != null || var34 != null) {
-               boolean var21 = false;
-               boolean var35 = Intrinsics.areEqual(null, this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll);
-               if (var6 == null) {
-                  if (!var35) {
-                     this.a((kotlin.jvm.functions.Function1)null);
-                  }
-
-                  var35 = true;
-               }
-
-               return var35;
-            }
-         }
-
-         var31 = 0;
+      if (var6 != null) {
+         return (var5 & 1) != 0;
       }
-
-      return var31 != 0;
+      if (var5 != 0) {
+         return false;
+      }
+      float var7 = RangesKt.coerceIn(var1 * 0.35F, 350.0F, 600.0F);
+      float var8 = RangesKt.coerceIn(var2 * 0.07F, 45.0F, 70.0F);
+      float var23 = RangesKt.coerceIn(var2 * 0.012F, 6.0F, 14.0F);
+      float var25 = RangesKt.coerceIn(var2 * 0.03F, 20.0F, 36.0F);
+      float var11 = RangesKt.coerceIn(var7 * 0.05F, 20.0F, 40.0F);
+      float var12 = var25 + var11 * 2;
+      float var13 = 5 * (var8 + var23);
+      float var14 = var8 + var11 * 2;
+      float var15 = var12 + var13 + var14 + var11;
+      float var16 = (var1 - var7) / 2;
+      float var17 = (var2 - var15) / 2;
+      if (!(var3 >= var16 && var3 <= var16 + var7 && var4 >= var17 && var4 <= var17 + var15)) {
+         this.d();
+         return true;
+      }
+      if (this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI != null) {
+         this.b((UUID)null);
+         return true;
+      }
+      if (this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII != null) {
+         if (!Intrinsics.areEqual(null, this.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll)) {
+            this.a((UUID)null);
+         }
+         return true;
+      }
+      return false;
    }
 
    @Override

@@ -519,12 +519,16 @@ while (true) {
 
   // PX-FIX synth restored from jar bytecode
   // PX-FIX synth restored from jar bytecode: Kotlin default-argument bridge
-  public me.octo.client.IlIIllIIlIlIlIllIIIlIIIlIIIllIlIlIIIlIIlIIIIIlllIIlllllIIlIllIIllIIIIlIIIIlIIIlIIIIll a(me.octo.client.IlIIllIIlIlIlIllIIIlIIIlIIIllIlIlIIIlIIlIIIIIlllIIlllllIIlIllIIllIIIIlIIIIlIIIlIIIIll p0, net.minecraft.core.BlockPos p1, net.minecraft.world.level.block.state.BlockState p2, int p3, java.lang.Object p4) {
+  public static me.octo.client.IlIIllIIlIlIlIllIIIlIIIlIIIllIlIlIIIlIIlIIIIIlllIIlllllIIlIllIIllIIIIlIIIIlIIIlIIIIll a(me.octo.client.IlIIllIIlIlIlIllIIIlIIIlIIIllIlIlIIIlIIlIIIIIlllIIlllllIIlIllIIllIIIIlIIIIlIIIlIIIIll p0, net.minecraft.core.BlockPos p1, net.minecraft.world.level.block.state.BlockState p2, int p3, java.lang.Object p4) {
      String var5 = me.octo.client.IllIIIIllIlIlIllllllllIIllIIllIIlllIllIlllIlIIIIlIIlIIlIlllllIlllIlllIIllIIllIIIlIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
-     if ((p3 & 1) != 0) {
-       p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+     int var6 = p3 & 1;
+     if (var5 != null) {
+       if (var6 != 0) {
+         p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+       }
+       var6 = p3 & 2;
      }
-     if ((p3 & 2) != 0) {
+     if (var6 != 0) {
        p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
      }
      return p0.a(p1, p2);

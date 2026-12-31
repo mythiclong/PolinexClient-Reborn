@@ -1,6 +1,5 @@
 package me.octo.client;
 
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.io.InputStream;
 import java.util.List;
 import kotlin.SinceKotlin;
@@ -43,42 +42,8 @@ public final class Polinex implements ModInitializer {
    private static String[] b;
 
    @me.octo.client.utils.IllIIlIlIlllIIIIllllIIllIlIIIIIllIllIIIllllIlllllIlIlIIlIIlIlIIIlIlIIIIIIlllIllllIIII
-   /**
-    * Managed reconstruction of the Fabric entrypoint - PARTIAL, and labelled as such.
-    *
-    * Evidence for this body (nothing here is guessed):
-    *  - `Polinex` declares three methods carrying `@SubscribeEvent` (confirmed in the jar), so it is a listener.
-    *  - The global event bus lives on the enum constant
-    *    `llII...ll.IIIIIIIIIllIlIll....lIIIIIllIIlIlllIllIIIllllIIIII...` and its register API is `a(Object)`.
-    *  - Every other listener in this tree registers with exactly `ENUM_CONSTANT.bus.a(this);` - eight such call
-      me.octo.client.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.a(me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIlllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI); // PX-RESTORE round356: register one module singleton
-      me.octo.client.lIIIlllIIIIIIlIlIIlIlIllIIIIlIllllIIllIlllIIIIIIIllllIIlIIIllIIIlIIIIlIIllIIllIlIllIll.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI.a(true); // PX-RESTORE round362: modules default to disabled (ctor sets false)
-      // PX-RESTORE round370: reflective bootstrap for a private-singleton 2-D handler
-      try {
-         Class<?> pxC = Class.forName("me.octo.client.IIIIlIlIlIIIIlIlIlIIIllIllllllllIIIIIlIIIlIlIIIIIIlllIIlIllIlIllIllIIlIlIlllIlllIIlII");
-         java.lang.reflect.Field pxF = pxC.getDeclaredField("IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIl");
-         pxF.setAccessible(true);
-         Object pxO = pxF.get(null);
-         if (pxO != null) {
-            me.octo.client.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.a(pxO);
-            if (pxO instanceof me.octo.client.llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIIIIIIIIIIIlIlIl) {
-               ((me.octo.client.llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIIIIIIIIIIIlIlIl)pxO).a(true);
-            }
-         }
-      } catch (Throwable pxT) { System.out.println("[PX] handler bootstrap failed: " + pxT); }
-    *    sites exist (e.g. llIlIlIllIIIllllIIIlIIlIlIIlII....java:78).
-    *
-    * What is NOT reconstructed: the seven private no-argument native methods a()..g(), the three string-pair
-    * methods, the PiP factory and the three event-handler bodies. They are unreachable from here because every one
-    * of them is `native` and `dev/jnic` binds nothing in this environment, so this entrypoint registers the
-    * listener and stops. See CURRENT-STATUS.md; this is a partial restoration, not a complete one.
-    */
+   // Partial Fabric startup. Class initialization has already published the companion.
    public void onInitialize() {
-      // PX-FIX r2002: the jar's native startup fully initialises the Identifier factory singleton before any
-      // rendering class <clinit> runs; the shader pipeline classes call its static field directly.
-      if (Polinex.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl == null) {
-         Polinex.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll();
-      }
       net.fabricmc.fabric.api.client.rendering.v1.PictureInPictureRendererRegistry.register(Polinex::a); // PX-FIX: without this the PiP state is submitted but never drawn (black screen)
       // PX-FIX r47: the jar's onInitialize() is native - it is what builds the module registry. Touching the
       // module-manager singleton runs its <clinit>, whose constructor creates every module, and each module
@@ -89,54 +54,10 @@ public final class Polinex implements ModInitializer {
       if (pxModuleRegistry != null) {
          System.out.println("[PX] module registry initialised: " + pxModuleRegistry.getClass().getName());
       }
-      // px-restore r2005: Polinex.c() native (RVA 0x41dd5) logs and starts the Fabric event bridge
-      // (`events.impl.base.IIlllIlIIIllll... IIlllIlIIIllll....a()` registers ClientTick/LevelRender/
-      // EntityLoad/LevelChange/ChunkLoad/RenderElement Fabric callbacks). This call was unreachable
-      // in the Java tree because its only caller was native code.
-      // px-restore r2005: Polinex.e() native (RVA 0x42f34) logs and registers the fixed listener set
-      // (five singleton listeners) on the mod bus; the list and a()V had no Java caller before.
-      me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("Init Polinex Listeners.");
-      me.octo.client.IlIllIIllIlIlIlIIlIIIlIIlIIlIIlIllllIIIllllIllIIIlllIIlIIIIlIIlllIlllIllIIIllIlIlIIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
-      me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("Init Polinex Events");
-      me.octo.client.events.impl.base.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
-      pxRegisterConfigKeybinds();
+      c();
+      d();
+      e();
       pxInstallKeybindTicker();
-      // PX-FIX r50: the jar's native startup also builds the feature-module registry. That registry lives in
-      // lIlIllIlIlIllIlllll...llIII and is filled by its <clinit>/loader; touching the list forces it to run,
-      // which is what makes the ClickGUI list modules and registers their per-module keybinds.
-      System.out.println("[PX] module registry size: " +
-         me.octo.client.lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.size());
-      me.octo.client.lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.a(); // PX-FIX r51: run the module loader the native startup used to call
-      // PX-FIX r734 + r2002: the jar's startup loads polinex/config.json, but that load has no reachable
-      // Java caller (it was driven from native code). Loading it at mod-init time makes the PiP module's
-      // settings application (aB) create a GLFW window while Minecraft.getInstance().getWindow() is still
-      // null, which the original never does. Defer the load to the client-initialized event, which the
-      // mixin posts from Minecraft.buildInitialScreens after the window exists.
-      me.octo.client.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.a(pxConfigLoader);
-      // PX-DEBUG r57: deterministic ClickGUI open (key injection is unreliable in the dev harness).
-      // Flip PX_DEBUG_OPEN_GUI to false to disable.
-      // PX-DEBUG r61: exercise the client command dispatcher once (proves /pnmacro end-to-end without key injection).
-      final boolean PX_DEBUG_RUN_COMMAND = false;
-      if (PX_DEBUG_RUN_COMMAND) {
-         net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents.END_CLIENT_TICK.register(pxClient -> {
-            if (pxClient.player != null && !pxCommandSent) {
-               pxCommandSent = true;
-               System.out.println("[PX-DEBUG] sending command pn");
-               pxClient.player.connection.sendCommand("pn");
-            }
-         });
-      }
-
-      final boolean PX_DEBUG_OPEN_GUI = false;
-      if (PX_DEBUG_OPEN_GUI) {
-         net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents.END_CLIENT_TICK.register(pxClient -> {
-            if (pxClient.player != null && pxClient.screen == null && !pxOpenGuiDone) {
-               pxOpenGuiDone = true;
-               System.out.println("[PX-DEBUG] opening ClickGUI programmatically");
-               pxClient.setScreen(new me.octo.client.lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIIIIIIll());
-            }
-         });
-      }
       me.octo.client.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.a(this);
       pxRegisterHandlers();
       // R2024: native onInitialize() invokes f() on this as its final startup step.
@@ -242,8 +163,6 @@ public final class Polinex implements ModInitializer {
       }
    }
 
-   private static boolean pxOpenGuiDone = false;
-   private static boolean pxCommandSent = false;
 
    private final void a() {
       // PX-RESTORE R2007: original native body at RVA 0x40106; startup wiring awaits the final helper.
@@ -255,11 +174,30 @@ public final class Polinex implements ModInitializer {
 
    private final native void b();
 
-   private final native void c();
+   private final void c() {
+      me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("Init Polinex Events");
+      me.octo.client.events.impl.base.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+   }
 
-   private final native void d();
+   private final void d() {
+      // PX-RESTORE R2031: original Windows JNI body at RVA 0x42141, in call order.
+      me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.e("Init Polinex Utils");
+      lIllllIIlIllIIlllIIlIllIIlIlIIllIlIlllIlIIlIIlllIIlIlllIlIlIIlllIllIlIIIIllIlIIlIIIlI.b();
+      lIllllIIlIllIIlllIIlIllIIlIlIIllIlIlllIlIIlIIlllIIlIlllIlIlIIlllIllIlIIIIllIlIIlIIIlI.d();
+      lIllllIIlIllIIlllIIlIllIIlIlIIllIlIlllIlIIlIIlllIIlIlllIlIlIIlllIllIlIIIIllIlIIlIIIlI.c();
+      me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.e("Init Polinex Modules");
+      llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIlIlIIlllIIIIIIIllIIllIIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(true);
+      lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.a();
+      llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIlIlIIlllIIIIIIIllIIllIIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.l();
+      me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.e("Init Polinex Keybindings");
+      llIlIlIllIIIIIlIlIllllIIIlllIIIlllIlIIlIIIlllIIIllIIIIIIllIIIIlIlIIllIIIlllIlIllIllll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.h();
+      me.octo.client.utils.IlllllllIIIlIlllllIIIllIlIIIlIlIlIIllllIlIlIlIlllIIIIlIIlIlllIllllIlIlIIlIIIlIIIIIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+   }
 
-   private final native void e();
+   private final void e() {
+      me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("Init Polinex Listeners.");
+      me.octo.client.IlIllIIllIlIlIlIIlIIIlIIlIIlIIlIllllIIIllllIllIIIlllIIlIIIIlIIlllIlllIllIIIllIlIlIIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+   }
 
    private final void f() {
       // PX-RESTORE R2008: original native body at RVA 0x43203.
@@ -339,25 +277,23 @@ public final class Polinex implements ModInitializer {
    @JvmStatic
    @NotNull
    public static final Identifier a(@NotNull String v0) {
-      if (Polinex.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl == null) {
-         Polinex.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll();
-      }
       return Polinex.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(v0);
    }
 
    @JvmStatic
    @NotNull
    public static final String b(@NotNull String v0) {
-      if (Polinex.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl == null) {
-         Polinex.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll();
-      }
       return Polinex.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(v0);
    }
 
    @Nullable
-   public static final native List<IlIllllllIlIlIllIlIIlllIIlIIIIllIllIIlIIIIlIIlIlIlllIIlIIllllIIIlIlIIlIIIlllIllIIlIIl> i();
+   public static final List<IlIllllllIlIlIllIlIIlllIIlIIIIllIllIIlIIIIlIIlIlIlllIIlIIllllIIIlIlIIlIIIlllIllIIlIIl> i() {
+      return Polinex.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+   }
 
-   public static final native void a(@Nullable List<IlIllllllIlIlIllIlIIlllIIlIIIIllIllIIlIIIIlIIlIlIlllIIlIIllllIIIlIlIIlIIIlllIllIIlIIl> v0);
+   public static final void a(@Nullable List<IlIllllllIlIlIllIlIIlllIIlIIIIllIllIIlIIIIlIIlIlIlllIIlIIllllIIIlIlIIlIIIlllIllIIlIIl> routes) {
+      Polinex.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(routes);
+   }
 
    public static final void b(@Nullable List<IlIllllllIlIlIllIlIIlllIIlIIIIllIllIIlIIIIlIIlIlIlllIIlIIllllIIIlIlIIlIIIlllIllIIlIIl> v0) {
       Polinex.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = v0;
@@ -367,9 +303,7 @@ public final class Polinex implements ModInitializer {
 
    private static native String a(int i0, int i1);
 
-static {
-      JNICLoader.init();
-      $jnicLoader();
+   static {
       $jnicClinit();
    }
 
@@ -416,7 +350,8 @@ static {
                   break label65;
                }
             } catch (Throwable var16) {
-               throw (RuntimeException)a(var16);
+               a(var16);
+               throw var16;
             }
 
             var10001 = 16204;
@@ -434,7 +369,8 @@ static {
                throw new IllegalStateException(("Resource not found: " + var3).toString());
             }
          } catch (Throwable var15) {
-            throw (RuntimeException)a(var15);
+            a(var15);
+            throw var15;
          }
 
          InputStream var4 =((InputStream)( var18));
@@ -879,13 +815,13 @@ static {
       }
 }
 
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicClinit() {
-    }
+   // R2127. The effective initializer (RVA 0x4f786) writes a fresh name first,
+   // then invokes the companion's marker constructor and publishes the receiver.
+   static void $jnicClinit() {
+      IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = new String("Polinex");
+      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(null);
+   }
 
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicLoader() {
-    }
    private static final String[][] PX_HANDLERS = {
       {"me.octo.client.IIlIIlIIlllIllllIIIlIlllIIIIlIllIIIlIIIIIIlIlIlIIIIlIIlIIIIlllIllIlIIlIIllIIllIIIIIll", "lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl"},
       {"me.octo.client.IlIllIIlIIIIllIIlIlIIIIIlIllllIIllIlIlIIllIlllIIlIlIllllIIIIlIllIlIIlllIIllllIIllIlll", "IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl"},

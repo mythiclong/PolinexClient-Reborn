@@ -322,25 +322,21 @@ public abstract class IllIlIIllllllIIllllIIllIIIlIIllIlllllIIlllIlIlllIIlIIIllIl
    }
 
    public final void a(@NotNull String var1) {
-      int[] var10000 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
-      short var10002 = -21895;
-      short var10003 = 7015;
+      int[] var2 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       Intrinsics.checkNotNullParameter(var1, "name");
-      int[] var2 = var10000;
-      var10000 = (int[])(Object)var1;
+      Object var10000 = var1;
       if (var2 == null) {
-         short var10001 = -21894;
-         var10002 = -2160;
          if (Intrinsics.areEqual(var1, "All")) {
             this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(0.0F);
             return;
          }
 
-         var10000 = (int[])(Object)(this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.get(var1));
+         var10000 = this.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.get(var1);
       }
 
-      Integer var9 = (Integer)(Object)var10000;
-      if ((Integer)(Object)var10000 != null) {
+      // Offset 58 casts the map value, or the name itself when the guard is non-null.
+      Integer var9 = (Integer)var10000;
+      if (var9 != null) {
          int var3 = var9;
          int var4 = this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d();
          int var5 = var3 - var4;

@@ -296,7 +296,7 @@ public final class lllIIIIIIIlIllIlIllIIIlllIllIIlIIIllIlIIIlllIIllllllIIllIlIII
          var14 + var12 / 2.0F,
          IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
             .c(),
-         false);
+         false, 16, null);
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
          this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.c()
             + this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
@@ -647,7 +647,7 @@ public final class lllIIIIIIIlIllIlIllIIIlllIllIIlIIIllIlIIIlllIIllllllIIllIlIII
                var4 + this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI / 2.0F - 4.0F,
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .c(),
-               false);
+               false, 16, null);
             var7 = 22.0F;
             var8 = 44.0F;
             float var9 = var7 * 2.0F + var8 + 8.0F;
@@ -768,7 +768,7 @@ public final class lllIIIIIIIlIllIlIllIIIlllIllIIlIIIllIlIIIlllIIllllllIIllIlIII
                var11 + var7 / 2.0F,
                IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   .a(),
-               false);
+               false, 16, null);
             var16 = var13 + var8 + 4.0F;
             float var32;
             var20 = (var32 = var1 - var16) == 0.0F ? 0 : (var32 < 0.0F ? -1 : 1);
@@ -1024,7 +1024,7 @@ public final class lllIIIIIIIlIllIlIllIIIlllIllIIlIIIllIlIIIlllIIllllllIIllIlIII
          boolean var12 = false;
          var10000 =(( var3) ? 1 : 0);
          if (var7 != 0) {
-            if (!var3) {
+            if (var3) {
                var15 = (int)((float)var4 * var0 / var5.guiWidth());
                var16 = (int)((float)var6 * var1 / var5.guiHeight());
                if (var7 != 0) {

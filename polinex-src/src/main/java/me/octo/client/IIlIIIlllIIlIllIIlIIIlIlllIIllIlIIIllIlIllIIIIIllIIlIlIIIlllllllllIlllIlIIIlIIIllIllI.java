@@ -1,9 +1,21 @@
 package me.octo.client;
 
+import java.io.BufferedInputStream;
+import java.io.BufferedOutputStream;
+import java.io.DataInputStream;
+import java.io.DataOutputStream;
 import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.Collection;
 import java.util.HashMap;
 import java.util.LinkedHashSet;
+import java.util.List;
 import kotlin.Unit;
+import kotlin.collections.ArraysKt;
+import kotlin.collections.CollectionsKt;
 import kotlin.io.FilesKt;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.Intrinsics;
@@ -28,520 +40,95 @@ public final class IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIllll
       var10002 = -10781;
       short var10003 = -11800;
       return var10000.a("generate-cache", "Generate world cache for pathfinding")
-         .a((kotlin.jvm.functions.Function1)null)
+         .a((Function1<llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII, Unit>)context -> a(this, context))
          .a();
    }
 
    private final void b() {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.c ()[Ljava/lang/String;
-      // 003: new java/io/File
-      // 006: dup
-      // 007: getstatic me/octo/client/llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIlIlIIlllIIIIIIIllIIllIIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIlIlIIlllIIIIIIIllIIllIIIl;
-      // 00a: invokevirtual me/octo/client/llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIlIlIIlllIIIIIIIllIIllIIIl.a ()Ljava/lang/String;
-      // 00d: getstatic me/octo/client/IIIllIlIIllIIlIlllIIIIlllllIllIlIIIIlIIIlIlIIIlIllIllIIlIIllIIIIllIIlIllIlIIllIllIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI Lme/octo/client/IIIllIlIIllIIlIlllIIIIlllllIllIlIIIIlIIIlIlIIIlIllIllIIlIIllIIIIllIIlIllIlIIllIllIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;
-      // 010: invokevirtual me/octo/client/IIIllIlIIllIIlIlllIIIIlllllIllIlIIIIlIIIlIlIIIlIllIllIIlIIllIIIIllIIlIllIlIIllIllIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()Ljava/lang/String;
-      // 013: invokespecial java/io/File.<init> (Ljava/lang/String;Ljava/lang/String;)V
-      // 016: astore 2
-      // 017: astore 1
-      // 018: aload 2
-      // 019: aload 1
-      // 01a: ifnull 030
-      // 01d: invokevirtual java/io/File.exists ()Z
-      // 020: ifne 02f
-      // 023: goto 02a
-      // 026: invokestatic me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 029: athrow
-      // 02a: return
-      // 02b: invokestatic me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 02e: athrow
-      // 02f: aload 2
-      // 030: invokedynamic accept ()Ljava/io/FileFilter; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ (Ljava/io/File;)Z, me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.a (Ljava/io/File;)Z, (Ljava/io/File;)Z ]
-      // 035: invokevirtual java/io/File.listFiles (Ljava/io/FileFilter;)[Ljava/io/File;
-      // 038: astore 4
-      // 03a: aload 4
-      // 03c: aload 1
-      // 03d: ifnull 04c
-      // 040: ifnull 0ab
-      // 043: goto 04a
-      // 046: invokestatic me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 049: athrow
-      // 04a: aload 4
-      // 04c: astore 6
-      // 04e: nop
-      // 04f: bipush 0
-      // 050: istore 7
-      // 052: aload 6
-      // 054: astore 8
-      // 056: new java/util/ArrayList
-      // 059: dup
-      // 05a: aload 6
-      // 05c: arraylength
-      // 05d: invokespecial java/util/ArrayList.<init> (I)V
-      // 060: checkcast java/util/Collection
-      // 063: astore 9
-      // 065: bipush 0
-      // 066: istore 10
-      // 068: bipush 0
-      // 069: istore 11
-      // 06b: aload 8
-      // 06d: arraylength
-      // 06e: istore 12
-      // 070: iload 11
-      // 072: iload 12
-      // 074: if_icmpge 0a2
-      // 077: aload 8
-      // 079: iload 11
-      // 07b: aaload
-      // 07c: astore 13
-      // 07e: aload 9
-      // 080: aload 13
-      // 082: astore 14
-      // 084: aload 1
-      // 085: ifnull 0a4
-      // 088: astore 27
-      // 08a: bipush 0
-      // 08b: istore 15
-      // 08d: aload 14
-      // 08f: invokevirtual java/io/File.getName ()Ljava/lang/String;
-      // 092: aload 27
-      // 094: swap
-      // 095: invokeinterface java/util/Collection.add (Ljava/lang/Object;)Z 2
-      // 09a: pop
-      // 09b: iinc 11 1
-      // 09e: aload 1
-      // 09f: ifnonnull 070
-      // 0a2: aload 9
-      // 0a4: checkcast java/util/List
-      // 0a7: nop
-      // 0a8: goto 0ae
-      // 0ab: invokestatic kotlin/collections/CollectionsKt.emptyList ()Ljava/util/List;
-      // 0ae: astore 3
-      // 0af: aload 0
-      // 0b0: getfield me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Ljava/util/HashMap;
-      // 0b3: invokevirtual java/util/HashMap.clear ()V
-      // 0b6: aload 3
-      // 0b7: invokeinterface java/util/List.iterator ()Ljava/util/Iterator; 1
-      // 0bc: astore 4
-      // 0be: aload 4
-      // 0c0: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 0c5: ifeq 470
-      // 0c8: aload 4
-      // 0ca: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 0cf: checkcast java/lang/String
-      // 0d2: astore 5
-      // 0d4: new java/io/File
-      // 0d7: dup
-      // 0d8: aload 2
-      // 0d9: aload 5
-      // 0db: invokespecial java/io/File.<init> (Ljava/io/File;Ljava/lang/String;)V
-      // 0de: astore 6
-      // 0e0: aload 6
-      // 0e2: invokedynamic accept ()Ljava/io/FileFilter; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ (Ljava/io/File;)Z, me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.b (Ljava/io/File;)Z, (Ljava/io/File;)Z ]
-      // 0e7: invokevirtual java/io/File.listFiles (Ljava/io/FileFilter;)[Ljava/io/File;
-      // 0ea: astore 8
-      // 0ec: aload 8
-      // 0ee: aload 1
-      // 0ef: ifnull 0fe
-      // 0f2: ifnull 118
-      // 0f5: goto 0fc
-      // 0f8: invokestatic me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0fb: athrow
-      // 0fc: aload 8
-      // 0fe: invokestatic kotlin/collections/ArraysKt.toList ([Ljava/lang/Object;)Ljava/util/List;
-      // 101: astore 9
-      // 103: aload 9
-      // 105: aload 1
-      // 106: ifnull 115
-      // 109: ifnull 118
-      // 10c: goto 113
-      // 10f: invokestatic me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 112: athrow
-      // 113: aload 9
-      // 115: goto 11b
-      // 118: goto 0be
-      // 11b: astore 7
-      // 11d: aload 7
-      // 11f: invokeinterface java/util/List.iterator ()Ljava/util/Iterator; 1
-      // 124: astore 8
-      // 126: aload 8
-      // 128: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 12d: ifeq 258
-      // 130: aload 8
-      // 132: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 137: checkcast java/io/File
-      // 13a: astore 9
-      // 13c: new java/io/BufferedInputStream
-      // 13f: dup
-      // 140: new java/io/FileInputStream
-      // 143: dup
-      // 144: aload 9
-      // 146: invokespecial java/io/FileInputStream.<init> (Ljava/io/File;)V
-      // 149: checkcast java/io/InputStream
-      // 14c: ldc 65536
-      // 14e: invokespecial java/io/BufferedInputStream.<init> (Ljava/io/InputStream;I)V
-      // 151: checkcast java/io/Closeable
-      // 154: astore 10
-      // 156: aconst_null
-      // 157: astore 11
-      // 159: nop
-      // 15a: aload 10
-      // 15c: checkcast java/io/BufferedInputStream
-      // 15f: astore 12
-      // 161: bipush 0
-      // 162: istore 13
-      // 164: new java/io/DataInputStream
-      // 167: dup
-      // 168: aload 12
-      // 16a: checkcast java/io/InputStream
-      // 16d: invokespecial java/io/DataInputStream.<init> (Ljava/io/InputStream;)V
-      // 170: checkcast java/io/Closeable
-      // 173: astore 14
-      // 175: aconst_null
-      // 176: astore 15
-      // 178: nop
-      // 179: aload 14
-      // 17b: checkcast java/io/DataInputStream
-      // 17e: astore 16
-      // 180: bipush 0
-      // 181: istore 17
-      // 183: aload 16
-      // 185: invokevirtual java/io/DataInputStream.readInt ()I
-      // 188: istore 18
-      // 18a: bipush 0
-      // 18b: aload 1
-      // 18c: ifnull 0c5
-      // 18f: istore 19
-      // 191: iload 19
-      // 193: iload 18
-      // 195: if_icmpge 20e
-      // 198: iload 19
-      // 19a: istore 20
-      // 19c: bipush 0
-      // 19d: istore 21
-      // 19f: aload 16
-      // 1a1: invokevirtual java/io/DataInputStream.readByte ()B
-      // 1a4: istore 22
-      // 1a6: aload 16
-      // 1a8: invokevirtual java/io/DataInputStream.readInt ()I
-      // 1ab: istore 23
-      // 1ad: aload 16
-      // 1af: invokevirtual java/io/DataInputStream.readInt ()I
-      // 1b2: istore 24
-      // 1b4: aload 16
-      // 1b6: invokevirtual java/io/DataInputStream.readInt ()I
-      // 1b9: istore 25
-      // 1bb: new me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll
-      // 1be: dup
-      // 1bf: iload 23
-      // 1c1: bipush 4
-      // 1c2: ishr
-      // 1c3: iload 25
-      // 1c5: bipush 4
-      // 1c6: ishr
-      // 1c7: invokespecial me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.<init> (II)V
-      // 1ca: astore 26
-      // 1cc: aload 0
-      // 1cd: getfield me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Ljava/util/HashMap;
-      // 1d0: aload 26
-      // 1d2: invokedynamic invoke ()Lkotlin/jvm/functions/Function1; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ (Ljava/lang/Object;)Ljava/lang/Object;, me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.a (Lme/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Ljava/util/LinkedHashSet;, (Lme/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;)Ljava/util/LinkedHashSet; ]
-      // 1d7: invokedynamic apply (Lkotlin/jvm/functions/Function1;)Ljava/util/function/Function; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ (Ljava/lang/Object;)Ljava/lang/Object;, me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.a (Lkotlin/jvm/functions/Function1;Ljava/lang/Object;)Ljava/util/LinkedHashSet;, (Ljava/lang/Object;)Ljava/util/LinkedHashSet; ]
-      // 1dc: invokevirtual java/util/HashMap.computeIfAbsent (Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
-      // 1df: checkcast java/util/LinkedHashSet
-      // 1e2: new me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
-      // 1e5: dup
-      // 1e6: iload 23
-      // 1e8: bipush 15
-      // 1ea: iand
-      // 1eb: iload 24
-      // 1ed: iload 25
-      // 1ef: bipush 15
-      // 1f1: iand
-      // 1f2: iload 22
-      // 1f4: invokespecial me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.<init> (IIIB)V
-      // 1f7: invokevirtual java/util/LinkedHashSet.add (Ljava/lang/Object;)Z
-      // 1fa: pop
-      // 1fb: nop
-      // 1fc: iinc 19 1
-      // 1ff: aload 1
-      // 200: ifnull 20f
-      // 203: aload 1
-      // 204: ifnonnull 191
-      // 207: goto 20e
-      // 20a: invokestatic me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 20d: athrow
-      // 20e: nop
-      // 20f: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 212: astore 16
-      // 214: aload 14
-      // 216: aload 15
-      // 218: invokestatic kotlin/io/CloseableKt.closeFinally (Ljava/io/Closeable;Ljava/lang/Throwable;)V
-      // 21b: goto 233
-      // 21e: astore 17
-      // 220: aload 17
-      // 222: astore 15
-      // 224: aload 17
-      // 226: athrow
-      // 227: astore 17
-      // 229: aload 14
-      // 22b: aload 15
-      // 22d: invokestatic kotlin/io/CloseableKt.closeFinally (Ljava/io/Closeable;Ljava/lang/Throwable;)V
-      // 230: aload 17
-      // 232: athrow
-      // 233: nop
-      // 234: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 237: astore 12
-      // 239: aload 10
-      // 23b: aload 11
-      // 23d: invokestatic kotlin/io/CloseableKt.closeFinally (Ljava/io/Closeable;Ljava/lang/Throwable;)V
-      // 240: goto 126
-      // 243: astore 13
-      // 245: aload 13
-      // 247: astore 11
-      // 249: aload 13
-      // 24b: athrow
-      // 24c: astore 13
-      // 24e: aload 10
-      // 250: aload 11
-      // 252: invokestatic kotlin/io/CloseableKt.closeFinally (Ljava/io/Closeable;Ljava/lang/Throwable;)V
-      // 255: aload 13
-      // 257: athrow
-      // 258: new java/io/File
-      // 25b: dup
-      // 25c: aload 2
-      // 25d: aload 5
-      // 25f: sipush -10773
-      // 262: sipush 26473
-      // 265: pop2
-      // 266: ldc_w ".dat"
-      // 269: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 26e: invokespecial java/io/File.<init> (Ljava/io/File;Ljava/lang/String;)V
-      // 271: astore 8
-      // 273: aload 0
-      // 274: getfield me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Ljava/util/HashMap;
-      // 277: invokevirtual java/util/HashMap.values ()Ljava/util/Collection;
-      // 27a: dup
-      // 27b: sipush -10780
-      // 27e: sipush -129
-      // 281: pop2
-      // 282: ldc_w "<get-values>(...)"
-      // 285: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 288: checkcast java/lang/Iterable
-      // 28b: astore 10
-      // 28d: bipush 0
-      // 28e: istore 11
-      // 290: aload 10
-      // 292: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-      // 297: astore 12
-      // 299: aload 12
-      // 29b: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 2a0: ifeq 2d0
-      // 2a3: aload 12
-      // 2a5: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 2aa: astore 13
-      // 2ac: iload 11
-      // 2ae: aload 13
-      // 2b0: checkcast java/util/LinkedHashSet
-      // 2b3: astore 14
-      // 2b5: istore 27
-      // 2b7: bipush 0
-      // 2b8: istore 15
-      // 2ba: aload 14
-      // 2bc: invokevirtual java/util/LinkedHashSet.size ()I
-      // 2bf: istore 28
-      // 2c1: iload 27
-      // 2c3: iload 28
-      // 2c5: iadd
-      // 2c6: istore 11
-      // 2c8: aload 1
-      // 2c9: ifnull 0be
-      // 2cc: aload 1
-      // 2cd: ifnonnull 299
-      // 2d0: iload 11
-      // 2d2: istore 9
-      // 2d4: bipush 4
-      // 2d5: aload 0
-      // 2d6: getfield me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Ljava/util/HashMap;
-      // 2d9: invokevirtual java/util/HashMap.keySet ()Ljava/util/Set;
-      // 2dc: invokeinterface java/util/Set.size ()I 1
-      // 2e1: bipush 12
-      // 2e3: imul
-      // 2e4: iadd
-      // 2e5: iload 9
-      // 2e7: bipush 5
-      // 2e8: imul
-      // 2e9: iadd
-      // 2ea: istore 10
-      // 2ec: new java/io/BufferedOutputStream
-      // 2ef: dup
-      // 2f0: new java/io/FileOutputStream
-      // 2f3: dup
-      // 2f4: aload 8
-      // 2f6: invokespecial java/io/FileOutputStream.<init> (Ljava/io/File;)V
-      // 2f9: checkcast java/io/OutputStream
-      // 2fc: iload 10
-      // 2fe: invokespecial java/io/BufferedOutputStream.<init> (Ljava/io/OutputStream;I)V
-      // 301: checkcast java/io/Closeable
-      // 304: astore 11
-      // 306: aconst_null
-      // 307: astore 12
-      // 309: nop
-      // 30a: aload 11
-      // 30c: checkcast java/io/BufferedOutputStream
-      // 30f: astore 13
-      // 311: bipush 0
-      // 312: istore 14
-      // 314: new java/io/DataOutputStream
-      // 317: dup
-      // 318: aload 13
-      // 31a: checkcast java/io/OutputStream
-      // 31d: invokespecial java/io/DataOutputStream.<init> (Ljava/io/OutputStream;)V
-      // 320: checkcast java/io/Closeable
-      // 323: astore 15
-      // 325: aconst_null
-      // 326: astore 16
-      // 328: nop
-      // 329: aload 15
-      // 32b: checkcast java/io/DataOutputStream
-      // 32e: astore 17
-      // 330: bipush 0
-      // 331: istore 18
-      // 333: aload 17
-      // 335: aload 0
-      // 336: getfield me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Ljava/util/HashMap;
-      // 339: invokevirtual java/util/HashMap.size ()I
-      // 33c: invokevirtual java/io/DataOutputStream.writeInt (I)V
-      // 33f: aload 0
-      // 340: getfield me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Ljava/util/HashMap;
-      // 343: checkcast java/util/Map
-      // 346: invokeinterface java/util/Map.entrySet ()Ljava/util/Set; 1
-      // 34b: invokeinterface java/util/Set.iterator ()Ljava/util/Iterator; 1
-      // 350: astore 19
-      // 352: aload 19
-      // 354: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 359: ifeq 3fe
-      // 35c: aload 19
-      // 35e: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 363: checkcast java/util/Map$Entry
-      // 366: astore 20
-      // 368: aload 20
-      // 36a: invokeinterface java/util/Map$Entry.getKey ()Ljava/lang/Object; 1
-      // 36f: checkcast me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll
-      // 372: astore 21
-      // 374: aload 20
-      // 376: invokeinterface java/util/Map$Entry.getValue ()Ljava/lang/Object; 1
-      // 37b: checkcast java/util/LinkedHashSet
-      // 37e: astore 22
-      // 380: aload 17
-      // 382: aload 22
-      // 384: invokevirtual java/util/LinkedHashSet.size ()I
-      // 387: invokevirtual java/io/DataOutputStream.writeInt (I)V
-      // 38a: aload 17
-      // 38c: aload 21
-      // 38e: invokevirtual me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a ()I
-      // 391: invokevirtual java/io/DataOutputStream.writeInt (I)V
-      // 394: aload 17
-      // 396: aload 21
-      // 398: invokevirtual me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b ()I
-      // 39b: invokevirtual java/io/DataOutputStream.writeInt (I)V
-      // 39e: aload 22
-      // 3a0: invokevirtual java/util/LinkedHashSet.iterator ()Ljava/util/Iterator;
-      // 3a3: dup
-      // 3a4: sipush -10777
-      // 3a7: sipush -18287
-      // 3aa: pop2
-      // 3ab: ldc_w "iterator(...)"
-      // 3ae: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 3b1: astore 23
-      // 3b3: aload 23
-      // 3b5: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 3ba: ifeq 352
-      // 3bd: aload 23
-      // 3bf: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 3c4: dup
-      // 3c5: sipush -10778
-      // 3c8: sipush -30018
-      // 3cb: pop2
-      // 3cc: ldc_w "next(...)"
-      // 3cf: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 3d2: checkcast me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
-      // 3d5: astore 24
-      // 3d7: aload 17
-      // 3d9: aload 24
-      // 3db: invokevirtual me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.d ()B
-      // 3de: invokevirtual java/io/DataOutputStream.writeByte (I)V
-      // 3e1: aload 17
-      // 3e3: aload 24
-      // 3e5: invokevirtual me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.e ()I
-      // 3e8: invokevirtual java/io/DataOutputStream.writeInt (I)V
-      // 3eb: aload 1
-      // 3ec: ifnull 39e
-      // 3ef: aload 1
-      // 3f0: ifnull 404
-      // 3f3: aload 1
-      // 3f4: ifnonnull 3b3
-      // 3f7: goto 3fe
-      // 3fa: invokestatic me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 3fd: athrow
-      // 3fe: aload 17
-      // 400: invokevirtual java/io/DataOutputStream.flush ()V
-      // 403: nop
-      // 404: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 407: astore 17
-      // 409: aload 15
-      // 40b: aload 16
-      // 40d: invokestatic kotlin/io/CloseableKt.closeFinally (Ljava/io/Closeable;Ljava/lang/Throwable;)V
-      // 410: goto 428
-      // 413: astore 18
-      // 415: aload 18
-      // 417: astore 16
-      // 419: aload 18
-      // 41b: athrow
-      // 41c: astore 18
-      // 41e: aload 15
-      // 420: aload 16
-      // 422: invokestatic kotlin/io/CloseableKt.closeFinally (Ljava/io/Closeable;Ljava/lang/Throwable;)V
-      // 425: aload 18
-      // 427: athrow
-      // 428: nop
-      // 429: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 42c: astore 13
-      // 42e: aload 11
-      // 430: aload 12
-      // 432: invokestatic kotlin/io/CloseableKt.closeFinally (Ljava/io/Closeable;Ljava/lang/Throwable;)V
-      // 435: goto 44d
-      // 438: astore 14
-      // 43a: aload 14
-      // 43c: astore 12
-      // 43e: aload 14
-      // 440: athrow
-      // 441: astore 14
-      // 443: aload 11
-      // 445: aload 12
-      // 447: invokestatic kotlin/io/CloseableKt.closeFinally (Ljava/io/Closeable;Ljava/lang/Throwable;)V
-      // 44a: aload 14
-      // 44c: athrow
-      // 44d: aload 0
-      // 44e: getfield me/octo/client/IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Ljava/util/HashMap;
-      // 451: invokevirtual java/util/HashMap.clear ()V
-      // 454: aload 8
-      // 456: invokevirtual java/io/File.getName ()Ljava/lang/String;
-      // 459: sipush -10784
-      // 45c: sipush -22006
-      // 45f: pop2
-      // 460: ldc_w "Wrote all files to "
-      // 463: swap
-      // 464: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 469: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c (Ljava/lang/String;)V
-      // 46c: aload 1
-      // 46d: ifnonnull 0be
-      // 470: return
+      String[] guard = c();
+      File root = new File(llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIlIlIIlllIIIIIIIllIIllIIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(), IIIllIlIIllIIlIlllIIIIlllllIllIlIIIIlIIIlIlIIIlIllIllIIlIIllIIIIllIIlIllIlIIllIllIIll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI.a());
+      if (guard != null && !root.exists()) {
+         return;
+      }
+
+      File[] directories = root.listFiles((java.io.FileFilter)IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI::a);
+      List<String> regions;
+      if (directories == null && guard != null) {
+         regions = CollectionsKt.emptyList();
+      } else {
+         regions = new ArrayList<>(directories.length);
+         for (File directory : directories) {
+            if (guard == null) {
+               break;
+            }
+            regions.add(directory.getName());
+         }
+      }
+
+      this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.clear();
+      try {
+         for (String region : regions) {
+            File directory = new File(root, region);
+            File[] files = directory.listFiles(IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI::b);
+            if (files == null) {
+               continue;
+            }
+            List<File> inputs = ArraysKt.toList(files);
+            if (inputs == null) {
+               continue;
+            }
+            for (File file : inputs) {
+               try (BufferedInputStream buffer = new BufferedInputStream(new FileInputStream(file), 65536);
+                    DataInputStream input = new DataInputStream(buffer)) {
+                  int count = input.readInt();
+                  for (int i = 0; i < count; i++) {
+                     byte type = input.readByte();
+                     int x = input.readInt();
+                     int y = input.readInt();
+                     int z = input.readInt();
+                     llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll chunk = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(x >> 4, z >> 4);
+                     Function1<llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll, LinkedHashSet<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>> factory = IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI::a;
+                     this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.computeIfAbsent(chunk, key -> a(factory, key))
+                        .add(new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(x & 15, y, z & 15, type));
+                  }
+               }
+            }
+
+            File outputFile = new File(root, region + ".dat");
+            Collection<LinkedHashSet<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>> values = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.values();
+            Intrinsics.checkNotNullExpressionValue(values, "<get-values>(...)");
+            int total = 0;
+            for (var blocks : values) {
+               total += blocks.size();
+            }
+            int size = 4 + this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.keySet().size() * 12 + total * 5;
+            try (BufferedOutputStream buffer = new BufferedOutputStream(new FileOutputStream(outputFile), size);
+                 DataOutputStream output = new DataOutputStream(buffer)) {
+               output.writeInt(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.size());
+               for (var entry : this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.entrySet()) {
+                  var chunk = entry.getKey();
+                  var blocks = entry.getValue();
+                  output.writeInt(blocks.size());
+                  output.writeInt(chunk.a());
+                  output.writeInt(chunk.b());
+                  var iterator = blocks.iterator();
+                  Intrinsics.checkNotNullExpressionValue(iterator, "iterator(...)");
+                  while (iterator.hasNext()) {
+                     Object value = iterator.next();
+                     Intrinsics.checkNotNullExpressionValue(value, "next(...)");
+                     IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI block = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)value;
+                     output.writeByte(block.d());
+                     output.writeInt(block.e());
+                  }
+               }
+               output.flush();
+            }
+            this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.clear();
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Wrote all files to " + outputFile.getName());
+         }
+      } catch (IOException failure) {
+         kotlin.ResultKt.throwOnFailure(kotlin.ResultKt.createFailure(failure));
+      }
    }
 
    private static final Unit a(
@@ -1515,6 +1102,9 @@ public final class IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIllll
          return b[var2];
       }
          public static me.octo.client.IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(me.octo.client.IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI p0, int p1, int p2, int p3, byte p4, int mask, java.lang.Object marker) {
+         if (IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.c() == null) {
+            return p0.a(p1, p2, p3, (byte)(mask & 1));
+         }
          if ((mask & 1) != 0) { p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl; }
          if ((mask & 2) != 0) { p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII; }
          if ((mask & 4) != 0) { p3 = p0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl; }
@@ -1991,6 +1581,9 @@ public final class IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIllll
          return b[var2];
       }
          public static me.octo.client.IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(me.octo.client.IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll p0, int p1, int p2, int mask, java.lang.Object marker) {
+         if (IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.c() == null) {
+            return p0.a(p1, mask & 1);
+         }
          if ((mask & 1) != 0) { p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl; }
          if ((mask & 2) != 0) { p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII; }
          return p0.a(p1, p2);

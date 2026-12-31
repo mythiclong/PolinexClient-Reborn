@@ -8,13 +8,14 @@ public abstract class IlIllIlIIllllllIIIIlIIlIIIIIIlllllIIIlIIllIIlllIlIlIIIlIII
    @Override
    public void c(char var1, int var2) {
       int var3 = llIIlIlIlIIIlIIIIlIllIlIllIllIIlIlIIllllIllIlllIlIIIllllllllllIlIllIIlllIlIIlIIIlllIl.ak();
-      int var10000 = 0;
       boolean var10000x = this.ag()
          .a(
             var2,
             () -> a(this),
             () -> b(this)
          );
+      // Offsets 25, 41 and 179 forward the selection result directly to 226.
+      int var10000 = var10000x ? 1 : 0;
       if (var3 == 0) {
          if (var10000x) {
             this.a(me.octo.client.utils.lllIlIllIIlllllllIIlllllIIIlIIIllIllIIIIIIlIllIlllIlllllIIIllIIIIIIlIllIIIIIlllIIIIIl.a());
@@ -35,7 +36,7 @@ public abstract class IlIllIlIIllllllIIIIlIIlIIIIIIlllllIIIlIIllIIlllIlIlIIIlIII
                      }
                   }
 
-                  var10000 = this.ad().length();
+                  var10000 = ((CharSequence)this.ad()).length();
                }
 
                if (var3 == 0) {
@@ -95,7 +96,7 @@ public abstract class IlIllIlIIllllllIIIIlIIlIIIIIIlllllIIIlIIllIIlllIlIlIIIlIII
 
       do {
          boolean var10000;
-         if (this.ad().length() > 0) {
+         if (((CharSequence)this.ad()).length() > 0) {
             var10000 = true;
             if (var1 != 0) {
             }

@@ -73,7 +73,7 @@ public final class IlIIIIlIlIllllllIIIlIllIIlllIllllIIIIlIIIIllIlIlIIIlIIIIllIIl
          me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII var2 = me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
          File var3 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
          boolean var4 = false;
-         String var6 = FilesKt.readText(var3, null);
+         String var6 = FilesKt.readText(var3, java.nio.charset.StandardCharsets.UTF_8);
          boolean var7 = false;
          lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = (lIIIIlllIIIllIllIlIIlIllllllllIIlIIIIIllIlIIlIllllIIIIIllIIIlIlllIlllIIlIIlIIllIIIIll)me.octo.client.utils.llllllIIIllllIIlllIIIlIlIIlIIIIlIIllllIlllIllIIIIllIIIlllIIlllIlIllllllIlIlllllllIIII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
             .fromJson(var6, lIIIIlllIIIllIllIlIIlIllllllllIIlIIIIIllIlIIlIllllIIIIIllIIIlIlllIlllIIlIIlIIllIIIIll.class);

@@ -1,15 +1,21 @@
 package me.octo.client;
 
+import com.mojang.blaze3d.buffers.GpuBuffer;
 import com.mojang.blaze3d.buffers.GpuBufferSlice;
+import com.mojang.blaze3d.buffers.Std140Builder;
 import com.mojang.blaze3d.pipeline.RenderTarget;
+import com.mojang.blaze3d.systems.RenderPass;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.textures.FilterMode;
 import com.mojang.blaze3d.textures.GpuSampler;
+import com.mojang.blaze3d.textures.GpuTexture;
 import com.mojang.blaze3d.textures.GpuTextureView;
 import com.mojang.blaze3d.vertex.PoseStack;
 import kotlin.Lazy;
 import kotlin.LazyKt;
+import kotlin.NoWhenBranchMatchedException;
 import kotlin.Unit;
+import kotlin.jdk7.AutoCloseableKt;
 import kotlin.jvm.JvmStatic;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.Intrinsics;
@@ -17,9 +23,14 @@ import me.octo.client.events.impl.IIIIlllIlllIllIlllIIlIlIlIIIlIlIlllIlIlIlIIIlI
 import me.octo.client.events.impl.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl;
 import me.octo.client.events.impl.base.EventPriority;
 import me.octo.client.events.impl.base.annotations.SubscribeEvent;
+import me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII;
 import me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI;
+import net.minecraft.client.Camera;
+import net.minecraft.client.Minecraft;
 import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.NotNull;
+import org.lwjgl.opengl.GL11C;
 
 public final class lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl {
    @NotNull
@@ -160,7 +171,7 @@ public final class lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllII
       var10001 = -12363;
       var10002 = -3735;
       Intrinsics.checkNotNullParameter(var2, "color");
-      a(var0.b(), null);
+      a(var0.b(), var3 -> a(var1, var2, var3));
    }
 
    @JvmStatic
@@ -178,1036 +189,325 @@ public final class lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllII
       var10001 = -12371;
       var10002 = 9028;
       Intrinsics.checkNotNullParameter(var2, "color");
-      b(var0.b(), null);
+      b(var0.b(), var3 -> b(var1, var2, var3));
    }
 
    @JvmStatic
    public static final void a(
-      @NotNull PoseStack param0, @NotNull Function1<? super IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI, Unit> param1
+      @NotNull PoseStack var0, @NotNull Function1<? super IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI, Unit> var1
    ) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b ()Z
-      // 003: aload 0
-      // 004: sipush -12388
-      // 007: sipush 797
-      // 00a: pop2
-      // 00b: ldc "matrices"
-      // 00d: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 010: aload 1
-      // 011: sipush -12400
-      // 014: sipush 21741
-      // 017: pop2
-      // 018: ldc "action"
-      // 01a: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 01d: istore 2
-      // 01e: getstatic me/octo/client/utils/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lnet/minecraft/client/Minecraft;
-      // 021: getfield net/minecraft/client/Minecraft.level Lnet/minecraft/client/multiplayer/ClientLevel;
-      // 024: ifnonnull 02c
-      // 027: return
-      // 028: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 02b: athrow
-      // 02c: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 02f: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.h ()Lcom/mojang/blaze3d/pipeline/RenderTarget;
-      // 032: dup
-      // 033: ifnonnull 03c
-      // 036: pop
-      // 037: return
-      // 038: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 03b: athrow
-      // 03c: astore 3
-      // 03d: bipush 1
-      // 03e: putstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Z
-      // 041: nop
-      // 042: aload 0
-      // 043: astore 4
-      // 045: aload 3
-      // 046: astore 5
-      // 048: getstatic me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-      // 04b: astore 6
-      // 04d: getstatic me/octo/client/utils/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lnet/minecraft/client/Minecraft;
-      // 050: getfield net/minecraft/client/Minecraft.gameRenderer Lnet/minecraft/client/renderer/GameRenderer;
-      // 053: invokevirtual net/minecraft/client/renderer/GameRenderer.getMainCamera ()Lnet/minecraft/client/Camera;
-      // 056: dup
-      // 057: sipush -12357
-      // 05a: sipush 29137
-      // 05d: pop2
-      // 05e: ldc "getMainCamera(...)"
-      // 060: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 063: astore 7
-      // 065: bipush 0
-      // 066: istore 8
-      // 068: sipush 2848
-      // 06b: invokestatic org/lwjgl/opengl/GL11C.glEnable (I)V
-      // 06e: getstatic me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 071: aload 5
-      // 073: aload 4
-      // 075: aload 7
-      // 077: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b (Lcom/mojang/blaze3d/pipeline/RenderTarget;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;)Lme/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI;
-      // 07a: astore 9
-      // 07c: nop
-      // 07d: aload 6
-      // 07f: getstatic me/octo/client/lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl [I
-      // 082: swap
-      // 083: invokevirtual me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.ordinal ()I
-      // 086: iaload
-      // 087: tableswitch 393 1 2 21 207
-      // 09c: aload 9
-      // 09e: astore 10
-      // 0a0: bipush 0
-      // 0a1: istore 11
-      // 0a3: aload 10
-      // 0a5: astore 12
-      // 0a7: getstatic me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-      // 0aa: astore 13
-      // 0ac: bipush 0
-      // 0ad: istore 14
-      // 0af: aload 12
-      // 0b1: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.d ()Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-      // 0b4: astore 15
-      // 0b6: aload 12
-      // 0b8: aload 13
-      // 0ba: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 0bd: nop
-      // 0be: aload 12
-      // 0c0: astore 16
-      // 0c2: bipush 0
-      // 0c3: istore 17
-      // 0c5: aload 16
-      // 0c7: astore 18
-      // 0c9: bipush 0
-      // 0ca: istore 19
-      // 0cc: aload 18
-      // 0ce: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.b ()Lcom/mojang/blaze3d/vertex/PoseStack;
-      // 0d1: astore 20
-      // 0d3: bipush 0
-      // 0d4: istore 21
-      // 0d6: aload 20
-      // 0d8: invokevirtual com/mojang/blaze3d/vertex/PoseStack.pushPose ()V
-      // 0db: nop
-      // 0dc: aload 20
-      // 0de: astore 22
-      // 0e0: bipush 0
-      // 0e1: istore 23
-      // 0e3: aload 18
-      // 0e5: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.c ()Lnet/minecraft/client/Camera;
-      // 0e8: invokevirtual net/minecraft/client/Camera.position ()Lnet/minecraft/world/phys/Vec3;
-      // 0eb: dup
-      // 0ec: sipush -12389
-      // 0ef: sipush 32648
-      // 0f2: pop2
-      // 0f3: ldc "position(...)"
-      // 0f5: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 0f8: astore 24
-      // 0fa: aload 22
-      // 0fc: aload 24
-      // 0fe: getfield net/minecraft/world/phys/Vec3.x D
-      // 101: dneg
-      // 102: aload 24
-      // 104: getfield net/minecraft/world/phys/Vec3.y D
-      // 107: dneg
-      // 108: aload 24
-      // 10a: getfield net/minecraft/world/phys/Vec3.z D
-      // 10d: dneg
-      // 10e: invokevirtual com/mojang/blaze3d/vertex/PoseStack.translate (DDD)V
-      // 111: aload 18
-      // 113: astore 25
-      // 115: bipush 0
-      // 116: istore 26
-      // 118: aload 1
-      // 119: aload 25
-      // 11b: invokeinterface kotlin/jvm/functions/Function1.invoke (Ljava/lang/Object;)Ljava/lang/Object; 2
-      // 120: pop
-      // 121: nop
-      // 122: nop
-      // 123: nop
-      // 124: aload 20
-      // 126: invokevirtual com/mojang/blaze3d/vertex/PoseStack.popPose ()V
-      // 129: goto 136
-      // 12c: astore 25
-      // 12e: aload 20
-      // 130: invokevirtual com/mojang/blaze3d/vertex/PoseStack.popPose ()V
-      // 133: aload 25
-      // 135: athrow
-      // 136: nop
-      // 137: nop
-      // 138: nop
-      // 139: nop
-      // 13a: aload 12
-      // 13c: aload 15
-      // 13e: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 141: goto 150
-      // 144: astore 16
-      // 146: aload 12
-      // 148: aload 15
-      // 14a: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 14d: aload 16
-      // 14f: athrow
-      // 150: nop
-      // 151: nop
-      // 152: iload 2
-      // 153: ifne 21c
-      // 156: aload 9
-      // 158: astore 10
-      // 15a: bipush 0
-      // 15b: istore 11
-      // 15d: aload 10
-      // 15f: astore 12
-      // 161: getstatic me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-      // 164: astore 13
-      // 166: bipush 0
-      // 167: istore 14
-      // 169: aload 12
-      // 16b: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.d ()Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-      // 16e: astore 15
-      // 170: aload 12
-      // 172: aload 13
-      // 174: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 177: nop
-      // 178: aload 12
-      // 17a: astore 17
-      // 17c: bipush 0
-      // 17d: istore 18
-      // 17f: aload 17
-      // 181: astore 19
-      // 183: bipush 0
-      // 184: istore 20
-      // 186: aload 19
-      // 188: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.b ()Lcom/mojang/blaze3d/vertex/PoseStack;
-      // 18b: astore 21
-      // 18d: bipush 0
-      // 18e: istore 22
-      // 190: aload 21
-      // 192: invokevirtual com/mojang/blaze3d/vertex/PoseStack.pushPose ()V
-      // 195: nop
-      // 196: aload 21
-      // 198: astore 23
-      // 19a: bipush 0
-      // 19b: istore 24
-      // 19d: aload 19
-      // 19f: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.c ()Lnet/minecraft/client/Camera;
-      // 1a2: invokevirtual net/minecraft/client/Camera.position ()Lnet/minecraft/world/phys/Vec3;
-      // 1a5: dup
-      // 1a6: sipush -12389
-      // 1a9: sipush 32648
-      // 1ac: pop2
-      // 1ad: ldc "position(...)"
-      // 1af: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 1b2: astore 25
-      // 1b4: aload 23
-      // 1b6: aload 25
-      // 1b8: getfield net/minecraft/world/phys/Vec3.x D
-      // 1bb: dneg
-      // 1bc: aload 25
-      // 1be: getfield net/minecraft/world/phys/Vec3.y D
-      // 1c1: dneg
-      // 1c2: aload 25
-      // 1c4: getfield net/minecraft/world/phys/Vec3.z D
-      // 1c7: dneg
-      // 1c8: invokevirtual com/mojang/blaze3d/vertex/PoseStack.translate (DDD)V
-      // 1cb: aload 19
-      // 1cd: astore 26
-      // 1cf: bipush 0
-      // 1d0: istore 27
-      // 1d2: aload 1
-      // 1d3: aload 26
-      // 1d5: invokeinterface kotlin/jvm/functions/Function1.invoke (Ljava/lang/Object;)Ljava/lang/Object; 2
-      // 1da: pop
-      // 1db: nop
-      // 1dc: nop
-      // 1dd: nop
-      // 1de: aload 21
-      // 1e0: invokevirtual com/mojang/blaze3d/vertex/PoseStack.popPose ()V
-      // 1e3: goto 1f0
-      // 1e6: astore 26
-      // 1e8: aload 21
-      // 1ea: invokevirtual com/mojang/blaze3d/vertex/PoseStack.popPose ()V
-      // 1ed: aload 26
-      // 1ef: athrow
-      // 1f0: nop
-      // 1f1: nop
-      // 1f2: nop
-      // 1f3: nop
-      // 1f4: aload 12
-      // 1f6: aload 15
-      // 1f8: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 1fb: goto 20a
-      // 1fe: astore 16
-      // 200: aload 12
-      // 202: aload 15
-      // 204: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 207: aload 16
-      // 209: athrow
-      // 20a: nop
-      // 20b: nop
-      // 20c: iload 2
-      // 20d: ifne 21c
-      // 210: new kotlin/NoWhenBranchMatchedException
-      // 213: dup
-      // 214: invokespecial kotlin/NoWhenBranchMatchedException.<init> ()V
-      // 217: athrow
-      // 218: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 21b: athrow
-      // 21c: aload 9
-      // 21e: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.f ()V
-      // 221: sipush 2848
-      // 224: invokestatic org/lwjgl/opengl/GL11C.glDisable (I)V
-      // 227: goto 23a
-      // 22a: astore 28
-      // 22c: aload 9
-      // 22e: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.f ()V
-      // 231: sipush 2848
-      // 234: invokestatic org/lwjgl/opengl/GL11C.glDisable (I)V
-      // 237: aload 28
-      // 239: athrow
-      // 23a: nop
-      // 23b: goto 258
-      // 23e: astore 4
-      // 240: aload 4
-      // 242: invokevirtual java/lang/Throwable.getMessage ()Ljava/lang/String;
-      // 245: sipush -12368
-      // 248: sipush -25155
-      // 24b: pop2
-      // 24c: ldc_w "[Outline] paintOutlineMask draw failed: "
-      // 24f: swap
-      // 250: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 255: invokestatic me/octo/client/utils/lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c (Ljava/lang/String;)V
-      // 258: return
+      boolean var2 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
+      Intrinsics.checkNotNullParameter(var0, "matrices");
+      Intrinsics.checkNotNullParameter(var1, "action");
+      if (lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.level == null) {
+         return;
+      }
+      RenderTarget var3 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.h();
+      if (var3 == null) {
+         return;
+      }
+      IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = true;
+      try {
+         IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var6 = IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         Camera var7 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.gameRenderer.getMainCamera();
+         Intrinsics.checkNotNullExpressionValue(var7, "getMainCamera(...)");
+         GL11C.glEnable(2848);
+         IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var9 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var3, var0, var7);
+         try {
+            switch (lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[var6.ordinal()]) {
+               case 1: {
+                  IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var13 = IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+                  IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var15 = var9.d();
+                  var9.a(var13);
+                  try {
+                     PoseStack var20 = var9.b();
+                     var20.pushPose();
+                     try {
+                        Vec3 var24 = var9.c().position();
+                        Intrinsics.checkNotNullExpressionValue(var24, "position(...)");
+                        var20.translate(-var24.x, -var24.y, -var24.z);
+                        var1.invoke(var9);
+                     } finally {
+                        var20.popPose();
+                     }
+                  } finally {
+                     var9.a(var15);
+                  }
+                  if (var2) {
+                     break;
+                  }
+               }
+               case 2: {
+                  IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var13 = IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+                  IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var15 = var9.d();
+                  var9.a(var13);
+                  try {
+                     PoseStack var20 = var9.b();
+                     var20.pushPose();
+                     try {
+                        Vec3 var24 = var9.c().position();
+                        Intrinsics.checkNotNullExpressionValue(var24, "position(...)");
+                        var20.translate(-var24.x, -var24.y, -var24.z);
+                        var1.invoke(var9);
+                     } finally {
+                        var20.popPose();
+                     }
+                  } finally {
+                     var9.a(var15);
+                  }
+                  if (var2) {
+                     break;
+                  }
+               }
+               default:
+                  throw new NoWhenBranchMatchedException();
+            }
+         } finally {
+            var9.f();
+            GL11C.glDisable(2848);
+         }
+      } catch (Throwable var4) {
+         String var5 = var4.getMessage();
+         String var6 = "[Outline] paintOutlineMask draw failed: ";
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c(var6 + var5);
+      }
    }
 
    @JvmStatic
    public static final void b(
-      @NotNull PoseStack param0, @NotNull Function1<? super IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI, Unit> param1
+      @NotNull PoseStack var0, @NotNull Function1<? super IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI, Unit> var1
    ) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Z
-      // 003: aload 0
-      // 004: sipush -12377
-      // 007: sipush 10855
-      // 00a: pop2
-      // 00b: ldc "matrices"
-      // 00d: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 010: istore 2
-      // 011: aload 1
-      // 012: sipush -12376
-      // 015: sipush 30944
-      // 018: pop2
-      // 019: ldc "action"
-      // 01b: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 01e: getstatic me/octo/client/utils/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lnet/minecraft/client/Minecraft;
-      // 021: getfield net/minecraft/client/Minecraft.level Lnet/minecraft/client/multiplayer/ClientLevel;
-      // 024: ifnonnull 02c
-      // 027: return
-      // 028: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 02b: athrow
-      // 02c: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 02f: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.i ()Lcom/mojang/blaze3d/pipeline/RenderTarget;
-      // 032: dup
-      // 033: ifnonnull 03c
-      // 036: pop
-      // 037: return
-      // 038: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 03b: athrow
-      // 03c: astore 3
-      // 03d: bipush 1
-      // 03e: putstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll Z
-      // 041: nop
-      // 042: aload 0
-      // 043: astore 4
-      // 045: aload 3
-      // 046: astore 5
-      // 048: getstatic me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-      // 04b: astore 6
-      // 04d: getstatic me/octo/client/utils/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lnet/minecraft/client/Minecraft;
-      // 050: getfield net/minecraft/client/Minecraft.gameRenderer Lnet/minecraft/client/renderer/GameRenderer;
-      // 053: invokevirtual net/minecraft/client/renderer/GameRenderer.getMainCamera ()Lnet/minecraft/client/Camera;
-      // 056: dup
-      // 057: sipush -12370
-      // 05a: sipush 12138
-      // 05d: pop2
-      // 05e: ldc "getMainCamera(...)"
-      // 060: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 063: astore 7
-      // 065: bipush 0
-      // 066: istore 8
-      // 068: sipush 2848
-      // 06b: invokestatic org/lwjgl/opengl/GL11C.glEnable (I)V
-      // 06e: getstatic me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 071: aload 5
-      // 073: aload 4
-      // 075: aload 7
-      // 077: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b (Lcom/mojang/blaze3d/pipeline/RenderTarget;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;)Lme/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI;
-      // 07a: astore 9
-      // 07c: nop
-      // 07d: aload 6
-      // 07f: getstatic me/octo/client/lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl [I
-      // 082: swap
-      // 083: invokevirtual me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.ordinal ()I
-      // 086: iaload
-      // 087: tableswitch 393 1 2 21 207
-      // 09c: aload 9
-      // 09e: astore 10
-      // 0a0: bipush 0
-      // 0a1: istore 11
-      // 0a3: aload 10
-      // 0a5: astore 12
-      // 0a7: getstatic me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-      // 0aa: astore 13
-      // 0ac: bipush 0
-      // 0ad: istore 14
-      // 0af: aload 12
-      // 0b1: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.d ()Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-      // 0b4: astore 15
-      // 0b6: aload 12
-      // 0b8: aload 13
-      // 0ba: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 0bd: nop
-      // 0be: aload 12
-      // 0c0: astore 16
-      // 0c2: bipush 0
-      // 0c3: istore 17
-      // 0c5: aload 16
-      // 0c7: astore 18
-      // 0c9: bipush 0
-      // 0ca: istore 19
-      // 0cc: aload 18
-      // 0ce: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.b ()Lcom/mojang/blaze3d/vertex/PoseStack;
-      // 0d1: astore 20
-      // 0d3: bipush 0
-      // 0d4: istore 21
-      // 0d6: aload 20
-      // 0d8: invokevirtual com/mojang/blaze3d/vertex/PoseStack.pushPose ()V
-      // 0db: nop
-      // 0dc: aload 20
-      // 0de: astore 22
-      // 0e0: bipush 0
-      // 0e1: istore 23
-      // 0e3: aload 18
-      // 0e5: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.c ()Lnet/minecraft/client/Camera;
-      // 0e8: invokevirtual net/minecraft/client/Camera.position ()Lnet/minecraft/world/phys/Vec3;
-      // 0eb: dup
-      // 0ec: sipush -12366
-      // 0ef: sipush 32478
-      // 0f2: pop2
-      // 0f3: ldc "position(...)"
-      // 0f5: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 0f8: astore 24
-      // 0fa: aload 22
-      // 0fc: aload 24
-      // 0fe: getfield net/minecraft/world/phys/Vec3.x D
-      // 101: dneg
-      // 102: aload 24
-      // 104: getfield net/minecraft/world/phys/Vec3.y D
-      // 107: dneg
-      // 108: aload 24
-      // 10a: getfield net/minecraft/world/phys/Vec3.z D
-      // 10d: dneg
-      // 10e: invokevirtual com/mojang/blaze3d/vertex/PoseStack.translate (DDD)V
-      // 111: aload 18
-      // 113: astore 25
-      // 115: bipush 0
-      // 116: istore 26
-      // 118: aload 1
-      // 119: aload 25
-      // 11b: invokeinterface kotlin/jvm/functions/Function1.invoke (Ljava/lang/Object;)Ljava/lang/Object; 2
-      // 120: pop
-      // 121: nop
-      // 122: nop
-      // 123: nop
-      // 124: aload 20
-      // 126: invokevirtual com/mojang/blaze3d/vertex/PoseStack.popPose ()V
-      // 129: goto 136
-      // 12c: astore 25
-      // 12e: aload 20
-      // 130: invokevirtual com/mojang/blaze3d/vertex/PoseStack.popPose ()V
-      // 133: aload 25
-      // 135: athrow
-      // 136: nop
-      // 137: nop
-      // 138: nop
-      // 139: nop
-      // 13a: aload 12
-      // 13c: aload 15
-      // 13e: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 141: goto 150
-      // 144: astore 16
-      // 146: aload 12
-      // 148: aload 15
-      // 14a: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 14d: aload 16
-      // 14f: athrow
-      // 150: nop
-      // 151: nop
-      // 152: iload 2
-      // 153: ifeq 21c
-      // 156: aload 9
-      // 158: astore 10
-      // 15a: bipush 0
-      // 15b: istore 11
-      // 15d: aload 10
-      // 15f: astore 12
-      // 161: getstatic me/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-      // 164: astore 13
-      // 166: bipush 0
-      // 167: istore 14
-      // 169: aload 12
-      // 16b: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.d ()Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;
-      // 16e: astore 15
-      // 170: aload 12
-      // 172: aload 13
-      // 174: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 177: nop
-      // 178: aload 12
-      // 17a: astore 17
-      // 17c: bipush 0
-      // 17d: istore 18
-      // 17f: aload 17
-      // 181: astore 19
-      // 183: bipush 0
-      // 184: istore 20
-      // 186: aload 19
-      // 188: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.b ()Lcom/mojang/blaze3d/vertex/PoseStack;
-      // 18b: astore 21
-      // 18d: bipush 0
-      // 18e: istore 22
-      // 190: aload 21
-      // 192: invokevirtual com/mojang/blaze3d/vertex/PoseStack.pushPose ()V
-      // 195: nop
-      // 196: aload 21
-      // 198: astore 23
-      // 19a: bipush 0
-      // 19b: istore 24
-      // 19d: aload 19
-      // 19f: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.c ()Lnet/minecraft/client/Camera;
-      // 1a2: invokevirtual net/minecraft/client/Camera.position ()Lnet/minecraft/world/phys/Vec3;
-      // 1a5: dup
-      // 1a6: sipush -12389
-      // 1a9: sipush 32648
-      // 1ac: pop2
-      // 1ad: ldc "position(...)"
-      // 1af: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 1b2: astore 25
-      // 1b4: aload 23
-      // 1b6: aload 25
-      // 1b8: getfield net/minecraft/world/phys/Vec3.x D
-      // 1bb: dneg
-      // 1bc: aload 25
-      // 1be: getfield net/minecraft/world/phys/Vec3.y D
-      // 1c1: dneg
-      // 1c2: aload 25
-      // 1c4: getfield net/minecraft/world/phys/Vec3.z D
-      // 1c7: dneg
-      // 1c8: invokevirtual com/mojang/blaze3d/vertex/PoseStack.translate (DDD)V
-      // 1cb: aload 19
-      // 1cd: astore 26
-      // 1cf: bipush 0
-      // 1d0: istore 27
-      // 1d2: aload 1
-      // 1d3: aload 26
-      // 1d5: invokeinterface kotlin/jvm/functions/Function1.invoke (Ljava/lang/Object;)Ljava/lang/Object; 2
-      // 1da: pop
-      // 1db: nop
-      // 1dc: nop
-      // 1dd: nop
-      // 1de: aload 21
-      // 1e0: invokevirtual com/mojang/blaze3d/vertex/PoseStack.popPose ()V
-      // 1e3: goto 1f0
-      // 1e6: astore 26
-      // 1e8: aload 21
-      // 1ea: invokevirtual com/mojang/blaze3d/vertex/PoseStack.popPose ()V
-      // 1ed: aload 26
-      // 1ef: athrow
-      // 1f0: nop
-      // 1f1: nop
-      // 1f2: nop
-      // 1f3: nop
-      // 1f4: aload 12
-      // 1f6: aload 15
-      // 1f8: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 1fb: goto 20a
-      // 1fe: astore 16
-      // 200: aload 12
-      // 202: aload 15
-      // 204: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.a (Lme/octo/client/IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl;)V
-      // 207: aload 16
-      // 209: athrow
-      // 20a: nop
-      // 20b: nop
-      // 20c: iload 2
-      // 20d: ifeq 21c
-      // 210: new kotlin/NoWhenBranchMatchedException
-      // 213: dup
-      // 214: invokespecial kotlin/NoWhenBranchMatchedException.<init> ()V
-      // 217: athrow
-      // 218: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 21b: athrow
-      // 21c: aload 9
-      // 21e: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.f ()V
-      // 221: sipush 2848
-      // 224: invokestatic org/lwjgl/opengl/GL11C.glDisable (I)V
-      // 227: goto 23a
-      // 22a: astore 28
-      // 22c: aload 9
-      // 22e: invokevirtual me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.f ()V
-      // 231: sipush 2848
-      // 234: invokestatic org/lwjgl/opengl/GL11C.glDisable (I)V
-      // 237: aload 28
-      // 239: athrow
-      // 23a: nop
-      // 23b: goto 258
-      // 23e: astore 4
-      // 240: aload 4
-      // 242: invokevirtual java/lang/Throwable.getMessage ()Ljava/lang/String;
-      // 245: sipush -12373
-      // 248: sipush 22767
-      // 24b: pop2
-      // 24c: ldc_w "[Outline] paintGlowMask draw failed: "
-      // 24f: swap
-      // 250: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 255: invokestatic me/octo/client/utils/lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c (Ljava/lang/String;)V
-      // 258: return
+      boolean var2 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
+      Intrinsics.checkNotNullParameter(var0, "matrices");
+      Intrinsics.checkNotNullParameter(var1, "action");
+      if (lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.level == null) {
+         return;
+      }
+      RenderTarget var3 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.i();
+      if (var3 == null) {
+         return;
+      }
+      IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = true;
+      try {
+         IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var6 = IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         Camera var7 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.gameRenderer.getMainCamera();
+         Intrinsics.checkNotNullExpressionValue(var7, "getMainCamera(...)");
+         GL11C.glEnable(2848);
+         IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var9 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var3, var0, var7);
+         try {
+            switch (lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[var6.ordinal()]) {
+               case 1: {
+                  IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var13 = IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+                  IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var15 = var9.d();
+                  var9.a(var13);
+                  try {
+                     PoseStack var20 = var9.b();
+                     var20.pushPose();
+                     try {
+                        Vec3 var24 = var9.c().position();
+                        Intrinsics.checkNotNullExpressionValue(var24, "position(...)");
+                        var20.translate(-var24.x, -var24.y, -var24.z);
+                        var1.invoke(var9);
+                     } finally {
+                        var20.popPose();
+                     }
+                  } finally {
+                     var9.a(var15);
+                  }
+                  if (!var2) {
+                     break;
+                  }
+               }
+               case 2: {
+                  IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var13 = IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+                  IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var15 = var9.d();
+                  var9.a(var13);
+                  try {
+                     PoseStack var20 = var9.b();
+                     var20.pushPose();
+                     try {
+                        Vec3 var24 = var9.c().position();
+                        Intrinsics.checkNotNullExpressionValue(var24, "position(...)");
+                        var20.translate(-var24.x, -var24.y, -var24.z);
+                        var1.invoke(var9);
+                     } finally {
+                        var20.popPose();
+                     }
+                  } finally {
+                     var9.a(var15);
+                  }
+                  if (!var2) {
+                     break;
+                  }
+               }
+               default:
+                  throw new NoWhenBranchMatchedException();
+            }
+         } finally {
+            var9.f();
+            GL11C.glDisable(2848);
+         }
+      } catch (Throwable var4) {
+         String var5 = var4.getMessage();
+         String var6 = "[Outline] paintGlowMask draw failed: ";
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c(var6 + var5);
+      }
    }
 
    private final RenderTarget h() {
-      Object var6 = null; // PX-FIX
-      boolean var1 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.c();
-
-      RenderTarget var2;
+      boolean var1 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
       try {
-         RenderTarget var7;
-         label28: {
-            label27: {
-               label26: {
-                  try {
-                     var6 = lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
-                     if (var1) {
-                        break label27;
-                     }
-
-                     if (!lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll) {
-                        break label26;
-                     }
-                  } catch (Throwable var4) {
-                     throw (RuntimeException)a(var4);
-                  }
-
-                  var6 = false;
-                  break label27;
-               }
-
-               var7 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.c();
-               break label28;
-            }
-
-            lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll =((Boolean)( var6));
-            var7 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.d();
+         boolean var2 = lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
+         if (var1 || var2) {
+            lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = var1 && var2;
+            return lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.d();
          }
-
-         var2 = var7;
-      } catch (Throwable var5) {
-         String var10000 = var5.getMessage();
-         short var10001 = -12396;
-         short var10002 = 19967;
-         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("[Outline] outline mask init failed: " + var10000);
-         var2 = null;
+         return lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.c();
+      } catch (Throwable var3) {
+         String var4 = var3.getMessage();
+         String var5 = "[Outline] outline mask init failed: ";
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c(var5 + var4);
+         return null;
       }
-
-      return var2;
    }
 
    private final RenderTarget i() {
-      Object var6 = null; // PX-FIX
-      boolean var1 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.c();
-
-      RenderTarget var2;
+      boolean var1 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
       try {
-         RenderTarget var7;
-         label28: {
-            label27: {
-               label26: {
-                  try {
-                     var6 = IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
-                     if (var1) {
-                        break label27;
-                     }
-
-                     if (!IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII) {
-                        break label26;
-                     }
-                  } catch (Throwable var4) {
-                     throw (RuntimeException)a(var4);
-                  }
-
-                  var6 = false;
-                  break label27;
-               }
-
-               var7 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.c();
-               break label28;
-            }
-
-            IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII =((Boolean)( var6));
-            var7 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.d();
+         boolean var2 = IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
+         if (var1 || var2) {
+            IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = var1 && var2;
+            return IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.d();
          }
-
-         var2 = var7;
-      } catch (Throwable var5) {
-         String var10000 = var5.getMessage();
-         short var10001 = -12362;
-         short var10002 = 26863;
-         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("[Outline] glow mask init failed: " + var10000);
-         var2 = null;
+         return IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.c();
+      } catch (Throwable var3) {
+         String var4 = var3.getMessage();
+         String var5 = "[Outline] glow mask init failed: ";
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c(var5 + var4);
+         return null;
       }
-
-      return var2;
    }
 
    @SubscribeEvent(
       priority = EventPriority.LOWEST
    )
-   public final void a(@NotNull IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl param1) {
-      kotlin.jvm.internal.Intrinsics.checkNotNullParameter(param1, "event");
-
+   public final void a(@NotNull IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl var1) {
+      Intrinsics.checkNotNullParameter(var1, "event");
       boolean var3 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
       boolean var4 = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
       lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = true;
       IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = true;
-      me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.c();
+      boolean var2 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
       IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = false;
       IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = false;
-
       float var5 = llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
       float var6 = lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
       float var7 = lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
       boolean var8 = lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
-      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = 0.0f;
-      lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = 0.0f;
+      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = 0.0F;
+      lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = 0.0F;
 
-      if (me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.level == null) {
+      Minecraft var12 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      if (!var2) {
+         if (var12.level == null || lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.player == null) {
+            return;
+         }
+         var12 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      }
+      RenderTarget var9 = var12.getMainRenderTarget();
+      if (var9 == null) {
          return;
       }
-
-      if (me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.player == null) {
-         return;
-      }
-
-      com.mojang.blaze3d.pipeline.RenderTarget var10 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.getMainRenderTarget();
-      if (var10 == null) {
-         return;
-      }
-
       try {
-         if (var4 && var6 > 0.0F) {
-            com.mojang.blaze3d.pipeline.RenderTarget var11 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.c();
-            com.mojang.blaze3d.textures.GpuTextureView var12 = var11 != null ? var11.getColorTextureView() : null;
-            if (var12 != null) {
-               this.a(var12, var10, var6, var7, var8, this.a());
+         if (!var2 && var4 && var6 > 0.0F) {
+            RenderTarget var10 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.c();
+            GpuTextureView var11 = var10 != null ? var10.getColorTextureView() : null;
+            if (var11 != null) {
+               this.a(var11, var9, var6, var7, var8, this.a());
             }
          }
-
-         if (var3 && var5 > 0.0F) {
-            com.mojang.blaze3d.pipeline.RenderTarget var13 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.c();
-            com.mojang.blaze3d.textures.GpuTextureView var14 = var13 != null ? var13.getColorTextureView() : null;
-            if (var14 != null) {
-               this.a(var14, var10, var5, this.c());
+         if (var2 ? var4 : var3 && var5 > 0.0F) {
+            RenderTarget var10 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.c();
+            GpuTextureView var11 = !var2 && var10 != null ? var10.getColorTextureView() : null;
+            if (!var2 && var11 != null) {
+               this.a(var11, var9, var5, this.c());
             }
          }
-      } catch (Throwable var15) {
-         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("[Outline] composite failed:" + var15.getMessage());
+      } catch (Throwable var10) {
+         String var11 = var10.getMessage();
+         String var13 = "[Outline] composite failed: ";
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c(var13 + var11);
       }
    }
 
    @JvmStatic
-   public static final void a(@NotNull RenderTarget param0) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: aload 0
-      // 001: sipush -12353
-      // 004: sipush -15376
-      // 007: pop2
-      // 008: ldc_w "entityOutlineTarget"
-      // 00b: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 00e: invokestatic me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Z
-      // 011: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl F
-      // 014: fstore 2
-      // 015: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl F
-      // 018: fstore 3
-      // 019: istore 1
-      // 01a: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll F
-      // 01d: fstore 4
-      // 01f: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl Z
-      // 022: istore 5
-      // 024: bipush 0
-      // 025: putstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI Z
-      // 028: fconst_0
-      // 029: putstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl F
-      // 02c: fconst_0
-      // 02d: putstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl F
-      // 030: getstatic me/octo/client/utils/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lnet/minecraft/client/Minecraft;
-      // 033: iload 1
-      // 034: ifne 04e
-      // 037: getfield net/minecraft/client/Minecraft.level Lnet/minecraft/client/multiplayer/ClientLevel;
-      // 03a: ifnull 054
-      // 03d: goto 044
-      // 040: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 043: athrow
-      // 044: getstatic me/octo/client/utils/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lnet/minecraft/client/Minecraft;
-      // 047: goto 04e
-      // 04a: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 04d: athrow
-      // 04e: getfield net/minecraft/client/Minecraft.player Lnet/minecraft/client/player/LocalPlayer;
-      // 051: ifnonnull 059
-      // 054: return
-      // 055: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 058: athrow
-      // 059: fload 2
-      // 05a: fconst_0
-      // 05b: fcmpg
-      // 05c: iload 1
-      // 05d: ifne 074
-      // 060: ifgt 078
-      // 063: goto 06a
-      // 066: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 069: athrow
-      // 06a: fload 3
-      // 06b: fconst_0
-      // 06c: fcmpg
-      // 06d: goto 074
-      // 070: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 073: athrow
-      // 074: ifgt 078
-      // 077: return
-      // 078: aload 0
-      // 079: invokevirtual com/mojang/blaze3d/pipeline/RenderTarget.getColorTexture ()Lcom/mojang/blaze3d/textures/GpuTexture;
-      // 07c: dup
-      // 07d: ifnonnull 086
-      // 080: pop
-      // 081: return
-      // 082: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 085: athrow
-      // 086: astore 6
-      // 088: iload 1
-      // 089: ifne 0a5
-      // 08c: getstatic me/octo/client/utils/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lnet/minecraft/client/Minecraft;
-      // 08f: invokevirtual net/minecraft/client/Minecraft.getMainRenderTarget ()Lcom/mojang/blaze3d/pipeline/RenderTarget;
-      // 092: dup
-      // 093: ifnonnull 0a6
-      // 096: goto 09d
-      // 099: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 09c: athrow
-      // 09d: pop
-      // 09e: goto 0a5
-      // 0a1: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0a4: athrow
-      // 0a5: return
-      // 0a6: astore 7
-      // 0a8: nop
-      // 0a9: fload 2
-      // 0aa: fconst_0
-      // 0ab: fcmpl
-      // 0ac: iload 1
-      // 0ad: ifne 15d
-      // 0b0: ifle 15a
-      // 0b3: goto 0ba
-      // 0b6: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0b9: athrow
-      // 0ba: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/lIlIlIllIIlIIlIIIIlIIlIIlIIIllIIIIllIllIIllIlllIIIlllIIIIIllIlllIIIIIIIlIIIIllIlIIlIl;
-      // 0bd: bipush 0
-      // 0be: invokevirtual me/octo/client/lIlIlIllIIlIIlIIIIlIIlIIlIIIllIIIIllIllIIllIlllIIIlllIIIIIllIlllIIIIIIIlIIIIllIlIIlIl.a (Z)Lcom/mojang/blaze3d/pipeline/RenderTarget;
-      // 0c1: astore 8
-      // 0c3: iload 1
-      // 0c4: ifne 0df
-      // 0c7: aload 8
-      // 0c9: invokevirtual com/mojang/blaze3d/pipeline/RenderTarget.getColorTexture ()Lcom/mojang/blaze3d/textures/GpuTexture;
-      // 0cc: dup
-      // 0cd: ifnonnull 0e0
-      // 0d0: goto 0d7
-      // 0d3: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0d6: athrow
-      // 0d7: pop
-      // 0d8: goto 0df
-      // 0db: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0de: athrow
-      // 0df: return
-      // 0e0: astore 9
-      // 0e2: iload 1
-      // 0e3: ifne 0fe
-      // 0e6: aload 8
-      // 0e8: invokevirtual com/mojang/blaze3d/pipeline/RenderTarget.getColorTextureView ()Lcom/mojang/blaze3d/textures/GpuTextureView;
-      // 0eb: dup
-      // 0ec: ifnonnull 0ff
-      // 0ef: goto 0f6
-      // 0f2: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0f5: athrow
-      // 0f6: pop
-      // 0f7: goto 0fe
-      // 0fa: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0fd: athrow
-      // 0fe: return
-      // 0ff: astore 10
-      // 101: aload 9
-      // 103: astore 11
-      // 105: aload 6
-      // 107: astore 12
-      // 109: bipush 0
-      // 10a: istore 13
-      // 10c: bipush 0
-      // 10d: istore 14
-      // 10f: bipush 0
-      // 110: istore 15
-      // 112: bipush 0
-      // 113: istore 16
-      // 115: bipush 0
-      // 116: istore 17
-      // 118: aload 12
-      // 11a: iload 13
-      // 11c: invokevirtual com/mojang/blaze3d/textures/GpuTexture.getWidth (I)I
-      // 11f: istore 18
-      // 121: aload 12
-      // 123: iload 13
-      // 125: invokevirtual com/mojang/blaze3d/textures/GpuTexture.getHeight (I)I
-      // 128: istore 19
-      // 12a: bipush 0
-      // 12b: istore 20
-      // 12d: invokestatic me/octo/client/lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a ()Lcom/mojang/blaze3d/systems/GpuDevice;
-      // 130: invokevirtual com/mojang/blaze3d/systems/GpuDevice.createCommandEncoder ()Lcom/mojang/blaze3d/systems/CommandEncoder;
-      // 133: aload 12
-      // 135: aload 11
-      // 137: iload 13
-      // 139: iload 14
-      // 13b: iload 15
-      // 13d: iload 16
-      // 13f: iload 17
-      // 141: iload 18
-      // 143: iload 19
-      // 145: invokevirtual com/mojang/blaze3d/systems/CommandEncoder.copyTextureToTexture (Lcom/mojang/blaze3d/textures/GpuTexture;Lcom/mojang/blaze3d/textures/GpuTexture;IIIIIII)V
-      // 148: nop
-      // 149: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 14c: aload 10
-      // 14e: aload 7
-      // 150: fload 2
-      // 151: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 154: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.d ()Lcom/mojang/blaze3d/buffers/GpuBufferSlice;
-      // 157: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Lcom/mojang/blaze3d/textures/GpuTextureView;Lcom/mojang/blaze3d/pipeline/RenderTarget;FLcom/mojang/blaze3d/buffers/GpuBufferSlice;)V
-      // 15a: fload 3
-      // 15b: fconst_0
-      // 15c: fcmpl
-      // 15d: ifle 204
-      // 160: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Lme/octo/client/lIlIlIllIIlIIlIIIIlIIlIIlIIIllIIIIllIllIIllIlllIIIlllIIIIIllIlllIIIIIIIlIIIIllIlIIlIl;
-      // 163: bipush 0
-      // 164: invokevirtual me/octo/client/lIlIlIllIIlIIlIIIIlIIlIIlIIIllIIIIllIllIIllIlllIIIlllIIIIIllIlllIIIIIIIlIIIIllIlIIlIl.a (Z)Lcom/mojang/blaze3d/pipeline/RenderTarget;
-      // 167: astore 8
-      // 169: iload 1
-      // 16a: ifne 185
-      // 16d: aload 8
-      // 16f: invokevirtual com/mojang/blaze3d/pipeline/RenderTarget.getColorTexture ()Lcom/mojang/blaze3d/textures/GpuTexture;
-      // 172: dup
-      // 173: ifnonnull 186
-      // 176: goto 17d
-      // 179: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 17c: athrow
-      // 17d: pop
-      // 17e: goto 185
-      // 181: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 184: athrow
-      // 185: return
-      // 186: astore 9
-      // 188: iload 1
-      // 189: ifne 1a4
-      // 18c: aload 8
-      // 18e: invokevirtual com/mojang/blaze3d/pipeline/RenderTarget.getColorTextureView ()Lcom/mojang/blaze3d/textures/GpuTextureView;
-      // 191: dup
-      // 192: ifnonnull 1a5
-      // 195: goto 19c
-      // 198: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 19b: athrow
-      // 19c: pop
-      // 19d: goto 1a4
-      // 1a0: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1a3: athrow
-      // 1a4: return
-      // 1a5: astore 10
-      // 1a7: aload 9
-      // 1a9: astore 11
-      // 1ab: aload 6
-      // 1ad: astore 12
-      // 1af: bipush 0
-      // 1b0: istore 13
-      // 1b2: bipush 0
-      // 1b3: istore 14
-      // 1b5: bipush 0
-      // 1b6: istore 15
-      // 1b8: bipush 0
-      // 1b9: istore 16
-      // 1bb: bipush 0
-      // 1bc: istore 17
-      // 1be: aload 12
-      // 1c0: iload 13
-      // 1c2: invokevirtual com/mojang/blaze3d/textures/GpuTexture.getWidth (I)I
-      // 1c5: istore 18
-      // 1c7: aload 12
-      // 1c9: iload 13
-      // 1cb: invokevirtual com/mojang/blaze3d/textures/GpuTexture.getHeight (I)I
-      // 1ce: istore 19
-      // 1d0: bipush 0
-      // 1d1: istore 20
-      // 1d3: invokestatic me/octo/client/lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a ()Lcom/mojang/blaze3d/systems/GpuDevice;
-      // 1d6: invokevirtual com/mojang/blaze3d/systems/GpuDevice.createCommandEncoder ()Lcom/mojang/blaze3d/systems/CommandEncoder;
-      // 1d9: aload 12
-      // 1db: aload 11
-      // 1dd: iload 13
-      // 1df: iload 14
-      // 1e1: iload 15
-      // 1e3: iload 16
-      // 1e5: iload 17
-      // 1e7: iload 18
-      // 1e9: iload 19
-      // 1eb: invokevirtual com/mojang/blaze3d/systems/CommandEncoder.copyTextureToTexture (Lcom/mojang/blaze3d/textures/GpuTexture;Lcom/mojang/blaze3d/textures/GpuTexture;IIIIIII)V
-      // 1ee: nop
-      // 1ef: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 1f2: aload 10
-      // 1f4: aload 7
-      // 1f6: fload 3
-      // 1f7: fload 4
-      // 1f9: iload 5
-      // 1fb: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 1fe: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.b ()Lcom/mojang/blaze3d/buffers/GpuBufferSlice;
-      // 201: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Lcom/mojang/blaze3d/textures/GpuTextureView;Lcom/mojang/blaze3d/pipeline/RenderTarget;FFZLcom/mojang/blaze3d/buffers/GpuBufferSlice;)V
-      // 204: aload 6
-      // 206: astore 8
-      // 208: bipush 0
-      // 209: istore 9
-      // 20b: bipush 0
-      // 20c: istore 10
-      // 20e: invokestatic me/octo/client/lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a ()Lcom/mojang/blaze3d/systems/GpuDevice;
-      // 211: invokevirtual com/mojang/blaze3d/systems/GpuDevice.createCommandEncoder ()Lcom/mojang/blaze3d/systems/CommandEncoder;
-      // 214: aload 8
-      // 216: iload 9
-      // 218: invokevirtual com/mojang/blaze3d/systems/CommandEncoder.clearColorTexture (Lcom/mojang/blaze3d/textures/GpuTexture;I)V
-      // 21b: bipush 1
-      // 21c: putstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll Z
-      // 21f: goto 23c
-      // 222: astore 8
-      // 224: aload 8
-      // 226: invokevirtual java/lang/Throwable.getMessage ()Ljava/lang/String;
-      // 229: sipush -12356
-      // 22c: sipush 13211
-      // 22f: pop2
-      // 230: ldc_w "[Outline] vanilla silhouette composite failed: "
-      // 233: swap
-      // 234: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 239: invokestatic me/octo/client/utils/lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c (Ljava/lang/String;)V
-      // 23c: return
+   public static final void a(@NotNull RenderTarget var0) {
+      Intrinsics.checkNotNullParameter(var0, "entityOutlineTarget");
+      boolean var1 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
+      float var2 = IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
+      float var3 = IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl;
+      float var4 = lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
+      boolean var5 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
+      llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = false;
+      IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = 0.0F;
+      IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = 0.0F;
+
+      Minecraft var21 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      if (!var1) {
+         if (var21.level == null) {
+            return;
+         }
+         var21 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      }
+      if (var21.player == null || var2 <= 0.0F && (var1 || var3 <= 0.0F)) {
+         return;
+      }
+      GpuTexture var6 = var0.getColorTexture();
+      if (var6 == null || var1) {
+         return;
+      }
+      RenderTarget var7 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.getMainRenderTarget();
+      if (var7 == null) {
+         return;
+      }
+      try {
+         if (var2 > 0.0F) {
+            RenderTarget var8 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.a(false);
+            GpuTexture var9 = var8.getColorTexture();
+            if (var9 == null) {
+               return;
+            }
+            GpuTextureView var10 = var8.getColorTextureView();
+            if (var10 == null) {
+               return;
+            }
+            int var18 = var6.getWidth(0);
+            int var19 = var6.getHeight(0);
+            lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a().createCommandEncoder().copyTextureToTexture(var6, var9, 0, 0, 0, 0, 0, var18, var19);
+            IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var10, var7, var2, IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d());
+         }
+         if (var3 > 0.0F) {
+            RenderTarget var8 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.a(false);
+            GpuTexture var9 = var8.getColorTexture();
+            if (var9 == null) {
+               return;
+            }
+            GpuTextureView var10 = var8.getColorTextureView();
+            if (var10 == null) {
+               return;
+            }
+            int var18 = var6.getWidth(0);
+            int var19 = var6.getHeight(0);
+            lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a().createCommandEncoder().copyTextureToTexture(var6, var9, 0, 0, 0, 0, 0, var18, var19);
+            IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var10, var7, var3, var4, var5, IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b());
+         }
+         lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a().createCommandEncoder().clearColorTexture(var6, 0);
+         IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll = true;
+      } catch (Throwable var8) {
+         String var9 = var8.getMessage();
+         String var10 = "[Outline] vanilla silhouette composite failed: ";
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c(var10 + var9);
+      }
    }
 
    @SubscribeEvent
@@ -1232,495 +532,138 @@ public final class lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllII
          lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.close();
          IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.close();
       } catch (Throwable var3) {
-         String var10000 = var3.getMessage();
-         var10001 = -12379;
-         var10002 = 28311;
-         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("[Outline] FBO close on world change failed: " + var10000);
+         String var4 = var3.getMessage();
+         String var5 = "[Outline] FBO close on world change failed: ";
+         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c(var5 + var4);
       }
    }
 
-   private final void a(GpuTextureView param1, RenderTarget param2, float param3, GpuBufferSlice param4) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b ()Z
-      // 003: istore 5
-      // 005: fload 3
-      // 006: fconst_0
-      // 007: fcmpg
-      // 008: ifgt 010
-      // 00b: return
-      // 00c: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 00f: athrow
-      // 010: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/lIlIlIllIIlIIlIIIIlIIlIIlIIIllIIIIllIllIIllIlllIIIlllIIIIIllIlllIIIIIIIlIIIIllIlIIlIl;
-      // 013: invokevirtual me/octo/client/lIlIlIllIIlIIlIIIIlIIlIIlIIIllIIIIllIllIIllIlllIIIlllIIIIIllIlllIIIIIIIlIIIIllIlIIlIl.d ()Lcom/mojang/blaze3d/pipeline/RenderTarget;
-      // 016: astore 6
-      // 018: iload 5
-      // 01a: ifeq 035
-      // 01d: aload 6
-      // 01f: invokevirtual com/mojang/blaze3d/pipeline/RenderTarget.getColorTextureView ()Lcom/mojang/blaze3d/textures/GpuTextureView;
-      // 022: dup
-      // 023: ifnonnull 036
-      // 026: goto 02d
-      // 029: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 02c: athrow
-      // 02d: pop
-      // 02e: goto 035
-      // 031: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 034: athrow
-      // 035: return
-      // 036: astore 7
-      // 038: aload 4
-      // 03a: astore 8
-      // 03c: bipush 0
-      // 03d: istore 9
-      // 03f: aload 8
-      // 041: astore 10
-      // 043: bipush 0
-      // 044: istore 11
-      // 046: bipush 1
-      // 047: istore 12
-      // 049: bipush 0
-      // 04a: istore 13
-      // 04c: invokestatic me/octo/client/lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a ()Lcom/mojang/blaze3d/systems/GpuDevice;
-      // 04f: invokevirtual com/mojang/blaze3d/systems/GpuDevice.createCommandEncoder ()Lcom/mojang/blaze3d/systems/CommandEncoder;
-      // 052: aload 10
-      // 054: iload 11
-      // 056: iload 12
-      // 058: invokevirtual com/mojang/blaze3d/systems/CommandEncoder.mapBuffer (Lcom/mojang/blaze3d/buffers/GpuBufferSlice;ZZ)Lcom/mojang/blaze3d/buffers/GpuBuffer$MappedView;
-      // 05b: dup
-      // 05c: sipush -12384
-      // 05f: sipush 15303
-      // 062: pop2
-      // 063: ldc_w "mapBuffer(...)"
-      // 066: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 069: checkcast java/lang/AutoCloseable
-      // 06c: astore 10
-      // 06e: aconst_null
-      // 06f: astore 11
-      // 071: nop
-      // 072: aload 10
-      // 074: checkcast com/mojang/blaze3d/buffers/GpuBuffer$MappedView
-      // 077: astore 12
-      // 079: bipush 0
-      // 07a: istore 13
-      // 07c: aload 12
-      // 07e: invokeinterface com/mojang/blaze3d/buffers/GpuBuffer$MappedView.data ()Ljava/nio/ByteBuffer; 1
-      // 083: invokestatic com/mojang/blaze3d/buffers/Std140Builder.intoBuffer (Ljava/nio/ByteBuffer;)Lcom/mojang/blaze3d/buffers/Std140Builder;
-      // 086: dup
-      // 087: sipush -12395
-      // 08a: sipush 15411
-      // 08d: pop2
-      // 08e: ldc_w "intoBuffer(...)"
-      // 091: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 094: astore 14
-      // 096: aload 14
-      // 098: astore 15
-      // 09a: bipush 0
-      // 09b: istore 16
-      // 09d: aload 15
-      // 09f: fconst_0
-      // 0a0: fload 3
-      // 0a1: fconst_0
-      // 0a2: fconst_0
-      // 0a3: invokevirtual com/mojang/blaze3d/buffers/Std140Builder.putVec4 (FFFF)Lcom/mojang/blaze3d/buffers/Std140Builder;
-      // 0a6: pop
-      // 0a7: nop
-      // 0a8: nop
-      // 0a9: nop
-      // 0aa: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 0ad: astore 12
-      // 0af: aload 10
-      // 0b1: aload 11
-      // 0b3: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 0b6: goto 0ce
-      // 0b9: astore 13
-      // 0bb: aload 13
-      // 0bd: astore 11
-      // 0bf: aload 13
-      // 0c1: athrow
-      // 0c2: astore 13
-      // 0c4: aload 10
-      // 0c6: aload 11
-      // 0c8: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 0cb: aload 13
-      // 0cd: athrow
-      // 0ce: nop
-      // 0cf: aload 6
-      // 0d1: invokedynamic get ()Ljava/util/function/Supplier; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ ()Ljava/lang/Object;, me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.s ()Ljava/lang/String;, ()Ljava/lang/String; ]
-      // 0d6: aconst_null
-      // 0d7: aconst_null
-      // 0d8: bipush 0
-      // 0d9: bipush 0
-      // 0da: bipush 30
-      // 0dc: aconst_null
-      // 0dd: invokestatic me/octo/client/lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a (Lcom/mojang/blaze3d/pipeline/RenderTarget;Ljava/util/function/Supplier;Ljava/util/OptionalInt;Ljava/util/OptionalDouble;ZZILjava/lang/Object;)Lcom/mojang/blaze3d/systems/RenderPass;
-      // 0e0: checkcast java/lang/AutoCloseable
-      // 0e3: astore 8
-      // 0e5: aconst_null
-      // 0e6: astore 9
-      // 0e8: nop
-      // 0e9: aload 8
-      // 0eb: checkcast com/mojang/blaze3d/systems/RenderPass
-      // 0ee: astore 10
-      // 0f0: bipush 0
-      // 0f1: istore 11
-      // 0f3: aload 10
-      // 0f5: getstatic me/octo/client/IIIlIIIIlIlllllllllIlIIllIIIIIIIIIIIIlllIIIlIllIIIlIllIllIIIllIIIIlllIlIlIIllIIIIlIIl.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII Lcom/mojang/blaze3d/pipeline/RenderPipeline;
-      // 0f8: invokevirtual com/mojang/blaze3d/systems/RenderPass.setPipeline (Lcom/mojang/blaze3d/pipeline/RenderPipeline;)V
-      // 0fb: aload 10
-      // 0fd: sipush -12381
-      // 100: sipush -23778
-      // 103: pop2
-      // 104: ldc_w "MaskSampler"
-      // 107: aload 1
-      // 108: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 10b: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.e ()Lcom/mojang/blaze3d/textures/GpuSampler;
-      // 10e: invokevirtual com/mojang/blaze3d/systems/RenderPass.bindTexture (Ljava/lang/String;Lcom/mojang/blaze3d/textures/GpuTextureView;Lcom/mojang/blaze3d/textures/GpuSampler;)V
-      // 111: aload 10
-      // 113: getstatic me/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll;
-      // 116: invokevirtual me/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.a ()Ljava/lang/String;
-      // 119: aload 4
-      // 11b: invokevirtual com/mojang/blaze3d/systems/RenderPass.setUniform (Ljava/lang/String;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;)V
-      // 11e: aload 10
-      // 120: bipush 0
-      // 121: bipush 3
-      // 122: invokevirtual com/mojang/blaze3d/systems/RenderPass.draw (II)V
-      // 125: nop
-      // 126: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 129: astore 10
-      // 12b: aload 8
-      // 12d: aload 9
-      // 12f: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 132: goto 14a
-      // 135: astore 11
-      // 137: aload 11
-      // 139: astore 9
-      // 13b: aload 11
-      // 13d: athrow
-      // 13e: astore 11
-      // 140: aload 8
-      // 142: aload 9
-      // 144: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 147: aload 11
-      // 149: athrow
-      // 14a: aload 2
-      // 14b: invokedynamic get ()Ljava/util/function/Supplier; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ ()Ljava/lang/Object;, me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.t ()Ljava/lang/String;, ()Ljava/lang/String; ]
-      // 150: aconst_null
-      // 151: aconst_null
-      // 152: bipush 0
-      // 153: bipush 0
-      // 154: bipush 30
-      // 156: aconst_null
-      // 157: invokestatic me/octo/client/lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a (Lcom/mojang/blaze3d/pipeline/RenderTarget;Ljava/util/function/Supplier;Ljava/util/OptionalInt;Ljava/util/OptionalDouble;ZZILjava/lang/Object;)Lcom/mojang/blaze3d/systems/RenderPass;
-      // 15a: checkcast java/lang/AutoCloseable
-      // 15d: astore 8
-      // 15f: aconst_null
-      // 160: astore 9
-      // 162: nop
-      // 163: aload 8
-      // 165: checkcast com/mojang/blaze3d/systems/RenderPass
-      // 168: astore 10
-      // 16a: bipush 0
-      // 16b: istore 11
-      // 16d: aload 10
-      // 16f: getstatic me/octo/client/IIIlIIIIlIlllllllllIlIIllIIIIIIIIIIIIlllIIIlIllIIIlIllIllIIIllIIIIlllIlIlIIllIIIIlIIl.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll Lcom/mojang/blaze3d/pipeline/RenderPipeline;
-      // 172: invokevirtual com/mojang/blaze3d/systems/RenderPass.setPipeline (Lcom/mojang/blaze3d/pipeline/RenderPipeline;)V
-      // 175: aload 10
-      // 177: sipush -12372
-      // 17a: sipush 10060
-      // 17d: pop2
-      // 17e: ldc_w "MaskSampler"
-      // 181: aload 7
-      // 183: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 186: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.e ()Lcom/mojang/blaze3d/textures/GpuSampler;
-      // 189: invokevirtual com/mojang/blaze3d/systems/RenderPass.bindTexture (Ljava/lang/String;Lcom/mojang/blaze3d/textures/GpuTextureView;Lcom/mojang/blaze3d/textures/GpuSampler;)V
-      // 18c: aload 10
-      // 18e: sipush -12374
-      // 191: sipush -23436
-      // 194: pop2
-      // 195: ldc_w "OriginalMaskSampler"
-      // 198: aload 1
-      // 199: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 19c: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.e ()Lcom/mojang/blaze3d/textures/GpuSampler;
-      // 19f: invokevirtual com/mojang/blaze3d/systems/RenderPass.bindTexture (Ljava/lang/String;Lcom/mojang/blaze3d/textures/GpuTextureView;Lcom/mojang/blaze3d/textures/GpuSampler;)V
-      // 1a2: aload 10
-      // 1a4: getstatic me/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll;
-      // 1a7: invokevirtual me/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.a ()Ljava/lang/String;
-      // 1aa: aload 4
-      // 1ac: invokevirtual com/mojang/blaze3d/systems/RenderPass.setUniform (Ljava/lang/String;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;)V
-      // 1af: aload 10
-      // 1b1: bipush 0
-      // 1b2: bipush 3
-      // 1b3: invokevirtual com/mojang/blaze3d/systems/RenderPass.draw (II)V
-      // 1b6: nop
-      // 1b7: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 1ba: astore 10
-      // 1bc: aload 8
-      // 1be: aload 9
-      // 1c0: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 1c3: goto 1db
-      // 1c6: astore 11
-      // 1c8: aload 11
-      // 1ca: astore 9
-      // 1cc: aload 11
-      // 1ce: athrow
-      // 1cf: astore 11
-      // 1d1: aload 8
-      // 1d3: aload 9
-      // 1d5: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 1d8: aload 11
-      // 1da: athrow
-      // 1db: return
+   private final void a(GpuTextureView var1, RenderTarget var2, float var3, GpuBufferSlice var4) {
+      boolean var5 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
+      if (var3 <= 0.0F) {
+         return;
+      }
+      RenderTarget var6 = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.d();
+      if (!var5) {
+         return;
+      }
+      GpuTextureView var7 = var6.getColorTextureView();
+      if (var7 == null) {
+         return;
+      }
+      {
+         GpuBuffer.MappedView var10 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a().createCommandEncoder().mapBuffer(var4, false, true);
+         Intrinsics.checkNotNullExpressionValue(var10, "mapBuffer(...)");
+         Throwable var11 = null;
+         try {
+            Std140Builder var14 = Std140Builder.intoBuffer(var10.data());
+            Intrinsics.checkNotNullExpressionValue(var14, "intoBuffer(...)");
+            var14.putVec4(0.0F, var3, 0.0F, 0.0F);
+            Unit var12 = Unit.INSTANCE;
+         } catch (Throwable var13) {
+            var11 = var13;
+            throw var13;
+         } finally {
+            AutoCloseableKt.closeFinally(var10, var11);
+         }
+      }
+      {
+         RenderPass var8 = lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a(var6, lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl::s, null, null, false, false, 30, null);
+         Throwable var9 = null;
+         try {
+            var8.setPipeline(IIIlIIIIlIlllllllllIlIIllIIIIIIIIIIIIlllIIIlIllIIIlIllIllIIIllIIIIlllIlIlIIllIIIIlIIl.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII);
+            var8.bindTexture("MaskSampler", var1, IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e());
+            var8.setUniform(llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.a(), var4);
+            var8.draw(0, 3);
+            Unit var10 = Unit.INSTANCE;
+         } catch (Throwable var11) {
+            var9 = var11;
+            throw var11;
+         } finally {
+            AutoCloseableKt.closeFinally(var8, var9);
+         }
+      }
+      {
+         RenderPass var8 = lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a(var2, lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl::t, null, null, false, false, 30, null);
+         Throwable var9 = null;
+         try {
+            var8.setPipeline(IIIlIIIIlIlllllllllIlIIllIIIIIIIIIIIIlllIIIlIllIIIlIllIllIIIllIIIIlllIlIlIIllIIIIlIIl.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll);
+            var8.bindTexture("MaskSampler", var7, IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e());
+            var8.bindTexture("OriginalMaskSampler", var1, IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e());
+            var8.setUniform(llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.a(), var4);
+            var8.draw(0, 3);
+            Unit var10 = Unit.INSTANCE;
+         } catch (Throwable var11) {
+            var9 = var11;
+            throw var11;
+         } finally {
+            AutoCloseableKt.closeFinally(var8, var9);
+         }
+      }
    }
 
-   private final void a(GpuTextureView param1, RenderTarget param2, float param3, float param4, boolean param5, GpuBufferSlice param6) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b ()Z
-      // 003: istore 7
-      // 005: fload 3
-      // 006: fconst_0
-      // 007: fcmpg
-      // 008: ifgt 010
-      // 00b: return
-      // 00c: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 00f: athrow
-      // 010: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Lme/octo/client/lIlIlIllIIlIIlIIIIlIIlIIlIIIllIIIIllIllIIllIlllIIIlllIIIIIllIlllIIIIIIIlIIIIllIlIIlIl;
-      // 013: invokevirtual me/octo/client/lIlIlIllIIlIIlIIIIlIIlIIlIIIllIIIIllIllIIllIlllIIIlllIIIIIllIlllIIIIIIIlIIIIllIlIIlIl.d ()Lcom/mojang/blaze3d/pipeline/RenderTarget;
-      // 016: astore 8
-      // 018: iload 7
-      // 01a: ifeq 035
-      // 01d: aload 8
-      // 01f: invokevirtual com/mojang/blaze3d/pipeline/RenderTarget.getColorTextureView ()Lcom/mojang/blaze3d/textures/GpuTextureView;
-      // 022: dup
-      // 023: ifnonnull 036
-      // 026: goto 02d
-      // 029: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 02c: athrow
-      // 02d: pop
-      // 02e: goto 035
-      // 031: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 034: athrow
-      // 035: return
-      // 036: astore 9
-      // 038: aload 6
-      // 03a: astore 10
-      // 03c: bipush 0
-      // 03d: istore 11
-      // 03f: aload 10
-      // 041: astore 12
-      // 043: bipush 0
-      // 044: istore 13
-      // 046: bipush 1
-      // 047: istore 14
-      // 049: bipush 0
-      // 04a: istore 15
-      // 04c: invokestatic me/octo/client/lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a ()Lcom/mojang/blaze3d/systems/GpuDevice;
-      // 04f: invokevirtual com/mojang/blaze3d/systems/GpuDevice.createCommandEncoder ()Lcom/mojang/blaze3d/systems/CommandEncoder;
-      // 052: aload 12
-      // 054: iload 13
-      // 056: iload 14
-      // 058: invokevirtual com/mojang/blaze3d/systems/CommandEncoder.mapBuffer (Lcom/mojang/blaze3d/buffers/GpuBufferSlice;ZZ)Lcom/mojang/blaze3d/buffers/GpuBuffer$MappedView;
-      // 05b: dup
-      // 05c: sipush -12354
-      // 05f: sipush -7705
-      // 062: pop2
-      // 063: ldc_w "mapBuffer(...)"
-      // 066: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 069: checkcast java/lang/AutoCloseable
-      // 06c: astore 12
-      // 06e: aconst_null
-      // 06f: astore 13
-      // 071: nop
-      // 072: aload 12
-      // 074: checkcast com/mojang/blaze3d/buffers/GpuBuffer$MappedView
-      // 077: astore 14
-      // 079: bipush 0
-      // 07a: istore 15
-      // 07c: aload 14
-      // 07e: invokeinterface com/mojang/blaze3d/buffers/GpuBuffer$MappedView.data ()Ljava/nio/ByteBuffer; 1
-      // 083: invokestatic com/mojang/blaze3d/buffers/Std140Builder.intoBuffer (Ljava/nio/ByteBuffer;)Lcom/mojang/blaze3d/buffers/Std140Builder;
-      // 086: dup
-      // 087: sipush -12392
-      // 08a: sipush -5736
-      // 08d: pop2
-      // 08e: ldc_w "intoBuffer(...)"
-      // 091: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 094: astore 16
-      // 096: aload 16
-      // 098: astore 17
-      // 09a: bipush 0
-      // 09b: istore 18
-      // 09d: aload 17
-      // 09f: fconst_0
-      // 0a0: iload 5
-      // 0a2: ifeq 0ad
-      // 0a5: fconst_1
-      // 0a6: goto 0ae
-      // 0a9: invokestatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 0ac: athrow
-      // 0ad: fconst_0
-      // 0ae: fload 3
-      // 0af: fload 4
-      // 0b1: invokevirtual com/mojang/blaze3d/buffers/Std140Builder.putVec4 (FFFF)Lcom/mojang/blaze3d/buffers/Std140Builder;
-      // 0b4: pop
-      // 0b5: nop
-      // 0b6: nop
-      // 0b7: nop
-      // 0b8: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 0bb: astore 14
-      // 0bd: aload 12
-      // 0bf: aload 13
-      // 0c1: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 0c4: goto 0dc
-      // 0c7: astore 15
-      // 0c9: aload 15
-      // 0cb: astore 13
-      // 0cd: aload 15
-      // 0cf: athrow
-      // 0d0: astore 15
-      // 0d2: aload 12
-      // 0d4: aload 13
-      // 0d6: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 0d9: aload 15
-      // 0db: athrow
-      // 0dc: nop
-      // 0dd: aload 8
-      // 0df: invokedynamic get ()Ljava/util/function/Supplier; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ ()Ljava/lang/Object;, me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.u ()Ljava/lang/String;, ()Ljava/lang/String; ]
-      // 0e4: aconst_null
-      // 0e5: aconst_null
-      // 0e6: bipush 0
-      // 0e7: bipush 0
-      // 0e8: bipush 30
-      // 0ea: aconst_null
-      // 0eb: invokestatic me/octo/client/lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a (Lcom/mojang/blaze3d/pipeline/RenderTarget;Ljava/util/function/Supplier;Ljava/util/OptionalInt;Ljava/util/OptionalDouble;ZZILjava/lang/Object;)Lcom/mojang/blaze3d/systems/RenderPass;
-      // 0ee: checkcast java/lang/AutoCloseable
-      // 0f1: astore 10
-      // 0f3: aconst_null
-      // 0f4: astore 11
-      // 0f6: nop
-      // 0f7: aload 10
-      // 0f9: checkcast com/mojang/blaze3d/systems/RenderPass
-      // 0fc: astore 12
-      // 0fe: bipush 0
-      // 0ff: istore 13
-      // 101: aload 12
-      // 103: getstatic me/octo/client/IIIlIIIIlIlllllllllIlIIllIIIIIIIIIIIIlllIIIlIllIIIlIllIllIIIllIIIIlllIlIlIIllIIIIlIIl.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll Lcom/mojang/blaze3d/pipeline/RenderPipeline;
-      // 106: invokevirtual com/mojang/blaze3d/systems/RenderPass.setPipeline (Lcom/mojang/blaze3d/pipeline/RenderPipeline;)V
-      // 109: aload 12
-      // 10b: sipush -12372
-      // 10e: sipush 10060
-      // 111: pop2
-      // 112: ldc_w "MaskSampler"
-      // 115: aload 1
-      // 116: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 119: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.e ()Lcom/mojang/blaze3d/textures/GpuSampler;
-      // 11c: invokevirtual com/mojang/blaze3d/systems/RenderPass.bindTexture (Ljava/lang/String;Lcom/mojang/blaze3d/textures/GpuTextureView;Lcom/mojang/blaze3d/textures/GpuSampler;)V
-      // 11f: aload 12
-      // 121: getstatic me/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll;
-      // 124: invokevirtual me/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.a ()Ljava/lang/String;
-      // 127: aload 6
-      // 129: invokevirtual com/mojang/blaze3d/systems/RenderPass.setUniform (Ljava/lang/String;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;)V
-      // 12c: aload 12
-      // 12e: bipush 0
-      // 12f: bipush 3
-      // 130: invokevirtual com/mojang/blaze3d/systems/RenderPass.draw (II)V
-      // 133: nop
-      // 134: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 137: astore 12
-      // 139: aload 10
-      // 13b: aload 11
-      // 13d: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 140: goto 158
-      // 143: astore 13
-      // 145: aload 13
-      // 147: astore 11
-      // 149: aload 13
-      // 14b: athrow
-      // 14c: astore 13
-      // 14e: aload 10
-      // 150: aload 11
-      // 152: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 155: aload 13
-      // 157: athrow
-      // 158: aload 2
-      // 159: invokedynamic get ()Ljava/util/function/Supplier; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ ()Ljava/lang/Object;, me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.v ()Ljava/lang/String;, ()Ljava/lang/String; ]
-      // 15e: aconst_null
-      // 15f: aconst_null
-      // 160: bipush 0
-      // 161: bipush 0
-      // 162: bipush 30
-      // 164: aconst_null
-      // 165: invokestatic me/octo/client/lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a (Lcom/mojang/blaze3d/pipeline/RenderTarget;Ljava/util/function/Supplier;Ljava/util/OptionalInt;Ljava/util/OptionalDouble;ZZILjava/lang/Object;)Lcom/mojang/blaze3d/systems/RenderPass;
-      // 168: checkcast java/lang/AutoCloseable
-      // 16b: astore 10
-      // 16d: aconst_null
-      // 16e: astore 11
-      // 170: nop
-      // 171: aload 10
-      // 173: checkcast com/mojang/blaze3d/systems/RenderPass
-      // 176: astore 12
-      // 178: bipush 0
-      // 179: istore 13
-      // 17b: aload 12
-      // 17d: getstatic me/octo/client/IIIlIIIIlIlllllllllIlIIllIIIIIIIIIIIIlllIIIlIllIIIlIllIllIIIllIIIIlllIlIlIIllIIIIlIIl.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll Lcom/mojang/blaze3d/pipeline/RenderPipeline;
-      // 180: invokevirtual com/mojang/blaze3d/systems/RenderPass.setPipeline (Lcom/mojang/blaze3d/pipeline/RenderPipeline;)V
-      // 183: aload 12
-      // 185: sipush -12372
-      // 188: sipush 10060
-      // 18b: pop2
-      // 18c: ldc_w "MaskSampler"
-      // 18f: aload 9
-      // 191: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 194: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.e ()Lcom/mojang/blaze3d/textures/GpuSampler;
-      // 197: invokevirtual com/mojang/blaze3d/systems/RenderPass.bindTexture (Ljava/lang/String;Lcom/mojang/blaze3d/textures/GpuTextureView;Lcom/mojang/blaze3d/textures/GpuSampler;)V
-      // 19a: aload 12
-      // 19c: sipush -12391
-      // 19f: sipush -4440
-      // 1a2: pop2
-      // 1a3: ldc_w "OriginalMaskSampler"
-      // 1a6: aload 1
-      // 1a7: getstatic me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl;
-      // 1aa: invokespecial me/octo/client/lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.e ()Lcom/mojang/blaze3d/textures/GpuSampler;
-      // 1ad: invokevirtual com/mojang/blaze3d/systems/RenderPass.bindTexture (Ljava/lang/String;Lcom/mojang/blaze3d/textures/GpuTextureView;Lcom/mojang/blaze3d/textures/GpuSampler;)V
-      // 1b0: aload 12
-      // 1b2: getstatic me/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII Lme/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll;
-      // 1b5: invokevirtual me/octo/client/llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.a ()Ljava/lang/String;
-      // 1b8: aload 6
-      // 1ba: invokevirtual com/mojang/blaze3d/systems/RenderPass.setUniform (Ljava/lang/String;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;)V
-      // 1bd: aload 12
-      // 1bf: bipush 0
-      // 1c0: bipush 3
-      // 1c1: invokevirtual com/mojang/blaze3d/systems/RenderPass.draw (II)V
-      // 1c4: nop
-      // 1c5: getstatic kotlin/Unit.INSTANCE Lkotlin/Unit;
-      // 1c8: astore 12
-      // 1ca: aload 10
-      // 1cc: aload 11
-      // 1ce: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 1d1: goto 1e9
-      // 1d4: astore 13
-      // 1d6: aload 13
-      // 1d8: astore 11
-      // 1da: aload 13
-      // 1dc: athrow
-      // 1dd: astore 13
-      // 1df: aload 10
-      // 1e1: aload 11
-      // 1e3: invokestatic kotlin/jdk7/AutoCloseableKt.closeFinally (Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
-      // 1e6: aload 13
-      // 1e8: athrow
-      // 1e9: return
+   private final void a(GpuTextureView var1, RenderTarget var2, float var3, float var4, boolean var5, GpuBufferSlice var6) {
+      boolean var7 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
+      if (var3 <= 0.0F) {
+         return;
+      }
+      RenderTarget var8 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.d();
+      if (!var7) {
+         return;
+      }
+      GpuTextureView var9 = var8.getColorTextureView();
+      if (var9 == null) {
+         return;
+      }
+      {
+         GpuBuffer.MappedView var12 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.a().createCommandEncoder().mapBuffer(var6, false, true);
+         Intrinsics.checkNotNullExpressionValue(var12, "mapBuffer(...)");
+         Throwable var13 = null;
+         try {
+            Std140Builder var16 = Std140Builder.intoBuffer(var12.data());
+            Intrinsics.checkNotNullExpressionValue(var16, "intoBuffer(...)");
+            var16.putVec4(0.0F, var5 ? 1.0F : 0.0F, var3, var4);
+            Unit var14 = Unit.INSTANCE;
+         } catch (Throwable var15) {
+            var13 = var15;
+            throw var15;
+         } finally {
+            AutoCloseableKt.closeFinally(var12, var13);
+         }
+      }
+      {
+         RenderPass var10 = lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a(var8, lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl::u, null, null, false, false, 30, null);
+         Throwable var11 = null;
+         try {
+            var10.setPipeline(IIIlIIIIlIlllllllllIlIIllIIIIIIIIIIIIlllIIIlIllIIIlIllIllIIIllIIIIlllIlIlIIllIIIIlIIl.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll);
+            var10.bindTexture("MaskSampler", var1, IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e());
+            var10.setUniform(llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.a(), var6);
+            var10.draw(0, 3);
+            Unit var12 = Unit.INSTANCE;
+         } catch (Throwable var13) {
+            var11 = var13;
+            throw var13;
+         } finally {
+            AutoCloseableKt.closeFinally(var10, var11);
+         }
+      }
+      {
+         RenderPass var10 = lIIIIIlllIlllllIlIllIlIlIIIlIlIlllIllllllIIlIlIIlIIlllIlIllIllllllIllIIIIIllllIIIlIIl.a(var2, lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl::v, null, null, false, false, 30, null);
+         Throwable var11 = null;
+         try {
+            var10.setPipeline(IIIlIIIIlIlllllllllIlIIllIIIIIIIIIIIIlllIIIlIllIIIlIllIllIIIllIIIIlllIlIlIIllIIIIlIIl.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll);
+            var10.bindTexture("MaskSampler", var9, IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e());
+            var10.bindTexture("OriginalMaskSampler", var1, IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e());
+            var10.setUniform(llIIlIllIllllIIIIlllIlIllIlIIIlllIllIlllIIlIIllIlIllIlIIllIIlIIIIlIIlIlIllllIIIIIlIll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.a(), var6);
+            var10.draw(0, 3);
+            Unit var12 = Unit.INSTANCE;
+         } catch (Throwable var13) {
+            var11 = var13;
+            throw var13;
+         } finally {
+            AutoCloseableKt.closeFinally(var10, var11);
+         }
+      }
    }
 
    private static final String j() {
@@ -1779,7 +722,7 @@ public final class lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllII
       short var10001 = -12355;
       short var10002 = 12557;
       Intrinsics.checkNotNullParameter(var2, "$this$paintOutlineMask");
-      lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.a(var2, var0, var1, null, 0, 0, 0.0F);
+      lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.a(var2, var0, var1, null, 0, 0, 0.0F, 56, null);
       return Unit.INSTANCE;
    }
 
@@ -1791,7 +734,7 @@ public final class lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllII
       short var10001 = -12358;
       short var10002 = 4893;
       Intrinsics.checkNotNullParameter(var2, "$this$paintGlowMask");
-      lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.a(var2, var0, var1, null, 0, 0, 0.0F);
+      lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.a(var2, var0, var1, null, 0, 0, 0.0F, 56, null);
       return Unit.INSTANCE;
    }
 

@@ -15,9 +15,6 @@ import org.jetbrains.annotations.Nullable;
 
 public final class llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllIlllllIllIIllllIlIIllIllI
    extends me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll {
-    public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4) { return null; } // PX-FIX ovld2
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3) { return null; } // PX-FIX ovld
-
    @NotNull
    public static llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllIlllllIllIIllllIlIIllIllI IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
    private static double IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
@@ -40,96 +37,66 @@ public final class llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllI
    }
 
    private final double a(Vec3 var1, double var2, double var4, double var6, int var8) {
-      Object var46 = null; // PX-FIX
       Vec3 var10 = this.a(var2, var4);
-      double var22 = 0.0;
-      var22 = var10.x * 0.6;
-      double var24 = 0.0;
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IlIllllIIIlIIllIllIIIllllIIIlllIllIlllllIIIlllIIIIlIIIIIlIIlIIlllIlllIllIllIIllIlIlII.f();
-      var24 = var10.y * 0.6;
-      double var26 = 0.0;
-      var26 = var10.z * 0.6;
-      double var28 = 0.0;
-      var28 = var1.x;
-      double var30 = 0.0;
-      var30 = var1.y;
-      double var32 = 0.0;
-      var32 = var1.z;
+      double var22 = var10.x * 0.6;
+      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var9 = IlIllllIIIlIIllIllIIIllllIIIlllIllIlllllIIIlllIIIIlIIIIIlIIlIIlllIlllIllIllIIllIlIlII.f();
+      double var24 = var10.y * 0.6;
+      double var26 = var10.z * 0.6;
+      double var28 = var1.x;
+      double var30 = var1.y;
+      double var32 = var1.z;
       double var11 = var28;
       double var13 = var32;
-      double var34 = 0.0;
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var9 = var10000;
-      int var15 = 0;
-
-      double var10001;
-      while (true) {
-         if (var15 < var8) {
-            boolean var17 = false;
-            double var40 = var24 - 0.03;
-            var22 *= 0.92;
-            var24 = var40 * 0.92;
-            var26 *= 0.92;
-            var34 = var30;
-            var28 += var22;
-            var30 += var24;
-            var32 += var26;
-            if (var9 != null) {
-               var46 = (var34 - var6) * (var30 - var6);
-               var10001 = 0.0;
-               if (var9 == null) {
-                  break;
-               }
-
-               if ((((Boolean)var46) ? 1 : 0) <= 0.0) {
-                  double var18 = var28 - var11;
-                  double var20 = var32 - var13;
-                  return Math.sqrt(var18 * var18 + var20 * var20);
-               }
-
-               var15++;
-            }
-
-            if (var9 != null) {
-               continue;
-            }
+      double var34 = var30;
+      for (int var15 = 0; var15 < var8; var15++) {
+         var24 -= 0.03;
+         var22 *= 0.92;
+         var24 *= 0.92;
+         var26 *= 0.92;
+         var34 = var30;
+         var28 += var22;
+         var30 += var24;
+         var32 += var26;
+         if (var9 == null) break;
+         if ((var34 - var6) * (var30 - var6) <= 0.0) {
+            double var18 = var28 - var11;
+            double var20 = var32 - var13;
+            return Math.sqrt(var18 * var18 + var20 * var20);
          }
-
-         var46 = var28;
-         var10001 = var11;
-         break;
       }
-
-      double var36 = ((Double)var46) - var10001;
+      double var36 = var28 - var11;
       double var37 = var32 - var13;
       return Math.sqrt(var36 * var36 + var37 * var37);
    }
 
    public static lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI a(llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllIlllllIllIIllllIlIIllIllI var0, AABB var1, boolean var2, Vec3 var3, boolean var4, int var5, Object var6) {
-      if ((var5 & 2) != 0) {
-         var2 = true;
+      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var7 = IlIllllIIIlIIllIllIIIllllIIIlllIllIlllllIIIlllIIIIlIIIIIlIIlIIlllIlllIllIllIIllIlIlII.f();
+      if (var7 != null) {
+         if ((var5 & 2) != 0) var2 = true;
+         if ((var5 & 4) != 0) var3 = null;
+         if ((var5 & 8) != 0) var4 = false;
+      } else {
+         var4 = (var5 & 2) != 0;
       }
-
-      if ((var5 & 4) != 0) {
-         var3 = null;
-      }
-
-      if ((var5 & 8) != 0) {
-         var4 = false;
-      }
-
       return var0.a(var1, var2, var3, var4);
    }
 
-   public static double a(llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllIlllllIllIIllllIlIIllIllI var0, Vec3 var1, double var2, double var4, double var6, int var7, int var8, Object var9) {
-      if ((var8 & 16) != 0) {
+   static double a(llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllIlllllIllIIllllIlIIllIllI var0, Vec3 var1, double var2, double var4, double var6, int var7, int var8, Object var9) {
+      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10 = IlIllllIIIlIIllIllIIIllllIIIlllIllIlllllIIIlllIIIIlIIIIIlIIlIIlllIlllIllIllIIllIlIlII.f();
+      if (var10 == null) {
+         var7 = var8 & 16;
+      } else if ((var8 & 16) != 0) {
          var7 = 200;
       }
 
       return var0.a(var1, var2, var4, var6, var7);
    }
 
-   public static Vec3 a(llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllIlllllIllIIllllIlIIllIllI var0, Vec3 var1, double var2, double var4, int var5, int var6, Object var7) {
-      if ((var6 & 8) != 0) {
+   static Vec3 a(llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllIlllllIllIIllllIlIIllIllI var0, Vec3 var1, double var2, double var4, int var5, int var6, Object var7) {
+      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var8 = IlIllllIIIlIIllIllIIIllllIIIlllIllIlllllIIIlllIIIIlIIIIIlIIlIIlllIlllIllIllIIllIlIlII.f();
+      if (var8 == null) {
+         var5 = var6 & 8;
+      } else if ((var6 & 8) != 0) {
          var5 = 200;
       }
 
@@ -176,61 +143,22 @@ public final class llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllI
    public final lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI a(
       @NotNull AABB var1, boolean var2, @Nullable Vec3 var3, boolean var4
    ) {
-      Object var67 = null; // PX-FIX
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var5;
-      Vec3 var6;
-      List var7;
-      short var54;
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IlIllllIIIlIIllIllIIIllllIIIlllIllIlllllIIIlllIIIIlIIIIIlIIlIIlllIlllIllIllIIllIlIlII.f();
-      short var10002 = -15433;
-      short var10003 = -25860;
+      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var5 = IlIllllIIIlIIllIllIIIllllIIIlllIllIlllllIIIlllIIIIlIIIIIlIIlIIlllIlllIllIllIIllIlIlII.f();
       Intrinsics.checkNotNullParameter(var1, "box");
-      var5 = var10000;
-      var6 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.u();
-      var7 = me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.a(
-         me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
-         var1,
-         null,
-         null,
-         0.0,
-         0.0,
-         0.0);
-      var54 =((short)(( var2) ? 1 : 0));
-      label104:
-      if (var5 != null) {
-         if (var2) {
-            var54 = ((short)((var7.isEmpty()) ? 1 : 0));
-            if (var5 == null) {
-               break label104;
-            }
-
-            if ((var54 != 0)) {
-               if (!var4) {
-                  var54 = (short)-15437;
-                  short var10001 = 13603;
-                  me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(
-                     "no visible points on target box"
-                  );
-               }
-
-               return null;
-            }
-         }
-
-         var54 =((short)(( var2) ? 1 : 0));
+      Vec3 var6 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.u();
+      List<Vec3> var7 = me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.a(me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, (Object)var1, null, null, 0.0, 0.0, 0.0, 62, null);
+      if (var5 != null && var2 && var7.isEmpty()) {
+         if (var4) me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("no visible points on target box");
+         return null;
       }
 
-      Vec3 var56;
-      if ((var54 != 0)) {
-         var56 = (Vec3)CollectionsKt.random(var7, (Random)Random.Default);
+      Vec3 var8;
+      if (var2) {
+         var8 = CollectionsKt.random(var7, (Random)Random.Default);
       } else {
-         var56 = var3;
-         if (var3 == null) {
-            return null;
-         }
+         if (var3 == null) return null;
+         var8 = var3;
       }
-
-      Vec3 var8 = var56;
       double var9 = var6.x;
       double var11 = var6.y;
       double var13 = var6.z;
@@ -241,38 +169,13 @@ public final class llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllI
       double var23 = var17 - var13;
       double var25 = var19 - var11;
       double var27 = Math.sqrt(var21 * var21 + var23 * var23);
-      double var57 = var27;
-      double var68 = 0.001;
-      if (var5 != null) {
-         if (var27 < 0.001) {
-            double var65 = var25;
-            if (var5 != null) {
-               var65 = var25 > 0.0 ? 0.0 : 45.0;
-            }
-
-            double var48;
-            label69: {
-               var48 = var65;
-               if (var5 != null) {
-                  LocalPlayer var66 = this.a().player;
-                  if (var66 != null) {
-                     var67 = var66.getYRot();
-                     break label69;
-                  }
-               }
-
-               var67 = 0.0F;
-            }
-
-            float var50 =((Float)( var67));
-            return new lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI(var50, (float)var48);
-         }
-
-         var57 = -var21;
-         var68 = var23;
+      if (var5 != null && var27 < 0.001) {
+         double var29 = var25 > 0.0 ? 0.0 : 45.0;
+         LocalPlayer var30 = this.a().player;
+         float var31 = var30 == null ? 0.0F : var30.getYRot();
+         return new lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI(var31, (float)var29);
       }
-
-      double var29 = Math.atan2(var57, var68);
+      double var29 = Math.atan2(var5 == null ? var27 : -var21, var5 == null ? 0.001 : var23);
       double var31 = var29 * (180.0 / Math.PI);
       var31 = Mth.wrapDegrees(var31);
       double var33 = Double.NaN;
@@ -281,87 +184,41 @@ public final class llIIIIIIIllIllIIllIlIIlIlIIIlllllllllIIIlllIIIlIIlIlIllIlIllI
       double var39 = 85.0;
       double var41 = 0.25;
 
-      while (true) {
-         if (var37 <= var39) {
-            double var43 = a(this, var6, var31, var37, var19);
-            double var45 = Math.abs(var43 - var27);
-            double var58 = var45;
-            var68 = var35;
-            if (var5 != null) {
-               double var76;
-               var54 = (short)((var76 = var45 - var35) == 0.0 ? 0 : (var76 < 0.0 ? -1 : 1));
-               if (var5 == null) {
-                  break;
-               }
-
-               if (var54 < 0) {
-                  var35 = var45;
-                  var33 = var37;
-               }
-
-               var58 = var37;
-               var68 = var41;
-            }
-
-            var37 = var58 + var68;
-            if (var5 != null) {
-               continue;
-            }
-
-            me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(
-               new me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[3]
-            );
+      while (var37 <= var39) {
+         double var43 = a(this, var6, var31, var37, var19, 0, 16, null);
+         double var45 = Math.abs(var43 - var27);
+         if (var5 == null) {
+            var37 = var45 + var35;
+            me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(new me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[3]);
+            break;
          }
-
-         var54 = ((short)((Double.isNaN(var33)) ? 1 : 0));
-         break;
+         if (var45 < var35) {
+            var35 = var45;
+            var33 = var37;
+         }
+         var37 += var41;
       }
 
-      label110: {
-         if (var5 != null) {
-            if (var54 == 0) {
-               double var77;
-               var54 = (short)((var77 = var35 - 1.0) == 0.0 ? 0 : (var77 < 0.0 ? -1 : 1));
-               if (var5 == null) {
-                  break label110;
-               }
-
-               if (var54 <= 0) {
-                  var54 =((short)(( var4) ? 1 : 0));
-                  break label110;
-               }
-            }
-
-            var54 =((short)(( var4) ? 1 : 0));
-         }
-
-         if (var54 != 0) {
-            short var61 = -15434;
-            short var70 = 22210;
-            String var51 = "no good pitch (minErr=%.3f, reqD=%.2f)";
+      boolean var48 = Double.isNaN(var33);
+      if (var5 == null || var48 || var35 > 1.0) {
+         if (var5 == null ? var48 : var4) {
+            String var43 = "no good pitch (minErr=%.3f, reqD=%.2f)";
             Object[] var44 = new Object[]{var35, var27};
-            String var62 = String.format(var51, Arrays.copyOf(var44, var44.length));
-            var10002 = -15438;
-            var10003 = -2650;
-            Intrinsics.checkNotNullExpressionValue(var62, "format(...)");
-            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(var62);
+            String var49 = String.format(var43, Arrays.copyOf(var44, var44.length));
+            Intrinsics.checkNotNullExpressionValue(var49, "format(...)");
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(var49);
          }
-
          return null;
       }
 
-      if (var54 != 0) {
-         double var52 = a(this, var6, var31, var33, var19);
-         short var63 = -15440;
-         Vec3 var53 = a(String.valueOf(this), var6, var31, var33);
-         short var71 = -15449;
+      if (var4) {
+         double var43 = a(this, var6, var31, var33, var19, 0, 16, null);
+         Vec3 var45 = a(this, var6, var31, var33, 0, 8, null);
          String var46 = "yaw=%.2f pitch=%.2f reqD=%.2f simD=%.2f err=%.3f land=(%.2f, %.2f, %.2f) entry=(%.2f, %.2f, %.2f)";
-         Object[] var47 = new Object[]{var31, var33, var27, var52, Math.abs(var52 - var27), var53.x, var53.y, var53.z, var15, var19, var17};
-         String var64 = String.format(var46, Arrays.copyOf(var47, var47.length));
-         var10002 = -15439;
-         var10003 = 6835;
-         Intrinsics.checkNotNullExpressionValue(var64, "format(...)");
-         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(var64);
+         Object[] var47 = new Object[]{var31, var33, var27, var43, Math.abs(var43 - var27), var45.x, var45.y, var45.z, var15, var19, var17};
+         String var49 = String.format(var46, Arrays.copyOf(var47, var47.length));
+         Intrinsics.checkNotNullExpressionValue(var49, "format(...)");
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(var49);
       }
 
       return new lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI((float)var31, (float)var33);

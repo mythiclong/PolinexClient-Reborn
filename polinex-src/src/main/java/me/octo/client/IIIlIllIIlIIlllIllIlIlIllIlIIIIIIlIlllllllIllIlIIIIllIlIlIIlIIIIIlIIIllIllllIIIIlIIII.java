@@ -515,19 +515,13 @@ while (true) {
                      IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = new IIIlIllIIlIIlllIllIlIlIllIlIIIIIIlIlllllllIllIlIIIIllIlIlIIlIIIIIlIIIllIllllIIIIlIIII.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(
                         (kotlin.jvm.internal.DefaultConstructorMarker) null
                      );
-                     var10002 = -3666;
-                     short var32 = 2450;
-                     short var33 = -3667;
-                     short var40 = -2883;
-                     me.octo.client.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var41 = me.octo.client.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-                     short var46 = -3680;
-                     short var50 = 3212;
-                     IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[] var7 = new IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[]{
-                        lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.a(),
-                        lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.b()
-                     };
                      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = new llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIIIIIIIIIIIlIlIl(
-                        "ArrayList", "Shows enabled modules sorted by width.", var41, "Elements", var7
+                        "ArrayList", "Shows enabled modules sorted by width.",
+                        me.octo.client.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, "Elements",
+                        new IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll[]{
+                           lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.a(),
+                           lIlIIIllllllllIlIIlIlIlllllllIlIllIlIlIlIIlllIllIlIlllIllIlIIIIlIIIllIIlllIIIIIlIllll.b()
+                        }
                      );
                      break label52;
                   }
@@ -846,9 +840,6 @@ while (true) {
    }
 
    public static final class IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(Object... px) {
-        }
       public IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(kotlin.jvm.internal.DefaultConstructorMarker px) {
          this();
       }
@@ -858,7 +849,7 @@ while (true) {
 
       @NotNull
       public final llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIIIllIIIIIIIIIIIlIlIl a() {
-         return IIIlIllIIlIIlllIllIlIlIllIlIIIIIIlIlllllllIllIlIIIIllIlIlIIlIIIIIlIIIllIllllIIIIlIIII.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
+         return IIIlIllIIlIIlllIllIlIlIllIlIIIIIIlIlllllllIllIlIIIIllIlIlIIlIIIIIlIIIllIllllIIIIlIIII.A();
       }
    }
 
@@ -1373,10 +1364,14 @@ while (true) {
    // PX-FIX RC2: Kotlin default-args sibling, restored from jar bytecode
    public static IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll a(IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll px0, String var0, float var1, int pxMask, Object pxMarker) {
       boolean disc = lIllIIIlllIllllIIlIlllIIIlIlllllIIllIIlIIIlIllIIlIlIIlllIlllIIllllllIIllllIIIllllIlII.w();
-      if (disc && (pxMask & 1) != 0) {
-         var0 = px0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      int var5 = pxMask & 1;
+      if (disc) {
+         if (var5 != 0) {
+            var0 = px0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         }
+         var5 = pxMask & 2;
       }
-      if (disc && (pxMask & 2) != 0) {
+      if (var5 != 0) {
          var1 = px0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       }
       return px0.a(var0, var1);

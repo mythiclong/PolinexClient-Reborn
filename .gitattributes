@@ -5,3 +5,14 @@
 
 # Preserve machine evidence byte-for-byte so recorded SHA256 values remain reproducible.
 .analysis/evidence/** -text
+
+# The Unix wrapper and archive resources must keep their line endings on Windows.
+polinex-src/gradlew text eol=lf
+polinex-src/src/main/resources/**/*.json text eol=lf
+polinex-src/src/main/resources/**/*.frag text eol=lf
+polinex-src/src/main/resources/**/*.vert text eol=lf
+polinex-src/src/main/resources/**/*.vsh text eol=lf
+polinex-src/src/main/resources/**/*.fsh text eol=lf
+polinex-src/vendor/occlusionculling/** text eol=lf
+polinex-src/readable/**/*.java text eol=lf
+polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/llIlllIlIIIIlIlIIIIlIIIlIIIIIIlIlIIIIlIllIllllllIlIIlIIIlllIIlllIIllIIIIllIllllIlIIII.java text eol=lf

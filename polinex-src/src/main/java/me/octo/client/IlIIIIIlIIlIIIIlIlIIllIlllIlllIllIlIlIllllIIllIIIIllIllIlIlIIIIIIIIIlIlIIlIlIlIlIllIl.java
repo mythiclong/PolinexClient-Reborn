@@ -37,72 +37,15 @@ public interface IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIII
    IlllllIIllIlIIIlIlIIIIllIIlllIIIlIllIlIIIlIIIlIIIIlllIlllIlIlIllIIlIIlIlIIIlIIIllIlll c();
 
    default boolean a(@NotNull GuiGraphicsExtractor var1, int var2, int var3, int var4, int var5, float var6) {
-      short var10001 = 17896;
-      short var10002 = -20688;
-      Intrinsics.checkNotNullParameter(var1, "drawContext");
-      me.octo.client.utils.lllIIllIIlllIlIIlIlIIIllllllllllllllIIIIIlIlIIIIIIIIIlIlIlIlIIllllllllIllllIIIlIIlllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .a(var1, var2, var3, var6);
-      return this.a(var4, var5, var2 - 51, var3 - 5, var2 + 23, var3 + 29);
+      return a(this, var1, var2, var3, var4, var5, var6);
    }
 
    default boolean b(@NotNull GuiGraphicsExtractor var1, int var2, int var3, int var4, int var5, float var6) {
-      short var10001 = 17896;
-      short var10002 = -20688;
-      Intrinsics.checkNotNullParameter(var1, "drawContext");
-      me.octo.client.utils.lllIIllIIlllIlIIlIlIIIllllllllllllllIIIIIlIlIIIIIIIIIlIlIlIlIIllllllllIllllIIIlIIlllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-         .b(var1, var2, var3, var6);
-      return this.a(var4, var5, var2 - 35, var3 - 2, var2 + 28, var3 + 34);
+      return b(this, var1, var2, var3, var4, var5, var6);
    }
 
    default boolean a(@NotNull GuiGraphicsExtractor var1, int var2, int var3, float var4, float var5, float var6, float var7) {
-      short var10001 = 17899;
-      short var10002 = 4828;
-      Intrinsics.checkNotNullParameter(var1, "drawContext");
-      String[] var10000 = lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll.d();
-      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.c(
-         var4,
-         var5,
-         var6,
-         var7,
-         1.0F,
-         me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
-         4.0F
-      );
-      String[] var8 = var10000;
-      float var10;
-      int var9 = (var10 = var2 - var4) == 0.0F ? 0 : (var10 < 0.0F ? -1 : 1);
-      if (var8 != null) {
-         if (var9 < 0) {
-            return (0 != 0);
-         }
-
-         float var11;
-         var9 = (var11 = var3 - var5) == 0.0F ? 0 : (var11 < 0.0F ? -1 : 1);
-      }
-
-      if (var8 != null) {
-         if (var9 < 0) {
-            return (0 != 0);
-         }
-
-         float var12;
-         var9 = (var12 = var2 - var6) == 0.0F ? 0 : (var12 < 0.0F ? -1 : 1);
-      }
-
-      if (var8 != null) {
-         if (var9 >= 0) {
-            return (0 != 0);
-         }
-
-         float var13;
-         var9 = (var13 = var3 - var7) == 0.0F ? 0 : (var13 < 0.0F ? -1 : 1);
-      }
-
-      if (var8 == null) {
-         return (var9 != 0);
-      } else {
-         return (var9 < 0);
-      }
+      return a(this, var1, var2, var3, var4, var5, var6, var7);
    }
 
    @Override
@@ -414,12 +357,12 @@ public interface IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIII
 
       @Deprecated
       public static float a(@NotNull IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var0) {
-         return var0.a();
+         return IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl.a(var0);
       }
 
       @Deprecated
       public static int b(@NotNull IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var0) {
-         return var0.b();
+         return IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl.b(var0);
       }
 
       @Deprecated
@@ -430,7 +373,7 @@ public interface IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIII
          short var10001 = -7766;
          short var10002 = 20254;
          Intrinsics.checkNotNullParameter(var1, "resolution");
-         return var0.a(var1);
+         return IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl.a(var0, var1);
       }
 
       @Deprecated
@@ -446,7 +389,7 @@ public interface IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIII
          short var10001 = -7765;
          short var10002 = -7920;
          Intrinsics.checkNotNullParameter(var1, "drawContext");
-         return var0.a(var1, var2, var3, var4, var5, var6);
+         return IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl.a(var0, var1, var2, var3, var4, var5, var6);
       }
 
       @Deprecated
@@ -463,7 +406,7 @@ public interface IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIII
          short var10002 = -7767;
          short var10003 = -18583;
          Intrinsics.checkNotNullParameter(var1, "drawContext");
-         boolean var10000 = var0.b(var1, var2, var3, var4, var5, var6);
+         boolean var10000 = IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl.b(var0, var1, var2, var3, var4, var5, var6);
          if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
             lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll.b(new String[5]);
          }
@@ -487,7 +430,7 @@ public interface IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIII
          short var10003 = -7920;
          Intrinsics.checkNotNullParameter(var1, "drawContext");
          String[] var8 = var10000;
-         boolean var9 = var0.a(var1, var2, var3, var4, var5, var6, var7);
+         boolean var9 = IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl.a(var0, var1, var2, var3, var4, var5, var6, var7);
          if (var8 == null) {
             me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(
                new me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[2]
@@ -499,12 +442,12 @@ public interface IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIII
 
       @Deprecated
       public static void a(@NotNull IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var0, char var1, int var2) {
-         var0.a(var1, var2);
+         IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl.a(var0, var1, var2);
       }
 
       @Deprecated
       public static void c(@NotNull IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl var0) {
-         var0.d();
+         IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl.c(var0);
       }
 
       @Deprecated
@@ -517,7 +460,7 @@ public interface IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIII
          int var5,
          int var6
       ) {
-         return var0.a(var1, var2, var3, var4, var5, var6);
+         return IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl.a(var0, var1, var2, var3, var4, var5, var6);
       }
 
       // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -890,40 +833,99 @@ public interface IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIII
          return b[var2];
       }
    }
+   // Kotlin default bridges must bypass overrides of the corresponding instance methods.
    public static float a(me.octo.client.IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl self) {
-      return self.a();
+      java.util.Objects.requireNonNull(self);
+      return 80.0F;
    }
 
    public static void a(me.octo.client.IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl self, char p1, int p2) {
-      self.a(p1, p2);
+      // The original a(CI)V is a single return. Its invokespecial still checks the receiver.
+      java.util.Objects.requireNonNull(self);
    }
 
    public static boolean a(me.octo.client.IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl self, int p1, int p2, int p3, int p4, int p5, int p6) {
-      return self.a(p1, p2, p3, p4, p5, p6);
+      java.util.Objects.requireNonNull(self);
+      if (lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll.d() == null) {
+         return p1 < p3;
+      }
+      return p1 >= p3 && p2 >= p4 && p1 < p5 && p2 < p6;
    }
 
    public static int a(me.octo.client.IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl self, me.octo.client.llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll p1) {
-      return self.a(p1);
+      java.util.Objects.requireNonNull(self);
+      Intrinsics.checkNotNullParameter(p1, "resolution");
+      return 30;
    }
 
    public static boolean a(me.octo.client.IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl self, net.minecraft.client.gui.GuiGraphicsExtractor p1, int p2, int p3, float p4, float p5, float p6, float p7) {
-      return self.a(p1, p2, p3, p4, p5, p6, p7);
+      java.util.Objects.requireNonNull(self);
+      short var10001 = 17899;
+      short var10002 = 4828;
+      Intrinsics.checkNotNullParameter(p1, "drawContext");
+      String[] var10000 = lIIlllIIlIIIIIllIlIlllIllIIIIlIIlIlIIIlIIIlllllIIllllIIIIIllIIIlIIllllIIIIlIIlIllllll.d();
+      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.c(
+         p4,
+         p5,
+         p6,
+         p7,
+         1.0F,
+         me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI,
+         4.0F
+      );
+      if (var10000 == null) {
+         return (float)p2 != p4;
+      }
+      return (float)p2 >= p4 && (float)p3 >= p5 && (float)p2 < p6 && (float)p3 < p7;
    }
 
    public static boolean a(me.octo.client.IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl self, net.minecraft.client.gui.GuiGraphicsExtractor p1, int p2, int p3, int p4, int p5, float p6) {
-      return self.a(p1, p2, p3, p4, p5, p6);
+      java.util.Objects.requireNonNull(self);
+      short var10001 = 17896;
+      short var10002 = -20688;
+      Intrinsics.checkNotNullParameter(p1, "drawContext");
+      me.octo.client.utils.lllIIllIIlllIlIIlIlIIIllllllllllllllIIIIIlIlIIIIIIIIIlIlIlIlIIllllllllIllllIIIlIIlllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+         .a(p1, p2, p3, p6);
+      return self.a(p4, p5, p2 - 51, p3 - 5, p2 + 23, p3 + 29);
    }
 
    public static int b(me.octo.client.IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl self) {
-      return self.b();
+      java.util.Objects.requireNonNull(self);
+      return 63;
    }
 
    public static boolean b(me.octo.client.IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl self, net.minecraft.client.gui.GuiGraphicsExtractor p1, int p2, int p3, int p4, int p5, float p6) {
-      return self.b(p1, p2, p3, p4, p5, p6);
+      java.util.Objects.requireNonNull(self);
+      short var10001 = 17896;
+      short var10002 = -20688;
+      Intrinsics.checkNotNullParameter(p1, "drawContext");
+      me.octo.client.utils.lllIIllIIlllIlIIlIlIIIllllllllllllllIIIIIlIlIIIIIIIIIlIlIlIlIIllllllllIllllIIIlIIlllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+         .b(p1, p2, p3, p6);
+      return self.a(p4, p5, p2 - 35, p3 - 2, p2 + 28, p3 + 34);
    }
 
    public static void c(me.octo.client.IlIIIIIlIIlIIIIlIlIIllIlllIlllIllIlIlIllllIIllIIIIllIllIlIlIIIIIIIIIlIlIIlIlIlIlIllIl self) {
-      self.d();
+      java.util.Objects.requireNonNull(self);
+      String var1;
+      try {
+         var1 = lllllIllIIlIlIlIllIlIIlllIlIlIllIlIlIlIIIIlllllIllllIIllIllIllIlllIlIIIlIlIlllIIlllll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            .c()
+            .D();
+      } catch (Throwable var3) {
+         var1 = IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII.a;
+      }
+
+      float var2;
+      try {
+         var2 = lllllIllIIlIlIlIllIlIIlllIlIlIllIlIlIlIIIIlllllIllllIIllIllIllIlllIlIIIlIlIlllIIlllll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            .d()
+            .n();
+      } catch (Throwable var4) {
+         var2 = 0.6F;
+      }
+
+      me.octo.client.utils.IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+         .a(var1, var2);
    }
 
 }

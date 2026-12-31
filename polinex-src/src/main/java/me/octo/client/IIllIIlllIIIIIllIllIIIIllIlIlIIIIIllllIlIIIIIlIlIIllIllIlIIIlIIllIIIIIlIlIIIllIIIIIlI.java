@@ -132,7 +132,11 @@ while (true) {
       }
    }
 
-  // PX-FIX synth restored from jar bytecode
-  // jar-only synthetic member (bytecode-exact: bare return)
-  public void b() { }
+   // Original public static b()V consists solely of RETURN at offset 0.
+   /** @deprecated Retained for the original JVM entry. */
+   @kotlin.jvm.JvmStatic
+   @SuppressWarnings("dep-ann")
+   public static void b() {
+      return;
+   }
 }

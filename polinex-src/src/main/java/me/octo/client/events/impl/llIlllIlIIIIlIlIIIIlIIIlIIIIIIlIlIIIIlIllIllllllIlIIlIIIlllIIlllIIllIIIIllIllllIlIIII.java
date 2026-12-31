@@ -13,10 +13,6 @@ public final class llIlllIlIIIIlIlIIIIlIIIlIIIIIIlIlIIIIlIllIllllllIlIIlIIIlllII
          }
          this(pxP0);
       }
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIlllIlIIIIlIlIIIIlIIIlIIIIIIlIlIIIIlIllIllllllIlIIlIIIlllIIlllIIllIIIIllIllllIlIIII(Object... px) {
-           this((LivingEntity)null); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
 
    @Nullable
    private final LivingEntity IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;

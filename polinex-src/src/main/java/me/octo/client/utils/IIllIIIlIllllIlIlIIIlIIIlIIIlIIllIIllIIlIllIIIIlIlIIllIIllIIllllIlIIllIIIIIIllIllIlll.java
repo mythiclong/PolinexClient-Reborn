@@ -37,110 +37,45 @@ public final class IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIl
    }
 
    public final int b(@NotNull String var1) {
-      String var2;
-      int var10;
-      label79: {
-         String var10000 = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.PXEvMid.b();
-         short var10002 = -16956;
-         short var10003 = -22449;
-         Intrinsics.checkNotNullParameter(var1, "input");
-         var2 = var10000;
-         if (var2 == null) {
-            MatchResult var6 = (lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll).find( var1, 0);
-            label75:
-            if (var6 != null) {
-               Object var7 = var6.getGroupValues();
-               if (var2 == null) {
-                  if (var7 == null) {
-                     break label75;
-                  }
-
-                  var7 = ((me.octo.client.PXDyn)var7).get(1);
-               }
-
-               String var8 = (String)var7;
-               if ((String)var7 != null) {
-                  Integer var9 = StringsKt.toIntOrNull(var8);
-                  if (var9 != null) {
-                     var10 = var9;
-                     break label79;
-                  }
-               }
+      String guard = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      Intrinsics.checkNotNullParameter(var1, "input");
+      int hours = 0;
+      int minutes = 0;
+      int seconds = 0;
+      if (guard == null) {
+         MatchResult hourMatch = lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.find(var1, 0);
+         if (hourMatch != null) {
+            var groups = hourMatch.getGroupValues();
+            String value = groups == null ? null : groups.get(1);
+            Integer parsed = value == null ? null : StringsKt.toIntOrNull(value);
+            if (parsed != null) {
+               hours = parsed;
             }
          }
-
-         var10 = 0;
-      }
-
-      int var3;
-      label65: {
-         var3 = var10;
-         if (var2 == null) {
-            MatchResult var11 = (IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII).find( var1, 0);
-            label61:
-            if (var11 != null) {
-               Object var12 = var11.getGroupValues();
-               if (var2 == null) {
-                  if (var12 == null) {
-                     break label61;
-                  }
-
-                  var12 = ((me.octo.client.PXDyn)var12).get(1);
-               }
-
-               String var13 = (String)var12;
-               if ((String)var12 != null) {
-                  Integer var14 = StringsKt.toIntOrNull(var13);
-                  if (var14 != null) {
-                     var10 = var14;
-                     break label65;
-                  }
-               }
+         MatchResult minuteMatch = IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.find(var1, 0);
+         if (minuteMatch != null) {
+            var groups = minuteMatch.getGroupValues();
+            String value = groups == null ? null : groups.get(1);
+            Integer parsed = value == null ? null : StringsKt.toIntOrNull(value);
+            if (parsed != null) {
+               minutes = parsed;
             }
          }
-
-         var10 = 0;
-      }
-
-      int var4;
-      label51: {
-         var4 = var10;
-         if (var2 == null) {
-            MatchResult var16 = (llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI).find( var1, 0);
-            label47:
-            if (var16 != null) {
-               Object var17 = var16.getGroupValues();
-               if (var2 == null) {
-                  if (var17 == null) {
-                     break label47;
-                  }
-
-                  var17 = ((me.octo.client.PXDyn)var17).get(1);
-               }
-
-               String var18 = (String)var17;
-               if ((String)var17 != null) {
-                  Integer var19 = StringsKt.toIntOrNull(var18);
-                  if (var19 != null) {
-                     var10 = var19;
-                     break label51;
-                  }
-               }
+         MatchResult secondMatch = llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.find(var1, 0);
+         if (secondMatch != null) {
+            var groups = secondMatch.getGroupValues();
+            String value = groups == null ? null : groups.get(1);
+            Integer parsed = value == null ? null : StringsKt.toIntOrNull(value);
+            if (parsed != null) {
+               seconds = parsed;
             }
          }
-
-         var10 = 0;
       }
-
-      int var5 = var10;
-      var10 = var3 * 3600 + var4 * 60 + var5;
+      int duration = hours * 3600 + minutes * 60 + seconds;
       if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
-         IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.PXEvMid.b(
-            "WBb6K"
-         );
+         IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b("WBb6K");
       }
-
-      return var10;
+      return duration;
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code

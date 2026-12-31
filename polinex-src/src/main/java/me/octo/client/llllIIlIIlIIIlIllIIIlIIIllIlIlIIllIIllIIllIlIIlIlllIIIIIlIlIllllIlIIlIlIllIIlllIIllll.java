@@ -47,7 +47,7 @@ public final class llllIIlIIlIIIlIllIIIlIIIllIlIlIIllIIllIIllIlIIlIlllIIIIIlIlIl
       Intrinsics.checkNotNullExpressionValue(var10000, "getInstance(...)");
       Minecraft var1 = var10000;
       short var2 = -23101;
-      var1.execute(null);
+      var1.execute(() -> a(var1));
       var10001 = -12534;
       me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("§7Opening simulated break screen…");
       return Unit.INSTANCE;

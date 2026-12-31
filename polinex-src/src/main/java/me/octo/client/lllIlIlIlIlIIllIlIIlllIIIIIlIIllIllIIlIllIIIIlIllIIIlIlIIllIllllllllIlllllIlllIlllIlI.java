@@ -7,16 +7,6 @@ import org.jetbrains.annotations.NotNull;
 
 public final class lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIllllllllIlllllIlllIlllIlI
    extends lIlIlIllIIlllIIIllIIIIllllIllIIllIIIllllIlIIllIIIlIIlIIllIlIlIIllIIlllIIlIlIIIlIIllIl {
-   // PX-FIX missing no-arg method
-   public static <T> T u() {
-      return null;
-   }
-
-   // PX-FIX missing no-arg method
-   public static <T> T t() {
-      return null;
-   }
-
    @NotNull
    public static lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIllllllllIlllllIlllIlllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll lIlIllIlIlIIlIllIlllllIlIllIlIIllIlIIIIlllIIIIlIIIIIlllIIIlIIIIlIIIIllllllIIIIllIIllI;
    @NotNull
@@ -42,7 +32,7 @@ public final class lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIl
 
    @Override
    public void aC() {
-      boolean var1 = lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIllllllllIlllllIlllIlllIlI.t();
+      boolean var1 = lIlIllllllIIIIlllIlllIIlIlllIIIIlllllIlIIIlIlIlIIIlIlllIIIIlllIIIIllIllIlllllIIllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.t();
       boolean var10000 = lIIlIlIllIlIllIIIIllllIIIlIlIIlllIlIIllIllIlIIlIlIIllIIlllIlIIlIIllIlIlIlIllllIIlllIl.a().al();
       if (!var1) {
          if (var10000) {
@@ -63,14 +53,14 @@ public final class lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIl
          if (!var1) {
             var10000 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
                .G();
-            short var5 = ((short)((me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .F()) ? 1 : 0));
+            boolean var6 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.F();
+            short var5;
             var20 = -28181;
             short var10003 = -32592;
             var10003 = -28178;
             short var10004 = 7870;
             me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c(
-               "block to right: " + var10000 + " | block to left: " + var5
+               "block to right: " + var10000 + " | block to left: " + var6
             );
             var10000 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
                .E();
@@ -234,7 +224,7 @@ public final class lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIl
 
    @Override
    public void M() {
-      boolean var10000 = lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIllllllllIlllllIlllIlllIlI.u();
+      boolean var10000 = lIlIllllllIIIIlllIlllIIlIlllIIIIlllllIlIIIlIlIlIIIlIlllIIIIlllIIIIllIllIlllllIIllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.u();
       this.aM();
       boolean var1 = var10000;
       super.M();
@@ -247,7 +237,7 @@ public final class lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIl
          )
       );
       if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
-         lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIllllllllIlllllIlllIlllIlI.b(!var1);
+         lIlIllllllIIIIlllIlllIIlIlllIIIIlllllIlIIIlIlIlIIIlIlllIIIIlllIIIIllIllIlllllIIllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b(!var1);
       }
    }
 
@@ -656,24 +646,20 @@ while (true) {
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
       private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
       }
 
       @NotNull
       public final lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIllllllllIlllllIlllIlllIlI a() {
-         return lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIllllllllIlllllIlllIlllIlI.IIlIllIIlllllIlIlllllllIllllIIlIIIllIIllIIllIlIIIllllIIIlllIllIIIIlIlIIIllIllllIlIlll;
+         return lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIllllllllIlllllIlllIlllIlI.a_();
       }
-   
-   public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker p0) {
-      this();
-   }
-}
 
-   public static final me.octo.client.lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIllllllllIlllllIlllIlllIlI a_() {
-      return null;
+      public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker p0) {
+         this();
+      }
+   }
+
+   public static final lllIlIlIlIlIIllIlIIlllIIIIIlIIllIllIIlIllIIIIlIllIIIlIlIIllIllllllllIlllllIlllIlllIlI a_() {
+      return IIlIllIIlllllIlIlllllllIllllIIlIIIllIIllIIllIlIIIllllIIIlllIllIIIIlIlIIIllIllllIlIlll;
    }
 }

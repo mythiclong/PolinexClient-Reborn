@@ -88,6 +88,10 @@ public record llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllI
     private static String[] a;
     private static String[] b;
 
+    public final int h() {
+        return this.h;
+    }
+
     @JvmOverloads
     public llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(int n, int n2, int n3, int n4) {
         this(ARGB.color((int)n4, (int)n, (int)n2, (int)n3));
@@ -98,6 +102,7 @@ public record llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllI
     }
 
     public llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(@NotNull Color color) {
+        Intrinsics.checkNotNullParameter(color, "color");
         this(color.getRGB());
     }
 
@@ -122,24 +127,9 @@ public record llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllI
     }
 
     public final boolean m() {
-        boolean bl;
-        block2: {
-            block3: {
-                String string = llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.s();
-                try {
-                    bl = (this.i() != 0);
-                    if (string != null) break block2;
-                    if (bl) break block3;
-                }
-                catch (IllegalArgumentException illegalArgumentException) {
-                    throw llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.a(illegalArgumentException);
-                }
-                bl = true;
-                break block2;
-            }
-            bl = false;
-        }
-        return bl;
+        String string = llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.s();
+        int n = this.i();
+        return string == null ? n <= 0 : (n & 1) != 0;
     }
 
     @NotNull
@@ -339,7 +329,9 @@ public record llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllI
     @Override
     @NotNull
     public String toString() {
-        return "Color4b(argb=" + this.h + ")";
+        String string = "Color4b(argb=";
+        String string2 = ")";
+        return string + this.h + string2;
     }
 
     @Override
@@ -349,68 +341,18 @@ public record llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllI
 
     @Override
     public boolean equals(@Nullable Object object) {
-        int n;
-        block16: {
-            block17: {
-                Object object2;
-                String string;
-                block14: {
-                    block15: {
-                        block12: {
-                            block13: {
-                                string = llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.s();
-                                try {
-                                    try {
-                                        object2 = this;
-                                        if (string != null) break block12;
-                                        if (object2 != object) break block13;
-                                    }
-                                    catch (IllegalArgumentException illegalArgumentException) {
-                                        throw llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.a(illegalArgumentException);
-                                    }
-                                    return true;
-                                }
-                                catch (IllegalArgumentException illegalArgumentException) {
-                                    throw llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.a(illegalArgumentException);
-                                }
-                            }
-                            object2 = object;
-                        }
-                        try {
-                            try {
-                                if (string != null) break block14;
-                                if (object2 instanceof llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll) break block15;
-                            }
-                            catch (IllegalArgumentException illegalArgumentException) {
-                                throw llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.a(illegalArgumentException);
-                            }
-                            return false;
-                        }
-                        catch (IllegalArgumentException illegalArgumentException) {
-                            throw llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.a(illegalArgumentException);
-                        }
-                    }
-                    object2 = object;
-                }
-                llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll2 = (llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll)object2;
-                try {
-                    try {
-                        n = this.h;
-                        if (string != null) break block16;
-                        if (n == llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll2.h) break block17;
-                    }
-                    catch (IllegalArgumentException illegalArgumentException) {
-                        throw llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.a(illegalArgumentException);
-                    }
-                    return false;
-                }
-                catch (IllegalArgumentException illegalArgumentException) {
-                    throw llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.a(illegalArgumentException);
-                }
+        String string = llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.s();
+        if (string == null) {
+            if (this == object) {
+                return true;
             }
-            n = 1;
+            if (!(object instanceof llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll)) {
+                return false;
+            }
         }
-        return n != 0;
+        llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var3 = string == null ? (llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll)object : this;
+        int n = this.h;
+        return string == null ? n == var3.h : (n & 1) != 0;
     }
 
     @JvmOverloads
@@ -427,7 +369,7 @@ public record llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllI
     @JvmOverloads
     @NotNull
     public final Vector3f r() {
-        return ((Vector3f)(Object)(llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.a(this, (Vector4f)null,  1, (Object)null)));
+        return llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll.a(this, (Vector3f)null, 1, null);
     }
 
     @JvmStatic

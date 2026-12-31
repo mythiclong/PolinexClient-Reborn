@@ -149,7 +149,7 @@ public final class IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIll
          if (var4 != null) {
             try {
                var4.join(param1);
-            } catch (Exception var5) {
+            } catch (InterruptedException var5) {
             }
          }
       }
@@ -159,22 +159,21 @@ public final class IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIll
 
    private final void f() {
       int[] var1 = me.octo.client.utils.lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
-      org.lwjgl.glfw.GLFW.glfwMakeContextCurrent(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl);
-      org.lwjgl.opengl.GL.createCapabilities();
-      org.lwjgl.glfw.GLFW.glfwSwapInterval(0);
-      this.g();
-      this.h();
-      org.lwjgl.opengl.GL11.glViewport(0, 0, this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
-      org.lwjgl.opengl.GL11.glClearColor(0.0F, 0.0F, 0.0F, 1.0F);
-      org.lwjgl.opengl.GL11.glClear(16384);
-
       try {
+         org.lwjgl.glfw.GLFW.glfwMakeContextCurrent(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl);
+         org.lwjgl.opengl.GL.createCapabilities();
+         org.lwjgl.glfw.GLFW.glfwSwapInterval(0);
+         this.g();
+         this.h();
+         org.lwjgl.opengl.GL11.glViewport(0, 0, this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
+         org.lwjgl.opengl.GL11.glClearColor(0.0F, 0.0F, 0.0F, 1.0F);
+         org.lwjgl.opengl.GL11.glClear(16384);
          org.lwjgl.glfw.GLFW.glfwSwapBuffers(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl);
 
          while (this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) {
             int var2 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.a(100L);
 
-            if (!this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) {
+            if (var1 == null || !this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) {
                break;
             }
 
@@ -278,7 +277,7 @@ public final class IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIll
             this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = 0;
          }
       } catch (Exception var2) {
-         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("PiP present cleanup error:" + var2.getMessage());
+         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("PiP present cleanup error: " + var2.getMessage());
       }
    }
 

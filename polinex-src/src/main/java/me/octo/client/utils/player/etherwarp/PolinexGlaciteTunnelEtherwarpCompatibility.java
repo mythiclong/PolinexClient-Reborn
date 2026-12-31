@@ -15,50 +15,68 @@ public final class PolinexGlaciteTunnelEtherwarpCompatibility {
    private PolinexGlaciteTunnelEtherwarpCompatibility() {
    }
 
-   private static volatile boolean pxReferenceSemantics;
-
    public static void markActive(String var0) {
-      // Probe: ANY call (including "" and "other") flips the flag permanently within the JVM.
-      pxReferenceSemantics = true;
+      activeMacro = var0;
+      activeUntilNanos = System.nanoTime() + 750000000L;
    }
 
    public static boolean shouldUseReferenceSemantics() {
-      return pxReferenceSemantics;
+      if (System.nanoTime() < activeUntilNanos) {
+         logOnce(activeMacro);
+         return true;
+      }
+
+      String var0 = StackWalker.getInstance().walk(PolinexGlaciteTunnelEtherwarpCompatibility::lambda$shouldUseReferenceSemantics$0);
+      if (var0 == null) {
+         return false;
+      }
+
+      String var1 = readableName(var0);
+      markActive(var1);
+      logOnce(var1);
+      return true;
    }
 
-   private static final java.util.Set<String> pxLoggedOnce = java.util.concurrent.ConcurrentHashMap.newKeySet();
-
    private static void logOnce(String var0) {
-      // Probe: "[PNX Glacite Tunnel Compat] Exact reference Etherwarp lifecycle active for <msg>", once per message.
-      if (pxLoggedOnce.add(var0)) {
+      if (LOGGED_CALLERS.add(var0)) {
          System.out.println("[PNX Glacite Tunnel Compat] Exact reference Etherwarp lifecycle active for " + var0);
       }
    }
 
-   private static native boolean isGlaciteTunnelMacroFrame(String var0);
+   private static boolean isGlaciteTunnelMacroFrame(String var0) {
+      return matches(var0, GLACITE_COMMISSION) || matches(var0, TUNNEL_MINER) || matches(var0, EXCAVATOR);
+   }
 
    private static boolean matches(String var0, String var1) {
-      return java.util.Objects.equals(var0, var1);
+      return var0.equals(var1) || var0.startsWith(var1 + "$");
    }
 
    private static String readableName(String var0) {
-      // Probe: identity for "", "GLACITE_TUNNEL", "GLACITE_TUNNEL_FRAME", "glacite_tunnel", "glacite-tunnel", "GlaciteTunnel", "a b".
-      return var0;
+      if (var0.startsWith(GLACITE_COMMISSION)) {
+         return "Glacite Commission Macro";
+      } else if (var0.startsWith(TUNNEL_MINER)) {
+         return "Tunnel Miner";
+      } else {
+         return var0.startsWith(EXCAVATOR) ? "Excavator Macro" : var0;
+      }
    }
 
-   private static native String lambda$shouldUseReferenceSemantics$0(Stream<String> var0);
+   private static String lambda$shouldUseReferenceSemantics$0(Stream<StackWalker.StackFrame> var0) {
+      return var0.map(StackWalker.StackFrame::getClassName)
+         .filter(PolinexGlaciteTunnelEtherwarpCompatibility::isGlaciteTunnelMacroFrame)
+         .findFirst().orElse(null);
+   }
+
+   static void $jnicClinit() {
+      LOGGED_CALLERS = java.util.concurrent.ConcurrentHashMap.newKeySet();
+   }
+
+   public static void $jnicLoader() {
+      JNICLoader.init();
+   }
 
    static {
-      JNICLoader.init();
       $jnicLoader();
       $jnicClinit();
    }
-
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicClinit() {
-    }
-
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicLoader() {
-    }
 }

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "com_logisticscraft_occlusionculling",
+  "version": "0.0.8-SNAPSHOT",
+  "name": "OcclusionCulling",
+  "license": "MIT",
+  "contact": {
+    "sources": "https://github.com/LogisticsCraft/OcclusionCulling"
+  }
+}

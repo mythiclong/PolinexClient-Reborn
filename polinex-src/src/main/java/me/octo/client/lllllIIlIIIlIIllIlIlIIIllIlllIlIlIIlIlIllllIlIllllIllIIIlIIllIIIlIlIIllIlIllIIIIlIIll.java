@@ -116,7 +116,7 @@ public final class lllllIIlIIIlIIllIlIlIIIllIlllIlIlIIlIlIllllIlIllllIllIIIlIIll
       short var10002 = 24618;
       Intrinsics.checkNotNullParameter(var1, "text");
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         var1, (float)var2, (float)var4, (float)var6, var8, null);
+         var1, (float)var2, (float)var4, (float)var6, var8, null, 32, null);
    }
 
    @Export
@@ -214,7 +214,9 @@ public final class lllllIIlIIIlIIllIlIlIIIllIlllIlIlIIlIlIllllIlIllllIllIIIlIIll
             0.0F,
             0.0F,
             0.0F,
-            0.0F);
+            0.0F,
+            480,
+            null);
       }
    }
 
@@ -273,7 +275,9 @@ public final class lllllIIlIIIlIIllIlIlIIIllIlllIlIlIIlIlIllllIlIllllIllIIIlIIll
             (float)var8,
             var10,
             0.0F,
-            0.0F);
+            0.0F,
+            192,
+            null);
       }
    }
 

@@ -40,420 +40,199 @@ public final class lIIIIllIllllllIIlIlIIIlIIIIIIIIIIlIllIIIIlIlIIIllllIIIlIIllII
       long var10,
       @Nullable Float var12
    ) {
-      int var54 = 0; // PX-FIX
-      Object var53 = null; // PX-FIX
-      Object var51 = null; // PX-FIX
-      float var47 = 0; // PX-FIX
-      Object var46 = null; // PX-FIX
-      String var10000 = llIIlIIIlIIlllIlllllIIIIlIIIllIIIIIIllIIIlIIlllIlllllllIlIIlllIIllIIIIIIllIIllIIIlIIl.E();
-      short var10002 = -23396;
-      short var10003 = 28600;
+      String var13 = llIIlIIIlIIlllIlllllIIIIlIIIllIIIIIIllIIIlIIlllIlllllllIlIIlllIIllIIIIIIllIIllIIIlIIl.E();
       Intrinsics.checkNotNullParameter(var1, "series");
-      var10002 = -23395;
-      var10003 = 26805;
       Intrinsics.checkNotNullParameter(var6, "accent");
-      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         var2,
-         var3,
-         var4,
-         var5,
-         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .j()
-            .a(0.5F),
-         6.0F
-      );
-      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-         var2,
-         var3,
-         var4,
-         var5,
-         1.0F,
-         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-            .y()
-            .a(0.4F),
-         6.0F
-      );
+      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var2, var3, var4, var5,
+         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.j().a(0.5F), 6.0F);
+      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var2, var3, var4, var5, 1.0F,
+         IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.y().a(0.4F), 6.0F);
       float var14 = var2 + 5.0F;
-      String var13 = var10000;
       float var15 = var3 + 20.0F;
       float var16 = var4 - 10.0F;
       float var17 = var5 - 20.0F - 6.0F;
-      float var59;
-      int var45 = (var59 = var16 - 1.0F) == 0.0F ? 0 : (var59 < 0.0F ? -1 : 1);
-      if (var13 == null) {
-         if (var45 <= 0) {
-            return;
-         }
-
-         float var60;
-         var45 = (var60 = var17 - 1.0F) == 0.0F ? 0 : (var60 < 0.0F ? -1 : 1);
+      if (var16 <= 1.0F || var13 == null && var17 <= 1.0F) {
+         return;
       }
 
-      if (var45 > 0) {
-         long var18 = var10 - var8;
-         float var20 = Float.POSITIVE_INFINITY;
-         float var21 = Float.NEGATIVE_INFINITY;
-         Iterator var22 = var1.iterator();
-
-         while (true) {
-            if (var22.hasNext()) {
-               Pair var23 = (Pair)var22.next();
-               long var24 = ((Number)var23.component1()).longValue();
-               float var26 = ((Number)var23.component2()).floatValue();
-               long var61;
-               var46 = (var61 = var24 - var18) == 0L ? 0 : (var61 < 0L ? -1 : 1);
-               if (var13 != null) {
-                  break;
-               }
-
-               if (var13 == null) {
-                  if (((Boolean)var46)) {
-                     continue;
-                  }
-
-                  long var62;
-                  var46 = (var62 = var24 - var10) == 0L ? 0 : (var62 < 0L ? -1 : 1);
-               }
-
-               if (var13 == null) {
-                  if (((Boolean)var46)) {
-                     continue;
-                  }
-
-                  float var63;
-                  var46 = (var63 = var26 - var20) == 0.0F ? 0 : (var63 < 0.0F ? -1 : 1);
-               }
-
-               label237: {
-                  if (var13 == null) {
-                     if (((Boolean)var46)) {
-                        var20 = var26;
-                     }
-
-                     var47 = var26;
-                     if (var13 != null) {
-                        break label237;
-                     }
-
-                     float var64;
-                     var46 = (var64 = var26 - var21) == 0.0F ? 0 : (var64 < 0.0F ? -1 : 1);
-                  }
-
-                  if (((Boolean)var46)) {
-                     continue;
-                  }
-
-                  var47 = var26;
-               }
-
-               var21 = var47;
-               if (var13 == null) {
-                  continue;
-               }
+      long var18 = var10 - var8;
+      float var20 = Float.POSITIVE_INFINITY;
+      float var21 = Float.NEGATIVE_INFINITY;
+      Iterator<?> var22 = var1.iterator();
+      boolean gridOnly;
+      scan: {
+         while (var22.hasNext()) {
+            Pair<?, ?> var23 = (Pair<?, ?>)var22.next();
+            long var24 = ((Number)var23.component1()).longValue();
+            float var26 = ((Number)var23.component2()).floatValue();
+            if (var13 != null) {
+               gridOnly = var24 != var18;
+               break scan;
             }
-
-            label239: {
-               Float var48 = var12;
-               if (var13 == null) {
-                  if (var12 == null) {
-                     break label239;
-                  }
-
-                  var48 = var12;
-               }
-
-               float var65;
-               var46 = (var65 = var48 - var20) == 0.0F ? 0 : (var65 < 0.0F ? -1 : 1);
-               if (var13 == null) {
-                  if (((Boolean)var46)) {
-                     var20 = var12;
-                  }
-
-                  float var66;
-                  var46 = (var66 = var12 - var21) == 0.0F ? 0 : (var66 < 0.0F ? -1 : 1);
-               }
-
-               if (var13 != null) {
-                  break;
-               }
-
-               if (((Boolean)var46)) {
-                  var21 = var12;
-               }
+            if (var24 < var18 || var24 > var10) {
+               continue;
             }
+            if (var26 < var20) {
+               var20 = var26;
+            }
+            if (var26 > var21) {
+               var21 = var26;
+            }
+         }
 
-            float var67;
-            var46 = (var67 = var20 - (Float.POSITIVE_INFINITY)) == 0.0F ? 0 : (var67 < 0.0F ? -1 : 1);
+         if (var13 != null) {
+            gridOnly = var12.floatValue() != var20;
+            break scan;
+         }
+         if (var12 != null) {
+            if (var12 < var20) {
+               var20 = var12;
+            }
+            if (var12 > var21) {
+               var21 = var12;
+            }
+         }
+         gridOnly = var20 == Float.POSITIVE_INFINITY;
+      }
+      if (gridOnly) {
+         this.a(var14, var15, var16, var17);
+         return;
+      }
+
+      if (var7) {
+         var20 = Math.min(var20, 0.0F);
+      }
+      float var38 = (var20 + var21) * 0.5F;
+      float var39 = Math.max(Math.abs(var38) * 0.04F, 1.0F);
+      float var40 = Math.max(var21 - var20, var39);
+      float var25 = var40 * 0.12F;
+      float var41 = var7 ? 0.0F : var20 - var25;
+      float var27 = var21 + var25;
+      long var28 = System.nanoTime();
+      float var30;
+      if (var13 == null && this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI && this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII != 0L) {
+         var30 = RangesKt.coerceIn((float)(var28 - this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII) / 1.0E9F, 0.001F, 0.25F);
+      } else {
+         if (var13 == null) {
+            this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var41;
+            this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var27;
+         }
+         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = true;
+         var30 = 0.016F;
+      }
+      this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = var28;
+      this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = this.a(
+         this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, var41, var30,
+         var13 == null ? var41 < this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII : var41 != this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
+      );
+      this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = this.a(
+         this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, var27, var30,
+         var13 == null ? var27 > this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl : var27 != this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
+      );
+      float var31 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
+         - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      int var32;
+      if (var13 == null) {
+         if (var31 < 1.0E-4F) {
+            var31 = 1.0E-4F;
+         }
+         var32 = 0;
+      } else {
+         var32 = var31 == 1.0E-4F ? 0 : (var31 < 1.0E-4F ? -1 : 1);
+      }
+
+      int var33 = -1;
+      int var35 = ((java.util.Collection<?>)var1).size();
+      int previousTest = var33;
+      for (int var34 = 0; var34 < var35; var34++) {
+         long var36 = ((Number)((Pair<?, ?>)var1.get(var34)).getFirst()).longValue();
+         if (var13 != null) {
+            previousTest = Long.compare(var36, var18);
             break;
          }
+         if (var36 < var18) {
+            var33 = var34;
+            continue;
+         }
+         if (var36 > var10 || var32 >= 512) {
+            break;
+         }
+         this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var32 * 2] =
+            var14 + (float)(var36 - var18) / (float)var8 * var16;
+         this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var32 * 2 + 1] =
+            var15 + var17 - RangesKt.coerceIn(
+               (((Number)((Pair<?, ?>)var1.get(var34)).getSecond()).floatValue()
+                  - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) / var31,
+               0.0F, 1.0F
+            ) * var17;
+         var32++;
+      }
 
+      if (var13 == null ? var33 >= 0 && var32 < 512 : previousTest < 512) {
+         System.arraycopy(this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, 0,
+            this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, 2, var32 * 2);
+         Pair<?, ?> var42 = (Pair<?, ?>)var1.get(var33);
+         this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[0] =
+            var14 + (float)(((Number)var42.getFirst()).longValue() - var18) / (float)var8 * var16;
+         this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[1] =
+            var15 + var17 - RangesKt.coerceIn(
+               (((Number)var42.getSecond()).floatValue()
+                  - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) / var31,
+               0.0F, 1.0F
+            ) * var17;
+         var32++;
+      }
+
+      int markerThreshold;
+      if (var12 != null && var13 != null) {
+         markerThreshold = 512;
+      } else {
+         if (var12 != null && var32 < 512) {
+            this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var32 * 2] = var14 + var16;
+            this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var32 * 2 + 1] =
+               var15 + var17 - RangesKt.coerceIn(
+                  (var12 - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) / var31, 0.0F, 1.0F
+               ) * var17;
+            var32++;
+         }
+
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            .a(var14, var15, var16, var17);
+         this.a(var14, var15, var16, var17);
+         markerThreshold = 2;
          if (var13 == null) {
-            var46 =((Boolean)(Object)( (Boolean)var46 ? 1 : 0));
-         }
-
-         if (!((Boolean)var46)) {
-            this.a(var14, var15, var16, var17);
-         } else {
-            if (var7) {
-               var20 = Math.min(var20, 0.0F);
-            }
-
-            float var27;
-            long var28;
-            float var41;
-            label249: {
-               float var38 = (var20 + var21) * 0.5F;
-               float var39 = Math.max(Math.abs(var38) * 0.04F, 1.0F);
-               float var40 = Math.max(var21 - var20, var39);
-               float var25 = var40 * 0.12F;
-               var41 = var7 ? 0.0F : var20 - var25;
-               var27 = var21 + var25;
-               var28 = System.nanoTime();
-               lIIIIllIllllllIIlIlIIIlIIIIIIIIIIlIllIIIIlIlIIIllllIIIlIIllIIIllIlIlIIIlllllIllIllIlI var49 = this;
-               if (var13 == null) {
-                  label179:
-                  if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) {
-                     long var50 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-                     long var10001 = 0L;
-                     if (var13 == null) {
-                        if (this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII == 0L) {
-                           break label179;
-                        }
-
-                        var50 = var28;
-                        var10001 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-                     }
-
-                     var51 = RangesKt.coerceIn((float)(var50 - var10001) / 1.0E9F, 0.001F, 0.25F);
-                     break label249;
-                  }
-
-                  this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var41;
-                  this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var27;
-                  var49 = this;
-               }
-
-               var49.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = true;
-               var51 = 0.016F;
-            }
-
-            float var30 =((Float)( var51));
-            this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = var28;
-            float var68;
-            int var10005 = (var68 = var41 - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) == 0.0F
-               ? 0
-               : (var68 < 0.0F ? -1 : 1);
-            if (var13 == null) {
-               var10005 = var10005 < 0 ? 1 : 0;
-            }
-
-            this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = this.a(
-               this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, var41, var30, ((((((Boolean)(Object)((boolean)(Object)var10005
-              ? 1 : 0))) ? 1 : 0)!= 0)));
-            float var69;
-            var10005 = (var69 = var27 - this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) == 0.0F
-               ? 0
-               : (var69 < 0.0F ? -1 : 1);
-            if (var13 == null) {
-               var10005 = var10005 > 0 ? 1 : 0;
-            }
-
-            this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = this.a(
-               this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, var27, var30, ((((((Boolean)(Object)((boolean)(Object)var10005
-              ? 1 : 0))) ? 1 : 0)!= 0)));
-            float var31 = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-               - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-            float var70;
-            int var52 = (var70 = var31 - 1.0E-4F) == 0.0F ? 0 : (var70 < 0.0F ? -1 : 1);
-            if (var13 == null) {
-               if (var52 < 0) {
-                  var31 = 1.0E-4F;
-               }
-
-               var52 = 0;
-            }
-
-            int var32 = var52;
-            int var33 = -1;
-            int var34 = 0;
-            int var35 = var1.size();
-
-            while (true) {
-               label165:
-               if (var34 < var35) {
-                  long var36 = ((Number)((Pair)var1.get(var34)).getFirst()).longValue();
-                  long var71;
-                  var53 = (var71 = var36 - var18) == 0L ? 0 : (var71 < 0L ? -1 : 1);
-                  if (var13 != null) {
-                     break;
-                  }
-
-                  label243: {
-                     if (var13 == null) {
-                        if (((Boolean)var53)) {
-                           var33 = var34;
-                           if (var13 == null) {
-                              break label243;
-                           }
-                        }
-
-                        long var72;
-                        var53 = (var72 = var36 - var10) == 0L ? 0 : (var72 < 0L ? -1 : 1);
-                     }
-
-                     if (var13 != null) {
-                        break;
-                     }
-
-                     if (((Boolean)var53)) {
-                        break label165;
-                     }
-
-                     var53 = var32;
-                     if (var13 != null) {
-                        break;
-                     }
-
-                     if (var32 >= 512) {
-                        break label165;
-                     }
-
-                     this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var32 * 2] = var14
-                        + (float)(var36 - var18) / (float)var8 * var16;
-                     this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var32 * 2 + 1] = var15
-                        + var17
-                        - RangesKt.coerceIn(
-                              (
-                                    ((Number)((Pair)var1.get(var34)).getSecond()).floatValue()
-                                       - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                                 )
-                                 / var31,
-                              0.0F,
-                              1.0F
-                           )
-                           * var17;
-                     var32++;
-                  }
-
-                  var34++;
-                  if (var13 == null) {
-                     continue;
-                  }
-               }
-
-               var53 = var33;
-               break;
-            }
-
-            label143: {
-               if (var13 == null) {
-                  if (((Boolean)var53)) {
-                     break label143;
-                  }
-
-                  var53 = var32;
-               }
-
-               if ((((((Boolean)(Object)((Boolean)var53 ? 1 : 0)))) ? 1 : 0)  < 512) {
-                  System.arraycopy(
-                     this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
-                     0,
-                     this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
-                     2,
-                     var32 * 2
-                  );
-                  Pair var42 = (Pair)var1.get(var33);
-                  this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[0] = var14
-                     + (float)(((Number)var42.getFirst()).longValue() - var18) / (float)var8 * var16;
-                  this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[1] = var15
-                     + var17
-                     - RangesKt.coerceIn(
-                           (
-                                 ((Number)var42.getSecond()).floatValue()
-                                    - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                              )
-                              / var31,
-                           0.0F,
-                           1.0F
-                        )
-                        * var17;
-                  var32++;
-               }
-            }
-
-            short var55;
-            label137: {
-               if (var12 != null) {
-                  var54 = var32;
-                  var55 = 512;
-                  if (var13 != null) {
-                     break label137;
-                  }
-
-                  if (var32 < 512) {
-                     this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var32 * 2] = var14 + var16;
-                     this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var32 * 2 + 1] = var15
-                        + var17
-                        - RangesKt.coerceIn(
-                              (var12 - this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) / var31, 0.0F, 1.0F
-                           )
-                           * var17;
-                     var32++;
-                  }
-               }
-
+            if (var32 >= 2) {
                me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a(var14, var15, var16, var17);
-               this.a(var14, var15, var16, var17);
-               var54 = var32;
-               var55 = 2;
-            }
-
-            if (var13 == null) {
-               if (var54 >= var55) {
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a(
-                        this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
-                        var32,
-                        var15,
-                        var15 + var17,
-                        var6.a(0.2F),
-                        var6.a(0.0F)
-                     );
-                  me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a(this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, var32, 1.6F, var6.a(0.95F));
-               }
-
+                  .a(this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
+                     var32, var15, var15 + var17, var6.a(0.2F), var6.a(0.0F));
                me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .i();
-               var54 = var32;
-               var55 = 1;
+                  .a(this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
+                     var32, 1.6F, var6.a(0.95F));
             }
-
-            if (var54 >= var55) {
-               float var43 = RangesKt.coerceIn(
-                  this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[(var32 - 1) * 2], var14, var14 + var16
-               );
-               float var44 = RangesKt.coerceIn(
-                  this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[(var32 - 1) * 2 + 1], var15, var15 + var17
-               );
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var43, var44, 5.5F, var6.a(0.14F));
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var43, var44, 3.3F, var6.a(0.3F));
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var43, var44, 2.1F, var6.a(1.0F));
-               me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
-                  var43,
-                  var44,
-                  0.9F,
-                  IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                     .a()
-                     .a(0.85F)
-               );
-            }
-
-            if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
-               llIIlIIIlIIlllIlllllIIIIlIIIllIIIIIIllIIIlIIlllIlllllllIlIIlllIIllIIIIIIllIIllIIIlIIl.b("CgunJc");
-            }
+            me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.i();
+            markerThreshold = 1;
          }
+      }
+
+      if (var32 >= markerThreshold) {
+         float var43 = RangesKt.coerceIn(
+            this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[(var32 - 1) * 2], var14, var14 + var16
+         );
+         float var44 = RangesKt.coerceIn(
+            this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[(var32 - 1) * 2 + 1], var15, var15 + var17
+         );
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
+            var43, var44, 5.5F, var6.a(0.14F));
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
+            var43, var44, 3.3F, var6.a(0.3F));
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
+            var43, var44, 2.1F, var6.a(1.0F));
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
+            var43, var44, 0.9F, IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a().a(0.85F));
+      }
+
+      if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
+         llIIlIIIlIIlllIlllllIIIIlIIIllIIIIIIllIIIlIIlllIlllllllIlIIlllIIllIIIIIIllIIllIIIlIIl.b("CgunJc");
       }
    }
 
@@ -882,9 +661,6 @@ public final class lIIIIllIllllllIIlIlIIIlIIIIIIIIIIlIllIIIIlIlIIIllllIIIlIIllII
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
       public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
          this();
       }

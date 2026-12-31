@@ -2,6 +2,18 @@ package me.octo.client;
 
 import kotlin.jvm.internal.Intrinsics;
 import kotlinx.serialization.KSerializer;
+import kotlinx.serialization.UnknownFieldException;
+import kotlinx.serialization.builtins.BuiltinSerializersKt;
+import kotlinx.serialization.encoding.CompositeDecoder;
+import kotlinx.serialization.encoding.Decoder;
+import kotlinx.serialization.encoding.Encoder;
+import kotlinx.serialization.internal.IntSerializer;
+import kotlinx.serialization.internal.PluginGeneratedSerialDescriptor;
+import kotlinx.serialization.internal.StringSerializer;
+import kotlinx.serialization.encoding.CompositeEncoder;
+import kotlinx.serialization.descriptors.SerialDescriptor;
+import kotlinx.serialization.internal.GeneratedSerializer;
+import kotlinx.serialization.internal.DoubleSerializer;
 import kotlinx.serialization.Serializable;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -9,7 +21,6 @@ import org.jetbrains.annotations.Nullable;
 @Serializable
 public final class IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl
    implements lllIlIIllIIlIlIlIllIllIIlIllIIlIlllIIlIIlIIIIlIIlIIIlIlIIlIIIlIIllllIIIIIllllllIIllll {
-   public static me.octo.client.IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll = null; // PX-FIX missing field (typed to WhenMappings)
 
    @NotNull
    public static IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -334,7 +345,7 @@ while (true) {
                      a = var5;
                      b = new String[9];
                      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-                        (Object) null
+                        (kotlin.jvm.internal.DefaultConstructorMarker)null
                      );
                      break label52;
                   }
@@ -653,22 +664,16 @@ while (true) {
    }
 
    public static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(Object... px) {
-        }
-        // PX-FIX DCM: kotlin-synthesized <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-        public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(kotlin.jvm.internal.DefaultConstructorMarker px) {
-           this();
-        }
-
+      public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(kotlin.jvm.internal.DefaultConstructorMarker px) {
+         this();
+      }
 
       private IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI() {
       }
 
       @NotNull
       public final KSerializer<IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl> a() {
-      Object llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll = null; // PX-FIX
-         return (KSerializer<IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl>)IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         return (KSerializer<IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl>)llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       }
    }
 
@@ -681,20 +686,24 @@ while (true) {
    public IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl(
       int var1, @NotNull String var2, @NotNull String var3, int var4, @Nullable Double var5, @Nullable Double var6, @NotNull kotlinx.serialization.internal.SerializationConstructorMarker var7
    ) {
+      String guard = lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g();
       if ((23 & var1) != 23) {
-         kotlinx.serialization.internal.PluginExceptionsKt.throwMissingFieldException(var1, 23 & var1, (kotlinx.serialization.descriptors.SerialDescriptor)null);
+         kotlinx.serialization.internal.PluginExceptionsKt.throwMissingFieldException(var1, 23, llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.getDescriptor());
       }
-
+      super();
       this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var2;
       this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var3;
-      this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = var4;
-      this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = (var1 & 8) != 0 ? var5 : null;
+      this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = guard == null ? 0 : var4;
+      this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = guard == null || (var1 & 8) != 0 ? var5 : null;
       this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = var6;
    }
 
    public static IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl a(
       IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl var0, @NotNull String var1, @NotNull String var2, int var3, @Nullable Double var4, @Nullable Double var5, int var6, @Nullable Object var7
    ) {
+      if (lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g() == null) {
+         return var0.a(var1, var2, var3, var4, (var6 & 1) != 0 ? var0.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI : var5);
+      }
       if ((var6 & 1) != 0) {
          var1 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       }
@@ -721,10 +730,11 @@ while (true) {
    public static final void a(
       @NotNull IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl var0, @NotNull kotlinx.serialization.encoding.CompositeEncoder var1, @NotNull kotlinx.serialization.descriptors.SerialDescriptor var2
    ) {
+      String guard = lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g();
       var1.encodeStringElement(var2, 0, var0.a());
       var1.encodeStringElement(var2, 1, var0.b());
       var1.encodeIntElement(var2, 2, var0.d());
-      if (var1.shouldEncodeElementDefault(var2, 3) || var0.c() != null) {
+      if (var1.shouldEncodeElementDefault(var2, 3) || guard != null && var0.c() != null) {
          var1.encodeNullableSerializableElement(var2, 3, (kotlinx.serialization.SerializationStrategy)(kotlinx.serialization.internal.DoubleSerializer.INSTANCE), var0.c());
       }
 
@@ -744,5 +754,128 @@ while (true) {
    }
 
    public static void j() {
+   }
+
+   public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll implements GeneratedSerializer {
+      public static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      private static SerialDescriptor lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+
+      private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
+         super();
+      }
+
+      public final void a(Encoder encoder, IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl value) {
+         Intrinsics.checkNotNullParameter(encoder, "encoder");
+         Intrinsics.checkNotNullParameter(value, "value");
+         SerialDescriptor descriptor = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         CompositeEncoder output = encoder.beginStructure(descriptor);
+         IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl.a(value, output, descriptor);
+         output.endStructure(descriptor);
+      }
+
+      public final IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl a(Decoder decoder) {
+         String guard = lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g();
+         Intrinsics.checkNotNullParameter(decoder, "decoder");
+         SerialDescriptor descriptor = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         int seen = 0;
+         String id = null;
+         String displayName = null;
+         int xp = 0;
+         Double price = null;
+         Double pricePerXp = null;
+         CompositeDecoder input = decoder.beginStructure(descriptor);
+         if (guard == null || input.decodeSequentially()) {
+            id = input.decodeStringElement(descriptor, 0);
+            displayName = input.decodeStringElement(descriptor, 1);
+            xp = input.decodeIntElement(descriptor, 2);
+            price = (Double)input.decodeNullableSerializableElement(descriptor, 3, DoubleSerializer.INSTANCE, price);
+            pricePerXp = (Double)input.decodeNullableSerializableElement(descriptor, 4, DoubleSerializer.INSTANCE, pricePerXp);
+            seen = 31;
+            if (guard == null) {
+               input.decodeElementIndex(descriptor);
+            }
+         } else {
+            boolean reading = true;
+            while (reading) {
+               int index = input.decodeElementIndex(descriptor);
+               switch (index) {
+                  case -1 -> reading = false;
+                  case 0 -> {
+                     id = input.decodeStringElement(descriptor, 0);
+                     seen |= 1;
+                  }
+                  case 1 -> {
+                     displayName = input.decodeStringElement(descriptor, 1);
+                     seen |= 2;
+                  }
+                  case 2 -> {
+                     xp = input.decodeIntElement(descriptor, 2);
+                     seen |= 4;
+                  }
+                  case 3 -> {
+                     price = (Double)input.decodeNullableSerializableElement(descriptor, 3, DoubleSerializer.INSTANCE, price);
+                     seen |= 8;
+                  }
+                  case 4 -> {
+                     pricePerXp = (Double)input.decodeNullableSerializableElement(descriptor, 4, DoubleSerializer.INSTANCE, pricePerXp);
+                     seen |= 16;
+                  }
+                  default -> throw new UnknownFieldException(index);
+               }
+            }
+         }
+         if (guard != null) {
+            input.endStructure(descriptor);
+         }
+         return new IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl(seen, id, displayName, xp, price, pricePerXp, null);
+      }
+
+      @Override
+      public final SerialDescriptor getDescriptor() {
+         return lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      }
+
+      @Override
+      public final KSerializer<?>[] childSerializers() {
+         return new KSerializer<?>[]{
+            StringSerializer.INSTANCE,
+            StringSerializer.INSTANCE,
+            IntSerializer.INSTANCE,
+            BuiltinSerializersKt.getNullable(DoubleSerializer.INSTANCE),
+            BuiltinSerializersKt.getNullable(DoubleSerializer.INSTANCE)
+         };
+      }
+
+      @Override
+      public KSerializer<?>[] typeParametersSerializers() {
+         return GeneratedSerializer.super.typeParametersSerializers();
+      }
+
+      @Override
+      public void serialize(Encoder encoder, Object value) {
+         this.a(encoder, (IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl)value);
+      }
+
+      @Override
+      public Object deserialize(Decoder decoder) {
+         return this.a(decoder);
+      }
+
+      private static UnknownFieldException a(UnknownFieldException exception) {
+         return exception;
+      }
+
+      static {
+         IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll();
+         PluginGeneratedSerialDescriptor descriptor = new PluginGeneratedSerialDescriptor(
+            "me.octo.client.IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl", IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, 5
+         );
+         descriptor.addElement("id", false);
+         descriptor.addElement("display_name", false);
+         descriptor.addElement("xp", false);
+         descriptor.addElement("bin", true);
+         descriptor.addElement("bin_per_xp", false);
+         lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = descriptor;
+      }
    }
 }

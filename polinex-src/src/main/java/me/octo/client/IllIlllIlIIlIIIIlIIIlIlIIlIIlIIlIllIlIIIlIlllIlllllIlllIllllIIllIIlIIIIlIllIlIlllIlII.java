@@ -1,9 +1,19 @@
 package me.octo.client;
 
+import java.util.ArrayList;
 import java.util.regex.Pattern;
+import kotlin.collections.CollectionsKt;
 import kotlin.jvm.internal.Intrinsics;
+import kotlin.text.Regex;
+import kotlin.text.StringsKt;
 import me.octo.client.events.impl.llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI;
 import me.octo.client.events.impl.base.annotations.SubscribeEvent;
+import me.octo.client.utils.IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll;
+import me.octo.client.utils.player.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
+import me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI;
+import me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll;
+import net.minecraft.world.inventory.ContainerInput;
+import net.minecraft.world.item.Items;
 import org.jetbrains.annotations.NotNull;
 
 public final class IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII
@@ -45,706 +55,177 @@ public final class IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllI
 
    @SubscribeEvent
    public final void c(@NotNull llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI param1) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p ()I
-      // 003: aload 1
-      // 004: sipush 12899
-      // 007: sipush -22417
-      // 00a: pop2
-      // 00b: ldc "event"
-      // 00d: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 010: istore 2
-      // 011: invokestatic me/octo/client/utils/player/IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m ()Z
-      // 014: iload 2
-      // 015: ifne 039
-      // 018: ifeq 03c
-      // 01b: goto 022
-      // 01e: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 021: athrow
-      // 022: aload 0
-      // 023: invokevirtual me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.d ()Lme/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI;
-      // 026: sipush 500
-      // 029: invokestatic java/lang/Integer.valueOf (I)Ljava/lang/Integer;
-      // 02c: checkcast java/lang/Number
-      // 02f: invokevirtual me/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI.a (Ljava/lang/Number;)Z
-      // 032: goto 039
-      // 035: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 038: athrow
-      // 039: ifne 03d
-      // 03c: return
-      // 03d: aload 1
-      // 03e: invokevirtual me/octo/client/events/impl/llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI.m ()Ljava/util/List;
-      // 041: dup
-      // 042: ifnonnull 04b
-      // 045: pop
-      // 046: return
-      // 047: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 04a: athrow
-      // 04b: astore 3
-      // 04c: aload 1
-      // 04d: invokevirtual me/octo/client/events/impl/llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI.k ()Ljava/lang/String;
-      // 050: sipush 12910
-      // 053: sipush 16527
-      // 056: pop2
-      // 057: ldc "Your Museum"
-      // 059: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 05c: iload 2
-      // 05d: ifne 080
-      // 060: ifeq 41e
-      // 063: goto 06a
-      // 066: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 069: athrow
-      // 06a: aload 0
-      // 06b: iload 2
-      // 06c: ifne 414
-      // 06f: goto 076
-      // 072: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 075: athrow
-      // 076: getfield me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI Z
-      // 079: goto 080
-      // 07c: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 07f: athrow
-      // 080: ifne 3d3
-      // 083: aload 3
-      // 084: bipush 52
-      // 086: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 08b: checkcast net/minecraft/world/inventory/Slot
-      // 08e: invokevirtual net/minecraft/world/inventory/Slot.getItem ()Lnet/minecraft/world/item/ItemStack;
-      // 091: dup
-      // 092: ifnonnull 0a2
-      // 095: goto 09c
-      // 098: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 09b: athrow
-      // 09c: pop
-      // 09d: return
-      // 09e: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0a1: athrow
-      // 0a2: astore 4
-      // 0a4: getstatic me/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll;
-      // 0a7: aload 4
-      // 0a9: invokevirtual net/minecraft/world/item/ItemStack.getHoverName ()Lnet/minecraft/network/chat/Component;
-      // 0ac: invokeinterface net/minecraft/network/chat/Component.getString ()Ljava/lang/String; 1
-      // 0b1: dup
-      // 0b2: sipush 12897
-      // 0b5: sipush -24042
-      // 0b8: pop2
-      // 0b9: ldc "getString(...)"
-      // 0bb: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 0be: invokevirtual me/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.a (Ljava/lang/String;)Ljava/lang/String;
-      // 0c1: sipush 12898
-      // 0c4: sipush -20224
-      // 0c7: pop2
-      // 0c8: ldc "Museum Rewards"
-      // 0ca: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 0cd: ifne 0d5
-      // 0d0: return
-      // 0d1: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 0d4: athrow
-      // 0d5: getstatic me/octo/client/utils/player/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/player/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI;
-      // 0d8: aload 4
-      // 0da: invokevirtual me/octo/client/utils/player/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.d (Lnet/minecraft/world/item/ItemStack;)Ljava/util/List;
-      // 0dd: checkcast java/lang/Iterable
-      // 0e0: astore 5
-      // 0e2: nop
-      // 0e3: bipush 0
-      // 0e4: istore 6
-      // 0e6: aload 5
-      // 0e8: astore 7
-      // 0ea: new java/util/ArrayList
-      // 0ed: dup
-      // 0ee: aload 5
-      // 0f0: bipush 10
-      // 0f2: invokestatic kotlin/collections/CollectionsKt.collectionSizeOrDefault (Ljava/lang/Iterable;I)I
-      // 0f5: invokespecial java/util/ArrayList.<init> (I)V
-      // 0f8: checkcast java/util/Collection
-      // 0fb: astore 8
-      // 0fd: bipush 0
-      // 0fe: istore 9
-      // 100: aload 7
-      // 102: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-      // 107: astore 10
-      // 109: aload 10
-      // 10b: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 110: ifeq 15c
-      // 113: aload 10
-      // 115: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 11a: astore 11
-      // 11c: aload 8
-      // 11e: aload 11
-      // 120: checkcast net/minecraft/network/chat/Component
-      // 123: astore 12
-      // 125: astore 19
-      // 127: bipush 0
-      // 128: istore 13
-      // 12a: getstatic me/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll;
-      // 12d: aload 12
-      // 12f: invokeinterface net/minecraft/network/chat/Component.getString ()Ljava/lang/String; 1
-      // 134: dup
-      // 135: sipush 12901
-      // 138: sipush 14965
-      // 13b: pop2
-      // 13c: ldc "getString(...)"
-      // 13e: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 141: invokevirtual me/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.a (Ljava/lang/String;)Ljava/lang/String;
-      // 144: aload 19
-      // 146: swap
-      // 147: invokeinterface java/util/Collection.add (Ljava/lang/Object;)Z 2
-      // 14c: pop
-      // 14d: iload 2
-      // 14e: ifne 16b
-      // 151: iload 2
-      // 152: ifeq 109
-      // 155: goto 15c
-      // 158: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 15b: athrow
-      // 15c: aload 8
-      // 15e: checkcast java/util/List
-      // 161: nop
-      // 162: checkcast java/lang/Iterable
-      // 165: astore 5
-      // 167: nop
-      // 168: bipush 0
-      // 169: istore 6
-      // 16b: aload 5
-      // 16d: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-      // 172: astore 7
-      // 174: aload 7
-      // 176: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 17b: ifeq 1ec
-      // 17e: aload 7
-      // 180: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 185: astore 8
-      // 187: aload 8
-      // 189: checkcast java/lang/String
-      // 18c: astore 9
-      // 18e: bipush 0
-      // 18f: istore 10
-      // 191: aload 0
-      // 192: getfield me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII Ljava/util/regex/Pattern;
-      // 195: aload 9
-      // 197: checkcast java/lang/CharSequence
-      // 19a: invokevirtual java/util/regex/Pattern.matcher (Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
-      // 19d: astore 11
-      // 19f: iload 2
-      // 1a0: ifne 1ed
-      // 1a3: iload 2
-      // 1a4: ifne 1e8
-      // 1a7: goto 1ae
-      // 1aa: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1ad: athrow
-      // 1ae: aload 11
-      // 1b0: invokevirtual java/util/regex/Matcher.find ()Z
-      // 1b3: ifeq 1e6
-      // 1b6: goto 1bd
-      // 1b9: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 1bc: athrow
-      // 1bd: nop
-      // 1be: getstatic me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI Lme/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 1c1: invokevirtual me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Lme/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl;
-      // 1c4: aload 11
-      // 1c6: bipush 1
-      // 1c7: invokevirtual java/util/regex/Matcher.group (I)Ljava/lang/String;
-      // 1ca: dup
-      // 1cb: sipush 12908
-      // 1ce: sipush -15135
-      // 1d1: pop2
-      // 1d2: ldc "group(...)"
-      // 1d4: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 1d7: astore 12
-      // 1d9: aload 12
-      // 1db: invokestatic java/lang/Integer.parseInt (Ljava/lang/String;)I
-      // 1de: invokevirtual me/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl.a (I)V
-      // 1e1: goto 1e6
-      // 1e4: astore 12
-      // 1e6: nop
-      // 1e7: nop
-      // 1e8: iload 2
-      // 1e9: ifeq 174
-      // 1ec: nop
-      // 1ed: getstatic me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI Lme/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 1f0: invokevirtual me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Lme/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl;
-      // 1f3: invokevirtual me/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl.c ()Lme/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl;
-      // 1f6: invokevirtual me/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl.a ()Ljava/util/List;
-      // 1f9: invokeinterface java/util/List.iterator ()Ljava/util/Iterator; 1
-      // 1fe: astore 5
-      // 200: aload 5
-      // 202: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 207: ifeq 3ca
-      // 20a: aload 5
-      // 20c: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 211: checkcast me/octo/client/IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI
-      // 214: astore 6
-      // 216: iload 2
-      // 217: ifne 3cf
-      // 21a: iload 2
-      // 21b: ifne 242
-      // 21e: goto 225
-      // 221: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 224: athrow
-      // 225: aload 3
-      // 226: aload 6
-      // 228: invokevirtual me/octo/client/IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI.b ()I
-      // 22b: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 230: goto 237
-      // 233: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 236: athrow
-      // 237: checkcast net/minecraft/world/inventory/Slot
-      // 23a: invokevirtual net/minecraft/world/inventory/Slot.getItem ()Lnet/minecraft/world/item/ItemStack;
-      // 23d: dup
-      // 23e: ifnonnull 245
-      // 241: pop
-      // 242: goto 200
-      // 245: astore 7
-      // 247: getstatic me/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll;
-      // 24a: aload 7
-      // 24c: invokevirtual net/minecraft/world/item/ItemStack.getHoverName ()Lnet/minecraft/network/chat/Component;
-      // 24f: invokeinterface net/minecraft/network/chat/Component.getString ()Ljava/lang/String; 1
-      // 254: dup
-      // 255: sipush 12901
-      // 258: sipush 14965
-      // 25b: pop2
-      // 25c: ldc "getString(...)"
-      // 25e: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 261: invokevirtual me/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.a (Ljava/lang/String;)Ljava/lang/String;
-      // 264: aload 6
-      // 266: invokevirtual me/octo/client/IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI.a ()Ljava/lang/String;
-      // 269: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 26c: iload 2
-      // 26d: ifne 207
-      // 270: ifeq 200
-      // 273: getstatic me/octo/client/utils/player/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/player/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI;
-      // 276: aload 7
-      // 278: invokevirtual me/octo/client/utils/player/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.d (Lnet/minecraft/world/item/ItemStack;)Ljava/util/List;
-      // 27b: checkcast java/lang/Iterable
-      // 27e: astore 8
-      // 280: nop
-      // 281: bipush 0
-      // 282: istore 9
-      // 284: aload 8
-      // 286: astore 10
-      // 288: new java/util/ArrayList
-      // 28b: dup
-      // 28c: aload 8
-      // 28e: bipush 10
-      // 290: invokestatic kotlin/collections/CollectionsKt.collectionSizeOrDefault (Ljava/lang/Iterable;I)I
-      // 293: invokespecial java/util/ArrayList.<init> (I)V
-      // 296: checkcast java/util/Collection
-      // 299: astore 11
-      // 29b: bipush 0
-      // 29c: istore 12
-      // 29e: aload 10
-      // 2a0: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-      // 2a5: astore 13
-      // 2a7: aload 13
-      // 2a9: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 2ae: ifeq 2fa
-      // 2b1: aload 13
-      // 2b3: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 2b8: astore 14
-      // 2ba: aload 11
-      // 2bc: aload 14
-      // 2be: checkcast net/minecraft/network/chat/Component
-      // 2c1: astore 15
-      // 2c3: astore 19
-      // 2c5: bipush 0
-      // 2c6: istore 16
-      // 2c8: getstatic me/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll;
-      // 2cb: aload 15
-      // 2cd: invokeinterface net/minecraft/network/chat/Component.getString ()Ljava/lang/String; 1
-      // 2d2: dup
-      // 2d3: sipush 12901
-      // 2d6: sipush 14965
-      // 2d9: pop2
-      // 2da: ldc "getString(...)"
-      // 2dc: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 2df: invokevirtual me/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.a (Ljava/lang/String;)Ljava/lang/String;
-      // 2e2: aload 19
-      // 2e4: swap
-      // 2e5: invokeinterface java/util/Collection.add (Ljava/lang/Object;)Z 2
-      // 2ea: pop
-      // 2eb: iload 2
-      // 2ec: ifne 309
-      // 2ef: iload 2
-      // 2f0: ifeq 2a7
-      // 2f3: goto 2fa
-      // 2f6: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 2f9: athrow
-      // 2fa: aload 11
-      // 2fc: checkcast java/util/List
-      // 2ff: nop
-      // 300: checkcast java/lang/Iterable
-      // 303: astore 8
-      // 305: nop
-      // 306: bipush 0
-      // 307: istore 9
-      // 309: aload 8
-      // 30b: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
-      // 310: astore 10
-      // 312: aload 10
-      // 314: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 319: ifeq 3c5
-      // 31c: aload 10
-      // 31e: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 323: astore 11
-      // 325: aload 11
-      // 327: checkcast java/lang/String
-      // 32a: astore 12
-      // 32c: bipush 0
-      // 32d: istore 13
-      // 32f: new kotlin/text/Regex
-      // 332: dup
-      // 333: sipush 12896
-      // 336: sipush 18331
-      // 339: pop2
-      // 33a: ldc "(\\d+)/(\\d+)"
-      // 33c: invokespecial kotlin/text/Regex.<init> (Ljava/lang/String;)V
-      // 33f: aload 12
-      // 341: checkcast java/lang/CharSequence
-      // 344: bipush 0
-      // 345: bipush 2
-      // 346: aconst_null
-      // 347: invokestatic kotlin/text/Regex.find$default (Lkotlin/text/Regex;Ljava/lang/CharSequence;IILjava/lang/Object;)Lkotlin/text/MatchResult;
-      // 34a: astore 14
-      // 34c: iload 2
-      // 34d: ifne 3c1
-      // 350: aload 14
-      // 352: iload 2
-      // 353: ifne 237
-      // 356: goto 35d
-      // 359: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 35c: athrow
-      // 35d: ifnull 3bf
-      // 360: aload 14
-      // 362: invokeinterface kotlin/text/MatchResult.getDestructured ()Lkotlin/text/MatchResult$Destructured; 1
-      // 367: astore 15
-      // 369: aload 15
-      // 36b: invokevirtual kotlin/text/MatchResult$Destructured.getMatch ()Lkotlin/text/MatchResult;
-      // 36e: invokeinterface kotlin/text/MatchResult.getGroupValues ()Ljava/util/List; 1
-      // 373: bipush 1
-      // 374: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 379: checkcast java/lang/String
-      // 37c: astore 16
-      // 37e: aload 15
-      // 380: invokevirtual kotlin/text/MatchResult$Destructured.getMatch ()Lkotlin/text/MatchResult;
-      // 383: invokeinterface kotlin/text/MatchResult.getGroupValues ()Ljava/util/List; 1
-      // 388: bipush 2
-      // 389: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 38e: checkcast java/lang/String
-      // 391: astore 17
-      // 393: aload 6
-      // 395: aload 16
-      // 397: invokestatic java/lang/Integer.parseInt (Ljava/lang/String;)I
-      // 39a: invokevirtual me/octo/client/IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI.a (I)V
-      // 39d: getstatic me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI Lme/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 3a0: invokevirtual me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Lme/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl;
-      // 3a3: astore 18
-      // 3a5: aload 18
-      // 3a7: aload 18
-      // 3a9: invokevirtual me/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl.b ()I
-      // 3ac: aload 6
-      // 3ae: invokevirtual me/octo/client/IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI.c ()I
-      // 3b1: iadd
-      // 3b2: invokevirtual me/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl.b (I)V
-      // 3b5: aload 6
-      // 3b7: aload 17
-      // 3b9: invokestatic java/lang/Integer.parseInt (Ljava/lang/String;)I
-      // 3bc: invokevirtual me/octo/client/IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI.b (I)V
-      // 3bf: nop
-      // 3c0: nop
-      // 3c1: iload 2
-      // 3c2: ifeq 312
-      // 3c5: nop
-      // 3c6: iload 2
-      // 3c7: ifeq 200
-      // 3ca: aload 0
-      // 3cb: bipush 1
-      // 3cc: putfield me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI Z
-      // 3cf: iload 2
-      // 3d0: ifeq 66e
-      // 3d3: getstatic me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI Lme/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 3d6: invokevirtual me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Lme/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl;
-      // 3d9: invokevirtual me/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl.c ()Lme/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl;
-      // 3dc: invokevirtual me/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl.d ()V
-      // 3df: getstatic me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 3e2: getstatic me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI Lme/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 3e5: invokevirtual me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Lme/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl;
-      // 3e8: invokevirtual me/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl.c ()Lme/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl;
-      // 3eb: getstatic me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI Lme/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 3ee: invokevirtual me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Lme/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl;
-      // 3f1: invokevirtual me/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl.c ()Lme/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl;
-      // 3f4: invokevirtual me/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl.c ()Ljava/lang/String;
-      // 3f7: dup
-      // 3f8: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNull (Ljava/lang/Object;)V
-      // 3fb: invokevirtual me/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl.d (Ljava/lang/String;)Ljava/lang/Integer;
-      // 3fe: dup
-      // 3ff: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNull (Ljava/lang/Object;)V
-      // 402: invokevirtual java/lang/Integer.intValue ()I
-      // 405: bipush 0
-      // 406: getstatic net/minecraft/world/inventory/ContainerInput.PICKUP Lnet/minecraft/world/inventory/ContainerInput;
-      // 409: invokevirtual me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.a (IILnet/minecraft/world/inventory/ContainerInput;)V
-      // 40c: aload 0
-      // 40d: goto 414
-      // 410: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 413: athrow
-      // 414: invokevirtual me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.d ()Lme/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI;
-      // 417: invokevirtual me/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI.f ()V
-      // 41a: iload 2
-      // 41b: ifeq 66e
-      // 41e: getstatic me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI Lme/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 421: invokevirtual me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Lme/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl;
-      // 424: invokevirtual me/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl.c ()Lme/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl;
-      // 427: invokevirtual me/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl.e ()Lme/octo/client/IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI;
-      // 42a: astore 4
-      // 42c: aload 4
-      // 42e: ifnull 66e
-      // 431: aload 1
-      // 432: invokevirtual me/octo/client/events/impl/llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI.k ()Ljava/lang/String;
-      // 435: dup
-      // 436: iload 2
-      // 437: ifne 462
-      // 43a: goto 441
-      // 43d: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 440: athrow
-      // 441: ifnull 483
-      // 444: goto 44b
-      // 447: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 44a: athrow
-      // 44b: checkcast java/lang/CharSequence
-      // 44e: sipush 12902
-      // 451: sipush 20598
-      // 454: pop2
-      // 455: ldc_w "Museum"
-      // 458: checkcast java/lang/CharSequence
-      // 45b: goto 462
-      // 45e: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 461: athrow
-      // 462: bipush 0
-      // 463: bipush 2
-      // 464: aconst_null
-      // 465: invokestatic kotlin/text/StringsKt.contains$default (Ljava/lang/CharSequence;Ljava/lang/CharSequence;ZILjava/lang/Object;)Z
-      // 468: iload 2
-      // 469: ifne 480
-      // 46c: bipush 1
-      // 46d: if_icmpne 47f
-      // 470: goto 477
-      // 473: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 476: athrow
-      // 477: bipush 1
-      // 478: goto 485
-      // 47b: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 47e: athrow
-      // 47f: bipush 0
-      // 480: goto 485
-      // 483: pop
-      // 484: bipush 0
-      // 485: ifeq 66e
-      // 488: aload 1
-      // 489: invokevirtual me/octo/client/events/impl/llIlIllIllIllIlIllllIIlIlllIIIlllIlIllIllIIlIIIlIIlIIllllllIIlIlIIllIIIlIlIllIIllIllI.k ()Ljava/lang/String;
-      // 48c: checkcast java/lang/CharSequence
-      // 48f: aload 4
-      // 491: invokevirtual me/octo/client/IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI.a ()Ljava/lang/String;
-      // 494: checkcast java/lang/CharSequence
-      // 497: bipush 0
-      // 498: bipush 2
-      // 499: aconst_null
-      // 49a: invokestatic kotlin/text/StringsKt.contains$default (Ljava/lang/CharSequence;Ljava/lang/CharSequence;ZILjava/lang/Object;)Z
-      // 49d: iload 2
-      // 49e: ifne 4b4
-      // 4a1: goto 4a8
-      // 4a4: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 4a7: athrow
-      // 4a8: ifeq 66e
-      // 4ab: goto 4b2
-      // 4ae: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 4b1: athrow
-      // 4b2: bipush 10
-      // 4b4: istore 5
-      // 4b6: iload 5
-      // 4b8: bipush 44
-      // 4ba: if_icmpge 5b1
-      // 4bd: aload 3
-      // 4be: iload 5
-      // 4c0: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 4c5: checkcast net/minecraft/world/inventory/Slot
-      // 4c8: invokevirtual net/minecraft/world/inventory/Slot.getItem ()Lnet/minecraft/world/item/ItemStack;
-      // 4cb: dup
-      // 4cc: sipush 12911
-      // 4cf: sipush 25679
-      // 4d2: pop2
-      // 4d3: ldc_w "getItem(...)"
-      // 4d6: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 4d9: astore 6
-      // 4db: getstatic me/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll;
-      // 4de: aload 6
-      // 4e0: invokevirtual net/minecraft/world/item/ItemStack.getHoverName ()Lnet/minecraft/network/chat/Component;
-      // 4e3: invokeinterface net/minecraft/network/chat/Component.getString ()Ljava/lang/String; 1
-      // 4e8: dup
-      // 4e9: sipush 12901
-      // 4ec: sipush 14965
-      // 4ef: pop2
-      // 4f0: ldc "getString(...)"
-      // 4f2: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 4f5: invokevirtual me/octo/client/utils/IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.a (Ljava/lang/String;)Ljava/lang/String;
-      // 4f8: astore 7
-      // 4fa: iload 2
-      // 4fb: ifne 5ad
-      // 4fe: aload 6
-      // 500: invokevirtual net/minecraft/world/item/ItemStack.getItem ()Lnet/minecraft/world/item/Item;
-      // 503: getstatic net/minecraft/world/item/Items.AIR Lnet/minecraft/world/item/Item;
-      // 506: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 509: iload 2
-      // 50a: ifne 5c8
-      // 50d: goto 514
-      // 510: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 513: athrow
-      // 514: ifne 5aa
-      // 517: goto 51e
-      // 51a: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 51d: athrow
-      // 51e: aload 6
-      // 520: invokevirtual net/minecraft/world/item/ItemStack.getItem ()Lnet/minecraft/world/item/Item;
-      // 523: getstatic net/minecraft/world/item/Items.GRAY_DYE Lnet/minecraft/world/item/Item;
-      // 526: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 529: iload 2
-      // 52a: ifne 588
-      // 52d: goto 534
-      // 530: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 533: athrow
-      // 534: ifne 576
-      // 537: goto 53e
-      // 53a: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 53d: athrow
-      // 53e: aload 6
-      // 540: invokevirtual net/minecraft/world/item/ItemStack.getItem ()Lnet/minecraft/world/item/Item;
-      // 543: getstatic net/minecraft/world/item/Items.BLACK_STAINED_GLASS_PANE Lnet/minecraft/world/item/Item;
-      // 546: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 549: iload 2
-      // 54a: ifne 588
-      // 54d: goto 554
-      // 550: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 553: athrow
-      // 554: ifne 576
-      // 557: goto 55e
-      // 55a: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 55d: athrow
-      // 55e: aload 4
-      // 560: invokevirtual me/octo/client/IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI.e ()Ljava/util/List;
-      // 563: aload 7
-      // 565: invokeinterface java/util/List.add (Ljava/lang/Object;)Z 2
-      // 56a: pop
-      // 56b: iload 2
-      // 56c: ifeq 5aa
-      // 56f: goto 576
-      // 572: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 575: athrow
-      // 576: aload 6
-      // 578: invokevirtual net/minecraft/world/item/ItemStack.getItem ()Lnet/minecraft/world/item/Item;
-      // 57b: getstatic net/minecraft/world/item/Items.GRAY_DYE Lnet/minecraft/world/item/Item;
-      // 57e: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 581: goto 588
-      // 584: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 587: athrow
-      // 588: iload 2
-      // 589: ifne 5a9
-      // 58c: ifeq 5aa
-      // 58f: goto 596
-      // 592: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 595: athrow
-      // 596: aload 4
-      // 598: invokevirtual me/octo/client/IIlIIlIllIIlIIlIIllllIIIlIIllllIlIllIllllIIIIllIIIlIlllllIIlllllllIlllIlIIlllIllIlllI.f ()Ljava/util/List;
-      // 59b: aload 7
-      // 59d: invokeinterface java/util/List.add (Ljava/lang/Object;)Z 2
-      // 5a2: goto 5a9
-      // 5a5: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 5a8: athrow
-      // 5a9: pop
-      // 5aa: iinc 5 1
-      // 5ad: iload 2
-      // 5ae: ifeq 4b6
-      // 5b1: aload 3
-      // 5b2: bipush 53
-      // 5b4: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 5b9: checkcast net/minecraft/world/inventory/Slot
-      // 5bc: invokevirtual net/minecraft/world/inventory/Slot.getItem ()Lnet/minecraft/world/item/ItemStack;
-      // 5bf: invokevirtual net/minecraft/world/item/ItemStack.getItem ()Lnet/minecraft/world/item/Item;
-      // 5c2: getstatic net/minecraft/world/item/Items.ARROW Lnet/minecraft/world/item/Item;
-      // 5c5: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 5c8: iload 2
-      // 5c9: ifne 612
-      // 5cc: ifeq 5f4
-      // 5cf: goto 5d6
-      // 5d2: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 5d5: athrow
-      // 5d6: getstatic me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 5d9: bipush 53
-      // 5db: bipush 0
-      // 5dc: getstatic net/minecraft/world/inventory/ContainerInput.PICKUP Lnet/minecraft/world/inventory/ContainerInput;
-      // 5df: invokevirtual me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.a (IILnet/minecraft/world/inventory/ContainerInput;)V
-      // 5e2: aload 0
-      // 5e3: invokevirtual me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.d ()Lme/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI;
-      // 5e6: invokevirtual me/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI.f ()V
-      // 5e9: iload 2
-      // 5ea: ifeq 66e
-      // 5ed: goto 5f4
-      // 5f0: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 5f3: athrow
-      // 5f4: aload 3
-      // 5f5: bipush 48
-      // 5f7: invokeinterface java/util/List.get (I)Ljava/lang/Object; 2
-      // 5fc: checkcast net/minecraft/world/inventory/Slot
-      // 5ff: invokevirtual net/minecraft/world/inventory/Slot.getItem ()Lnet/minecraft/world/item/ItemStack;
-      // 602: invokevirtual net/minecraft/world/item/ItemStack.getItem ()Lnet/minecraft/world/item/Item;
-      // 605: getstatic net/minecraft/world/item/Items.ARROW Lnet/minecraft/world/item/Item;
-      // 608: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 60b: goto 612
-      // 60e: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 611: athrow
-      // 612: iload 2
-      // 613: ifne 651
-      // 616: ifeq 66e
-      // 619: goto 620
-      // 61c: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 61f: athrow
-      // 620: getstatic me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 623: bipush 48
-      // 625: bipush 0
-      // 626: getstatic net/minecraft/world/inventory/ContainerInput.PICKUP Lnet/minecraft/world/inventory/ContainerInput;
-      // 629: invokevirtual me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.a (IILnet/minecraft/world/inventory/ContainerInput;)V
-      // 62c: aload 0
-      // 62d: invokevirtual me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.d ()Lme/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI;
-      // 630: invokevirtual me/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI.f ()V
-      // 633: iload 2
-      // 634: ifne 667
-      // 637: goto 63e
-      // 63a: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 63d: athrow
-      // 63e: getstatic me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI Lme/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;
-      // 641: invokevirtual me/octo/client/lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c ()Lme/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl;
-      // 644: invokevirtual me/octo/client/lIIIIIIIIlIlIlIlIIIlIlIllIIIlIIllIIllIlIlIIlIIIlIlIIIIIIIIllIllIIllllllIlIIlIIllIIlIl.c ()Lme/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl;
-      // 647: invokevirtual me/octo/client/IIlIIIIlIIlllIIllIlIIllIllllllIIIIIIllIIIIIllIlllllIIllIIlIlIlllllIIIllIIIIIllIIIllIl.f ()Z
-      // 64a: goto 651
-      // 64d: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 650: athrow
-      // 651: ifeq 66e
-      // 654: aload 0
-      // 655: bipush 1
-      // 656: invokevirtual me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Z)V
-      // 659: getstatic me/octo/client/llllllIlllllIlIlIIlIlIIIlIlIIIlIIIlllIIlllIlllIIllIlIIIlIllIlIllllIlIlIlIIlllllllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/llllllIlllllIlIlIIlIlIIIlIlIIIlIIIlllIIlllIlllIIllIlIIIlIllIlIllllIlIlIlIIlllllllllIl;
-      // 65c: bipush 1
-      // 65d: invokevirtual me/octo/client/llllllIlllllIlIlIIlIlIIIlIlIIIlIIIlllIIlllIlllIIllIlIIIlIllIlIllllIlIlIlIIlllllllllIl.e (Z)V
-      // 660: goto 667
-      // 663: invokestatic me/octo/client/IllIlllIlIIlIIIIlIIIlIlIIlIIlIIlIllIlIIIlIlllIlllllIlllIllllIIllIIlIIIIlIllIlIlllIlII.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 666: athrow
-      // 667: getstatic me/octo/client/llllllIlllllIlIlIIlIlIIIlIlIIIlIIIlllIIlllIlllIIllIlIIIlIllIlIllllIlIlIlIIlllllllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/llllllIlllllIlIlIIlIlIIIlIlIIIlIIIlllIIlllIlllIIllIlIIIlIllIlIllllIlIlIlIIlllllllllIl;
-      // 66a: bipush 1
-      // 66b: invokevirtual me/octo/client/llllllIlllllIlIlIIlIlIIIlIlIIIlIIIlllIIlllIlllIIllIlIIIlIllIlIllllIlIlIlIIlllllllllIl.f (Z)V
-      // 66e: return
+      int gate = IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.p();
+      Intrinsics.checkNotNullParameter(param1, "event");
+      if (!IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m() || gate == 0 && !this.d().a((Number)500)) {
+         return;
+      }
+      var slots = param1.m();
+      if (slots == null) {
+         return;
+      }
+
+      boolean home = Intrinsics.areEqual(param1.k(), "Your Museum");
+      if (home || gate != 0) {
+         if (gate == 0 ? !this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI : !home) {
+            var rewards = slots.get(52).getItem();
+            if (rewards == null) {
+               return;
+            }
+            var formatter = IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+            String label = rewards.getHoverName().getString();
+            Intrinsics.checkNotNullExpressionValue(label, "getString(...)");
+            if (!Intrinsics.areEqual(formatter.a(label), "Museum Rewards")) {
+               return;
+            }
+
+            var lore = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(rewards);
+            var lines = new ArrayList<String>(CollectionsKt.collectionSizeOrDefault(lore, 10));
+            Iterable<?> mapped = lines;
+            for (var line : lore) {
+               var cleaner = IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+               String text = line.getString();
+               Intrinsics.checkNotNullExpressionValue(text, "getString(...)");
+               lines.add(cleaner.a(text));
+               if (gate != 0) {
+                  mapped = lore;
+                  break;
+               }
+            }
+            for (Object line : mapped) {
+               var matcher = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII.matcher((String)line);
+               if (gate != 0) {
+                  break;
+               }
+               if (matcher.find()) {
+                  try {
+                     var museum = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.c();
+                     String current = matcher.group(1);
+                     Intrinsics.checkNotNullExpressionValue(current, "group(...)");
+                     museum.a(Integer.parseInt(current));
+                  } catch (Exception ignored) {
+                     // Original 445..480 catches only this milestone update. Category failures propagate.
+                     continue;
+                  }
+               }
+            }
+
+            boolean scanned = true;
+            for (var category : lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.c().c().a()) {
+               if (gate != 0) {
+                  scanned = false;
+                  break;
+               }
+               var stack = slots.get(category.b()).getItem();
+               if (stack == null) {
+                  continue;
+               }
+               var cleaner = IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+               String name = stack.getHoverName().getString();
+               Intrinsics.checkNotNullExpressionValue(name, "getString(...)");
+               if (!Intrinsics.areEqual(cleaner.a(name), category.a())) {
+                  continue;
+               }
+               var description = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(stack);
+               var counts = new ArrayList<String>(CollectionsKt.collectionSizeOrDefault(description, 10));
+               for (var line : description) {
+                  var normalizer = IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+                  String text = line.getString();
+                  Intrinsics.checkNotNullExpressionValue(text, "getString(...)");
+                  counts.add(normalizer.a(text));
+               }
+               for (String text : counts) {
+                  // Regex.find$default mask 2 sets the start index to zero.
+                  var result = new Regex("(\\d+)/(\\d+)").find(text, 0);
+                  if (result != null) {
+                     var values = result.getDestructured();
+                     String count = values.getMatch().getGroupValues().get(1);
+                     String total = values.getMatch().getGroupValues().get(2);
+                     category.a(Integer.parseInt(count));
+                     var museum = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.c();
+                     museum.b(museum.b() + category.c());
+                     category.b(Integer.parseInt(total));
+                  }
+               }
+            }
+            if (scanned) {
+               this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = true;
+            }
+            if (gate == 0) {
+               return;
+            }
+         }
+
+         lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.c().c().d();
+         var player = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         var categories = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.c().c();
+         String name = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.c().c().c();
+         Intrinsics.checkNotNull(name);
+         Integer index = categories.d(name);
+         Intrinsics.checkNotNull(index);
+         player.a(index.intValue(), 0, ContainerInput.PICKUP);
+         this.d().f();
+         if (gate == 0) {
+            return;
+         }
+      }
+
+      var category = lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.c().c().e();
+      if (category == null) {
+         return;
+      }
+      String title = param1.k();
+      // StringsKt.contains$default mask 2 leaves both checks case-sensitive.
+      if (gate == 0 && title == null || !StringsKt.contains(title, gate == 0 ? "Museum" : title, false)) {
+         return;
+      }
+      boolean matches = StringsKt.contains(param1.k(), category.a(), false);
+      if (gate == 0 && !matches) {
+         return;
+      }
+      int index = gate == 0 ? 10 : (matches ? 1 : 0);
+      while (index < 44) {
+         var stack = slots.get(index).getItem();
+         Intrinsics.checkNotNullExpressionValue(stack, "getItem(...)");
+         var formatter = IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         String label = stack.getHoverName().getString();
+         Intrinsics.checkNotNullExpressionValue(label, "getString(...)");
+         String name = formatter.a(label);
+         if (gate != 0) {
+            break;
+         }
+         if (!Intrinsics.areEqual(stack.getItem(), Items.AIR)) {
+            if (!Intrinsics.areEqual(stack.getItem(), Items.GRAY_DYE)
+               && !Intrinsics.areEqual(stack.getItem(), Items.BLACK_STAINED_GLASS_PANE)) {
+               category.e().add(name);
+            } else if (Intrinsics.areEqual(stack.getItem(), Items.GRAY_DYE)) {
+               category.f().add(name);
+            }
+         }
+         ++index;
+      }
+
+      boolean next = Intrinsics.areEqual(slots.get(53).getItem().getItem(), Items.ARROW);
+      if (gate == 0) {
+         if (next) {
+            IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(53, 0, ContainerInput.PICKUP);
+            this.d().f();
+            return;
+         }
+         if (!Intrinsics.areEqual(slots.get(48).getItem().getItem(), Items.ARROW)) {
+            return;
+         }
+         IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(48, 0, ContainerInput.PICKUP);
+         this.d().f();
+         if (!lllIlIIIllllIllllllIIIIllllllIllIIllllIllIIIlllIllIllIIlIIllIIlIllIIllllIIlIlIIIllIIl.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.c().c().f()) {
+            return;
+         }
+      } else if (!next) {
+         return;
+      }
+      this.a(true);
+      llllllIlllllIlIlIIlIlIIIlIlIIIlIIIlllIIlllIlllIIllIlIIIlIllIlIllllIlIlIlIIlllllllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e(true);
+      llllllIlllllIlIlIIlIlIIIlIlIIIlIIIlllIIlllIlllIIllIlIIIlIllIlIllllIlIlIlIIlllllllllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.f(true);
    }
 
    public void j() {

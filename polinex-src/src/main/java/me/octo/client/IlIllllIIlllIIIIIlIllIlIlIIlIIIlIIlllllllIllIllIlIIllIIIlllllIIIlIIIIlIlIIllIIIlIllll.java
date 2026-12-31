@@ -16,8 +16,6 @@ import org.jetbrains.annotations.NotNull;
 
 public final class IlIllllIIlllIIIIIlIllIlIlIIlIIIlIIlllllllIllIllIlIIllIIIlllllIIIlIIIIlIlIIllIIIlIllll
    extends IllIlIIllllllIIllllIIllIIIlIIllIlllllIIlllIlIlllIIlIIIllIlIIlllllIIIllIIlIIIllllIllll {
-   public static int var13 = 0; // PX-FIX (retyped int) missing field v2
-   
    private final float IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll;
    private float IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI;
    private float lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI;
@@ -52,94 +50,49 @@ public final class IlIllllIIlllIIIIIlIllIlIlIIlIIIlIIlllllllIllIllIlIIllIIIlllll
    }
 
    @Override
-   public void a(@NotNull List<? extends IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl> var1) { Object var13 = null; // PX-FIX hoist
-        
-      Object var23 = null; // PX-FIX
-      int[] var10000 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
-      short var10002 = -14769;
-      short var10003 = -32673;
+   public void a(@NotNull List<? extends IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl> var1) {
+      int[] var2 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       Intrinsics.checkNotNullParameter(var1, "categories");
-      int[] var2 = var10000;
-      Collection var3 = var1;
-      boolean var4 = false;
+      Collection<? extends IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl> var3 = var1;
       this.a(var3.toArray(new IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl[0]));
-      Arrays.sort(this.f(), IlIllllIIlllIIIIIlIllIlIlIIlIIIlIIlllllllIllIllIlIIllIIIlllllIIIlIIIIlIlIIllIIIlIllll::a);
+      IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl[] var4 = this.f();
+      Function2<IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl, IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl, Integer> var5 = IlIllllIIlllIIIIIlIllIlIlIIlIIIlIIlllllllIllIllIlIIllIIIlllllIIIlIIIIlIlIIllIIIlIllll::a;
+      Arrays.sort(var4, (var6, var7) -> a(var5, var6, var7));
       this.IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl.clear();
-      Map var15 = new LinkedHashMap();
-      IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl[] var16 = this.f();
-      int var5 = 0;
-      int var6 = var16.length;
-
-      while (var5 < var6) {
-         label51: {
-            IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl var7 = var16[var5];
-            IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll var10 = var7.m();
-            IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll var22 = var10;
-            if (var2 == null) {
-               if (!(var10 instanceof IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI)) {
-                  var23 = null;
-                  break label51;
-               }
-
-               var22 = var10;
-            }
-
-            var23 = (IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI)var22;
-         }
-
-         if (var23 != null) {
-            IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI var8 =((IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI)( var23));
-            String var9 = lllIIllIIlllIlIIlIlIIIllllllllllllllIIIIIlIlIIIIIIIIIlIlIlIlIIllllllllIllllIIIlIIlllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .a(var8);
-            boolean var12 = false;
-             var13 = var15.get(var9);
+      Map<String, Set<String>> var15 = new LinkedHashMap<>();
+      for (IlIlllllllIllllIIlllllllIIlIlIIIIlIIIIIIllIIlIIlIlIIIIIlIIlIIllllllIllIlIIIIIIIIlIlIl var7 : this.f()) {
+         IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll var10 = var7.m();
+         IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI var8 = var2 != null || var10 instanceof IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI ? (IllIllIlIIIlIllIllIllllllIlIllllllllIllIIlllIIIIIIIlllIIIllIlIllIIIlllIIllIIIlIIlIIlI)var10 : null;
+         if (var8 != null) {
+            String var9 = lllIIllIIlllIlIIlIlIIIllllllllllllllIIIIIlIlIIIIIIIIIlIlIlIlIIllllllllIllllIIIlIIlllI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var8);
+            Set<String> var13 = var15.get(var9);
             if (var13 == null) {
-               boolean var14 = false;
-               Set var21 = new LinkedHashSet();
-               var15.put(var9, var21);
-               var10000 = (int[])(Object)var21;
-            } else {
-               var10000 = (int[])var13;
+               var13 = new LinkedHashSet<>();
+               var15.put(var9, var13);
             }
 
-            ((Set)(Object)var10000).add(var8.am());
+            var13.add(var8.am());
          }
 
-         var5++;
          if (var2 != null) {
             break;
          }
       }
 
-      Iterator var17 = var15.entrySet().iterator();
-
-      while (true) {
-         if (var17.hasNext()) {
-            Entry var18 = (Entry)var17.next();
-            String var19 = (String)var18.getKey();
-            Set var20 = (Set)var18.getValue();
-            if (var2 != null) {
-               break;
-            }
-
-            int var25 = var20.size();
-            if (var2 == null) {
-               if (var25 > 1) {
-                  continue;
-               }
-
-               this.IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl.add(var19);
-            }
-
-            if (var2 == null) {
-               continue;
-            }
+      for (Entry<String, Set<String>> var18 : var15.entrySet()) {
+         String var19 = var18.getKey();
+         Set<String> var20 = var18.getValue();
+         if (var2 != null) {
+            return;
          }
 
-         this.F();
-         this.c(false);
-         break;
+         if (var20.size() <= 1) {
+            this.IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl.add(var19);
+         }
       }
+
+      this.F();
+      this.c(false);
    }
 
    private final void K() {
@@ -2208,6 +2161,7 @@ public final class IlIllllIIlllIIIIIlIllIlIlIIlIIIlIIlllllllIllIllIlIIllIIIlllll
       }
 
       int var8;
+      int var13;
       label42: {
          if (var2 == null) {
             if (var12 != 0) {

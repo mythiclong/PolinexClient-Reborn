@@ -27,8 +27,6 @@ import me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllI
 
 public final class IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI
    extends me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll {
-   public static me.octo.client.PXDyn IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX missing field v2
-   
    @NotNull
    public static IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
    private static String[] c;
@@ -105,85 +103,30 @@ public final class IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlI
 
    @Nullable
    public final String a(@Nullable Screen param1) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      AbstractContainerScreen<?> container = null;
+      if (var2 != null) {
+         if (!(param1 instanceof AbstractContainerScreen<?> screen)) {
+            return null;
+         }
+         container = screen;
+      }
+
       try {
-         me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2 = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-         if (var2 != null && param1 instanceof AbstractContainerScreen) {
-            net.minecraft.network.chat.Component var3 = ((AbstractContainerScreen)param1).getTitle();
-            Intrinsics.checkNotNullExpressionValue(var3, "getTitle(...)");
-            if (var2 != null) {
-               return StringsKt.trim((CharSequence)ChatFormatting.stripFormatting(var3.getString())).toString();
-            }
+         // Keep the two receivers joined at getTitle() for the JVM's exception message.
+         net.minecraft.network.chat.Component var3 = (var2 == null ? (AbstractContainerScreen<?>)param1 : container).getTitle();
+         Intrinsics.checkNotNullExpressionValue(var3, "getTitle(...)");
+         if (var2 == null) {
+            return null;
          }
 
-         return null;
+         String var4 = ChatFormatting.stripFormatting(var3.getString());
+         return var4 == null ? null : StringsKt.trim((CharSequence)var4).toString();
       } catch (Exception var4) {
          var4.printStackTrace();
-         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Error retrieving inventory name: " + var4.getMessage());
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Error retrieving inventory name: " + var4.getMessage());
          return null;
       }
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      //
-      // Bytecode:
-      // 00: invokestatic me/octo/client/utils/player/IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h ()[Lme/octo/client/utils/lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;
-      // 03: astore 2
-      // 04: aload 1
-      // 05: aload 2
-      // 06: ifnull 18
-      // 09: instanceof net/minecraft/client/gui/screens/inventory/AbstractContainerScreen
-      // 0c: ifeq 7d
-      // 0f: goto 16
-      // 12: invokestatic me/octo/client/utils/player/IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 15: athrow
-      // 16: nop
-      // 17: aload 1
-      // 18: checkcast net/minecraft/client/gui/screens/inventory/AbstractContainerScreen
-      // 1b: invokevirtual net/minecraft/client/gui/screens/inventory/AbstractContainerScreen.getTitle ()Lnet/minecraft/network/chat/Component;
-      // 1e: dup
-      // 1f: sipush 7617
-      // 22: sipush 16622
-      // 25: pop2
-      // 26: ldc "getTitle(...)"
-      // 28: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 2b: astore 3
-      // 2c: aload 2
-      // 2d: ifnull 60
-      // 30: aload 3
-      // 31: invokeinterface net/minecraft/network/chat/Component.getString ()Ljava/lang/String; 1
-      // 36: invokestatic net/minecraft/ChatFormatting.stripFormatting (Ljava/lang/String;)Ljava/lang/String;
-      // 39: dup
-      // 3a: ifnull 58
-      // 3d: goto 44
-      // 40: invokestatic me/octo/client/utils/player/IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 43: athrow
-      // 44: checkcast java/lang/CharSequence
-      // 47: invokestatic kotlin/text/StringsKt.trim (Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
-      // 4a: invokevirtual java/lang/Object.toString ()Ljava/lang/String;
-      // 4d: aload 2
-      // 4e: ifnonnull 61
-      // 51: goto 58
-      // 54: invokestatic me/octo/client/utils/player/IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 57: athrow
-      // 58: pop
-      // 59: goto 60
-      // 5c: invokestatic me/octo/client/utils/player/IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI.a (Ljava/lang/Exception;)Ljava/lang/Exception;
-      // 5f: athrow
-      // 60: aconst_null
-      // 61: areturn
-      // 62: astore 3
-      // 63: aload 3
-      // 64: invokevirtual java/lang/Exception.printStackTrace ()V
-      // 67: aload 3
-      // 68: invokevirtual java/lang/Exception.getMessage ()Ljava/lang/String;
-      // 6b: sipush 7622
-      // 6e: sipush 17235
-      // 71: pop2
-      // 72: ldc "Error retrieving inventory name: "
-      // 74: swap
-      // 75: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001" ]
-      // 7a: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c (Ljava/lang/String;)V
-      // 7d: aconst_null
-      // 7e: areturn
    }
 
    public final void a(int var1, int var2, int var3) {
@@ -213,87 +156,41 @@ IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIl
    }
 
    public final int h() {
-      Object var16 = null; // PX-FIX
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var1 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
       LocalPlayer var2 = this.a().player;
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var1 = var10000;
-      LocalPlayer var13 = var2;
-      if (var1 != null) {
-         if (var2 == null) {
+      if (var1 != null && var2 == null) {
+         return 0;
+      }
+
+      LocalPlayer var3 = var2;
+      Inventory var4 = var3.getInventory();
+      Intrinsics.checkNotNull(var4, "null cannot be cast to non-null type me.octo.client.mixin.accessors.InventoryAccessor");
+      InventoryAccessor var5 = (InventoryAccessor)var4;
+      NonNullList<ItemStack> var6 = var5.getItems();
+      Intrinsics.checkNotNullExpressionValue(var6, "getItems(...)");
+      Iterable<?> var7 = var6;
+      boolean var8 = var7 instanceof Collection<?>;
+      int var9;
+      if (var1 == null) {
+         var9 = var8 ? 1 : 0;
+      } else {
+         if (var8 && ((Collection<?>)var7).isEmpty()) {
             return 0;
          }
-
-         var13 = var2;
+         var9 = 0;
       }
 
-      NonNullList var6;
-      LocalPlayer var3 = var13;
-      boolean var4 = false;
-      Inventory var14 = var3.getInventory();
-      short var10002 = 7619;
-      short var10003 = -18059;
-      Intrinsics.checkNotNull(var14, "null cannot be cast to non-null type me.octo.client.mixin.accessors.InventoryAccessor");
-      InventoryAccessor var5 = (InventoryAccessor)var14;
-      NonNullList var15 = var5.getItems();
-      var10002 = 7620;
-      var10003 = 28417;
-      Intrinsics.checkNotNullExpressionValue(var15, "getItems(...)");
-      var6 = var15;
-      boolean var7 = false;
-      var16 = var6 instanceof Collection;
-      label56:
-      if (var1 != null) {
-         if (!((Boolean)var16)) {
-            var16 = var6.isEmpty();
-            if (var1 == null) {
-               break label56;
-            }
-
-            if (!((Boolean)var16)) {
-               return 0;
-            }
-         }
-
-         var16 = 0;
-      }
-
-      int var8 =((Integer)( var16));
-
-      for (Object var10 : var6) {
+      for (Object var10 : var7) {
          ItemStack var11 = (ItemStack)var10;
-         boolean var12 = false;
-         int var17 = ((var11.isEmpty()) ? 1 : 0);
+         boolean var12 = var11.isEmpty();
          if (var1 == null) {
-            return var17;
+            return var12 ? 1 : 0;
          }
-
-         label63: {
-            if (var1 != null) {
-               if (var17 == 0) {
-                  continue;
-               }
-
-               var8++;
-               if (var1 == null) {
-                  break label63;
-               }
-
-               var17 = var8;
-            }
-
-            if (var17 >= 0) {
-               continue;
-            }
-
+         if (var12 && ++var9 < 0) {
             CollectionsKt.throwCountOverflow();
          }
-
-         if (var1 == null) {
-            break;
-         }
       }
-
-      return var8;
+      return var9;
    }
 
    @NotNull
@@ -401,148 +298,48 @@ IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIl
 
    @NotNull
    public final List<ItemStack> k() {
-      ArrayList var7 = null; // PX-FIX
       me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var1 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      if (var1 != null) {
-         LocalPlayer var10000 = this.a().player;
-         if (var10000 != null) {
-            LocalPlayer var2 = var10000;
-            Inventory var6 = var2.getInventory();
-            short var10002 = 7623;
-            short var10003 = -24584;
-            Intrinsics.checkNotNullExpressionValue(var6, "getInventory(...)");
-            Inventory var3 = var6;
-            ArrayList var4 = new ArrayList();
-            int var5 = 0;
-
-            while (true) {
-               if (var5 < 9) {
-                  var7 = var4;
-                  if (var1 == null) {
-                     break;
-                  }
-
-                  var4.add(var3.getItem(var5));
-                  var5++;
-                  if (var1 != null) {
-                     continue;
-                  }
-               }
-
-               var7 = ((ArrayList)(Object)(CollectionsKt.toList(var4)));
-               break;
-            }
-
-            return (List<ItemStack>)var7;
-         }
+      if (var1 == null) {
+         return CollectionsKt.emptyList();
+      }
+      LocalPlayer var2 = this.a().player;
+      if (var2 == null) {
+         return CollectionsKt.emptyList();
       }
 
-      return CollectionsKt.emptyList();
+      Inventory var3 = var2.getInventory();
+      Intrinsics.checkNotNullExpressionValue(var3, "getInventory(...)");
+      ArrayList<ItemStack> var4 = new ArrayList<>();
+      for (int var5 = 0; var5 < 9; var5++) {
+         var4.add(var3.getItem(var5));
+      }
+      return CollectionsKt.toList(var4);
    }
 
    public final int a(@NotNull String... var1) {
-      boolean var20 = false; // PX-FIX
-      Object var19 = null; // PX-FIX
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      short var10002 = 7618;
-      short var10003 = -16455;
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
       Intrinsics.checkNotNullParameter(var1, "items");
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var2 = var10000;
-      if (var2 != null) {
-         LocalPlayer var15 = this.a().player;
-         if (var15 != null) {
-            LocalPlayer var3 = var15;
-            boolean var4 = false;
-            int var5 = 0;
+      if (var2 == null) {
+         return -1;
+      }
 
-            while (var5 < 9) {
-               ItemStack var16 = var3.getInventory().getItem(var5);
-               var10002 = 7631;
-               var10003 = -30783;
-               Intrinsics.checkNotNullExpressionValue(var16, "getItem(...)");
-               ItemStack var6 = var16;
-               if (var2 != null) {
-                  byte var17 = ((byte)((var6.isEmpty()) ? 1 : 0));
-                  if (var2 == null) {
-                     return var17;
-                  }
+      LocalPlayer var3 = this.a().player;
+      if (var3 == null) {
+         return -1;
+      }
 
-                  if (var17 == 0) {
-                     var10000 = ((lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[])(Object)(ChatFormatting.stripFormatting(var6.getHoverName().getString())));
+      for (int var5 = 0; var5 < 9; var5++) {
+         ItemStack var6 = var3.getInventory().getItem(var5);
+         Intrinsics.checkNotNullExpressionValue(var6, "getItem(...)");
+         if (!var6.isEmpty()) {
+            String var7 = ChatFormatting.stripFormatting(var6.getHoverName().getString());
+            if (var7 == null) {
+               var7 = "";
+            }
 
-                     label74: {
-                        label73:
-                        while (true) {
-                           if (var10000 == null) {
-                              var10000 = ((lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[])(Object)(""));
-                           }
-
-                           Object var7 = var10000;
-                           String[] var8 = var1;
-                           boolean var9 = false;
-                           int var10 = 0;
-                           int var11 = var1.length;
-
-                           while (true) {
-                              if (var10 >= var11) {
-                                 break label73;
-                              }
-
-                              String var12 = var8[var10];
-                              boolean var14 = false;
-                              var10000 = ((lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[])(Object)(var12));
-                              if (var2 == null) {
-                                 break;
-                              }
-
-                              label68: {
-                                 label96: {
-                                    if (var2 != null) {
-                                       if (var12 == null) {
-                                          break label96;
-                                       }
-
-                                    }
-
-                                    var19 = StringsKt.contains((CharSequence)var7, (CharSequence)var12, true);
-                                    if (var2 == null) {
-                                       break label68;
-                                    }
-
-                                    if (((Boolean)(var19))) {
-                                       var19 = true;
-                                       break label68;
-                                    }
-                                 }
-
-                                 var19 = false;
-                              }
-
-                              if (((Boolean)(var19))) {
-                                 var20 = true;
-                                 break label74;
-                              }
-
-                              var10++;
-                              if (var2 == null) {
-                                 break label73;
-                              }
-                           }
-                        }
-
-                        var20 = false;
-                     }
-
-                     if (var20) {
-                        return var5;
-                     }
-                  }
-
-                  var5++;
-               }
-
-               if (var2 == null) {
-                  break;
+            for (String var12 : var1) {
+               if (var12 != null && StringsKt.contains((CharSequence)var7, (CharSequence)var12, true)) {
+                  return var5;
                }
             }
          }

@@ -15,15 +15,16 @@ import kotlinx.serialization.Serializable;
 import kotlinx.serialization.internal.ArrayListSerializer;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
+import kotlinx.serialization.encoding.Encoder;
+import kotlinx.serialization.encoding.Decoder;
+import kotlinx.serialization.encoding.CompositeDecoder;
+import kotlinx.serialization.internal.GeneratedSerializer;
+import kotlinx.serialization.internal.PluginGeneratedSerialDescriptor;
+import kotlinx.serialization.UnknownFieldException;
+import kotlinx.serialization.DeserializationStrategy;
 
 @Serializable
 public final class IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI {
-   public static me.octo.client.IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll = null; // PX-FIX missing field (typed to WhenMappings)
-
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI(Object... px) {
-           this((List<IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl>)null, (List<IllIIIlIllIIlIllIlllIIllllIIlllIllIIIlIIlIlIllIIllIlllIIIIlIllIllIIIlIIIIIlllIlIlIIIl>)null, (List<IllIIlllIllIllIIlIlllIIIIIIIlIlIIIlIlIlIIllIlIllIllllllIlIlIlIllIIllIlIIIllllIlIllIIl>)null); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
 
    @NotNull
    public static IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
@@ -239,8 +240,6 @@ public final class IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIll
    }
 
    // Kotlin @Serializable deserialisation constructor: jar <init>(ILjava/util/List;Ljava/util/List;Ljava/util/List;Lkotlinx/serialization/internal/SerializationConstructorMarker;)V
-   // The (int mask, ...) form encodes "which fields are present"; here the encoded values
-   // are passed straight through to the primary constructor.
    public IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI(
       int var1,
       List<IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl> var2,
@@ -248,7 +247,13 @@ public final class IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIll
       List<IllIIlllIllIllIIlIlllIIIIIIIlIlIIIlIlIlIIllIlIllIllllllIlIlIlIllIIllIlIIIllllIlIllIIl> var4,
       kotlinx.serialization.internal.SerializationConstructorMarker var5
    ) {
-      this(var2, var3, var4);
+      String guard = lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g();
+      super();
+      this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = guard != null && (var1 & 1) == 0 ? kotlin.collections.CollectionsKt.emptyList() : var2;
+      List<IllIIIlIllIIlIllIlllIIllllIIlllIllIIIlIIlIlIllIIllIlllIIIIlIllIllIIIlIIIIIlllIlIlIIIl> armor = (var1 & 2) == 0 ? kotlin.collections.CollectionsKt.emptyList() : var3;
+      this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = guard != null ? armor : var3;
+      List<IllIIlllIllIllIIlIlllIIIIIIIlIlIIIlIlIlIIllIlIllIllllllIlIlIlIllIIllIlIIIllllIlIllIIl> rarities = (var1 & 4) == 0 ? kotlin.collections.CollectionsKt.emptyList() : var4;
+      this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = guard != null ? rarities : var4;
    }
 
    // Kotlin @Serializable generated writer. The facade method name in the jar is
@@ -258,16 +263,17 @@ public final class IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIll
       @NotNull CompositeEncoder var1,
       @NotNull SerialDescriptor var2
    ) {
+      String guard = lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g();
       Lazy[] var3 = IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-      if (var1.shouldEncodeElementDefault(var2, 0) || !Intrinsics.areEqual(var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, kotlin.collections.CollectionsKt.emptyList())) {
+      if (var1.shouldEncodeElementDefault(var2, 0) || guard != null && !Intrinsics.areEqual(var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, kotlin.collections.CollectionsKt.emptyList())) {
          var1.encodeSerializableElement(var2, 0, (SerializationStrategy<? super List<IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl>>)var3[0].getValue(), var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
       }
 
-      if (var1.shouldEncodeElementDefault(var2, 1) || !Intrinsics.areEqual(var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, kotlin.collections.CollectionsKt.emptyList())) {
+      if (var1.shouldEncodeElementDefault(var2, 1) || guard != null && !Intrinsics.areEqual(var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, kotlin.collections.CollectionsKt.emptyList())) {
          var1.encodeSerializableElement(var2, 1, (SerializationStrategy<? super List<IllIIIlIllIIlIllIlllIIllllIIlllIllIIIlIIlIlIllIIllIlllIIIIlIllIllIIIlIIIIIlllIlIlIIIl>>)var3[1].getValue(), var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
       }
 
-      if (var1.shouldEncodeElementDefault(var2, 2) || !Intrinsics.areEqual(var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, kotlin.collections.CollectionsKt.emptyList())) {
+      if (var1.shouldEncodeElementDefault(var2, 2) || guard != null && !Intrinsics.areEqual(var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, kotlin.collections.CollectionsKt.emptyList())) {
          var1.encodeSerializableElement(var2, 2, (SerializationStrategy<? super List<IllIIlllIllIllIIlIlllIIIIIIIlIlIIIlIlIlIIllIlIllIllllllIlIlIlIllIIllIlIIIllllIlIllIIl>>)var3[2].getValue(), var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
       }
    }
@@ -303,7 +309,6 @@ public final class IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIll
    // $VF: Irreducible bytecode was duplicated to produce valid code
    static {
       char[] var21 = null; // PX-FIX
-      Object llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll = null; // PX-FIX
       String[] var5 = new String[9];
       int var3 = 0;
       String var2 = "ÀóÍ\u0092ÏUä¨\u0005)&\u009e__\u0005£RÏÑu\u000b\u001eæ\u0083Q\u0000$Ê\u009cx?3\b\u001d\u0084ð\u000e\u0000¸0\u009d\b\u0004XUçÜû\u0086}\u0017\u008fÖ\u0006a?Ä:\u0085d\u008d½dÄ9LóZNÌÁ\u000büA";
@@ -383,30 +388,9 @@ while (true) {
                         (kotlin.jvm.internal.DefaultConstructorMarker) null
                      );
                      Lazy[] var7 = new Lazy[]{
-                        LazyKt.lazy(
-                           LazyThreadSafetyMode.PUBLICATION,
-                           () -> (KSerializer)(
-                              new ArrayListSerializer(
-                                 (KSerializer)IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              )
-                           )
-                        ),
-                        LazyKt.lazy(
-                           LazyThreadSafetyMode.PUBLICATION,
-                           () -> (KSerializer)(
-                              new ArrayListSerializer(
-                                 (KSerializer)IllIIIlIllIIlIllIlllIIllllIIlllIllIIIlIIlIlIllIIllIlllIIIIlIllIllIIIlIIIIIlllIlIlIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              )
-                           )
-                        ),
-                        LazyKt.lazy(
-                           LazyThreadSafetyMode.PUBLICATION,
-                           () -> (KSerializer)(
-                              new ArrayListSerializer(
-                                 (KSerializer)IllIIlllIllIllIIlIlllIIIIIIIlIlIIIlIlIlIIllIlIllIllllllIlIlIlIllIIllIlIIIllllIlIllIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                              )
-                           )
-                        )
+                        LazyKt.lazy(LazyThreadSafetyMode.PUBLICATION, IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI::j),
+                        LazyKt.lazy(LazyThreadSafetyMode.PUBLICATION, IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI::k),
+                        LazyKt.lazy(LazyThreadSafetyMode.PUBLICATION, IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI::l)
                      };
                      IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = var7;
                      break label52;
@@ -726,18 +710,126 @@ while (true) {
    }
 
    public static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(Object... px) {
-        }
-
       private IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI() {
+         super();
+      }
+
+      public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(kotlin.jvm.internal.DefaultConstructorMarker marker) {
+         this();
       }
 
       @NotNull
       public final KSerializer<IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI> a() {
-      Object llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll = null; // PX-FIX
-         return (KSerializer<IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI>)IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         return (KSerializer<IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI>) IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       }
-      public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(kotlin.jvm.internal.DefaultConstructorMarker p0) {  }
+   }
+
+   public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll implements GeneratedSerializer {
+      public static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      private static SerialDescriptor lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+
+      private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
+         super();
+      }
+
+      public final void a(Encoder encoder, IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI value) {
+         Intrinsics.checkNotNullParameter(encoder, "encoder");
+         Intrinsics.checkNotNullParameter(value, "value");
+         SerialDescriptor descriptor = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         CompositeEncoder output = encoder.beginStructure(descriptor);
+         IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI.a(value, output, descriptor);
+         output.endStructure(descriptor);
+      }
+
+      public final IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI a(Decoder decoder) {
+         Intrinsics.checkNotNullParameter(decoder, "decoder");
+         SerialDescriptor descriptor = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         int seen = 0;
+         List weapons = null;
+         List armor = null;
+         List rarities = null;
+         CompositeDecoder input = decoder.beginStructure(descriptor);
+         String guard = lIIlIIIIIIlIIlIIIIlIIIlllIlllIIIllIllIllIlIIlIlIIIIllIIllIIIIlIIllllIIlIllIlIllllIlll.g();
+         Lazy[] serializers = IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI.m();
+         if (guard == null || input.decodeSequentially()) {
+            weapons = guard == null ? (List)(Object)input : (List)input.decodeSerializableElement(descriptor, 0, (DeserializationStrategy)serializers[0].getValue(), weapons);
+            armor = (List)input.decodeSerializableElement(descriptor, 1, (DeserializationStrategy)serializers[1].getValue(), armor);
+            rarities = (List)input.decodeSerializableElement(descriptor, 2, (DeserializationStrategy)serializers[2].getValue(), rarities);
+            seen = 7;
+            if (guard == null) {
+               input.decodeElementIndex(descriptor);
+            }
+         } else {
+            boolean reading = true;
+            while (reading) {
+               int index = input.decodeElementIndex(descriptor);
+               switch (index) {
+                  case -1 -> reading = false;
+                  case 0 -> {
+                     weapons = (List)input.decodeSerializableElement(descriptor, 0, (DeserializationStrategy)serializers[0].getValue(), weapons);
+                     seen |= 1;
+                  }
+                  case 1 -> {
+                     armor = (List)input.decodeSerializableElement(descriptor, 1, (DeserializationStrategy)serializers[1].getValue(), armor);
+                     seen |= 2;
+                  }
+                  case 2 -> {
+                     rarities = (List)input.decodeSerializableElement(descriptor, 2, (DeserializationStrategy)serializers[2].getValue(), rarities);
+                     seen |= 4;
+                  }
+                  default -> throw new UnknownFieldException(index);
+               }
+            }
+         }
+         if (guard != null) {
+            input.endStructure(descriptor);
+         }
+         return new IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI(seen, weapons, armor, rarities, null);
+      }
+
+      @Override
+      public final SerialDescriptor getDescriptor() {
+         return lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      }
+
+      @Override
+      public final KSerializer<?>[] childSerializers() {
+         Lazy[] serializers = IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI.m();
+         Object[] result = new KSerializer<?>[3];
+         result[0] = serializers[0].getValue();
+         result[1] = serializers[1].getValue();
+         result[2] = serializers[2].getValue();
+         return (KSerializer<?>[])result;
+      }
+
+      @Override
+      public KSerializer<?>[] typeParametersSerializers() {
+         return GeneratedSerializer.super.typeParametersSerializers();
+      }
+
+      @Override
+      public void serialize(Encoder encoder, Object value) {
+         this.a(encoder, (IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI)value);
+      }
+
+      @Override
+      public Object deserialize(Decoder decoder) {
+         return this.a(decoder);
+      }
+
+      private static UnknownFieldException a(UnknownFieldException exception) {
+         return exception;
+      }
+
+      static {
+         IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll();
+         PluginGeneratedSerialDescriptor descriptor = new PluginGeneratedSerialDescriptor(
+            "me.octo.client.IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI", IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, 3
+         );
+         descriptor.addElement("weapons", true);
+         descriptor.addElement("armor", true);
+         descriptor.addElement("rarities", true);
+         lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = descriptor;
+      }
    }
 }

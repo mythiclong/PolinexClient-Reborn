@@ -38,8 +38,6 @@ import java.nio.ByteBuffer;
 import org.joml.Quaternionfc;
 
 public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl {
-   public static <T> T a(Object p0, Object p1, Object p2, Object p3, Object p4, Object p5, Object p6, Object p7, Object p8, Object p9, Object p10) { return null; } // PX-FIX ovld
-
 // PX-DEDUP removed duplicate ovld: public static <T> T a(IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlII
 
    @NotNull
@@ -433,7 +431,7 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
    ) {
       int[] var2 = llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.c();
       IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var3 = IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.get(param1);
-      if (var2 != null) {
+      if (var2 != null || var3 != null) {
          return var3;
       }
 
@@ -464,14 +462,14 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
 
       float var8 = var5 * 1.5F;
       float var9 = 8.0F * var4;
-      int var10 = ((int)Math.ceil((double)var7) + (int)(var9 * 2.0F) + 3) / 4 * 4;
-      int var11 = ((int)Math.ceil((double)(var8 + 6.0F)) + (int)(var9 * 1.5F) + 3) / 4 * 4;
+      int var10 = ((int)(float)Math.ceil((double)var7) + (int)(var9 * 2.0F) + 3) / 4 * 4;
+      int var11 = ((int)(float)Math.ceil((double)(var8 + 6.0F)) + (int)(var9 * 1.5F) + 3) / 4 * 4;
       if (!(var10 > 0 && var11 > 0 && var10 <= 2048 && var11 <= 2048)) {
          llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.add(param1);
          return null;
       }
 
-      Pair<Integer, Integer> var12 = this.a(var10, var11);
+      Pair<? extends Number, ? extends Number> var12 = this.a(var10, var11);
       if (var12 == null) {
          this.c();
          var12 = this.a(var10, var11);
@@ -481,7 +479,7 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
          return null;
       }
 
-      return this.a(param1, var12.getFirst(), var12.getSecond(), var10, var11, var7, var8, var5, var9, var4);
+      return this.a(param1, var12.getFirst().intValue(), var12.getSecond().intValue(), var10, var11, var7, var8, var5, var9, var4);
    }
 
    private final IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(
@@ -496,9 +494,7 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
       float param9,
       float param10
    ) {
-      int[] guard = llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.c();
-      int[] viewport = new int[4];
-      GL11.glGetIntegerv(2978, viewport);
+      GL11.glGetIntegerv(2978, lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI);
       int savedFramebuffer = GL11.glGetInteger(36006);
       int savedReadBuffer = GL11.glGetInteger(3074);
       int savedProgram = GL11.glGetInteger(35725);
@@ -508,6 +504,7 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
       int savedPixelUnpackBuffer = GL11.glGetInteger(35055);
       int savedActiveTexture = GL11.glGetInteger(34016);
       int savedTexture = GL11.glGetInteger(32873);
+      int[] guard = llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.c();
       boolean savedBlend = GL11.glIsEnabled(3042);
       int savedBlendSrc = GL11.glGetInteger(3041);
       int savedBlendDst = GL11.glGetInteger(3040);
@@ -515,11 +512,9 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
       boolean savedDepthTest = GL11.glIsEnabled(2929);
       boolean savedScissorTest = GL11.glIsEnabled(3089);
       boolean savedStencilTest = GL11.glIsEnabled(2960);
-      int[] savedColorMask = new int[4];
-      GL11.glGetIntegerv(3107, savedColorMask);
+      GL11.glGetIntegerv(3107, lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl);
       int savedStencilMask = GL11.glGetInteger(2968);
-      float[] savedClearColor = new float[4];
-      GL11.glGetFloatv(3106, savedClearColor);
+      GL11.glGetFloatv(3106, lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll);
       int savedPack0 = GL11.glGetInteger(3330);
       int savedPack1 = GL11.glGetInteger(3331);
       int savedPack2 = GL11.glGetInteger(3332);
@@ -530,82 +525,39 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
       int savedUnpack3 = GL11.glGetInteger(3317);
 
       int fbo = lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
-      if (guard == null && fbo == -1) {
-         fbo = GL30.glGenFramebuffers();
-         lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = fbo;
+      if (guard == null) {
+         if (fbo == -1) {
+            lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = GL30.glGenFramebuffers();
+         }
+         fbo = lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
       }
 
       int texture = GL11.glGenTextures();
-      GL15.glBindBuffer(35052, 0);
-      GL11.glPixelStorei(3314, 0);
-      GL11.glPixelStorei(3315, 0);
-      GL11.glPixelStorei(3316, 0);
-      GL11.glPixelStorei(3317, 4);
-      GL11.glBindTexture(3553, texture);
-      GL11.glTexParameteri(3553, 10241, 9729);
-      GL11.glTexParameteri(3553, 10240, 9729);
-      GL11.glTexParameteri(3553, 10242, 33071);
-      GL11.glTexParameteri(3553, 10243, 33071);
-      GL11.glTexImage2D(3553, 0, 32856, param4, param5, 0, 6408, 5121, (ByteBuffer)null);
-      GL30.glBindFramebuffer(36160, fbo);
-      GL30.glFramebufferTexture2D(36160, 36064, 3553, texture, 0);
-      int fboStatus = GL30.glCheckFramebufferStatus(36160);
-      if (guard == null && fboStatus != 36053) {
-         llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.add(param1);
-         GL11.glDeleteTextures(texture);
-         GL20.glUseProgram(savedProgram);
-         GL30.glBindVertexArray(savedVao);
-         GL15.glBindBuffer(34962, savedArrayBuffer);
-         GL15.glBindBuffer(35051, savedPixelPackBuffer);
-         GL15.glBindBuffer(35052, savedPixelUnpackBuffer);
-         GL13.glActiveTexture(savedActiveTexture);
-         GL11.glBindTexture(3553, savedTexture);
-         GL30.glBindFramebuffer(36160, savedFramebuffer);
-         GL11.glViewport(viewport[0], viewport[1], viewport[2], viewport[3]);
-         GL11.glReadBuffer(savedReadBuffer);
-         GL11.glClearColor(savedClearColor[0], savedClearColor[1], savedClearColor[2], savedClearColor[3]);
-         if (savedBlend) {
-            GL11.glEnable(3042);
-         } else {
-            GL11.glDisable(3042);
-         }
-         GL11.glBlendFunc(savedBlendSrc, savedBlendDst);
-         if (savedCullFace) {
-            GL11.glEnable(2884);
-         } else {
-            GL11.glDisable(2884);
-         }
-         if (savedDepthTest) {
-            GL11.glEnable(2929);
-         } else {
-            GL11.glDisable(2929);
-         }
-         if (savedScissorTest) {
-            GL11.glEnable(3089);
-         } else {
-            GL11.glDisable(3089);
-         }
-         if (savedStencilTest) {
-            GL11.glEnable(2960);
-         } else {
-            GL11.glDisable(2960);
-         }
-         GL11.glColorMask(savedColorMask[0] != 0, savedColorMask[1] != 0, savedColorMask[2] != 0, savedColorMask[3] != 0);
-         GL11.glStencilMask(savedStencilMask);
-         GL11.glPixelStorei(3330, savedPack0);
-         GL11.glPixelStorei(3331, savedPack1);
-         GL11.glPixelStorei(3332, savedPack2);
-         GL11.glPixelStorei(3333, savedPack3);
-         GL11.glPixelStorei(3314, savedUnpack0);
-         GL11.glPixelStorei(3315, savedUnpack1);
-         GL11.glPixelStorei(3316, savedUnpack2);
-         GL11.glPixelStorei(3317, savedUnpack3);
-         return null;
-      }
-
       try {
-         GL11.glClearColor(0.0F, 0.0F, 0.0F, 0.0F);
-         GL11.glClear(16384);
+         GL15.glBindBuffer(35052, 0);
+         GL11.glPixelStorei(3314, 0);
+         GL11.glPixelStorei(3315, 0);
+         GL11.glPixelStorei(3316, 0);
+         GL11.glPixelStorei(3317, 4);
+         GL11.glBindTexture(3553, texture);
+         GL11.glTexParameteri(3553, 10241, 9729);
+         GL11.glTexParameteri(3553, 10240, 9729);
+         GL11.glTexParameteri(3553, 10242, 33071);
+         GL11.glTexParameteri(3553, 10243, 33071);
+         GL11.glTexImage2D(3553, 0, 32856, param4, param5, 0, 6408, 5121, (ByteBuffer)null);
+         GL30.glBindFramebuffer(36160, fbo);
+         GL30.glFramebufferTexture2D(36160, 36064, 3553, texture, 0);
+         int fboStatus = GL30.glCheckFramebufferStatus(36160);
+         if (guard == null) {
+            if (fboStatus != 36053) {
+               llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.add(param1);
+               return null;
+            }
+            GL11.glClearColor(0.0F, 0.0F, 0.0F, 0.0F);
+            GL11.glClear(16384);
+         } else {
+            GL11.glClear(fboStatus);
+         }
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
             me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
             fbo, (float)param4, (float)param5, null, 8, null
@@ -619,12 +571,12 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
          float var42 = param6 + 18.0F;
          float var43 = param7 / 2.0F + param9 * 0.5F;
          float var44 = var40 - param9 / 2.0F;
-         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var44, var41, var42, var43, font.a(0.7F), 12.0F);
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var44, var41, var42, var43, llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.a(0.7F), 12.0F);
          me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll font2 = param1.d()
             ? font.b(me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl)
             : me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(var44, var41, var42, var43, 2.5F, font2, 12.0F);
-         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(param1.a(), var40 - 7.0F, var41 - 8.5F, var43 + param8 / 4.0F, font, param1.b());
+         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(param1.a(), var40 - 7.0F, var41 - 8.5F + var43 / 4.0F, param8, font, param1.b());
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
          me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.f();
          GL20.glUseProgram(savedProgram);
@@ -632,33 +584,43 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
          GL15.glBindBuffer(34962, savedArrayBuffer);
          GL13.glActiveTexture(savedActiveTexture);
          GL11.glBindTexture(3553, savedTexture);
-         if (savedBlend) {
+         if (guard != null) {
+            GL11.glDisable(savedBlend ? 1 : 0);
+         } else if (savedBlend) {
             GL11.glEnable(3042);
          } else {
             GL11.glDisable(3042);
          }
          GL11.glBlendFunc(savedBlendSrc, savedBlendDst);
-         if (savedCullFace) {
+         if (guard != null) {
+            GL11.glDisable(savedCullFace ? 1 : 0);
+         } else if (savedCullFace) {
             GL11.glEnable(2884);
          } else {
             GL11.glDisable(2884);
          }
-         if (savedDepthTest) {
+         if (guard != null) {
+            GL11.glDisable(savedDepthTest ? 1 : 0);
+         } else if (savedDepthTest) {
             GL11.glEnable(2929);
          } else {
             GL11.glDisable(2929);
          }
-         if (savedScissorTest) {
+         if (guard != null) {
+            GL11.glDisable(savedScissorTest ? 1 : 0);
+         } else if (savedScissorTest) {
             GL11.glEnable(3089);
          } else {
             GL11.glDisable(3089);
          }
-         if (savedStencilTest) {
+         if (guard != null) {
+            GL11.glDisable(savedStencilTest ? 1 : 0);
+         } else if (savedStencilTest) {
             GL11.glEnable(2960);
          } else {
             GL11.glDisable(2960);
          }
-         GL11.glColorMask(savedColorMask[0] != 0, savedColorMask[1] != 0, savedColorMask[2] != 0, savedColorMask[3] != 0);
+         GL11.glColorMask(lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl[0] != 0, lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl[1] != 0, lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl[2] != 0, lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl[3] != 0);
          GL11.glStencilMask(savedStencilMask);
          GL15.glBindBuffer(35051, 0);
          GL11.glPixelStorei(3330, 0);
@@ -670,22 +632,27 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
          int pixelCount = param4 * param5;
          int byteCount = pixelCount * 4;
          ByteBuffer pixels = BufferUtils.createByteBuffer(byteCount);
+         Intrinsics.checkNotNullExpressionValue(pixels, "createByteBuffer(...)");
          GL11.glReadPixels(0, 0, param4, param5, 6408, 5121, pixels);
          byte[] pixelBytes = new byte[byteCount];
          pixels.get(pixelBytes);
-         if (guard == null && lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI != null) {
-            NativeImage image = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-            int idx = 0;
-            for (int i = 0; i < pixelCount; i++) {
-               int px = i % param4;
-               int py = i / param4;
-               int r = pixelBytes[idx] & 255;
-               int g = pixelBytes[idx + 1] & 255;
-               int b = pixelBytes[idx + 2] & 255;
-               int a = pixelBytes[idx + 3] & 255;
-               idx += 4;
-               image.setPixelABGR(param2 + px, param3 + py, (a << 24) | (b << 16) | (g << 8) | r);
-            }
+         if (guard != null) {
+            return null;
+         }
+         NativeImage image = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+         if (image == null) {
+            return null;
+         }
+         int idx = 0;
+         for (int i = 0; i < pixelCount; i++) {
+            int px = i % param4;
+            int py = i / param4;
+            int r = pixelBytes[idx] & 255;
+            int g = pixelBytes[idx + 1] & 255;
+            int b = pixelBytes[idx + 2] & 255;
+            int a = pixelBytes[idx + 3] & 255;
+            idx += 4;
+            image.setPixelABGR(param2 + px, param3 + py, (a << 24) | (b << 16) | (g << 8) | r);
          }
          llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = true;
          IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll entry = new IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
@@ -695,10 +662,13 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
             (float)(param3 + param5) / 2048.0F,
             (float)param4 / param10,
             (float)param5 / param10,
-            0L
+            0L, 64, null
          );
          IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl.put(param1, entry);
          return entry;
+      } catch (Exception failure) {
+         llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI.add(param1);
+         return null;
       } finally {
          GL11.glDeleteTextures(texture);
          GL20.glUseProgram(savedProgram);
@@ -709,36 +679,46 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
          GL13.glActiveTexture(savedActiveTexture);
          GL11.glBindTexture(3553, savedTexture);
          GL30.glBindFramebuffer(36160, savedFramebuffer);
-         GL11.glViewport(viewport[0], viewport[1], viewport[2], viewport[3]);
+         GL11.glViewport(lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI[0], lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI[1], lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI[2], lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI[3]);
          GL11.glReadBuffer(savedReadBuffer);
-         GL11.glClearColor(savedClearColor[0], savedClearColor[1], savedClearColor[2], savedClearColor[3]);
-         if (savedBlend) {
+         GL11.glClearColor(lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll[0], lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll[1], lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll[2], lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll[3]);
+         if (guard != null) {
+            GL11.glDisable(savedBlend ? 1 : 0);
+         } else if (savedBlend) {
             GL11.glEnable(3042);
          } else {
             GL11.glDisable(3042);
          }
          GL11.glBlendFunc(savedBlendSrc, savedBlendDst);
-         if (savedCullFace) {
+         if (guard != null) {
+            GL11.glDisable(savedCullFace ? 1 : 0);
+         } else if (savedCullFace) {
             GL11.glEnable(2884);
          } else {
             GL11.glDisable(2884);
          }
-         if (savedDepthTest) {
+         if (guard != null) {
+            GL11.glDisable(savedDepthTest ? 1 : 0);
+         } else if (savedDepthTest) {
             GL11.glEnable(2929);
          } else {
             GL11.glDisable(2929);
          }
-         if (savedScissorTest) {
+         if (guard != null) {
+            GL11.glDisable(savedScissorTest ? 1 : 0);
+         } else if (savedScissorTest) {
             GL11.glEnable(3089);
          } else {
             GL11.glDisable(3089);
          }
-         if (savedStencilTest) {
+         if (guard != null) {
+            GL11.glDisable(savedStencilTest ? 1 : 0);
+         } else if (savedStencilTest) {
             GL11.glEnable(2960);
          } else {
             GL11.glDisable(2960);
          }
-         GL11.glColorMask(savedColorMask[0] != 0, savedColorMask[1] != 0, savedColorMask[2] != 0, savedColorMask[3] != 0);
+         GL11.glColorMask(lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl[0] != 0, lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl[1] != 0, lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl[2] != 0, lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl[3] != 0);
          GL11.glStencilMask(savedStencilMask);
          GL11.glPixelStorei(3330, savedPack0);
          GL11.glPixelStorei(3331, savedPack1);
@@ -826,7 +806,7 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
       var10001 = -18892;
       var10002 = -7365;
       Intrinsics.checkNotNullParameter(var6, "font");
-      a(this, var1, var2, var3, var4, 0.0F, var5, var6, null, false, 0.0F);
+      a(this, var1, var2, var3, var4, 0.0F, var5, var6, null, false, 0.0F, 896, null);
    }
 
    public final void a(
@@ -854,7 +834,7 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
       var10001 = -18892;
       var10002 = -7365;
       Intrinsics.checkNotNullParameter(var8, "font");
-      a(this, var1, var2, var3, var4, 0.0F, var5, var8, var6, var7, 0.0F);
+      a(this, var1, var2, var3, var4, 0.0F, var5, var8, var6, var7, 0.0F, 512, null);
    }
 
    public final void a(
@@ -878,7 +858,7 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
       var10001 = -18892;
       var10002 = -7365;
       Intrinsics.checkNotNullParameter(var7, "font");
-      a(this, var1, var2, var3, var4, var5, var6, var7, null, false, 0.0F);
+      a(this, var1, var2, var3, var4, var5, var6, var7, null, false, 0.0F, 896, null);
    }
 
    private static final String e() {
@@ -1898,7 +1878,15 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
          return b[var2];
       }
        public static me.octo.client.utils.IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll a(me.octo.client.utils.IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var0, java.lang.String var1, me.octo.client.utils.IIIIIlIIIlllIlllIIIIIIIIllIlIIIIllllIllIIlIlllIIlIlIIIIlIIllllIIlllIIIIlIIllllIIIIlIl var2, int var3, boolean var4, float var5, int var6, java.lang.Object var7) {
-           if ((var6 & 16) != 0) var5 = var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+           if (llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.c() == null) {
+               if ((var6 & 1) != 0) var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+               if ((var6 & 2) != 0) var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+               if ((var6 & 4) != 0) var3 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+               if ((var6 & 8) != 0) var4 = var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+               if ((var6 & 16) != 0) var5 = var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+           } else if ((var6 & 1) != 0) {
+               var5 = var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+           }
            return var0.a(var1, var2, var3, var4, var5);
        }
    }
@@ -2097,7 +2085,7 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
          }
 
          if (var2 == null) {
-            if (var4 !=( (!var3.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII) ? 1 : 0)) {
+            if (var4 != (var3.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII ? 1 : 0)) {
                return false;
             }
 
@@ -2503,6 +2491,15 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
          return b[var2];
       }
        public static me.octo.client.utils.IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(me.octo.client.utils.IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var0, me.octo.client.utils.IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var1, net.minecraft.world.phys.Vec3 var2, float var3, float var4, boolean var5, int var6, java.lang.Object var7) {
+           if (llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.c() == null) {
+               if ((var6 & 1) != 0) var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+               if ((var6 & 2) != 0) var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+               if ((var6 & 4) != 0) var3 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+               if ((var6 & 8) != 0) var4 = var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+               if ((var6 & 16) != 0) var5 = var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+           } else {
+               var5 = (var6 & 1) != 0;
+           }
            return var0.a(var1, var2, var3, var4, var5);
        }
    }
@@ -3155,7 +3152,17 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
       }
        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(float var0, float var1, float var2, float var3, float var4, float var5, long var6, int var7, kotlin.jvm.internal.DefaultConstructorMarker var8) { this(var0, var1, var2, var3, var4, var5, (var7 & 64) != 0 ? java.lang.System.currentTimeMillis() : var6); }
        public static me.octo.client.utils.IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(me.octo.client.utils.IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0, float var1, float var2, float var3, float var4, float var5, float var6, long var7, int var8, java.lang.Object var9) {
-           if ((var8 & 64) != 0) var7 = var0.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+           if (llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.c() == null) {
+               if ((var8 & 1) != 0) var1 = var0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+               if ((var8 & 2) != 0) var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+               if ((var8 & 4) != 0) var3 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+               if ((var8 & 8) != 0) var4 = var0.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+               if ((var8 & 16) != 0) var5 = var0.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+               if ((var8 & 32) != 0) var6 = var0.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+               if ((var8 & 64) != 0) var7 = var0.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+           } else if ((var8 & 1) != 0) {
+               var7 = var0.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+           }
            return var0.a(var1, var2, var3, var4, var5, var6, var7);
        }
    }
@@ -3175,28 +3182,30 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
       int var11,
       java.lang.Object var12
    ) {
-      if ((var11 & 8) != 0) {
-         var4 = 1.0F;
+      int[] var13 = llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.c();
+      if (var13 == null) {
+         if ((var11 & 8) != 0) {
+            var4 = 1.0F;
+         }
+         if ((var11 & 16) != 0) {
+            var5 = 0.0F;
+         }
+         if ((var11 & 32) != 0) {
+            var6 = false;
+         }
+         if ((var11 & 64) != 0) {
+            var7 = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+         }
+         if ((var11 & 128) != 0) {
+            var8 = llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
+         }
+         if ((var11 & 256) != 0) {
+            var9 = false;
+         }
       }
-      if ((var11 & 16) != 0) {
-         var5 = 0.0F;
-      }
-      if ((var11 & 32) != 0) {
-         var6 = false;
-      }
-      if ((var11 & 64) != 0) {
-         var7 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
-      }
-      if ((var11 & 128) != 0) {
-         var8 = me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
-      }
-      if ((var11 & 256) != 0) {
-         var9 = false;
-      }
-      if ((var11 & 512) != 0) {
+      if ((var11 & (var13 == null ? 512 : 8)) != 0) {
          var10 = 16.0F;
       }
-      
       var0.a(var1, var2, var3, var4, var5, var6, var7, var8, var9, var10);
    }
 
@@ -3231,11 +3240,12 @@ public final class IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlII
       int var9,
       java.lang.Object var10
    ) {
-      if ((var9 & 64) != 0) {
+      int[] var11 = llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI.c();
+      if (var11 == null && (var9 & 64) != 0) {
          var7 = false;
       }
-      if ((var9 & 128) != 0) {
-         var8 = me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+      if ((var9 & (var11 == null ? 128 : 64)) != 0) {
+         var8 = lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
       }
       
       var0.a(var1, var2, var3, var4, var5, var6, var7, var8);

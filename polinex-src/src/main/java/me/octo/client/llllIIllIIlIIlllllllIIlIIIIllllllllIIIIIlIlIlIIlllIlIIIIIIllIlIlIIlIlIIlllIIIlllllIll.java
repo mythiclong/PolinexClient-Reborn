@@ -40,16 +40,11 @@ public abstract class llllIIllIIlIIlllllllIIlIIIIllllllllIIIIIlIlIlIIlllIlIIIIII
    }
 
    public void onClose() {
-      me.octo.client.llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
+      int[] var1 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       super.onClose();
-
-      if (me.octo.client.lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl) {
-         this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.execute(new Runnable() {
-            @Override
-            public void run() {
-               c();
-            }
-         });
+      if (lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl
+         && (var1 != null || (!llIlIlIllIIIIIlIlIllllIIIlllIIIlllIlIIlIIIlllIIIllIIIIIIllIIIIlIlIIllIIIlllIlIllIllll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a() && lIIlllllllIlIlIIlIIlllIIIIIIIllIIIlIIIIIIlIlIIlIIIIIllIIIllIlIIIIIllllIlllllllIllIIII.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.aA()))) {
+         this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.execute(llllIIllIIlIIlllllllIIlIIIIllllllllIIIIIlIlIlIIlllIlIIIIIIllIlIlIIlIlIIlllIIIlllllIll::c);
       }
    }
 
@@ -71,7 +66,7 @@ public abstract class llllIIllIIlIIlllllllIIlIIIIllllllllIIIIIlIlIlIIlllIlIIIIII
    public boolean a(int param1, int param2, int param3) {
       int[] var4 = me.octo.client.llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       if (var4 != null) {
-         return param1 != 0;
+         return (param1 & 1) != 0;
       }
       if (param1 == 256) {
          this.onClose();
@@ -86,7 +81,7 @@ public abstract class llllIIllIIlIIlllllllIIlIIIIllllllllIIIIIlIlIlIIlllIlIIIIII
       float var8 = (param4 - 0.6f) / 0.4f;
       float var9 = this.a(var8) * 0.4f + 0.6f;
       float var10 = (1.0f - (float)java.lang.Math.pow((double)var8, 2.0)) * 15.0f;
-      float var11 = var8 < 0.4f ? var8 / 0.4f : 1.0f;
+      float var11 = var6 != null || var8 < 0.4F ? var8 / 0.4F : 1.0F;
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(param2, param3 + var10);
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var9, var9);
@@ -97,9 +92,13 @@ public abstract class llllIIllIIlIIlllllllIIlIIIIllllllllIIIIIlIlIlIIlllIlIIIIII
    }
 
    public final float a(float param1) {
+      int[] var2 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       float var3 = 1.70158F;
       float var4 = var3 + 1.0F;
-      if (!(param1 < 1.0F)) {
+      if (var2 != null) {
+         return param1 + 1.0F;
+      }
+      if (param1 >= 1.0F) {
          return 1.0F;
       }
       return 1.0F + var4 * (float)java.lang.Math.pow((double)(param1 - 1.0F), 3.0)
@@ -512,19 +511,29 @@ public abstract class llllIIllIIlIIlllllllIIlIIIIllllllllIIIIIlIlIlIIlllIlIIIIII
 
       return d[var2];
    }
-   // PX-FIX PhaseA-RESe: Kotlin default-args bridge transcribed from the jar (javap).
-   //   descriptor (LllllIIllIIlIIlllllllIIlIIIIllllllllIIIIIlIlIlIIlllIlIIIIIIllIlIlIIlIlIIlllIIIlllllIll;Lnet/minecraft/client/gui/GuiGraphicsExtractor;FFFLkotlin/jvm/functions/Function0;ILjava/lang/Object;)V
-   //   Deviation: the jar inlines the instance-method body; this bridge delegates to it.
    public static void a(llllIIllIIlIIlllllllIIlIIIIllllllllIIIIIlIlIlIIlllIlIIIIIIllIlIlIIlIlIIlllIIIlllllIll var0, GuiGraphicsExtractor var1, float var2, float var3, float var4,
          Function0<Unit> var5, int var6, Object var7) {
+      int[] var8 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       if (var7 != null) {
          throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: drawAnimatedElement");
-      } else {
+      }
+      if (var8 == null) {
          if ((var6 & 1) != 0) {
             var1 = null;
          }
-
-         var0.a(var1, var2, var3, var4, var5);
+         Intrinsics.checkNotNullParameter(var5, "drawCode");
       }
+
+      float var9 = (var4 - 0.6F) / 0.4F;
+      float var10 = var0.a(var9) * 0.4F + 0.6F;
+      float var11 = (1.0F - (float)Math.pow((double)var9, 2.0)) * 15.0F;
+      float var12 = var8 != null || var9 < 0.4F ? var9 / 0.4F : 1.0F;
+      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.g();
+      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var2, var3 + var11);
+      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var10, var10);
+      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(-var2, -var3);
+      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var12);
+      var5.invoke();
+      me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.h();
    }
 }

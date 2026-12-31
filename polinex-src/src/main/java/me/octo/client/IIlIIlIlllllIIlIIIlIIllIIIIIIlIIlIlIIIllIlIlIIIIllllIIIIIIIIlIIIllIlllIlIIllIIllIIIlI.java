@@ -553,9 +553,19 @@ while (true) {
       return b[var2];
    }
 
-  // PX-FIX synth restored from jar bytecode
-  // PX-FIX synth restored from jar bytecode: Kotlin default-argument bridge
-  public me.octo.client.IIlIIlIlllllIIlIIIlIIllIIIIIIlIIlIlIIIllIlIlIIIIllllIIIIIIIIlIIIllIlllIlIIllIIllIIIlI a(me.octo.client.IIlIIlIlllllIIlIIIlIIllIIIIIIlIIlIlIIIllIlIlIIIIllllIIIIIIIIlIIIllIlllIlIIllIIllIIIlI p0, java.lang.String p1, java.lang.Integer p2, me.octo.client.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll p3, int p4, java.lang.Object p5) {
-    return p0.a(p1, p2, p3);
-  }
+   public static me.octo.client.IIlIIlIlllllIIlIIIlIIllIIIIIIlIIlIlIIIllIlIlIIIIllllIIIIIIIIlIIIllIlllIlIIllIIllIIIlI a(me.octo.client.IIlIIlIlllllIIlIIIlIIllIIIIIIlIIlIlIIIllIlIlIIIIllllIIIIIIIIlIIIllIlllIlIIllIIllIIIlI p0, java.lang.String p1, java.lang.Integer p2, me.octo.client.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll p3, int p4, java.lang.Object p5) {
+      boolean defaults = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l() == null;
+      if (defaults) {
+         if ((p4 & 1) != 0) {
+            p1 = p0.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         }
+         if ((p4 & 2) != 0) {
+            p2 = p0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         }
+      }
+      if ((p4 & (defaults ? 4 : 1)) != 0) {
+         p3 = p0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+      }
+      return p0.a(p1, p2, p3);
+   }
 }

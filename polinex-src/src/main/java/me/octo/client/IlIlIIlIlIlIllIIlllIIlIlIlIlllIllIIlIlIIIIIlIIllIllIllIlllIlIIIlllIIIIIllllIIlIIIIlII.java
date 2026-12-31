@@ -141,7 +141,7 @@ public final class IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlI
             var10,
             IllIIIlIIIIllIIlIlIIIlllIIllllIllllllIlIlIlIIlllIlIlIllllIIlIlIIlIIIlIIIIlIIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                .a(),
-            0.0F);
+            0.0F, 32, null);
          if (var5 != null) {
             return;
          }
@@ -1007,7 +1007,6 @@ public final class IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlI
 
       @Override
       public boolean equals(@Nullable Object var1) {
-      Object var4 = null; // PX-FIX
          int[] var2 = IlIlIllIlIlllIllIlIIIIllIIIIIIIIlIlllllIlIlllIIIlIllIIIllIlIIlllllIllllIIllIllllIllII.f();
          Object var10000 = this;
          if (var2 == null) {
@@ -1028,43 +1027,14 @@ public final class IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlI
             var10000 = var1;
          }
 
-         label48: {
-            IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlIIIlllIIIIIllllIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var3 = (IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlIIIlllIIIIIllllIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var10000;
-            var4 = this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            int var10001 = var3.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            if (var2 == null) {
-               if (this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  != var3.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
-                  return false;
-               }
-
-               var4 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-               if (var2 != null) {
-                  break label48;
-               }
-
-               var10001 = var3.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-            }
-
-            if ((Boolean)var4 != ((var10001 == 0))) {
-               return false;
-            }
-
-            var4 = Intrinsics.areEqual(
-               this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
-               var3.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
-            );
+         IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlIIIlllIIIIIllllIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var3 = (IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlIIIlllIIIIIllllIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var10000;
+         if (this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl != var3.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
+            return false;
          }
-
-         if (var2 == null) {
-            if (((Boolean)(var4))) {
-               return false;
-            }
-
-            var4 = 1;
+         if (var2 == null && this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII != var3.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+            return false;
          }
-
-         return (boolean)var4;
+         return Intrinsics.areEqual(this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, var3.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl);
       }
 
       // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -1463,7 +1433,7 @@ public final class IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlI
       }
    
       // PX-FIX-ok: Kotlin $default bridge (synthetic; jar body translated 1:1)
-      public static final IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlIIIlllIIIIIllllIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlIIIlllIIIIIllllIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0, int var1, int var2, ByteBuffer var3, int var4, Object var5) {
+      public static IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlIIIlllIIIIIllllIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll a(IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlIIIlllIIIIIllllIIlIIIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0, int var1, int var2, ByteBuffer var3, int var4, Object var5) {
          int[] var6 = IlIlIllIlIlllIllIlIIIIllIIIIIIIIlIlllllIlIlllIIIlIllIIIllIlIIlllllIllllIIllIllllIllII.f();
          if ((var4 & 1) != 0) {
             if (var6 == null) {
@@ -1475,7 +1445,7 @@ public final class IlIlIIlIlIlIllIIlllIIlIlIlIlllIllIIlIlIIIIIlIIllIllIllIlllIlI
                var2 = var0.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
             }
          }
-         if ((var4 & 4) != 0) {
+         if ((var4 & (var6 == null ? 4 : 1)) != 0) {
             var3 = var0.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
          }
          return var0.a(var1, var2, var3);

@@ -12,19 +12,25 @@ public interface IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIl
       int var4
    );
 
-   @Deprecated
-   public static void a(@NotNull IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIllIIlIIIlIllIIllIIIlllI var0) {
-      var0.d();
+   // Only a null receiver uses the interface call, retaining the JVM diagnostic.
+   public static void a(IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIllIIlIIIlIllIIllIIIlllI var0) {
+      if (var0 == null) {
+         var0.d();
+         return;
+      }
+      llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl.a(var0);
    }
 
-   @Deprecated
-   public static void a(@NotNull IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIllIIlIIIlIllIIllIIIlllI var0, char var1, int var2) {
-      var0.a(var1, var2);
+   public static void a(IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIllIIlIIIlIllIIllIIIlllI var0, char var1, int var2) {
+      if (var0 == null) {
+         var0.a(var1, var2);
+         return;
+      }
+      llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl.a(var0, var1, var2);
    }
 
-   @Deprecated
    public static boolean a(
-      @NotNull IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIllIIlIIIlIllIIllIIIlllI var0,
+      IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIllIIlIIIlIllIIllIIIlllI var0,
       int var1,
       int var2,
       int var3,
@@ -32,18 +38,21 @@ public interface IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIl
       int var5,
       int var6
    ) {
-      return var0.a(var1, var2, var3, var4, var5, var6);
+      if (var0 == null) {
+         return var0.a(var1, var2, var3, var4, var5, var6);
+      }
+      return llIIIlIIlllIlIlllllIIIlIlIIIllIIIIllIlIIIIIIIIlIllIIlIIllIlIIlllIlIIlIlIIIIIlIlIlIlIl.a(var0, var1, var2, var3, var4, var5, var6);
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
       @Deprecated
       public static void a(@NotNull IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIllIIlIIIlIllIIllIIIlllI var0, char var1, int var2) {
-         var0.a(var1, var2);
+         IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIllIIlIIIlIllIIllIIIlllI.a(var0, var1, var2);
       }
 
       @Deprecated
       public static void a(@NotNull IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIllIIlIIIlIllIIllIIIlllI var0) {
-         var0.d();
+         IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIllIIlIIIlIllIIllIIIlllI.a(var0);
       }
 
       @Deprecated
@@ -56,7 +65,7 @@ public interface IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIl
          int var5,
          int var6
       ) {
-         return var0.a(var1, var2, var3, var4, var5, var6);
+         return IllIIlllIIIllIIIlIllIllIIIlIlIIIIIIlllIlIlIllIIllIlllIlIIlllIIllIIlIIIlIllIIllIIIlllI.a(var0, var1, var2, var3, var4, var5, var6);
       }
    }
 }

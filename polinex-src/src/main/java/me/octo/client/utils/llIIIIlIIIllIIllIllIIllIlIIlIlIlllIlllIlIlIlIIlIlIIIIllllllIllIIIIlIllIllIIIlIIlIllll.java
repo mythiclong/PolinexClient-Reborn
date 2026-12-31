@@ -1394,470 +1394,87 @@ public final class llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIl
       @JvmStatic
       @NotNull
       public final llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll a(@NotNull String param1) {
-      me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.v();
-      Intrinsics.checkNotNullParameter(param1, "hexColor");
-      String var2 = param1.replace("#", "");
-      switch (var2.length()) {
-         case 6: {
-            int var3 = Integer.parseInt(var2.substring(0, 2), CharsKt.checkRadix(16));
-            int var4 = Integer.parseInt(var2.substring(2, 4), CharsKt.checkRadix(16));
-            int var5 = Integer.parseInt(var2.substring(4, 6), CharsKt.checkRadix(16));
-            return new me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(var3, var4, var5);
+         String[] var2 = llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.v();
+         Intrinsics.checkNotNullParameter(param1, "hexColor");
+         // Kotlin replace$default uses mask 4, so ignoreCase is false.
+         String var3 = StringsKt.replace(param1, "#", "", false);
+         int var4 = var3.length();
+         if (var2 == null) {
+            if (var4 == 8) {
+               String alpha = var3.substring(0, 2);
+               Intrinsics.checkNotNullExpressionValue(alpha, "substring(...)");
+               int a = Integer.parseInt(alpha, CharsKt.checkRadix(16));
+               String red = var3.substring(2, 4);
+               Intrinsics.checkNotNullExpressionValue(red, "substring(...)");
+               int r = Integer.parseInt(red, CharsKt.checkRadix(16));
+               String green = var3.substring(4, 6);
+               Intrinsics.checkNotNullExpressionValue(green, "substring(...)");
+               int g = Integer.parseInt(green, CharsKt.checkRadix(16));
+               String blue = var3.substring(6, 8);
+               Intrinsics.checkNotNullExpressionValue(blue, "substring(...)");
+               int b = Integer.parseInt(blue, CharsKt.checkRadix(16));
+               return new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(r, g, b, a);
+            }
+            if (var4 != 6) {
+               throw new IllegalArgumentException("Invalid hex color format. Expected 6 or 8 characters.");
+            }
+            try {
+               String red = var3.substring(0, 2);
+               Intrinsics.checkNotNullExpressionValue(red, "substring(...)");
+               var4 = Integer.parseInt(red, CharsKt.checkRadix(16));
+            } catch (IllegalArgumentException ex) {
+               throw a(ex);
+            }
          }
-         case 8: {
-            int var6 = Integer.parseInt(var2.substring(0, 2), CharsKt.checkRadix(16));
-            int var7 = Integer.parseInt(var2.substring(2, 4), CharsKt.checkRadix(16));
-            int var8 = Integer.parseInt(var2.substring(4, 6), CharsKt.checkRadix(16));
-            int var9 = Integer.parseInt(var2.substring(6, 8), CharsKt.checkRadix(16));
-            return new me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(var7, var8, var9, var6);
-         }
-         default:
-            throw new IllegalArgumentException("Invalid hex color format. Expected 6 or 8 characters.");
-      }
-         // $VF: Couldn't be decompiled
-         // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-         // java.lang.RuntimeException: parsing failure!
-         //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-         //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-         //
-         // Bytecode:
-         // 000: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.v ()[Ljava/lang/String;
-         // 003: aload 1
-         // 004: sipush -29699
-         // 007: sipush 25661
-         // 00a: pop2
-         // 00b: ldc "hexColor"
-         // 00d: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-         // 010: aload 1
-         // 011: ldc "#"
-         // 013: ldc ""
-         // 015: bipush 0
-         // 016: bipush 4
-         // 017: aconst_null
-         // 018: invokestatic kotlin/text/StringsKt.replace$default (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)Ljava/lang/String;
-         // 01b: astore 3
-         // 01c: astore 2
-         // 01d: aload 3
-         // 01e: invokevirtual java/lang/String.length ()I
-         // 021: aload 2
-         // 022: ifnonnull 066
-         // 025: tableswitch 279 6 8 31 279 142
-         // 040: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 043: athrow
-         // 044: aload 3
-         // 045: bipush 0
-         // 046: bipush 2
-         // 047: invokevirtual java/lang/String.substring (II)Ljava/lang/String;
-         // 04a: dup
-         // 04b: sipush -29704
-         // 04e: sipush 11685
-         // 051: pop2
-         // 052: ldc "substring(...)"
-         // 054: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-         // 057: bipush 16
-         // 059: invokestatic kotlin/text/CharsKt.checkRadix (I)I
-         // 05c: invokestatic java/lang/Integer.parseInt (Ljava/lang/String;I)I
-         // 05f: goto 066
-         // 062: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 065: athrow
-         // 066: istore 4
-         // 068: aload 3
-         // 069: bipush 2
-         // 06a: bipush 4
-         // 06b: invokevirtual java/lang/String.substring (II)Ljava/lang/String;
-         // 06e: dup
-         // 06f: sipush -29698
-         // 072: sipush -16058
-         // 075: pop2
-         // 076: ldc "substring(...)"
-         // 078: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-         // 07b: bipush 16
-         // 07d: invokestatic kotlin/text/CharsKt.checkRadix (I)I
-         // 080: invokestatic java/lang/Integer.parseInt (Ljava/lang/String;I)I
-         // 083: istore 5
-         // 085: aload 3
-         // 086: bipush 4
-         // 087: bipush 6
-         // 089: invokevirtual java/lang/String.substring (II)Ljava/lang/String;
-         // 08c: dup
-         // 08d: sipush -29698
-         // 090: sipush -16058
-         // 093: pop2
-         // 094: ldc "substring(...)"
-         // 096: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-         // 099: bipush 16
-         // 09b: invokestatic kotlin/text/CharsKt.checkRadix (I)I
-         // 09e: invokestatic java/lang/Integer.parseInt (Ljava/lang/String;I)I
-         // 0a1: istore 6
-         // 0a3: new me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll
-         // 0a6: dup
-         // 0a7: iload 4
-         // 0a9: iload 5
-         // 0ab: iload 6
-         // 0ad: invokespecial me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.<init> (III)V
-         // 0b0: goto 14d
-         // 0b3: aload 3
-         // 0b4: bipush 0
-         // 0b5: bipush 2
-         // 0b6: invokevirtual java/lang/String.substring (II)Ljava/lang/String;
-         // 0b9: dup
-         // 0ba: sipush -29698
-         // 0bd: sipush -16058
-         // 0c0: pop2
-         // 0c1: ldc "substring(...)"
-         // 0c3: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-         // 0c6: bipush 16
-         // 0c8: invokestatic kotlin/text/CharsKt.checkRadix (I)I
-         // 0cb: invokestatic java/lang/Integer.parseInt (Ljava/lang/String;I)I
-         // 0ce: istore 4
-         // 0d0: aload 3
-         // 0d1: bipush 2
-         // 0d2: bipush 4
-         // 0d3: invokevirtual java/lang/String.substring (II)Ljava/lang/String;
-         // 0d6: dup
-         // 0d7: sipush -29698
-         // 0da: sipush -16058
-         // 0dd: pop2
-         // 0de: ldc "substring(...)"
-         // 0e0: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-         // 0e3: bipush 16
-         // 0e5: invokestatic kotlin/text/CharsKt.checkRadix (I)I
-         // 0e8: invokestatic java/lang/Integer.parseInt (Ljava/lang/String;I)I
-         // 0eb: istore 5
-         // 0ed: aload 3
-         // 0ee: bipush 4
-         // 0ef: bipush 6
-         // 0f1: invokevirtual java/lang/String.substring (II)Ljava/lang/String;
-         // 0f4: dup
-         // 0f5: sipush -29698
-         // 0f8: sipush -16058
-         // 0fb: pop2
-         // 0fc: ldc "substring(...)"
-         // 0fe: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-         // 101: bipush 16
-         // 103: invokestatic kotlin/text/CharsKt.checkRadix (I)I
-         // 106: invokestatic java/lang/Integer.parseInt (Ljava/lang/String;I)I
-         // 109: istore 6
-         // 10b: aload 3
-         // 10c: bipush 6
-         // 10e: bipush 8
-         // 110: invokevirtual java/lang/String.substring (II)Ljava/lang/String;
-         // 113: dup
-         // 114: sipush -29698
-         // 117: sipush -16058
-         // 11a: pop2
-         // 11b: ldc "substring(...)"
-         // 11d: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-         // 120: bipush 16
-         // 122: invokestatic kotlin/text/CharsKt.checkRadix (I)I
-         // 125: invokestatic java/lang/Integer.parseInt (Ljava/lang/String;I)I
-         // 128: istore 7
-         // 12a: new me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll
-         // 12d: dup
-         // 12e: iload 5
-         // 130: iload 6
-         // 132: iload 7
-         // 134: iload 4
-         // 136: invokespecial me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.<init> (IIII)V
-         // 139: goto 14d
-         // 13c: new java/lang/IllegalArgumentException
-         // 13f: dup
-         // 140: sipush -29701
-         // 143: sipush 13518
-         // 146: pop2
-         // 147: ldc "Invalid hex color format. Expected 6 or 8 characters."
-         // 149: invokespecial java/lang/IllegalArgumentException.<init> (Ljava/lang/String;)V
-         // 14c: athrow
-         // 14d: areturn
+         // At pc 34 the non-null branch carries length, not a parsed octet, into slot 4.
+         String green = var3.substring(2, 4);
+         Intrinsics.checkNotNullExpressionValue(green, "substring(...)");
+         int var5 = Integer.parseInt(green, CharsKt.checkRadix(16));
+         String blue = var3.substring(4, 6);
+         Intrinsics.checkNotNullExpressionValue(blue, "substring(...)");
+         int var6 = Integer.parseInt(blue, CharsKt.checkRadix(16));
+         return new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(var4, var5, var6);
       }
 
       @JvmStatic
       @Nullable
       public final llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll a(float param1, float param2, float param3) {
-      String[] var4 = v();
-      float var5 = param1 / 60.0F;
-      float var6 = param3 * param2;
-      float var7 = var6 * (1.0F - Math.abs(var5 % 2.0F - 1.0F));
-      org.joml.Vector3f var8;
-      if (var5 >= 0.0F && var5 <= 1.0F) {
-         var8 = new org.joml.Vector3f(var6, var7, 0.0F);
-      } else if (var5 >= 1.0F && var5 <= 2.0F) {
-         var8 = new org.joml.Vector3f(var7, var6, 0.0F);
-      } else if (var5 >= 2.0F && var5 <= 3.0F) {
-         var8 = new org.joml.Vector3f(0.0F, var6, var7);
-      } else if (var5 >= 3.0F && var5 <= 4.0F) {
-         var8 = new org.joml.Vector3f(0.0F, var7, var6);
-      } else if (var5 >= 4.0F && var5 <= 5.0F) {
-         var8 = new org.joml.Vector3f(var7, 0.0F, var6);
-      } else if (var5 >= 5.0F && var5 <= 6.0F) {
-         var8 = new org.joml.Vector3f(var6, 0.0F, var7);
-      } else {
-         var8 = null;
-      }
-      if (var8 == null) {
-         return null;
-      }
-      boolean var10 = false;
-      float var11 = param3 - var6;
-      return new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(
-         (int)(255.0F * (var8.x + var11)),
-         (int)(255.0F * (var8.y + var11)),
-         (int)(255.0F * (var8.z + var11))
-      );
-         // $VF: Couldn't be decompiled
-         // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-         // java.lang.RuntimeException: parsing failure!
-         //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-         //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-         //
-         // Bytecode:
-         // 000: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.v ()[Ljava/lang/String;
-         // 003: fload 1
-         // 004: bipush 60
-         // 006: i2f
-         // 007: fdiv
-         // 008: fstore 5
-         // 00a: fload 3
-         // 00b: fload 2
-         // 00c: fmul
-         // 00d: fstore 6
-         // 00f: astore 4
-         // 011: fload 6
-         // 013: bipush 1
-         // 014: i2f
-         // 015: fload 5
-         // 017: bipush 2
-         // 018: i2f
-         // 019: frem
-         // 01a: bipush 1
-         // 01b: i2f
-         // 01c: fsub
-         // 01d: invokestatic java/lang/Math.abs (F)F
-         // 020: fsub
-         // 021: fmul
-         // 022: fstore 7
-         // 024: nop
-         // 025: fload 5
-         // 027: fconst_0
-         // 028: fcmpl
-         // 029: aload 4
-         // 02b: ifnonnull 069
-         // 02e: iflt 065
-         // 031: goto 038
-         // 034: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 037: athrow
-         // 038: fload 5
-         // 03a: fconst_1
-         // 03b: fcmpg
-         // 03c: aload 4
-         // 03e: ifnonnull 069
-         // 041: goto 048
-         // 044: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 047: athrow
-         // 048: ifgt 065
-         // 04b: goto 052
-         // 04e: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 051: athrow
-         // 052: new org/joml/Vector3f
-         // 055: dup
-         // 056: fload 6
-         // 058: fload 7
-         // 05a: fconst_0
-         // 05b: invokespecial org/joml/Vector3f.<init> (FFF)V
-         // 05e: goto 1a1
-         // 061: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 064: athrow
-         // 065: fload 5
-         // 067: fconst_1
-         // 068: fcmpl
-         // 069: aload 4
-         // 06b: ifnonnull 0a9
-         // 06e: iflt 0a5
-         // 071: goto 078
-         // 074: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 077: athrow
-         // 078: fload 5
-         // 07a: fconst_2
-         // 07b: fcmpg
-         // 07c: aload 4
-         // 07e: ifnonnull 0a9
-         // 081: goto 088
-         // 084: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 087: athrow
-         // 088: ifgt 0a5
-         // 08b: goto 092
-         // 08e: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 091: athrow
-         // 092: new org/joml/Vector3f
-         // 095: dup
-         // 096: fload 7
-         // 098: fload 6
-         // 09a: fconst_0
-         // 09b: invokespecial org/joml/Vector3f.<init> (FFF)V
-         // 09e: goto 1a1
-         // 0a1: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0a4: athrow
-         // 0a5: fload 5
-         // 0a7: fconst_2
-         // 0a8: fcmpl
-         // 0a9: aload 4
-         // 0ab: ifnonnull 0eb
-         // 0ae: iflt 0e6
-         // 0b1: goto 0b8
-         // 0b4: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0b7: athrow
-         // 0b8: fload 5
-         // 0ba: ldc 3.0
-         // 0bc: fcmpg
-         // 0bd: aload 4
-         // 0bf: ifnonnull 0eb
-         // 0c2: goto 0c9
-         // 0c5: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0c8: athrow
-         // 0c9: ifgt 0e6
-         // 0cc: goto 0d3
-         // 0cf: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0d2: athrow
-         // 0d3: new org/joml/Vector3f
-         // 0d6: dup
-         // 0d7: fconst_0
-         // 0d8: fload 6
-         // 0da: fload 7
-         // 0dc: invokespecial org/joml/Vector3f.<init> (FFF)V
-         // 0df: goto 1a1
-         // 0e2: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0e5: athrow
-         // 0e6: fload 5
-         // 0e8: ldc 3.0
-         // 0ea: fcmpl
-         // 0eb: aload 4
-         // 0ed: ifnonnull 12d
-         // 0f0: iflt 128
-         // 0f3: goto 0fa
-         // 0f6: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 0f9: athrow
-         // 0fa: fload 5
-         // 0fc: ldc 4.0
-         // 0fe: fcmpg
-         // 0ff: aload 4
-         // 101: ifnonnull 12d
-         // 104: goto 10b
-         // 107: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 10a: athrow
-         // 10b: ifgt 128
-         // 10e: goto 115
-         // 111: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 114: athrow
-         // 115: new org/joml/Vector3f
-         // 118: dup
-         // 119: fconst_0
-         // 11a: fload 7
-         // 11c: fload 6
-         // 11e: invokespecial org/joml/Vector3f.<init> (FFF)V
-         // 121: goto 1a1
-         // 124: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 127: athrow
-         // 128: fload 5
-         // 12a: ldc 4.0
-         // 12c: fcmpl
-         // 12d: aload 4
-         // 12f: ifnonnull 16f
-         // 132: iflt 16a
-         // 135: goto 13c
-         // 138: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 13b: athrow
-         // 13c: fload 5
-         // 13e: ldc 5.0
-         // 140: fcmpg
-         // 141: aload 4
-         // 143: ifnonnull 16f
-         // 146: goto 14d
-         // 149: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 14c: athrow
-         // 14d: ifgt 16a
-         // 150: goto 157
-         // 153: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 156: athrow
-         // 157: new org/joml/Vector3f
-         // 15a: dup
-         // 15b: fload 7
-         // 15d: fconst_0
-         // 15e: fload 6
-         // 160: invokespecial org/joml/Vector3f.<init> (FFF)V
-         // 163: goto 1a1
-         // 166: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 169: athrow
-         // 16a: fload 5
-         // 16c: ldc 5.0
-         // 16e: fcmpl
-         // 16f: aload 4
-         // 171: ifnonnull 18a
-         // 174: iflt 1a0
-         // 177: goto 17e
-         // 17a: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 17d: athrow
-         // 17e: fload 5
-         // 180: ldc 6.0
-         // 182: fcmpg
-         // 183: goto 18a
-         // 186: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 189: athrow
-         // 18a: ifgt 1a0
-         // 18d: new org/joml/Vector3f
-         // 190: dup
-         // 191: fload 6
-         // 193: fconst_0
-         // 194: fload 7
-         // 196: invokespecial org/joml/Vector3f.<init> (FFF)V
-         // 199: goto 1a1
-         // 19c: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 19f: athrow
-         // 1a0: aconst_null
-         // 1a1: astore 8
-         // 1a3: aload 4
-         // 1a5: ifnonnull 1f0
-         // 1a8: aload 8
-         // 1aa: dup
-         // 1ab: ifnull 1ef
-         // 1ae: goto 1b5
-         // 1b1: invokestatic me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a (Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;
-         // 1b4: athrow
-         // 1b5: astore 9
-         // 1b7: bipush 0
-         // 1b8: istore 10
-         // 1ba: fload 3
-         // 1bb: fload 6
-         // 1bd: fsub
-         // 1be: fstore 11
-         // 1c0: new me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll
-         // 1c3: dup
-         // 1c4: ldc 255.0
-         // 1c6: aload 9
-         // 1c8: getfield org/joml/Vector3f.x F
-         // 1cb: fload 11
-         // 1cd: fadd
-         // 1ce: fmul
-         // 1cf: f2i
-         // 1d0: ldc 255.0
-         // 1d2: aload 9
-         // 1d4: getfield org/joml/Vector3f.y F
-         // 1d7: fload 11
-         // 1d9: fadd
-         // 1da: fmul
-         // 1db: f2i
-         // 1dc: ldc 255.0
-         // 1de: aload 9
-         // 1e0: getfield org/joml/Vector3f.z F
-         // 1e3: fload 11
-         // 1e5: fadd
-         // 1e6: fmul
-         // 1e7: f2i
-         // 1e8: invokespecial me/octo/client/utils/llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.<init> (III)V
-         // 1eb: nop
-         // 1ec: goto 1f1
-         // 1ef: pop
-         // 1f0: aconst_null
-         // 1f1: areturn
+         String[] var4 = llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.v();
+         float var5 = param1 / 60.0F;
+         float var6 = param3 * param2;
+         float var7 = var6 * (1.0F - Math.abs(var5 % 2.0F - 1.0F));
+         org.joml.Vector3f var8;
+         try {
+            if (var4 != null) {
+               // The first fcmpl survives to pc 394, including its -1 result for NaN.
+               var8 = var5 > 0.0F ? null : new org.joml.Vector3f(var6, 0.0F, var7);
+            } else if (var5 >= 0.0F && var5 <= 1.0F) {
+               var8 = new org.joml.Vector3f(var6, var7, 0.0F);
+            } else if (var5 >= 1.0F && var5 <= 2.0F) {
+               var8 = new org.joml.Vector3f(var7, var6, 0.0F);
+            } else if (var5 >= 2.0F && var5 <= 3.0F) {
+               var8 = new org.joml.Vector3f(0.0F, var6, var7);
+            } else if (var5 >= 3.0F && var5 <= 4.0F) {
+               var8 = new org.joml.Vector3f(0.0F, var7, var6);
+            } else if (var5 >= 4.0F && var5 <= 5.0F) {
+               var8 = new org.joml.Vector3f(var7, 0.0F, var6);
+            } else if (var5 >= 5.0F && var5 <= 6.0F) {
+               var8 = new org.joml.Vector3f(var6, 0.0F, var7);
+            } else {
+               var8 = null;
+            }
+         } catch (IllegalArgumentException ex) {
+            throw a(ex);
+         }
+         if (var4 != null || var8 == null) {
+            return null;
+         }
+         float var11 = param3 - var6;
+         return new llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(
+            (int)(255.0F * (var8.x + var11)),
+            (int)(255.0F * (var8.y + var11)),
+            (int)(255.0F * (var8.z + var11))
+         );
       }
 
       @JvmStatic
@@ -1905,12 +1522,16 @@ public final class llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIl
       }
 
       private final float b(LivingEntity param1) {
+         String[] var2 = llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.v();
          float var3 = param1.getHealth();
          float var4 = param1.getMaxHealth();
-         if (!(var4 > 0.0F)) {
-            return 0.0F;
+         if (var2 == null) {
+            if (!(var4 > 0.0F)) {
+               return 0.0F;
+            }
+            var4 = var3 / var4;
          }
-         return kotlin.ranges.RangesKt.coerceIn(var3 / var4, 0.0F, 1.0F);
+         return RangesKt.coerceIn(var4, 0.0F, 1.0F);
       }
 
       private static IllegalArgumentException a(IllegalArgumentException var0) {

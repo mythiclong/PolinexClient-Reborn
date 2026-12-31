@@ -71,7 +71,7 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
 
    private static final Unit a(
       String var0,
-      IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid var1
+      IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var1
    ) {
       String var6;
       label32: {
@@ -109,7 +109,7 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
 
                   var9 = var6;
                   var6 = var5;
-                  if (var6 != null) {
+                  if (var9 != null) {
                      break label31;
                   }
                }
@@ -157,7 +157,7 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
 
    private static final Unit b(
       String var0,
-      IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.PXEvMid var1
+      IIllllIIIIlIIIIlllIIIlllIlIlIIllllllIllIlIllIlIIlIIlIIIIlIllIIlIlIlIIIIIIIlIlllIllIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var1
    ) {
       String var6;
       label32: {
@@ -195,7 +195,7 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
 
                   var9 = var6;
                   var6 = var5;
-                  if (var6 != null) {
+                  if (var9 != null) {
                      break label31;
                   }
                }
@@ -245,7 +245,7 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
       short var10001 = 32142;
       short var10002 = -19396;
       Intrinsics.checkNotNullParameter(var0, "context");
-      String[] var10000 = IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.c();
+      String[] var1 = IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.c();
       llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII var3 = var0;
       var10001 = 32160;
       var10002 = 16838;
@@ -255,7 +255,7 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
       boolean var7 = false;
       int var8 = 0;
       Iterator var9 = var6.iterator();
-      String[] var1 = var10000;
+      String var10000;
 
       label187: {
          while (var9.hasNext()) {
@@ -275,12 +275,8 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
                int var13 = var44;
                boolean var14 = false;
                if (var1 != null && Intrinsics.areEqual(var12.a(), var4) && var13 < var3.b().length) {
-                  var10000 = (String[])var3.b()[var13];
-                  if (!((Object)var10000 instanceof String)) {
-                     var10000 = null;
-                  }
-
-                  var10000 = (String[])(Object)(String)(Object)var10000;
+                  Object value = var3.b()[var13];
+                  var10000 = value instanceof String ? (String)value : null;
                   break label187;
                }
 
@@ -294,7 +290,7 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
          var10000 = null;
       }
 
-      String var2 = String.valueOf(var10000);
+      String var2 = var10000;
       short var47 = 32163;
       llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII var18 = var0;
       var10001 = -29594;
@@ -321,12 +317,8 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
                int var40 = var49;
                boolean var15 = false;
                if (var1 != null && Intrinsics.areEqual(var38.a(), var20) && var40 < var18.b().length) {
-                  var10000 = (String[])var18.b()[var40];
-                  if (!((Object)var10000 instanceof String)) {
-                     var10000 = null;
-                  }
-
-                  var10000 = (String[])(Object)(String)(Object)var10000;
+                  Object value = var18.b()[var40];
+                  var10000 = value instanceof String ? (String)value : null;
                   break label170;
                }
 
@@ -340,7 +332,7 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
          var10000 = null;
       }
 
-      String var17 = String.valueOf(var10000);
+      String var17 = var10000;
       short var52 = 32181;
       llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII var21 = var0;
       var10001 = 23778;
@@ -367,12 +359,8 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
                int var42 = var54;
                boolean var16 = false;
                if (var1 != null && Intrinsics.areEqual(var41.a(), var24) && var42 < var21.b().length) {
-                  var10000 = (String[])var21.b()[var42];
-                  if (!((Object)var10000 instanceof String)) {
-                     var10000 = null;
-                  }
-
-                  var10000 = (String[])(Object)(String)(Object)var10000;
+                  Object value = var21.b()[var42];
+                  var10000 = value instanceof String ? (String)value : null;
                   break label153;
                }
 
@@ -386,12 +374,12 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
          var10000 = null;
       }
 
-      var4 = String.valueOf(var10000);
-      var10000 = ((String[])(Object)(var2));
+      var4 = var10000;
+      var10000 = var2;
       label124:
       if (var1 != null) {
          if (var2 != null) {
-            var10000 = ((String[])(Object)(var17));
+            var10000 = var17;
             if (var1 == null) {
                break label124;
             }
@@ -461,7 +449,7 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
                         return Unit.INSTANCE;
                      }
 
-                     var10000 = ((String[])(Object)(var25));
+                     var10000 = var25;
                      if (var1 == null) {
                         break label196;
                      }
@@ -489,20 +477,20 @@ public final class IlllIlllllIIIlIIllIIIlIlIIlIIIlIlIIIlIllIIIIllllIIIIlIllIllll
                   var10002 = -25197;
                   var10002 = 32175;
                   var10003 = -30349;
-                  var10000 = ((String[])(Object)("Unknown mode '<red>" + var17 + "</red>' (use <yellow>recipe</yellow> or <yellow>auction</yellow>)"));
+                  var10000 = "Unknown mode '<red>" + var17 + "</red>' (use <yellow>recipe</yellow> or <yellow>auction</yellow>)";
                }
 
-               me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h(String.valueOf(var10000));
+               me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h(var10000);
                return Unit.INSTANCE;
             }
          }
 
          short var64 = 32168;
          var10001 = -28625;
-         var10000 = ((String[])(Object)("Usage: <yellow>/museum fetch recipe <item></yellow> or <yellow>/museum fetch auction <item></yellow>"));
+         var10000 = "Usage: <yellow>/museum fetch recipe <item></yellow> or <yellow>/museum fetch auction <item></yellow>";
       }
 
-      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h(String.valueOf(var10000));
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.h(var10000);
       return Unit.INSTANCE;
    }
 

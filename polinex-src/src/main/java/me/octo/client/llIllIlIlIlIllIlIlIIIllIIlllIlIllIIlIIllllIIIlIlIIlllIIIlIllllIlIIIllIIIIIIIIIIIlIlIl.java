@@ -242,7 +242,7 @@ public class llIllIlIlIlIllIlIlIIIllIIlllIlIllIIlIIllllIIIlIlIIlllIIIlIllllIlIII
       Intrinsics.checkNotNullParameter(var1, "data");
       var10001 = 23842;
       var10002 = -26251;
-      var1.a("name", this.aj());
+      var1.a("name", (Object)this.aj());
       var10001 = 23847;
       var10002 = -20924;
       var1.a("toggled", Boolean.valueOf(this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII));

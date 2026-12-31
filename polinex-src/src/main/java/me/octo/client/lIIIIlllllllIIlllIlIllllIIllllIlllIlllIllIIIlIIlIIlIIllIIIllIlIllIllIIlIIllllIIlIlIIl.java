@@ -530,6 +530,23 @@ public final class lIIIIlllllllIIlllIlIllllIIllllIlllIlllIllIIIlIIlIIlIIllIIIllI
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
+      public static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI {
+         public static int[] IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+
+         static {
+            int[] var0 = new int[InteractionHand.values().length];
+            try {
+               var0[InteractionHand.MAIN_HAND.ordinal()] = 1;
+            } catch (NoSuchFieldError ignored) {
+            }
+            try {
+               var0[InteractionHand.OFF_HAND.ordinal()] = 2;
+            } catch (NoSuchFieldError ignored) {
+            }
+            IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = var0;
+         }
+      }
+
         // PX-FIX varargs-ctor: entry args lost by obfuscator
         public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
         }
@@ -680,17 +697,47 @@ public final class lIIIIlllllllIIlllIlIllllIIllllIlllIlllIllIIIlIIlIIlIIllIIIllI
 
       @JvmStatic
       public final float a(@NotNull InteractionHand param1, float param2) {
-String var3 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l(); Intrinsics.checkNotNullParameter(param1, "hand"); float var4;
-switch (param1.ordinal()) { case 0: var4 = lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d().n(); break; case 1: var4 = lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e().n(); break; default: throw new NoWhenBranchMatchedException(); }
-if (var3 != null || var4 > 0.0F) { return var4; } return param2;
+         String var3 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
+         Intrinsics.checkNotNullParameter(param1, "hand");
+         boolean var4 = lIIIIlllllllIIlllIlIllllIIllllIlllIlllIllIIIlIIlIIlIIllIIIllIlIllIllIIlIIllllIIlIlIIl.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.aA();
+         int var5;
+         if (var3 != null) {
+            var5 = var4 ? 1 : 0;
+         } else {
+            if (!var4) {
+               return param2;
+            }
+            var5 = lIIIIlllllllIIlllIlIllllIIllllIlllIlllIllIIIlIIlIIlIIllIIIllIlIllIllIIlIIllllIIlIlIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[param1.ordinal()];
+         }
+         float var6 = switch (var5) {
+            case 1 -> lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d().n();
+            case 2 -> lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.e().n();
+            default -> throw new NoWhenBranchMatchedException();
+         };
+         return var3 != null || var6 > 0.0F ? var6 : param2;
       }
 
       @JvmStatic
       @NotNull
       public final InteractionHand a(@NotNull InteractionHand param1) {
-String var2 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l(); Intrinsics.checkNotNullParameter(param1, "hand");
-if (var2 != null) { int var3 = lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a().x(); switch (var3) { case 1: return var2 != null ? param1 : (param1 == InteractionHand.MAIN_HAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND); case 2: return InteractionHand.MAIN_HAND; case 3: return InteractionHand.OFF_HAND; default: return param1; } }
-return param1;
+         String var2 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
+         Intrinsics.checkNotNullParameter(param1, "hand");
+         boolean var3 = lIIIIlllllllIIlllIlIllllIIllllIlllIlllIllIIIlIIlIIlIIllIIIllIlIllIllIIlIIllllIIlIlIIl.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.aA();
+         int var4;
+         if (var2 != null) {
+            var4 = var3 ? 1 : 0;
+         } else {
+            if (!var3) {
+               return param1;
+            }
+            var4 = lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a().x();
+         }
+         return switch (var4) {
+            case 1 -> var2 != null ? param1 : (param1 == InteractionHand.MAIN_HAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND);
+            case 2 -> InteractionHand.MAIN_HAND;
+            case 3 -> InteractionHand.OFF_HAND;
+            default -> param1;
+         };
       }
 
       @JvmStatic
@@ -702,18 +749,41 @@ return var2 ? lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllll
 
       @JvmStatic
       public final boolean b() {
-return lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c().ae();
+         String var1 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
+         boolean var2 = lIIIIlllllllIIlllIlIllllIIllllIlllIlllIllIIIlIIlIIlIIllIIIllIlIllIllIIlIIllllIIlIlIIl.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.aA();
+         if (var1 != null) {
+            return var2;
+         }
+         if (!var2 || !lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c().ae()) {
+            return false;
+         }
+         int var3 = lIIIIlllllllIIlllIlIllllIIllllIlllIlllIllIIIlIIlIIlIIllIIIllIlIllIllIIlIIllllIIlIlIIl.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.ag();
+         return var3 >= 0 && var3 < 2;
       }
 
       @JvmStatic
       @Nullable
       public final Integer c() {
-int var1 = lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b().M(); return var1 == 6 ? null : Integer.valueOf(RangesKt.coerceAtLeast(var1, 1));
+         String var1 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
+         boolean var2 = lIIIIlllllllIIlllIlIllllIIllllIlllIlllIllIIIlIIlIIlIIllIIIllIlIllIllIIlIIllllIIlIlIIl.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.aA();
+         if (var1 != null) {
+            return Integer.valueOf(RangesKt.coerceAtLeast(var2 ? 1 : 0, 6));
+         }
+         if (!var2) {
+            return null;
+         }
+         int var3 = lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b().M();
+         return var3 == 6 ? null : Integer.valueOf(RangesKt.coerceAtLeast(var3, 1));
       }
 
       @JvmStatic
       public final boolean d() {
-return lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.f().ae();
+         String var1 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
+         boolean var2 = lIIIIlllllllIIlllIlIllllIIllllIlllIlllIllIIIlIIlIIlIIllIIIllIlIllIllIIlIIllllIIlIlIIl.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.aA();
+         if (var1 != null) {
+            return var2;
+         }
+         return var2 && !lIlllIllIllllllIIlIIlllIllllIIlIIlllIlllIlIIIllllIlIIIIlIlIIIIllllIIIIIIlIIlIllIIIIlI.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.f().ae();
       }
 
       private static NoWhenBranchMatchedException a(NoWhenBranchMatchedException var0) {

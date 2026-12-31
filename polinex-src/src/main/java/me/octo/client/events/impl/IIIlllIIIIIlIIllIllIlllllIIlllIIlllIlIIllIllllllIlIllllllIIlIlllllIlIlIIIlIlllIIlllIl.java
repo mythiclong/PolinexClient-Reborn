@@ -6,11 +6,6 @@ import org.jetbrains.annotations.Nullable;
 
 public final class IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl
    extends me.octo.client.events.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl(Object... px) {
-           this((PoseStack)null, 0.0F, 0.0F, (Camera)null, 0.0, 0.0, 0.0); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    @Nullable
    private final PoseStack IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
    private final float IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
@@ -72,7 +67,21 @@ public final class IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlI
    public IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl() {
       this(null, 0.0F, 0.0F, null, 0.0, 0.0, 0.0, 127, null);
    }
-      public IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl(com.mojang.blaze3d.vertex.PoseStack p0, float p1, float p2, net.minecraft.client.Camera p3, double p4, double p5, double p6, int mask, kotlin.jvm.internal.DefaultConstructorMarker marker) {
-         this((mask & 1) != 0 ? null : p0);
+
+   public IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl(com.mojang.blaze3d.vertex.PoseStack p0, float p1, float p2, net.minecraft.client.Camera p3, double p4, double p5, double p6, int mask, kotlin.jvm.internal.DefaultConstructorMarker marker) {
+      var previous = llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII.k();
+      if ((mask & 1) != 0) { p0 = null; }
+      if ((mask & 2) != 0) { p1 = 0.0F; }
+      if ((mask & 4) != 0) { p2 = 0.0F; }
+      if ((mask & 8) != 0) { p3 = null; }
+      if ((mask & 16) != 0) { p4 = 0.0; }
+      if ((mask & 32) != 0) { p5 = 0.0; }
+      if ((mask & 64) != 0) { p6 = 0.0; }
+      this(p0, p1, p2, p3, p4, p5, p6);
+      if (previous == null) {
+         me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(
+            new me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[1]
+         );
       }
+   }
 }

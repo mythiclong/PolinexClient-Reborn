@@ -20,7 +20,7 @@
  */
 package me.octo.client;
 
-import java.lang.invoke.LambdaMetafactory;
+
 import java.nio.file.Files;
 import java.nio.file.LinkOption;
 import java.nio.file.Path;
@@ -50,14 +50,6 @@ import org.jetbrains.annotations.Nullable;
 
 public class IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl
 extends lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIllIIllIIlIllII<IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> {
-
-
-
-
-   public static me.octo.client.PXDyn var5 = null; // PX-FIX missing field v2
-   
-   public static me.octo.client.PXDyn var7_7 = null; // PX-FIX missing field v2
-   
 
     @NotNull
     public static llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl;
@@ -96,62 +88,87 @@ extends lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIl
     }
 
     static /* synthetic */ Object a(IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl illIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl, Continuation<? super Map<String, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>> continuation) {
-        return BuildersKt.withContext((CoroutineContext)((CoroutineContext)Dispatchers.getIO()), (Function2)((Function2)new Function2<CoroutineScope, Continuation<? super LinkedHashMap<String, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>>, Object>(){
-   public Object invoke(CoroutineScope p0, Continuation<? super LinkedHashMap<String,IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>> p1) { return null; } // PX-FIX abs
+        return BuildersKt.withContext(Dispatchers.getIO(), new IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(null), continuation);
+    }
 
-   public static me.octo.client.PXDyn var5 = null; // PX-FIX missing field v2
-   
-            int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            private static String[] a;
-            private static String[] b;
+    static final class IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll extends kotlin.coroutines.jvm.internal.SuspendLambda
+            implements Function2<Object, Object, Object> {
+        int IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+        private static String[] a;
+        private static String[] b;
 
-            /*
-             * Exception decompiling
-             */
-            public final Object invokeSuspend(Object var1_1) {
-                /*
-                 * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-                 * 
-                 * org.benf.cfr.reader.util.ConfusedCFRException: Extractable last case doesn't follow previous, and can't clone.
-                 *     at org.benf.cfr.reader.bytecode.analysis.opgraph.op3rewriters.SwitchReplacer.examineSwitchContiguity(SwitchReplacer.java:611)
-                 *     at org.benf.cfr.reader.bytecode.analysis.opgraph.op3rewriters.SwitchReplacer.replaceRawSwitches(SwitchReplacer.java:94)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:517)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-                 *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-                 *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-                 *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseInnerClassesPass1(ClassFile.java:923)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1035)
-                 *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-                 *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-                 *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-                 *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-                 *     at org.benf.cfr.reader.Main.main(Main.java:54)
-                 */
-                throw new IllegalStateException("Decompilation failed");
+        IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(Continuation<?> completion) {
+            super(2, (Continuation<Object>)completion);
+        }
+
+        @Override
+        public final Object invokeSuspend(Object result) {
+            String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+            kotlin.coroutines.intrinsics.IntrinsicsKt.getCOROUTINE_SUSPENDED();
+            if (guard == null && this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl != 0) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
-
-            public final Continuation<Unit> create(Object object, Continuation<?> continuation) {
-                return (Continuation)null /* PX-FIX */;
+            kotlin.ResultKt.throwOnFailure(guard == null ? result : this);
+            LinkedHashMap<String, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> items = new LinkedHashMap<>();
+            Path directory = IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.a();
+            if (guard == null) {
+                if (!Files.exists(directory)) {
+                    return items;
+                }
+                directory = IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl.a();
             }
-
-            public final Object a(CoroutineScope coroutineScope, Continuation<? super LinkedHashMap<String, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>> continuation) {
-                return this.invokeSuspend(Unit.INSTANCE); // PX-FIX suspend-invoke
+            try {
+                java.nio.file.DirectoryStream<Path> stream = Files.newDirectoryStream(directory);
+                Throwable failure = null;
+                try {
+                    Intrinsics.checkNotNull(stream);
+                    for (Path file : stream) {
+                        Intrinsics.checkNotNull(file);
+                        String extension = kotlin.io.path.PathsKt.getExtension(file).toLowerCase(java.util.Locale.ROOT);
+                        Intrinsics.checkNotNullExpressionValue(extension, "toLowerCase(...)");
+                        if (guard != null) {
+                            break;
+                        }
+                        if (IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl.U().contains(extension) && Files.size(file) != 0L) {
+                            String name = kotlin.io.path.PathsKt.getName(file);
+                            items.put(name, new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(name, Files.size(file)));
+                        }
+                    }
+                } catch (Throwable error) {
+                    failure = error;
+                    throw error;
+                } finally {
+                    kotlin.io.CloseableKt.closeFinally(stream, failure);
+                }
+            } catch (java.io.IOException error) {
+                throw IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl.sneakyThrow(error);
             }
+            return items;
+        }
 
-            private static Throwable a(Throwable throwable) {
-                return throwable;
-            }
+        @Override
+        public final Continuation<Unit> create(Object scope, Continuation<?> completion) {
+            return (Continuation<Unit>)(Continuation<?>)new IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(completion);
+        }
 
-            /*
-             * Unable to fully structure code
-             */
-            static {
-                String[] var5 = new String[2]; // PX-FIX: 解密初始化被桩化
-                IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.a = (me.octo.client.PXDyn)(Object)var5; // PX-FIX: 类型桥接
-                IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.b = new String[2];
-            }
+        public final Object a(CoroutineScope scope, Continuation<? super LinkedHashMap<String, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>> completion) {
+            return ((IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)(Object)this.create(scope, completion)).invokeSuspend(Unit.INSTANCE);
+        }
+
+        @Override
+        public Object invoke(Object scope, Object completion) {
+            return this.a((CoroutineScope)scope, (Continuation)completion);
+        }
+
+        private static Throwable a(Throwable throwable) {
+            return throwable;
+        }
+
+        static {
+            a = new String[2];
+            b = new String[2];
+        }
+
 
             private static String a(int n, int n2) {
                 int n3 = (n ^ 0xFFFFA04A) & 0xFFFF;
@@ -442,7 +459,6 @@ extends lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIl
                 }
                 return b[n3];
             }
-        }), continuation);
     }
 
     @NotNull
@@ -498,23 +514,21 @@ extends lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIl
     }
 
     private static final Path S() {
-        Path path;
-        Path path2 = path = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.toPath().resolve("sounds").resolve("failsafe");
-        String[] stringArray = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
-        boolean bl = false;
-        Path path3 = path2;
-        if (stringArray == null) {
-            if (!Files.exists(path3, new LinkOption[0])) {
-                try {
-                   Files.createDirectories(path2, new FileAttribute[0]);
-                }
-                catch (java.io.IOException iOException) {
-                   throw new RuntimeException(iOException);
-                }
+        String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+        Path root = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.toPath().resolve("sounds").resolve("failsafe");
+        if (guard == null && !Files.exists(root)) {
+            try {
+                Files.createDirectories(root);
+            } catch (java.io.IOException error) {
+                throw IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl.sneakyThrow(error);
             }
-            path3 = path;
         }
-        return path3;
+        return root;
+    }
+
+    @SuppressWarnings("unchecked")
+    private static <E extends Throwable> RuntimeException sneakyThrow(Throwable error) throws E {
+        throw (E)error;
     }
 
     public static final /* synthetic */ Set U() {
@@ -533,7 +547,7 @@ extends lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIl
         var7_7[0] = "wav";
         var7_7[1] = "ogg";
         IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = SetsKt.setOf(var7_7);
-        IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = LazyKt.lazy((Function0)(() -> null)); // PX-FIX
+        IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = LazyKt.lazy(IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl::S);
     }
 
     private static String d(int n, int n2) {
@@ -834,7 +848,7 @@ extends lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIl
 
         @NotNull
         public final Path a() {
-            Lazy lazy = IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII;
+            Lazy lazy = IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl.T();
             Object object = lazy.getValue();
             Intrinsics.checkNotNullExpressionValue((Object)object, (String)a);
             return (Path)object;
@@ -1004,36 +1018,18 @@ extends lIIIlllIlIIlIlIIlIIIllllllIllIllllIIIIIlIIIIllIlllIIIllIllIIIlllIIlIIlIl
         }
 
         public boolean equals(@Nullable Object object) {
-            String[] stringArray = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
-            Object object2 = this;
-            if (stringArray == null) {
-                if (object2 == object) {
+            String[] guard = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+            if (guard == null) {
+                if (this == object) {
                     return true;
                 }
-                object2 = object;
-            }
-            if (stringArray == null) {
-                if (!(object2 instanceof IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)) {
+                if (!(object instanceof IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)) {
                     return false;
                 }
-                object2 = object;
             }
-            IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI illllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)object2;
-            boolean bl = Intrinsics.areEqual((Object)this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, (Object)illllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl);
-            if (stringArray == null) {
-                if (!bl) {
-                    return false;
-                }
-                long l = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII - illllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-                bl = l == 0L;
-            }
-            if (stringArray == null) {
-                if (bl) {
-                    return false;
-                }
-                bl = true;
-            }
-            return bl;
+            IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI other = guard == null ? (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)object : this;
+            boolean sameName = Intrinsics.areEqual(this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, other.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl);
+            return guard != null ? sameName : sameName && this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII == other.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
         }
 
         /*

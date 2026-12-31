@@ -137,9 +137,11 @@ public final class llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIl
             me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("Config save blocked - modules not fully registered yet");
             return;
          }
-         this.o();
       }
       try {
+         if (var1 == null) {
+            this.o();
+         }
          com.google.gson.JsonObject var2 = this.i();
          java.io.File var3 = new java.io.File(IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
          java.io.File var4;
@@ -158,21 +160,8 @@ public final class llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIl
          java.nio.file.Files.writeString(var4.toPath(), (CharSequence)lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll.toJson((com.google.gson.JsonElement)var2), java.nio.charset.StandardCharsets.UTF_8, new java.nio.file.OpenOption[0]);
          try {
             java.nio.file.Files.move(var4.toPath(), var3.toPath(), new java.nio.file.CopyOption[]{java.nio.file.StandardCopyOption.ATOMIC_MOVE, java.nio.file.StandardCopyOption.REPLACE_EXISTING});
-         } catch (Exception var6) {
-            me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("Atomic config replace failed, retrying non-atomic move: " + var6.getMessage());
-            try {
-               java.nio.file.Files.move(var4.toPath(), var3.toPath(), new java.nio.file.CopyOption[]{java.nio.file.StandardCopyOption.REPLACE_EXISTING});
-            } catch (Exception var7) {
-               me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.c("Config move failed, writing in place: " + var7.getMessage());
-               // Windows can hold the destination open without FILE_SHARE_DELETE while still allowing
-               // in-place writes; the jar's atomic rename then fails even though the file is writable.
-               java.nio.file.Files.writeString(
-                  var3.toPath(),
-                  (CharSequence)lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll
-                     .toJson((com.google.gson.JsonElement)var2),
-                  java.nio.charset.StandardCharsets.UTF_8
-               );
-            }
+         } catch (java.nio.file.AtomicMoveNotSupportedException var6) {
+            java.nio.file.Files.move(var4.toPath(), var3.toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
          }
          llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = false;
          me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.e("Config saved successfully");
@@ -433,12 +422,19 @@ public final class llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIl
    }
 
    public final void l() {
+      int[] var1 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = true;
       IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = false;
+      boolean pending = true;
       try {
          this.m();
          File var2 = new File(IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
-         if (!var2.exists()) {
+         boolean present = var2.exists();
+         if (var1 != null) {
+            pending = present;
+            return;
+         }
+         if (!present) {
             me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("No config file found, using defaults");
             return;
          }
@@ -447,7 +443,7 @@ public final class llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIl
          kotlin.jvm.internal.Ref.BooleanRef var4 = new kotlin.jvm.internal.Ref.BooleanRef();
          try {
             var3 = com.google.gson.JsonParser.parseString(
-                  java.nio.file.Files.readString(var2.toPath(), java.nio.charset.StandardCharsets.UTF_8)
+                  kotlin.io.FilesKt.readText(var2, java.nio.charset.StandardCharsets.UTF_8)
                )
                .getAsJsonObject();
             JsonElement var5 = var3.get("config_version");
@@ -489,7 +485,7 @@ public final class llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIl
                      "Attempting to load backup config..."
                   );
                   var3 = com.google.gson.JsonParser.parseString(
-                        java.nio.file.Files.readString(var8.toPath(), java.nio.charset.StandardCharsets.UTF_8)
+                        kotlin.io.FilesKt.readText(var8, java.nio.charset.StandardCharsets.UTF_8)
                      )
                      .getAsJsonObject();
                   var4.element = true;
@@ -517,16 +513,15 @@ public final class llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIl
          }
 
          if (var3 != null) {
-            this.b(var3);
+            IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var3);
             if (var4.element) {
                me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d(
                   "Loaded config from backup, saving to main config"
                );
                IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl = true;
+            } else {
+               me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("Loaded config successfully");
             }
-            me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d(
-               "Loaded config successfully"
-            );
          }
       } catch (Exception var10) {
          me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b(
@@ -534,82 +529,72 @@ public final class llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIl
          );
          var10.printStackTrace();
       } finally {
-         this.n();
-         IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = false;
-         if (IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl) {
+         if (var1 == null) {
+            this.n();
+            IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = false;
+            pending = IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
+         }
+         if (pending) {
             this.e();
          }
       }
    }
 
    private final void m() {
-      int var1 = 0;
-      try {
-         if (IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.exists()) {
-            JsonObject var2 = com.google.gson.JsonParser.parseString(
-                  java.nio.file.Files.readString(
-                     IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.toPath(),
-                     java.nio.charset.StandardCharsets.UTF_8
-                  )
-               )
-               .getAsJsonObject();
+      int[] var1 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
+      boolean positions = IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.exists();
+      boolean migrated = false;
 
-            for (Entry<String, JsonElement> var4 : var2.entrySet()) {
-               JsonObject var5 = var4.getValue().getAsJsonObject();
-               Map<String, float[]> var6 = IlIllIIlIIIIllIIlIlIIIIIlIllllIIllIlIlIIllIlllIIlIlIllllIIIIlIllIlIIlllIIllllIIllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                  .a();
-               float[] var7 = new float[]{var5.get("x").getAsFloat(), var5.get("y").getAsFloat(), 0.0F};
-               var7[2] = var5.get("scale").getAsFloat();
-               var6.put(var4.getKey(), var7);
+      if (var1 != null) {
+         migrated = positions;
+      } else {
+         if (positions) {
+            try {
+               JsonObject var3 = com.google.gson.JsonParser.parseString(
+                     kotlin.io.FilesKt.readText(IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, java.nio.charset.StandardCharsets.UTF_8)
+                  ).getAsJsonObject();
+               Set<Entry<String, JsonElement>> var4 = var3.entrySet();
+               Intrinsics.checkNotNullExpressionValue(var4, "entrySet(...)");
+               for (Entry<String, JsonElement> var8 : var4) {
+                  Intrinsics.checkNotNull(var8);
+                  String var10 = var8.getKey();
+                  JsonObject var12 = var8.getValue().getAsJsonObject();
+                  Map<String, float[]> var13 = IlIllIIlIIIIllIIlIlIIIIIlIllllIIllIlIlIIllIlllIIlIlIllllIIIIlIllIlIIlllIIllllIIllIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+                  float[] var14 = new float[]{
+                     var12.get("x").getAsFloat(), var12.get("y").getAsFloat(), var12.get("scale").getAsFloat()
+                  };
+                  var13.put(var10, var14);
+               }
+
+               IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.delete();
+               migrated = true;
+               me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("Migrated GUI positions");
+            } catch (Exception var15) {
+               me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Failed to migrate GUI config: " + var15.getMessage());
             }
-
-            IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll.delete();
-            var1 = 1;
-            me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d(
-               "Migrated GUI positions"
-            );
          }
-      } catch (Exception var8) {
-         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b(
-            "Failed to migrate GUI config: " + var8.getMessage()
-         );
-      }
 
-      try {
          if (lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.exists()) {
-            JsonObject var9 = com.google.gson.JsonParser.parseString(
-                  java.nio.file.Files.readString(
-                     lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.toPath(),
-                     java.nio.charset.StandardCharsets.UTF_8
-                  )
-               )
-               .getAsJsonObject();
-            me.octo.client.utils.lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl var10 =
-               me.octo.client.utils.lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-            JsonElement var11 = var9.get("width");
-            var10.a(var11 != null ? var11.getAsInt() : 854);
-            var11 = var9.get("height");
-            var10.b(var11 != null ? var11.getAsInt() : 480);
-            var11 = var9.get("x");
-            var10.c(var11 != null ? var11.getAsInt() : 100);
-            var11 = var9.get("y");
-            var10.d(var11 != null ? var11.getAsInt() : 100);
-            lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.delete();
-            var1 = 1;
-            me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d(
-               "Migrated PiP config"
-            );
+            try {
+               JsonObject var16 = com.google.gson.JsonParser.parseString(
+                     kotlin.io.FilesKt.readText(lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll, java.nio.charset.StandardCharsets.UTF_8)
+                  ).getAsJsonObject();
+               JsonElement var17;
+               me.octo.client.utils.lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a((var17 = var16.get("width")) != null ? var17.getAsInt() : 854);
+               me.octo.client.utils.lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b((var17 = var16.get("height")) != null ? var17.getAsInt() : 480);
+               me.octo.client.utils.lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c((var17 = var16.get("x")) != null ? var17.getAsInt() : 100);
+               me.octo.client.utils.lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.d((var17 = var16.get("y")) != null ? var17.getAsInt() : 100);
+               lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll.delete();
+               migrated = true;
+               me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("Migrated PiP config");
+            } catch (Exception var18) {
+               me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Failed to migrate PiP config: " + var18.getMessage());
+            }
          }
-      } catch (Exception var12) {
-         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b(
-            "Failed to migrate PiP config: " + var12.getMessage()
-         );
       }
 
-      if (var1 != 0) {
-         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d(
-            "Migration complete, old files deleted"
-         );
+      if (migrated) {
+         me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.d("Migration complete, old files deleted");
       }
    }
 
@@ -880,8 +865,7 @@ public final class llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIl
    }
 
    private final void c(JsonObject param1) {
-      // decoy guard `<Guard>.n()` and its `aload; ifnonnull` folds dropped: the int[] value is only stored (slot 2)
-      // and re-tested by mid-block folds that would otherwise return/continue the loop (COMMON decoy family).
+      int[] var2 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       kotlin.Pair[] var3 = new kotlin.Pair[12];
       var3[0] = kotlin.TuplesKt.to("boolean", lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
       var3[1] = kotlin.TuplesKt.to("keybind", lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll);
@@ -895,37 +879,46 @@ public final class llIllIIllIlIlIIIIllllIlIIIlIllllIlIIIIIIlIllIIIIIllIIlllIIlIl
       var3[9] = kotlin.TuplesKt.to("decimalrange", lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI);
       var3[10] = kotlin.TuplesKt.to("preset", lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl);
       var3[11] = kotlin.TuplesKt.to("theme", lIlIllIlIlIllIlllllIlIlIIIlIllIIIllIIlllIIIIIIlIlIIllIIlIlllllIIIlllIlIllIIIlllIllIII.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll);
-      java.util.List var2 = kotlin.collections.CollectionsKt.listOf(var3);
-      for (java.util.Iterator var5 = var2.iterator(); var5.hasNext(); ) {
-         kotlin.Pair var7 = (kotlin.Pair)var5.next();
+      for (Object var6 : CollectionsKt.listOf(var3)) {
+         Pair var7 = (Pair)var6;
          String var9 = (String)var7.component1();
-         java.util.List var10 = (java.util.List)var7.component2();
+         List var10 = (List)var7.component2();
+         if (var2 != null) {
+            return;
+         }
+
+         JsonArray var11;
          try {
-            com.google.gson.JsonArray var11 = param1.getAsJsonArray(var9);
-            if (var11 == null) {
-               continue;
-            }
-            for (com.google.gson.JsonElement var15 : var11) {
-               com.google.gson.JsonObject var17 = var15.getAsJsonObject();
-               String var18 = var17.get("name").getAsString();
-               me.octo.client.IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll var19 = null;
-               for (Object var21 : var10) {
-                  me.octo.client.IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll var22 = (me.octo.client.IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)var21;
-                  if (kotlin.jvm.internal.Intrinsics.areEqual(var22.aa(), var18)) {
-                     var19 = var22;
-                     break;
-                  }
-               }
-               if (var19 != null) {
-                  try {
-                     var19.a((com.google.gson.JsonElement)var17);
-                  } catch (Exception var20) {
-                     me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Failed to load module " + var18 + ":" + var20.getMessage());
-                     var20.printStackTrace();
-                  }
-               }
-            }
+            var11 = param1.getAsJsonArray(var9);
          } catch (Exception var23) {
+            // The original identity helper returns this same exception.
+            a(var23);
+            throw var23;
+         }
+         if (var11 == null) {
+            continue;
+         }
+
+         for (JsonElement var15 : var11) {
+            JsonObject var17 = var15.getAsJsonObject();
+            String var18 = var17.get("name").getAsString();
+            IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll var19 = null;
+            for (Object var21 : var10) {
+               IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll var22 = (IIIIIIlIIIIllIllllIIlIIlIIlllllIlIIIllIIlllIllllIlIllIlllIlllIIlIllllIlllIlIlIIIIIlll)var21;
+               if (Intrinsics.areEqual(var22.aa(), var18)) {
+                  var19 = var22;
+                  break;
+               }
+            }
+            if (var19 != null) {
+               try {
+                  Intrinsics.checkNotNull(var17);
+                  var19.a((JsonElement)var17);
+               } catch (Exception var20) {
+                  me.octo.client.utils.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.b("Failed to load module " + var18 + ": " + var20.getMessage());
+                  var20.printStackTrace();
+               }
+            }
          }
       }
    }

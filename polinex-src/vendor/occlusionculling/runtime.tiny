@@ -1,0 +1,39 @@
+tiny	2	0	upstream	runtime
+c	com/logisticscraft/occlusionculling/util/MathUtilities	me/octo/client/IIIlllIIIIIlIIllIllIlllllIIlllIIlllIlIIllIllllllIlIllllllIIlIlllllIlIlIIIlIlllIIlllIl
+	m	(D)I	floor	a
+	m	(D)I	fastFloor	b
+	m	(D)I	ceil	c
+c	com/logisticscraft/occlusionculling/cache/OcclusionCache	me/octo/client/IIlllIllIIllIIllIlIIlIlIlIlllllllIllIllIIIIllllIlIIIIIIlIllIIlllIlIlIIIIllllIlllllIIl
+	m	()V	resetCache	a
+	m	(III)V	setVisible	a
+	m	(III)V	setHidden	b
+	m	(III)I	getState	c
+	m	()V	setLastVisible	c
+	m	()V	setLastHidden	b
+c	com/logisticscraft/occlusionculling/DataProvider	me/octo/client/lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIlIIIlIIlllIIlIlllIIlIlIlI
+	m	(II)Z	prepareChunk	a
+	m	(III)Z	isOpaqueFullCube	a
+	m	()V	cleanup	a
+	m	([Lcom/logisticscraft/occlusionculling/util/Vec3d;ILcom/logisticscraft/occlusionculling/util/Vec3d;)V	checkingPosition	a
+c	com/logisticscraft/occlusionculling/cache/ArrayOcclusionCache	me/octo/client/llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII
+	m	()V	resetCache	a
+	m	(III)V	setVisible	a
+	m	(III)V	setHidden	b
+	m	(III)I	getState	c
+	m	()V	setLastVisible	c
+	m	()V	setLastHidden	b
+c	com/logisticscraft/occlusionculling/OcclusionCullingInstance	me/octo/client/lllIllIlIlIIllIlIIIllllIlIlIllIlIlIlIlIIlIllIllIIlIlIIlIlllIlIlIIIIIIlIlllIIIIIIIIIII
+	m	(Lcom/logisticscraft/occlusionculling/util/Vec3d;Lcom/logisticscraft/occlusionculling/util/Vec3d;Lcom/logisticscraft/occlusionculling/util/Vec3d;)Z	isAABBVisible	a
+	m	()V	resetCache	a
+c	com/logisticscraft/occlusionculling/util/Vec3d	me/octo/client/lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI
+	m	()D	getX	a
+	m	()D	getY	b
+	m	()D	getZ	c
+	m	(DDD)V	set	a
+	m	(Lcom/logisticscraft/occlusionculling/util/Vec3d;DDD)V	setAdd	a
+	m	(Lcom/logisticscraft/occlusionculling/util/Vec3d;)Lcom/logisticscraft/occlusionculling/util/Vec3d;	div	a
+	m	()Lcom/logisticscraft/occlusionculling/util/Vec3d;	normalize	d
+	f	D	x	IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+	f	D	y	lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
+	f	D	z	IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl
+c	com/logisticscraft/occlusionculling/OcclusionCullingInstance$Relative	me/octo/client/lllIllIlIlIIllIlIIIllllIlIlIllIlIlIlIlIIlIllIllIIlIlIIlIlllIlIlIIIIIIlIlllIIIIIIIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll

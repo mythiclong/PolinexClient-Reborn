@@ -1,0 +1,4094 @@
+package me.octo.client.utils.player.pathfinder;
+
+import it.unimi.dsi.fastutil.objects.Object2DoubleOpenHashMap;
+import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+import kotlin.collections.CollectionsKt;
+import kotlin.enums.EnumEntries;
+import kotlin.enums.EnumEntriesKt;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.ranges.RangesKt;
+import me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl;
+import me.octo.client.utils.lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI;
+import me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI;
+import me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll;
+import me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;
+import me.octo.client.utils.player.lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.level.ClipContext;
+import net.minecraft.world.level.ClipContext.Fluid;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.CarpetBlock;
+import net.minecraft.world.level.block.FenceBlock;
+import net.minecraft.world.level.block.SlabBlock;
+import net.minecraft.world.level.block.SnowLayerBlock;
+import net.minecraft.world.level.block.StairBlock;
+import net.minecraft.world.level.block.WallBlock;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.SlabType;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.HitResult.Type;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+public final class GridPathfinder {
+   public GridPathfinder(
+      HashMap<BlockPos, ArrayList<BlockPos>> var1, HashMap<BlockPos, ArrayList<BlockPos>> var2, int var3, kotlin.jvm.internal.DefaultConstructorMarker var4
+   ) {
+      if ((var3 & 1) != 0) {
+         var1 = new HashMap<BlockPos, ArrayList<BlockPos>>();
+      }
+      if ((var3 & 2) != 0) {
+         var2 = new HashMap<BlockPos, ArrayList<BlockPos>>();
+      }
+      this(var1, var2);
+   }
+
+   public static ArrayList findPathDefault(GridPathfinder var0, Object var1, boolean var2, double var3, boolean var5, int var6, Object var7) {
+      if ((var6 & 2) != 0) {
+         var2 = false;
+      }
+      if ((var6 & 4) != 0) {
+         var3 = 1.0;
+      }
+      if ((var6 & 8) != 0) {
+         var5 = false;
+      }
+      return var0.findPath(var1, var2, var3, var5);
+   }
+
+   public static final List snowCodes() {
+      return SNOW_CODES;
+   }
+
+
+   @NotNull
+   public static GridPathfinder.Companion COMPANION;
+   @NotNull
+   private final HashMap<BlockPos, ArrayList<BlockPos>> etherwarpNodes;
+   @NotNull
+   private final HashMap<BlockPos, ArrayList<BlockPos>> dropDownNodes;
+   @NotNull
+   private final Minecraft minecraft;
+   @NotNull
+   private final HashMap<Byte, Double> heightByTerrain;
+   @NotNull
+   private final List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI> cardinalSteps;
+   @NotNull
+   private final Object2ObjectOpenHashMap<BlockPos, Byte> terrainCache;
+   @NotNull
+   private final GridPathfinder.OpenSet open;
+   @NotNull
+   private final Object2ObjectOpenHashMap<BlockPos, GridPathfinder.PathNode> closed;
+   @NotNull
+   private final Object2DoubleOpenHashMap<BlockPos> heuristicCache;
+   @NotNull
+   private final Object2DoubleOpenHashMap<BlockPos> bestCosts;
+   @NotNull
+   private final Object2ObjectOpenHashMap<BlockPos, Boolean> sideObstacleCache;
+   @NotNull
+   private final Object2ObjectOpenHashMap<BlockPos, Boolean> emptyBelowCache;
+   @NotNull
+   private final Object2DoubleOpenHashMap<BlockPos> penaltyCache;
+   private final double longStepCost;
+   private final double llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI;
+   @NotNull
+   private final lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI totalTimer;
+   @NotNull
+   private final lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI searchTimer;
+   @Nullable
+   private ArrayList<GridPathfinder.PathPoint> lastCorners;
+   public static byte IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl;
+   public static byte llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI;
+   public static byte IllIIlllIIIlllllIlIIIllllIllIIlIIIIIlIIIIIIlIlllllllIIIlllIIllllIlIlIlIIlIlIIlllIllll;
+   public static byte lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll;
+   public static byte llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl;
+   public static byte lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll;
+   public static byte IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll;
+   public static byte IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII;
+   public static byte IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll;
+   public static byte llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI;
+   public static byte lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII;
+   public static byte IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll;
+   public static byte IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI;
+   public static byte lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI;
+   public static byte lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI;
+   public static byte IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl;
+   @NotNull
+   private static List<Byte> SNOW_CODES;
+   private static String[] a;
+   private static String[] b;
+
+   public GridPathfinder(
+      @NotNull HashMap<BlockPos, ArrayList<BlockPos>> var1, @NotNull HashMap<BlockPos, ArrayList<BlockPos>> var2
+   ) { Minecraft var12 = null; // PX-FIX hoist
+         short var10002 = (short)0; // PX-FIX hoist
+        
+      short var10001 = -31387;
+       var10002 = -16407;
+      Intrinsics.checkNotNullParameter(var1, "etherwarpNodes");
+      var10001 = -31361;
+      var10002 = 8862;
+      Intrinsics.checkNotNullParameter(var2, "dropDownNodes");
+      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      super();
+      this.etherwarpNodes = var1;
+      this.dropDownNodes = var2;
+       var12 = Minecraft.getInstance();
+      short var10004 = -31374;
+      short var10005 = 22541;
+      Intrinsics.checkNotNullExpressionValue(var12, "getInstance(...)");
+      this.minecraft = var12;
+      HashMap var4 = new HashMap();
+      boolean var6 = false;
+      var4.put((byte)0, 1.0);
+      var4.put((byte)8, 1.0);
+      var4.put((byte)12, 0.5);
+      var4.put((byte)10, 1.0);
+      int var3 = var10000;
+      var4.put((byte)14, 0.0625);
+      var4.put((byte)13, 1.0);
+      var4.put((byte)6, 1.1);
+      var4.put((byte)15, 0.0);
+      var4.put((byte)7, 0.125);
+      var4.put((byte)3, 0.25);
+      var4.put((byte)1, 0.375);
+      var4.put((byte)6, 0.5);
+      var4.put((byte)5, 0.625);
+      var4.put((byte)11, 0.75);
+      var4.put((byte)4, 0.875);
+      var4.put((byte)9, 1.0);
+      this.heightByTerrain = var4;
+      me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI[] var9 = new me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI[]{
+         new me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(
+            1, 0, 0
+         ),
+         new me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(
+            -1, 0, 0
+         ),
+         new me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(
+            0, 0, 1
+         ),
+         new me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(
+            0, 0, -1
+         )
+      };
+      this.cardinalSteps = CollectionsKt.listOf(var9);
+      this.terrainCache = new Object2ObjectOpenHashMap();
+      this.open = new GridPathfinder.OpenSet();
+      this.closed = new Object2ObjectOpenHashMap();
+      this.heuristicCache = new Object2DoubleOpenHashMap();
+      this.bestCosts = new Object2DoubleOpenHashMap();
+      this.sideObstacleCache = new Object2ObjectOpenHashMap();
+      this.emptyBelowCache = new Object2ObjectOpenHashMap();
+      this.penaltyCache = new Object2DoubleOpenHashMap();
+      this.longStepCost = 1.0;
+      this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = 10.0;
+      this.totalTimer = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
+      this.searchTimer = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
+      if (lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
+         me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b(
+            ++var3
+         );
+      }
+   }
+
+   private final ClientLevel level() {
+      return this.minecraft.level;
+   }
+
+   @Nullable
+   public final ArrayList<GridPathfinder.PathPoint> getLastCorners() {
+      return this.lastCorners;
+   }
+
+   public final void setLastCorners(
+      @Nullable ArrayList<GridPathfinder.PathPoint> var1
+   ) {
+      this.lastCorners = var1;
+   }
+
+   @Nullable
+   public final ArrayList<GridPathfinder.PathPoint> findPath(
+      @Nullable Object var1, boolean var2, double var3, boolean var5
+   ) { Double var42 = null; // PX-FIX hoist
+         double var16 = 0.0; // PX-FIX hoist
+         double var12 = 0.0; // PX-FIX hoist
+         double var43 = 0.0; // PX-FIX hoist
+         double var47 = 0.0; // PX-FIX hoist
+         double var57 = 0.0; // PX-FIX hoist
+         double var58 = 0.0; // PX-FIX hoist
+         double var49;
+         int var10002;
+         int var44;
+         int var46;
+         int var48;
+         int var50;
+         int var56;
+        
+      int var6;
+      BlockPos var40;
+      label293: {
+         int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+         this.totalTimer.f();
+         this.searchTimer.f();
+         var6 = var10000;
+         this.lastCorners = null;
+         boolean var39 = var1 instanceof BlockPos;
+         if (var6 != 0) {
+            if (var39) {
+               var40 = (BlockPos)var1;
+               break label293;
+            }
+
+            var39 = var1 instanceof Entity;
+         }
+
+         var40 = var39 ? this.supportBlock((Entity)var1) : null;
+      }
+
+      if (var40 == null) {
+         return null;
+      } else {
+         BlockPos var7 = var40;
+         this.open.clear();
+         this.closed.clear();
+         this.heuristicCache.clear();
+         this.bestCosts.clear();
+         this.sideObstacleCache.clear();
+         this.emptyBelowCache.clear();
+         this.penaltyCache.clear();
+         double var8 = 0.07;
+         double var10 = 1.0;
+          var12 = 0.3;
+         double var14 = 3.5;
+          var16 = 21.0;
+         if (var6 != 0) {
+            LocalPlayer var10001 = this.minecraft.player;
+            short var10003 = -31362;
+            short var10004 = 10328;
+            Intrinsics.checkNotNull(
+               var10001,
+               "null cannot be cast to non-null type net.minecraft.world.entity.Entity"
+            );
+            var40 = this.supportBlock(var10001);
+            if (var40 != null) {
+               BlockPos var18;
+               byte var19;
+               label282: {
+                  var18 = var40;
+                  var19 = this.terrainAt(var18);
+                  if (var6 != 0) {
+                      var42 = this.heightByTerrain.get(var19);
+                     if (var42 != null) {
+                        var43 = var42;
+                        break label282;
+                     }
+                  }
+
+                  var43 = 1.0;
+               }
+
+               double var20 = var43;
+               GridPathfinder.PathNode var22 = new GridPathfinder.PathNode(
+                  var18,
+                  var19,
+                  new me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(
+                     0, 0, 0
+                  ),
+                  var20
+               );
+               var22.setHeuristic(horizontalHeuristic(this, var7, var22.position()));
+               var22.setTravelCost(0.0);
+               this.open.insert(var22);
+               ((Map)this.bestCosts).put(var18, var22.travelCost());
+
+               label275:
+               while (true) {
+                  var44 = (int)(this.open.hasNodes() ? 1 : 0);
+
+                  label272:
+                  while (var44 != 0) {
+                     var44 = this.totalTimer.a((Number)Integer.valueOf(300)) ? 1 : 0;
+
+                     while (true) {
+                        if (var6 == 0) {
+                           break label275;
+                        }
+
+                        if (var44 != 0) {
+                           break label272;
+                        }
+
+                        GridPathfinder.PathNode var23 = this.open
+                           .removeMinimum();
+                        GridPathfinder var45 = this;
+                        if (var6 != 0) {
+                           ((Map)this.closed).put(var23.position(), var23);
+                           if (Intrinsics.areEqual(var23.position(), var7)) {
+                              ArrayList var37 = (ArrayList)CollectionsKt.toCollection(CollectionsKt.reversed(this.followParents(var23)), new ArrayList());
+                              ArrayList var38 = this.smoothPath(var37, var3);
+                              if (var5) {
+                                 this.reportSearch(true, var37.size());
+                              }
+
+                              return var38;
+                           }
+
+                           var45 = this;
+                        }
+
+                        Iterator var24 = var45.expandNeighbors(var23, var2).iterator();
+
+                        while (true) {
+                           if (!var24.hasNext()) {
+                              continue label275;
+                           }
+
+                           GridPathfinder.PathNode var25 = (GridPathfinder.PathNode)var24.next();
+                           double var26 = var25.surfaceY() - var23.surfaceY();
+                           var44 = Math.abs(var25.offset().a());
+                           if (var6 == 0) {
+                              break;
+                           }
+
+                           if (var6 == 0) {
+                              continue label272;
+                           }
+
+                           label265:
+                           if (var6 != 0) {
+                              if (var44 <= 1) {
+                                 var44 = Math.abs(var25.offset().c());
+                                 if (var6 == 0) {
+                                    break label265;
+                                 }
+
+                                 if (var44 <= 1) {
+                                    var44 = 0;
+                                    break label265;
+                                 }
+                              }
+
+                              var44 = 1;
+                           }
+
+                           int var28;
+                           var28 = var44;
+                           var46 = var26 > 1.0 ? 1 : (var26 == 1.0 ? 0 : -1);
+                           label257:
+                           if (var6 != 0) {
+                              if (var46 > 0) {
+                                 var46 = var28;
+                                 if (var6 == 0) {
+                                    break label257;
+                                 }
+
+                                 if (var28 == 0 && var6 != 0) {
+                                    continue;
+                                 }
+                              }
+
+                              var46 = Math.abs(var25.offset().a());
+                           }
+
+                           label250: {
+                              label249:
+                              if (var6 != 0) {
+                                 if (var46 == 1) {
+                                    var46 = Math.abs(var25.offset().c());
+                                    if (var6 == 0) {
+                                       break label249;
+                                    }
+
+                                    if (var46 == 1) {
+                                       var47 = 1.4;
+                                       break label250;
+                                    }
+                                 }
+
+                                 var46 = var28;
+                              }
+
+                              var47 = var46 != 0 ? this.longStepCost : 1.0;
+                           }
+
+                           double var31;
+                           BlockPos var33;
+                           label240: {
+                              label301: {
+                                 byte var34;
+                                 me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var35;
+                                 label302: {
+                                    label303: {
+                                       label236: {
+                                          double var29 = var47;
+                                          var31 = var23.travelCost() + var29 + terrainPenalty(this, var8, var10, var25);
+                                          var33 = var25.position();
+                                          var34 = var25.terrain();
+                                          var35 = var25.offset();
+                                          if (var6 != 0) {
+                                             if (var23.terrain() != 13) {
+                                                var48 = var28;
+                                                if (var6 == 0) {
+                                                   break label303;
+                                                }
+
+                                                if (var28 == 0) {
+                                                   break label236;
+                                                }
+                                             }
+
+                                             var31 += 2.0;
+                                          }
+
+                                          if (var6 != 0) {
+                                             break label301;
+                                          }
+                                       }
+
+                                       var49 = Math.abs(var26);
+                                       if (var6 == 0) {
+                                          break label302;
+                                       }
+
+                                       double var67;
+                                        var48 = (var67 = var49 - 0.5625) == 0.0 ? 0 : (var67 < 0.0 ? -1 : 1);
+                                    }
+
+                                    if (var48 <= 0) {
+                                       var50 = var34;
+                                       label221:
+                                       if (var6 != 0) {
+                                          if (var34 == 12) {
+                                             BlockPos var55 = var33.offset(var35.a(), -1, var35.c());
+                                             var10003 = -31373;
+                                             var10004 = 17128;
+                                             Intrinsics.checkNotNullExpressionValue(var55, "offset(...)");
+                                             var50 = this.terrainAt(var55);
+                                             if (var6 == 0) {
+                                                break label221;
+                                             }
+
+                                             if (var50 == 0) {
+                                                var31++;
+                                             }
+                                          }
+
+                                          double var68;
+                                          var50 = (var68 = Math.abs(var26) - 0.5625) == 0.0 ? 0 : (var68 < 0.0 ? -1 : 1);
+                                       }
+
+                                       if (var6 == 0) {
+                                          break label240;
+                                       }
+
+                                       if (var50 >= 0) {
+                                          break label301;
+                                       }
+
+                                       var31 += Math.abs(var26);
+                                       if (var6 != 0) {
+                                          break label301;
+                                       }
+                                    }
+
+                                    var49 = var31;
+                                 }
+
+                                 label208: {
+                                    double var62;
+                                    label305: {
+                                       label306: {
+                                          var56 = var23.terrain();
+                                          var10002 = 10;
+                                          label205:
+                                          if (var6 != 0) {
+                                             if (var56 == 10) {
+                                                var56 = var34;
+                                                var10002 = 10;
+                                                if (var6 == 0) {
+                                                   break label205;
+                                                }
+
+                                                if (var34 == 10) {
+                                                   var57 = var12;
+                                                   break label208;
+                                                }
+                                             }
+
+                                             var56 = var34;
+                                             if (var6 == 0) {
+                                                break label306;
+                                             }
+
+                                             var10002 = 10;
+                                          }
+
+                                          if (var56 == var10002) {
+                                             BlockPos var61 = var33.offset(var35.a(), var35.b(), var35.c());
+                                             var10004 = -31373;
+                                             short var10005 = 17128;
+                                             Intrinsics.checkNotNullExpressionValue(var61, "offset(...)");
+                                             var56 = this.terrainAt(var61);
+                                             if (var6 == 0) {
+                                                break label306;
+                                             }
+
+                                             if (var56 == 10) {
+                                                var57 = var12;
+                                                break label208;
+                                             }
+                                          }
+
+                                          var58 = var26;
+                                          var62 = 0.0;
+                                          if (var6 == 0) {
+                                             break label305;
+                                          }
+
+                                          double var69;
+                                          var56 = (var69 = var26 - 0.0) == 0.0 ? 0 : (var69 < 0.0 ? -1 : 1);
+                                       }
+
+                                       if (var56 >= 0) {
+                                          var57 = var16;
+                                          break label208;
+                                       }
+
+                                       var58 = Math.abs(var26);
+                                       var62 = var14;
+                                    }
+
+                                    var57 = var58 * var62;
+                                 }
+
+                                 var31 = var49 + var57;
+                              }
+
+                              var50 = 0;
+                           }
+
+                           int var36;
+                           label308: {
+                              var36 = var50;
+                              int var51 = ((this.open.contains(var33)) ? 1 : 0);
+                              if (var6 != 0) {
+                                 if (var51 != 0) {
+                                    Double var52 = this.bestCosts.get(var33);
+                                    Intrinsics.checkNotNull(var52);
+                                    double var70 = var52;
+                                    int var53 = var70 < var31 ? -1 : (var70 == var31 ? 0 : 1);
+                                    if (var6 != 0) {
+                                       if (var53 <= 0) {
+                                          continue;
+                                       }
+
+                                       Double var59 = this.heuristicCache.get(var33);
+                                       Intrinsics.checkNotNull(var59);
+                                       var25.setHeuristic(var59);
+                                       var53 = 1;
+                                    }
+
+                                    var36 = var53;
+                                    if (var6 != 0) {
+                                       break label308;
+                                    }
+                                 }
+
+                                 var51 = ((((Map)this.closed).containsKey(var33) ? 1 : 0));
+                              }
+
+                              label172: {
+                                 label309: {
+                                    if (var6 != 0) {
+                                       if (var51 == 0) {
+                                          break label172;
+                                       }
+
+                                       Double var54 = this.bestCosts.get(var33);
+                                       Intrinsics.checkNotNull(var54);
+                                       if (var6 == 0) {
+                                          break label309;
+                                       }
+
+                                       double var71 = var54;
+                                       var51 = var71 < var31 ? -1 : (var71 == var31 ? 0 : 1);
+                                    }
+
+                                    if (var51 <= 0) {
+                                       continue;
+                                    }
+
+                                    this.closed.remove(var33);
+                                 }
+
+                                 Double var60 = this.heuristicCache.get(var33);
+                                 Intrinsics.checkNotNull(var60);
+                                 var25.setHeuristic(var60);
+                                 if (var6 != 0) {
+                                    break label308;
+                                 }
+                              }
+
+                              var25.setHeuristic(horizontalHeuristic(this, var7, var33));
+                           }
+
+                           var25.setTravelCost(var31);
+                           var25.setParent(var23.position());
+                           ((Map)this.bestCosts).put(var33, var31);
+                           if (var6 != 0) {
+                              if (var36 != 0) {
+                                 this.open.update(var25);
+                                 if (var6 != 0) {
+                                    continue;
+                                 }
+                              }
+
+                              this.open.insert(var25);
+                           }
+
+                           if (var6 == 0) {
+                              break label272;
+                           }
+                        }
+                     }
+                  }
+
+                  var44 = (int)(var5 ? 1 : 0);
+                  break;
+               }
+
+               if (var44 != 0) {
+                  this.reportSearch(false, 0);
+               }
+
+               return null;
+            }
+         }
+
+         return null;
+      }
+   }
+
+   // $VF: Irreducible bytecode was duplicated to produce valid code
+   @Nullable
+   public final BlockPos supportBlock(@NotNull Entity var1) { int var5 = 0; // PX-FIX hoist
+         Object var18 = null; // PX-FIX hoist
+         boolean var16 = false; // PX-FIX hoist
+         BlockPos var12 = null; // PX-FIX hoist
+         boolean var11 = false; // PX-FIX hoist
+         short var10002 = (short)0; // PX-FIX hoist
+        
+      short var10001 = -31376;
+       var10002 = 32756;
+      Intrinsics.checkNotNullParameter(var1, "entity");
+      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      ArrayList var3 = new ArrayList();
+      BlockPos var4 = new BlockPos((int)Math.floor(var1.getX()), (int)Math.floor(var1.getY()), (int)Math.floor(var1.getZ()));
+       var5 = -1;
+      int var2 = var10000;
+
+      label110:
+      while (true) {
+         var10000 = var5;
+
+         label108:
+         while (true) {
+            if (var10000 >= 2) {
+               break label110;
+            }
+
+            int var6 = -1;
+
+            label105:
+            while (true) {
+               var10000 = var6;
+
+               label103:
+               while (true) {
+                  if (var10000 >= 2) {
+                     break label105;
+                  }
+
+                  var10000 = -6;
+                  if (var2 == 0) {
+                     continue label108;
+                  }
+
+                  int var7 = -6;
+
+                  while (var7 < 2) {
+                     BlockPos var24 = var4.offset(var5, var7, var6);
+                     var10002 = -31373;
+                     short var10003 = 17128;
+                     Intrinsics.checkNotNullExpressionValue(var24, "offset(...)");
+                     BlockPos var8 = var24;
+                     if (var2 != 0) {
+                        var10000 = this.terrainAt(var8);
+                        if (var2 == 0) {
+                           continue label103;
+                        }
+
+                        label93:
+                        if (var10000 != 0) {
+                           BlockPos var29 = var8.offset(0, 1, 0);
+                           var10003 = -31373;
+                           short var10004 = 17128;
+                           Intrinsics.checkNotNullExpressionValue(var29, "offset(...)");
+                           boolean var25 = this.allowsFeet(var29);
+                           if (var2 != 0) {
+                              if (!var25) {
+                                 break label93;
+                              }
+
+                              BlockPos var30 = var8.offset(0, 2, 0);
+                              var10003 = -31373;
+                              var10004 = 17128;
+                              Intrinsics.checkNotNullExpressionValue(var30, "offset(...)");
+                              var25 = this.isClear(var30);
+                           }
+
+                           if (var2 != 0 && var25) {
+                              var3.add(var8);
+                           }
+                        }
+
+                        var7++;
+                     }
+
+                     if (var2 == 0) {
+                        break;
+                     }
+                  }
+
+                  var6++;
+                  if (var2 == 0) {
+                     break label105;
+                  }
+                  break;
+               }
+            }
+
+            var5++;
+            if (var2 == 0) {
+               break label110;
+            }
+            break;
+         }
+      }
+
+      Iterable var15 = var3;
+       var16 = false;
+      Iterator var17 = var15.iterator();
+      Object var26 = var17;
+      if (var2 != 0) {
+         if (!var17.hasNext()) {
+            return (BlockPos)null;
+         }
+
+         var26 = var17.next();
+      }
+
+       var18 = var26;
+      Object var27 = var17;
+      if (var2 != 0) {
+         if (!var17.hasNext()) {
+            return (BlockPos)var18;
+         }
+
+         var27 = var18;
+      }
+
+      BlockPos var9 = (BlockPos)var27;
+       var11 = false;
+      double var19 = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+         .a(
+            me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(var1),
+            lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
+               .g(var9)
+         );
+
+      while (true) {
+         Object var20 = var17.next();
+          var12 = (BlockPos)var20;
+         boolean var14 = false;
+         double var21 = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
+            .a(
+               me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(var1),
+               lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
+                  .g(var12)
+            );
+         if (Double.compare(var19, var21) > 0) {
+            var18 = var20;
+            var19 = var21;
+         }
+
+         while (!var17.hasNext()) {
+            if (var2 != 0) {
+               return (BlockPos)var18;
+            }
+
+            var19 = var21;
+         }
+      }
+   }
+
+   private final List<GridPathfinder.PathNode> expandNeighbors(
+      GridPathfinder.PathNode node, boolean allowEtherwarp
+   ) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      BlockPos origin = node.position();
+      ArrayList<GridPathfinder.PathNode> neighbors = new ArrayList<>();
+      ArrayList<BlockPos> warps = this.etherwarpNodes.get(node.position());
+      if (allowEtherwarp && mode == 0 && warps != null) {
+         Iterable<BlockPos> targets = warps;
+         Collection<GridPathfinder.PathNode> links = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(targets, 10));
+         for (BlockPos target : targets) {
+            links.add(new GridPathfinder.PathNode(
+               target, (byte)8,
+               new me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(
+                  target.getX() - node.position().getX(),
+                  target.getY() - node.position().getY(),
+                  target.getZ() - node.position().getZ()
+               ),
+               1.0
+            ));
+         }
+         neighbors.addAll(links);
+      }
+
+      ArrayList<BlockPos> drops = allowEtherwarp && mode != 0 ? warps : this.dropDownNodes.get(node.position());
+      if (mode == 0 && drops != null) {
+         Iterable<BlockPos> targets = drops;
+         Collection<GridPathfinder.PathNode> links = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(targets, 10));
+         for (BlockPos target : targets) {
+            links.add(new GridPathfinder.PathNode(
+               target, (byte)8,
+               new me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(
+                  target.getX() - node.position().getX(),
+                  target.getY() - node.position().getY(),
+                  target.getZ() - node.position().getZ()
+               ),
+               1.0
+            ));
+         }
+         neighbors.addAll(links);
+      }
+
+      // Only successful level cardinal steps contribute offsets for the diagonal pass.
+      ArrayList<? super Integer> xSteps = mode == 0 ? new ArrayList<>() : (ArrayList) drops;
+      ArrayList<Integer> zSteps = new ArrayList<>();
+      Iterable<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI> directions = this.cardinalSteps;
+      for (var direction : directions) {
+         if (mode != 0) break;
+         if (scanColumn(origin, this, neighbors, direction.a(), direction.c(), 1.0)) {
+            if (direction.a() == 0) zSteps.add(direction.c());
+            else xSteps.add(direction.a());
+         }
+      }
+      Iterator<?> xs = xSteps.iterator();
+      Intrinsics.checkNotNullExpressionValue(xs, "iterator(...)");
+      while (xs.hasNext()) {
+         Object xStep = xs.next();
+         Intrinsics.checkNotNullExpressionValue(xStep, "next(...)");
+         int dx = ((Number)xStep).intValue();
+         Iterator<?> zs = zSteps.iterator();
+         Intrinsics.checkNotNullExpressionValue(zs, "iterator(...)");
+         while (zs.hasNext()) {
+            Object zStep = zs.next();
+            Intrinsics.checkNotNullExpressionValue(zStep, "next(...)");
+            int dz = ((Number)zStep).intValue();
+            scanColumn(origin, this, neighbors, dx, dz, 1.4);
+         }
+      }
+      return neighbors;
+   }
+
+   private final void reportSearch(boolean var1, int var2) { short var5 = (short)0; // PX-FIX hoist
+         short var13 = (short)0; // PX-FIX hoist
+         short var12 = (short)0; // PX-FIX hoist
+         short var11 = (short)0; // PX-FIX hoist
+         short var10002 = (short)0; // PX-FIX hoist
+        
+      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      long var10001 = this.totalTimer.b();
+       var10002 = -31377;
+      short var10003 = 7301;
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Total ms: " + var10001);
+      var10001 = this.searchTimer.b();
+      var10002 = -31375;
+      var10003 = 6358;
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Ms finding: " + var10001);
+      int var8 = this.closed.size();
+      var10002 = -31388;
+      var10003 = 23743;
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Closed set size: " + var8);
+      int var9 = this.open.size();
+      var10002 = -31364;
+      var10003 = 26781;
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Open set size: " + var9);
+      int var10 = this.heuristicCache.size();
+      var10002 = -31370;
+      var10003 = 705;
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Cached heuristic size: " + var10);
+      int var3 = var10000;
+       var11 = -31371;
+      var10002 = -32059;
+      String var4 = "Path size: " + var2;
+      if (var3 == 0) {
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c(var4);
+         if (var1) {
+             var5 = -31368;
+             var12 = -14177;
+            var4 = "SUCCESS";
+         } else {
+            short var6 = -31382;
+             var13 = -1376;
+            var4 = "FAIL";
+         }
+      }
+
+      short var14 = -31366;
+      var10002 = -4190;
+      me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("RESULT: " + var4);
+   }
+
+   private final ArrayList<GridPathfinder.PathNode> followParents(
+      GridPathfinder.PathNode var1
+   ) {
+      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      ArrayList var3 = new ArrayList();
+      GridPathfinder.PathNode var4 = var1;
+      int var2 = var10000;
+
+      while (true) {
+         if (var4 != null) {
+            if (var2 == 0) {
+               break;
+            }
+
+            var3.add(var4);
+            var4 = (GridPathfinder.PathNode)this.closed
+               .get(var4.parent());
+            if (var2 != 0) {
+               continue;
+            }
+         }
+
+         break;
+      }
+
+      return var3;
+   }
+
+   private final GridPathfinder.PathPoint toPathPoint(GridPathfinder.PathNode node) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      BlockPos pos = node.position();
+      Double mapped = mode == 0 ? this.heightByTerrain.get(node.terrain()) : null;
+      double height = mapped == null ? 1.0 : mapped;
+      int xDistance = Math.abs(node.offset().a());
+      boolean longStep = mode == 0
+         ? xDistance > 1 || Math.abs(node.offset().c()) > 1
+         : (xDistance & 1) != 0;
+      double rise = node.surfaceY() - (node.position().getY() + height - node.offset().b());
+      boolean jump = mode == 0 ? rise > 0.5625 && node.terrain() != 10 : rise != 0.5625;
+      return new GridPathfinder.PathPoint(
+         pos.getX() + 0.5, pos.getY() + height, pos.getZ() + 0.5, longStep, node.position(), jump
+      );
+   }
+
+   private final GridPathfinder.PathPoint toSnowPoint(
+      GridPathfinder.PathNode var1
+   ) { ClientLevel var5 = null; // PX-FIX hoist
+        
+      BlockPos var3;
+      int var8;
+      label18: {
+         var8 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+         var3 = var1.position();
+         int var2 = var8;
+         if (var2 == 0) {
+             var5 = this.level();
+            if (var5 != null) {
+               BlockState var6 = var5.getBlockState(var3);
+               if (var6 != null) {
+                  Integer var7 = var6.getValue(SnowLayerBlock.LAYERS);
+                  if (var7 != null) {
+                     var8 = var7;
+                     break label18;
+                  }
+               }
+            }
+         }
+
+         var8 = 1;
+      }
+
+      int var4 = var8;
+      return new GridPathfinder.PathPoint(
+         var3.getX() + 0.5, var3.getY() + (var4 - 1) * 0.125, var3.getZ() + 0.5, false, var1.position(), false
+      );
+   }
+
+   private final ArrayList<GridPathfinder.PathPoint> smoothPath(
+      ArrayList<GridPathfinder.PathNode> nodes, double spacing
+   ) {
+      ArrayList<GridPathfinder.PathPoint> path = new ArrayList<>();
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      Iterable<GridPathfinder.PathNode> input = nodes;
+      Collection<GridPathfinder.PathPoint> mapped = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(input, 10));
+      ArrayList<GridPathfinder.PathPoint> points;
+      mapNodes: {
+         for (var node : input) {
+            List<Byte> snow = SNOW_CODES;
+            if (mode != 0) {
+               points = (ArrayList<GridPathfinder.PathPoint>)(ArrayList<?>)snow;
+               break mapNodes;
+            }
+            mapped.add(snow.contains(node.terrain()) ? this.toSnowPoint(node) : this.toPathPoint(node));
+         }
+         points = CollectionsKt.toCollection(mapped, new ArrayList<>());
+      }
+      if (mode == 0 && points.isEmpty()) return path;
+
+      ArrayList<GridPathfinder.PathPoint> corners = mode == 0 ? new ArrayList<>() : points;
+      corners.add(CollectionsKt.first(points));
+      int segment = 0;
+      simplify: {
+         for (int cursor = 0; cursor < points.size() - 1; ) {
+            int next = cursor + 1;
+            var initial = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(
+               points.get(cursor).asVector(), points.get(next).asVector()
+            );
+            int count = points.size();
+            if (mode != 0) {
+               segment = count;
+               break simplify;
+            }
+            // Stop at the first required jump or obstructed line of sight.
+            for (int look = cursor + 2; look < count; look++) {
+               if (points.get(look).requiresJump()) break;
+               var start = points.get(cursor);
+               Intrinsics.checkNotNullExpressionValue(start, "get(...)");
+               var end = points.get(look);
+               Intrinsics.checkNotNullExpressionValue(end, "get(...)");
+               if (!canSkipAhead(this, start, end)) break;
+               next = look;
+            }
+
+            var corner = points.get(next);
+            Intrinsics.checkNotNullExpressionValue(corner, "get(...)");
+            var heading = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(
+               points.get(cursor).asVector(), corner.asVector()
+            );
+            double offset = 0.2;
+            if (next < points.size() - 1
+               && Math.abs(me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(initial, heading).a()) > 40.0F
+               && spacing >= 1.0) {
+               var origin = points.get(cursor);
+               Intrinsics.checkNotNullExpressionValue(origin, "get(...)");
+               var incoming = new GridPathfinder.PathPoint(
+                  corner.x() - origin.x(), 0.0, corner.z() - origin.z(), false, null, false, 56, null
+               ).normalized();
+               int after = next + 1;
+               var outgoing = after < points.size()
+                  ? new GridPathfinder.PathPoint(
+                     points.get(after).x() - corner.x(), 0.0, points.get(after).z() - corner.z(),
+                     false, null, false, 56, null
+                  ).normalized()
+                  : incoming;
+               var cross = incoming.cross(outgoing);
+               var lateral = new GridPathfinder.PathPoint(-incoming.z(), 0.0, incoming.x(), false, null, false, 56, null);
+               // Only the perpendicular offset is scaled. Keep the absolute corner height.
+               corners.add(corner.add(lateral.scale(cross.y() > 0.0 ? offset : -offset)));
+            } else {
+               corners.add(corner);
+            }
+            cursor = next;
+         }
+         boolean atLast = Intrinsics.areEqual(CollectionsKt.last(corners).ground(), CollectionsKt.last(points).ground());
+         if (mode != 0) {
+            segment = atLast ? 1 : 0;
+            break simplify;
+         }
+         if (!atLast) corners.add(CollectionsKt.last(points));
+         this.lastCorners = corners;
+         path.add(corners.get(0));
+      }
+
+      int last = corners.size() - 1;
+      for (; segment < last; segment++) {
+         var start = corners.get(segment);
+         Intrinsics.checkNotNullExpressionValue(start, "get(...)");
+         var end = corners.get(segment + 1);
+         Intrinsics.checkNotNullExpressionValue(end, "get(...)");
+         boolean longStep = start.isLongStep();
+         if (mode != 0) return path;
+         if (longStep || end.isLongStep()) {
+            path.add(start);
+            continue;
+         }
+         double distance = start.distanceTo(end);
+         if (distance < 1.5 || spacing >= 1.0) {
+            path.add(end);
+            continue;
+         }
+         var previous = segment > 0 ? corners.get(segment - 1) : start;
+         Intrinsics.checkNotNull(previous);
+         var following = segment + 2 < corners.size() ? corners.get(segment + 2) : end;
+         Intrinsics.checkNotNull(following);
+         Vec3 entry = new Vec3(
+            end.x() - previous.x(), end.y() - previous.y(), end.z() - previous.z()
+         ).normalize();
+         Intrinsics.checkNotNullExpressionValue(entry, "normalize(...)");
+         Vec3 exit = new Vec3(
+            following.x() - start.x(), following.y() - start.y(), following.z() - start.z()
+         ).normalize();
+         Intrinsics.checkNotNullExpressionValue(exit, "normalize(...)");
+         double factor = 0.15;
+         if (segment > 0 && segment + 2 < corners.size()) {
+            float before = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(previous.asVector(), start.asVector()).a();
+            float current = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(start.asVector(), end.asVector()).a();
+            float after = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(end.asVector(), following.asVector()).a();
+            // The reference loads slot 23 twice for its second subtraction.
+            float turn = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(current - before)
+               + me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(after - after);
+            if (Math.abs(turn) > 50.0F) factor = 0.35;
+         }
+         double length = distance * factor;
+         var firstControl = new GridPathfinder.PathPoint(
+            start.x() + entry.x * length, start.y() + entry.y * length, start.z() + entry.z * length,
+            false, null, false, 56, null
+         );
+         var secondControl = new GridPathfinder.PathPoint(
+            end.x() - exit.x * length, end.y() - exit.y * length, end.z() - exit.z * length,
+            false, null, false, 56, null
+         );
+         int divisions = Math.max(1, (int)(distance / spacing));
+         ArrayList<GridPathfinder.PathPoint> samples = new ArrayList<>();
+         for (int i = 1; i <= divisions; i++) {
+            samples.add(this.cubicBezier(start, firstControl, secondControl, end, (double)i / divisions));
+            if (i == divisions) break;
+         }
+         double startY = start.y();
+         double endY = end.y();
+         double rise = (endY - startY) / RangesKt.coerceAtLeast(samples.size() - 1.0, 1.0);
+         for (int i = 0, count = samples.size(); i < count; i++) {
+            samples.get(i).setY(startY + i * rise);
+         }
+         path.addAll(samples);
+      }
+      path.add(CollectionsKt.last(corners));
+      return path;
+   }
+
+   // Cubic Bezier sample. The caller applies linear heights to the completed segment.
+   private final GridPathfinder.PathPoint cubicBezier(
+      GridPathfinder.PathPoint start, GridPathfinder.PathPoint firstControl,
+      GridPathfinder.PathPoint secondControl, GridPathfinder.PathPoint end, double t
+   ) {
+      double u = 1.0 - t;
+      double u2 = u * u;
+      double u3 = u2 * u;
+      double t2 = t * t;
+      double t3 = t2 * t;
+      double x = u3 * start.x() + 3 * u2 * t * firstControl.x() + 3 * u * t2 * secondControl.x() + t3 * end.x();
+      double y = u3 * start.y() + 3 * u2 * t * firstControl.y() + 3 * u * t2 * secondControl.y() + t3 * end.y();
+      double z = u3 * start.z() + 3 * u2 * t * firstControl.z() + 3 * u * t2 * secondControl.z() + t3 * end.z();
+      boolean jump = end.requiresJump();
+      BlockPos ground = end.ground();
+      return new GridPathfinder.PathPoint(x, y, z, false, ground, jump, 8, null);
+   }
+
+   private final byte terrainAt(BlockPos var1) { BlockState var5 = null; // PX-FIX hoist
+         Block var12 = null; // PX-FIX hoist
+         BlockState var11 = null; // PX-FIX hoist
+         short var10002 = (short)0; // PX-FIX hoist
+        
+      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      Byte var3 = (Byte)this.terrainCache.get(var1);
+      int var2 = var10000;
+      Byte var8 = var3;
+      if (var2 != 0) {
+         if (var3 == null) {
+            ClientLevel var10 = this.level();
+            if (var10 == null) {
+               return 0;
+            }
+
+            ClientLevel var4 = var10;
+             var11 = var4.getBlockState(var1);
+             var10002 = -31386;
+            short var10003 = -12100;
+            Intrinsics.checkNotNullExpressionValue(var11, "getBlockState(...)");
+             var5 = var11;
+             var12 = var5.getBlock();
+            var10002 = -31381;
+            var10003 = -12417;
+            Intrinsics.checkNotNullExpressionValue(var12, "getBlock(...)");
+            Block var6 = var12;
+            var10000 = ((var5.isAir()) ? 1 : 0);
+            label85:
+            if (var2 != 0) {
+               label107:
+               if (var10000 == 0) {
+                  var10000 = ((var5.getCollisionShape(var4, var1).isEmpty()) ? 1 : 0);
+                  if (var2 != 0) {
+                     if (var10000 != 0) {
+                        break label107;
+                     }
+
+                     var10000 = ((var6 instanceof SlabBlock) ? 1 : 0);
+                  }
+
+                  if (var2 != 0) {
+                     if (var10000 != 0 && var5.getValue(SlabBlock.TYPE) == SlabType.BOTTOM) {
+                        var10000 = 12;
+                        break label85;
+                     }
+
+                     var10000 = ((var6 instanceof StairBlock) ? 1 : 0);
+                  }
+
+                  if (var2 != 0) {
+                     if (var10000 != 0) {
+                        var10000 = 10;
+                        break label85;
+                     }
+
+                     var10000 = ((var6 instanceof CarpetBlock) ? 1 : 0);
+                  }
+
+                  if (var2 != 0) {
+                     if (var10000 != 0) {
+                        var10000 = 14;
+                        break label85;
+                     }
+
+                     var10000 = ((var6 instanceof FenceBlock) ? 1 : 0);
+                  }
+
+                  if (var2 == 0) {
+                     break label85;
+                  }
+
+                  label92:
+                  if (var10000 == 0) {
+                     var10000 = ((var6 instanceof WallBlock) ? 1 : 0);
+                     if (var2 != 0) {
+                        if (var10000 != 0) {
+                           break label92;
+                        }
+
+                        var10000 = ((var5.getFluidState().isEmpty()) ? 1 : 0);
+                     }
+
+                     if (var2 != 0) {
+                        if (var10000 == 0) {
+                           var10000 = 13;
+                           break label85;
+                        }
+
+                        var10000 = ((var6 instanceof SnowLayerBlock) ? 1 : 0);
+                     }
+
+                     if (var2 != 0) {
+                        if (var10000 != 0) {
+                           var10000 = var5.getValue(SnowLayerBlock.LAYERS);
+                           if (var2 != 0) {
+                              switch (var10000) {
+                                 case 1:
+                                    var10000 = 15;
+                                    break label85;
+                                 case 2:
+                                    var10000 = 7;
+                                    break label85;
+                                 case 3:
+                                    var10000 = 3;
+                                    break label85;
+                                 case 4:
+                                    var10000 = 1;
+                                    break label85;
+                                 case 5:
+                                    var10000 = 6;
+                                    break label85;
+                                 case 6:
+                                    var10000 = 5;
+                                    break label85;
+                                 case 7:
+                                    var10000 = 11;
+                                    break label85;
+                                 default:
+                                    var10000 = 4;
+                              }
+                           }
+                           break label85;
+                        }
+
+                        var10000 = ((Intrinsics.areEqual(var6, Blocks.SNOW)) ? 1 : 0);
+                     }
+
+                     if (var2 != 0) {
+                        var10000 = var10000 != 0 ? 9 : 8;
+                     }
+                     break label85;
+                  }
+
+                  var10000 = 6;
+                  break label85;
+               }
+
+               var10000 = 0;
+            }
+
+            int var7 = var10000;
+            ((Map)this.terrainCache).put(var1, Byte.valueOf((byte)var7));
+            return (byte)var7;
+         }
+
+         var8 = var3;
+      }
+
+      return var8;
+   }
+
+   private final boolean allowsFeet(BlockPos var1) {
+      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      byte var3 = this.terrainAt(var1);
+      int var2 = var10000;
+      byte var4 = var3;
+      if (var2 != 0) {
+         if (var3 != 0) {
+            if (var2 == 0) {
+               return (var3 != 0);
+            }
+
+            if (var3 != 14) {
+               return (0 != 0);
+            }
+         }
+
+         var4 = 1;
+      }
+
+      return (var4 != 0);
+   }
+
+   private final boolean isClear(BlockPos var1) {
+      int var2 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      int var10000 = this.terrainAt(var1);
+      if (var2 == 0) {
+         var10000 = var10000 == 0 ? 1 : 0;
+      }
+
+      return (var10000 != 0);
+   }
+
+   private static final double terrainPenalty(
+      GridPathfinder var0,
+      double var1,
+      double var3,
+      GridPathfinder.PathNode var5
+   ) { short var50 = (short)0; // PX-FIX hoist
+         short var49 = (short)0; // PX-FIX hoist
+         GridPathfinder var44 = null; // PX-FIX hoist
+         BlockPos var43 = null; // PX-FIX hoist
+         GridPathfinder var31 = null; // PX-FIX hoist
+         int var18 = 0; // PX-FIX hoist
+         byte var16 = (byte)0; // PX-FIX hoist
+         int var12 = 0; // PX-FIX hoist
+         boolean var11 = false; // PX-FIX hoist
+         short var10002 = (short)0; // PX-FIX hoist
+         int var40;
+         int var41;
+        
+      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      Double var7 = var0.penaltyCache.get(var5.position());
+      int var6 = var10000;
+      Object var33 = var7;
+      if (var6 != 0) {
+         if (var7 == null) {
+            double var24 = 0.0;
+            BlockPos var25 = var5.position();
+            var10000 = var5.terrain();
+            if (var6 != 0) {
+               var10000 = var10000 == 12 ? 1 : 0;
+            }
+
+            byte var26;
+            label173: {
+               int var10 = var10000;
+               var26 = ((byte)((SNOW_CODES.contains(var5.terrain())) ? 1 : 0));
+               var10000 = var10;
+               if (var6 != 0) {
+                  if (var10 == 0) {
+                     break label173;
+                  }
+
+                  var10000 = 0;
+               }
+
+                var12 = var10000;
+
+               for (me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var14 : var0.cardinalSteps) {
+                  byte var48;
+                  BlockPos var10001 = var25.offset(var14.a(), 0, var14.c());
+                  short var10003 = -31373;
+                  short var10004 = 17128;
+                  Intrinsics.checkNotNullExpressionValue(var10001, "offset(...)");
+                  byte var15 = var0.terrainAt(var10001);
+                  var10000 = var15;
+                  var48 = 12;
+                  label155:
+                  if (var6 != 0) {
+                     label153: {
+                        if (var15 != 12) {
+                           var10000 = ((SNOW_CODES.contains(var15)) ? 1 : 0);
+                           if (var6 == 0) {
+                              break label153;
+                           }
+
+                           if (var10000 == 0) {
+                              var10000 = var15;
+                              var48 = 9;
+                              if (var6 == 0) {
+                                 break label155;
+                              }
+
+                              if (var15 != 9) {
+                                 continue;
+                              }
+                           }
+                        }
+
+                        var10000 = ++var12;
+                     }
+
+                     var48 = 2;
+                  }
+
+                  if (var10000 >= var48) {
+                     break;
+                  }
+               }
+
+               if (var12 < 2) {
+                  var24 += 6.0;
+               }
+            }
+
+            label137:
+            for (Object var37 : var0.cardinalSteps) {
+               while (true) {
+                  me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var28 = (me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI)var37;
+                  int var29 = 1;
+
+                  while (true) {
+                     if (var29 >= 3) {
+                        continue label137;
+                     }
+
+                     label176: {
+                        BlockPos var38 = var25.offset(var28.a(), var29, var28.c());
+                         var10002 = -31373;
+                         var50 = 17128;
+                        Intrinsics.checkNotNullExpressionValue(var38, "offset(...)");
+                        BlockPos var30 = var38;
+                        GridPathfinder var39 = var0;
+                        if (var6 != 0) {
+                           var37 = (Boolean)var0.sideObstacleCache.get(var30);
+                           if (var6 == 0) {
+                              break;
+                           }
+
+                           if (var6 == 0) {
+                              return var24;
+                           }
+
+                           if (var37 != null) {
+                              var41 = ((Boolean)var37).booleanValue() ? 1 : 0;
+                              break label176;
+                           }
+
+                           var39 = var0;
+                        }
+
+                        GridPathfinder var19;
+                        label121: {
+                           label178: {
+                              var19 = var39;
+                              boolean var20 = false;
+                              byte var21 = var19.terrainAt(var30);
+                              var40 = var21;
+                              if (var6 != 0) {
+                                 if (var21 == 0) {
+                                    break label178;
+                                 }
+
+                                 var40 = var21;
+                              }
+
+                              if (var6 == 0) {
+                                 break label121;
+                              }
+
+                              if (var40 != 12) {
+                                 var40 = 1;
+                                 break label121;
+                              }
+                           }
+
+                           var40 = 0;
+                        }
+
+                        byte var22 = (byte)(var40);
+
+                        ((Map)var19.sideObstacleCache)
+                           .put(var30, Boolean.valueOf(var22 != 0));
+                        var41 = var22;
+                     }
+
+                      var16 = (byte)var41;
+                     var10000 = var16;
+                     if (var6 != 0) {
+                        if (var16 != 0) {
+                           var24 += var1;
+                        }
+
+                        var10000 = var26;
+                     }
+
+                     label109: {
+                        label108: {
+                           if (var6 != 0) {
+                              if (var10000 == 0) {
+                                 break label108;
+                              }
+
+                              var10000 = var29;
+                           }
+
+                           if (var10000 == 2) {
+                              label180: {
+                                  var43 = var25.offset(var28.a(), -1, var28.c());
+                                  var49 = -31373;
+                                 short var51 = 17128;
+                                 Intrinsics.checkNotNullExpressionValue(var43, "offset(...)");
+                                 BlockPos var17 = var43;
+                                  var44 = var0;
+                                 if (var6 != 0) {
+                                    Boolean var45 = (Boolean)var0.emptyBelowCache
+                                       .get(var17);
+                                    if (var45 != null) {
+                                       var10000 = var45 ? 1 : 0;
+                                       break label180;
+                                    }
+
+                                    var44 = var0;
+                                 }
+
+                                  var31 = var44;
+                                 boolean var32 = false;
+                                 var10000 = var31.terrainAt(var17);
+                                 if (var6 != 0) {
+                                    var10000 = var10000 == 0 ? 1 : 0;
+                                 }
+
+                                 int var23 = var10000;
+                                 ((Map)var31.emptyBelowCache)
+                                    .put(var17, Boolean.valueOf(var23 != 0));
+                                 var10000 = var23;
+                              }
+
+                               var18 = var10000;
+                              if (var6 == 0) {
+                                 break label109;
+                              }
+
+                              if (var18 != 0) {
+                                 var24 += var3;
+                              }
+                           }
+                        }
+
+                        var29++;
+                     }
+
+                     if (var6 == 0) {
+                        break label137;
+                     }
+                  }
+               }
+            }
+
+            ((Map)var0.penaltyCache).put(var5.position(), var24);
+            return var24;
+         }
+
+         var33 = var7;
+      }
+
+      double var9 = ((Number)var33).doubleValue();
+       var11 = false;
+      return var9;
+   }
+
+   private static final double horizontalHeuristic(GridPathfinder var0, BlockPos var1, BlockPos var2) { double var5 = 0.0; // PX-FIX hoist
+         Double var11 = null; // PX-FIX hoist
+        
+      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      Double var4 = var0.heuristicCache.get(var2);
+      int var3 = var10000;
+       var11 = var4;
+      if (var3 != 0) {
+         if (var4 == null) {
+             var5 = var2.getX() - var1.getX();
+            double var7 = var2.getZ() - var1.getZ();
+            double var9 = Math.sqrt(var5 * var5 + var7 * var7);
+            ((Map)var0.heuristicCache).put(var2, var9);
+            return var9;
+         }
+
+         var11 = var4;
+      }
+
+      return var11;
+   }
+
+   private static final boolean scanColumn(
+      BlockPos var0,
+      GridPathfinder var1,
+      ArrayList<GridPathfinder.PathNode> var2,
+      int var3,
+      int var4,
+      double var5
+   ) { double var12 = 0.0; // PX-FIX hoist
+         byte var11 = (byte)0; // PX-FIX hoist
+         short var10002 = (short)0; // PX-FIX hoist
+         int var16;
+         Object var18;
+        
+      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      BlockPos var10001 = var0.offset(var3, 0, var4);
+      short var10003 = -31363;
+      short var10004 = -13814;
+      Intrinsics.checkNotNullExpressionValue(var10001, "offset(...)");
+      BlockPos var8 = var10001;
+      int var9 = 1;
+      int var7 = var10000;
+
+      while (true) {
+         if (-5 < var9) {
+            BlockPos var15 = var8.offset(0, var9, 0);
+             var10002 = -31373;
+            var10003 = 17128;
+            Intrinsics.checkNotNullExpressionValue(var15, "offset(...)");
+            BlockPos var10 = var15;
+            var16 = (int)(((Map)var1.closed).containsKey(var10) ? 1 : 0);
+            if (var7 != 0) {
+               break;
+            }
+
+            if (var7 == 0) {
+               if (var16 != 0) {
+                  return false;
+               }
+
+               var16 = var1.terrainAt(var10);
+            }
+
+             var11 = (byte)var16;
+            if (var7 == 0) {
+               if (var11 != 0) {
+                  var10001 = var10.offset(0, 1, 0);
+                  var10003 = -31373;
+                  var10004 = 17128;
+                  Intrinsics.checkNotNullExpressionValue(var10001, "offset(...)");
+                  var10000 = ((var1.allowsFeet(var10001)) ? 1 : 0);
+                  if (var7 == 0) {
+                     if (var10000 == 0) {
+                        return false;
+                     }
+
+                     var10001 = var10.offset(0, 2, 0);
+                     var10003 = -31373;
+                     var10004 = 17128;
+                     Intrinsics.checkNotNullExpressionValue(var10001, "offset(...)");
+                     var10000 = ((var1.isClear(var10001)) ? 1 : 0);
+                  }
+
+                  if (var7 == 0) {
+                     if (var10000 == 0) {
+                        return false;
+                     }
+
+                     var10000 = var9;
+                  }
+
+                  label72:
+                  if (var7 == 0) {
+                     if (var10000 < 0) {
+                        var10001 = var8.offset(0, 2, 0);
+                        var10003 = -31373;
+                        var10004 = 17128;
+                        Intrinsics.checkNotNullExpressionValue(var10001, "offset(...)");
+                        var10000 = ((var1.isClear(var10001)) ? 1 : 0);
+                        if (var7 != 0) {
+                           break label72;
+                        }
+
+                        if (var10000 == 0) {
+                           return false;
+                        }
+                     }
+
+                     var10000 = var9;
+                  }
+
+                  label65: {
+                     label64: {
+                        if (var7 == 0) {
+                           if (var10000 != 1) {
+                              break label64;
+                           }
+
+                           var18 = var1;
+                           var10001 = var0.offset(0, 3, 0);
+                           var10003 = -31373;
+                           var10004 = 17128;
+                           Intrinsics.checkNotNullExpressionValue(var10001, "offset(...)");
+                           if (var7 != 0) {
+                              break label65;
+                           }
+
+                           var10000 = ((var1.isClear(var10001)) ? 1 : 0);
+                        }
+
+                        if (var10000 == 0) {
+                           return false;
+                        }
+                     }
+
+                     var18 = ((HashMap)var1.heightByTerrain).get(var11);
+                  }
+
+                  Intrinsics.checkNotNull(var18);
+                  var12 = ((Number)var18).doubleValue();
+                  GridPathfinder.PathNode var14 = new GridPathfinder.PathNode(
+                     var10,
+                     var11,
+                     new me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(
+                        var3, var9, var4
+                     ),
+                     var12
+                  );
+                  var2.add(var14);
+                  var10000 = var9;
+                  if (var7 == 0) {
+                     var10000 = var9 == 0 ? 1 : 0;
+                  }
+
+                  return (var10000 != 0);
+               }
+
+               var9--;
+            }
+
+            if (var7 == 0) {
+               continue;
+            }
+         }
+
+         var16 = 0;
+         break;
+      }
+
+      return var16 != 0;
+   }
+
+   private static final boolean canSkipAhead(
+      GridPathfinder solver, GridPathfinder.PathPoint from, GridPathfinder.PathPoint to
+   ) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      double dy = to.y() - from.y();
+      Vec3 low = new Vec3(0.0, dy == 0.0 ? 0.5 : (dy > 0.0 ? 0.7 : 0.4), 0.0);
+      Vec3 high = new Vec3(0.0, dy == 0.0 ? 1.5 : (dy > 0.0 ? 1.7 : 1.4), 0.0);
+      Vec3 lowFrom = from.asVector().add(low);
+      Intrinsics.checkNotNullExpressionValue(lowFrom, "add(...)");
+      Vec3 lowTo = to.asVector().add(low);
+      Intrinsics.checkNotNullExpressionValue(lowTo, "add(...)");
+      Vec3 highFrom = from.asVector().add(high);
+      Intrinsics.checkNotNullExpressionValue(highFrom, "add(...)");
+      Vec3 highTo = to.asVector().add(high);
+      Intrinsics.checkNotNullExpressionValue(highTo, "add(...)");
+
+      ClientLevel level = solver.level();
+      if (mode == 0 && level == null) return false;
+      ClipContext.Block blocks = ClipContext.Block.COLLIDER;
+      Fluid fluids = Fluid.NONE;
+      LocalPlayer player = solver.minecraft.player;
+      if (player == null) return false;
+      BlockHitResult result = level.clip(new ClipContext(lowFrom, lowTo, blocks, fluids, player));
+      if ((mode == 0 && result == null) || result.getType() != Type.MISS) return false;
+
+      // The second ray observes the level and player again after the first clip.
+      level = solver.level();
+      if (mode == 0 && level == null) return false;
+      blocks = ClipContext.Block.COLLIDER;
+      fluids = Fluid.NONE;
+      player = solver.minecraft.player;
+      if (player == null) return false;
+      result = level.clip(new ClipContext(highFrom, highTo, blocks, fluids, player));
+      if ((mode == 0 && result == null) || result.getType() != Type.MISS) return false;
+
+      var sampler = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      Vec3 start = from.asVector().add(0.0, -0.5, 0.0);
+      Intrinsics.checkNotNullExpressionValue(start, "add(...)");
+      Vec3 end = to.asVector().add(0.0, -0.5, 0.0);
+      Intrinsics.checkNotNullExpressionValue(end, "add(...)");
+      Iterator<?> positions = sampler.b(start, end).iterator();
+      Intrinsics.checkNotNullExpressionValue(positions, "iterator(...)");
+      samples:
+      while (positions.hasNext()) {
+         Object sample = positions.next();
+         Intrinsics.checkNotNullExpressionValue(sample, "next(...)");
+         BlockPos ground = (BlockPos)sample;
+         Iterable<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI> directions = solver.cardinalSteps;
+         if (mode != 0 || !(directions instanceof Collection<?> collection) || !collection.isEmpty()) {
+            for (var direction : directions) {
+               BlockPos side = ground.offset(direction.a(), 2, direction.c());
+               Intrinsics.checkNotNullExpressionValue(side, "offset(...)");
+               int occupied = solver.terrainAt(side);
+               // Preserve the alternate branch at bytecode offsets 609 through 629.
+               while (occupied != 0) {
+                  if (mode == 0) continue samples;
+                  occupied = 1;
+               }
+            }
+         }
+         byte type = solver.terrainAt(ground);
+         if (mode != 0) return (type & 1) != 0;
+         if (type == 0 || type == 13) return false;
+         BlockPos feet = ground.offset(0, 1, 0);
+         Intrinsics.checkNotNullExpressionValue(feet, "offset(...)");
+         if (!solver.allowsFeet(feet)) return false;
+         BlockPos body = ground.offset(0, 2, 0);
+         Intrinsics.checkNotNullExpressionValue(body, "offset(...)");
+         if (!solver.isClear(body)) return false;
+         BlockPos head = ground.offset(0, 3, 0);
+         Intrinsics.checkNotNullExpressionValue(head, "offset(...)");
+         if (!solver.isClear(head)) return false;
+      }
+      return true;
+   }
+
+   public GridPathfinder() {
+      this(null, null, 3, null);
+   }
+
+   // $VF: Irreducible bytecode was duplicated to produce valid code
+   static { String[] var5 = null; // PX-FIX hoist
+         byte var10002 = (byte)0; // PX-FIX hoist
+        
+   pxClinit: { // PX-FIX
+      char[] var21 = null; // PX-FIX
+       var5 = new String[28];
+      int var3 = 0;
+      String var2 = "Ù\u008dfU\u0000L\u001c§I\u0088Ö\u000f[&\u0011éÈb¥ß\u0094Ëâ\u001dòQM\r½:\u00896ôXØ\u001d\u0005Ö~>ÛF)ßSq¨#\u00adÿ_\u008a\u0001ð7¢\u00127¾§íFÎyÊz/\u0081Å\u0000¿\u0006ù<©UBcßr\u0087\u009a\u00989k@õõ\u0006_g(¡1\u008dÎÐ|/ËÙùò>\u009eé\t\u0001\u0085é±ý\u000eóF\u0016\u001a\u009c`Jm¡\tî!\u0097\u001b\u0007ÌüZ\u001e&4\u0087\b\u000b\u008bñ\u008cû\u001dG\u009b\be°^\u0093½VµÎ\u000b÷\u0094i\u008aôÈ.\u0084-&q\r\u00820È³²±\u0089DR#t¢Ã\töa¼¬ËÎ\u0087æû\u0017 Üå\u0083Õþ®¥]\u001d-\u0012e\u008f\"¡\u0099u}Fs=N\ff\u0087±¶x\u009dÒ\u0083\u0015ê\u0006õ\u0006¥\u0004°w\u009b\\\u000b=Cú\u008c\u0093wnÀ\u0007d\u001f\u0010Ñ\u0015|\u001f\u0018\u007f)ixºôsö\u0090á\u0019\t¬Ò÷Ú¢\u0000ª?^\b\u0014ØÄÇOtÑ¶\n¬\u0011\u0086üE}Ù\u0002\bÄ\u000eªÆ=\nùbæ-4\u0001\\ Á;\rñü¦*\u007f\u00820\"eï\u0092;\u001f\b[C-´r\u001av{\r\u000b¤'\"q®QÆÄI¦ï\u0099\u0004åUÂ²\u000eR\bR£^Ek¹\u0099ü\u001f\u007f\u008b\u0089\u00116ç;S\u0083\u009cdò\u0004\u008eT[HñÒø\n";
+      int var4 = "Ù\u008dfU\u0000L\u001c§I\u0088Ö\u000f[&\u0011éÈb¥ß\u0094Ëâ\u001dòQM\r½:\u00896ôXØ\u001d\u0005Ö~>ÛF)ßSq¨#\u00adÿ_\u008a\u0001ð7¢\u00127¾§íFÎyÊz/\u0081Å\u0000¿\u0006ù<©UBcßr\u0087\u009a\u00989k@õõ\u0006_g(¡1\u008dÎÐ|/ËÙùò>\u009eé\t\u0001\u0085é±ý\u000eóF\u0016\u001a\u009c`Jm¡\tî!\u0097\u001b\u0007ÌüZ\u001e&4\u0087\b\u000b\u008bñ\u008cû\u001dG\u009b\be°^\u0093½VµÎ\u000b÷\u0094i\u008aôÈ.\u0084-&q\r\u00820È³²±\u0089DR#t¢Ã\töa¼¬ËÎ\u0087æû\u0017 Üå\u0083Õþ®¥]\u001d-\u0012e\u008f\"¡\u0099u}Fs=N\ff\u0087±¶x\u009dÒ\u0083\u0015ê\u0006õ\u0006¥\u0004°w\u009b\\\u000b=Cú\u008c\u0093wnÀ\u0007d\u001f\u0010Ñ\u0015|\u001f\u0018\u007f)ixºôsö\u0090á\u0019\t¬Ò÷Ú¢\u0000ª?^\b\u0014ØÄÇOtÑ¶\n¬\u0011\u0086üE}Ù\u0002\bÄ\u000eªÆ=\nùbæ-4\u0001\\ Á;\rñü¦*\u007f\u00820\"eï\u0092;\u001f\b[C-´r\u001av{\r\u000b¤'\"q®QÆÄI¦ï\u0099\u0004åUÂ²\u000eR\bR£^Ek¹\u0099ü\u001f\u007f\u008b\u0089\u00116ç;S\u0083\u009cdò\u0004\u008eT[HñÒø\n"
+         .length();
+      char var1 = 11;
+      int var9 = -1;
+
+      label52:
+      while (true) {
+         byte var10000 = 72;
+         String var10001 = var2.substring(++var9, var9 + var1);
+          var10002 = -1;
+
+         while (true) {
+            label47: {
+               char[] var25 = var10001.toCharArray();
+               int var10004 = var25.length;
+               int var6 = 0;
+               byte var28 = var10000;
+               var21 = var25;
+               int var15 = var10004;
+               byte var33;
+               char[] var37;
+               int var10006;
+               if (var10004 <= 1) {
+                  var37 = var25;
+                  var33 = var10000;
+                  var10006 = var6;
+               } else {
+                  var28 = var10000;
+                  var15 = var10004;
+                  if (var10004 <= var6) {
+                     break label47;
+                  }
+
+                  var37 = var25;
+                  var33 = var10000;
+                  var10006 = var6;
+               }
+
+               while (true) {
+                  var37[var10006] = (char)(var37[var10006] ^ var33 ^ switch (var6 % 7) {
+                     case 0 -> 22;
+                     case 1 -> 11;
+                     case 2 -> 58;
+                     case 3 -> 29;
+                     case 4 -> 5;
+                     case 5 -> 109;
+                     default -> 28;
+                  });
+                  var6++;
+                  if (var28 == 0) {
+                     var10006 = var28;
+                     var37 = var21;
+                     var33 = var28;
+                  } else {
+                     if (var15 <= var6) {
+                        break;
+                     }
+
+                     var37 = var21;
+                     var33 = var28;
+                     var10006 = var6;
+                  }
+               }
+            }
+
+            String var30 = new String(var21).intern();
+            switch (var10002) {
+               case 0:
+                  var5[var3++] = var30;
+                  if ((var9 += var1) >= var4) {
+                     a = var5;
+                     b = new String[28];
+                     COMPANION = new GridPathfinder.Companion((kotlin.jvm.internal.DefaultConstructorMarker) null);
+                     Byte[] var7 = new Byte[]{(byte)15, (byte)7, (byte)3, (byte)1, (byte)6, (byte)5, (byte)11, (byte)4};
+                     SNOW_CODES = CollectionsKt.listOf(var7);
+                     break pxClinit; // PX-FIX
+                  }
+
+                  var1 = var2.charAt(var9);
+                  break;
+               default:
+                  var5[var3++] = var30;
+                  if ((var9 += var1) < var4) {
+                     var1 = var2.charAt(var9);
+                     continue label52;
+                  }
+
+                  var2 = "aÛ\r7ÕÛ3ò\u0012Ü÷lù©dû.[¿¿Ëáç\u0090\u0087ß¾";
+                  var4 = "aÛ\r7ÕÛ3ò\u0012Ü÷lù©dû.[¿¿Ëáç\u0090\u0087ß¾".length();
+                  var1 = '\b';
+                  var9 = -1;
+            }
+
+            var10000 = 54;
+            var10001 = var2.substring(++var9, var9 + var1);
+            var10002 = 0;
+         }
+      }
+   } // PX-FIX end pxClinit
+   }
+
+   private static String a(int var0, int var1) { int var5 = 0; // PX-FIX hoist
+         char var10002 = '\0'; // PX-FIX hoist
+        
+      int var2 = (var0 ^ -31363) & 65535;
+      if (b[var2] == null) {
+         char[] var3 = a[var2].toCharArray();
+
+         short var4 = switch (var3[0] & 0xFF) {
+            case 0 -> 149;
+            case 1 -> 40;
+            case 2 -> 247;
+            case 3 -> 172;
+            case 4 -> 189;
+            case 5 -> 83;
+            case 6 -> 95;
+            case 7 -> 91;
+            case 8 -> 168;
+            case 9 -> 47;
+            case 10 -> 75;
+            case 11 -> 131;
+            case 12 -> 128;
+            case 13 -> 90;
+            case 14 -> 217;
+            case 15 -> 28;
+            case 16 -> 27;
+            case 17 -> 250;
+            case 18 -> 216;
+            case 19 -> 237;
+            case 20 -> 121;
+            case 21 -> 6;
+            case 22 -> 150;
+            case 23 -> 5;
+            case 24 -> 48;
+            case 25 -> 179;
+            case 26 -> 70;
+            case 27 -> 158;
+            case 28 -> 201;
+            case 29 -> 200;
+            case 30 -> 175;
+            case 31 -> 13;
+            case 32 -> 194;
+            case 33 -> 122;
+            case 34 -> 185;
+            case 35 -> 164;
+            case 36 -> 142;
+            case 37 -> 144;
+            case 38 -> 79;
+            case 39 -> 130;
+            case 40 -> 16;
+            case 41 -> 159;
+            case 42 -> 39;
+            case 43 -> 138;
+            case 44 -> 226;
+            case 45 -> 177;
+            case 46 -> 196;
+            case 47 -> 171;
+            case 48 -> 22;
+            case 49 -> 161;
+            case 50 -> 219;
+            case 51 -> 61;
+            case 52 -> 203;
+            case 53 -> 211;
+            case 54 -> 76;
+            case 55 -> 253;
+            case 56 -> 97;
+            case 57 -> 145;
+            case 58 -> 15;
+            case 59 -> 57;
+            case 60 -> 94;
+            case 61 -> 132;
+            case 62 -> 69;
+            case 63 -> 165;
+            case 64 -> 212;
+            case 65 -> 104;
+            case 66 -> 243;
+            case 67 -> 30;
+            case 68 -> 7;
+            case 69 -> 8;
+            case 70 -> 143;
+            case 71 -> 221;
+            case 72 -> 2;
+            case 73 -> 80;
+            case 74 -> 54;
+            case 75 -> 236;
+            case 76 -> 102;
+            case 77 -> 38;
+            case 78 -> 157;
+            case 79 -> 245;
+            case 80 -> 110;
+            case 81 -> 188;
+            case 82 -> 21;
+            case 83 -> 118;
+            case 84 -> 141;
+            case 85 -> 77;
+            case 86 -> 182;
+            case 87 -> 136;
+            case 88 -> 186;
+            case 89 -> 227;
+            case 90 -> 120;
+            case 91 -> 43;
+            case 92 -> 208;
+            case 93 -> 160;
+            case 94 -> 239;
+            case 95 -> 199;
+            case 96 -> 67;
+            case 97 -> 254;
+            case 98 -> 210;
+            case 99 -> 220;
+            case 100 -> 51;
+            case 101 -> 135;
+            case 102 -> 103;
+            case 103 -> 162;
+            case 104 -> 148;
+            case 105 -> 72;
+            case 106 -> 181;
+            case 107 -> 41;
+            case 108 -> 192;
+            case 109 -> 197;
+            case 110 -> 35;
+            case 111 -> 62;
+            case 112 -> 218;
+            case 113 -> 105;
+            case 114 -> 24;
+            case 115 -> 96;
+            case 116 -> 229;
+            case 117 -> 166;
+            case 118 -> 124;
+            case 119 -> 63;
+            case 120 -> 127;
+            case 121 -> 111;
+            case 122 -> 153;
+            case 123 -> 119;
+            case 124 -> 190;
+            case 125 -> 242;
+            case 126 -> 9;
+            case 127 -> 36;
+            case 128 -> 180;
+            case 129 -> 112;
+            case 130 -> 59;
+            case 131 -> 238;
+            case 132 -> 230;
+            case 133 -> 251;
+            case 134 -> 17;
+            case 135 -> 34;
+            case 136 -> 225;
+            case 137 -> 25;
+            case 138 -> 68;
+            case 139 -> 152;
+            case 140 -> 235;
+            case 141 -> 49;
+            case 142 -> 224;
+            case 143 -> 37;
+            case 144 -> 147;
+            case 145 -> 99;
+            case 146 -> 222;
+            case 147 -> 133;
+            case 148 -> 20;
+            case 149 -> 73;
+            case 150 -> 12;
+            case 151 -> 206;
+            case 152 -> 64;
+            case 153 -> 151;
+            case 154 -> 155;
+            case 155 -> 231;
+            case 156 -> 66;
+            case 157 -> 232;
+            case 158 -> 255;
+            case 159 -> 26;
+            case 160 -> 125;
+            case 161 -> 11;
+            case 162 -> 173;
+            case 163 -> 107;
+            case 164 -> 98;
+            case 165 -> 249;
+            case 166 -> 58;
+            case 167 -> 174;
+            case 168 -> 233;
+            case 169 -> 204;
+            case 170 -> 167;
+            case 171 -> 89;
+            case 172 -> 215;
+            case 173 -> 202;
+            case 174 -> 10;
+            case 175 -> 117;
+            case 176 -> 0;
+            case 177 -> 87;
+            case 178 -> 29;
+            case 179 -> 109;
+            case 180 -> 101;
+            case 181 -> 116;
+            case 182 -> 71;
+            case 183 -> 81;
+            case 184 -> 129;
+            case 185 -> 42;
+            case 186 -> 65;
+            case 187 -> 163;
+            case 188 -> 207;
+            case 189 -> 246;
+            case 190 -> 3;
+            case 191 -> 176;
+            case 192 -> 156;
+            case 193 -> 74;
+            case 194 -> 56;
+            case 195 -> 92;
+            case 196 -> 44;
+            case 197 -> 115;
+            case 198 -> 93;
+            case 199 -> 187;
+            case 200 -> 252;
+            case 201 -> 146;
+            case 202 -> 45;
+            case 203 -> 193;
+            case 204 -> 123;
+            case 205 -> 240;
+            case 206 -> 244;
+            case 207 -> 139;
+            case 208 -> 134;
+            case 209 -> 137;
+            case 210 -> 170;
+            case 211 -> 154;
+            case 212 -> 205;
+            case 213 -> 100;
+            case 214 -> 88;
+            case 215 -> 140;
+            case 216 -> 191;
+            case 217 -> 183;
+            case 218 -> 209;
+            case 219 -> 60;
+            case 220 -> 85;
+            case 221 -> 18;
+            case 222 -> 31;
+            case 223 -> 55;
+            case 224 -> 178;
+            case 225 -> 195;
+            case 226 -> 126;
+            case 227 -> 23;
+            case 228 -> 32;
+            case 229 -> 241;
+            case 230 -> 108;
+            case 231 -> 106;
+            case 232 -> 234;
+            case 233 -> 53;
+            case 234 -> 169;
+            case 235 -> 1;
+            case 236 -> 228;
+            case 237 -> 14;
+            case 238 -> 184;
+            case 239 -> 248;
+            case 240 -> 198;
+            case 241 -> 52;
+            case 242 -> 223;
+            case 243 -> 19;
+            case 244 -> 114;
+            case 245 -> 84;
+            case 246 -> 50;
+            case 247 -> 82;
+            case 248 -> 214;
+            case 249 -> 78;
+            case 250 -> 213;
+            case 251 -> 86;
+            case 252 -> 33;
+            case 253 -> 113;
+            case 254 -> 4;
+            default -> 46;
+         };
+          var5 = (var1 & 0xFF) - var4;
+         if (var5 < 0) {
+            var5 += 256;
+         }
+
+         int var6 = ((var1 & 65535) >>> 8) - var4;
+         if (var6 < 0) {
+            var6 += 256;
+         }
+
+         for (int var7 = 0; var7 < var3.length; var7++) {
+            int var8 = var7 % 2;
+             var10002 = var3[var7];
+            if (var8 == 0) {
+               var3[var7] = (char)(var10002 ^ var5);
+               var5 = ((var5 >>> 3 | var5 << 5) ^ var3[var7]) & 0xFF;
+            } else {
+               var3[var7] = (char)(var10002 ^ var6);
+               var6 = ((var6 >>> 3 | var6 << 5) ^ var3[var7]) & 0xFF;
+            }
+         }
+
+         b[var2] = new String(var3).intern();
+      }
+
+      return b[var2];
+   }
+
+   public static final class PathNode {
+      @NotNull
+      private final BlockPos position;
+      private final byte terrain;
+      @NotNull
+      private final me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI offset;
+      private final double surfaceY;
+      private double totalScore;
+      private double heuristic;
+      private double travelCost;
+      @Nullable
+      private BlockPos parent;
+      private static String[] a;
+      private static String[] b;
+
+      public PathNode(
+         @NotNull BlockPos var1,
+         byte var2,
+         @NotNull me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var3,
+         double var4
+      ) { short var10002 = (short)0; // PX-FIX hoist
+        
+         short var10001 = 7635;
+          var10002 = 15495;
+         Intrinsics.checkNotNullParameter(var1, "pos");
+         var10001 = 7634;
+         var10002 = 28320;
+         Intrinsics.checkNotNullParameter(var3, "offset");
+         super();
+         this.position = var1;
+         this.terrain = var2;
+         this.offset = var3;
+         this.surfaceY = this.position
+               .getY()
+            + var4;
+      }
+
+      @NotNull
+      public final BlockPos position() {
+         return this.position;
+      }
+
+      public final byte terrain() {
+         return this.terrain;
+      }
+
+      @NotNull
+      public final me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI offset() {
+         return this.offset;
+      }
+
+      public final double surfaceY() {
+         return this.surfaceY;
+      }
+
+      public final double totalScore() {
+         return this.totalScore;
+      }
+
+      public final void setTotalScore(double var1) {
+         this.totalScore = var1;
+      }
+
+      public final double heuristic() {
+         return this.heuristic;
+      }
+
+      public final void setHeuristic(double var1) {
+         this.heuristic = var1;
+      }
+
+      public final double travelCost() {
+         return this.travelCost;
+      }
+
+      public final void setTravelCost(double var1) {
+         this.travelCost = var1;
+         this.totalScore = this.heuristic
+            + this.travelCost;
+      }
+
+      @Nullable
+      public final BlockPos parent() {
+         return this.parent;
+      }
+
+      public final void setParent(@Nullable BlockPos var1) {
+         this.parent = var1;
+      }
+
+      // $VF: Irreducible bytecode was duplicated to produce valid code
+      static { String[] var5 = null; // PX-FIX hoist
+         byte var13 = (byte)0; // PX-FIX hoist
+        
+   pxClinit: { // PX-FIX
+          var5 = new String[2];
+         int var3 = 0;
+         String var2 = "5\\ôÜka\u0003?Y\\";
+         int var4 = "5\\ôÜka\u0003?Y\\".length();
+         char var1 = 6;
+         int var0 = -1;
+
+         while (true) {
+            char[] var10002;
+            label38: {
+               char[] var10003 = var2.substring(++var0, var0 + var1).toCharArray();
+               int var10004 = var10003.length;
+               int var6 = 0;
+                var13 = 4;
+               var10002 = var10003;
+               int var8 = var10004;
+               byte var16;
+               char[] var10005;
+               int var10006;
+               if (var10004 <= 1) {
+                  var10005 = var10003;
+                  var16 = 4;
+                  var10006 = var6;
+               } else {
+                  var13 = 4;
+                  var8 = var10004;
+                  if (var10004 <= var6) {
+                     break label38;
+                  }
+
+                  var10005 = var10003;
+                  var16 = 4;
+                  var10006 = var6;
+               }
+
+               while (true) {
+                  var10005[var10006] = (char)(var10005[var10006] ^ var16 ^ switch (var6 % 7) {
+                     case 0 -> 48;
+                     case 1 -> 2;
+                     case 2 -> 52;
+                     case 3 -> 74;
+                     case 4 -> 56;
+                     case 5 -> 94;
+                     default -> 68;
+                  });
+                  var6++;
+                  if (var13 == 0) {
+                     var10006 = var13;
+                     var10005 = var10002;
+                     var16 = var13;
+                  } else {
+                     if (var8 <= var6) {
+                        break;
+                     }
+
+                     var10005 = var10002;
+                     var16 = var13;
+                     var10006 = var6;
+                  }
+               }
+            }
+
+            String var15 = new String(var10002).intern();
+            byte var10 = -1;
+            var5[var3++] = var15;
+            if ((var0 += var1) >= var4) {
+               a = var5;
+               b = new String[2];
+               break pxClinit; // PX-FIX
+            }
+
+            var1 = var2.charAt(var0);
+         }
+   } // PX-FIX end pxClinit
+      }
+
+      private static String a(int var0, int var1) { int var5 = 0; // PX-FIX hoist
+         char var10002 = '\0'; // PX-FIX hoist
+        
+         int var2 = (var0 ^ 7634) & 65535;
+         if (b[var2] == null) {
+            char[] var3 = a[var2].toCharArray();
+
+            short var4 = switch (var3[0] & 0xFF) {
+               case 0 -> 96;
+               case 1 -> 50;
+               case 2 -> 90;
+               case 3 -> 199;
+               case 4 -> 48;
+               case 5 -> 79;
+               case 6 -> 20;
+               case 7 -> 108;
+               case 8 -> 15;
+               case 9 -> 45;
+               case 10 -> 149;
+               case 11 -> 12;
+               case 12 -> 168;
+               case 13 -> 92;
+               case 14 -> 21;
+               case 15 -> 187;
+               case 16 -> 177;
+               case 17 -> 76;
+               case 18 -> 160;
+               case 19 -> 51;
+               case 20 -> 229;
+               case 21 -> 249;
+               case 22 -> 230;
+               case 23 -> 47;
+               case 24 -> 26;
+               case 25 -> 232;
+               case 26 -> 170;
+               case 27 -> 214;
+               case 28 -> 93;
+               case 29 -> 24;
+               case 30 -> 39;
+               case 31 -> 4;
+               case 32 -> 42;
+               case 33 -> 95;
+               case 34 -> 155;
+               case 35 -> 34;
+               case 36 -> 235;
+               case 37 -> 85;
+               case 38 -> 31;
+               case 39 -> 43;
+               case 40 -> 9;
+               case 41 -> 11;
+               case 42 -> 241;
+               case 43 -> 17;
+               case 44 -> 227;
+               case 45 -> 188;
+               case 46 -> 35;
+               case 47 -> 73;
+               case 48 -> 22;
+               case 49 -> 37;
+               case 50 -> 87;
+               case 51 -> 236;
+               case 52 -> 112;
+               case 53 -> 254;
+               case 54 -> 38;
+               case 55 -> 195;
+               case 56 -> 67;
+               case 57 -> 13;
+               case 58 -> 210;
+               case 59 -> 116;
+               case 60 -> 204;
+               case 61 -> 19;
+               case 62 -> 74;
+               case 63 -> 218;
+               case 64 -> 240;
+               case 65 -> 23;
+               case 66 -> 78;
+               case 67 -> 105;
+               case 68 -> 94;
+               case 69 -> 186;
+               case 70 -> 251;
+               case 71 -> 25;
+               case 72 -> 213;
+               case 73 -> 33;
+               case 74 -> 89;
+               case 75 -> 30;
+               case 76 -> 161;
+               case 77 -> 252;
+               case 78 -> 104;
+               case 79 -> 245;
+               case 80 -> 247;
+               case 81 -> 202;
+               case 82 -> 52;
+               case 83 -> 233;
+               case 84 -> 110;
+               case 85 -> 139;
+               case 86 -> 81;
+               case 87 -> 152;
+               case 88 -> 192;
+               case 89 -> 255;
+               case 90 -> 221;
+               case 91 -> 183;
+               case 92 -> 185;
+               case 93 -> 144;
+               case 94 -> 56;
+               case 95 -> 103;
+               case 96 -> 217;
+               case 97 -> 156;
+               case 98 -> 234;
+               case 99 -> 166;
+               case 100 -> 133;
+               case 101 -> 142;
+               case 102 -> 130;
+               case 103 -> 72;
+               case 104 -> 179;
+               case 105 -> 121;
+               case 106 -> 174;
+               case 107 -> 83;
+               case 108 -> 220;
+               case 109 -> 191;
+               case 110 -> 102;
+               case 111 -> 248;
+               case 112 -> 197;
+               case 113 -> 153;
+               case 114 -> 127;
+               case 115 -> 106;
+               case 116 -> 61;
+               case 117 -> 134;
+               case 118 -> 164;
+               case 119 -> 0;
+               case 120 -> 119;
+               case 121 -> 99;
+               case 122 -> 117;
+               case 123 -> 111;
+               case 124 -> 53;
+               case 125 -> 140;
+               case 126 -> 60;
+               case 127 -> 10;
+               case 128 -> 109;
+               case 129 -> 59;
+               case 130 -> 123;
+               case 131 -> 125;
+               case 132 -> 178;
+               case 133 -> 159;
+               case 134 -> 57;
+               case 135 -> 64;
+               case 136 -> 163;
+               case 137 -> 238;
+               case 138 -> 244;
+               case 139 -> 173;
+               case 140 -> 239;
+               case 141 -> 148;
+               case 142 -> 212;
+               case 143 -> 215;
+               case 144 -> 146;
+               case 145 -> 114;
+               case 146 -> 237;
+               case 147 -> 208;
+               case 148 -> 207;
+               case 149 -> 176;
+               case 150 -> 129;
+               case 151 -> 54;
+               case 152 -> 158;
+               case 153 -> 71;
+               case 154 -> 147;
+               case 155 -> 172;
+               case 156 -> 250;
+               case 157 -> 63;
+               case 158 -> 7;
+               case 159 -> 169;
+               case 160 -> 138;
+               case 161 -> 242;
+               case 162 -> 141;
+               case 163 -> 77;
+               case 164 -> 14;
+               case 165 -> 41;
+               case 166 -> 62;
+               case 167 -> 182;
+               case 168 -> 203;
+               case 169 -> 122;
+               case 170 -> 206;
+               case 171 -> 198;
+               case 172 -> 124;
+               case 173 -> 222;
+               case 174 -> 2;
+               case 175 -> 6;
+               case 176 -> 3;
+               case 177 -> 98;
+               case 178 -> 27;
+               case 179 -> 18;
+               case 180 -> 200;
+               case 181 -> 137;
+               case 182 -> 162;
+               case 183 -> 5;
+               case 184 -> 175;
+               case 185 -> 219;
+               case 186 -> 32;
+               case 187 -> 184;
+               case 188 -> 97;
+               case 189 -> 154;
+               case 190 -> 226;
+               case 191 -> 118;
+               case 192 -> 224;
+               case 193 -> 55;
+               case 194 -> 205;
+               case 195 -> 75;
+               case 196 -> 46;
+               case 197 -> 225;
+               case 198 -> 246;
+               case 199 -> 113;
+               case 200 -> 193;
+               case 201 -> 82;
+               case 202 -> 128;
+               case 203 -> 223;
+               case 204 -> 69;
+               case 205 -> 88;
+               case 206 -> 101;
+               case 207 -> 107;
+               case 208 -> 40;
+               case 209 -> 190;
+               case 210 -> 44;
+               case 211 -> 115;
+               case 212 -> 181;
+               case 213 -> 145;
+               case 214 -> 136;
+               case 215 -> 1;
+               case 216 -> 91;
+               case 217 -> 16;
+               case 218 -> 58;
+               case 219 -> 49;
+               case 220 -> 243;
+               case 221 -> 132;
+               case 222 -> 194;
+               case 223 -> 216;
+               case 224 -> 131;
+               case 225 -> 209;
+               case 226 -> 66;
+               case 227 -> 171;
+               case 228 -> 84;
+               case 229 -> 150;
+               case 230 -> 100;
+               case 231 -> 167;
+               case 232 -> 86;
+               case 233 -> 189;
+               case 234 -> 165;
+               case 235 -> 120;
+               case 236 -> 135;
+               case 237 -> 28;
+               case 238 -> 36;
+               case 239 -> 65;
+               case 240 -> 196;
+               case 241 -> 201;
+               case 242 -> 231;
+               case 243 -> 68;
+               case 244 -> 253;
+               case 245 -> 228;
+               case 246 -> 126;
+               case 247 -> 157;
+               case 248 -> 151;
+               case 249 -> 8;
+               case 250 -> 29;
+               case 251 -> 70;
+               case 252 -> 211;
+               case 253 -> 80;
+               case 254 -> 143;
+               default -> 180;
+            };
+             var5 = (var1 & 0xFF) - var4;
+            if (var5 < 0) {
+               var5 += 256;
+            }
+
+            int var6 = ((var1 & 65535) >>> 8) - var4;
+            if (var6 < 0) {
+               var6 += 256;
+            }
+
+            for (int var7 = 0; var7 < var3.length; var7++) {
+               int var8 = var7 % 2;
+                var10002 = var3[var7];
+               if (var8 == 0) {
+                  var3[var7] = (char)(var10002 ^ var5);
+                  var5 = ((var5 >>> 3 | var5 << 5) ^ var3[var7]) & 0xFF;
+               } else {
+                  var3[var7] = (char)(var10002 ^ var6);
+                  var6 = ((var6 >>> 3 | var6 << 5) ^ var3[var7]) & 0xFF;
+               }
+            }
+
+            b[var2] = new String(var3).intern();
+         }
+
+         return b[var2];
+      }
+   }
+
+   public static final class PathPoint {
+
+      private final double x;
+      private double y;
+      private final double z;
+      private final boolean longStep;
+      @Nullable
+      private final BlockPos ground;
+      private final boolean jump;
+      private static String[] a;
+      private static String[] b;
+
+      public PathPoint(
+         double var1, double var3, double var5, boolean var7, @Nullable BlockPos var8, boolean var9
+      ) {
+         this.x = var1;
+         this.y = var3;
+         this.z = var5;
+         this.longStep = var7;
+         this.ground = var8;
+         this.jump = var9;
+      }
+
+      public final double x() {
+         return this.x;
+      }
+
+      public final double y() {
+         return this.y;
+      }
+
+      public final void setY(double var1) {
+         this.y = var1;
+      }
+
+      public final double z() {
+         return this.z;
+      }
+
+      public final boolean isLongStep() {
+         return this.longStep;
+      }
+
+      @Nullable
+      public final BlockPos ground() {
+         return this.ground;
+      }
+
+      public final boolean requiresJump() {
+         return this.jump;
+      }
+
+      @NotNull
+      public final Vec3 asVector() {
+         return new Vec3(
+            this.x,
+            this.y,
+            this.z
+         );
+      }
+
+      @NotNull
+      public final GridPathfinder.PathPoint plus(
+         @NotNull Vec3 var1
+      ) { short var10002 = (short)0; // PX-FIX hoist
+        
+         short var10001 = -4439;
+          var10002 = -3103;
+         Intrinsics.checkNotNullParameter(var1, "vec");
+         return new GridPathfinder.PathPoint(
+            this.x + var1.x,
+            this.y + var1.y,
+            this.z + var1.z,
+            this.longStep,
+            null,
+            false,
+            48,
+            null
+         );
+      }
+
+      @NotNull
+      public final GridPathfinder.PathPoint plus(
+         @NotNull GridPathfinder.PathPoint var1
+      ) { short var10002 = (short)0; // PX-FIX hoist
+        
+         short var10001 = -4440;
+          var10002 = -18903;
+         Intrinsics.checkNotNullParameter(var1, "point");
+         return new GridPathfinder.PathPoint(
+            this.x
+               + var1.x,
+            this.y
+               + var1.y,
+            this.z
+               + var1.z,
+            this.longStep,
+            null,
+            false,
+            48,
+            null
+         );
+      }
+
+      public final double distanceTo(
+         @NotNull GridPathfinder.PathPoint var1
+      ) { short var10002 = (short)0; // PX-FIX hoist
+        
+         short var10001 = -4437;
+          var10002 = 19499;
+         Intrinsics.checkNotNullParameter(var1, "point");
+         return Math.sqrt(
+            Math.pow(
+                  this.x
+                     - var1.x,
+                  2
+               )
+               + Math.pow(
+                  this.y
+                     - var1.y,
+                  2
+               )
+               + Math.pow(
+                  this.z
+                     - var1.z,
+                  2
+               )
+         );
+      }
+
+      public final double length() {
+         return Math.sqrt(
+            this.x
+                  * this.x
+               + this.y
+                  * this.y
+               + this.z
+                  * this.z
+         );
+      }
+
+      @NotNull
+      public final GridPathfinder.PathPoint normalized() {
+         int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+         double var2 = this.length();
+         int var1 = var10000;
+         double var5;
+         var10000 = (var5 = var2 - 0.0) == 0.0 ? 0 : (var5 < 0.0 ? -1 : 1);
+         if (var1 == 0) {
+            var10000 = (((var10000 == 0) ? 1 : 0));
+         }
+
+         return (var10000 != 0)
+            ? new GridPathfinder.PathPoint(
+               0.0, 0.0, 0.0, false, null, false, 56, null
+            )
+            : new GridPathfinder.PathPoint(
+               this.x / var2,
+               this.y / var2,
+               this.z / var2,
+               false,
+               null,
+               false,
+               56,
+               null
+            );
+      }
+
+      @NotNull
+      public final GridPathfinder.PathPoint cross(
+         @NotNull GridPathfinder.PathPoint var1
+      ) { short var10002 = (short)0; // PX-FIX hoist
+        
+         short var10001 = -4434;
+          var10002 = -8701;
+         Intrinsics.checkNotNullParameter(var1, "other");
+         double var2 = this.y
+               * var1.z
+            - this.z
+               * var1.y;
+         double var4 = this.z
+               * var1.x
+            - this.x
+               * var1.z;
+         double var6 = this.x
+               * var1.y
+            - this.y
+               * var1.x;
+         return new GridPathfinder.PathPoint(
+            var2, var4, var6, this.longStep, null, false, 48, null
+         );
+      }
+
+      @NotNull
+      public final GridPathfinder.PathPoint scale(
+         double var1
+      ) {
+         return new GridPathfinder.PathPoint(
+            this.x * var1,
+            this.y * var1,
+            this.z * var1,
+            this.longStep,
+            null,
+            false,
+            48,
+            null
+         );
+      }
+
+      @NotNull
+      public final GridPathfinder.PathPoint add(
+         @NotNull GridPathfinder.PathPoint var1
+      ) { short var10002 = (short)0; // PX-FIX hoist
+        
+         short var10001 = -4438;
+          var10002 = 2490;
+         Intrinsics.checkNotNullParameter(var1, "other");
+         return new GridPathfinder.PathPoint(
+            this.x
+               + var1.x,
+            this.y
+               + var1.y,
+            this.z
+               + var1.z,
+            this.longStep,
+            null,
+            false,
+            48,
+            null
+         );
+      }
+
+      @NotNull
+      public final GridPathfinder.PathPoint negated() {
+         return new GridPathfinder.PathPoint(
+            -this.x,
+            -this.y,
+            -this.z,
+            this.longStep,
+            null,
+            false,
+            48,
+            null
+         );
+      }
+
+      // $VF: Irreducible bytecode was duplicated to produce valid code
+      static { String[] var5 = null; // PX-FIX hoist
+         byte var10002 = (byte)0; // PX-FIX hoist
+        
+   pxClinit: { // PX-FIX
+      char[] var20 = null; // PX-FIX
+          var5 = new String[5];
+         int var3 = 0;
+         String var2 = "ðT\u0095\u0089®\u0005Zê=-\u009c\u0005^\u009a½#\u008c";
+         int var4 = "ðT\u0095\u0089®\u0005Zê=-\u009c\u0005^\u009a½#\u008c".length();
+         char var1 = 5;
+         int var8 = -1;
+
+         label52:
+         while (true) {
+            byte var10000 = 30;
+            String var10001 = var2.substring(++var8, var8 + var1);
+             var10002 = -1;
+
+            while (true) {
+               label47: {
+                  char[] var24 = var10001.toCharArray();
+                  int var10004 = var24.length;
+                  int var6 = 0;
+                  byte var27 = var10000;
+                  var20 = var24;
+                  int var14 = var10004;
+                  byte var32;
+                  char[] var36;
+                  int var10006;
+                  if (var10004 <= 1) {
+                     var36 = var24;
+                     var32 = var10000;
+                     var10006 = var6;
+                  } else {
+                     var27 = var10000;
+                     var14 = var10004;
+                     if (var10004 <= var6) {
+                        break label47;
+                     }
+
+                     var36 = var24;
+                     var32 = var10000;
+                     var10006 = var6;
+                  }
+
+                  while (true) {
+                     var36[var10006] = (char)(var36[var10006] ^ var32 ^ switch (var6 % 7) {
+                        case 0 -> 92;
+                        case 1 -> 18;
+                        case 2 -> 55;
+                        case 3 -> 3;
+                        case 4 -> 48;
+                        case 5 -> 101;
+                        default -> 96;
+                     });
+                     var6++;
+                     if (var27 == 0) {
+                        var10006 = var27;
+                        var36 = var20;
+                        var32 = var27;
+                     } else {
+                        if (var14 <= var6) {
+                           break;
+                        }
+
+                        var36 = var20;
+                        var32 = var27;
+                        var10006 = var6;
+                     }
+                  }
+               }
+
+               String var29 = new String(var20).intern();
+               switch (var10002) {
+                  case 0:
+                     var5[var3++] = var29;
+                     if ((var8 += var1) >= var4) {
+                        a = var5;
+                        b = new String[5];
+                        break pxClinit; // PX-FIX
+                     }
+
+                     var1 = var2.charAt(var8);
+                     break;
+                  default:
+                     var5[var3++] = var29;
+                     if ((var8 += var1) < var4) {
+                        var1 = var2.charAt(var8);
+                        continue label52;
+                     }
+
+                     var2 = "hÇ6\u00050N\fK\u001c";
+                     var4 = "hÇ6\u00050N\fK\u001c".length();
+                     var1 = 3;
+                     var8 = -1;
+               }
+
+               var10000 = 59;
+               var10001 = var2.substring(++var8, var8 + var1);
+               var10002 = 0;
+            }
+         }
+   } // PX-FIX end pxClinit
+      }
+
+      private static String a(int var0, int var1) { int var5 = 0; // PX-FIX hoist
+         char var10002 = '\0'; // PX-FIX hoist
+        
+         int var2 = (var0 ^ -4438) & 65535;
+         if (b[var2] == null) {
+            char[] var3 = a[var2].toCharArray();
+
+            short var4 = switch (var3[0] & 0xFF) {
+               case 0 -> 82;
+               case 1 -> 162;
+               case 2 -> 28;
+               case 3 -> 89;
+               case 4 -> 154;
+               case 5 -> 157;
+               case 6 -> 222;
+               case 7 -> 192;
+               case 8 -> 54;
+               case 9 -> 243;
+               case 10 -> 141;
+               case 11 -> 129;
+               case 12 -> 230;
+               case 13 -> 8;
+               case 14 -> 50;
+               case 15 -> 104;
+               case 16 -> 92;
+               case 17 -> 140;
+               case 18 -> 253;
+               case 19 -> 131;
+               case 20 -> 22;
+               case 21 -> 116;
+               case 22 -> 176;
+               case 23 -> 41;
+               case 24 -> 195;
+               case 25 -> 171;
+               case 26 -> 105;
+               case 27 -> 46;
+               case 28 -> 189;
+               case 29 -> 120;
+               case 30 -> 216;
+               case 31 -> 175;
+               case 32 -> 184;
+               case 33 -> 72;
+               case 34 -> 85;
+               case 35 -> 169;
+               case 36 -> 218;
+               case 37 -> 158;
+               case 38 -> 177;
+               case 39 -> 142;
+               case 40 -> 112;
+               case 41 -> 125;
+               case 42 -> 24;
+               case 43 -> 210;
+               case 44 -> 123;
+               case 45 -> 198;
+               case 46 -> 238;
+               case 47 -> 97;
+               case 48 -> 214;
+               case 49 -> 234;
+               case 50 -> 106;
+               case 51 -> 167;
+               case 52 -> 48;
+               case 53 -> 205;
+               case 54 -> 185;
+               case 55 -> 70;
+               case 56 -> 181;
+               case 57 -> 130;
+               case 58 -> 0;
+               case 59 -> 15;
+               case 60 -> 2;
+               case 61 -> 75;
+               case 62 -> 71;
+               case 63 -> 228;
+               case 64 -> 83;
+               case 65 -> 180;
+               case 66 -> 159;
+               case 67 -> 190;
+               case 68 -> 201;
+               case 69 -> 35;
+               case 70 -> 27;
+               case 71 -> 31;
+               case 72 -> 86;
+               case 73 -> 217;
+               case 74 -> 179;
+               case 75 -> 32;
+               case 76 -> 135;
+               case 77 -> 90;
+               case 78 -> 88;
+               case 79 -> 73;
+               case 80 -> 34;
+               case 81 -> 164;
+               case 82 -> 204;
+               case 83 -> 150;
+               case 84 -> 110;
+               case 85 -> 212;
+               case 86 -> 126;
+               case 87 -> 203;
+               case 88 -> 45;
+               case 89 -> 21;
+               case 90 -> 236;
+               case 91 -> 1;
+               case 92 -> 63;
+               case 93 -> 37;
+               case 94 -> 65;
+               case 95 -> 36;
+               case 96 -> 211;
+               case 97 -> 29;
+               case 98 -> 111;
+               case 99 -> 103;
+               case 100 -> 51;
+               case 101 -> 241;
+               case 102 -> 197;
+               case 103 -> 114;
+               case 104 -> 26;
+               case 105 -> 146;
+               case 106 -> 235;
+               case 107 -> 255;
+               case 108 -> 113;
+               case 109 -> 47;
+               case 110 -> 233;
+               case 111 -> 33;
+               case 112 -> 242;
+               case 113 -> 223;
+               case 114 -> 250;
+               case 115 -> 11;
+               case 116 -> 151;
+               case 117 -> 136;
+               case 118 -> 226;
+               case 119 -> 166;
+               case 120 -> 133;
+               case 121 -> 18;
+               case 122 -> 58;
+               case 123 -> 139;
+               case 124 -> 170;
+               case 125 -> 220;
+               case 126 -> 122;
+               case 127 -> 200;
+               case 128 -> 40;
+               case 129 -> 206;
+               case 130 -> 138;
+               case 131 -> 44;
+               case 132 -> 96;
+               case 133 -> 251;
+               case 134 -> 156;
+               case 135 -> 60;
+               case 136 -> 160;
+               case 137 -> 229;
+               case 138 -> 98;
+               case 139 -> 67;
+               case 140 -> 209;
+               case 141 -> 187;
+               case 142 -> 99;
+               case 143 -> 191;
+               case 144 -> 244;
+               case 145 -> 188;
+               case 146 -> 147;
+               case 147 -> 59;
+               case 148 -> 117;
+               case 149 -> 237;
+               case 150 -> 137;
+               case 151 -> 173;
+               case 152 -> 68;
+               case 153 -> 55;
+               case 154 -> 66;
+               case 155 -> 6;
+               case 156 -> 81;
+               case 157 -> 56;
+               case 158 -> 80;
+               case 159 -> 182;
+               case 160 -> 101;
+               case 161 -> 13;
+               case 162 -> 4;
+               case 163 -> 134;
+               case 164 -> 183;
+               case 165 -> 174;
+               case 166 -> 78;
+               case 167 -> 231;
+               case 168 -> 7;
+               case 169 -> 199;
+               case 170 -> 64;
+               case 171 -> 109;
+               case 172 -> 219;
+               case 173 -> 57;
+               case 174 -> 172;
+               case 175 -> 213;
+               case 176 -> 79;
+               case 177 -> 119;
+               case 178 -> 221;
+               case 179 -> 178;
+               case 180 -> 227;
+               case 181 -> 155;
+               case 182 -> 127;
+               case 183 -> 215;
+               case 184 -> 161;
+               case 185 -> 128;
+               case 186 -> 43;
+               case 187 -> 77;
+               case 188 -> 69;
+               case 189 -> 124;
+               case 190 -> 94;
+               case 191 -> 186;
+               case 192 -> 39;
+               case 193 -> 240;
+               case 194 -> 38;
+               case 195 -> 118;
+               case 196 -> 225;
+               case 197 -> 245;
+               case 198 -> 144;
+               case 199 -> 152;
+               case 200 -> 248;
+               case 201 -> 196;
+               case 202 -> 42;
+               case 203 -> 145;
+               case 204 -> 168;
+               case 205 -> 254;
+               case 206 -> 246;
+               case 207 -> 143;
+               case 208 -> 10;
+               case 209 -> 53;
+               case 210 -> 19;
+               case 211 -> 5;
+               case 212 -> 25;
+               case 213 -> 232;
+               case 214 -> 115;
+               case 215 -> 202;
+               case 216 -> 193;
+               case 217 -> 87;
+               case 218 -> 20;
+               case 219 -> 153;
+               case 220 -> 165;
+               case 221 -> 102;
+               case 222 -> 12;
+               case 223 -> 30;
+               case 224 -> 208;
+               case 225 -> 9;
+               case 226 -> 148;
+               case 227 -> 247;
+               case 228 -> 252;
+               case 229 -> 107;
+               case 230 -> 95;
+               case 231 -> 52;
+               case 232 -> 239;
+               case 233 -> 61;
+               case 234 -> 91;
+               case 235 -> 132;
+               case 236 -> 76;
+               case 237 -> 62;
+               case 238 -> 14;
+               case 239 -> 100;
+               case 240 -> 74;
+               case 241 -> 224;
+               case 242 -> 249;
+               case 243 -> 3;
+               case 244 -> 23;
+               case 245 -> 17;
+               case 246 -> 207;
+               case 247 -> 16;
+               case 248 -> 121;
+               case 249 -> 149;
+               case 250 -> 108;
+               case 251 -> 163;
+               case 252 -> 194;
+               case 253 -> 49;
+               case 254 -> 84;
+               default -> 93;
+            };
+             var5 = (var1 & 0xFF) - var4;
+            if (var5 < 0) {
+               var5 += 256;
+            }
+
+            int var6 = ((var1 & 65535) >>> 8) - var4;
+            if (var6 < 0) {
+               var6 += 256;
+            }
+
+            for (int var7 = 0; var7 < var3.length; var7++) {
+               int var8 = var7 % 2;
+                var10002 = var3[var7];
+               if (var8 == 0) {
+                  var3[var7] = (char)(var10002 ^ var5);
+                  var5 = ((var5 >>> 3 | var5 << 5) ^ var3[var7]) & 0xFF;
+               } else {
+                  var3[var7] = (char)(var10002 ^ var6);
+                  var6 = ((var6 >>> 3 | var6 << 5) ^ var3[var7]) & 0xFF;
+               }
+            }
+
+            b[var2] = new String(var3).intern();
+         }
+
+         return b[var2];
+      }
+       public PathPoint(double var0, double var1, double var2, boolean var3, net.minecraft.core.BlockPos var4, boolean var5, int var6, kotlin.jvm.internal.DefaultConstructorMarker var7) { this(var0, var1, var2, (var6 & 8) != 0 ? false : var3, (var6 & 16) != 0 ? null : var4, (var6 & 32) != 0 ? false : var5); }
+   }
+
+   public static final class OpenSet {
+      @NotNull
+      private final ArrayList<GridPathfinder.PathNode> heap = new ArrayList<>();
+      @NotNull
+      private final HashMap<BlockPos, Integer> indexByPosition = new HashMap<>();
+      private static String[] a;
+      private static String[] b;
+
+      @NotNull
+      public final GridPathfinder.PathNode get(
+         @NotNull BlockPos var1
+      ) { short var10002 = (short)0; // PX-FIX hoist
+        
+         short var10001 = -19993;
+          var10002 = 8832;
+         Intrinsics.checkNotNullParameter(var1, "nodePos");
+         ArrayList var10000 = this.heap;
+         Object var3 = this.indexByPosition.get(var1);
+         Intrinsics.checkNotNull(var3);
+         Object var2 = var10000.get(((Number)var3).intValue());
+         var10002 = -19998;
+         short var10003 = 9632;
+         Intrinsics.checkNotNullExpressionValue(var2, "get(...)");
+         return (GridPathfinder.PathNode)var2;
+      }
+
+      public final void insert(
+         @NotNull GridPathfinder.PathNode var1
+      ) { short var10002 = (short)0; // PX-FIX hoist
+        
+         short var10001 = -19997;
+          var10002 = 20055;
+         Intrinsics.checkNotNullParameter(var1, "node");
+         this.heap.add(var1);
+         int var2 = this.heap.size() - 1;
+         this.indexByPosition.put(var1.position(), var2);
+         this.siftUp(var2);
+      }
+
+      @NotNull
+      public final GridPathfinder.PathNode removeMinimum() { short var10002 = (short)0; // PX-FIX hoist
+        
+         int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+         Object var10001 = this.heap.get(0);
+         short var10003 = -20000;
+         short var10004 = -10624;
+         Intrinsics.checkNotNullExpressionValue(var10001, "get(...)");
+         GridPathfinder.PathNode var2 = (GridPathfinder.PathNode)var10001;
+         int var1 = var10000;
+         this.indexByPosition.remove(var2.position());
+         Object var4 = this.heap;
+         if (var1 != 0) {
+            if (this.heap.size() == 1) {
+               this.heap.remove(0);
+               return var2;
+            }
+
+            var4 = this.heap
+               .remove(this.heap.size() - 1);
+             var10002 = -19994;
+            var10003 = 28704;
+            Intrinsics.checkNotNullExpressionValue(var4, "removeAt(...)");
+         }
+
+         GridPathfinder.PathNode var3 = (GridPathfinder.PathNode)var4;
+         this.heap.set(0, var3);
+         this.indexByPosition.put(var3.position(), 0);
+         this.siftDown(0);
+         return var2;
+      }
+
+      public final void clear() {
+         this.heap.clear();
+         this.indexByPosition.clear();
+      }
+
+      public final boolean contains(@NotNull BlockPos var1) { short var10002 = (short)0; // PX-FIX hoist
+        
+         short var10001 = -19995;
+          var10002 = -12999;
+         Intrinsics.checkNotNullParameter(var1, "pos");
+         return this.indexByPosition.containsKey(var1);
+      }
+
+      public final void update(
+         @NotNull GridPathfinder.PathNode var1
+      ) { short var10002 = (short)0; // PX-FIX hoist
+        
+         short var10001 = -19999;
+          var10002 = -26359;
+         Intrinsics.checkNotNullParameter(var1, "node");
+         Object var10000 = this.indexByPosition.get(var1.position());
+         Intrinsics.checkNotNull(var10000);
+         int var3 = ((Number)var10000).intValue();
+         double var4 = this.heap.get(var3).totalScore();
+         int var6 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+         this.heap.set(var3, var1);
+         int var2 = var6;
+         double var8;
+         int var7 = (var8 = var1.totalScore()) == var4 ? 0 : (var8 < var4 ? -1 : 1);
+         if (var2 == 0) {
+            if (var7 < 0) {
+               this.siftUp(var3);
+               if (var2 == 0) {
+                  return;
+               }
+            }
+
+            double var9;
+            var7 = (var9 = var1.totalScore()) == var4 ? 0 : (var9 > var4 ? 1 : -1);
+         }
+
+         if (var7 > 0) {
+            this.siftDown(var3);
+         }
+      }
+
+      public final int size() {
+         return this.heap.size();
+      }
+
+      public final boolean hasNodes() {
+         int var1 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+         boolean var10000 = this.heap.isEmpty();
+         if (var1 == 0) {
+            var10000 = !var10000;
+         }
+
+         return var10000;
+      }
+
+      private final void siftUp(int var1) { int var5 = 0; // PX-FIX hoist
+         short var10002 = (short)0; // PX-FIX hoist
+        
+         int var3 = var1;
+         int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+         Object var10001 = this.heap.get(var1);
+         short var10003 = -19998;
+         short var10004 = 9632;
+         Intrinsics.checkNotNullExpressionValue(var10001, "get(...)");
+         GridPathfinder.PathNode var4 = (GridPathfinder.PathNode)var10001;
+         int var2 = var10000;
+
+         while (var3 > 0) {
+             var5 = (var3 - 1) / 2;
+            Object var7 = this.heap.get(var5);
+             var10002 = -19998;
+            var10003 = 9632;
+            Intrinsics.checkNotNullExpressionValue(var7, "get(...)");
+            GridPathfinder.PathNode var6 = (GridPathfinder.PathNode)var7;
+            double var10 = var6.totalScore(), childScore = var4.totalScore();
+            var10000 = var10 == childScore ? 0 : (var10 < childScore ? -1 : 1);
+            if (var2 == 0) {
+               if (var10000 <= 0 && var2 == 0) {
+                  break;
+               }
+
+               this.heap.set(var3, var6);
+               this.heap.set(var5, var4);
+               this.indexByPosition.put(var6.position(), var3);
+               this.indexByPosition.put(var4.position(), var5);
+               var10000 = var5;
+            }
+
+            var3 = var10000;
+            if (var2 != 0) {
+               break;
+            }
+         }
+      }
+
+      private final void siftDown(int startIndex) {
+         int size = this.heap.size();
+         int gate = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+         int index = startIndex;
+         Object currentValue = this.heap.get(index);
+         Intrinsics.checkNotNullExpressionValue(currentValue, "get(...)");
+         var current = (PathNode) currentValue;
+
+         if (gate == 0) {
+            int leftChildIndex = 2 * index + 1;
+            int selectedChildIndex = leftChildIndex < size ? leftChildIndex : -1;
+            Object childValue = this.heap.get(selectedChildIndex);
+            Intrinsics.checkNotNullExpressionValue(childValue, "get(...)");
+            var child = (PathNode) childValue;
+
+            this.heap.set(index, child);
+            this.heap.set(selectedChildIndex, current);
+            this.indexByPosition.put(child.position(), index);
+            this.indexByPosition.put(current.position(), selectedChildIndex);
+            return;
+         }
+
+         while (true) {
+            int leftChildIndex = 2 * index + 1;
+            int rightChildIndex = 2 * index + 2;
+            int selectedChildIndex = -1;
+            if (leftChildIndex < size) {
+               selectedChildIndex = leftChildIndex;
+               if (rightChildIndex < size
+                     && this.heap.get(rightChildIndex).totalScore()
+                           < this.heap.get(leftChildIndex).totalScore()) {
+                  selectedChildIndex = rightChildIndex;
+               }
+            }
+
+            if (selectedChildIndex == -1) {
+               return;
+            }
+
+            Object childValue = this.heap.get(selectedChildIndex);
+            Intrinsics.checkNotNullExpressionValue(childValue, "get(...)");
+            var child = (PathNode) childValue;
+            double currentScore = current.totalScore();
+            if (currentScore <= child.totalScore()) {
+               return;
+            }
+
+            this.heap.set(index, child);
+            this.heap.set(selectedChildIndex, current);
+            this.indexByPosition.put(child.position(), index);
+            this.indexByPosition.put(current.position(), selectedChildIndex);
+            index = selectedChildIndex;
+         }
+      }
+      // $VF: Irreducible bytecode was duplicated to produce valid code
+      static { String[] var5 = null; // PX-FIX hoist
+         byte var10002 = (byte)0; // PX-FIX hoist
+        
+   pxClinit: { // PX-FIX
+      char[] var20 = null; // PX-FIX
+          var5 = new String[7];
+         int var3 = 0;
+         String var2 = "Ù\u00829Ó\bpº4Òkj\u0011j\u0004k·ou\b\u001e»ùòÒn&ê\u0007ñ_<h\u0006\u0098P";
+         int var4 = "Ù\u00829Ó\bpº4Òkj\u0011j\u0004k·ou\b\u001e»ùòÒn&ê\u0007ñ_<h\u0006\u0098P".length();
+         char var1 = 4;
+         int var8 = -1;
+
+         label52:
+         while (true) {
+            byte var10000 = 11;
+            String var10001 = var2.substring(++var8, var8 + var1);
+             var10002 = -1;
+
+            while (true) {
+               label47: {
+                  char[] var24 = var10001.toCharArray();
+                  int var10004 = var24.length;
+                  int var6 = 0;
+                  byte var27 = var10000;
+                  var20 = var24;
+                  int var14 = var10004;
+                  byte var32;
+                  char[] var36;
+                  int var10006;
+                  if (var10004 <= 1) {
+                     var36 = var24;
+                     var32 = var10000;
+                     var10006 = var6;
+                  } else {
+                     var27 = var10000;
+                     var14 = var10004;
+                     if (var10004 <= var6) {
+                        break label47;
+                     }
+
+                     var36 = var24;
+                     var32 = var10000;
+                     var10006 = var6;
+                  }
+
+                  while (true) {
+                     var36[var10006] = (char)(var36[var10006] ^ var32 ^ switch (var6 % 7) {
+                        case 0 -> 44;
+                        case 1 -> 97;
+                        case 2 -> 42;
+                        case 3 -> 34;
+                        case 4 -> 22;
+                        case 5 -> 29;
+                        default -> 17;
+                     });
+                     var6++;
+                     if (var27 == 0) {
+                        var10006 = var27;
+                        var36 = var20;
+                        var32 = var27;
+                     } else {
+                        if (var14 <= var6) {
+                           break;
+                        }
+
+                        var36 = var20;
+                        var32 = var27;
+                        var10006 = var6;
+                     }
+                  }
+               }
+
+               String var29 = new String(var20).intern();
+               switch (var10002) {
+                  case 0:
+                     var5[var3++] = var29;
+                     if ((var8 += var1) >= var4) {
+                        a = var5;
+                        b = new String[7];
+                        break pxClinit; // PX-FIX
+                     }
+
+                     var1 = var2.charAt(var8);
+                     break;
+                  default:
+                     var5[var3++] = var29;
+                     if ((var8 += var1) < var4) {
+                        var1 = var2.charAt(var8);
+                        continue label52;
+                     }
+
+                     var2 = "¬\u0086¢±xAìÓVÈ\u000eF\u0093\u0003i\u008fF";
+                     var4 = "¬\u0086¢±xAìÓVÈ\u000eF\u0093\u0003i\u008fF".length();
+                     var1 = '\r';
+                     var8 = -1;
+               }
+
+               var10000 = 101;
+               var10001 = var2.substring(++var8, var8 + var1);
+               var10002 = 0;
+            }
+         }
+   } // PX-FIX end pxClinit
+      }
+
+      private static String a(int var0, int var1) { int var5 = 0; // PX-FIX hoist
+         char var10002 = '\0'; // PX-FIX hoist
+        
+         int var2 = (var0 ^ -19997) & 65535;
+         if (b[var2] == null) {
+            char[] var3 = a[var2].toCharArray();
+
+            short var4 = switch (var3[0] & 0xFF) {
+               case 0 -> 190;
+               case 1 -> 101;
+               case 2 -> 177;
+               case 3 -> 63;
+               case 4 -> 64;
+               case 5 -> 107;
+               case 6 -> 23;
+               case 7 -> 222;
+               case 8 -> 43;
+               case 9 -> 144;
+               case 10 -> 165;
+               case 11 -> 87;
+               case 12 -> 14;
+               case 13 -> 143;
+               case 14 -> 161;
+               case 15 -> 155;
+               case 16 -> 238;
+               case 17 -> 38;
+               case 18 -> 236;
+               case 19 -> 110;
+               case 20 -> 206;
+               case 21 -> 203;
+               case 22 -> 234;
+               case 23 -> 89;
+               case 24 -> 160;
+               case 25 -> 254;
+               case 26 -> 71;
+               case 27 -> 221;
+               case 28 -> 142;
+               case 29 -> 94;
+               case 30 -> 33;
+               case 31 -> 12;
+               case 32 -> 233;
+               case 33 -> 93;
+               case 34 -> 118;
+               case 35 -> 103;
+               case 36 -> 29;
+               case 37 -> 239;
+               case 38 -> 252;
+               case 39 -> 77;
+               case 40 -> 237;
+               case 41 -> 180;
+               case 42 -> 145;
+               case 43 -> 124;
+               case 44 -> 128;
+               case 45 -> 204;
+               case 46 -> 32;
+               case 47 -> 223;
+               case 48 -> 42;
+               case 49 -> 65;
+               case 50 -> 219;
+               case 51 -> 13;
+               case 52 -> 47;
+               case 53 -> 208;
+               case 54 -> 201;
+               case 55 -> 175;
+               case 56 -> 27;
+               case 57 -> 34;
+               case 58 -> 232;
+               case 59 -> 35;
+               case 60 -> 49;
+               case 61 -> 84;
+               case 62 -> 194;
+               case 63 -> 18;
+               case 64 -> 202;
+               case 65 -> 0;
+               case 66 -> 159;
+               case 67 -> 59;
+               case 68 -> 191;
+               case 69 -> 83;
+               case 70 -> 68;
+               case 71 -> 73;
+               case 72 -> 147;
+               case 73 -> 57;
+               case 74 -> 53;
+               case 75 -> 176;
+               case 76 -> 231;
+               case 77 -> 228;
+               case 78 -> 85;
+               case 79 -> 195;
+               case 80 -> 67;
+               case 81 -> 55;
+               case 82 -> 111;
+               case 83 -> 146;
+               case 84 -> 50;
+               case 85 -> 197;
+               case 86 -> 210;
+               case 87 -> 112;
+               case 88 -> 117;
+               case 89 -> 82;
+               case 90 -> 213;
+               case 91 -> 9;
+               case 92 -> 207;
+               case 93 -> 250;
+               case 94 -> 130;
+               case 95 -> 172;
+               case 96 -> 109;
+               case 97 -> 25;
+               case 98 -> 104;
+               case 99 -> 21;
+               case 100 -> 138;
+               case 101 -> 185;
+               case 102 -> 97;
+               case 103 -> 149;
+               case 104 -> 92;
+               case 105 -> 134;
+               case 106 -> 80;
+               case 107 -> 170;
+               case 108 -> 41;
+               case 109 -> 169;
+               case 110 -> 122;
+               case 111 -> 62;
+               case 112 -> 139;
+               case 113 -> 81;
+               case 114 -> 52;
+               case 115 -> 135;
+               case 116 -> 224;
+               case 117 -> 5;
+               case 118 -> 255;
+               case 119 -> 44;
+               case 120 -> 86;
+               case 121 -> 196;
+               case 122 -> 148;
+               case 123 -> 156;
+               case 124 -> 54;
+               case 125 -> 214;
+               case 126 -> 60;
+               case 127 -> 171;
+               case 128 -> 36;
+               case 129 -> 184;
+               case 130 -> 10;
+               case 131 -> 253;
+               case 132 -> 179;
+               case 133 -> 153;
+               case 134 -> 121;
+               case 135 -> 209;
+               case 136 -> 162;
+               case 137 -> 28;
+               case 138 -> 20;
+               case 139 -> 46;
+               case 140 -> 113;
+               case 141 -> 4;
+               case 142 -> 189;
+               case 143 -> 75;
+               case 144 -> 24;
+               case 145 -> 248;
+               case 146 -> 17;
+               case 147 -> 61;
+               case 148 -> 76;
+               case 149 -> 178;
+               case 150 -> 226;
+               case 151 -> 188;
+               case 152 -> 186;
+               case 153 -> 2;
+               case 154 -> 39;
+               case 155 -> 235;
+               case 156 -> 102;
+               case 157 -> 6;
+               case 158 -> 30;
+               case 159 -> 58;
+               case 160 -> 100;
+               case 161 -> 19;
+               case 162 -> 45;
+               case 163 -> 115;
+               case 164 -> 220;
+               case 165 -> 247;
+               case 166 -> 218;
+               case 167 -> 95;
+               case 168 -> 181;
+               case 169 -> 114;
+               case 170 -> 136;
+               case 171 -> 98;
+               case 172 -> 108;
+               case 173 -> 125;
+               case 174 -> 227;
+               case 175 -> 198;
+               case 176 -> 151;
+               case 177 -> 51;
+               case 178 -> 1;
+               case 179 -> 88;
+               case 180 -> 192;
+               case 181 -> 48;
+               case 182 -> 11;
+               case 183 -> 96;
+               case 184 -> 245;
+               case 185 -> 7;
+               case 186 -> 212;
+               case 187 -> 168;
+               case 188 -> 91;
+               case 189 -> 123;
+               case 190 -> 173;
+               case 191 -> 215;
+               case 192 -> 229;
+               case 193 -> 78;
+               case 194 -> 79;
+               case 195 -> 72;
+               case 196 -> 230;
+               case 197 -> 205;
+               case 198 -> 167;
+               case 199 -> 120;
+               case 200 -> 15;
+               case 201 -> 140;
+               case 202 -> 166;
+               case 203 -> 119;
+               case 204 -> 154;
+               case 205 -> 241;
+               case 206 -> 40;
+               case 207 -> 183;
+               case 208 -> 249;
+               case 209 -> 131;
+               case 210 -> 90;
+               case 211 -> 126;
+               case 212 -> 164;
+               case 213 -> 99;
+               case 214 -> 200;
+               case 215 -> 141;
+               case 216 -> 240;
+               case 217 -> 56;
+               case 218 -> 70;
+               case 219 -> 211;
+               case 220 -> 182;
+               case 221 -> 133;
+               case 222 -> 129;
+               case 223 -> 152;
+               case 224 -> 105;
+               case 225 -> 251;
+               case 226 -> 246;
+               case 227 -> 217;
+               case 228 -> 74;
+               case 229 -> 137;
+               case 230 -> 216;
+               case 231 -> 8;
+               case 232 -> 163;
+               case 233 -> 106;
+               case 234 -> 150;
+               case 235 -> 193;
+               case 236 -> 243;
+               case 237 -> 158;
+               case 238 -> 22;
+               case 239 -> 31;
+               case 240 -> 225;
+               case 241 -> 174;
+               case 242 -> 116;
+               case 243 -> 69;
+               case 244 -> 3;
+               case 245 -> 244;
+               case 246 -> 37;
+               case 247 -> 26;
+               case 248 -> 187;
+               case 249 -> 157;
+               case 250 -> 242;
+               case 251 -> 132;
+               case 252 -> 16;
+               case 253 -> 66;
+               case 254 -> 199;
+               default -> 127;
+            };
+             var5 = (var1 & 0xFF) - var4;
+            if (var5 < 0) {
+               var5 += 256;
+            }
+
+            int var6 = ((var1 & 65535) >>> 8) - var4;
+            if (var6 < 0) {
+               var6 += 256;
+            }
+
+            for (int var7 = 0; var7 < var3.length; var7++) {
+               int var8 = var7 % 2;
+                var10002 = var3[var7];
+               if (var8 == 0) {
+                  var3[var7] = (char)(var10002 ^ var5);
+                  var5 = ((var5 >>> 3 | var5 << 5) ^ var3[var7]) & 0xFF;
+               } else {
+                  var3[var7] = (char)(var10002 ^ var6);
+                  var6 = ((var6 >>> 3 | var6 << 5) ^ var3[var7]) & 0xFF;
+               }
+            }
+
+            b[var2] = new String(var3).intern();
+         }
+
+         return b[var2];
+      }
+   }
+
+   public static final class Companion {
+
+      private Companion() {
+      }
+
+      @NotNull
+      public final List<Byte> snowCodes() {
+         return GridPathfinder.SNOW_CODES;
+      }
+       public Companion(kotlin.jvm.internal.DefaultConstructorMarker var1) { this(); }
+   }
+
+   public static enum TerrainKind {
+      IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl,
+      lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII,
+      IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl,
+      lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI,
+      IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+
+      private static TerrainKind[] IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = {IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII, IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII};
+
+      public static GridPathfinder.TerrainKind[] a() {
+         return (GridPathfinder.TerrainKind[])IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.clone();
+      }
+
+      public static GridPathfinder.TerrainKind a(
+         String var0
+      ) {
+         return Enum.valueOf(
+            GridPathfinder.TerrainKind.class,
+            var0
+         );
+      }
+
+      @NotNull
+      public static EnumEntries<GridPathfinder.TerrainKind> b() {
+         return IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+      }
+
+      // $VF: Irreducible bytecode was duplicated to produce valid code
+      // $VF: Failed to inline enum fields
+      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+      private static final EnumEntries<TerrainKind> IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = kotlin.enums.EnumEntriesKt.enumEntries(IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI);
+       private static final me.octo.client.utils.player.pathfinder.GridPathfinder.TerrainKind[] c() {
+           me.octo.client.utils.player.pathfinder.GridPathfinder.TerrainKind[] var0 = new me.octo.client.utils.player.pathfinder.GridPathfinder.TerrainKind[5];
+           var0[0] = me.octo.client.utils.player.pathfinder.GridPathfinder.TerrainKind.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+           var0[1] = me.octo.client.utils.player.pathfinder.GridPathfinder.TerrainKind.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+           var0[2] = me.octo.client.utils.player.pathfinder.GridPathfinder.TerrainKind.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+           var0[3] = me.octo.client.utils.player.pathfinder.GridPathfinder.TerrainKind.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+           var0[4] = me.octo.client.utils.player.pathfinder.GridPathfinder.TerrainKind.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
+           return var0;
+       }
+   }
+}

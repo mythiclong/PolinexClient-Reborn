@@ -1,7 +1,6 @@
 package me.octo.client;
 
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
-import it.unimi.dsi.fastutil.objects.ObjectCollection;
 import it.unimi.dsi.fastutil.objects.ObjectIterator;
 import java.util.Map;
 import kotlin.NoWhenBranchMatchedException;
@@ -49,84 +48,82 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
       boolean var10,
       boolean var11
    ) {
-      Object var21 = null; // PX-FIX
-      short var10001 = 22191;
-      short var10002 = -6156;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      Object var12 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-      synchronized (var12) {
-         boolean var13 = false;
-         Map var14 = (Map)lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      synchronized (lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) {
+         Map<Integer, llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var14 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
          Integer var15 = var0.getId();
-
-         IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIIIlllIIIlllIIIlllllIlIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var10000;
-         int var10003;
-         label33: {
-            try {
-               if (var1 != null) {
-                  var10003 = var1.h();
-               } else {
-                  var10003 = 0;
-               }
-               var10000 = new IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIIIlllIIIlllIIIlllllIlIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
-                  
-                  (Entity)var21, var10003, var2, var3 != null ? var3.h() : 0, var4, var5, var6, var7 != null ? var7.h() : 0, var8, var9, var10, var11); // PX-FIX
-               var21 = var0;
-            } catch (NoWhenBranchMatchedException var17) {
-               throw (RuntimeException)a(var17);
-            }
-         }
-
-         IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIIIlllIIIlllIIIlllllIlIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var16 = var10000;
+         llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var16 = new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(
+            var0, var1 != null ? var1.h() : 0, var2, var3 != null ? var3.h() : 0, var4, var5,
+            var6, var7 != null ? var7.h() : 0, var8, var9, var10, var11
+         );
          var14.put(var15, var16);
-         Unit var19 = Unit.INSTANCE;
+         Unit var13 = Unit.INSTANCE;
       }
    }
 
-   // $VF: Could not create synchronized statement, marking monitor enters and exits
-   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+   public static void a(
+      Entity var0, llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var1, float var2, llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var3, float var4, float var5,
+      boolean var6, llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var7, float var8, float var9, boolean var10, boolean var11, int var12, Object var13
+   ) {
+      boolean var14 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
+      if (var14) {
+         if ((var12 & 2) != 0) {
+            var1 = null;
+         }
+         if ((var12 & 4) != 0) {
+            var2 = 2.0F;
+         }
+         if ((var12 & 8) != 0) {
+            var3 = null;
+         }
+         if ((var12 & 16) != 0) {
+            var4 = 18.0F;
+         }
+         if ((var12 & 32) != 0) {
+            var5 = 1.5F;
+         }
+         if ((var12 & 64) != 0) {
+            var6 = true;
+         }
+         if ((var12 & 128) != 0) {
+            var7 = null;
+         }
+         if ((var12 & 256) != 0) {
+            var8 = 18.0F;
+         }
+         if ((var12 & 512) != 0) {
+            var9 = 1.5F;
+         }
+         if ((var12 & 1024) != 0) {
+            var10 = true;
+         }
+      }
+      if (!var14 || (var12 & 2048) != 0) {
+         var11 = false;
+      }
+      a(var0, var1, var2, var3, var4, var5, var6, var7, var8, var9, var10, var11);
+   }
+
    @JvmStatic
    public static final void a() {
       Object var1 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-      boolean var10000 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.PXEvMid.c();
-      synchronized (var1){} // $VF: monitorenter 
-      boolean var0 = var10000;
-
-      try {
-         boolean var2 = false;
+      boolean var0 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
+      synchronized (var1) {
          lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.clear();
-         ObjectIterator var10 = ((ObjectCollection)IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.values()).iterator();
-         short var10002 = 22190;
-         short var10003 = 18568;
-         Intrinsics.checkNotNullExpressionValue(var10, "iterator(...)");
-         ObjectIterator var3 = var10;
-
-         while (true) {
-            if (var3.hasNext()) {
-               IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIIIlllIIIlllIIIlllllIlIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var4 = (IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIIIlllIIIlllIIIlllllIlIIlII.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var3.next();
-
-               try {
-                  IlIIlllllllllIllllIlllIllIlIIlIIIIIlIIllIIIllllIllIlIlIIllllllIIIIlIIllIIIlIIIIllIIII.a(var4.a());
-                  IlIIlIlllIllIIIlIlIlIIIllllIlllIlIIIIIIlllIIIIIlIIllIIIIIIIllIIIIllIIIlllIIlIIlllIIII.b(var4.a());
-                  if (var0) {
-                     break;
-                  }
-
-                  if (!var0) {
-                     continue;
-                  }
-               } catch (NoWhenBranchMatchedException var7) {
-                  throw (RuntimeException)a(var7);
+         ObjectIterator<llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var3 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.values().iterator();
+         Intrinsics.checkNotNullExpressionValue(var3, "iterator(...)");
+         clear: {
+            while (var3.hasNext()) {
+               llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var4 = var3.next();
+               IlIIlllllllllIllllIlllIllIlIIlIIIIIlIIllIIIllllIllIlIlIIllllllIIIIlIIllIIIlIIIIllIIII.a(var4.a());
+               IlIIlIlllIllIIIlIlIlIIIllllIlllIlIIIIIIlllIIIIIlIIllIIIIIIIllIIIIllIIIlllIIlIIlllIIII.b(var4.a());
+               if (var0) {
+                  break clear;
                }
             }
-
             IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.clear();
-            break;
          }
-
-         Unit var9 = Unit.INSTANCE;
-      } finally {
-         // $VF: monitorexit
+         Unit var2 = Unit.INSTANCE;
       }
    }
 
@@ -141,45 +138,59 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
    @SubscribeEvent(
       priority = EventPriority.LOW
    )
-   public final void a(@NotNull IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl param1) {
+   public final void a(@NotNull IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl var1) {
+      boolean var2 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.c();
+      Intrinsics.checkNotNullParameter(var1, "event");
       if (me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.level == null) {
          return;
       }
-      llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[] var3 = null;
-      Object var5 = lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
-      synchronized (var5) {
-         boolean var6 = false;
-         ObjectIterator var7 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.int2ObjectEntrySet().iterator();
+
+      llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[] var3;
+      synchronized (lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) {
+         ObjectIterator<it.unimi.dsi.fastutil.ints.Int2ObjectMap.Entry<llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>> var7 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.int2ObjectEntrySet().iterator();
          Intrinsics.checkNotNullExpressionValue(var7, "iterator(...)");
-         while (var7.hasNext()) {
-            it.unimi.dsi.fastutil.ints.Int2ObjectMap.Entry var8 = (it.unimi.dsi.fastutil.ints.Int2ObjectMap.Entry)var7.next();
-            if (!lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.containsKey(var8.getIntKey())) {
-               IlIIlllllllllIllllIlllIllIlIIlIIIIIlIIllIIIllllIllIlIlIIllllllIIIIlIIllIIIlIIIIllIIII.a(((llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var8.getValue()).a());
-               IlIIlIlllIllIIIlIlIlIIIllllIlllIlIIIIIIlllIIIIIlIIllIIIIIIIllIIIIllIIIlllIIlIIlllIIII.b(((llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll)var8.getValue()).a());
-               var7.remove();
+         Int2ObjectOpenHashMap<llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var10000;
+         update: {
+            while (var7.hasNext()) {
+               it.unimi.dsi.fastutil.ints.Int2ObjectMap.Entry<llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var8 = var7.next();
+               var10000 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+               if (var2) {
+                  break update;
+               }
+               if (!var10000.containsKey(var8.getIntKey())) {
+                  IlIIlllllllllIllllIlllIllIlIIlIIIIIlIIllIIIllllIllIlIlIIllllllIIIIlIIllIIIlIIIIllIIII.a(var8.getValue().a());
+                  IlIIlIlllIllIIIlIlIlIIIllllIlllIlIIIIIIlllIIIIIlIIllIIIIIIIllIIIIllIIIlllIIlIIlllIIII.b(var8.getValue().a());
+                  var7.remove();
+               }
             }
+            var10000 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
          }
-         java.util.Collection var9 = lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.values();
-         Intrinsics.checkNotNullExpressionValue(var9, "<get-values>(...)");
-         var3 = (llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[])var9.toArray(new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[0]);
-         for (int var10 = 0; var10 < var3.length; var10++) {
-            llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var11 = var3[var10];
-            ((Map)IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl).put(var11.a().getId(), var11);
+         java.util.Collection<llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll> var8 = var10000.values();
+         Intrinsics.checkNotNullExpressionValue(var8, "<get-values>(...)");
+         var3 = var8.toArray(new llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll[0]);
+         drain: {
+            for (llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var11 : var3) {
+               ((Map<Integer, llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll>)IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl).put(var11.a().getId(), var11);
+               if (var2) {
+                  break drain;
+               }
+            }
+            lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.clear();
          }
-         lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.clear();
-         Unit var19 = Unit.INSTANCE;
+         Unit var6 = Unit.INSTANCE;
       }
-      if (var3.length == 0) {
+
+      if (var2 ? var3.length != 0 : var3.length == 0) {
          return;
       }
       float var4 = 0.0F;
-      float var5b = 0.0F;
-      float var6b = 0.0F;
-      boolean var7b = false;
-      boolean var8b = true;
-      boolean var9b = false;
-      float var10b = 0.0F;
-      float var11b = 0.0F;
+      float var5 = 0.0F;
+      float var6 = 0.0F;
+      boolean var7 = false;
+      boolean var8 = true;
+      boolean var9 = false;
+      float var10 = 0.0F;
+      float var11 = 0.0F;
       boolean var12 = true;
       for (llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var16 : var3) {
          if ((var16.b() >>> 24) != 0) {
@@ -193,24 +204,24 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
             IlIIlllllllllIllllIlllIllIlIIlIIIIIlIIllIIIllllIllIlIlIIllllllIIIIlIIllIIIlIIIIllIIII.a(var16.a());
          }
          if ((var16.d() >>> 24) != 0) {
-            var7b = true;
-            if (var16.e() > var5b) {
-               var5b = var16.e();
+            var7 = true;
+            if (var16.e() > var5) {
+               var5 = var16.e();
             }
-            if (var16.f() > var6b) {
-               var6b = var16.f();
+            if (var16.f() > var6) {
+               var6 = var16.f();
             }
             if (!var16.g()) {
-               var8b = false;
+               var8 = false;
             }
          }
          if ((var16.h() >>> 24) != 0) {
-            var9b = true;
-            if (var16.i() > var10b) {
-               var10b = var16.i();
+            var9 = true;
+            if (var16.i() > var10) {
+               var10 = var16.i();
             }
-            if (var16.j() > var11b) {
-               var11b = var16.j();
+            if (var16.j() > var11) {
+               var11 = var16.j();
             }
             if (!var16.k()) {
                var12 = false;
@@ -222,64 +233,74 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
             IlIIlIlllIllIIIlIlIlIIIllllIlllIlIIIIIIlllIIIIIlIIllIIIIIIIllIIIIllIIIlllIIlIIlllIIII.b(var16.a());
          }
       }
-      if (var4 > 0.0F) {
-         lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.d(var4);
+      if (!var2) {
+         if (var4 > 0.0F) {
+            lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.d(var4);
+         }
+         if (var7) {
+            lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.c(var6);
+            lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.e(var5);
+            lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a(var8);
+         }
+         if (!var9) {
+            return;
+         }
+         lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.b(var10);
+         lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.c(var11);
       }
-      if (var7b) {
-         lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.c(var6b);
-         lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.e(var5b);
-         lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a(var8b);
-      }
-      if (var9b) {
-         lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.b(var10b);
-         lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.c(var11b);
-         lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a(var12);
-      } else {
-         return;
-      }
-      com.mojang.blaze3d.vertex.PoseStack var13 = param1.k();
+      lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.a(!var2 && var12);
+      com.mojang.blaze3d.vertex.PoseStack var13 = var1.k();
       com.mojang.blaze3d.pipeline.RenderTarget var14 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.getMainRenderTarget();
       Intrinsics.checkNotNullExpressionValue(var14, "getMainRenderTarget(...)");
       IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var15 = IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-      net.minecraft.client.Camera var16b = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.gameRenderer.getMainCamera();
-      Intrinsics.checkNotNullExpressionValue(var16b, "getMainCamera(...)");
+      net.minecraft.client.Camera var16 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.gameRenderer.getMainCamera();
+      Intrinsics.checkNotNullExpressionValue(var16, "getMainCamera(...)");
       org.lwjgl.opengl.GL11C.glEnable(2848);
-      IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var18 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var14, var13, var16b);
+      IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var18 = IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var14, var13, var16);
       try {
-         if (var15 == IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
-            IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var21 = var18;
-            IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var24 = var21.d();
-            var21.a(IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
-            try {
-               for (llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var30 : var3) {
-                  if ((var30.h() >>> 24) == 0) {
-                     continue;
+         switch (lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[var15.ordinal()]) {
+            case 1: {
+               IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var22 = IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+               IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var24 = var18.d();
+               var18.a(var22);
+               try {
+                  for (llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var30 : var3) {
+                     if ((var30.h() >>> 24) == 0) {
+                        continue;
+                     }
+                     net.minecraft.world.phys.AABB var31 = var30.a().getBoundingBox();
+                     Intrinsics.checkNotNullExpressionValue(var31, "getBoundingBox(...)");
+                     lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.b(var18, var31, new llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(var30.h()));
                   }
-                  net.minecraft.world.phys.AABB var31 = var30.a().getBoundingBox();
-                  Intrinsics.checkNotNullExpressionValue(var31, "getBoundingBox(...)");
-                  lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.b(var21, var31, new llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(var30.h()));
+               } finally {
+                  var18.a(var24);
                }
-            } finally {
-               var21.a(var24);
+               if (!var2) {
+                  break;
+               }
             }
-         } else if (var15 == IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
-            IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var26 = var18;
-            IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var24b = var26.d();
-            var26.a(IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl);
-            try {
-               for (llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var31b : var3) {
-                  if ((var31b.h() >>> 24) == 0) {
-                     continue;
+            case 2: {
+               IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var22 = IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+               IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var24 = var18.d();
+               var18.a(var22);
+               try {
+                  for (llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var30 : var3) {
+                     if ((var30.h() >>> 24) == 0) {
+                        continue;
+                     }
+                     net.minecraft.world.phys.AABB var31 = var30.a().getBoundingBox();
+                     Intrinsics.checkNotNullExpressionValue(var31, "getBoundingBox(...)");
+                     lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.b(var18, var31, new llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(var30.h()));
                   }
-                  net.minecraft.world.phys.AABB var32 = var31b.a().getBoundingBox();
-                  Intrinsics.checkNotNullExpressionValue(var32, "getBoundingBox(...)");
-                  lIlIIIllllIllllllllIlIIIllIIIIIIIIlIllllllIIllIlllIIIIIlIllIIIIIIlllIlIllIIIIlIIlllIl.b(var26, var32, new llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll(var31b.h()));
+               } finally {
+                  var18.a(var24);
                }
-            } finally {
-               var26.a(var24b);
+               if (!var2) {
+                  break;
+               }
             }
-         } else {
-            throw new NoWhenBranchMatchedException();
+            default:
+               throw new NoWhenBranchMatchedException();
          }
       } finally {
          var18.f();
@@ -302,10 +323,8 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
       float var9,
       boolean var10
    ) {
-      short var10001 = 22191;
-      short var10002 = -6156;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, var2, var3, var4, var5, var6, var7, var8, var9, var10, false);
+      a(var0, var1, var2, var3, var4, var5, var6, var7, var8, var9, var10, false, 2048, null);
    }
 
    @JvmStatic
@@ -322,10 +341,8 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
       float var8,
       float var9
    ) {
-      short var10001 = 22191;
-      short var10002 = -6156;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, var2, var3, var4, var5, var6, var7, var8, var9, false, false);
+      a(var0, var1, var2, var3, var4, var5, var6, var7, var8, var9, false, false, 3072, null);
    }
 
    @JvmStatic
@@ -341,10 +358,8 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
       @Nullable llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var7,
       float var8
    ) {
-      short var10001 = 22188;
-      short var10002 = -12429;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, var2, var3, var4, var5, var6, var7, var8, 0.0F, false, false);
+      a(var0, var1, var2, var3, var4, var5, var6, var7, var8, 0.0F, false, false, 3584, null);
    }
 
    @JvmStatic
@@ -359,10 +374,8 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
       boolean var6,
       @Nullable llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var7
    ) {
-      short var10001 = 22191;
-      short var10002 = -6156;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, var2, var3, var4, var5, var6, var7, 0.0F, 0.0F, false, false);
+      a(var0, var1, var2, var3, var4, var5, var6, var7, 0.0F, 0.0F, false, false, 3840, null);
    }
 
    @JvmStatic
@@ -376,10 +389,8 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
       float var5,
       boolean var6
    ) {
-      short var10001 = 22191;
-      short var10002 = -6156;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, var2, var3, var4, var5, var6, null, 0.0F, 0.0F, false, false);
+      a(var0, var1, var2, var3, var4, var5, var6, null, 0.0F, 0.0F, false, false, 3968, null);
    }
 
    @JvmStatic
@@ -392,10 +403,8 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
       float var4,
       float var5
    ) {
-      short var10001 = 22191;
-      short var10002 = -6156;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, var2, var3, var4, var5, false, null, 0.0F, 0.0F, false, false);
+      a(var0, var1, var2, var3, var4, var5, false, null, 0.0F, 0.0F, false, false, 4032, null);
    }
 
    @JvmStatic
@@ -407,10 +416,8 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
       @Nullable llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var3,
       float var4
    ) {
-      short var10001 = 22191;
-      short var10002 = -6156;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, var2, var3, var4, 0.0F, false, null, 0.0F, 0.0F, false, false);
+      a(var0, var1, var2, var3, var4, 0.0F, false, null, 0.0F, 0.0F, false, false, 4064, null);
    }
 
    @JvmStatic
@@ -421,10 +428,8 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
       float var2,
       @Nullable llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var3
    ) {
-      short var10001 = 22191;
-      short var10002 = -6156;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, var2, var3, 0.0F, 0.0F, false, null, 0.0F, 0.0F, false, false);
+      a(var0, var1, var2, var3, 0.0F, 0.0F, false, null, 0.0F, 0.0F, false, false, 4080, null);
    }
 
    @JvmStatic
@@ -432,28 +437,22 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
    public static final void a(
       @NotNull Entity var0, @Nullable llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var1, float var2
    ) {
-      short var10001 = 22191;
-      short var10002 = -6156;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, var2, null, 0.0F, 0.0F, false, null, 0.0F, 0.0F, false, false);
+      a(var0, var1, var2, null, 0.0F, 0.0F, false, null, 0.0F, 0.0F, false, false, 4088, null);
    }
 
    @JvmStatic
    @JvmOverloads
    public static final void a(@NotNull Entity var0, @Nullable llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll var1) {
-      short var10001 = 22191;
-      short var10002 = -6156;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, var1, 0.0F, null, 0.0F, 0.0F, false, null, 0.0F, 0.0F, false, false);
+      a(var0, var1, 0.0F, null, 0.0F, 0.0F, false, null, 0.0F, 0.0F, false, false, 4092, null);
    }
 
    @JvmStatic
    @JvmOverloads
    public static final void a(@NotNull Entity var0) {
-      short var10001 = 22191;
-      short var10002 = -6156;
       Intrinsics.checkNotNullParameter(var0, "entity");
-      a(var0, null, 0.0F, null, 0.0F, 0.0F, false, null, 0.0F, 0.0F, false, false);
+      a(var0, null, 0.0F, null, 0.0F, 0.0F, false, null, 0.0F, 0.0F, false, false, 4094, null);
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -1383,10 +1382,4 @@ public final class IIIIIlIlIIlIIllllllIlllllIlIlIIIIIIIIlIlllllIlIIlIlIIlIIIIIII
          return b[var2];
       }
    }
-
-  // PX-FIX synth restored from jar bytecode
-  // PX-FIX synth restored from jar bytecode: Kotlin default-argument bridge
-  public void a(net.minecraft.world.entity.Entity p0, me.octo.client.llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll p1, float p2, me.octo.client.llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll p3, float p4, float p5, boolean p6, me.octo.client.llllllIllIlllIllIllllIIllIlllIIIlIIIlllIIllIIIIllIIlllIIlIlIllIllIIIlIllIIIIllIIlIIll p7, float p8, float p9, boolean p10, boolean p11, int p12, java.lang.Object p13) {
-    a(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
-  }
 }

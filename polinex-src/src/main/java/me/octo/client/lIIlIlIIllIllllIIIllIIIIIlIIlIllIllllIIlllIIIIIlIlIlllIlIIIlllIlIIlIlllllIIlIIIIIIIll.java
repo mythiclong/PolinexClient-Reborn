@@ -117,7 +117,7 @@ public final class lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIll
          : new IllllIIIIIIIIlllIlIllIIlllIlIIIlllIllllIIlIlIIIIllllIllIIllIIIIIIlIIllIllIIlIllIllIll(var1, var2, var4);
    }
 
-   // PX-FIX: kotlin default-arg synthetic (mask bit3 -> var4 default false)
+   // The alternate guard forwards mask & 8 to a boolean field, whose low bit is zero.
    static IllIlIIllllllIIllllIIllIIIlIIllIlllllIIlllIlIlllIIlIIIllIlIIlllllIIIllIIlIIIllllIllll a(
       lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIIIIIIll var0,
       llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll var1,
@@ -127,7 +127,8 @@ public final class lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIll
       int var5,
       Object var6
    ) {
-      if ((var5 & 8) != 0) {
+      int[] var7 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
+      if (var7 != null || (var5 & 8) != 0) {
          var4 = false;
       }
 
@@ -149,9 +150,8 @@ public final class lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIll
 
    protected void init() {
       super.init();
-      // PX-FIX r57: seed -1 so the first paint sees a size change and runs the full rebuild.
-      this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = -1;
-      this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll = -1;
+      this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = this.a().getWindow().getScreenWidth();
+      this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll = this.a().getWindow().getScreenHeight();
       this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl = true;
       this.llIIllIIllIlIIlIIllllIlIlIIllIlIIIlIIlIIIIlIIIIllIllllIIlIIlllIllIllIlIllIIlllIlIlIlI = true;
    }
@@ -177,29 +177,17 @@ public final class lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIll
 
    private final boolean f() {
       int[] var1 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
-      int var10000 = this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl;
-      if (var1 == null) {
-         label20:
-         if (this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl == this.a().getWindow().getScreenWidth()) {
-            var10000 = this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll;
-            if (var1 == null) {
-               if (this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll != this.a().getWindow().getScreenHeight()) {
-                  break label20;
-               }
-
-               var10000 = 0;
-            }
-
-            return (var10000 != 0);
-         }
-
-         this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = this.a().getWindow().getScreenWidth();
-         this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll = this.a().getWindow().getScreenHeight();
-         this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl = true;
-         var10000 = 1;
+      if (var1 != null) {
+         return (this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl & 1) != 0;
+      }
+      if (this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl == this.a().getWindow().getScreenWidth() && this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll == this.a().getWindow().getScreenHeight()) {
+         return false;
       }
 
-      return (var10000 != 0);
+      this.IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = this.a().getWindow().getScreenWidth();
+      this.IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll = this.a().getWindow().getScreenHeight();
+      this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl = true;
+      return true;
    }
 
    private final void a(llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll var1) { boolean var49 = false; // PX-FIX hoist
@@ -854,7 +842,7 @@ lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIII
                            break label1327;
                         }
 
-                        if (pxTruth(var269)) {
+                        if (!pxTruth(var269)) {
                            var269 = 1;
                            break label1327;
                         }
@@ -1646,8 +1634,7 @@ lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIII
 
                   Object var65 = var307;
                   this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.a((List)var65);
-                  this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI
-                     .a((kotlin.jvm.functions.Function1)null);
+                  this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI.a((Function1<String, Unit>)(varName -> lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIIIIIIll.a(this, varName)));
                   if (var3 == null && this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI != null) {
                      IllIlIIllllllIIllllIIllIIIlIIllIlllllIIlllIlIlllIIlIIIllIlIIlllllIIIllIIlIIIllllIllll var227 = this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI;
                      boolean var232 = false;
@@ -1699,8 +1686,7 @@ lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIII
                                        }
                                     }
 
-                                    float var392;
-                                    var312 = (byte)((var392 = ((byte)((var52 - 0.99F != 0.0) ? 1 : 0))) == (byte)((0.0F != 0) ? 0 : (var392 < 0.0F ? -1 : 1)) ? 1 : 0);
+                                    var312 = (byte)(var52 < 0.99F ? -1 : (var52 == 0.99F ? 0 : 1));
                                  }
 
                                  if (var3 != null) {
@@ -1767,8 +1753,7 @@ lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIII
                               break label1503;
                            }
 
-                           float var394;
-                           var312 = (byte)((var394 = ((byte)((var250 - 0.01F != 0.0) ? 1 : 0))) == (byte)((0.0F != 0) ? 0 : (var394 < 0.0F ? -1 : 1)) ? 1 : 0);
+                           var312 = (byte)(var250 > 0.01F ? 1 : (var250 == 0.01F ? 0 : -1));
                         }
 
                         if (var312 > 0 && var73 == 0) {
@@ -2013,7 +1998,7 @@ lIIlIlIIllIllllIIIllIIIIIlIIlIllIllllIIlllIIIIIlIlIlllIlIIIlllIlIIlIlllllIIlIIII
                               break label970;
                            }
 
-                           if (((Integer)var322).intValue() > 0) {
+                           if (((Integer)var322).intValue() <= 0) {
                               var322 = 1;
                               break label970;
                            }
@@ -2853,7 +2838,7 @@ try {
                      break label833;
                   }
 
-                  if (!pxTruth(var334)) {
+                  if (pxTruth(var334)) {
                      float var122 = var5.c() + var20 + 5;
                      float var139 = var5.d() + var72 + 10;
                      float var150 = var5.g() - var20 - 10;
@@ -2888,7 +2873,7 @@ try {
                      break label821;
                   }
 
-                  if (!pxTruth(var334)) {
+                  if (pxTruth(var334)) {
                      float var123 = var5.c() + var20 + 5;
                      float var140 = var5.d() + var72 + 10;
                      float var151 = var5.g() - var20 - 10;
@@ -3064,7 +3049,7 @@ try {
                   break label789;
                }
 
-               if (((Integer)var346).intValue() > 0) {
+               if (((Integer)var346).intValue() <= 0) {
                   var346 = 1;
                   break label789;
                }
@@ -3101,39 +3086,7 @@ try {
                               }
 
                               if (this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl == null) {
-                                 this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = new IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII() {
-                                    @Override
-                                    public boolean a(int var1, int var2, int var3, int var4, int var5, int var6) {
-                                       return me.octo.client.IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII.super.a(var1, var2, var3, var4, var5, var6);
-                                    }
-
-                                    @Override
-                                    public void d() {
-                                       me.octo.client.IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII.super.d();
-                                    }
-
-                                    public void e() {
-                                       int[] var1 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
-                                       IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl var10000 = IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-                                       if (var1 == null) {
-                                          if (IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                             .j()) {
-                                             IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                                .n();
-                                             if (var1 == null) {
-                                                return;
-                                             }
-                                          }
-
-                                          var10000 = IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-                                       }
-
-                                       var10000.m();
-                                    }
-
-                                    public void a(char var1, int var2) {
-                                    }
-                                 };
+                                 this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI();
                               }
                            }
                         }
@@ -3514,7 +3467,7 @@ try {
          var20 = ((super.mouseScrolled(var1, var3, var5, var7)) ? 1 : 0);
       }
 
-      return (var20 != 0);
+      return (var20 & 1) != 0;
    }
 
    public boolean a(double var1, double var3, int var5, double var6, double var8) {
@@ -3582,9 +3535,9 @@ try {
       boolean var45 = false; // PX-FIX
       Object var42 = null; // PX-FIX
       Object var41 = null; // PX-FIX
-      Object var10000 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
+      int[] var6 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
       Pair var7 = this.a(var1, var3);
-      int[] var6 = (int[])var10000;
+      Object var10000;
       int var8 = ((Number)var7.component1()).intValue();
       int var9 = ((Number)var7.component2()).intValue();
       llIIIlIIllIIllIlIIIIIlIlIlIIIllIlllIllIlllIllIllIlIIIIIIIlllIIIIIlllIllIIllIlllIllIIl var10 = llIIIlIIllIIllIlIIIIIlIlIlIIIllIlllIllIlllIllIllIlIIIIIIIlllIIIIIlllIllIIllIlllIllIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
@@ -4835,6 +4788,41 @@ try {
       }
 
       return f[var2];
+   }
+
+   public static final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI implements IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII {
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI() {
+         super();
+      }
+
+      @Override
+      public void e() {
+         int[] var1 = llIlllIIIIIlllIIlIllllIIlIllIllIIllllIIllllllIIIllIIlIIllIllIIlIlllllllIIIlIlIIIlIlll.n();
+         IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl var2 = IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         if (var1 == null) {
+            if (var2.j()) {
+               IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.n();
+               return;
+            }
+            var2 = IIlIIlIlllIIllIIIllIIIIIIIIllIIllllIlIlllIIlIlIllIIIIIIIlIlIIIIIlIIIIllIlIIlIIllllIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+         }
+         var2.m();
+      }
+
+      @Override
+      public void a(char var1, int var2) {
+         // Original (CI)V consists solely of the return at offset 0.
+      }
+
+      @Override
+      public void d() {
+         IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII.super.d();
+      }
+
+      @Override
+      public boolean a(int var1, int var2, int var3, int var4, int var5, int var6) {
+         return IlIIlIIIlIIlIlIIlllIlllIIIlIlIllIllIIIlIlIllIIlIIIlIIllIlllIIllIIIIlIlIlllIllllllIIII.super.a(var1, var2, var3, var4, var5, var6);
+      }
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {

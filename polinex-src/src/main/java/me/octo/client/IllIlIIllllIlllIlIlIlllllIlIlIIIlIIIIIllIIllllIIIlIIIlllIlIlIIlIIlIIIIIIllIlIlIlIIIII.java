@@ -146,7 +146,7 @@ public abstract class IllIlIIllllIlllIlIlIlllllIlIlIIIlIIIIIllIIllllIIIlIIIlllIl
       Intrinsics.checkNotNullParameter(var1, "data");
       var10001 = -26065;
       var10002 = -16886;
-      var1.a("name", this.aj());
+      var1.a("name", (Object)this.aj());
       this.c(var1);
    }
 

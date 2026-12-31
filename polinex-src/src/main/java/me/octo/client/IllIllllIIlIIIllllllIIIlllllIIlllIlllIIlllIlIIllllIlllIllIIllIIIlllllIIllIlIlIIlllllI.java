@@ -10,8 +10,6 @@ import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.NotNull;
 
 public final class IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIllIIIlllllIIllIlIlIIlllllI {
-   public static int var10 = 0; // PX-FIX (retyped int) missing field v2
-   
    @NotNull
    public static IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIllIIIlllllIIllIlIlIIlllllI IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private static String[] a;
@@ -22,288 +20,147 @@ public final class IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIll
 
    public final boolean a(float var1, float var2, int var3) {
       String var4 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-      if (var4 != null
-         && me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               .player
-            != null) {
-         LocalPlayer var5 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .player;
-         if (var4 != null
-            && me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                  .level
-               != null) {
-            ClientLevel var6 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               .level;
-            double var7 = var5.getX();
-            double var9 = var5.getY();
-            double var11 = var5.getZ();
-            double var13 = var5.getDeltaMovement().x;
-            double var15 = var5.getDeltaMovement().z;
-            double var17 = Math.toRadians(var5.getYRot());
-            double var19 = Math.sin(var17);
-            double var21 = Math.cos(var17);
-            double var23 = 0.0196;
-            double var25 = var5.getBbWidth() / 2.0;
-            float var27 = var5.getBbHeight();
-            int var28 = 0;
-
-            int var43;
-            while (true) {
-               if (var28 < var3) {
-                  double var29 = var1;
-                  double var31 = var2;
-                  double var33 = var29 * var29 + var31 * var31;
-                  double var10000 = var33;
-                  double var10001 = 1.0E-4;
-                  if (var4 != null) {
-                     double var49;
-                     var43 = (var49 = var33 - 1.0E-4) == 0.0 ? 0 : (var49 < 0.0 ? -1 : 1);
-                     if (var4 == null) {
-                        break;
-                     }
-
-                     if (var43 >= 0) {
-                        double var35 = Math.sqrt(var33);
-                        double var44 = var35;
-                        var10001 = 1.0;
-                        if (var4 != null) {
-                           if (var35 < 1.0) {
-                              var35 = 1.0;
-                           }
-
-                           var44 = var23;
-                           var10001 = var35;
-                        }
-
-                        double var37 = var44 / var10001;
-                        var29 *= var37;
-                        var31 *= var37;
-                        var13 += var31 * var21 - var29 * var19;
-                        var15 += var29 * var21 + var31 * var19;
-                     }
-
-                     var7 += var13;
-                     var11 += var15;
-                     var13 *= 0.546;
-                     var10000 = var15;
-                     var10001 = 0.546;
-                  }
-
-                  var15 = var10000 * var10001;
-                  AABB var42 = new AABB(var7 - var25, var9, var11 - var25, var7 + var25, var9 + var27, var11 + var25);
-                  int var45 = ((var6.noCollision(var5, var42)) ? 1 : 0);
-                  if (var4 == null) {
-                     return (var45 != 0);
-                  }
-
-                  if ((var45 == 0)) {
-                     return false;
-                  }
-
-                  double var36 = var9 - 0.5;
-                  AABB var38 = new AABB(var7 - var25, var36, var11 - var25, var7 + var25, var36 + 0.1, var11 + var25);
-                  var45 = ((var6.noCollision(var5, var38)) ? 1 : 0);
-                  if (var4 != null) {
-                     var45 = (((var45 == 0) ? 1 : 0));
-                  }
-
-                  boolean var39 =( var45 != 0);
-                  if (var4 != null) {
-                     if (!var39) {
-                        double var50;
-                        var45 = (var50 = var9 - var5.getY() - -1.0) == 0.0 ? 0 : (var50 < 0.0 ? -1 : 1);
-                        if (var4 == null) {
-                           return (var45 != 0);
-                        }
-
-                        if (var45 < 0) {
-                           return (0 != 0);
-                        }
-                     }
-
-                     var28++;
-                  }
-
-                  if (var4 != null) {
-                     continue;
-                  }
-               }
-
-               var43 = 1;
-               break;
-            }
-
-            return (var43 != 0);
-         } else {
-            return false;
-         }
-      } else {
+      if (var4 == null) {
          return false;
       }
+
+      LocalPlayer var5 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.player;
+      if (var5 == null) {
+         return false;
+      }
+
+      ClientLevel var6 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.level;
+      if (var6 == null) {
+         return false;
+      }
+
+      double var7 = var5.getX();
+      double var9 = var5.getY();
+      double var11 = var5.getZ();
+      double var13 = var5.getDeltaMovement().x;
+      double var15 = var5.getDeltaMovement().z;
+      double var17 = Math.toRadians(var5.getYRot());
+      double var19 = Math.sin(var17);
+      double var21 = Math.cos(var17);
+      double var23 = 0.0196;
+      double var25 = var5.getBbWidth() / 2.0;
+      float var27 = var5.getBbHeight();
+
+      for (int var28 = 0; var28 < var3; var28++) {
+         double var29 = var1;
+         double var31 = var2;
+         double var33 = var29 * var29 + var31 * var31;
+         if (var33 >= 1.0E-4) {
+            double var35 = Math.sqrt(var33);
+            if (var35 < 1.0) {
+               var35 = 1.0;
+            }
+
+            double var37 = var23 / var35;
+            var29 *= var37;
+            var31 *= var37;
+            var13 += var31 * var21 - var29 * var19;
+            var15 += var29 * var21 + var31 * var19;
+         }
+
+         var7 += var13;
+         var11 += var15;
+         var13 *= 0.546;
+         var15 *= 0.546;
+         AABB var42 = new AABB(var7 - var25, var9, var11 - var25, var7 + var25, var9 + var27, var11 + var25);
+         if (!var6.noCollision(var5, var42)) {
+            return false;
+         }
+
+         double var36 = var9 - 0.5;
+         AABB var38 = new AABB(var7 - var25, var36, var11 - var25, var7 + var25, var36 + 0.1, var11 + var25);
+         if (var6.noCollision(var5, var38) && var9 - var5.getY() < -1.0) {
+            return false;
+         }
+      }
+
+      return true;
    }
 
-   public final boolean a(@NotNull Vec3 var1) { BlockState var10 = null; // PX-FIX hoist
-        
-      String var10000 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-      short var10002 = 755;
-      short var10003 = 5586;
+   public final boolean a(@NotNull Vec3 var1) {
+      String var2 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
       Intrinsics.checkNotNullParameter(var1, "pos");
-      String var2 = var10000;
-      if (var2 != null
-         && me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               .player
-            != null) {
-         LocalPlayer var3 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .player;
-         if (var2 != null
-            && me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                  .level
-               != null) {
-            ClientLevel var4 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               .level;
-            double var5 = var3.getBbWidth() / 2.0;
-            float var7 = var3.getBbHeight();
-            AABB var8 = new AABB(var1.x - var5, var1.y, var1.z - var5, var1.x + var5, var1.y + var7, var1.z + var5);
-            boolean var11 = var4.noCollision(var3, var8);
-            if (var2 != null) {
-               if (var11) {
-                  BlockPos var12 = BlockPos.containing(var1.x, var1.y - 1, var1.z);
-                  var10002 = 754;
-                  var10003 = -28766;
-                  Intrinsics.checkNotNullExpressionValue(var12, "containing(...)");
-                  BlockPos var9 = var12;
-                  BlockState var13 = var4.getBlockState(var9);
-                  var10002 = 759;
-                  var10003 = 14865;
-                  Intrinsics.checkNotNullExpressionValue(var13, "getBlockState(...)");
-                   var10 = var13;
-                  boolean var14 = var10.isAir();
-                  if (var2 != null) {
-                     var14 = !var14;
-                  }
-
-                  return var14;
-               }
-
-               var11 = false;
-            }
-
-            return var11;
-         } else {
-            return false;
-         }
-      } else {
+      if (var2 == null) {
          return false;
       }
+
+      LocalPlayer var3 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.player;
+      if (var3 == null) {
+         return false;
+      }
+
+      ClientLevel var4 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.level;
+      if (var4 == null) {
+         return false;
+      }
+
+      double var5 = var3.getBbWidth() / 2.0;
+      float var7 = var3.getBbHeight();
+      AABB var8 = new AABB(var1.x - var5, var1.y, var1.z - var5, var1.x + var5, var1.y + var7, var1.z + var5);
+      if (!var4.noCollision(var3, var8)) {
+         return false;
+      }
+
+      BlockPos var9 = BlockPos.containing(var1.x, var1.y - 1, var1.z);
+      Intrinsics.checkNotNullExpressionValue(var9, "containing(...)");
+      BlockState var10 = var4.getBlockState(var9);
+      Intrinsics.checkNotNullExpressionValue(var10, "getBlockState(...)");
+      return !var10.isAir();
    }
 
    public final boolean a(@NotNull Vec3 var1, int var2) {
-       boolean var10 = false; // PX-FIX decl var10
-      String var10000 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-      short var10002 = 755;
-      short var10003 = 5586;
+      String var3 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
       Intrinsics.checkNotNullParameter(var1, "pos");
-      String var3 = var10000;
-      if (var3 != null
-         && me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               .level
-            != null) {
-         ClientLevel var4 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .level;
-         int var5 = 0;
-
-         while (true) {
-            if (var5 < var2) {
-               BlockPos var8 = BlockPos.containing(var1.x, var1.y - var5, var1.z);
-               var10002 = 754;
-               var10003 = -28766;
-               Intrinsics.checkNotNullExpressionValue(var8, "containing(...)");
-               BlockPos var6 = var8;
-               BlockState var9 = var4.getBlockState(var6);
-               var10002 = 759;
-               var10003 = 14865;
-               Intrinsics.checkNotNullExpressionValue(var9, "getBlockState(...)");
-               BlockState var7 = var9;
-               if (var3 != null) {
-                  var10 = var7.isAir();
-                  if (var3 == null) {
-                     break;
-                  }
-
-                  if (!var10) {
-                     return true;
-                  }
-
-                  var5++;
-               }
-
-               if (var3 != null) {
-                  continue;
-               }
-            }
-
-            var10 = false;
-            break;
-         }
-
-         return var10;
-      } else {
+      if (var3 == null) {
          return false;
       }
+
+      ClientLevel var4 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.level;
+      if (var4 == null) {
+         return false;
+      }
+
+      for (int var5 = 0; var5 < var2; var5++) {
+         BlockPos var6 = BlockPos.containing(var1.x, var1.y - var5, var1.z);
+         Intrinsics.checkNotNullExpressionValue(var6, "containing(...)");
+         BlockState var7 = var4.getBlockState(var6);
+         Intrinsics.checkNotNullExpressionValue(var7, "getBlockState(...)");
+         if (!var7.isAir()) {
+            return true;
+         }
+      }
+
+      return false;
    }
 
    public final int b(@NotNull Vec3 var1, int var2) {
-      String var10000 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
-      short var10002 = 757;
-      short var10003 = 10328;
+      String var3 = lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r();
       Intrinsics.checkNotNullParameter(var1, "pos");
-      String var3 = var10000;
-      if (var3 != null
-         && me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               .level
-            != null) {
-         ClientLevel var4 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .level;
-         int var5 = 0;
-
-         while (true) {
-            if (var5 < var2) {
-               BlockPos var8 = BlockPos.containing(var1.x, var1.y - var5, var1.z);
-               var10002 = 758;
-               var10003 = -27825;
-               Intrinsics.checkNotNullExpressionValue(var8, "containing(...)");
-               BlockPos var6 = var8;
-               BlockState var9 = var4.getBlockState(var6);
-               var10002 = 756;
-               var10003 = 25285;
-               Intrinsics.checkNotNullExpressionValue(var9, "getBlockState(...)");
-               BlockState var7 = var9;
-               if (var3 != null) {
-                  var10 = (int)(var7.isAir() ? 1 : 0);
-                  if (var3 == null) {
-                     break;
-                  }
-
-                  if (var10 == 0) {
-                     return var5;
-                  }
-
-                  var5++;
-               }
-
-               if (var3 != null) {
-                  continue;
-               }
-            }
-
-            var10 = -1;
-            break;
-         }
-
-         return var10;
-      } else {
+      if (var3 == null) {
          return -1;
       }
+
+      ClientLevel var4 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.level;
+      if (var4 == null) {
+         return -1;
+      }
+
+      for (int var5 = 0; var5 < var2; var5++) {
+         BlockPos var6 = BlockPos.containing(var1.x, var1.y - var5, var1.z);
+         Intrinsics.checkNotNullExpressionValue(var6, "containing(...)");
+         BlockState var7 = var4.getBlockState(var6);
+         Intrinsics.checkNotNullExpressionValue(var7, "getBlockState(...)");
+         if (!var7.isAir()) {
+            return var5;
+         }
+      }
+
+      return -1;
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -703,6 +560,11 @@ public final class IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIll
       return b[var2];
    }
    public static boolean a(IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIllIIIlllllIIllIlIlIIlllllI var0, float var1, float var2, int var3, int var4, Object var5) {
+      if (lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r() == null) {
+         // The pending mask bit 4 narrows to false at the boolean return.
+         return false;
+      }
+
       if ((var4 & 4) != 0) {
          var3 = 10;
       }
@@ -711,6 +573,11 @@ public final class IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIll
    }
 
    public static boolean a(IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIllIIIlllllIIllIlIlIIlllllI var0, Vec3 var1, int var2, int var3, Object var4) {
+      if (lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r() == null) {
+         // The pending mask bit 2 narrows to false at the boolean return.
+         return false;
+      }
+
       if ((var3 & 2) != 0) {
          var2 = 5;
       }
@@ -719,6 +586,10 @@ public final class IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIll
    }
 
    public static int b(IllIllllIIlIIIllllllIIIlllllIIlllIlllIIlllIlIIllllIlllIllIIllIIIlllllIIllIlIlIIlllllI var0, Vec3 var1, int var2, int var3, Object var4) {
+      if (lllIlIIlIIIIlIlIlIllllllIIIllllIIlIllIIllllllIIlIllIllIllllllllIIlIIIIIlIIllllIlllIlI.r() == null) {
+         return var3 & 2;
+      }
+
       if ((var3 & 2) != 0) {
          var2 = 10;
       }

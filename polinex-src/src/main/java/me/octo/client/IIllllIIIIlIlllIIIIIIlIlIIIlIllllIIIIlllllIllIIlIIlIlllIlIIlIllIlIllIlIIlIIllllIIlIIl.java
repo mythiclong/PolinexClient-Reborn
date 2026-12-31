@@ -246,7 +246,7 @@ public final class IIllllIIIIlIlllIIIIIIlIlIIIlIllllIIIIlllllIllIIlIIlIlllIlIIlI
             var10 + (var6 - var14) / 2,
             var14,
             var18,
-            0.0F);
+            0.0F, 32, null);
          var16 += var15 + var13;
       }
 
@@ -298,7 +298,7 @@ public final class IIllllIIIIlIlllIIIIIIlIlIIIlIllllIIIIlllllIllIIlIIlIlllIlIIlI
          var10 + (var6 - var22) / 2,
          var22,
          var20,
-         me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
+         null, 32, null);
       if (var1 != null) {
          me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(
             new me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[2]
@@ -326,7 +326,7 @@ public final class IIllllIIIIlIlllIIIIIIlIlIIIlIllllIIIIlllllIllIIlIIlIlllIlIIlI
          var10000 = 0;
       }
 
-      return (var10000 != 0);
+      return (var10000 & 1) != 0;
    }
 
    public final void j() {

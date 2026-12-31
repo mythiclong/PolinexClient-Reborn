@@ -38,66 +38,32 @@ public final class lllIIIIlIlIlllllIlIIllIIllIllllIlIIIllIIllIIllIIlIIlIlIIIIlll
          if (var1 != null) {
             java.nio.file.Files.delete(param0);
          } else {
-            if (java.nio.file.Files.isDirectory(param0, new java.nio.file.LinkOption[0])) {
+            LinkOption[] options = new LinkOption[0];
+            if (java.nio.file.Files.isDirectory(param0, Arrays.copyOf(options, options.length))) {
                java.nio.file.Files.walkFileTree(param0, (java.nio.file.FileVisitor)new me.octo.client.utils.lllIIIIlIlIlllllIlIIllIIllIllllIlIIIllIIllIIllIIlIIlIlIIIIlllIIllIlllIIlIIlIlIlIIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll());
                return;
             }
             java.nio.file.Files.delete(param0);
          }
       } catch (java.io.IOException var2) {
-         throw new RuntimeException("Failed to delete path:" + param0, (Throwable)var2);
+         throw new RuntimeException("Failed to delete path: " + param0, (Throwable)var2);
       }
    }
 
-   // $VF: Handled exception range with multiple entry points by splitting it
-   // $VF: Duplicated exception handlers to handle obfuscated exceptions
    @JvmStatic
-   // PX-FIX: jar 异常表对“无抛出点”区域也登记了 IOException handler；Java 源码需 try 体可抛该异常才能保留 catch（运行时空桩不抛）。
-   private static void pxIOExceptionReach() throws java.io.IOException {
-   }
-
    public static final void b(@NotNull Path var0) {
-      Object var6 = null; // PX-FIX
-      String[] var10000 = lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI.i();
-      short var10002 = 8884;
-      short var10003 = 28515;
+      String[] var1 = lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI.i();
       Intrinsics.checkNotNullParameter(var0, "path");
-      String[] var1 = var10000;
-
-      byte var10001;
-      label26: {
-         try {
-            pxIOExceptionReach();
-            var6 = var0;
-            var10001 = 0;
-            if (var1 != null) {
-               break label26;
-            }
-
-            LinkOption[] var7 = new LinkOption[0];
-            if (Files.exists(var0, Arrays.copyOf(var7, var7.length))) {
-               return;
-            }
-         } catch (IOException var5) {
-            throw (RuntimeException)a(var5);
-         }
-
-         try {
-            pxIOExceptionReach();
-            var6 = var0;
-            var10001 = 0;
-         } catch (IOException var4) {
-            var10003 = 8883;
-            short var10004 = -30309;
-            throw new RuntimeException("Failed to create directory: " + var0, var4);
+      if (var1 == null) {
+         LinkOption[] var7 = new LinkOption[0];
+         if (Files.exists(var0, Arrays.copyOf(var7, var7.length))) {
+            return;
          }
       }
 
       try {
-         Files.createDirectories((Path)var6);
+         Files.createDirectories(var0);
       } catch (IOException var3) {
-         var10003 = 8883;
-         short var10 = -30309;
          throw new RuntimeException("Failed to create directory: " + var0, var3);
       }
    }

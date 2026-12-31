@@ -1,0 +1,46 @@
+import javax.inject.Inject
+import org.gradle.process.ExecOperations
+
+// JavaCompile normally emits directly onto the host filesystem. The project includes
+// JVM inner-class names too long for an NTFS directory entry. Use the same javac as
+// the fast scripts through JSR 199 and keep only those entries in a companion JAR.
+interface JavacServices {
+    @Inject ExecOperations getExecOperations()
+}
+
+def services = objects.newInstance(JavacServices)
+def tool = layout.projectDirectory.file('tools/ArchiveJavac.java')
+def archive = layout.buildDirectory.file('long-names/main.jar')
+def mainCompile = tasks.named('compileJava', JavaCompile) {
+    options.incremental = false
+    inputs.file(tool).withPropertyName('archiveJavac').withPathSensitivity(PathSensitivity.RELATIVE)
+    inputs.file(layout.projectDirectory.file('tools/enum-names.tsv')).withPropertyName('enumNames').withPathSensitivity(PathSensitivity.RELATIVE)
+    inputs.file(layout.projectDirectory.file('tools/enum-api.tsv')).withPropertyName('enumApi').withPathSensitivity(PathSensitivity.RELATIVE)
+    outputs.file(archive).withPropertyName('longNames')
+    setActions([{ JavaCompile task ->
+        def argsFile = new File(task.temporaryDir, 'sources.txt')
+        def paths = new File(task.temporaryDir, 'classpath.txt')
+        def sources = task.source.files.collect { it.absolutePath }.sort()
+        argsFile.setText(sources.join('\n') + '\n', 'UTF-8')
+        paths.setText(task.classpath.asPath, 'UTF-8')
+        def bin = task.javaCompiler.get().metadata.installationPath.file('bin/java').asFile
+        def opts = task.options
+        def flags = ['-proc:none', opts.debug ? '-g' : '-g:none', '--release', opts.release.get().toString(),
+                     '-encoding', opts.encoding] + opts.allCompilerArgs
+        services.execOperations.exec {
+            commandLine([bin, '-Xmx1100m', '-Duser.language=en', '-Duser.country=US', tool.asFile,
+                         argsFile, paths, task.destinationDirectory.get().asFile, archive.get().asFile] + flags)
+        }
+    } as Action])
+}
+
+// The development classpath must also find the original binary names. Include
+// entries directly in the distributable, never an extra JAR inside the mod.
+dependencies {
+    runtimeOnly files(archive).builtBy(mainCompile)
+    testCompileOnly files(archive).builtBy(mainCompile)
+}
+
+tasks.named('jar', Jar) {
+    from(zipTree(archive))
+}

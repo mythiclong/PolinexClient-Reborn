@@ -1,13 +1,14 @@
-// PX-FIX PhaseA: jar-only nested type restored as SIGNATURE-ONLY STUB (round 12).
-// jar class: me.octo.client.lIlIIlIlIlIlllIlllIIlllIlIllIIIIIlllIIIIllIIlllIlllllllIllIllIIIIlllIIlIIllIlllIIIlll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll
 package me.octo.client;
 
 public final class lIlIIlIlIlIlllIlllIIlllIlIllIIIIIlllIIIIllIIlllIlllllllIllIllIIIIlllIIlIIllIlllIIIlll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll extends me.octo.client.IllIllIIIIIlIIlllIIIIIIIIlIllIlllIllIllIlIIIIIlIIlIlllIlllllIIIlIIIllIllIlIIIIIIlllIl {
     private static java.lang.String[] j;
     private static java.lang.String[] k;
-     lIlIIlIlIlIlllIlllIIlllIlIllIIIIIlllIIIIllIIlllIlllllllIllIllIIIIlllIIlIIllIlllIIIlll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(java.lang.String[] p0) {
-        super(null, null, new java.lang.String[0], 0);
+
+    lIlIIlIlIlIlllIlllIIlllIlIllIIIIIlllIIIIllIIlllIlllllllIllIllIIIIlllIIlIIllIlllIIIlll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(java.lang.String[] p0) {
+        super("Sound File", "Select a sound file from polinex/sounds/", p0, 0, 8, null);
     }
+
+    @Override
     public boolean b() {
         return me.octo.client.lIlIIlIlIlIlllIlllIIlllIlIllIIIIIlllIIIIllIIlllIlllllllIllIllIIIIlllIIlIIllIlllIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c().al();
     }
@@ -301,7 +302,79 @@ public final class lIlIIlIlIlIlllIlllIIlllIlIllIIIIIlllIIIIllIIlllIlllllllIllIll
         return k[n3];
     }
     static {
-        j = new java.lang.String[0];
-        k = new java.lang.String[0];
+       String[] var5 = new String[2];
+       int var3 = 0;
+       String var2 = "Û¶\u008e\u0018\u0081\u0003!.\u008d](\u009eÐ?\u0094\u008a¬Á\rw&\u0087C\u009fhsÈ\u009aý\u009dý£êúµßé3\u0090\u008eÖI# ã\u001e\u0017dä~´";
+       int var4 = "Û¶\u008e\u0018\u0081\u0003!.\u008d](\u009eÐ?\u0094\u008a¬Á\rw&\u0087C\u009fhsÈ\u009aý\u009dý£êúµßé3\u0090\u008eÖI# ã\u001e\u0017dä~´"
+          .length();
+       char var1 = '\n';
+       int var0 = -1;
+
+       while (true) {
+          char[] var10002;
+          label38: {
+             char[] var10003 = var2.substring(++var0, var0 + var1).toCharArray();
+             int var10004 = var10003.length;
+             int var6 = 0;
+             byte var13 = 96;
+             var10002 = var10003;
+             int var8 = var10004;
+             byte var16;
+             char[] var10005;
+             int var10006;
+             if (var10004 <= 1) {
+                var10005 = var10003;
+                var16 = 96;
+                var10006 = var6;
+             } else {
+                var13 = 96;
+                var8 = var10004;
+                if (var10004 <= var6) {
+                   break label38;
+                }
+
+                var10005 = var10003;
+                var16 = 96;
+                var10006 = var6;
+             }
+
+             while (true) {
+                var10005[var10006] = (char)(var10005[var10006] ^ var16 ^ switch (var6 % 7) {
+                   case 0 -> 15;
+                   case 1 -> 73;
+                   case 2 -> 52;
+                   case 3 -> 103;
+                   case 4 -> 5;
+                   case 5 -> 3;
+                   default -> 115;
+                });
+                var6++;
+                if (var13 == 0) {
+                   var10006 = var13;
+                   var10005 = var10002;
+                   var16 = var13;
+                } else {
+                   if (var8 <= var6) {
+                      break;
+                   }
+
+                   var10005 = var10002;
+                   var16 = var13;
+                   var10006 = var6;
+                }
+             }
+          }
+
+          String var15 = new String(var10002).intern();
+          byte var10 = -1;
+          var5[var3++] = var15;
+          if ((var0 += var1) >= var4) {
+             j = var5;
+             k = new String[2];
+             break; // PX-FIX
+          }
+
+          var1 = var2.charAt(var0);
+       }
     }
 }

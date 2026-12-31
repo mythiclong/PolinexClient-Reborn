@@ -13,7 +13,6 @@ public final class lIllllIllIllllllIlllIlllIIlIllIlIlIlIIIIlIIlIIlIIIlIIlIIlllII
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
    static {
-      pxClinit: {
       String[] var0 = new String[2];
       int var4 = 0;
       String var3 = ">R\u0016h\u001f\u007f\u007f\u0007Z\u0012lKP~\u0012->R\u0016hL\u0019s\u001a[\u001cj\u001fZ\u007f\u0011R\u00008HQu\u001b\u0017\u0010wO@y\u001bPS{WXdUZ\u0016kLXw\u0010D]";
@@ -78,19 +77,15 @@ public final class lIllllIllIllllllIlllIlllIIlIllIlIlIlIIIIlIIlIIlIIIlIIlIIlllII
          }
 
          String var15 = new String(var10002).intern();
-         byte var10 = -1;
          var0[var4++] = var15;
-         if (true) {   // PX-FIX: assignment block runs unconditionally (jar reaches it on the final decoded string)
-            var0[0] = "Keep Formatting";   // recovered from the original jar at runtime
-            var0[1] = "Keeps color codes when copying chat messages.";
+         if ((var1 += var2) >= var5) {
             IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl(
                var0[0], var0[1], false
             );
-            break pxClinit;
+            break;
          }
 
          var2 = var3.charAt(var1);
-      }
       }
    }
 }

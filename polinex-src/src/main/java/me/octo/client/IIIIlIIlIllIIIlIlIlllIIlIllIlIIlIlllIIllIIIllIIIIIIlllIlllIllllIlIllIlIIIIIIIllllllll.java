@@ -96,9 +96,7 @@ public final class IIIIlIIlIllIIIlIlIlllIIlIllIlIIlIlllIIllIIIllIIIIIIlllIlllIll
 
    public final boolean a(@NotNull GuiGraphicsExtractor var1, float var2, float var3, float var4, float var5, int var6, int var7, float var8) {
       me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll var65 = null; // PX-FIX
-      int var62 = 0; // PX-FIX
-      Object var61 = null; // PX-FIX
-      Object var60 = null; // PX-FIX
+      float var60;
       float var58 = 0; // PX-FIX
       int var56 = 0; // PX-FIX
       Collection var54 = null; // PX-FIX
@@ -171,11 +169,7 @@ public final class IIIIlIIlIllIIIlIlIlllIIlIllIlIIlIlllIIllIIIllIIIIIIlllIlllIll
 
       List var15 = (List)var54;
       float var35 = CollectionsKt.sumOfFloat(var15) + var12 * (var10.size() - 1) + var13 * 2;
-      float var74;
-      int var55 = (var74 = var35 - var4) == 0.0F ? 0 : (var74 < 0.0F ? -1 : 1);
-      if (var9 == null) {
-         var55 = var55 > 0 ? 1 : 0;
-      }
+      int var55 = var9 == null ? (var35 > var4 ? 1 : 0) : (var35 == var4 ? 0 : 1);
 
       label240: {
          label239: {
@@ -230,8 +224,7 @@ public final class IIIIlIIlIllIIIlIlIlllIIlIllIlIIlIlllIIllIIIllIIIIIIlllIlllIll
                                  break label221;
                               }
 
-                              float var76;
-                              var57 = (var76 = var39 - var67) == 0.0F ? 0 : (var76 < 0.0F ? -1 : 1);
+                              var57 = var39 > var67 ? 1 : (var39 == var67 ? 0 : -1);
                            }
 
                            if (var57 > 0) {
@@ -295,86 +288,9 @@ public final class IIIIlIIlIllIIIlIlIlllIIlIllIlIIlIlllIIllIIIllIIIIIIlllIlllIll
                break;
             }
 
-            label196: {
-               label257: {
-                  float var77;
-                  var61 = (var77 = ((Float)var60) - var2) == 0.0F ? 0 : (var77 < 0.0F ? -1 : 1);
-                  if (var9 == null) {
-                     if ((me.octo.client.PxTruth.truth(var61))) {
-                        break label257;
-                     }
-
-                     float var78;
-                     var61 = (var78 = var6 - (var2 + var4)) == 0.0F ? 0 : (var78 < 0.0F ? -1 : 1);
-                  }
-
-                  if (var9 != null) {
-                     break label196;
-                  }
-
-                  if ((me.octo.client.PxTruth.truth(var61))) {
-                     var61 = 1;
-                     break label196;
-                  }
-               }
-
-               var61 = 0;
-            }
-
-            label185: {
-               label258: {
-                  int var27 =((Integer)( var61));
-                  var62 = var27;
-                  if (var9 == null) {
-                     if (var27 == 0) {
-                        break label258;
-                     }
-
-                     float var79;
-                     var62 = (var79 = var6 - var37) == 0.0F ? 0 : (var79 < 0.0F ? -1 : 1);
-                  }
-
-                  if (var9 == null) {
-                     if (var62 < 0) {
-                        break label258;
-                     }
-
-                     float var80;
-                     var62 = (var80 = var6 - (var37 + var25)) == 0.0F ? 0 : (var80 < 0.0F ? -1 : 1);
-                  }
-
-                  if (var9 == null) {
-                     if (var62 > 0) {
-                        break label258;
-                     }
-
-                     float var81;
-                     var62 = (var81 = var7 - var3) == 0.0F ? 0 : (var81 < 0.0F ? -1 : 1);
-                  }
-
-                  if (var9 == null) {
-                     if (var62 < 0) {
-                        break label258;
-                     }
-
-                     float var82;
-                     var62 = (var82 = var7 - (var3 + var5)) == 0.0F ? 0 : (var82 < 0.0F ? -1 : 1);
-                  }
-
-                  if (var9 != null) {
-                     break label185;
-                  }
-
-                  if (var62 <= 0) {
-                     var62 = 1;
-                     break label185;
-                  }
-               }
-
-               var62 = 0;
-            }
-
-            int var28 = var62;
+            boolean var27 = var60 >= var2 && var60 <= var2 + var4;
+            int var28 = var27 && var60 >= var37 && var60 <= var37 + var25
+               && var7 >= var3 && var7 <= var3 + var5 ? 1 : 0;
             byte var29 = ((byte)((Intrinsics.areEqual(var48, this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl)) ? 1 : 0));
             if (var28 != 0) {
                this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var48;
@@ -415,8 +331,7 @@ public final class IIIIlIIlIllIIIlIlIlllIIlIllIlIIlIlllIIllIIIllIIIIIIlllIlllIll
                4,
                null
             );
-            float var83;
-            int var64 = (var83 = var30 - 0.01F) == 0.0F ? 0 : (var83 < 0.0F ? -1 : 1);
+            int var64 = var30 > 0.01F ? 1 : (var30 == 0.01F ? 0 : -1);
             if (var9 == null) {
                if (var64 > 0) {
                   int var31 = RangesKt.coerceIn((int)(var30 * 40.0F), 0, 255);
@@ -507,7 +422,7 @@ public final class IIIIlIIlIllIIIlIlIlllIIlIllIlIIlIlllIIllIIIllIIIIIIlllIlllIll
          break;
       }
 
-      float var41 =((Float)( var60));
+      float var41 = var60;
       float var44 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.e();
       me.octo.client.utils.lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a(
          var41,

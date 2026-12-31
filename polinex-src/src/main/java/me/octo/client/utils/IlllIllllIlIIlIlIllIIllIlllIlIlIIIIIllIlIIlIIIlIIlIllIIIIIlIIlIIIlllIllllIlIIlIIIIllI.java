@@ -21,39 +21,44 @@ public final class IlllIllllIlIIlIlIllIIllIlllIlIlIIIIIllIlIIlIIIlIIlIllIIIIIlII
    }
 
    public final void b() {
-   long var2 = System.nanoTime();
-   long var1 = var2 - IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-   if (var1 < 1000000000L) {
-      return;
-   }
+      int[] var1 = lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+      long var2 = System.nanoTime();
+      long elapsed = var2 - IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+      if (var1 != null && elapsed < 1000000000L) {
+         return;
+      }
 
-   long var4;
-   try {
-      var4 = net.minecraft.client.Minecraft.getInstance().getWindow().handle();
-   } catch (Throwable var9) {
-      return;
-   }
+      IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var1 != null ? var2 : elapsed;
+      long var4;
+      try {
+         var4 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.getWindow().handle();
+      } catch (Throwable var9) {
+         return;
+      }
 
-   if (var4 == 0L) {
-      return;
-   }
+      long var6 = var4;
+      if (var1 != null) {
+         if (var4 == 0L) {
+            return;
+         }
+         var6 = GLFW.glfwGetWindowMonitor(var4);
+         if (var6 == 0L) {
+            var6 = this.a(var4);
+         }
+      }
 
-   long var6 = org.lwjgl.glfw.GLFW.glfwGetWindowMonitor(var4);
-   if (var6 == 0L) {
-      var6 = this.a(var4);
-   }
-
-   if (var6 == 0L) {
-      return;
-   }
-
-   if (var6 != lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) {
+      if (var6 == 0L) {
+         return;
+      }
+      if (var1 != null && var6 == lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) {
+         return;
+      }
       lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = var6;
-      org.lwjgl.glfw.GLFWVidMode var8 = org.lwjgl.glfw.GLFW.glfwGetVideoMode(var6);
-      if (var8 != null) {
+
+      GLFWVidMode var8 = GLFW.glfwGetVideoMode(var6);
+      if (var1 == null || var8 != null) {
          IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = kotlin.ranges.RangesKt.coerceAtLeast(var8.refreshRate(), 1);
       }
-   }
    }
 
    private final long a(long var1) {

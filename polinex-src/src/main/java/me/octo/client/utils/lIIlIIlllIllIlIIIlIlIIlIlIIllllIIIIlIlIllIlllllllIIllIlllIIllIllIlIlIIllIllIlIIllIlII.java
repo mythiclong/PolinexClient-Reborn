@@ -72,106 +72,28 @@ public final class lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIll
 
    @NotNull
    public final Vec3 a(@NotNull Vec3 param1, @NotNull Vec3 param2, @NotNull Vec3 param3, boolean param4) {
-      net.minecraft.world.phys.Vec3 var6 = param2.subtract(param1);
-      net.minecraft.world.phys.Vec3 var7 = param1.subtract(param3);
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var5 = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.b();
+      Intrinsics.checkNotNullParameter(param1, "vec1");
+      Intrinsics.checkNotNullParameter(param2, "vec2");
+      Intrinsics.checkNotNullParameter(param3, "from");
+      Vec3 var6 = param2.subtract(param1);
+      Intrinsics.checkNotNullExpressionValue(var6, "subtract(...)");
+      Vec3 var7 = param1.subtract(param3);
+      Intrinsics.checkNotNullExpressionValue(var7, "subtract(...)");
       double var8 = var6.dot(var6);
-      if (var8 < 1.0E-10) {
-         return param1;
+      double var10;
+      if (var5 != null) {
+         var10 = var8 / 1.0E-10;
+      } else {
+         if (var8 < 1.0E-10) {
+            return param1;
+         }
+         var10 = -var7.dot(var6) / var8;
       }
-      double var10 = -var7.dot(var6) / var8;
-      double var11 = param4 ? var10 : java.lang.Math.max(0.0, var10);
-      return param1.add(var6.scale(var11));
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 00: invokestatic me/octo/client/utils/IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.b ()[Lme/octo/client/utils/lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;
-      // 03: aload 1
-      // 04: sipush -19675
-      // 07: sipush 27711
-      // 0a: pop2
-      // 0b: ldc "vec1"
-      // 0d: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 10: astore 5
-      // 12: aload 2
-      // 13: sipush -19677
-      // 16: sipush -9958
-      // 19: pop2
-      // 1a: ldc "vec2"
-      // 1c: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 1f: aload 3
-      // 20: sipush -19662
-      // 23: sipush -12712
-      // 26: pop2
-      // 27: ldc "from"
-      // 29: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 2c: aload 2
-      // 2d: aload 1
-      // 2e: invokevirtual net/minecraft/world/phys/Vec3.subtract (Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
-      // 31: dup
-      // 32: sipush -19665
-      // 35: sipush 15835
-      // 38: pop2
-      // 39: ldc "subtract(...)"
-      // 3b: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 3e: astore 6
-      // 40: aload 1
-      // 41: aload 3
-      // 42: invokevirtual net/minecraft/world/phys/Vec3.subtract (Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
-      // 45: dup
-      // 46: sipush -19665
-      // 49: sipush 15835
-      // 4c: pop2
-      // 4d: ldc "subtract(...)"
-      // 4f: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 52: astore 7
-      // 54: aload 6
-      // 56: aload 6
-      // 58: invokevirtual net/minecraft/world/phys/Vec3.dot (Lnet/minecraft/world/phys/Vec3;)D
-      // 5b: dstore 8
-      // 5d: dload 8
-      // 5f: ldc2_w 1.0E-10
-      // 62: aload 5
-      // 64: ifnonnull 82
-      // 67: dcmpg
-      // 68: ifge 78
-      // 6b: goto 72
-      // 6e: invokestatic me/octo/client/utils/lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.a (Ljava/lang/NumberFormatException;)Ljava/lang/NumberFormatException;
-      // 71: athrow
-      // 72: aload 1
-      // 73: areturn
-      // 74: invokestatic me/octo/client/utils/lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.a (Ljava/lang/NumberFormatException;)Ljava/lang/NumberFormatException;
-      // 77: athrow
-      // 78: aload 7
-      // 7a: aload 6
-      // 7c: invokevirtual net/minecraft/world/phys/Vec3.dot (Lnet/minecraft/world/phys/Vec3;)D
-      // 7f: dneg
-      // 80: dload 8
-      // 82: ddiv
-      // 83: dstore 10
-      // 85: aload 1
-      // 86: aload 6
-      // 88: iload 4
-      // 8a: ifeq 96
-      // 8d: dload 10
-      // 8f: goto 9c
-      // 92: invokestatic me/octo/client/utils/lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.a (Ljava/lang/NumberFormatException;)Ljava/lang/NumberFormatException;
-      // 95: athrow
-      // 96: dconst_0
-      // 97: dload 10
-      // 99: invokestatic java/lang/Math.max (DD)D
-      // 9c: invokevirtual net/minecraft/world/phys/Vec3.scale (D)Lnet/minecraft/world/phys/Vec3;
-      // 9f: invokevirtual net/minecraft/world/phys/Vec3.add (Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
-      // a2: dup
-      // a3: sipush -19666
-      // a6: sipush -8205
-      // a9: pop2
-      // aa: ldc "add(...)"
-      // ac: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // af: areturn
+
+      Vec3 var12 = param1.add(var6.scale(param4 ? var10 : Math.max(0.0, var10)));
+      Intrinsics.checkNotNullExpressionValue(var12, "add(...)");
+      return var12;
    }
 
    public final double a(@NotNull Vec3 param1, @NotNull Vec3 param2, @NotNull Vec3 param3, boolean param4, boolean param5) {
@@ -363,145 +285,39 @@ public final class lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIll
    @NotNull
    public final ArrayList<Vec3> a(@NotNull Vec3 param1, @NotNull Vec3 param2, double param3, double param5) {
       Intrinsics.checkNotNullParameter(param1, "from");
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var7 = IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.b();
       Intrinsics.checkNotNullParameter(param2, "to");
       Vec3 var8 = param2.subtract(param1);
       Intrinsics.checkNotNullExpressionValue(var8, "subtract(...)");
       Vec3 var9 = var8.normalize();
       Intrinsics.checkNotNullExpressionValue(var9, "normalize(...)");
       double var10 = var8.length();
-      ArrayList<Vec3> var12 = param5 == 0.0 ? CollectionsKt.arrayListOf(param1) : new ArrayList<>();
+      boolean includeStart = var7 == null ? param5 == 0.0 : param5 != 0.0;
+      ArrayList<Vec3> var12 = includeStart ? CollectionsKt.arrayListOf(param1) : new ArrayList<>();
       double var13 = 0.0;
 
-      while (true) {
-         if (var13 >= var10) {
-            var12.add(param2);
-            return var12;
-         }
+      do {
+         try {
+            if (var13 >= var10) {
+               var12.add(param2);
+               break;
+            }
 
-         if (var13 / var10 >= param5) {
-            var12.add(param1.add(var9.scale(var13)));
+            double fraction = var13 / var10;
+            if (var7 != null) {
+               var13 = fraction + param5;
+            } else {
+               if (fraction >= param5) {
+                  var12.add(param1.add(var9.scale(var13)));
+               }
+               var13 += param3;
+            }
+         } catch (NumberFormatException var15) {
+            throw a(var15);
          }
+      } while (var7 == null);
 
-         var13 += param3;
-      }
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      //
-      // Bytecode:
-      // 00: aload 1
-      // 01: sipush -19662
-      // 04: sipush -12712
-      // 07: pop2
-      // 08: ldc "from"
-      // 0a: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 0d: invokestatic me/octo/client/utils/IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.b ()[Lme/octo/client/utils/lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;
-      // 10: aload 2
-      // 11: sipush -19660
-      // 14: sipush -5785
-      // 17: pop2
-      // 18: ldc "to"
-      // 1a: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 1d: aload 2
-      // 1e: aload 1
-      // 1f: invokevirtual net/minecraft/world/phys/Vec3.subtract (Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
-      // 22: dup
-      // 23: sipush -19665
-      // 26: sipush 15835
-      // 29: pop2
-      // 2a: ldc "subtract(...)"
-      // 2c: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 2f: astore 8
-      // 31: astore 7
-      // 33: aload 8
-      // 35: invokevirtual net/minecraft/world/phys/Vec3.normalize ()Lnet/minecraft/world/phys/Vec3;
-      // 38: dup
-      // 39: sipush -19672
-      // 3c: sipush -16206
-      // 3f: pop2
-      // 40: ldc "normalize(...)"
-      // 42: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 45: astore 9
-      // 47: aload 8
-      // 49: invokevirtual net/minecraft/world/phys/Vec3.length ()D
-      // 4c: dstore 10
-      // 4e: dload 5
-      // 50: dconst_0
-      // 51: dcmpg
-      // 52: aload 7
-      // 54: ifnonnull 62
-      // 57: ifne 65
-      // 5a: goto 61
-      // 5d: invokestatic me/octo/client/utils/lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.a (Ljava/lang/NumberFormatException;)Ljava/lang/NumberFormatException;
-      // 60: athrow
-      // 61: bipush 1
-      // 62: goto 66
-      // 65: bipush 0
-      // 66: ifeq 7c
-      // 69: bipush 1
-      // 6a: anewarray 27
-      // 6d: astore 13
-      // 6f: aload 13
-      // 71: bipush 0
-      // 72: aload 1
-      // 73: aastore
-      // 74: aload 13
-      // 76: invokestatic kotlin/collections/CollectionsKt.arrayListOf ([Ljava/lang/Object;)Ljava/util/ArrayList;
-      // 79: goto 83
-      // 7c: new java/util/ArrayList
-      // 7f: dup
-      // 80: invokespecial java/util/ArrayList.<init> ()V
-      // 83: astore 12
-      // 85: dconst_0
-      // 86: dstore 13
-      // 88: nop
-      // 89: dload 13
-      // 8b: dload 10
-      // 8d: dcmpl
-      // 8e: iflt a9
-      // 91: aload 12
-      // 93: aload 2
-      // 94: invokevirtual java/util/ArrayList.add (Ljava/lang/Object;)Z
-      // 97: pop
-      // 98: aload 7
-      // 9a: ifnonnull e5
-      // 9d: aload 7
-      // 9f: ifnull ea
-      // a2: goto a9
-      // a5: invokestatic me/octo/client/utils/lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.a (Ljava/lang/NumberFormatException;)Ljava/lang/NumberFormatException;
-      // a8: athrow
-      // a9: dload 13
-      // ab: dload 10
-      // ad: ddiv
-      // ae: dload 5
-      // b0: aload 7
-      // b2: ifnonnull e2
-      // b5: goto bc
-      // b8: invokestatic me/octo/client/utils/lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.a (Ljava/lang/NumberFormatException;)Ljava/lang/NumberFormatException;
-      // bb: athrow
-      // bc: dcmpl
-      // bd: iflt df
-      // c0: goto c7
-      // c3: invokestatic me/octo/client/utils/lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.a (Ljava/lang/NumberFormatException;)Ljava/lang/NumberFormatException;
-      // c6: athrow
-      // c7: aload 12
-      // c9: aload 1
-      // ca: aload 9
-      // cc: dload 13
-      // ce: invokevirtual net/minecraft/world/phys/Vec3.scale (D)Lnet/minecraft/world/phys/Vec3;
-      // d1: invokevirtual net/minecraft/world/phys/Vec3.add (Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
-      // d4: invokevirtual java/util/ArrayList.add (Ljava/lang/Object;)Z
-      // d7: pop
-      // d8: goto df
-      // db: invokestatic me/octo/client/utils/lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.a (Ljava/lang/NumberFormatException;)Ljava/lang/NumberFormatException;
-      // de: athrow
-      // df: dload 13
-      // e1: dload 3
-      // e2: dadd
-      // e3: dstore 13
-      // e5: aload 7
-      // e7: ifnull 88
-      // ea: aload 12
-      // ec: areturn
+      return var12;
    }
 
    @NotNull

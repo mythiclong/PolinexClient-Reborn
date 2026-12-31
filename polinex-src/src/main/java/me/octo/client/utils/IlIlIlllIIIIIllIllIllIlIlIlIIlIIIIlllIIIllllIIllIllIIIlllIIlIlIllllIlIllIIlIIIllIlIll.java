@@ -65,7 +65,7 @@ public final class IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlI
 
    @Nullable
    public final ArrayList<String> d() {
-      String var1 = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.PXEvMid.b();
+      String var1 = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
       if (var1 == null
          && lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
                .level
@@ -96,7 +96,6 @@ public final class IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlI
                   boolean var12 = false;
 
                   for (Object var14 : var6) {
-                     boolean var16 = false;
                      PlayerScoreEntry var17 = (PlayerScoreEntry)var14;
                      boolean var18 = false;
                      String var28 = var17.owner();
@@ -148,121 +147,61 @@ public final class IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlI
 
    @Nullable
    public final List<String> e() {
-       List<String> var14 = null; // PX-FIX decl var14
-      String var1 = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.PXEvMid.b();
-      if (var1 == null
-         && lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               .level
-            != null) {
-         Scoreboard var10000 = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-            .level
-            .getScoreboard();
-         if (var10000 != null) {
-            Scoreboard var2 = var10000;
-            if (var1 == null) {
-               Objective var11 = var2.getDisplayObjective(DisplaySlot.SIDEBAR);
-               if (var11 != null) {
-                  Objective var3 = var11;
-                  Collection var12 = var2.listPlayerScores(var3);
-                  short var10002 = -4005;
-                  short var10003 = -27876;
-                  Intrinsics.checkNotNullExpressionValue(var12, "listPlayerScores(...)");
-                  Iterable var5 = var12;
-                  boolean var6 = false;
-                  List var4 = CollectionsKt.sortedWith(
-                     var5,
-                     new IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlIlIllllIlIllIIlIIIllIlIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI()
-                  );
-                  List var9 = new ArrayList();
-                  Iterator var10 = var4.iterator();
-
-                  while (true) {
-                     if (var10.hasNext()) {
-                        var10000 = (Scoreboard)var10.next();
-                        var10002 = -4003;
-                        var10003 = -7919;
-                        Intrinsics.checkNotNullExpressionValue(var10000, "next(...)");
-                        PlayerScoreEntry var7 = (PlayerScoreEntry)(Object)var10000;
-                        PlayerTeam var8 = var2.getPlayersTeam(var7.owner());
-                        var14 = var9;
-                        if (var1 != null) {
-                           break;
-                        }
-
-                        MutableComponent var16 = PlayerTeam.formatNameForTeam(var8, Component.literal(var7.owner()));
-                        short var10004 = -4010;
-                        short var10005 = 13138;
-                        Intrinsics.checkNotNullExpressionValue(var16, "formatNameForTeam(...)");
-                        var9.add(this.a(var16));
-                        if (var1 == null) {
-                           continue;
-                        }
-                     }
-
-                     var14 = var9;
-                     break;
-                  }
-
-                  return var14;
-               }
-            }
-
-            return null;
-         }
+      String var1 = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      if (var1 != null) {
+         return null;
       }
 
-      return null;
+      var level = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.level;
+      if (level == null) {
+         return null;
+      }
+      Scoreboard var2 = level.getScoreboard();
+      if (var2 == null) {
+         return null;
+      }
+      Objective var3 = var2.getDisplayObjective(DisplaySlot.SIDEBAR);
+      if (var3 == null) {
+         return null;
+      }
+
+      Collection<PlayerScoreEntry> var5 = var2.listPlayerScores(var3);
+      Intrinsics.checkNotNullExpressionValue(var5, "listPlayerScores(...)");
+      List<PlayerScoreEntry> var4 = CollectionsKt.sortedWith(
+         var5,
+         new IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlIlIllllIlIllIIlIIIllIlIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI<PlayerScoreEntry>()
+      );
+      List<String> var9 = new ArrayList<>();
+      Iterator<?> var10 = var4.iterator();
+      while (var10.hasNext()) {
+         Object var11 = var10.next();
+         Intrinsics.checkNotNullExpressionValue(var11, "next(...)");
+         PlayerScoreEntry var7 = (PlayerScoreEntry)var11;
+         PlayerTeam var8 = var2.getPlayersTeam(var7.owner());
+         MutableComponent var16 = PlayerTeam.formatNameForTeam(var8, Component.literal(var7.owner()));
+         Intrinsics.checkNotNullExpressionValue(var16, "formatNameForTeam(...)");
+         var9.add(this.a(var16));
+      }
+      return var9;
    }
 
    public final boolean b(@NotNull String var1) {
-      String var10000 = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.PXEvMid.b();
-      short var10002 = -4008;
-      short var10003 = -29934;
+      String var2 = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
       Intrinsics.checkNotNullParameter(var1, "line");
-      String var2 = var10000;
-      if (var2 == null) {
-         ArrayList var9 = this.d();
-         if (var9 != null) {
-            var var3 = var9;
-            boolean var4 = false;
-            var10000 = String.valueOf(var3);
-            label41:
-            if (var2 == null) {
-               if (var3 instanceof Collection) {
-                  var10000 = String.valueOf(var3);
-                  if (var2 != null) {
-                     break label41;
-                  }
-
-                  if (var10000.isEmpty()) {
-                     return false;
-                  }
-               }
-
-               var10000 = String.valueOf(var3);
-            }
-
-            for (Object var6 : (Iterable<?>)(Object)(var10000)) {
-               String var7 = (String)var6;
-               boolean var8 = false;
-               boolean var10 = StringsKt.contains(
-                  IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                     .a(var7),
-                  var1,
-                  false);
-
-               while (var10) {
-                  var10 = true;
-                  if (var2 == null) {
-                     return true;
-                  }
-               }
-            }
-
-            return false;
-         }
+      if (var2 != null) {
+         return false;
       }
 
+      Iterable<String> var3 = this.d();
+      if (var3 == null || var3 instanceof Collection<?> collection && collection.isEmpty()) {
+         return false;
+      }
+
+      for (String var7 : var3) {
+         if (StringsKt.contains((CharSequence)IIllIIIlIllllIlIlIIIlIIIlIIIlIIllIIllIIlIllIIIIlIlIIllIIllIIllllIlIIllIIIIIIllIllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var7), (CharSequence)var1, false)) {
+            return true;
+         }
+      }
       return false;
    }
 
@@ -295,7 +234,7 @@ public final class IlIlIlllIIIIIllIllIllIlIlIlIIlIIIIlllIIIllllIIllIllIIIlllIIlI
       String var3;
       String var6;
       label30: {
-         var6 = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.PXEvMid.b();
+         var6 = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
          short var10002 = -4009;
          short var10003 = -21439;
          Intrinsics.checkNotNullParameter(var1, "style");

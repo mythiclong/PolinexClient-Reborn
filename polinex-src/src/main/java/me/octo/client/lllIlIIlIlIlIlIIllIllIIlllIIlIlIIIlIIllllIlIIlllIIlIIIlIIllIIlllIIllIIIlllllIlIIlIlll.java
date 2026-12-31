@@ -73,10 +73,7 @@ public final class lllIlIIlIlIlIlIIllIllIIlllIIlIlIIIlIIllllIlIIlllIIlIIIlIIllII
 
    public final boolean e() {
       String var1 = IllIIIIllIlIlIllllllllIIllIIllIIlllIllIlllIlIIIIlIIlIIlIlllllIlllIlllIIllIIllIIIlIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
-      long var2;
-      int var10000 = (var2 = System.currentTimeMillis() - this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) == 0L
-         ? 0
-         : (var2 < 0L ? -1 : 1);
+      int var10000 = Long.compare(System.currentTimeMillis(), this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI);
       if (var1 != null) {
          var10000 = var10000 < 0 ? 1 : 0;
       }
@@ -86,11 +83,7 @@ public final class lllIlIIlIlIlIlIIllIllIIlllIIlIlIIIlIIllllIlIIlllIIlIIIlIIllII
 
    public final boolean f() {
       String var1 = IllIIIIllIlIlIllllllllIIllIIllIIlllIllIlllIlIIIIlIIlIIlIlllllIlllIlllIIllIIllIIIlIlll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.b();
-      long var2;
-      int var10000 = (var2 = System.currentTimeMillis() - this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl - 5000L)
-            == 0L
-         ? 0
-         : (var2 < 0L ? -1 : 1);
+      int var10000 = Long.compare(System.currentTimeMillis() - this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl, 5000L);
       if (var1 != null) {
          var10000 = var10000 < 0 ? 1 : 0;
       }

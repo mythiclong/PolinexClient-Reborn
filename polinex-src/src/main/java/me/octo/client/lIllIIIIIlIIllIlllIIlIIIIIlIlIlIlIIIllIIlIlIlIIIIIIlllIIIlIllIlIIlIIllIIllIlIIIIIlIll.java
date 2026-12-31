@@ -199,9 +199,20 @@ this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIll
    }
 
    public final boolean c(double param1) {
-      if (this.ac().isEmpty()) { return false; }
-      for (me.octo.client.IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var8 : this.ac()) {
-         if (a(this, var8, param1, (Vec3)null, 4, (Object)null)) { return true; }
+      boolean var3 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
+      Iterable<IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll> var4 = this.ac();
+      if (var3 && var4 instanceof Collection<?> var5 && var5.isEmpty()) {
+         return false;
+      }
+
+      for (IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var8 : var4) {
+         boolean var9 = a(this, var8, param1, (Vec3)null, 4, (Object)null);
+         // Original offsets 122-127 retest the saved result without refreshing either value.
+         while (var9) {
+            if (var3) {
+               return true;
+            }
+         }
       }
       return false;
    }
@@ -441,25 +452,15 @@ this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIll
       Intrinsics.checkNotNullParameter(param4, "playerPos");
       Vec3 var6 = lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(param1.a());
       if (var5) {
-         return true;
-      } else {
-         if (param4.x < var6.x - param2) {
-            return false;
-         } else if (param4.x >= var6.x + param2) {
-            return false;
-         } else if (param4.z < var6.z - param2) {
-            return false;
-         } else if (param4.z >= var6.z + param2) {
-            return false;
-         } else {
-            return Math.abs(var6.y - param4.y) < 0.6D;
-         }
+         // The first dcmpl result reaches ireturn directly on this branch.
+         return param4.x != var6.x - param2;
       }
-      // 原 jar 字节码（`javap -p -c`，方法体 101 条指令）语义：
-      //   if (Nested.d()) return true;
-      //   x ∈ [center.x - radius, center.x + radius) ∧ z ∈ [center.z - radius, center.z + radius) ∧ |center.y - playerPos.y| < 0.6
-      // 差异说明：原字节码把 `Nested.d()` 的判定重复内联在 5 个比较点（cmp; iload5; ifne skip; ifXX false），
-      // 属混淆器的控制流复制，javac 无法从任何自然 Java 源码生成同样形状；此处保留同样的判定次序与边界，语义等价。
+
+      return param4.x >= var6.x - param2
+         && param4.x < var6.x + param2
+         && param4.z >= var6.z - param2
+         && param4.z < var6.z + param2
+         && Math.abs(var6.y - param4.y) < 0.6D;
       // $VF: Couldn't be decompiled
       // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
       // java.lang.RuntimeException: parsing failure!
@@ -588,8 +589,13 @@ this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIll
    }
 
    public final int b(@NotNull ArrayList<IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll> param1) {
+      boolean var2 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
       Intrinsics.checkNotNullParameter(param1, "route");
-      if (param1.isEmpty()) {
+      boolean varEmpty = param1.isEmpty();
+      if (var2) {
+         return varEmpty ? 1 : 0;
+      }
+      if (varEmpty) {
          return -1;
       }
 
@@ -599,12 +605,15 @@ this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIll
       int var7 = -1;
 
       for (int var8 = CollectionsKt.getLastIndex(param1); var8 >= 0; var8--) {
-         var var9 = (me.octo.client.IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll)param1.get(var8);
-         if (var9.b() == me.octo.client.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII) {
+         Object varItem = param1.get(var8);
+         Intrinsics.checkNotNullExpressionValue(varItem, "get(...)");
+         IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var9 = (IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll)varItem;
+         int var10 = var9.b().ordinal();
+         if (var10 == 2) {
             if (var7 == -1 && me.octo.client.utils.player.pathfinder.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.a(me.octo.client.utils.player.pathfinder.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, var9.a(), false, 2, null)) {
                var7 = var8;
             }
-         } else if (var9.b() == me.octo.client.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI) {
+         } else if (var10 == 1) {
             if (var6 == -1 && var3 > 0.0 && var5.distanceTo(var9.c()) <= var3
                && me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.b(me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, var9.a(), (List)null, (Vec3)null, 6, (Object)null)) {
                var6 = var8;
@@ -627,16 +636,23 @@ this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIll
       int var8b = -1;
       double var9b = Double.MAX_VALUE;
 
-      for (int var11 = 0; var11 <= CollectionsKt.getLastIndex(param1); var11++) {
-         var var13 = (me.octo.client.IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll)param1.get(var11);
-         if (var13.b() != me.octo.client.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII) {
-            continue;
-         }
+      int var12 = CollectionsKt.getLastIndex(param1);
+      if (var12 >= 0) {
+         for (int var11 = 0; ; var11++) {
+            Object varItem = param1.get(var11);
+            Intrinsics.checkNotNullExpressionValue(varItem, "get(...)");
+            IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll var13 = (IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll)varItem;
+            if (var13.b() == me.octo.client.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII) {
+               double var14 = var5.distanceTo(var13.c());
+               if (var14 < var9b && me.octo.client.utils.player.pathfinder.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.a(me.octo.client.utils.player.pathfinder.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, var13.a(), false, 2, null)) {
+                  var9b = var14;
+                  var8b = var11;
+               }
+            }
 
-         double var14 = var5.distanceTo(var13.c());
-         if (var14 < var9b && me.octo.client.utils.player.pathfinder.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.a(me.octo.client.utils.player.pathfinder.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, var13.a(), false, 2, null)) {
-            var9b = var14;
-            var8b = var11;
+            if (var11 == var12) {
+               break;
+            }
          }
       }
 
@@ -682,15 +698,38 @@ this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIll
    }
 
    @Override
-    public void aO() {
-       super.aO();
-       this.llIllIIIlllIlIIIIlIlIIlIlIllllIlIlllIIlllllIlIllllIIllIIllllIIIllIIIlIIlIIlllIlllllIl.b(); this.llIllIIIlllIlIIIIlIlIIlIlIllllIlIlllIIlllllIlIllllIIllIIllllIIIllIIIlIIlIIlllIlllllIl.j(true);
-       this.lIIIllIlIIIlllIIllIIlllIIIlIIIllIIlIlllllllllIIIIIIllllllIllIllIIlIIIIIllIIIllIIIIlIl.b(); this.lIIIllIlIIIlllIIllIIlllIIIlIIIllIIlIlllllllllIIIIIIllllllIllIllIIlIIIIIllIIIllIIIIlIl.j(true);
-       this.IllIllIIllIIIIlIIlIlIIlIllIIIlIIlllIlIllIIlIlIIlllllIIIlIlIlIllIIIIIIlIlIIIIlllIllllI.b(); this.IllIllIIllIIIIlIIlIlIIlIllIIIlIIlllIlIllIIlIlIIlllllIIIlIlIlIllIIIIIIlIlIIIIlllIllllI.j(true);
-       this.lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII.b(); this.lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII.j(true);
-       this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI.b(); this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI.j(true);
-       this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII.b(); this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII.o();
-    }
+   public void aO() {
+      boolean var1 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
+      super.aO();
+      boolean var2 = llIllIIIlllIlIIIIlIlIIlIlIllllIlIlllIIlllllIlIllllIIllIIllllIIIllIIIlIIlIIlllIlllllIl.b();
+      if (!var1) {
+         if (var2) {
+            llIllIIIlllIlIIIIlIlIIlIlIllllIlIlllIIlllllIlIllllIIllIIllllIIIllIIIlIIlIIlllIlllllIl.j(true);
+         }
+
+         if (lIIIllIlIIIlllIIllIIlllIIIlIIIllIIlIlllllllllIIIIIIllllllIllIllIIlIIIIIllIIIllIIIIlIl.b()) {
+            lIIIllIlIIIlllIIllIIlllIIIlIIIllIIlIlllllllllIIIIIIllllllIllIllIIlIIIIIllIIIllIIIIlIl.j(true);
+         }
+
+         if (IllIllIIllIIIIlIIlIlIIlIllIIIlIIlllIlIllIIlIlIIlllllIIIlIlIlIllIIIIIIlIlIIIIlllIllllI.b()) {
+            IllIllIIllIIIIlIIlIlIIlIllIIIlIIlllIlIllIIlIlIIlllllIIIlIlIlIllIIIIIIlIlIIIIlllIllllI.j(true);
+         }
+
+         if (lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII.b()) {
+            lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII.j(true);
+         }
+
+         if (llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI.b()) {
+            llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI.j(true);
+         }
+
+         var2 = lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII.b();
+      }
+
+      if (var2) {
+         lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII.o();
+      }
+   }
 
    public final void c(int var1) {
       short var10002 = 30043;
@@ -939,8 +978,12 @@ this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIll
    }
 
    public static boolean b(@NotNull me.octo.client.lIllIIIIIlIIllIlllIIlIIIIIlIlIlIlIIIllIIlIlIlIIIIIIlllIIIlIllIlIIlIIllIIllIlIIIIIlIll param0, double param1, int param2, @Nullable Object param3) {
+      boolean var5 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
       if (param3 != null) {
          throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: isOnRoute");
+      }
+      if (var5) {
+         return (param2 & 1) != 0;
       }
       if ((param2 & 1) != 0) {
          param1 = 1.0;
@@ -949,10 +992,16 @@ this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIll
    }
 
    public static boolean a(@NotNull me.octo.client.lIllIIIIIlIIllIlllIIlIIIIIlIlIlIlIIIllIIlIlIlIIIIIIlllIIIlIllIlIIlIIllIIllIlIIIIIlIll param0, @NotNull me.octo.client.IlIlllIIIllllIIIIIlIIIIIIIlIllIlIIIlllIllllIlIlIIIlIlIIllIIllIlIIIlllIIIllllllIIlIlll param1, double param2, @NotNull Vec3 param3, int param4, @Nullable Object param5) {
+      boolean var7 = IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.d();
       if (param5 != null) {
          throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: isOnWaypoint");
       }
-      if ((param4 & 2) != 0) {
+      int var8 = param4 & 2;
+      if (var7) {
+         // ireturn for a boolean descriptor retains the low bit of the mask operand.
+         return (var8 & 1) != 0;
+      }
+      if (var8 != 0) {
          param2 = 1.0;
       }
       if ((param4 & 4) != 0) {

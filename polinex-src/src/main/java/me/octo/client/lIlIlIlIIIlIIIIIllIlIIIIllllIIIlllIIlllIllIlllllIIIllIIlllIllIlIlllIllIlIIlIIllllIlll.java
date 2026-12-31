@@ -67,9 +67,9 @@ public final class lIlIlIlIIIlIIIIIllIlIIIIllllIIIlllIIlllIllIlllllIIIllIIlllIll
    }
 
    private static final Unit a(llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII var0) {
-      Object var51 = null; // PX-FIX
-      Object var47 = null; // PX-FIX
-      Object var43 = null; // PX-FIX
+      Integer var51;
+      Integer var47;
+      Integer var43;
       String[] var10000 = IIlIIIlllIIlIllIIlIIIlIlllIIllIlIIIllIlIllIIIIIllIIlIlIIIlllllllllIlllIlIIIlIIIllIllI.c();
       short var10002 = -28813;
       short var10003 = 19848;
@@ -99,12 +99,7 @@ public final class lIlIlIlIIIlIIIIIllIlIIIIllllIIIlllIIlllIllIlllllIIIllIIlllIll
                int var13 = var42;
                boolean var14 = false;
                if (var1 != null && Intrinsics.areEqual(var12.a(), var4) && var13 < var3.b().length) {
-                  var10000 = (String[])var3.b()[var13];
-                  if (!((Object)var10000 instanceof Integer)) {
-                     var10000 = null;
-                  }
-
-                  var43 = (Integer)(Object)var10000;
+                  var43 = var3.b()[var13] instanceof Integer var10001Value ? var10001Value : null;
                   break label139;
                }
 
@@ -118,7 +113,7 @@ public final class lIlIlIlIIIlIIIIIllIlIIIIllllIIIlllIIlllIllIlllllIIIllIIlllIll
          var43 = null;
       }
 
-      Integer var2 =((Integer)( var43));
+      Integer var2 = var43;
       llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII var18 = var0;
       String var20 = "y";
       boolean var22 = false;
@@ -143,12 +138,7 @@ public final class lIlIlIlIIIlIIIIIllIlIIIIllllIIIlllIIlllIllIlllllIIIllIIlllIll
                int var38 = var46;
                boolean var15 = false;
                if (var1 != null && Intrinsics.areEqual(var36.a(), var20) && var38 < var18.b().length) {
-                  var10000 = (String[])var18.b()[var38];
-                  if (!((Object)var10000 instanceof Integer)) {
-                     var10000 = null;
-                  }
-
-                  var47 = (Integer)(Object)var10000;
+                  var47 = var18.b()[var38] instanceof Integer var10001Value ? var10001Value : null;
                   break label122;
                }
 
@@ -162,7 +152,7 @@ public final class lIlIlIlIIIlIIIIIllIlIIIIllllIIIlllIIlllIllIlllllIIIllIIlllIll
          var47 = null;
       }
 
-      Integer var17 =((Integer)( var47));
+      Integer var17 = var47;
       llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII var21 = var0;
       String var23 = "z";
       var7 = false;
@@ -187,12 +177,7 @@ public final class lIlIlIlIIIlIIIIIllIlIIIIllllIIIlllIIlllIllIlllllIIIllIIlllIll
                int var40 = var50;
                boolean var16 = false;
                if (var1 != null && Intrinsics.areEqual(var39.a(), var23) && var40 < var21.b().length) {
-                  var10000 = (String[])var21.b()[var40];
-                  if (!((Object)var10000 instanceof Integer)) {
-                     var10000 = null;
-                  }
-
-                  var51 = (Integer)(Object)var10000;
+                  var51 = var21.b()[var40] instanceof Integer var10001Value ? var10001Value : null;
                   break label105;
                }
 
@@ -206,7 +191,7 @@ public final class lIlIlIlIIIlIIIIIllIlIIIIllllIIIlllIIlllIllIlllllIIIllIIlllIll
          var51 = null;
       }
 
-      Integer var19 =((Integer)( var51));
+      Integer var19 = var51;
       Integer var53 = var2;
       if (var1 != null) {
          if (var2 == null) {

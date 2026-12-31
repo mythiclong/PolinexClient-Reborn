@@ -53,7 +53,7 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
          var10003 = -17366;
          var10003 = 16083;
          var10004 = -28428;
-         var4.a(var12.a("help", "Show available commands").a((kotlin.jvm.functions.Function1) (t -> a(var1, (llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII) t))).a());
+         var4.a(var12.a("help", "Show available commands").a((llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII t) -> b(var1, t)).a());
       }
 
       label64: {
@@ -113,7 +113,7 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                                     )
                                     .b()
                               )
-                              .a((kotlin.jvm.functions.Function1) (t -> a(var1, (llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII) t)))
+                              .a((llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII t) -> c(var1, t))
                               .a()
                         );
                         IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var17 = IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
@@ -137,7 +137,7 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                                     )
                                     .b()
                               )
-                              .a((kotlin.jvm.functions.Function1) (t -> a(var1, (llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII) t)))
+                              .a((llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII t) -> d(var1, t))
                               .a()
                         );
                      }
@@ -176,7 +176,7 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                            )
                            .b()
                      )
-                     .a((kotlin.jvm.functions.Function1) (t -> a(var1, (llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII) t)))
+                     .a((llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII t) -> e(var1, t))
                      .a()
                );
                IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var21 = IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
@@ -200,7 +200,7 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                            )
                            .b()
                      )
-                     .a((kotlin.jvm.functions.Function1) (t -> a(var1, (llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII) t)))
+                     .a((llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII t) -> f(var1, t))
                      .a()
                );
             }
@@ -223,7 +223,7 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                   .a(
                      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
                   )
-                  .a(String.valueOf((kotlin.jvm.functions.Function1) (t -> a(var1, (llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII) t))))
+                  .a((IllIIlIlIlllIIIIllllIIllIlIIIIIllIllIIIllllIlllllIlIlIIlIIlIlIIIlIlIIIIIIlllIllllIIII)(input -> a(var1, input)))
                   .b()
             );
             IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var47 = IlIlIlllllIIlIIIIIllllIIIIlIlIlIIIlIlllIlIlllIIllIIIlIllIllIllIlllIlIllllIIlIlIlllIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
@@ -239,7 +239,7 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                         .a()
                         .b()
                   )
-                  .a((kotlin.jvm.functions.Function1) (t -> a(var1, (llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII) t)))
+                  .a((llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII t) -> g(var1, t))
                   .a()
             );
             IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var26 = IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
@@ -264,7 +264,7 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                         .a()
                         .b()
                   )
-                  .a((kotlin.jvm.functions.Function1) (t -> a(var1, (llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII) t)))
+                  .a((llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII t) -> h(var1, t))
                   .a()
             );
             IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var28 = IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
@@ -275,7 +275,7 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
             var10004 = 13482;
             var4.a(
                var28.a("clear", "Clear all waypoints from the route")
-                  .a((kotlin.jvm.functions.Function1) (t -> a(var1, (llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII) t)))
+                  .a((llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII t) -> i(var1, t))
                   .a()
             );
             IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var29 = IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
@@ -326,7 +326,7 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                         )
                         .b()
                   )
-                  .a((kotlin.jvm.functions.Function1) (t -> a(var1, (llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII) t)))
+                  .a((llIllIllIlllllIIlIlllIlIllIllIIlllllIlIlIIlIIlllIlIIlIllIlIIIIIIlllIlIIllIIlIIllllIII t) -> l(var1, t))
                   .a()
             );
          }
@@ -410,12 +410,8 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                int var14 = var18;
                boolean var15 = false;
                if (var2 != null && Intrinsics.areEqual(var13.a(), var5) && var14 < var4.b().length) {
-                  var10000 = (int[])var4.b()[var14];
-                  if (!((Object)var10000 instanceof String)) {
-                     var10000 = null;
-                  }
-
-                  var19 = (String)(Object)var10000;
+                  Object value = var4.b()[var14];
+                  var19 = value instanceof String ? (String)value : null;
                   break label45;
                }
 
@@ -550,12 +546,8 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                int var14 = var18;
                boolean var15 = false;
                if (var2 != null && Intrinsics.areEqual(var13.a(), var5) && var14 < var4.b().length) {
-                  var10000 = (int[])var4.b()[var14];
-                  if (!((Object)var10000 instanceof String)) {
-                     var10000 = null;
-                  }
-
-                  var19 = (String)(Object)var10000;
+                  Object value = var4.b()[var14];
+                  var19 = value instanceof String ? (String)value : null;
                   break label45;
                }
 
@@ -618,12 +610,8 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                int var14 = var18;
                boolean var15 = false;
                if (var2 != null && Intrinsics.areEqual(var13.a(), var5) && var14 < var4.b().length) {
-                  var10000 = (int[])var4.b()[var14];
-                  if (!((Object)var10000 instanceof String)) {
-                     var10000 = null;
-                  }
-
-                  var19 = (String)(Object)var10000;
+                  Object value = var4.b()[var14];
+                  var19 = value instanceof String ? (String)value : null;
                   break label45;
                }
 
@@ -751,12 +739,8 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                int var14 = var32;
                boolean var15 = false;
                if (var2 != null && Intrinsics.areEqual(var13.a(), var5) && var14 < var4.b().length) {
-                  var10000 = (int[])var4.b()[var14];
-                  if (!((Object)var10000 instanceof String)) {
-                     var10000 = null;
-                  }
-
-                  var33 = (String)(Object)var10000;
+                  Object value = var4.b()[var14];
+                  var33 = value instanceof String ? (String)value : null;
                   break label87;
                }
 
@@ -797,12 +781,8 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                int var30 = var37;
                boolean var16 = false;
                if (var2 != null && Intrinsics.areEqual(var29.a(), var21) && var30 < var18.b().length) {
-                  var10000 = (int[])var18.b()[var30];
-                  if (!((Object)var10000 instanceof Integer)) {
-                     var10000 = null;
-                  }
-
-                  var38 = (Integer)(Object)var10000;
+                  Object value = var18.b()[var30];
+                  var38 = value instanceof Integer ? (Integer)value : null;
                   break label70;
                }
 
@@ -875,12 +855,8 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                int var14 = var19;
                boolean var15 = false;
                if (var2 != null && Intrinsics.areEqual(var13.a(), var5) && var14 < var4.b().length) {
-                  var10000 = (int[])var4.b()[var14];
-                  if (!((Object)var10000 instanceof Integer)) {
-                     var10000 = null;
-                  }
-
-                  var20 = (Integer)(Object)var10000;
+                  Object value = var4.b()[var14];
+                  var20 = value instanceof Integer ? (Integer)value : null;
                   break label46;
                }
 
@@ -994,12 +970,8 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
                int var14 = var19;
                boolean var15 = false;
                if (var2 != null && Intrinsics.areEqual(var13.a(), var5) && var14 < var4.b().length) {
-                  var10000 = (int[])var4.b()[var14];
-                  if (!((Object)var10000 instanceof String)) {
-                     var10000 = null;
-                  }
-
-                  var20 = (String)(Object)var10000;
+                  Object value = var4.b()[var14];
+                  var20 = value instanceof String ? (String)value : null;
                   break label45;
                }
 
@@ -1436,10 +1408,16 @@ public final class IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIll
   // PX-FIX synth restored from jar bytecode
   // PX-FIX synth restored from jar bytecode: Kotlin default-argument bridge
   public static me.octo.client.IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI a(me.octo.client.IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIllIllIIlIIlIlIllIlllllIIlI p0, me.octo.client.llIIlllIlIIlllIIllIlIlIIIlIIllIlllIllIlIllIIllIlIllIIIlllIlIllllIIIIIlIIlllIlIIlIlIII p1, boolean p2, int p3, java.lang.Object p4) {
-     if ((p3 & 2) != 0) {
+     if (b() == null) {
+        p2 = (p3 & 2) != 0;
+     } else if ((p3 & 2) != 0) {
         p2 = false;
      }
 
-     return p0.a(p1, p2);
+     me.octo.client.IllIIIIIIIlIIlIIIIlIllIIIIlIlIlIlIIIlllllIIllIIIIlIIlIIlIIIlllIlIIIIllIIlIlllllllIIlI result = p0.a(p1, p2);
+     if (me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.f() == null) {
+        b(new int[1]);
+     }
+     return result;
   }
 }

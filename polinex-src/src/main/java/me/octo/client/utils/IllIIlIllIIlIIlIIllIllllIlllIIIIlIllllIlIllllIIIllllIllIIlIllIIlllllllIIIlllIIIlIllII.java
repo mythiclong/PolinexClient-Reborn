@@ -93,35 +93,56 @@ public final class IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIll
      * Unable to fully structure code
      */
     public final void b(long var1_1, @NotNull String var3_2, @NotNull String var4_3, @NotNull IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var5_4) {
+      lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var6 = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
       Intrinsics.checkNotNullParameter(var3_2, "title");
       Intrinsics.checkNotNullParameter(var4_3, "body");
       Intrinsics.checkNotNullParameter(var5_4, "style");
-      if (IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.size() >= 15) {
-         int var7 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.size() - 15 + 1;
-         for (int var8 = 0; var8 < var7; var8++) {
-            if (!IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
-               IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.remove(0);
+      int var7 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.size();
+      if (var6 != null) {
+         if (var7 >= 15) {
+            int var8 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.size() - 15 + 1;
+            for (int var9 = 0; var9 < var8; var9++) {
+               if (!IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.isEmpty()) {
+                  IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.remove(0);
+               }
+            }
+         }
+         IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.add(this.a(var1_1, var3_2, var4_3, var5_4));
+      }
+
+      Iterable<IIlIlIlIlllIIlIIlIlIIlIIIllllIIlIlllIllIIIlIllIIIlIIlIlIIIIIllllllIIIlIlllIlIlIlllIll> var8 = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+      boolean var9 = var8 instanceof Collection;
+      int var10 = var6 == null && var9 ? 1 : 0;
+      if (var6 == null || !var9 || !((Collection<?>)var8).isEmpty()) {
+         for (IIlIlIlIlllIIlIIlIlIIlIIIllllIIlIlllIllIIIlIllIIIlIIlIlIIIIIllllllIIIlIlllIlIlIlllIll var13 : var8) {
+            boolean var14 = var13.i();
+            if (var6 == null) {
+               var10 = var14 ? 1 : 0;
+               break;
+            }
+            if (!var14 && ++var10 < 0) {
+               CollectionsKt.throwCountOverflow();
             }
          }
       }
-      IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.add(this.a(var1_1, var3_2, var4_3, var5_4));
-      int var9 = 0;
-      for (var var10 : IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) {
-         if (!var10.i()) {
-            var9++;
-         }
+      if (var6 != null && var10 <= 10) {
+         return;
       }
-      if (var9 > 10) {
-         int var11 = var9 - 8;
-         int var12 = 0;
-         for (var var13 : IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) {
+      int var11 = var10 - (var6 == null ? 10 : 8);
+      int var12 = 0;
+      for (IIlIlIlIlllIIlIIlIlIIlIIIllllIIlIlllIllIIIlIllIIIlIIlIlIIIIIllllllIIIlIlllIlIlIlllIll var13 : IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) {
+         if (var6 != null) {
             if (var12 >= var11) {
                break;
             }
-            if (!var13.i()) {
-               var13.p();
-               var12++;
+            if (var13.i()) {
+               continue;
             }
+         }
+         var13.p();
+         var12++;
+         if (var6 == null) {
+            break;
          }
       }
     }
@@ -182,8 +203,8 @@ public final class IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIll
     }
 
     private final void c() {
-        Iterator<IIlIlIlIlllIIlIIlIlIIlIIIllllIIlIlllIllIIIlIllIIIlIIlIlIIIIIllllllIIIlIlllIlIlIlllIll> iterator = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.iterator();
         lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIllArray = IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.e();
+        Iterator<IIlIlIlIlllIIlIIlIlIIlIIIllllIIlIlllIllIIIlIllIIIlIIlIlIIIIIllllllIIIlIlllIlIlIlllIll> iterator = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.iterator();
         block0: while (true) {
             boolean bl = iterator.hasNext();
             while (bl) {
@@ -225,8 +246,7 @@ public final class IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIll
                 if (n4 != 0) {
                     return;
                 }
-                long l = System.currentTimeMillis() - lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI - 3L;
-                n4 = l == 0L ? 0 : (l < 0L ? -1 : 1);
+                n4 = Long.compare(System.currentTimeMillis() - lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI, 3L);
             }
             if (n4 >= 0) {
                 iterable = IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
@@ -282,7 +302,9 @@ public final class IllIIlIllIIlIIlIIllIllllIlllIIIIlIllllIlIllllIIIllllIllIIlIll
      * Unable to fully structure code
      */
     static {
-        // PX-FIX: 原静态初始化块（jar <clinit>：字符串表构建）反编译损坏，先置空保证可编译；Phase A 按 jar 还原。
+        IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = CoroutineScopeKt.CoroutineScope(
+            Dispatchers.getDefault().plus((CoroutineContext) SupervisorKt.SupervisorJob((kotlinx.coroutines.Job) null))
+        );
     }
 
     private static String a(int n, int n2) {

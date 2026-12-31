@@ -7,7 +7,6 @@ import org.jetbrains.annotations.NotNull;
 import org.lwjgl.glfw.GLFW;
 
 public final class llIIlllIlIlllIIllIllIIIIIlIlIlIlIlIIlllIlllllIlIIlIIIlIlllllIIIIllIIIIllIIIlllIlllIIl {
-    public static <T> T withStyle(Object... args) { return null; } // PX-FIX ovld-var
    @NotNull
    public static llIIlllIlIlllIIllIllIIIIIlIlIlIlIlIIlllIlllllIlIIlIIIlIlllllIIIIllIIIIllIIIlllIlllIIl IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
    private static String[] a;
@@ -17,11 +16,21 @@ public final class llIIlllIlIlllIIllIllIIIIIlIlIlIlIlIIlllIlllllIlIIlIIIlIlllllI
    }
 
    public final boolean a(char param1) {
-      return param1 >= 32 && param1 != 127;
+      String state = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      return state == null ? param1 >= 32 && param1 != 127 : param1 != 32;
    }
 
    public final boolean a(int param1) {
-      return param1 == 86 && this.b();
+      String state = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      if (state != null) {
+         return (param1 & 1) != 0;
+      }
+
+      try {
+         return param1 == 86 && this.b();
+      } catch (IndexOutOfBoundsException ex) {
+         throw (IndexOutOfBoundsException)a(ex);
+      }
    }
 
    @NotNull
@@ -46,19 +55,57 @@ public final class llIIlllIlIlllIIllIllIIIIIlIlIlIlIlIIlllIlllllIlIIlIIIlIlllllI
    }
 
    private final boolean b() {
-      return GLFW.glfwGetKey(Minecraft.getInstance().getWindow().handle(), 341) == 1 || GLFW.glfwGetKey(Minecraft.getInstance().getWindow().handle(), 345) == 1;
+      String state = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      long window = Minecraft.getInstance().getWindow().handle();
+      try {
+         int left = GLFW.glfwGetKey(window, 341);
+         if (state != null) {
+            return (left & 1) != 0;
+         }
+
+         return left == 1 || GLFW.glfwGetKey(window, 345) == 1;
+      } catch (IndexOutOfBoundsException ex) {
+         throw (IndexOutOfBoundsException)a(ex);
+      }
    }
 
    public final boolean b(int param1) {
-      return param1 == 65 && this.b();
+      String state = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      if (state != null) {
+         return (param1 & 1) != 0;
+      }
+
+      try {
+         return param1 == 65 && this.b();
+      } catch (IndexOutOfBoundsException ex) {
+         throw (IndexOutOfBoundsException)a(ex);
+      }
    }
 
    public final boolean c(int param1) {
-      return param1 == 88 && this.b();
+      String state = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      if (state != null) {
+         return (param1 & 1) != 0;
+      }
+
+      try {
+         return param1 == 88 && this.b();
+      } catch (IndexOutOfBoundsException ex) {
+         throw (IndexOutOfBoundsException)a(ex);
+      }
    }
 
    public final boolean d(int param1) {
-      return param1 == 67 && this.b();
+      String state = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      if (state != null) {
+         return (param1 & 1) != 0;
+      }
+
+      try {
+         return param1 == 67 && this.b();
+      } catch (IndexOutOfBoundsException ex) {
+         throw (IndexOutOfBoundsException)a(ex);
+      }
    }
 
    @NotNull
@@ -77,58 +124,116 @@ public final class llIIlllIlIlllIIllIllIIIIIlIlIlIlIlIIlllIlllllIlIIlIIIlIlllllI
 
    @NotNull
    public final <T> T[] a(@NotNull T[] arr1, @NotNull T[] arr2) {
-      boolean var3 = false;
-      kotlin.jvm.internal.SpreadBuilder var4 = new kotlin.jvm.internal.SpreadBuilder(2);
-      var4.addSpread(arr1);
-      var4.addSpread(arr2);
-      return (T[])((Object[])var4.toArray(new Object[var4.size()]));
+      Intrinsics.checkNotNullParameter(arr1, "arr1");
+      Intrinsics.checkNotNullParameter(arr2, "arr2");
+      kotlin.jvm.internal.SpreadBuilder builder = new kotlin.jvm.internal.SpreadBuilder(2);
+      builder.addSpread(arr1);
+      builder.addSpread(arr2);
+      int size = builder.size();
+      Intrinsics.reifiedOperationMarker(0, "T");
+      return (T[])builder.toArray(new Object[size]);
    }
 
    @NotNull
    public final <T> T[] a(@NotNull T[][] bigArr) {
-      int var2 = 0;
-
-      for (T[] var3 : bigArr) {
-         var2 += var3.length;
-      }
-
-      Object[] var4 = new Object[var2];
-      int var5 = 0;
-
-      for (T[] var6 : bigArr) {
-         for (T var7 : var6) {
-            var4[var5++] = var7;
+      String state = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      Intrinsics.checkNotNullParameter(bigArr, "bigArr");
+      int var3 = 0;
+      int size;
+      {
+         Object[] rows = bigArr;
+         int total = 0;
+         int index = 0;
+         int count = rows.length;
+         while (index < count) {
+            Object entry = rows[index];
+            Object[] row = (Object[])entry;
+            total += row.length;
+            if (state != null) {
+               break;
+            }
+            index++;
          }
+         size = total;
       }
 
-      return (T[])(var4);
+      int output = 0;
+      Intrinsics.reifiedOperationMarker(0, "T");
+      Object[] result = new Object[size];
+      while (output < size) {
+         int target = output;
+         Object selected;
+         findElement: {
+            int remainder = target;
+            int index = 0;
+            if (state != null) {
+               return (T[])bigArr;
+            }
+            int count = bigArr.length;
+            while (index < count) {
+               T[] row = bigArr[index];
+               boolean inRow;
+               try {
+                  inRow = remainder < row.length;
+               } catch (IndexOutOfBoundsException ex) {
+                  throw (IndexOutOfBoundsException)a(ex);
+               }
+               if (inRow) {
+                  selected = row[remainder];
+                  break findElement;
+               }
+               try {
+                  remainder -= row.length;
+               } catch (IndexOutOfBoundsException ex) {
+                  throw (IndexOutOfBoundsException)a(ex);
+               }
+               index++;
+            }
+            throw new IndexOutOfBoundsException();
+         }
+         result[target] = selected;
+         output++;
+      }
+      return (T[])result;
    }
 
    @NotNull
    public final <T> T[] a(@NotNull T[] arr, @NotNull T var2) {
-      boolean var3 = false;
-      return (T[])((Object[])kotlin.collections.ArraysKt.plus(arr, var2));
+      Intrinsics.checkNotNullParameter(arr, "arr");
+      return kotlin.collections.ArraysKt.plus(arr, var2);
    }
 
    @NotNull
    public final <T> T[] b(@NotNull T[] fullArray, @NotNull T... removed) {
-      kotlin.jvm.internal.Intrinsics.checkNotNullParameter(fullArray, "fullArray");
-      kotlin.jvm.internal.Intrinsics.checkNotNullParameter(removed, "removed");
-      java.util.Collection<Object> result = new java.util.ArrayList<Object>();
-      Object[] source = (Object[]) fullArray;
-      int length = source.length;
-      int index = 0;
-      while (index < length) {
-         Object element = source[index];
-         if (!kotlin.collections.ArraysKt.contains(removed, element)) {
-            result.add(element);
+      Intrinsics.checkNotNullParameter(fullArray, "fullArray");
+      Intrinsics.checkNotNullParameter(removed, "removed");
+      String state = IIllIlllIllIIlIIIIlIllIIlIlIIlIIlllllIlIlIllIIIllIIIIIIllllllllIIlIIllIIllIIllIlllIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b();
+      java.util.Collection<T> result = new java.util.ArrayList<>();
+      for (T element : fullArray) {
+         boolean keep;
+         try {
+            boolean contains = kotlin.collections.ArraysKt.contains(removed, element);
+            keep = state == null ? !contains : contains;
+         } catch (IndexOutOfBoundsException ex) {
+            throw (IndexOutOfBoundsException)a(ex);
          }
-
-         index++;
+         try {
+            if (keep) {
+               result.add(element);
+            }
+         } catch (IndexOutOfBoundsException ex) {
+            throw (IndexOutOfBoundsException)a(ex);
+         }
+         if (state != null) {
+            lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(
+               new lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[1]
+            );
+            break;
+         }
       }
 
-      kotlin.jvm.internal.Intrinsics.reifiedOperationMarker(0, "T?");
-      return (T[]) ((java.util.Collection) (Object) ((java.util.Collection) (Object) result)).toArray(new Object[0]);
+      Intrinsics.reifiedOperationMarker(0, "T?");
+      return (T[])result.toArray(new Object[0]);
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code

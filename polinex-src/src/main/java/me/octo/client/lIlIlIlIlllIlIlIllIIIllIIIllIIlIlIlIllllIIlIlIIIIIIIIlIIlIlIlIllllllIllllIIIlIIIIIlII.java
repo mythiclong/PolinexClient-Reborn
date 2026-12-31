@@ -13,11 +13,6 @@ import org.jetbrains.annotations.NotNull;
 public class lIlIlIlIlllIlIlIllIIIllIIIllIIlIlIlIllllIIlIlIIIIIIIIlIIlIlIlIllllllIllllIIIlIIIIIlII
    extends IIlIIIIlllIIlIlIIlllllIllllllIIllllIllllIlIlIIllIlIIIIIIIllllIllIIlllIIIIlllIIlllIlll
    implements IlIIIIIllIlIIlllIIIllIlllllIIIlllIIIlIlIllIlIllIllIllllIllIIlllIllIllllIIIlIIIIllllll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public lIlIlIlIlllIlIlIllIIIllIIIllIIlIlIlIllllIIlIlIIIIIIIIlIIlIlIlIllllllIllllIIIlIIIIIlII(Object... px) {
-           this("", "", new String[0]); // PX-FIX: 委托主构造器（final 字段初始化）
-        }
-
    @NotNull
    private final String[] IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
    @NotNull
@@ -118,38 +113,23 @@ public class lIlIlIlIlllIlIlIllIIIllIIIllIIlIlIlIllllIIlIlIIIIIIIIlIIlIlIlIlllll
    @Override
    public boolean e(int var1) {
       String[] var2 = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
-      int var10000 = var1;
-      if (var2 == null) {
-         if (var1 < 0) {
-            return (0 != 0);
-         }
-
-         var10000 = var1;
-      }
-
       if (var2 != null) {
-         return (var10000 != 0);
-      } else {
-         return (boolean)(var10000 < this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.length
-            ? this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var1]
-            : 0);
+         return (var1 & 1) != 0;
       }
+
+      return var1 >= 0 && var1 < this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.length && this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var1];
    }
 
    @Override
    public boolean b(@NotNull String var1) {
-      short var10001 = 7896;
-      short var10002 = 2237;
       Intrinsics.checkNotNullParameter(var1, "option");
-      String[] var10000 = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
+      String[] var2 = IllIIlllIlIIllIIIlIIIIIIlIIIIIIlIlIlIIlIIlIllIllllIIlIllllllIIlIllIlIlIIIIIllIllIIlIl.ao();
       int var3 = ArraysKt.indexOf(this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII, var1);
-      String[] var2 = var10000;
-      int var4 = var3;
-      if (var2 == null) {
-         var4 = var3 >= 0 ? (this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var3] ? 1 : 0) : 0;
+      if (var2 != null) {
+         return (var3 & 1) != 0;
       }
 
-      return (var4 != 0);
+      return var3 >= 0 && this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI[var3];
    }
 
    @Override

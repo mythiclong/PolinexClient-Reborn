@@ -15,7 +15,6 @@ import org.joml.Matrix4fc;
 import org.joml.Vector3fc;
 
 public final class lIllIIlIIIIIlllIllIlIIIlIIIlIIlIIlIIIIlIllIIIlIIlllIllIIlIlIlllIlIlllIlllIIIIlIIIIlII {
-    public static <T> T b(Object... args) { return null; } // PX-FIX ovld-var
    private static String[] a;
    private static String[] b;
 

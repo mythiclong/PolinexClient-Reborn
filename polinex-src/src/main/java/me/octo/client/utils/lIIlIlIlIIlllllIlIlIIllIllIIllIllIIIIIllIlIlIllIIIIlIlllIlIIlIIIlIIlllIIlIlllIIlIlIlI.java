@@ -110,92 +110,23 @@ public final class lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIl
       float param11,
       float param12
    ) {
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 00: aload 7
-      // 02: sipush -3774
-      // 05: sipush 19855
-      // 08: pop2
-      // 09: ldc "color"
-      // 0b: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullParameter (Ljava/lang/Object;Ljava/lang/String;)V
-      // 0e: invokestatic me/octo/client/utils/lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o ()[I
-      // 11: ldc 50.0
-      // 13: fstore 14
-      // 15: fload 14
-      // 17: fstore 15
-      // 19: astore 13
-      // 1b: fload 14
-      // 1d: fstore 16
-      // 1f: getstatic me/octo/client/utils/lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIlIIIlIIlllIIlIlllIIlIlIlI.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll Ljava/lang/String;
-      // 22: aload 13
-      // 24: ifnull 4d
-      // 27: sipush -3765
-      // 2a: sipush -14662
-      // 2d: pop2
-      // 2e: ldc ""
-      // 30: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 33: ifeq 4b
-      // 36: goto 3d
-      // 39: invokestatic me/octo/client/utils/lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIlIIIlIIlllIIlIlllIIlIlIlI.a (Ljava/lang/IllegalStateException;)Ljava/lang/IllegalStateException;
-      // 3c: athrow
-      // 3d: aload 0
-      // 3e: invokespecial me/octo/client/utils/lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIlIIIlIIlllIIlIlllIIlIlIlI.j ()Ljava/lang/String;
-      // 41: putstatic me/octo/client/utils/lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIlIIIlIIlllIIlIlllIIlIlIlI.lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll Ljava/lang/String;
-      // 44: goto 4b
-      // 47: invokestatic me/octo/client/utils/lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIlIIIlIIlllIIlIlllIIlIlIlI.a (Ljava/lang/IllegalStateException;)Ljava/lang/IllegalStateException;
-      // 4a: athrow
-      // 4b: ldc ""
-      // 4d: astore 17
-      // 4f: aload 17
-      // 51: aload 13
-      // 53: ifnull 91
-      // 56: ifnull 88
-      // 59: goto 60
-      // 5c: invokestatic me/octo/client/utils/lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIlIIIlIIlllIIlIlllIIlIlIlI.a (Ljava/lang/IllegalStateException;)Ljava/lang/IllegalStateException;
-      // 5f: athrow
-      // 60: aload 17
-      // 62: checkcast java/lang/CharSequence
-      // 65: invokeinterface java/lang/CharSequence.length ()I 1
-      // 6a: aload 13
-      // 6c: ifnull 81
-      // 6f: goto 76
-      // 72: invokestatic me/octo/client/utils/lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIlIIIlIIlllIIlIlllIIlIlIlI.a (Ljava/lang/IllegalStateException;)Ljava/lang/IllegalStateException;
-      // 75: athrow
-      // 76: ifne 84
-      // 79: goto 80
-      // 7c: invokestatic me/octo/client/utils/lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIlIIIlIIlllIIlIlllIIlIlIlI.a (Ljava/lang/IllegalStateException;)Ljava/lang/IllegalStateException;
-      // 7f: athrow
-      // 80: bipush 1
-      // 81: goto 85
-      // 84: bipush 0
-      // 85: ifeq 93
-      // 88: sipush -3767
-      // 8b: sipush -656
-      // 8e: pop2
-      // 8f: ldc "Unknown"
-      // 91: astore 17
-      // 93: aload 0
-      // 94: invokespecial me/octo/client/utils/lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIlIIIlIIlllIIlIlllIIlIlIlI.g ()V
-      // 97: getstatic me/octo/client/utils/lIIlIlIlIIlllllIlIlIIllIllIIllIllIIIIIllIlIlIllIIIIlIlllIlIIlIIIlIIlllIIlIlllIIlIlIlI.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII Ljava/lang/String;
-      // 9a: astore 18
-      // 9c: getstatic me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl Lme/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl;
-      // 9f: aload 18
-      // a1: fload 8
-      // a3: fload 9
-      // a5: fload 15
-      // a7: fload 16
-      // a9: ldc 8.0
-      // ab: ldc 8.0
-      // ad: ldc 8.0
-      // af: ldc 8.0
-      // b1: fload 12
-      // b3: invokevirtual me/octo/client/utils/lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.a (Ljava/lang/String;FFFFFFFFF)V
-      // b6: return
+      Intrinsics.checkNotNullParameter(param7, "color");
+      int[] guard = me.octo.client.utils.lIllllIIlllIIIlIIlIIlllIllllllIIlIlIlIIlIIIlIlIIllllIllllIllIIIIIIIIllIIlIllIIllIllIl.o();
+      float size = 50.0F;
+      String label = lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll;
+      if (guard != null) {
+         if (Intrinsics.areEqual(label, "")) {
+            lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll = this.j();
+         }
+         label = "";
+         if (label == null || ((CharSequence)label).length() == 0) {
+            label = "Unknown";
+         }
+      }
+
+      this.g();
+      String path = IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
+      lllIIlIllIIIIIlIIIIlIllllllIIllIlIlIIlllllIIlIIlIIIIlIIllIIIlIlIIIllllIIIIlIlIIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(path, param8, param9, size, size, 8.0F, 8.0F, 8.0F, 8.0F, param12);
    }
 
    private final String j() {
