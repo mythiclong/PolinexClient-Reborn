@@ -23,6 +23,7 @@ public final class RouteRegression {
     private static final String GHOST_TARGET = "3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f";
     private static final String DWARVEN_DISPATCH = "bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf";
     private static final String COMMISSION_ROUTE = "3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a";
+    private static final String STRAFE = "55771c465ac9b3491f476fa4d0cadb81fb7d601a5ba8d2e7364e12e360fcc728";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -179,6 +180,12 @@ public final class RouteRegression {
                 && applications.retries() == 535 && applications.banned() == 1539 && applications.recovery() == 849
                 && applications.propagated() == 600 && applications.alternateCasts() == 129
                 && COMMISSION_ROUTE.equals(applications.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var keys = StrafeProbe.compare(archive, null);
+        OUTPUT.println("Strafe cases=" + keys.cases() + " sha256=" + keys.sha256());
+        boolean strafe = keys.cases() == 20470 && keys.named() == 9931 && keys.chases() == 5833
+                && keys.stops() == 3139 && keys.left() == 4097 && keys.sprint() == 2303
+                && keys.movement() == 6742 && keys.injected() == 1183 && keys.nullChecks() == 13
+                && keys.alternatives() == 842 && STRAFE.equals(keys.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }

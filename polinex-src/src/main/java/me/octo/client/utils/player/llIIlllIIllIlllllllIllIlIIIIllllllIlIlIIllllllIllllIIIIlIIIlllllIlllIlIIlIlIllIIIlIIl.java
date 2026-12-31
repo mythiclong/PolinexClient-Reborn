@@ -52,9 +52,13 @@ public final class llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIll
       return p0.f(p1);
    }
 
-   public static void a(llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl p0, Vec3 p1, boolean p2, int p3, Object p4) {
-      if ((p3 & 2) != 0) { p2 = false; }
-      p0.a(p1, p2);
+   public static void a(llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl controls, Vec3 target, boolean sneak, int mask, Object marker) {
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() == null) {
+         sneak = (mask & 2) != 0;
+      } else if ((mask & 2) != 0) {
+         sneak = false;
+      }
+      controls.a(target, sneak);
    }
 
    public static void a(llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl p0, Vec3 p1, Vec3 p2, boolean p3, double p4, int p5, Object p6) {
@@ -504,34 +508,25 @@ public final class llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIll
    }
 
    public final void p() {
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var1 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      if (var1 != null) {
-         Options var10000 = this.a().options;
-         if (var10000 != null) {
-            Options var2 = var10000;
-            KeyMapping var10001 = var2.keyUp;
-            short var10003 = 3813;
-            short var10004 = -7708;
-            Intrinsics.checkNotNullExpressionValue(var2.keyUp, "keyUp");
-            this.a(var10001, false);
-            var10001 = var2.keyDown;
-            var10003 = 3828;
-            var10004 = 9263;
-            Intrinsics.checkNotNullExpressionValue(var2.keyDown, "keyDown");
-            this.a(var10001, false);
-            var10001 = var2.keyRight;
-            var10003 = 3776;
-            var10004 = 2789;
-            Intrinsics.checkNotNullExpressionValue(var2.keyRight, "keyRight");
-            this.a(var10001, false);
-            var10001 = var2.keyLeft;
-            var10003 = 3795;
-            var10004 = 3377;
-            Intrinsics.checkNotNullExpressionValue(var2.keyLeft, "keyLeft");
-            this.a(var10001, false);
-            return;
-         }
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() == null) {
+         return;
       }
+      Options options = this.a().options;
+      if (options == null) {
+         return;
+      }
+      KeyMapping key = options.keyUp;
+      Intrinsics.checkNotNullExpressionValue(key, "keyUp");
+      this.a(key, false);
+      key = options.keyDown;
+      Intrinsics.checkNotNullExpressionValue(key, "keyDown");
+      this.a(key, false);
+      key = options.keyRight;
+      Intrinsics.checkNotNullExpressionValue(key, "keyRight");
+      this.a(key, false);
+      key = options.keyLeft;
+      Intrinsics.checkNotNullExpressionValue(key, "keyLeft");
+      this.a(key, false);
    }
 
    public final void q() {
@@ -569,189 +564,60 @@ public final class llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIll
       }
    }
 
-   public final void a(@NotNull String var1, boolean var2) { short var12 = (short)0; // PX-FIX hoist
-        
-      Object var7 = null; // PX-FIX
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var10000 = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      short var10002 = 3825;
-      short var10003 = -13738;
-      Intrinsics.checkNotNullParameter(var1, "name");
-      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] var3 = var10000;
-      if (var3 != null) {
-         Options var6 = this.a().options;
-         if (var6 != null) {
-            Options var4;
-            label107: {
-               label108: {
-                  label109: {
-                     label110: {
-                        label111: {
-                           label82: {
-                              label101: {
-                                 var4 = var6;
-                                 var7 = var1.hashCode();
-                                 label79:
-                                 if (var3 != null) {
-                                    switch ((Integer)(var7)) {
-                                       case -1407259064:
-                                          short var22 = 3801;
-                                          var10002 = 27367;
-                                          if (!var1.equals("attack")) {
-                                             return;
-                                          }
-                                          break label108;
-                                       case -895679974:
-                                          short var20 = 3822;
-                                          var10002 = 29381;
-                                          if (!var1.equals("sprint")) {
-                                             return;
-                                          }
-                                          break label109;
-                                       case -677145915:
-                                          short var13 = 3784;
-                                          var10002 = -21197;
-                                          if (!var1.equals("forward")) {
-                                             return;
-                                          }
+   public final void a(@NotNull String name, boolean down) {
+      me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+      Intrinsics.checkNotNullParameter(name, "name");
+      if (guard == null) {
+         return;
+      }
+      Options options = this.a().options;
+      if (options == null) {
+         return;
+      }
 
-                                          KeyMapping var14 = var4.keyUp;
-                                          var10003 = 3813;
-                                          short var10004 = -7708;
-                                          Intrinsics.checkNotNullExpressionValue(var4.keyUp, "keyUp");
-                                          this.a(var14, var2);
-                                          if (var3 != null) {
-                                             return;
-                                          }
-                                          break;
-                                       case 116103:
-                                           var12 = 3785;
-                                          var10002 = -30682;
-                                          if (!var1.equals("use")) {
-                                             return;
-                                          }
-                                          break label107;
-                                       case 3273774:
-                                          short var11 = 3781;
-                                          var10002 = -21919;
-                                          if (!var1.equals("jump")) {
-                                             return;
-                                          }
-                                          break label111;
-                                       case 3317767:
-                                          short var10 = 3831;
-                                          var10002 = -7923;
-                                          var7 = var1.equals("left");
-                                          break label79;
-                                       case 108511772:
-                                          short var9 = 3787;
-                                          var10002 = 14544;
-                                          if (!var1.equals("right")) {
-                                             return;
-                                          }
-                                          break label101;
-                                       case 109582100:
-                                          short var8 = 3820;
-                                          var10002 = -26921;
-                                          if (!var1.equals("sneak")) {
-                                             return;
-                                          }
-                                          break label110;
-                                       case 2121976803:
-                                          short var10001 = 3807;
-                                          var10002 = 26275;
-                                          if (!var1.equals("backward")) {
-                                             return;
-                                          }
-                                          break;
-                                       default:
-                                          return;
-                                    }
-
-                                    KeyMapping var15 = var4.keyDown;
-                                    var10003 = 3828;
-                                    short var43 = 9263;
-                                    Intrinsics.checkNotNullExpressionValue(var4.keyDown, "keyDown");
-                                    this.a(var15, var2);
-                                    if (var3 != null) {
-                                       return;
-                                    }
-                                    break label101;
-                                 }
-
-                                 if (((Boolean)(var7))) {
-                                    return;
-                                 }
-                                 break label82;
-                              }
-
-                              KeyMapping var16 = var4.keyRight;
-                              var10003 = 3776;
-                              short var44 = 2789;
-                              Intrinsics.checkNotNullExpressionValue(var4.keyRight, "keyRight");
-                              this.a(var16, var2);
-                              if (var3 != null) {
-                                 return;
-                              }
-                           }
-
-                           KeyMapping var17 = var4.keyLeft;
-                           var10003 = 3795;
-                           short var45 = 3377;
-                           Intrinsics.checkNotNullExpressionValue(var4.keyLeft, "keyLeft");
-                           this.a(var17, var2);
-                           if (var3 != null) {
-                              return;
-                           }
-                        }
-
-                        KeyMapping var18 = var4.keyJump;
-                        var10003 = 3789;
-                        short var46 = 4103;
-                        Intrinsics.checkNotNullExpressionValue(var4.keyJump, "keyJump");
-                        this.a(var18, var2);
-                        if (var3 != null) {
-                           return;
-                        }
-                     }
-
-                     KeyMapping var19 = var4.keyShift;
-                     var10003 = 3811;
-                     short var47 = 20439;
-                     Intrinsics.checkNotNullExpressionValue(var4.keyShift, "keyShift");
-                     this.a(var19, var2);
-                     if (var3 != null) {
-                        return;
-                     }
-                  }
-
-                  KeyMapping var21 = var4.keySprint;
-                  var10003 = 3799;
-                  short var48 = -26830;
-                  Intrinsics.checkNotNullExpressionValue(var4.keySprint, "keySprint");
-                  this.a(var21, var2);
-                  if (var3 != null) {
-                     return;
-                  }
-               }
-
-               KeyMapping var23 = var4.keyAttack;
-               var10003 = 3780;
-               short var49 = 29866;
-               Intrinsics.checkNotNullExpressionValue(var4.keyAttack, "keyAttack");
-               this.a(var23, var2);
-               if (var3 != null) {
-                  return;
-               }
-            }
-
-            KeyMapping var24 = var4.keyUse;
-            var10003 = 3783;
-            short var50 = -14537;
-            Intrinsics.checkNotNullExpressionValue(var4.keyUse, "keyUse");
-            this.a(var24, var2);
+      KeyMapping key;
+      switch (name) {
+         case "forward" -> {
+            key = options.keyUp;
+            Intrinsics.checkNotNullExpressionValue(key, "keyUp");
+         }
+         case "backward" -> {
+            key = options.keyDown;
+            Intrinsics.checkNotNullExpressionValue(key, "keyDown");
+         }
+         case "right" -> {
+            key = options.keyRight;
+            Intrinsics.checkNotNullExpressionValue(key, "keyRight");
+         }
+         case "left" -> {
+            key = options.keyLeft;
+            Intrinsics.checkNotNullExpressionValue(key, "keyLeft");
+         }
+         case "jump" -> {
+            key = options.keyJump;
+            Intrinsics.checkNotNullExpressionValue(key, "keyJump");
+         }
+         case "sneak" -> {
+            key = options.keyShift;
+            Intrinsics.checkNotNullExpressionValue(key, "keyShift");
+         }
+         case "sprint" -> {
+            key = options.keySprint;
+            Intrinsics.checkNotNullExpressionValue(key, "keySprint");
+         }
+         case "attack" -> {
+            key = options.keyAttack;
+            Intrinsics.checkNotNullExpressionValue(key, "keyAttack");
+         }
+         case "use" -> {
+            key = options.keyUse;
+            Intrinsics.checkNotNullExpressionValue(key, "keyUse");
+         }
+         default -> {
             return;
          }
       }
+      this.a(key, down);
    }
 
    public final boolean a(@NotNull String var1) { short var12 = (short)0; // PX-FIX hoist
