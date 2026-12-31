@@ -312,33 +312,19 @@ public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIII
    }
 
    private final List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll> a(
-      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var1
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll end
    ) {
-      ArrayList var5 = null; // PX-FIX
-      int var10000 = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
-      ArrayList var3 = new ArrayList();
-      int var2 = var10000;
-      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var4 = var1;
-
-      while (true) {
-         if (var4 != null) {
-            var5 = var3;
-            if (var2 != 0) {
-               break;
-            }
-
-            var3.add(var4);
-            var4 = IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.get(var4.h());
-            if (var2 == 0) {
-               continue;
-            }
+      int guard = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      ArrayList<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll> chain = new ArrayList<>();
+      for (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll current = end; current != null; ) {
+         if (guard != 0) {
+            return chain;
          }
-
-         var5 = ((ArrayList)(Object)(CollectionsKt.reversed(var3)));
-         break;
+         chain.add(current);
+         current = ((Map<Long, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll>)IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll).get(current.h());
       }
-
-      return (List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll>)var5;
+      // Kotlin can return its empty or singleton list for a short trace.
+      return CollectionsKt.reversed(chain);
    }
 
    private final List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> b(
@@ -1135,479 +1121,148 @@ public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIII
       return null;
    }
 
-   private final double b(
-      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var1
-   ) { byte var25 = (byte)0; // PX-FIX hoist
-        
-      int var30 = 0; // PX-FIX
-       var25 = 0; // PX-FIX
-      int var10000 = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      double var3 = lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI.get(var1.a());
-      int var2 = var10000;
-      double var32;
-      var10000 = (var32 = var3 - -1.0) == 0.0 ? 0 : (var32 < 0.0 ? -1 : 1);
-      if (var2 != 0) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
+   // Cache the local terrain penalty separately from the cost of the incoming edge.
+   private final double b(IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll node) {
+      int mode = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      double cached = lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI.get(node.a());
+      if (mode != 0 ? cached != -1.0 : cached == -1.0) {
+         return cached;
       }
 
-      if ((var10000 == 0)) {
-         return var3;
-      } else {
-         double var5;
-         long var7;
-         var5 = 0.0;
-         var7 = var1.a();
-         byte var9 = var1.b();
-         var25 = var9;
-         label239:
-         if (var2 != 0) {
-            if (var9 != 2) {
-               var25 = var9;
-               if (var2 == 0) {
-                  break label239;
-               }
-
-               if (var9 != 3) {
-                  var25 = ((byte)((lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll.contains(var9)) ? 1 : 0));
-                  if (var2 == 0) {
-                     break label239;
-                  }
-
-                  if (var25 == 0) {
-                     var25 = 0;
-                     break label239;
-                  }
-               }
-            }
-
-            var25 = 1;
+      double penalty = 0.0;
+      long position = node.a();
+      byte block = node.b();
+      if (mode == 0) {
+         // The alternate guard passes the raw block id to the counter at offset 249.
+         Iterator<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI> directions = IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.iterator();
+         if (directions.hasNext()) {
+            directions.next();
          }
-
-         int var15;
-         label228: {
-            label245: {
-               byte var10 =((Byte)( var25));
-               int var26 = var10;
-               if (var2 != 0) {
-                  if (var10 != 0) {
-                     var15 = 0;
-                     var5 += 2.0;
-                     Iterator var12 = IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.iterator();
-
-                     label223:
-                     while (true) {
-                        if (!var12.hasNext()) {
-                           break label245;
-                        }
-
-                        IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var13 = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI)var12.next();
-                        byte var14 = this.e(
-                           IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                              .a(var7, var13.a(), 0, var13.c())
-                        );
-
-                        do {
-                           byte var10001;
-                           var26 = var14;
-                           var10001 = 2;
-                           label208:
-                           if (var2 != 0) {
-                              label217: {
-                                 if (var14 != 2) {
-                                    var26 = var14;
-                                    var10001 = 3;
-                                    if (var2 == 0) {
-                                       break label208;
-                                    }
-
-                                    if (var14 != 3) {
-                                       var26 = var14;
-                                       var10001 = 15;
-                                       if (var2 == 0) {
-                                          break label208;
-                                       }
-
-                                       if (var14 != 15) {
-                                          var26 = ((lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll.contains(var14)) ? 1 : 0);
-                                          if (var2 == 0) {
-                                             break label217;
-                                          }
-
-                                          if (var26 == 0) {
-                                             continue label223;
-                                          }
-                                       }
-                                    }
-                                 }
-
-                                 var26 = ++var15;
-                              }
-
-                              var10001 = 2;
-                           }
-
-                           if (var26 != var10001) {
-                              continue label223;
-                           }
-
-                           var5 -= 2.0;
-                        } while (var2 == 0);
-
-                        if (var2 != 0) {
-                           break label245;
-                        }
-                        break;
-                     }
-                  }
-
-                  var26 = 0;
-               }
-
-               var15 = var26;
-
-               for (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var19 : IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII) {
-                  if (var2 != 0) {
-                     var10000 = this.e(
-                        IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                           .a(var7, var19.a(), 0, var19.c())
-                     );
-                     if (var2 == 0) {
-                        break label228;
-                     }
-
-                     if (var10000 != 0) {
-                        continue;
-                     }
-
-                     var15++;
-                  }
-
-                  if (var2 == 0) {
+         penalty += 2.0 * block;
+         if (node.c().b() >= 2 && this.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, 0, 1, 0)) == 5) {
+            penalty += 20.0;
+         }
+      } else {
+         if (block == 2 || block == 3 || lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll.contains(block)) {
+            int connected = 0;
+            penalty += 2.0;
+            for (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI direction : IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII) {
+               byte adjacent = this.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, direction.a(), 0, direction.c()));
+               if (adjacent == 2 || adjacent == 3 || adjacent == 15 || lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll.contains(adjacent)) {
+                  if (++connected == 2) {
+                     penalty -= 2.0;
                      break;
                   }
                }
-
-               var5 += 2.0 * var15;
             }
-
-            var15 = var1.c().b();
-            var10000 = var15;
-         }
-
-         label176: {
-            label252: {
-               if (var2 != 0) {
-                  if (var10000 < -2) {
-                     int var18 = -var15;
-                     Iterator var21 = IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.iterator();
-
-                     while (true) {
-                        var30 = var21.hasNext() ? 1 : 0;
-
-                        do {
-                           if (var30 != 0) {
-                              break label252;
-                           }
-
-                           IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var23 = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI)var21.next();
-                           var30 = this.e(
-                              IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                 .a(var7, var23.a(), var18, var23.c())
-                           );
-                           if (var2 == 0) {
-                              break label176;
-                           }
-
-                           if (var2 != 0) {
-                              if (var30 == 0) {
-                                 var5++;
-                              }
-
-                              var30 = this.e(
-                                 IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                    .a(var7, var23.a(), var18 - 1, var23.c())
-                              );
-                           }
-                        } while (var2 == 0);
-
-                        if (var30 == 0) {
-                           var5++;
-                        }
-                     }
-                  }
-
-                  var10000 = -1;
+         } else {
+            int exposed = 0;
+            for (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI direction : IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII) {
+               if (this.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, direction.a(), 0, direction.c())) == 0) {
+                  exposed++;
                }
+            }
+            penalty += 2.0 * exposed;
+         }
 
-               int var17 = var10000;
-
-               label158:
-               do {
-                  var10000 = var17;
-
-                  label155:
-                  while (true) {
-                     if (var10000 >= 2) {
-                        break label158;
-                     }
-
-                     var30 = -1;
-                     if (var2 == 0) {
-                        break label176;
-                     }
-
-                     int var20 = -1;
-
-                     while (true) {
-                        if (var20 >= 2) {
-                           break label155;
-                        }
-
-                        var10000 = var17;
-                        if (var2 == 0) {
-                           break;
-                        }
-
-                        label150: {
-                           label257: {
-                              label148:
-                              if (var2 != 0) {
-                                 if (var17 == 0) {
-                                    var10000 = var20;
-                                    if (var2 == 0) {
-                                       break label148;
-                                    }
-
-                                    if (var20 == 0 && var2 != 0) {
-                                       break label257;
-                                    }
-                                 }
-
-                                 var10000 = this.e(
-                                    IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                       .a(var7, var17, -1, var20)
-                                 );
-                              }
-
-                              if (var2 != 0) {
-                                 if (var10000 == 0) {
-                                    var5++;
-                                 }
-
-                                 var10000 = this.e(
-                                    IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                                       .a(var7, var17, 2, var20)
-                                 );
-                              }
-
-                              int var22 = var10000;
-                              if (var2 == 0) {
-                                 break label150;
-                              }
-
-                              if (var22 != 0) {
-                                 var5 += var22 == 6 ? 1.5 : 1.0;
-                              }
-                           }
-
-                           var20++;
-                        }
-
-                        if (var2 == 0) {
-                           break label155;
-                        }
-                     }
+         int dy = node.c().b();
+         if (dy < -2) {
+            // A deep drop checks the two levels at the lip of the drop.
+            int height = -dy;
+            for (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI direction : IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII) {
+               if (this.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, direction.a(), height, direction.c())) != 0) {
+                  penalty++;
+               }
+               if (this.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, direction.a(), height - 1, direction.c())) != 0) {
+                  penalty++;
+               }
+            }
+         } else {
+            for (int x = -1; x <= 1; x++) {
+               for (int z = -1; z <= 1; z++) {
+                  if (x == 0 && z == 0) {
+                     continue;
                   }
-
-                  var17++;
-               } while (var2 != 0);
+                  if (this.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, x, -1, z)) == 0) {
+                     penalty++;
+                  }
+                  byte overhead = this.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, x, 2, z));
+                  if (overhead != 0) {
+                     penalty += overhead == 6 ? 1.5 : 1.0;
+                  }
+               }
             }
-
-            var30 = this.e(
-               IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .a(var7, 0, 1, 0)
-            );
          }
-
-         byte var31 = 5;
-         if (var2 != 0) {
-            if (var30 == 5) {
-               var5 += 20.0;
-            }
-
-            if (var2 == 0) {
-               return var5;
-            }
-
-            var30 = this.e(
-               IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .a(var7, 0, 2, 0)
-            );
-            var31 = 5;
+         if (this.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, 0, 1, 0)) == 5) {
+            penalty += 20.0;
          }
-
-         if ((var30 != 0) == (var31 == 0)) {
-            var5 += 20.0;
+         if (this.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, 0, 2, 0)) == 5) {
+            penalty += 20.0;
          }
-
-         ((Map)lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI).put(var7, var5);
-         return var5;
       }
+      ((Map<Long, Double>)lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI).put(position, penalty);
+      return penalty;
    }
 
    private final void a(
-      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var1,
-      Function3<? super IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll, ? super Double, ? super Boolean, Unit> var2
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll source,
+      Function3<? super IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll, ? super Double, ? super Boolean, Unit> visit
    ) {
-      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var24 = null; // PX-FIX
-      long var4 = var1.a();
-      int var6 = 0;
-      int var10000 = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      int var7 = 0;
-      int[] var8 = new int[2];
-      int[] var9 = new int[2];
-      int var3 = var10000;
-      Iterator var10 = IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.iterator();
+      long position = source.a();
+      int xCount = 0;
+      int mode = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      int zCount = 0;
+      int[] xs = new int[2];
+      int[] zs = new int[2];
+      List<?> destinations;
 
-      label100:
-      while (true) {
-         if (var10.hasNext()) {
-            IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var11 = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI)var10.next();
-            IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var12 = this.a(
-               var4, var11
-            );
-            var24 = var12;
-            if (var3 == 0) {
-               break;
-            }
-
-            if (var3 != 0) {
-               if (var12 == null) {
-                  continue;
-               }
-
-               var2.invoke(var12, 1.0, false);
-               var24 = var12;
-            }
-
-            var10000 = ((IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll)var24).c()
-               .b();
-            if (var3 != 0) {
-               if (var10000 >= 1) {
-                  continue;
-               }
-
-               var10000 = var11.a();
-            }
-
-            if (var10000 == 0) {
-               var9[var7++] = var11.c();
-               if (var3 != 0) {
-                  continue;
-               }
-            }
-
-            var8[var6++] = var11.a();
-            if (var3 != 0) {
-               continue;
-            }
-         }
-
-         var10000 = var6;
-         label81:
-         if (var3 != 0) {
-            if (var6 > 0) {
-               var10000 = var7;
-               if (var3 == 0) {
-                  break label81;
-               }
-
-               if (var7 > 0) {
-                  int var17 = 0;
-                  int var19 = var6;
-
-                  while (var17 < var19) {
-                     int var21 = var8[var17];
-                     int var13 = 0;
-                     var10000 = var7;
-                     if (var3 == 0) {
-                        break label81;
-                     }
-
-                     int var14 = var7;
-
-                     while (var13 < var14) {
-                        int var15 = var9[var13];
-                        IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var16 = this.a(
-                           var4,
-                           new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(
-                              var21, 0, var15
-                           )
-                        );
-                        if (var3 != 0) {
-                           var24 = var16;
-                           if (var3 == 0) {
-                              break label100;
-                           }
-
-                           if (var16 != null) {
-                              var2.invoke(var16, 1.4, false);
-                           }
-
-                           var13++;
-                        }
-
-                        if (var3 == 0) {
-                           break;
-                        }
-                     }
-
-                     var17++;
-                     if (var3 == 0) {
-                        break;
-                     }
-                  }
-               }
-            }
-
-            var10000 =(( llIlIIllIIllIIlIIlIlIlIIlIlllIlIlIIIIllIlllIlIllIIlIIIIIIIlIIllllIIIIlIIllIlIIIIIllll) ? 1 : 0);
-         }
-
-         if (var10000 == 0) {
+      if (mode == 0) {
+         // The alternate branch jumps to the list cast at offset 304 after one lookup.
+         Iterator<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI> directions = IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII.iterator();
+         if (!directions.hasNext()) {
             return;
          }
+         Object first = this.a(position, directions.next());
+         destinations = (List<?>)first;
+      } else {
+         for (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI direction : IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII) {
+            IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll next = this.a(position, direction);
+            if (next == null) {
+               continue;
+            }
+            visit.invoke(next, 1.0, false);
+            if (next.c().b() >= 1) {
+               continue;
+            }
+            if (direction.a() == 0) {
+               zs[zCount++] = direction.c();
+            } else {
+               xs[xCount++] = direction.a();
+            }
+         }
 
-         var24 = ((llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll)(Object)(llllIIlIIIIlIIllIIIIIllIlIlIllIlIllllIlllIIlIllIIlIIIIllllllIllllIIllIIlIIlIlllIlllll.get(var4)));
-         break;
+         // Only combine axes that did not require stepping up on a straight edge.
+         for (int i = 0; i < xCount; i++) {
+            for (int j = 0; j < zCount; j++) {
+               IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll diagonal = this.a(position, new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(xs[i], 0, zs[j]));
+               if (diagonal != null) {
+                  visit.invoke(diagonal, 1.4, false);
+               }
+            }
+         }
+         if (!llIlIIllIIllIIlIIlIlIlIIlIlllIlIlIIIIllIlllIlIllIIlIIIIIIIlIIllllIIIIlIIllIlIIIIIllll) {
+            return;
+         }
+         destinations = llllIIlIIIIlIIllIIIIIllIlIlIllIlIllllIlllIIlIllIIlIIIIllllllIllllIIllIIlIIlIlllIlllll.get(position);
       }
 
-      List var27 = (List)(Object)var24;
-      if ((List)(Object)var24 != null) {
-         List var18 = var27;
-         Iterator var20 = var18.iterator();
-
-         while (var20.hasNext()) {
-            long var22 = ((Number)var20.next()).longValue();
-            long var23 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .b(var22, var4);
-            var2.invoke(
-               new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll(
-                  var22,
-                  (byte)1,
-                  new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(
-                     IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                        .b(var23),
-                     IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                        .c(var23),
-                     IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                        .d(var23)
-                  ),
-                  1.0
-               ),
-               lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll,
-               true
-            );
-            if (var3 == 0) {
+      if (destinations != null) {
+         for (Object value : destinations) {
+            long target = ((Number)value).longValue();
+            long offset = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(target, position);
+            IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI delta = new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(offset), IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(offset), IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(offset));
+            visit.invoke(new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll(target, (byte)1, delta, 1.0), lIlIIllIIIIIIIIlIllIllIllIIIlIlllIlIlIllIlIIlllIllIIIllllllIlIlIIlIIIllIIIlIIlIIIIlll, true);
+            if (mode == 0) {
                break;
             }
          }
@@ -2862,251 +2517,82 @@ public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIII
    }
 
    private static final Unit a(
-      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0,
-      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var1,
-      double var2,
-      boolean var4
-   ) { double var25 = 0.0; // PX-FIX hoist
-        
-       var25 = 0; // PX-FIX
-      int var24 = 0; // PX-FIX
-      int var21 = 0; // PX-FIX
-      Object var17 = null; // PX-FIX
-      int var10000 = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
-      short var10002 = -18148;
-      short var10003 = -28542;
-      Intrinsics.checkNotNullParameter(var1, "node");
-      double var6 = var1.d() - var0.d();
-      int var5 = var10000;
-      double var15 = var6;
-      double var10001 = 1.0;
-      if (var5 == 0) {
-         if (var6 > 1.0 && var4) {
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll source,
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll node,
+      double distance,
+      boolean linked
+   ) {
+      int guard = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+      Intrinsics.checkNotNullParameter(node, "node");
+      double rise = node.d() - source.d();
+      if (guard == 0 && rise > 1.0 && !linked) {
+         return Unit.INSTANCE;
+      }
+      double cost = guard == 0 ? distance + source.g() + IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(node) : rise + 1.0;
+      long position = node.a();
+      byte block = node.b();
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI step = node.c();
+      boolean update = false;
+
+      if (guard == 0) {
+         if (linked) {
+            cost += 2.0;
+         } else if (Math.abs(rise) <= 0.5625) {
+            if (block == 2 && IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, step.a(), -1, step.c())) == 0) {
+               cost++;
+            }
+            if (Math.abs(rise) < 0.5625) {
+               cost += Math.abs(rise);
+            }
+         } else if ((source.b() == 3 && block == 3)
+               || (block == 3 && IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, step.a(), step.b(), step.c())) == 3)) {
+            cost += 0.3;
+         } else {
+            cost += rise < 0.0 ? Math.abs(rise) * 2.0 : 10.0;
+         }
+
+         if (lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.b(position)) {
+            if (llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI.get(position) <= cost) {
+               return Unit.INSTANCE;
+            }
+            node.b(IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI.get(position));
+            update = true;
+         } else if (IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.containsKey(position)) {
+            if (llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI.get(position) <= cost) {
+               return Unit.INSTANCE;
+            }
+            IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.remove(position);
+            node.b(IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI.get(position));
+         } else {
+            node.b(IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(position));
+         }
+      } else {
+         // With the alternate guard the stack carries the start type and the raw
+         // lookup result into the comparisons at offsets 247 and 303.
+         if (linked) {
+            if (source.b() == 3) {
+               byte adjacent = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, step.a(), step.b(), step.c()));
+               cost += adjacent < 0 ? Math.abs(rise) * 2.0 : 10.0;
+            } else {
+               cost += rise * 0.0;
+            }
+         }
+         if (!lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.b(position)) {
             return Unit.INSTANCE;
          }
-
-         var15 = var2 + var0.g();
-         var10001 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(var1);
+         IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.remove(position);
+         node.b(IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI.get(position));
+         node.b(IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(position));
       }
 
-      double var8;
-      long var10;
-      label157: {
-         label161: {
-            byte var12;
-            IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI var13;
-            label162: {
-               var8 = var15 + var10001;
-               var10 = var1.a();
-               var12 = var1.b();
-               var13 = var1.c();
-               var10000 =(( var4) ? 1 : 0);
-               if (var5 == 0) {
-                  if (!var4) {
-                     var8 += 2.0;
-                     if (var5 == 0) {
-                        break label161;
-                     }
-                  }
-
-                  var17 = Math.abs(var6);
-                  if (var5 != 0) {
-                     break label162;
-                  }
-
-                  double var26;
-                  var10000 = (var26 = ((Double)var17) - 0.5625) == 0.0 ? 0 : (var26 < 0.0 ? -1 : 1);
-               }
-
-               if (var10000 <= 0) {
-                  var10000 = var12;
-                  label146:
-                  if (var5 == 0) {
-                     if (var12 == 2) {
-                        var10000 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(
-                           IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                              .a(var10, var13.a(), -1, var13.c())
-                        );
-                        if (var5 != 0) {
-                           break label146;
-                        }
-
-                        if (var10000 == 0) {
-                           var8++;
-                        }
-                     }
-
-                     double var27;
-                     var10000 = (var27 = Math.abs(var6) - 0.5625) == 0.0 ? 0 : (var27 < 0.0 ? -1 : 1);
-                  }
-
-                  if (var5 != 0) {
-                     break label157;
-                  }
-
-                  if (var10000 >= 0) {
-                     break label161;
-                  }
-
-                  var8 += Math.abs(var6);
-                  if (var5 == 0) {
-                     break label161;
-                  }
-               }
-
-               var17 = var8;
-            }
-
-            label132: {
-               label165: {
-                  label166: {
-                     var21 = var0.b();
-                     var24 = 3;
-                     label129:
-                     if (var5 == 0) {
-                        if (var21 == 3) {
-                           var21 = var12;
-                           var24 = 3;
-                           if (var5 != 0) {
-                              break label129;
-                           }
-
-                           if (var12 == 3) {
-                              var10001 = 0.3;
-                              break label132;
-                           }
-                        }
-
-                        var21 = var12;
-                        if (var5 != 0) {
-                           break label166;
-                        }
-
-                        var24 = 3;
-                     }
-
-                     if ((var21 != 0) == (var24 == 0)) {
-                        var21 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(
-                           IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                              .a(var10, var13.a(), var13.b(), var13.c())
-                        );
-                        if (var5 != 0) {
-                           break label166;
-                        }
-
-                        if (var21 == 3) {
-                           var10001 = 0.3;
-                           break label132;
-                        }
-                     }
-
-                     var10001 = var6;
-                     var25 = 0.0;
-                     if (var5 != 0) {
-                        break label165;
-                     }
-
-                     double var28;
-                     var21 = (var28 = var6 - 0.0) == 0.0 ? 0 : (var28 < 0.0 ? -1 : 1);
-                  }
-
-                  if (var21 != 0) {
-                     var10001 = 10.0;
-                     break label132;
-                  }
-
-                  var10001 = Math.abs(var6);
-                  var25 = 2.0;
-               }
-
-               var10001 *= var25;
-            }
-
-            var8 = ((Double)var17) + var10001;
-         }
-
-         var10000 = 0;
+      node.c(cost);
+      node.a(Long.valueOf(source.a()));
+      ((Map<Long, Double>)llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI).put(position, cost);
+      if (update) {
+         lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.b(node);
+      } else {
+         lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.a(node);
       }
-
-      int var14;
-      label168: {
-         var14 = var10000;
-         var10000 = ((lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.b(var10)) ? 1 : 0);
-         if (var5 == 0) {
-            if (var10000 != 0) {
-               double var29;
-               var10000 = (var29 = llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI.get(var10) - var8) == 0.0
-                  ? 0
-                  : (var29 < 0.0 ? -1 : 1);
-               if (var5 == 0) {
-                  if (var10000 <= 0) {
-                     return Unit.INSTANCE;
-                  }
-
-                  var1.b(IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI.get(var10));
-                  var10000 = 1;
-               }
-
-               var14 = var10000;
-               if (var5 == 0) {
-                  break label168;
-               }
-            }
-
-            var10000 = ((IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.containsKey(var10)) ? 1 : 0);
-         }
-
-         label96: {
-            label169: {
-               if (var5 == 0) {
-                  if (var10000 == 0) {
-                     break label96;
-                  }
-
-                  if (var5 != 0) {
-                     break label169;
-                  }
-
-                  double var30;
-                  var10000 = (var30 = llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI.get(var10) - var8) == 0.0
-                     ? 0
-                     : (var30 < 0.0 ? -1 : 1);
-               }
-
-               if (var10000 <= 0) {
-                  return Unit.INSTANCE;
-               }
-
-               IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.remove(var10);
-            }
-
-            var1.b(IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI.get(var10));
-            if (var5 == 0) {
-               break label168;
-            }
-         }
-
-         var1.b(IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(var10));
-      }
-
-      label83: {
-         var1.c(var8);
-         var1.a(Long.valueOf(var0.a()));
-         ((Map)llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI).put(var10, var8);
-         if (var5 == 0) {
-            if (var14 == 0) {
-               break label83;
-            }
-
-            lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.b(var1);
-         }
-
-         if (var5 == 0) {
-            return Unit.INSTANCE;
-         }
-      }
-
-      lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII.a(var1);
       return Unit.INSTANCE;
    }
 
