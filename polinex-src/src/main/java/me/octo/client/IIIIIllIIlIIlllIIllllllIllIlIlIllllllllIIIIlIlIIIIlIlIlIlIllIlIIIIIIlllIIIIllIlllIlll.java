@@ -2194,50 +2194,26 @@ return true;
       param0.a(param1, param2);
    }
 
-   public static boolean a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll param0, Object param1, Vec3 param2, boolean param3, boolean param4, int param5, Object param6) {
-      int[] var7 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var7 != null) {
-         try {
-            if ((param5 & 2) != 0) {
-               param2 = null;
-            }
-
-            if ((param5 & 4) != 0) {
-               param3 = false;
-            }
-
-            if ((param5 & 8) != 0) {
-               param4 = false;
-            }
-         } catch (NoWhenBranchMatchedException var8) {
-            throw (RuntimeException)a(var8);
-         }
-      }
-
-      return param0.a(param1, param2, param3, param4);
+   public static boolean a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll self, Object target, Vec3 aim, boolean fixed, boolean debug, int mask, Object marker) {
+      int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      int aimDefault = mask & 2;
+      // The alternate ireturn at offset 79 narrows the first masked value.
+      if (guard == null) return (aimDefault & 1) != 0;
+      if (aimDefault != 0) aim = null;
+      if ((mask & 4) != 0) fixed = false;
+      if ((mask & 8) != 0) debug = false;
+      return self.a(target, aim, fixed, debug);
    }
 
-   public static boolean a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll param0, Object param1, List param2, Vec3 param3, boolean param4, boolean param5, int param6, Object param7) {
-      int[] var8 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var8 != null) {
-         try {
-            if ((param6 & 4) != 0) {
-               param3 = null;
-            }
-
-            if ((param6 & 8) != 0) {
-               param4 = false;
-            }
-
-            if ((param6 & 16) != 0) {
-               param5 = false;
-            }
-         } catch (NoWhenBranchMatchedException var9) {
-            throw (RuntimeException)a(var9);
-         }
-      }
-
-      return param0.a(param1, param2, param3, param4, param5);
+   public static boolean a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll self, Object target, List route, Vec3 aim, boolean fixed, boolean debug, int mask, Object marker) {
+      int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      int aimDefault = mask & 4;
+      // Offset 83 returns the low bit directly when the branch table is absent.
+      if (guard == null) return (aimDefault & 1) != 0;
+      if (aimDefault != 0) aim = null;
+      if ((mask & 8) != 0) fixed = false;
+      if ((mask & 16) != 0) debug = false;
+      return self.a(target, route, aim, fixed, debug);
    }
 
    static boolean a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll param0, int param1, double param2, double param3, boolean param4, double param5, int param6, Object param7) {
@@ -2516,17 +2492,18 @@ return true;
       this.lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI = var16;
       this.d(true);
       this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = null;
-      Object var8 = param1;
       BlockPos var7;
-      if (var8 instanceof Entity) {
+      boolean entity = param1 instanceof Entity;
+      if (var5 == null) {
+         // Offset 235 branches on the first instanceof result, before the BlockPos test.
+         var7 = entity ? (BlockPos)param1 : null;
+      } else if (entity) {
          this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = ((Entity)param1).getId();
          synchronized (me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) {
             var7 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a((Entity)param1);
          }
-      } else if (var8 instanceof BlockPos) {
-         var7 = (BlockPos)param1;
       } else {
-         var7 = null;
+         var7 = param1 instanceof BlockPos ? (BlockPos)param1 : null;
       }
       if (var5 != null) {
          if (var7 != null) {
@@ -2540,8 +2517,8 @@ return true;
             return false;
          }
       }
-      me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var19 = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.n();
-      this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = var19 == null ? 0 : var19.b();
+      var area = var5 == null ? null : me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.n();
+      this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = area == null ? 0 : area.b();
       this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = param3;
       this.lllIlIIIIIllIIIIlllIlllIIIlllIllllIIIlIIlIlIIlllIIIIIlIllIlIlIlllIlIIlllIIlIlIIlllIlI = param4;
       this.a(var7, param4);
@@ -2632,34 +2609,17 @@ return true;
       return true;
    }
 
-   private final void a(BlockPos param1, boolean param2) {
-      int[] var3 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var3 == null) {
-         return;
-      }
-
-      if (this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player == null) {
-         return;
-      }
-
-      net.minecraft.client.player.LocalPlayer var4 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
-
-      if (this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll) {
-         return;
-      }
-
+   private final void a(BlockPos destination, boolean debug) {
+      if (IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return;
+      LocalPlayer player = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
+      if (player == null || this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll) return;
       this.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll = true;
       this.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = true;
       this.llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = false;
 
-      int var5 = this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
-      net.minecraft.world.phys.Vec3 var6 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((net.minecraft.world.entity.Entity) var4);
-      me.octo.client.utils.IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(new kotlin.jvm.functions.Function0<kotlin.Unit>() {
-         @Override
-         public kotlin.Unit invoke() {
-            return IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll.a(var5, IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll.this, param2, var6, param1);
-         }
-      });
+      int generation = this.IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl;
+      Vec3 start = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
+      me.octo.client.utils.IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(() -> a(generation, this, debug, start, destination));
    }
 
    private final void c(Vec3 param1) {
