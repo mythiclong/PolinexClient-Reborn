@@ -27,7 +27,7 @@ cd polinex-src
 
 macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前实测平台为 Windows。首次运行会联网获取 Gradle 和 Fabric 依赖。[公开提交 `5246341` 的联网构建](.analysis/evidence/restore/routes/movement-20261231.json)从全新 GitHub 克隆、空 Gradle 目录和空项目缓存开始，约 23 分钟完成。产物与同一提交的离线构建逐字节一致。本批新改动另在干净目录使用已有依赖复测。
 
-产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译仍使用仓库已有的 `libs/polinex-deps.jar`。构建会运行12 组检查，无需原版 JAR。若只复查矿工回调、WALK 到达与视角、主搜索、雪地寻路、邻点评分、路径回溯和区域配置，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
+产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译仍使用仓库已有的 `libs/polinex-deps.jar`。构建会运行13 组检查，无需原版 JAR。若只复查矿工回调、WALK 到达与视角、主搜索、雪地寻路、邻点评分、路径回溯、区域配置和 Powder 区域选择，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
 
 ### 修改寻路源码
 
@@ -47,11 +47,12 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | 主寻路器 | [原版对照](.analysis/evidence/restore/routes/primary-search-20261231.json)覆盖 557 个搜索场景、768 个净空判定和 17,421 个邻点用例。修复了普通边跨越 1.5 格高差、地形代价错误、读取特殊连接和[单节点回溯](.analysis/evidence/restore/routes/primary-20261231.json)时报错的问题 | 已纠正旧测试对负坐标的处理。测试提供地形和实体目标，实机障碍路线与模块激活仍待验证 |
 | 初始化与安装 | [客户端记录](.analysis/evidence/restore/routes/managed-20261231.json)覆盖三次启动、宏状态、缓存目录和 21 个路线辅助类。`managedInitRegression` 只加载测试类与构建出的 JAR，检查 4 条预设路线的坐标顺序 | 独立安装缺少第三方依赖。9 个区域的缓存网址为空。原版单独调用也返回空字符串，完整下载流程待验。Discord 未连接时清理报错 |
 | Ghost Macro 与 WALK | [单人世界直接请求](.analysis/evidence/r2069-walk-local-lifecycle/manifest.json)覆盖自然结束、移动中取消、方向键和跳跃键清理。[派发与选路](.analysis/evidence/r2071-ghost-route-dispatch/manifest.json)已有单独证据 | 从正常模块开关到发出请求、移动、结束的全流程。WALK 使用另一套执行器 |
+| Powder Macro | [区域选择对照](.analysis/evidence/restore/routes/powder-region-20261231.json)覆盖四个区域的 16 种组合、边界、默认参数和 1,154 次宏决策。修复了只选 Jungle 时在东侧直接采矿的问题 | 隔离测试记录了行程请求的目标与延迟。实际传送、后续寻路、采矿与收益待验 |
 | 路线与配置 | 恢复路线列表读写、伴生对象初始化、资源标识符和[错误 JSON 保留](.analysis/evidence/r2073-route-file-preservation/manifest.json)。原包与重建的列表引用和修改行为通过独立 JVM 对照 | Route Editor 正常导入、编辑、保存、重开，以及 ClickGUI 各页的显示和输入 |
 | 渲染依赖 | 从 6 个上游 Java 文件重建遮挡检测库。3,840 次查询的结果、方块读取、清理和缓存行为与参考库一致 | 游戏内可见性和最终画面 |
 | 其他模块 | [历史测试索引](.analysis/evidence/restore/history-batch.json)保留设置、命令、事件、矿区和馆藏等场景的构建与测试边界 | Powder、Commission、加载屏、航点以及其他用户入口仍有缺口。真实服务器登录、交互、断开和重连尚未验收 |
 
-内部全树回归通过 **670 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的四项 Gradle 回归可独立运行。各阶段的结果只适用于对应源码与测试条件。
+内部全树回归通过 **671 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的四项 Gradle 回归可独立运行。各阶段的结果只适用于对应源码与测试条件。
 
 ## 参与还原
 

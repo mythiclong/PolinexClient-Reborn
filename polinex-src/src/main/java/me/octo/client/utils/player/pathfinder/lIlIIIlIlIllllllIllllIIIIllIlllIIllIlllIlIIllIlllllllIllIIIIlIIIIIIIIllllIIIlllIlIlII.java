@@ -172,233 +172,63 @@ public final class lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIl
       IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var6;
    }
 
-   public final boolean a(@NotNull List<String> var1, @NotNull Vec3 var2, double var3) { String var14 = null; // PX-FIX hoist
-        
-      Object var18 = null; // PX-FIX
-      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      short var10002 = 28571;
-      short var10003 = 12163;
-      Intrinsics.checkNotNullParameter(var1, "names");
-      int var5 = var10000;
-      Vec3 var17 = var2;
-      if (var5 != 0) {
-         short var10001 = 28555;
-         var10002 = 22255;
-         Intrinsics.checkNotNullParameter(var2, "playerPos");
-         if (var1.isEmpty()) {
+   public final boolean a(@NotNull List<String> names, @NotNull Vec3 playerPos, double margin) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      Intrinsics.checkNotNullParameter(names, "names");
+      if (mode != 0) {
+         Intrinsics.checkNotNullParameter(playerPos, "playerPos");
+         if (names.isEmpty()) {
             return true;
          }
-
-         var17 = var2;
       }
 
-      double var6;
-      double var8;
-      var6 = var17.x;
-      var8 = var2.z;
-      var var10 = var1;
-      boolean var11 = false;
-      var18 = var10;
-      label142:
-      if (var5 != 0) {
-         if (var10 instanceof Collection) {
-            var18 = (Collection)var10;
-            if (var5 == 0) {
-               break label142;
-            }
+      double x = playerPos.x;
+      double z = playerPos.z;
+      Iterable<String> candidates = names;
+      if (mode != 0 && candidates instanceof Collection<?> selected && selected.isEmpty()) {
+         return false;
+      }
 
-            if (((Collection<?>)var18).isEmpty()) {
-               return (0 != 0);
+      for (String name : candidates) {
+         if (mode != 0) {
+            boolean inside = switch (name) {
+               case "Jungle" -> x <= 513.5 + margin && z <= 513.5 + margin;
+               case "Mithril Deposits" -> x >= 513.5 - margin && z <= 513.5 + margin;
+               case "Precursor Remnants" -> x >= 513.5 - margin && z >= 513.5 - margin;
+               case "Goblin Holdout" -> x <= 513.5 + margin && z >= 513.5 - margin;
+               default -> true;
+            };
+            if (inside) {
+               return true;
+            }
+         } else {
+            // The alternate branch at offsets 150 and 461 feeds a nonzero result back as 1.
+            int value = name.hashCode();
+            while (value != 0) {
+               value = 1;
             }
          }
-
-         var18 = var10;
       }
-
-      label133:
-      for (Object var13 : (Iterable<?>)(var18)) {
-          var14 = (String)var13;
-         boolean var15 = false;
-         String var16 = var14;
-         var10000 = var14.hashCode();
-
-         do {
-            label129: {
-               label150: {
-                  if ((var5 == 0)) {
-                     switch (var10000) {
-                        case -2064978723:
-                           short var23 = 28561;
-                           var10002 = -16055;
-                           var10000 = ((var16.equals("Jungle")) ? 1 : 0);
-                           if ((var5 == 0)) {
-                              if (var10000 == 0) {
-                                 break label150;
-                              }
-
-                              double var33;
-                              var10000 = (var33 = var6 - (513.5 + var3)) == 0.0 ? 0 : (var33 < 0.0 ? -1 : 1);
-                           }
-
-                           if ((var5 != 0)) {
-                              break label129;
-                           }
-
-                           if (var10000 <= 0) {
-                              double var34;
-                              var10000 = (var34 = var8 - (513.5 + var3)) == 0.0 ? 0 : (var34 < 0.0 ? -1 : 1);
-                              if ((var5 != 0)) {
-                                 break label129;
-                              }
-
-                              if (var10000 <= 0) {
-                                 var10000 = 1;
-                                 break label129;
-                              }
-                           }
-
-                           var10000 = 0;
-                           break label129;
-                        case -1027402425:
-                           short var22 = 28573;
-                           var10002 = -2833;
-                           var10000 = ((var16.equals("Precursor Remnants")) ? 1 : 0);
-                           if ((var5 == 0)) {
-                              if (var10000 == 0) {
-                                 break label150;
-                              }
-
-                              double var31;
-                              var10000 = (var31 = var6 - (513.5 - var3)) == 0.0 ? 0 : (var31 < 0.0 ? -1 : 1);
-                           }
-
-                           if ((var5 != 0)) {
-                              break label129;
-                           }
-
-                           if (var10000 >= 0) {
-                              double var32;
-                              var10000 = (var32 = var8 - (513.5 - var3)) == 0.0 ? 0 : (var32 < 0.0 ? -1 : 1);
-                              if ((var5 != 0)) {
-                                 break label129;
-                              }
-
-                              if (var10000 >= 0) {
-                                 var10000 = 1;
-                                 break label129;
-                              }
-                           }
-
-                           var10000 = 0;
-                           break label129;
-                        case 1143013776:
-                           short var21 = 28565;
-                           var10002 = 19223;
-                           var10000 = ((var16.equals("Mithril Deposits")) ? 1 : 0);
-                           break;
-                        case 1506266854:
-                           short var20 = 28559;
-                           var10002 = -21069;
-                           var10000 = ((var16.equals("Goblin Holdout")) ? 1 : 0);
-                           if ((var5 == 0)) {
-                              if (var10000 == 0) {
-                                 break label150;
-                              }
-
-                              double var29;
-                              var10000 = (var29 = var6 - (513.5 + var3)) == 0.0 ? 0 : (var29 < 0.0 ? -1 : 1);
-                           }
-
-                           if ((var5 != 0)) {
-                              break label129;
-                           }
-
-                           if (var10000 <= 0) {
-                              double var30;
-                              var10000 = (var30 = var8 - (513.5 - var3)) == 0.0 ? 0 : (var30 < 0.0 ? -1 : 1);
-                              if ((var5 != 0)) {
-                                 break label129;
-                              }
-
-                              if (var10000 >= 0) {
-                                 var10000 = 1;
-                                 break label129;
-                              }
-                           }
-
-                           var10000 = 0;
-                           break label129;
-                        default:
-                           break label150;
-                     }
-                  }
-
-                  if ((var5 == 0)) {
-                     if (var10000 == 0) {
-                        break label150;
-                     }
-
-                     double var35;
-                     var10000 = (var35 = var6 - (513.5 - var3)) == 0.0 ? 0 : (var35 < 0.0 ? -1 : 1);
-                  }
-
-                  if ((var5 != 0)) {
-                     break label129;
-                  }
-
-                  if (var10000 >= 0) {
-                     double var36;
-                     var10000 = (var36 = var8 - (513.5 + var3)) == 0.0 ? 0 : (var36 < 0.0 ? -1 : 1);
-                     if ((var5 != 0)) {
-                        break label129;
-                     }
-
-                     if (var10000 <= 0) {
-                        var10000 = 1;
-                        break label129;
-                     }
-                  }
-
-                  var10000 = 0;
-                  break label129;
-               }
-
-               var10000 = 1;
-            }
-
-            if (var10000 == 0) {
-               continue label133;
-            }
-
-            var10000 = 1;
-         } while (var5 == 0);
-
-         return (1 != 0);
-      }
-
-      return (0 != 0);
+      return false;
    }
 
-   public static boolean a(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII var0, List<String> var1, Vec3 var2, double var3, int var4, Object var5) {
+   public static boolean a(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII receiver, List<String> names, Vec3 pos, double margin, int mask, Object marker) {
       int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      int masked = mask & 4;
       if (mode == 0) {
-         return (var4 & 4) != 0;
+         // The original bridge returns the masked int through a boolean descriptor.
+         return (masked & 1) != 0;
       }
-      if ((var4 & 4) != 0) {
-         var3 = 0.0;
-      }
-      return var0.a(var1, var2, var3);
+      return receiver.a(names, pos, masked == 0 ? margin : 0.0);
    }
 
-   public static boolean a(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII var0, Vec3 var1, double var2, int var3, Object var4) {
+   public static boolean a(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII receiver, Vec3 pos, double margin, int mask, Object marker) {
       int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      int masked = mask & 2;
       if (mode == 0) {
-         return (var3 & 2) != 0;
+         return (masked & 1) != 0;
       }
-      if ((var3 & 2) != 0) {
-         var2 = 0.0;
-      }
-      return var0.a(var1, var2);
+      return receiver.a(pos, masked == 0 ? margin : 0.0);
    }
 
    public static List<BlockPos> a(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII var0, boolean var1, int var2, Object var3) {

@@ -13,6 +13,7 @@ public final class RouteRegression {
     private static final String AHEAD = "127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e";
     private static final String TICK = "54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca";
     private static final String PRIMARY = "7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70";
+    private static final String POWDER_REGION = "31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -121,6 +122,10 @@ public final class RouteRegression {
         OUTPUT.println("PrimarySearch cases=" + search.cases() + " sha256=" + search.sha256());
         boolean primary = search.cases() == 1325 && search.success() == 227 && search.noPath() == 240
                 && search.errors() == 90 && PRIMARY.equals(search.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var regions = PowderRegionProbe.compare(archive, null);
+        OUTPUT.println("PowderRegion cases=" + regions.cases() + " sha256=" + regions.sha256());
+        boolean powder = regions.cases() == 19928 && regions.macro() == 1154
+                && regions.exceptions() == 5 && POWDER_REGION.equals(regions.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
