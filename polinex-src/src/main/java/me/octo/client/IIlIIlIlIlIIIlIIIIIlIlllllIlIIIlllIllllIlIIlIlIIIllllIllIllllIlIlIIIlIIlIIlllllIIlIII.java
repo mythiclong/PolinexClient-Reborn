@@ -1326,152 +1326,52 @@ public final class IIlIIlIlIlIIIlIIIIIlIlllllIlIIIlllIllllIlIIlIlIIIllllIllIllll
       return score;
    }
 
-   // $VF: Irreducible bytecode was duplicated to produce valid code
-   private final List<BlockPos> e(List<? extends BlockPos> var1) {
-      int var15 = 0; // PX-FIX
-      String var10000 = IlIIllIlIllIlIlllIIIIIllIIlIlllIlIIlllllIlIlIIlIIllIIIIIIlIlllIlIlIllIIlIlIlIlIlIIlII.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.d();
-      HashSet var3 = new HashSet();
-      String var2 = var10000;
-
-      label105:
-      for (BlockPos var5 : var1) {
-         int var6 = -this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
-         int var7 = this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
-
-         while (true) {
-            int var14 = var6;
-            if (var2 != null) {
-               if (var6 > var7) {
+   private final List<BlockPos> e(List<? extends BlockPos> centers) {
+      String branch = IlIIllIlIllIlIlllIIIIIllIIlIlllIlIIlllllIlIlIIlIIllIIIIIIlIlllIlIlIllIIlIlIlIlIlIIlII.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.d();
+      HashSet<BlockPos> candidates = new HashSet<>();
+      for (BlockPos center : centers) {
+         int minY = -this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
+         int maxY = this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
+         if (branch == null) {
+            // The alternate branch tests the inner range without visiting blocks.
+            for (int y = minY; ; y++) {
+               if (y <= this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl ? -this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl == this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl : y == maxY) {
                   break;
                }
-
-               var14 = -this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
             }
+            continue;
+         }
 
-            while (true) {
-               int var10001;
-               label115: {
-                  int var8 = var14;
-                  int var9 = this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
-                  if (var8 <= var9) {
-                     do {
-                        int var10 = -this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
-                        int var11 = this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
-                        var15 = var10;
-                        var10001 = var11;
-                        if (var2 == null) {
-                           break label115;
-                        }
-
-                        label116: {
-                           if (var10 <= (((var11 != 0) ? 1 : 0))) {
-                              do {
-                                 BlockPos var16 = var5.offset(var8, var6, var10);
-                                 short var10002 = 23067;
-                                 short var10003 = 1309;
-                                 Intrinsics.checkNotNullExpressionValue(var16, "offset(...)");
-                                 BlockPos var12 = var16;
-                                 var15 = ((var3.contains(var12)) ? 1 : 0);
-                                 if (var2 == null) {
-                                    var10001 = var9;
-                                    break label116;
-                                 }
-
-                                 if ((var15 != 0)) {
-                                    ClientLevel var17 = this.a().level;
-                                    Intrinsics.checkNotNull(var17);
-                                    BlockState var18 = var17.getBlockState(var12);
-                                    var10002 = 23068;
-                                    var10003 = 31569;
-                                    Intrinsics.checkNotNullExpressionValue(var18, "getBlockState(...)");
-                                    BlockState var13 = var18;
-                                    var15 = ((me.octo.client.utils.IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                       .p(var13)) ? 1 : 0);
-                                    label88:
-                                    if (var2 != null) {
-                                       label86:
-                                       if (var2 != null) {
-                                          if ((var15 != 0)) {
-                                             boolean var19 = me.octo.client.utils.IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                                .k(var13);
-                                             if (var2 == null) {
-                                                break label86;
-                                             }
-
-                                             if (!var19) {
-                                                var15 = ((var13.is(Blocks.BEDROCK)) ? 1 : 0);
-                                                if (var2 == null) {
-                                                   break label88;
-                                                }
-
-                                                if ((var15 != 0)) {
-                                                   var15 = var10;
-                                                   break label88;
-                                                }
-                                             }
-                                          }
-
-                                          var3.add(var12);
-                                       }
-
-                                       var15 = var10;
-                                    }
-                                 } else {
-                                    var15 = var10;
-                                 }
-
-                                 var10001 =((Integer)( var11));
-                                 if (var2 == null) {
-                                    break label116;
-                                 }
-
-                                 if (var15 == var11) {
-                                    break;
-                                 }
-
-                                 var10++;
-                              } while (var2 != null);
-                           }
-
-                           var15 = var8;
-                           var10001 = var9;
-                        }
-
-                        if (var2 == null) {
-                           break label115;
-                        }
-
-                        if (var15 == var10001) {
-                           break;
-                        }
-
-                        var8++;
-                     } while (var2 != null);
+         // The original visits Y, then X, then Z. Only accepted positions are
+         // deduplicated. Other blocks can be read again from a nearby center.
+         for (int y = minY; y <= maxY; y++) {
+            int minX = -this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
+            int maxX = this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
+            for (int x = minX; x <= maxX; x++) {
+               int minZ = -this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
+               int maxZ = this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
+               for (int z = minZ; z <= maxZ; z++) {
+                  BlockPos pos = center.offset(x, y, z);
+                  Intrinsics.checkNotNullExpressionValue(pos, "offset(...)");
+                  if (!candidates.contains(pos)) {
+                     ClientLevel level = this.a().level;
+                     Intrinsics.checkNotNull(level);
+                     BlockState state = level.getBlockState(pos);
+                     Intrinsics.checkNotNullExpressionValue(state, "getBlockState(...)");
+                     if (me.octo.client.utils.IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.p(state)
+                           || me.octo.client.utils.IIlIIIIlIIIIlllllIlIIlIIllIIlIIllllIlllIlIIlIIlIllIIIIlIlIllIlIIlIlIlIIlIIIIlllIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.k(state)
+                           || state.is(Blocks.BEDROCK)) {
+                        candidates.add(pos);
+                     }
                   }
-
-                  var15 = var6;
-                  var10001 = var7;
+                  if (z == maxZ) break;
                }
-
-               if (var15 == var10001) {
-                  continue label105;
-               }
-
-               var6++;
-               if (var2 == null) {
-                  break;
-               }
-
-               if (var2 == null) {
-                  return CollectionsKt.toList(var3);
-               }
-
-               var14 = -this.lIIIlIlIlIllllIllIIIIIlIlIllIIIIlIlIllllIIllllIIIlIllllIllIlIlIlllIllIlIIlIIIlIIIIlIl;
+               if (x == maxX) break;
             }
+            if (y == maxY) break;
          }
       }
-
-      return CollectionsKt.toList(var3);
+      return CollectionsKt.toList(candidates);
    }
 
    @Override

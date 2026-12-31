@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2026-12-31。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `2ba9d05` 加工作树，公开父提交 `b4f58b0`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/commission-pick-20261231.json` 查询。本机 `build.gradle` 单独保留。
+2026-12-31。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `b311feb` 加工作树，公开父提交 `376b261`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/commission-ore-20261231.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-矮人委托 V2 的矿点收集。按 Y、X、Z 顺序读取邻近方块，复核候选去重、矿种分类和初始化状态。随后核对采集进度、精准瞄准和完成回调。
+采矿进度和精准瞄准。核对首次开采与持续攻击的时长、剩余工作量，以及粒子事件触发射线检测时的视点和高度修正。随后验证委托完成回调。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/commission-pick-20261231.json)修复矮人委托 V2 选中任务后误转数字的问题。9,316 个隔离场景与原包一致，涵盖区域和菜单回调。测试提供任务、距离和菜单数据。685 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/commission-ore-20261231.json)修复矮人委托的矿点候选一直为空的问题。1,725 个受控场景一致，包括 176,226 次地形读取及两种开采初始化入口。686 项内部检查通过，两种公开版源码入口产物一致。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
 - [WALK 转向](../evidence/restore/routes/rotation-read-20261231.json)修复 WALK 的坐标、角度和激活状态重复读取。7,681 次对照一致，2,650 次受控交错中旧版意外空值问题未再出现。
@@ -21,5 +21,5 @@
 
 ## 已知缺陷与后续
 
-- 矮人委托 V2 的矿点收集、采集进度、精准瞄准、完成回调，以及 Ghost 近身避让、追踪取消和 OneTap 的刷新时机仍需核验。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
+- 矮人委托 V2 的采集进度、精准瞄准、完成回调，以及 Ghost 近身避让、追踪取消和 OneTap 的刷新时机仍需核验。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
 - [native 清单](../evidence/restore/native-status.tsv)仍有 31 个原生声明和 28 个未匹配签名，其中 26 个为旧注册入口。正常宏入口、实体寻路、ClickGUI 配置、Route Editor、Powder、Commission、加载屏、航点、原版整机对照和授权服务器登录交互断开重连均待验收。
