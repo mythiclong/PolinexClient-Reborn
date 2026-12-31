@@ -1,0 +1,1200 @@
+{
+  "id": "R2149",
+  "generated_from": {
+    "private_head": "92b188c3f9253ccc0e4afa4b8ad3af6b9e754d21",
+    "public_parent": "8c6f62baa1072207251e05d30b21f8561ed0d489",
+    "recorded_by": "git log --diff-filter=A -- .analysis/evidence/restore/routes/dwarven-dispatch-20261231.json"
+  },
+  "oracle_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "procedure": "Absolute executable and workspace prefixes use $JDK, $GIT, $PYTHON and $ROOT. Hashes identify the original logs and command-line argument files. Both repositories share the same tested build inputs.",
+  "integration": {
+    "integration_sha256": "236db7c4adfd23ce02d9928ce2283bb0e4d8a7ccaa5fb398c7d707ac26549505",
+    "started": "2026-12-31T13:33:11+00:00",
+    "head": "92b188c3f9253ccc0e4afa4b8ad3af6b9e754d21",
+    "edits": {
+      "polinex-src/src/main/java/me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII.java": {
+        "before": "75322a9a24e80af3ce334d54396ef4d34b75ba276bcde4717b97d105b6d40bd1",
+        "after": "16fe6904d66fbcc8ee3d44bea86bc8b06658602a7b58aa36e8ff9cc631841afc"
+      }
+    },
+    "probes": {
+      "ore/DwarvenDispatchProbe.java": "9257c127623dafa561efe661a0a083df5bb4a17653508984d23e42e0862ad364"
+    },
+    "completed": "2026-12-31T13:33:11+00:00",
+    "preview": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T13:33:10+00:00",
+      "end_utc": "2026-12-31T13:33:11+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "f168f35acb4bdec6984acc2f87a57648557b064ae7e9f08e395c0d824768ef11",
+      "command": [
+        "$PYTHON/python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        ".analysis/integrate_candidates.py",
+        "r2149-integrated",
+        ".analysis/tmp-r2149-dwarven/plan.json"
+      ]
+    },
+    "install": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T13:33:11+00:00",
+      "end_utc": "2026-12-31T13:33:11+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "64d8c034873d8319ffefa308ab914d91e1d197553e74e9901d0b23e12b60ff05",
+      "command": [
+        "$PYTHON/python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        ".analysis/integrate_candidates.py",
+        "r2149-integrated",
+        ".analysis/tmp-r2149-dwarven/plan.json",
+        "--apply"
+      ]
+    },
+    "test_inputs": {
+      "after": {
+        "polinex-src/gradle/from-source.gradle": "30ae93b3cb5ba28d99873019766d2c5233bbaef1c98c73d064d8138d05da5468",
+        "polinex-src/tools/tests/RouteRegression.java": "dc9d4f53693f80e718f87cea9006b668d1936292eaaa913a7fc265eb06669918"
+      },
+      "before": {
+        "polinex-src/tools/tests/RouteRegression.java": "e1ee4bc0c68f18b7992531a98fa7acc435f7e25645caa4f741ceeaa7c3c14bcd",
+        "polinex-src/gradle/from-source.gradle": "605dea2f964e0195e36c61a3c85b445b2e123c1a3ecd35370cf2654d89eea36b"
+      }
+    }
+  },
+  "build": {
+    "gate_sha256": "7bd9c3f599e0252d63fb76f5a773f27e58525a06c1fc53ebca89775e6e73ceac",
+    "baseline": {
+      "head": "92b188c3f9253ccc0e4afa4b8ad3af6b9e754d21",
+      "source_files": 1524,
+      "java_files": 1398,
+      "source_sha256": "1cc3d0179e505d1c041f97f00bfeff4a18c99be51d512cf16a6683a81dfc0880",
+      "classpath_sha256": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+      "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+      "modified_sources": {
+        "polinex-src/src/main/java/me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII.java": "16fe6904d66fbcc8ee3d44bea86bc8b06658602a7b58aa36e8ff9cc631841afc"
+      }
+    },
+    "javac": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T13:33:24+00:00",
+      "end_utc": "2026-12-31T13:33:56+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "73fd2adf3142af8ef5ed8a64e2446eff33f4b8915df468fbc0d2e8a37f6eae33",
+      "env": {
+        "FASTJAVAC_TAG": "r2149-dispatch-gate"
+      },
+      "errors": 0,
+      "source_count": 1398,
+      "compiler_log_sha256": "8003383aca16991758b3af4f96fccd5b1cd044176dfab933a15cc448c6dc181b",
+      "command": [
+        "$GIT/bin/bash.EXE",
+        ".analysis/fastjavac.sh"
+      ]
+    },
+    "gradle": {
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-31T13:33:56+00:00",
+      "end_utc": "2026-12-31T13:34:59+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "d8ade6310d86cd41507d882a7e0afb803be72c7601cf87b6947e9595d325356d",
+      "jar_sha256": "f5143b1d53e2fe2444a5422e592bbe9259816769f2d2a24dbaf1995cf29261a9",
+      "excerpts": [
+        "> Task :compileJava",
+        "> Task :test NO-SOURCE",
+        "> Task :jar",
+        "BUILD SUCCESSFUL in 1m 2s"
+      ],
+      "command": [
+        "$ROOT/polinex-src/gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ]
+    },
+    "classes": {
+      "pass": true,
+      "jar": {
+        "classes": 2599,
+        "sha256": "ccee8dc00be4b20d8b73ae3c3c7589b3e4d4052275d6a743a00699eff6583add"
+      },
+      "gradle": {
+        "classes": 2599,
+        "sha256": "ccee8dc00be4b20d8b73ae3c3c7589b3e4d4052275d6a743a00699eff6583add"
+      },
+      "javac": {
+        "classes": 2599,
+        "sha256": "ccee8dc00be4b20d8b73ae3c3c7589b3e4d4052275d6a743a00699eff6583add"
+      },
+      "differences": 0
+    },
+    "driver": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T13:33:22+00:00",
+      "end_utc": "2026-12-31T13:43:54+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "8feb25385470c2182ff85a50530939871c36d8c8b56bedd2e1c3774ec589d64b",
+      "command": [
+        "$PYTHON/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        ".analysis/verify_suite.py",
+        "r2149-dispatch-gate",
+        "--jobs",
+        "3",
+        "--require-overlap",
+        "3",
+        "--cache-probes"
+      ]
+    },
+    "suite": {
+      "start": "2026-12-31T13:35:14+00:00",
+      "end": "2026-12-31T13:43:54+00:00",
+      "workers": 3,
+      "stable_inputs": true,
+      "script_sha256": "70294d547fd08bd8084b083b16519a7a9b153541e310b71f1e4c02a76f075bc4",
+      "pass": true,
+      "failures": [],
+      "count": 679,
+      "sha256": "7a23da6b377da7f58987c258f29807c86b9f81faef207ee66129c559621175c8"
+    }
+  },
+  "distribution": {
+    "cwd": ".analysis/q49/polinex-src",
+    "start_utc": "2026-12-31T13:35:35+00:00",
+    "end_utc": "2026-12-31T13:38:44+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "de7c0e895529a4dd8338edc24989cac05cd119ace696d274807c45c1afb72f26",
+    "jar_sha256": "d5745b4777c195ca41400b86071e9c645fcfda0b51f0b50321f614cc62c59639",
+    "before": {
+      "sha256": "8e78644f8b45a1e0e2eb49f859c92f8b9b441a52778d23b3825814ce4c1be4d4",
+      "count": 1505
+    },
+    "after": {
+      "sha256": "8e78644f8b45a1e0e2eb49f859c92f8b9b441a52778d23b3825814ce4c1be4d4",
+      "count": 1505
+    },
+    "command": [
+      "$ROOT/.analysis/q49/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "build",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "BUILD SUCCESSFUL in 3m 9s"
+    ]
+  },
+  "readable_grid": {
+    "cwd": ".analysis/q49/polinex-src",
+    "start_utc": "2026-12-31T13:38:49+00:00",
+    "end_utc": "2026-12-31T13:42:13+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "eea021a3e8c8e07c68bf0b66c708af63f4f2dd89d399ab0d435b9db731175aeb",
+    "jar_sha256": "d5745b4777c195ca41400b86071e9c645fcfda0b51f0b50321f614cc62c59639",
+    "before": {
+      "sha256": "8e78644f8b45a1e0e2eb49f859c92f8b9b441a52778d23b3825814ce4c1be4d4",
+      "count": 1505
+    },
+    "after": {
+      "sha256": "8e78644f8b45a1e0e2eb49f859c92f8b9b441a52778d23b3825814ce4c1be4d4",
+      "count": 1505
+    },
+    "command": [
+      "$ROOT/.analysis/q49/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "-PreadableGrid",
+      "build",
+      "--rerun-tasks",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "BUILD SUCCESSFUL in 3m 23s"
+    ]
+  },
+  "jar": {
+    "classes": 2599,
+    "equal_main_class_entries": true,
+    "different": [],
+    "jar": "d5745b4777c195ca41400b86071e9c645fcfda0b51f0b50321f614cc62c59639",
+    "vendor": "07979d856121f9cd1d5cf0626f2f60510693fa63b82296830bbcc4f8643cad07",
+    "jnic_payload": false
+  },
+  "staging": {
+    "inputs": 1505,
+    "entries_sha256": "02c0a310d038523b5a642dd64e0a928f887c75e812987926c034dc2273f8c924",
+    "files": {
+      "polinex-src/gradle/from-source.gradle": "30ae93b3cb5ba28d99873019766d2c5233bbaef1c98c73d064d8138d05da5468",
+      "polinex-src/tools/tests/RouteRegression.java": "dc9d4f53693f80e718f87cea9006b668d1936292eaaa913a7fc265eb06669918",
+      ".analysis/evidence/restore/ore/DwarvenDispatchProbe.java": "9257c127623dafa561efe661a0a083df5bb4a17653508984d23e42e0862ad364",
+      "polinex-src/src/main/java/me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII.java": "16fe6904d66fbcc8ee3d44bea86bc8b06658602a7b58aa36e8ff9cc631841afc"
+    }
+  },
+  "invocation_index": {
+    "cwd": ".",
+    "start_utc": "2026-12-31T13:35:25+00:00",
+    "end_utc": "2026-12-31T13:35:33+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "a744f1ec43e32799dab240514c7d53179e748c25ceb070448e48ff1e861e3cac",
+    "command": [
+      "$JDK/bin/java.exe",
+      "-Dstdout.encoding=UTF-8",
+      "-Xmx352m",
+      "$ROOT/polinex-src/tools/RecoveryIndex.java",
+      "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+      "$ROOT/.analysis/tmp-r2149-sync/index"
+    ]
+  },
+  "originals": [
+    {
+      "owner": "me.octo.client.IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+      "methods": [
+        {
+          "name": "aC",
+          "descriptor": "()V",
+          "method_sha256": "621af177747fd691a231faed6691bcbfa6c106289bcd21ff7e9f2c072fe2465f"
+        },
+        {
+          "name": "bp",
+          "descriptor": "()Z",
+          "method_sha256": "867bf55d881a1d83c5101ee47794d790f37280bb8d27383ebebe42c7199b30f0"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;",
+          "method_sha256": "0fbb3e4974cd995de78f2b8771b3aa8a5a7da7f83ad9c2a5ab605bf0b920ab32"
+        },
+        {
+          "name": "br",
+          "descriptor": "()V",
+          "method_sha256": "796fee33087566dfefde675f9de271660cf0381fcfa138164adbafbfabfee9ca"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;ILjava/lang/Object;)Z",
+          "method_sha256": "db1b593636c18e74d0e296f0a33cbcca8014ceb69b908d35d4ed63d1a856fe2b"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:11:39+00:00",
+        "end_utc": "2026-12-31T13:11:40+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "2170699a619b647a120a742d1124dbf36c0e38241f9cdd4228a1f9c65000dc4c",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI",
+      "methods": [
+        {
+          "name": "<clinit>",
+          "descriptor": "()V",
+          "method_sha256": "e04467dc97c40e566aec32d7e0d7d345f4cd74ba5aa135db692b3ab7560c37c3"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:14:30+00:00",
+        "end_utc": "2026-12-31T13:14:31+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "1513fe6b61ad6791b5e9635ae7eee506426418fb343fb4a553c6256b8d9cb3cf",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII$IllIIlIllIIIllIlIIlIIIlllllllllIIIIIIIIIlIlllIIIlIlIIIlIlIIlllIIIlIllllIIlIlIIlIlllIl",
+      "methods": [
+        {
+          "name": "<clinit>",
+          "descriptor": "()V",
+          "method_sha256": "9bc1da9699e1248c3f5160b031d4197a06fcd04ba1b9fd6f54adf9b57817278b"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:19:57+00:00",
+        "end_utc": "2026-12-31T13:19:58+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "1e3674dccd56282f64655164106d52fae8d5be140f6b10f458ffc8a29af0302c",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII$IllIIlIllIIIllIlIIlIIIlllllllllIIIIIIIIIlIlllIIIlIlIIIlIlIIlllIIIlIllllIIlIlIIlIlllIl"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI",
+      "methods": [
+        {
+          "name": "<clinit>",
+          "descriptor": "()V",
+          "method_sha256": "ddb8c27d2813a849cd52a225cfb28410aecc9ed97a25cd7886db9c19022d6a24"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:19:58+00:00",
+        "end_utc": "2026-12-31T13:20:00+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "83a601620a0722dabb3f718e2a07344450f4bb64dce9a357c7fa208732397af3",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",
+      "methods": [
+        {
+          "name": "<clinit>",
+          "descriptor": "()V",
+          "method_sha256": "507f76dcf06faecbe4821efb77cee285c0e9ee9d07dd43a7872b40701302ed18"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T11:44:09+00:00",
+        "end_utc": "2026-12-31T11:44:09+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "161547746946df8822c83525845b6ce977dfea82710828eed9c2d5ec207c569e",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll"
+        ]
+      }
+    }
+  ],
+  "dispatch_sites": {
+    "reference": {
+      "inputs": {
+        "symbols.tsv": "04c7c49312ec2eeb3bb311e8615d3d7bd4320c30de587ab15f8d33be4d9af029",
+        "edges.tsv": "090664f32df1ba5c33046a596d9ae58391b5d0bc75f9f1b59b67793c22e54c13"
+      },
+      "sites": {
+        "16463": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "a",
+            "(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;)Z"
+          ],
+          "count": 1
+        },
+        "16482": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "a",
+            "(Lme/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;ILjava/lang/Object;)Z"
+          ],
+          "count": 1
+        },
+        "16475": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl",
+            "a",
+            "(Ljava/util/List;Ljava/util/Set;Ljava/util/List;ZZ)Lme/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;"
+          ],
+          "count": 1
+        },
+        "16468": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+            "a",
+            "()Lme/octo/client/lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll;"
+          ],
+          "count": 14
+        },
+        "16453": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+            "a",
+            "()Lme/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;"
+          ],
+          "count": 8
+        },
+        "16477": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "br",
+            "()V"
+          ],
+          "count": 2
+        },
+        "16474": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+            "<init>",
+            "(Lme/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;Ljava/util/List;)V"
+          ],
+          "count": 2
+        },
+        "16431": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "bp",
+            "()Z"
+          ],
+          "count": 3
+        },
+        "16489": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "a",
+            "(Lme/octo/client/llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl;)Z"
+          ],
+          "count": 0
+        },
+        "16467": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "bs",
+            "()Ljava/util/List;"
+          ],
+          "count": 1
+        },
+        "16432": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "e",
+            "(Ljava/lang/String;)V"
+          ],
+          "count": 3
+        },
+        "16465": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "f",
+            "(Ljava/lang/String;)Z"
+          ],
+          "count": 1
+        }
+      }
+    },
+    "prior": {
+      "inputs": {
+        "symbols.tsv": "3ef5a45cf2630042cc55c634159427b436352d121691b307072be690e30e65fc",
+        "edges.tsv": "75c911b98aaf23af5dd934f3cf21c76557fe041947548beeceb27926b459a80c"
+      },
+      "sites": {
+        "16463": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "a",
+            "(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;)Z"
+          ],
+          "count": 1
+        },
+        "16482": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "a",
+            "(Lme/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;ILjava/lang/Object;)Z"
+          ],
+          "count": 1
+        },
+        "16475": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl",
+            "a",
+            "(Ljava/util/List;Ljava/util/Set;Ljava/util/List;ZZ)Lme/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;"
+          ],
+          "count": 1
+        },
+        "16468": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+            "a",
+            "()Lme/octo/client/lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll;"
+          ],
+          "count": 14
+        },
+        "16453": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+            "a",
+            "()Lme/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;"
+          ],
+          "count": 14
+        },
+        "16477": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "br",
+            "()V"
+          ],
+          "count": 2
+        },
+        "16474": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+            "<init>",
+            "(Lme/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;Ljava/util/List;)V"
+          ],
+          "count": 2
+        },
+        "16431": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "bp",
+            "()Z"
+          ],
+          "count": 3
+        },
+        "16489": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "a",
+            "(Lme/octo/client/llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl;)Z"
+          ],
+          "count": 0
+        },
+        "16467": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "bs",
+            "()Ljava/util/List;"
+          ],
+          "count": 1
+        },
+        "16432": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "e",
+            "(Ljava/lang/String;)V"
+          ],
+          "count": 3
+        },
+        "16465": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "f",
+            "(Ljava/lang/String;)Z"
+          ],
+          "count": 1
+        }
+      }
+    },
+    "after": {
+      "inputs": {
+        "symbols.tsv": "7ace7643c58ebd89688601843e3247ecbe78ac3987f86c2020a465585324f951",
+        "edges.tsv": "77f3afaf8142a5bbab1d9bfa4cf4effcde2b39814cd8668af88a05f3b6d6bad7"
+      },
+      "sites": {
+        "16463": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "a",
+            "(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;)Z"
+          ],
+          "count": 1
+        },
+        "16482": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "a",
+            "(Lme/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;ILjava/lang/Object;)Z"
+          ],
+          "count": 1
+        },
+        "16475": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl",
+            "a",
+            "(Ljava/util/List;Ljava/util/Set;Ljava/util/List;ZZ)Lme/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;"
+          ],
+          "count": 1
+        },
+        "16468": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+            "a",
+            "()Lme/octo/client/lIIlIlIlIllIIIlllIlIlllIIlIlIlIIlIlIllIIlIlIIlIlIlIIIIIlllIlllllIllIlIIllIlIlllIlllll;"
+          ],
+          "count": 14
+        },
+        "16453": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+            "a",
+            "()Lme/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;"
+          ],
+          "count": 8
+        },
+        "16477": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "br",
+            "()V"
+          ],
+          "count": 2
+        },
+        "16474": {
+          "target": [
+            "me/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+            "<init>",
+            "(Lme/octo/client/lIlIIlIlIIlllIllIIlIIIlIllIlIlIlIlIlllIllllllIIIllIIIIlIIllIlIIIIIIIIllllIIIIIlIIIlIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;Ljava/util/List;)V"
+          ],
+          "count": 2
+        },
+        "16431": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "bp",
+            "()Z"
+          ],
+          "count": 3
+        },
+        "16489": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "a",
+            "(Lme/octo/client/llIlIIIllIlIlllIlllIIIIllIIlIlIllIllIIIIlIllIIIIIIlIllllllIlIIIIIlllIIlIIlllllIIlIIIl;)Z"
+          ],
+          "count": 0
+        },
+        "16467": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "bs",
+            "()Ljava/util/List;"
+          ],
+          "count": 1
+        },
+        "16432": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "e",
+            "(Ljava/lang/String;)V"
+          ],
+          "count": 3
+        },
+        "16465": {
+          "target": [
+            "me/octo/client/IllIlIlIIlIIllIlIIIIIIlllIIIIlIlllllllIllllIIIlIIlIIllllIlIlIlIlllllllIIlllIIIlIlIlII",
+            "f",
+            "(Ljava/lang/String;)Z"
+          ],
+          "count": 1
+        }
+      }
+    }
+  },
+  "dispatch_index_note": "Keys refer to the recorded original symbol ids and target triples. Both calls to the candidate score table and the default route bridge existed before this fix. The number of direct current-option reads fell from 14 to the original 8. A matching invocation count does not imply that the conditional behavior matched.",
+  "expected": "Compare full tick, Titanium predicate, state reset, default request mask and all three switch tables. Record target and alternative identities, blocked and excluded positions, timer arguments and reset order, movement and mining calls, contact, hazard messages, outgoing request and injected failures.",
+  "witnesses": [
+    {
+      "scene": "Both positions occupied and 749 ms elapsed",
+      "reference": "retain current and wait",
+      "before": "chooses occupied backup, issues request",
+      "after": "no request until 750 ms"
+    },
+    {
+      "scene": "Single Titanium candidate at 2500 ms",
+      "reference": "retain current and proceed",
+      "before": "Map.Entry cast to LocalPlayer",
+      "after": "no cast, one request"
+    },
+    {
+      "scene": "Two equal top scores above current",
+      "after": "first maximum becomes current, all other references retained"
+    },
+    {
+      "scene": "Only a stranger at the emissary",
+      "after": "no interaction"
+    }
+  ],
+  "actual": "20,286 cases matched. Across the matrix 949 waited, 2,090 scored Titanium, 2,623 switched occupied targets, 8,406 requests reached the recorder, 9 contact actions and 36 hazard warnings fired, 514 injected faults propagated, and 144 mask cases ran. The prior build diverged on 12,507 cases including 2,120 invalid player casts. No such casts remained.",
+  "runs": {
+    "before": {
+      "report_sha256": "a2e08dbee865e134363793d48b6d2d52b15d47e6c5be3fe0dfd6c1c3f2ceed2b",
+      "binary_sha256": "0b1dfc8ef134cde48f2ac432a89e76024227a72afe85a5ed6c84dbd268e8ba46",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "DwarvenDispatchProbe.java": "9257c127623dafa561efe661a0a083df5bb4a17653508984d23e42e0862ad364",
+        "MethodFixture.java": "c9ec137dab31052f5e67067f26c9b5f17928bc894fb04743c128b85f3735c567",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2149-dwarven/matrix-old",
+        "start_utc": "2026-12-31T13:32:36+00:00",
+        "end_utc": "2026-12-31T13:32:39+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "9e112ea291ecdc62200bd86a2025ed2bb641945d9f901031feb9d309f0e2aece",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2149-dwarven/matrix-old/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2149-dwarven/matrix-old",
+        "start_utc": "2026-12-31T13:32:39+00:00",
+        "end_utc": "2026-12-31T13:32:42+00:00",
+        "exit": 1,
+        "expected_exit": 0,
+        "log_sha256": "7cd9a6379812f58724853129a75852c3dabe5002a26aa8d1e953a3752b2c8e2b",
+        "argfile_sha256": "bda037a7751ef7db5d17d183e1e43f2a86c2dca0dcbe20eea3d5b5102389ad57",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2149-dwarven/matrix-old/java.args"
+        ]
+      },
+      "observations": [
+        "Verifier frames copied=1",
+        "Verifier frames copied=0",
+        "first busy state=22 ms=749/2700 blocked=3 ignored=0 expected=0/[1] observed=1/[] problem= requests=0/1",
+        "first retry state=22 ms=750/2700 blocked=3 ignored=0 expected=80/[] observed=1/[] problem= requests=1/1",
+        "first single state=22 ms=850/2500 blocked=0 ignored=0 expected=0/[] observed=0/[] problem=invalid-player-cast requests=1/0",
+        "first tie state=22 ms=850/2500 blocked=0 ignored=0 expected=0/[1, 2] observed=0/[1, 2] problem=invalid-player-cast requests=1/0",
+        "first better state=22 ms=850/2500 blocked=0 ignored=0 expected=1/[0, 2] observed=0/[1, 2] problem=invalid-player-cast requests=1/0",
+        "first early state=22 ms=850/2499 blocked=0 ignored=0 expected=0/[1, 2] observed=0/[1, 2] problem= requests=1/1",
+        "first identity state=22 ms=850/2700 blocked=1 ignored=0 expected=1/[2, 3] observed=1/[2, 3] problem= requests=1/1",
+        "first alias state=22 ms=850/2700 blocked=1 ignored=0 expected=1/[2] observed=1/[2] problem= requests=1/1",
+        "first stranger state=32 ms=850/2700 blocked=0 ignored=0 expected=0/[1] observed=0/[1] problem= requests=0/0",
+        "first hazard state=6 ms=850/2700 blocked=0 ignored=0 expected=0/[1] observed=0/[1] problem=invalid-player-cast requests=0/0",
+        "first states state=0 ms=850/2700 blocked=0 ignored=0 expected=0/[1] observed=0/[1] problem= requests=0/0",
+        "first mask state=22 ms=850/2700 blocked=0 ignored=0 expected=0/[1] observed=0/[1] problem= requests=0/0",
+        "first occupied state=22 ms=0/2499 blocked=0 ignored=0 expected=0/[1, 2, 3] observed=0/[1, 2, 3] problem= requests=1/1",
+        "first absent state=22 ms=500/2700 blocked=0 ignored=0 expected=1/[0] observed=0/[1] problem=invalid-player-cast requests=1/0",
+        "first titanium state=22 ms=850/2499 blocked=0 ignored=0 expected=0/[] observed=0/[] problem= requests=1/1",
+        "first movement state=22 ms=850/2490 blocked=0 ignored=0 expected=0/[1] observed=0/[1] problem= requests=0/0",
+        "first arrival-keys state=22 ms=850/2200 blocked=0 ignored=0 expected=0/[1] observed=0/[1] problem= requests=0/0",
+        "first emissary state=32 ms=850/2700 blocked=0 ignored=0 expected=0/[1] observed=0/[1] problem= requests=0/0",
+        "first events state=6 ms=850/2700 blocked=0 ignored=0 expected=0/[1] observed=0/[1] problem=invalid-player-cast requests=0/0",
+        "first baseline state=22 ms=850/2700 blocked=0 ignored=0 expected=1/[0] observed=0/[1] problem=invalid-player-cast requests=1/0",
+        "first failure state=22 ms=850/2700 blocked=0 ignored=0 expected=0/[1] observed=0/[1] problem=invalid-player-cast requests=0/0",
+        "first seed state=22 ms=633/2720 blocked=230 ignored=112 expected=0/[1, 2, 3, 4, 5, 6, 7, 8] observed=0/[1, 2, 3, 4, 5, 6, 7, 8] problem= requests=1/1",
+        "first holdout state=22 ms=957/4759 blocked=421 ignored=259 expected=3/[1, 2, 4] observed=3/[1, 2, 4] problem= requests=0/0",
+        "Trace[cases=20286, sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf, waiting=949, ranked=2090, swapped=2623, requests=8406, contacts=9, warnings=36, propagated=514, masks=144] differences=12507 invalidPlayerCasts=2120 byGroup={absent=38, alias=1, arrival-keys=1920, baseline=4, better=1, busy=1, early=1, emissary=3, events=26, failure=130, hazard=3, holdout=911, identity=1, mask=36, movement=1152, occupied=4096, retry=1, seed=905, single=1, states=394, stranger=1, tie=1, titanium=2880} groups="
+      ]
+    },
+    "candidate": {
+      "report_sha256": "7027374570a35d8fc981ff4a45f8621681e41a098ff082c80a8d7e495d872b30",
+      "binary_sha256": "bd4d3cb290e43d982f81023924a8dae0a2bf3f8bfb6278eefa4a5d104b619ef3",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "DwarvenDispatchProbe.java": "9257c127623dafa561efe661a0a083df5bb4a17653508984d23e42e0862ad364",
+        "MethodFixture.java": "c9ec137dab31052f5e67067f26c9b5f17928bc894fb04743c128b85f3735c567",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2149-dwarven/final",
+        "start_utc": "2026-12-31T13:32:49+00:00",
+        "end_utc": "2026-12-31T13:32:52+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "1ea9999dfc9aef454dda9f482ea9f7839384cf95f694723ab67129fc8b4e4337",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2149-dwarven/final/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2149-dwarven/final",
+        "start_utc": "2026-12-31T13:32:53+00:00",
+        "end_utc": "2026-12-31T13:32:55+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "2c356c613f05a9e905d0f59180008990e883572f5f3da0d61b3c9f415ec7f400",
+        "argfile_sha256": "37fc85199762a458784f6d4e5946f55dff96535a4ecc88945c9727d27995a91e",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2149-dwarven/final/java.args"
+        ]
+      },
+      "observations": [
+        "Verifier frames copied=1",
+        "Verifier frames copied=0",
+        "Trace[cases=20286, sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf, waiting=949, ranked=2090, swapped=2623, requests=8406, contacts=9, warnings=36, propagated=514, masks=144] differences=0 invalidPlayerCasts=0 byGroup={} groups={absent=256, alias=1, arrival=1240, arrival-keys=1920, baseline=7, better=1, busy=1, early=1, emissary=512, events=240, failure=514, hazard=3, holdout=1024, identity=1, inventory=1024, known=1, mask=144, mining=3072, movement=1536, occupied=4096, retry=1, seed=1024, s",
+        "PASS 20286 Dwarven Commission V2 checks"
+      ]
+    },
+    "compile": {
+      "cwd": ".analysis/tmp-r2149-dwarven/ready-compile",
+      "start_utc": "2026-12-31T13:30:56+00:00",
+      "end_utc": "2026-12-31T13:31:00+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "baaed37962c0308f9043da559e52853cfac95b924656913d7c20d2b2540e0499",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Duser.language=en",
+        "-Duser.country=US",
+        "-Xmx680m",
+        "$ROOT/polinex-src/tools/ArchiveJavac.java",
+        "$ROOT/.analysis/tmp-r2149-dwarven/ready-compile/sources.txt",
+        "$ROOT/.analysis/tmp-r2149-dwarven/ready-compile/classpath.txt",
+        "$ROOT/.analysis/tmp-r2149-dwarven/ready-compile/classes",
+        "$ROOT/.analysis/tmp-r2149-dwarven/ready-compile/long.jar",
+        "-proc:none",
+        "-g",
+        "--release",
+        "25",
+        "-encoding",
+        "UTF-8"
+      ]
+    },
+    "integrated": {
+      "report_sha256": "3addea64ec6cbbb29d5c8cf792008522357167becdf9db2fbec246e1ae198acd",
+      "binary_sha256": "f5143b1d53e2fe2444a5422e592bbe9259816769f2d2a24dbaf1995cf29261a9",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "DwarvenDispatchProbe.java": "9257c127623dafa561efe661a0a083df5bb4a17653508984d23e42e0862ad364",
+        "MethodFixture.java": "c9ec137dab31052f5e67067f26c9b5f17928bc894fb04743c128b85f3735c567",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2149-dispatch-gate/suite/dwarven-dispatch",
+        "start_utc": "2026-12-31T13:40:26+00:00",
+        "end_utc": "2026-12-31T13:40:32+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "argfile_sha256": "31178661b8c98e0fd68681490d5bc60b1fb527c369f9103f048492d53da50068",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2149-dispatch-gate/suite/dwarven-dispatch/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2149-dispatch-gate/suite/dwarven-dispatch",
+        "start_utc": "2026-12-31T13:40:32+00:00",
+        "end_utc": "2026-12-31T13:40:36+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "ad086adaacceccd74d6e20096521616234ef765841db0c0e0653b85805938dbe",
+        "argfile_sha256": "c77a1b7d1de9c7bc437b99034eacb95bf03232b4b25ee0e841f7a47e22af5d10",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2149-dispatch-gate/suite/dwarven-dispatch/java.args"
+        ]
+      },
+      "observations": [
+        "Verifier frames copied=1",
+        "Verifier frames copied=0",
+        "Trace[cases=20286, sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf, waiting=949, ranked=2090, swapped=2623, requests=8406, contacts=9, warnings=36, propagated=514, masks=144] differences=0 invalidPlayerCasts=0 byGroup={} groups={absent=256, alias=1, arrival=1240, arrival-keys=1920, baseline=7, better=1, busy=1, early=1, emissary=512, events=240, failure=514, hazard=3, holdout=1024, identity=1, inventory=1024, known=1, mask=144, mining=3072, movement=1536, occupied=4096, retry=1, seed=1024, s",
+        "PASS 20286 Dwarven Commission V2 checks"
+      ]
+    }
+  },
+  "development": {
+    "first_compile": {
+      "cwd": ".analysis/tmp-r2149-dwarven/attempt-classes",
+      "start_utc": "2026-12-31T13:17:17+00:00",
+      "end_utc": "2026-12-31T13:17:25+00:00",
+      "exit": 1,
+      "expected_exit": 0,
+      "log_sha256": "69ca8fcf68035fb6fcc6d6d96fadc6e0bf1eb910eb5a3adbe87be0718d129176",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Duser.language=en",
+        "-Duser.country=US",
+        "-Xmx680m",
+        "$ROOT/polinex-src/tools/ArchiveJavac.java",
+        "$ROOT/.analysis/tmp-r2149-dwarven/attempt-classes/sources.txt",
+        "$ROOT/.analysis/tmp-r2149-dwarven/attempt-classes/classpath.txt",
+        "$ROOT/.analysis/tmp-r2149-dwarven/attempt-classes/classes",
+        "$ROOT/.analysis/tmp-r2149-dwarven/attempt-classes/long.jar",
+        "-proc:none",
+        "-g",
+        "--release",
+        "25",
+        "-encoding",
+        "UTF-8"
+      ]
+    },
+    "second_compile": {
+      "cwd": ".analysis/tmp-r2149-dwarven/compile",
+      "start_utc": "2026-12-31T13:19:39+00:00",
+      "end_utc": "2026-12-31T13:19:48+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "5606511ef9904b065a2d3417e58f6672c3381afc2b0854ff60e17d82551c7f13",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Duser.language=en",
+        "-Duser.country=US",
+        "-Xmx680m",
+        "$ROOT/polinex-src/tools/ArchiveJavac.java",
+        "$ROOT/.analysis/tmp-r2149-dwarven/compile/sources.txt",
+        "$ROOT/.analysis/tmp-r2149-dwarven/compile/classpath.txt",
+        "$ROOT/.analysis/tmp-r2149-dwarven/compile/classes",
+        "$ROOT/.analysis/tmp-r2149-dwarven/compile/long.jar",
+        "-proc:none",
+        "-g",
+        "--release",
+        "25",
+        "-encoding",
+        "UTF-8"
+      ]
+    },
+    "pilot": {
+      "report_sha256": "5ccf174777a700b301c6a69fd41c28dae4c34b9344a0a037e772fea1b31ba108",
+      "binary_sha256": "213d7bc4d0e4fa77f783314c5950d22bae02d7dc36421b8809358f34a3691795",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "DwarvenDispatchProbe.java": "7bc503d5758dd142549bdd930a9e5acba43fd11e9e7b60d840eefcbb2fc4c266",
+        "MethodFixture.java": "c9ec137dab31052f5e67067f26c9b5f17928bc894fb04743c128b85f3735c567",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2149-dwarven/pilot-candidate",
+        "start_utc": "2026-12-31T13:27:50+00:00",
+        "end_utc": "2026-12-31T13:27:54+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "aab3650e07478f73451b1ca20e5054a2edaad8437afd775ed27327f60a702350",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2149-dwarven/pilot-candidate/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2149-dwarven/pilot-candidate",
+        "start_utc": "2026-12-31T13:27:54+00:00",
+        "end_utc": "2026-12-31T13:27:56+00:00",
+        "exit": 1,
+        "expected_exit": 0,
+        "log_sha256": "e2dd95c1279b54dee59639f144a331a79ab1469647932c2a83e11bb657b7730c",
+        "argfile_sha256": "7983a1a935e358da1e4b09075a9ff644322e1335a6f67c264cce801b2b64a110",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2149-dwarven/pilot-candidate/java.args"
+        ]
+      },
+      "observations": [
+        "Exception in thread \"main\" java.lang.VerifyError: Expecting a stack map frame",
+        "    DwarvenDispatchProbe$Host$Subject.aC()V @288: nop"
+      ]
+    },
+    "framed_diagnostic": {
+      "report_sha256": "f967d26f429529c31d115dfb7d116ebe3f594585cb02db9b009ca91d1fa31c1e",
+      "binary_sha256": "213d7bc4d0e4fa77f783314c5950d22bae02d7dc36421b8809358f34a3691795",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "DwarvenDispatchProbe.java": "af4ba43186b22093b615179950951ec0aadd7355e1f59b9d7e0cd68d4f184295",
+        "MethodFixture.java": "c9ec137dab31052f5e67067f26c9b5f17928bc894fb04743c128b85f3735c567",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2149-dwarven/framed-candidate",
+        "start_utc": "2026-12-31T13:29:00+00:00",
+        "end_utc": "2026-12-31T13:29:03+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "12312ba3e67636e89315c9f9e9e868169379e2b6aafb7b2ebc3beae8a51fb486",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2149-dwarven/framed-candidate/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2149-dwarven/framed-candidate",
+        "start_utc": "2026-12-31T13:29:03+00:00",
+        "end_utc": "2026-12-31T13:29:05+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "b654ba38b73d3316f270bc78155c90ab441368bad8881c6bfc4dde46526659a8",
+        "argfile_sha256": "871b1970d6be8700045e7b84b0113f532032761eae4064dc0bce0c2c9f4295dc",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2149-dwarven/framed-candidate/java.args"
+        ]
+      },
+      "observations": [
+        "Verifier frames copied=1",
+        "state22 Result[error=, route=1/[0], replaced=true, requests=1, interacted=0, item=false, ready=false, reset=false, flag=false, lock=true, waiting=true, work=true, previous=false, pending=false, after=-1, last=122,77,58, blacklist=[], steps=[tick-guard, client, halt, state, state, state, state, state, state, state, restock=1, task, nearby, current, option=0, point=0, option=0, point=0, occupied=0, titanium?Long2500, titanium.reset, current, alternatives, option=0, point=0, rank=0, option=1, point=1, rank=1, current,",
+        "Verifier frames copied=0",
+        "state22 Result[error=, route=1/[0], replaced=true, requests=1, interacted=0, item=false, ready=false, reset=false, flag=false, lock=true, waiting=true, work=true, previous=false, pending=false, after=-1, last=122,77,58, blacklist=[], steps=[tick-guard, client, halt, state, state, state, state, state, state, state, restock=1, task, nearby, current, option=0, point=0, option=0, point=0, occupied=0, titanium?Long2500, titanium.reset, current, alternatives, option=0, point=0, rank=0, option=1, point=1, rank=1, current,"
+      ]
+    },
+    "draft": {
+      "report_sha256": "286725df87fdb9fe4a87fa5c8568ef735174f113d3efa82f2f032a8560fafa3f",
+      "binary_sha256": "213d7bc4d0e4fa77f783314c5950d22bae02d7dc36421b8809358f34a3691795",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "DwarvenDispatchProbe.java": "9257c127623dafa561efe661a0a083df5bb4a17653508984d23e42e0862ad364",
+        "MethodFixture.java": "c9ec137dab31052f5e67067f26c9b5f17928bc894fb04743c128b85f3735c567",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2149-dwarven/matrix-candidate",
+        "start_utc": "2026-12-31T13:30:43+00:00",
+        "end_utc": "2026-12-31T13:30:46+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "9d39082305ac530ff5ccfaf64b63b567be7c342714eb2f1f6679825af3465134",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2149-dwarven/matrix-candidate/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2149-dwarven/matrix-candidate",
+        "start_utc": "2026-12-31T13:30:46+00:00",
+        "end_utc": "2026-12-31T13:30:49+00:00",
+        "exit": 1,
+        "expected_exit": 0,
+        "log_sha256": "b27562948a8e0b6cdcd64aa85cf3726653f7f9b42200bb9e06628be63322ba98",
+        "argfile_sha256": "d91418c327eed1602a696cac9143d8e249e152e5c1ccae8a6f2128aeeeea4127",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2149-dwarven/matrix-candidate/java.args"
+        ]
+      },
+      "observations": [
+        "Verifier frames copied=1",
+        "Verifier frames copied=0",
+        "first arrival-keys state=22 ms=850/2200 blocked=0 ignored=0 expected=0/[1] observed=0/[1] problem= requests=0/1",
+        "Trace[cases=20286, sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf, waiting=949, ranked=2090, swapped=2623, requests=8406, contacts=9, warnings=36, propagated=514, masks=144] differences=192 invalidPlayerCasts=0 byGroup={arrival-keys=192} groups={absent=256, alias=1, arrival=1240, arrival-keys=1920, baseline=7, better=1, busy=1, early=1, emissary=512, events=240, failure=514, hazard=3, holdout=1024, identity=1, inventory=1024, known=1, mask=144, mining=3072, movement=1536, occupied=4096, ret"
+      ]
+    },
+    "note": "The first draft needed fully qualified enum names. An initial test lift was VOID due to a missing StackMap frame at a dead NOP at 288 after GOTO 289. The final loader adds a copy of the existing frame at 289 for this one NOP. No instructions, targets or handlers are removed, JVM verification stays enabled. Diagnostic output alone was not a PASS. A first paired candidate reset visibility erroneously on NaN height in 192 cases. The final >= 2.5 test preserves dcmpl behavior."
+  },
+  "acceptance": {
+    "production_instrumentation": false,
+    "original_methods": true,
+    "public_gradle": true,
+    "scope": "Both isolated loaders execute aC()V with their own mapping tables, 49 states, 31 zones and pending options. The fixture supplies entities, visible blocks, timers, option scores, task settings and route results. It observes actions without performing them. No physical movement, combat or contact with a remote player.",
+    "normal_user": null,
+    "client": null,
+    "server": null,
+    "screenshots": null
+  }
+}

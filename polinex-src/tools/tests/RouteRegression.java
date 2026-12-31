@@ -21,6 +21,7 @@ public final class RouteRegression {
     private static final String REPATH = "7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9";
     private static final String GHOST_PREFETCH = "54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853";
     private static final String GHOST_TARGET = "3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f";
+    private static final String DWARVEN_DISPATCH = "bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -164,6 +165,12 @@ public final class RouteRegression {
         boolean ghostTarget = ghostTargets.cases() == 18302 && ghostTargets.valid() == 3444 && ghostTargets.accepted() == 643
                 && ghostTargets.held() == 329 && ghostTargets.routed() == 2530 && ghostTargets.faults() == 998
                 && ghostTargets.alternate() == 6342 && GHOST_TARGET.equals(ghostTargets.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var dwarven = DwarvenDispatchProbe.compare(archive, null);
+        OUTPUT.println("DwarvenDispatch cases=" + dwarven.cases() + " sha256=" + dwarven.sha256());
+        boolean dwarvenDispatch = dwarven.cases() == 20286 && dwarven.waiting() == 949 && dwarven.ranked() == 2090
+                && dwarven.swapped() == 2623 && dwarven.requests() == 8406 && dwarven.contacts() == 9
+                && dwarven.warnings() == 36 && dwarven.propagated() == 514 && dwarven.masks() == 144
+                && DWARVEN_DISPATCH.equals(dwarven.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
