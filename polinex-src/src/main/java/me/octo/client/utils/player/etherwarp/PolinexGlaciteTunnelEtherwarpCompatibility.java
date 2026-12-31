@@ -1,6 +1,5 @@
 package me.octo.client.utils.player.etherwarp;
 
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.util.Set;
 import java.util.stream.Stream;
 
@@ -71,12 +70,7 @@ public final class PolinexGlaciteTunnelEtherwarpCompatibility {
       LOGGED_CALLERS = java.util.concurrent.ConcurrentHashMap.newKeySet();
    }
 
-   public static void $jnicLoader() {
-      JNICLoader.init();
-   }
-
    static {
-      $jnicLoader();
       $jnicClinit();
    }
 }

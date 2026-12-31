@@ -2,7 +2,6 @@ package me.octo.client.utils;
 
 import com.google.gson.JsonObject;
 import kotlin.Unit;
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ScheduledExecutorService;
@@ -265,8 +264,7 @@ public class IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIl
    }
 
    static {
-      JNICLoader.init();
-      $jnicLoader();
+      // All business methods for this class are managed. Keep the original field initialization order.
       $jnicClinit();
    }
 
@@ -750,9 +748,5 @@ public class IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIl
         IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = new java.util.concurrent.CopyOnWriteArrayList<>();
         IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII = false;
         llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = 0L;
-    }
-
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicLoader() {
     }
 }

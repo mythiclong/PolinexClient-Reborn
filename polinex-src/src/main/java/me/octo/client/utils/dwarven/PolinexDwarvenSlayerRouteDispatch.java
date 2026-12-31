@@ -1,6 +1,5 @@
 package me.octo.client.utils.dwarven;
 
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.lang.reflect.Method;
 
 public final class PolinexDwarvenSlayerRouteDispatch {
@@ -56,13 +55,5 @@ public final class PolinexDwarvenSlayerRouteDispatch {
       }
 
       return null;
-   }
-
-   public static void $jnicLoader() {
-      JNICLoader.init();
-   }
-
-   static {
-      $jnicLoader();
    }
 }

@@ -1,6 +1,5 @@
 package me.octo.client.utils.dwarven;
 
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
@@ -353,18 +352,10 @@ public final class PolinexDwarvenRouteRecovery {
    }
 
    static {
-      $jnicLoader();
       $jnicClinit();
    }
 
    private record Access(Object pathfinder, Method resolve, Method offset) {
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
-      }
    }
 
    private static final class ForgeWarpState {
@@ -389,14 +380,6 @@ public final class PolinexDwarvenRouteRecovery {
          this.arrivedAt = 0L;
          this.postForgeStartedAt = 0L;
       }
-
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
-      }
    }
 
    private static final class PlayerSnapshot {
@@ -414,14 +397,6 @@ public final class PolinexDwarvenRouteRecovery {
       public String toString() {
          return "(" + formatDistance(this.x) + "," + formatDistance(this.y) + "," + formatDistance(this.z) + ")";
       }
-
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
-      }
    }
 
    private static final class State {
@@ -436,24 +411,12 @@ public final class PolinexDwarvenRouteRecovery {
          this.retries = 0;
          this.lastLogTick = 0;
       }
-
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
-      }
    }
 
    static void $jnicClinit() {
       STATES = new java.util.WeakHashMap<>();
       LAST_RESOLVER_LOG = new java.util.WeakHashMap<>();
       FORGE_WARP_STATE = new ForgeWarpState();
-   }
-
-   public static void $jnicLoader() {
-      JNICLoader.init();
    }
 
    private static PolinexDwarvenRouteRecovery.State lambda$onMissing$0(Object var0) {

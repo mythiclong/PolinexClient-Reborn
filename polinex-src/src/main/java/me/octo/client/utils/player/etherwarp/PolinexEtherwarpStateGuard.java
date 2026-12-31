@@ -1,6 +1,5 @@
 package me.octo.client.utils.player.etherwarp;
 
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.lang.reflect.Field;
 import java.util.Map;
 
@@ -254,12 +253,7 @@ public final class PolinexEtherwarpStateGuard {
       ACCESS = new java.util.WeakHashMap<>();
    }
 
-   public static void $jnicLoader() {
-      JNICLoader.init();
-   }
-
    static {
-      $jnicLoader();
       $jnicClinit();
    }
 
@@ -274,13 +268,6 @@ public final class PolinexEtherwarpStateGuard {
       Field retries,
       Field failure
    ) {
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
-      }
    }
 
    private static final class State {

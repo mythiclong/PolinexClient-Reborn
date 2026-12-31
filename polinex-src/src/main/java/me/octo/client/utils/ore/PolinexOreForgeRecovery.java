@@ -1,6 +1,5 @@
 package me.octo.client.utils.ore;
 
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
@@ -252,7 +251,6 @@ public final class PolinexOreForgeRecovery {
    }
 
    static {
-      $jnicLoader();
       $jnicClinit();
    }
 
@@ -281,14 +279,6 @@ public final class PolinexOreForgeRecovery {
             : "unavailable";
          return "state=" + this.routeState + ", index=" + this.index + "/" + this.routeSize + ", pos=" + position;
       }
-
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
-      }
    }
 
    private static final class State {
@@ -311,9 +301,5 @@ public final class PolinexOreForgeRecovery {
 
    static void $jnicClinit() {
       STATES = java.util.Collections.synchronizedMap(new java.util.WeakHashMap<>());
-   }
-
-   public static void $jnicLoader() {
-      JNICLoader.init();
    }
 }

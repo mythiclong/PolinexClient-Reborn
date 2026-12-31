@@ -119,7 +119,8 @@ def gridTests = tasks.register('compileGridChecks', JavaCompile) {
            file('../.analysis/evidence/restore/ore/WalkLookaheadProbe.java'),
            file('../.analysis/evidence/restore/ore/WalkTickProbe.java'),
            file('../.analysis/evidence/restore/ore/SnowRouteProbe.java'),
-           file('tools/tests/GridRegression.java'), file('tools/tests/RouteRegression.java'))
+           file('tools/tests/GridRegression.java'), file('tools/tests/RouteRegression.java'),
+           file('tools/tests/ManagedRouteInit.java'))
     classpath = configurations.compileClasspath
     destinationDirectory = layout.buildDirectory.dir('classes/java/gridChecks')
     options.release = 25
@@ -153,4 +154,14 @@ def checkOcclusion = tasks.register('occlusionRegression') {
         }
     }
 }
-tasks.named('check') { dependsOn(checkGrid,checkRoute,checkOcclusion) }
+// Deliberately run with only the built archive and fixtures on the classpath.
+def checkInit = tasks.register('managedInitRegression', JavaExec) { task ->
+    group = 'verification'
+    dependsOn(mod, gridTests)
+    javaLauncher.set(launcher)
+    classpath = files(gridTests.flatMap { it.destinationDirectory }, mod.flatMap { it.archiveFile })
+    mainClass.set('ManagedRouteInit')
+    jvmArgs('-Xmx192m', '-XX:-UsePerfData', '-Djava.awt.headless=true')
+    doFirst { workingDir(task.temporaryDir) }
+}
+tasks.named('check') { dependsOn(checkGrid,checkRoute,checkOcclusion,checkInit) }

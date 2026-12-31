@@ -1,6 +1,5 @@
 package me.octo.client.utils.commission;
 
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.lang.reflect.Field;
 
 public final class PolinexDwarvenClaimPriorityGuard {
@@ -72,13 +71,5 @@ public final class PolinexDwarvenClaimPriorityGuard {
          lastLogNanos = var1;
          System.out.println("[PNX Royal Pigeon] " + var0);
       }
-   }
-
-   public static void $jnicLoader() {
-      JNICLoader.init();
-   }
-
-   static {
-      $jnicLoader();
    }
 }

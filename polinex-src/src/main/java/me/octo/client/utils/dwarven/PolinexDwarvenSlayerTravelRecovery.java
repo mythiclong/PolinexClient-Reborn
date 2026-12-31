@@ -1,6 +1,5 @@
 package me.octo.client.utils.dwarven;
 
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
@@ -440,7 +439,6 @@ public final class PolinexDwarvenSlayerTravelRecovery {
    }
 
    static {
-      $jnicLoader();
       $jnicClinit();
    }
 
@@ -478,14 +476,6 @@ public final class PolinexDwarvenSlayerTravelRecovery {
       @Override
       public String toString() {
          return "(" + oneDecimal(this.x) + "," + oneDecimal(this.y) + "," + oneDecimal(this.z) + ")";
-      }
-
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
       }
    }
 
@@ -533,14 +523,6 @@ public final class PolinexDwarvenSlayerTravelRecovery {
          this.cachedResolved = null;
          this.lastLoggedTarget = null;
       }
-
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
-      }
    }
 
    static void $jnicClinit() {
@@ -570,9 +552,5 @@ public final class PolinexDwarvenSlayerTravelRecovery {
          {-104, 144, 139, 1}
       });
       STATE = new State();
-   }
-
-   public static void $jnicLoader() {
-      JNICLoader.init();
    }
 }

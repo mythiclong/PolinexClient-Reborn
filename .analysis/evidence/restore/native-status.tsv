@@ -1,13 +1,13 @@
 owner	name	descriptor	reference	reference_flags	rebuilt	rebuilt_flags	reference_caller_sites	rebuilt_caller_sites	rebuilt_outgoing_sites	rebuilt_code_sha256
-me/octo/client/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$drawCanvasContent$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$drawCanvasContent$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/IIlIlllllIIlIllllIlIlIIIllIlIIlIlllIIllIIIIIlIIIIlIIIIlIlIlIlIllIlllllIIIllIIlllllIll$drawRoutePreviewInline$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/IIlIlllllIIlIllllIlIlIIIllIlIIlIlllIIllIIIIIlIIIIlIIIIlIlIlIlIllIlllllIIIllIIlllllIll$drawRoutePreviewInline$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	$jnicClinit	()V	native	4360	absent		1	0	0	
-me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	$jnicLoader	()V	native	4361	absent		1	0	0	
+me/octo/client/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$drawCanvasContent$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$drawCanvasContent$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/IIlIIlIIIIIIlIIIllllIIIIIllIIlIIIllIIIlIIllIIIlIllIllIllIlIlIIlIlIlIIIlIIllIIIIIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/IIlIlllllIIlIllllIlIlIIIllIlIIlIlllIIllIIIIIlIIIIlIIIIlIlIlIlIllIlllllIIIllIIlllllIll$drawRoutePreviewInline$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/IIlIlllllIIlIllllIlIlIIIllIlIIlIlllIIllIIIIIlIIIIlIIIIlIlIlIlIllIlllllIIIllIIlllllIll$drawRoutePreviewInline$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	$jnicClinit	()V	native	4360	absent		1	0	0	""
+me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	$jnicLoader	()V	native	4361	absent		1	0	0	""
 me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	a	()Ljava/util/List;	native	273	code	17	2	2	1	d32cbfc5390e3d25637f3fbb32fca7abd7ccdbd6f38bbd79aa718a81300d342a
-me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	a	(II)Ljava/lang/String;	native	266	absent		0	0	0	
+me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	a	(II)Ljava/lang/String;	native	266	absent		0	0	0	""
 me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	a	(Lcom/google/gson/JsonObject;)Lme/octo/client/lIIllIIIIlIIlIIllIIlIllIIllIllIlIIlllIllIIIlIIllIlIIllIIlIIIlllIllIlIlIllIIlllIlIlllI;	native	274	code	18	0	0	5	d322e5f9023d0906c94d7ab92d0f51bb7688c191eb4ef816842dd466a35b85bd
 me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	a	(Ljava/lang/Exception;)Ljava/lang/Exception;	native	266	code	10	0	0	0	f99858239d4e38fd12a7d76d1d7ffce3bd311a43bc78a96befa18329790f7b28
 me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	a	(Ljava/lang/String;)Z	native	273	code	17	2	2	2	ec3c44823f7c95b7e997b8b02407111fb78d1857bad7a49b75b08dcc6bccd24d
@@ -22,62 +22,62 @@ me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIll
 me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	d	(Ljava/lang/String;)Lme/octo/client/lIIIllllllllIIIlIIIIllIIIIlllllIlIIIllIIIIlIIIlIIIllIIlllIlIllIlllIIIlIllllIIllIlIlII;	native	273	code	17	2	2	0	146cb1bd5c639e50589db67598e4a3f423eb736f7911d3b8329f72e0f5cd5fac
 me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	e	(Ljava/lang/String;)Z	native	273	code	17	1	1	0	42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e
 me/octo/client/IIllIIIllllllIIllIIIlIllIllIIlIIlIlllIlllIIIIllIIlIIIIllIlIllIIlllIllllIllIIlllIlIlII	f	(Ljava/lang/String;)Ljava/util/List;	native	274	code	18	0	0	14	e7e1df197fd1348d60ca9713fee32f83e28390586f17ac17d71d3e6cf741e572
-me/octo/client/IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/IlIIIIIIllIlllllIlIIIllIIlIIllIllIIIlIlIllIlllIlIIlIIllllllIIIlIlIIIIIIlIlIlllIlllIII$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/IlIIIIIIllIlllllIlIIIllIIlIIllIllIIIlIlIllIlllIlIIlIIllllllIIIlIlIIIIIIlIlIlllIlllIII$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	c	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/IlIIIIIIllIlllllIlIIIllIIlIIllIllIIIlIlIllIlllIlIIlIIllllllIIIlIlIIIIIIlIlIlllIlllIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/IlIIIIIIllIlllllIlIIIllIIlIIllIllIIIlIlIllIlllIlIIlIIllllllIIIlIlIIIIIIlIlIlllIlllIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	c	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/IlIlllllIIIIlIlIIlIIIIllllIlIIlllllIIlIIIlIlllIIIllllllIIIlIlIIIlIlIIllIlIIlIllllIlII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/IllIIIlIllIIlIllIlllIIllllIIlllIllIIIlIIlIlIllIIllIlllIIIIlIllIllIIIlIIIIIlllIlIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/IllIIlllIllIllIIlIlllIIIIIIIlIlIIIlIlIlIIllIlIllIllllllIlIlIlIllIIllIlIIIllllIlIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	
+me/octo/client/IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/IIlllllIIlllIllIIlllIIIlIllIIllllIIIlIIlIIIIIlIIIlIlllllIIlIIIllllIIIIlIIIIlIIlIlllIl$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/IlIIIIIIllIlllllIlIIIllIIlIIllIllIIIlIlIllIlllIlIIlIIllllllIIIlIlIIIIIIlIlIlllIlllIII$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/IlIIIIIIllIlllllIlIIIllIIlIIllIllIIIlIlIllIlllIlIIlIIllllllIIIlIlIIIIIIlIlIlllIlllIII$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	c	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/IlIIIIIIllIlllllIlIIIllIIlIIllIllIIIlIlIllIlllIlIIlIIllllllIIIlIlIIIIIIlIlIlllIlllIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/IlIIIIIIllIlllllIlIIIllIIlIIllIllIIIlIlIllIlllIlIIlIIllllllIIIlIlIIIIIIlIlIlllIlllIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	c	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/IlIIlllllllIlIIlIlIlIlIIIllIllIIIIllllIIlIIIIIlIlIIIIIllIlIlllIIllIIIlIIlllIlIIlIIllI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/IlIlllllIIIIlIlIIlIIIIllllIlIIlllllIIlIIIlIlllIIIllllllIIIlIlIIIlIlIIllIlIIlIllllIlII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/IllIIIlIllIIlIllIlllIIllllIIlllIllIIIlIIlIlIllIIllIlllIIIIlIllIllIIIlIIIIIlllIlIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/IllIIlllIllIllIIlIlllIIIIIIIlIlIIIlIlIlIIllIlIllIllllllIlIlIlIllIIllIlIIIllllIlIllIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/IlllIllIllllIIIllIIIIlIlIllIlIlllIlllIlIIllIIlllIllIIIIlllIlIlIIIllllIIIlIIIlIIIIllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	""
 me/octo/client/Polinex	$jnicClinit	()V	native	4360,4361	code	8	1	1	2	155e75fb8f5a2ec7834e53db5839c8635b7239df80eed7b6c5c85a395efd09d3
-me/octo/client/Polinex	$jnicLoader	()V	native	4361,4361	absent		1	0	0	
+me/octo/client/Polinex	$jnicLoader	()V	native	4361,4361	absent		1	0	0	""
 me/octo/client/Polinex	a	()V	native	274	code	18	0	0	3	c562c2e7e17cf5af80acdfcc0dff85144e3b4b7da0af05036e9a20a8ef23734e
-me/octo/client/Polinex	a	(II)Ljava/lang/String;	native	266	native	266	0	0	0	
+me/octo/client/Polinex	a	(II)Ljava/lang/String;	native	266	native	266	0	0	0	""
 me/octo/client/Polinex	a	(Ljava/lang/Exception;)Ljava/lang/Exception;	native	266	code	10	0	0	0	f99858239d4e38fd12a7d76d1d7ffce3bd311a43bc78a96befa18329790f7b28
 me/octo/client/Polinex	a	(Ljava/lang/String;)Lnet/minecraft/resources/Identifier;	native	281	code	25	0	1	1	33fcae7bd73ff28b376794466920e7947327026dd925e9976624e8355d243a89
-me/octo/client/Polinex	a	(Ljava/lang/String;Ljava/lang/String;)V	native	274	native	274	0	0	0	
+me/octo/client/Polinex	a	(Ljava/lang/String;Ljava/lang/String;)V	native	274	native	274	0	0	0	""
 me/octo/client/Polinex	a	(Ljava/util/List;)V	native	281	code	25	0	0	1	b06e49322fcca5fbe9784e6e7e268c155ad8c6b6ddd56034c32ab7c7e474101a
 me/octo/client/Polinex	a	(Lme/octo/client/events/impl/IIIIIIIlllIIllIlllIlllIIlIIIIllIllIlllIlIIllllllIlIIlIIlllIllIllIIlIIlIlIllIlllllIIlI;)V	native	273	code	17	0	0	26	0729623d4f0786208f937e6be2a831275872fb6321f603e130e655451c31f04f
 me/octo/client/Polinex	a	(Lme/octo/client/events/impl/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI;)V	native	273	code	17	0	0	3	0e442487b6a76e90868bc770db744179287240ad409dff2681401821c0b110b4
 me/octo/client/Polinex	a	(Lme/octo/client/events/impl/IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll;)V	native	273	code	17	0	0	1	4f07dd852d17d5481357f95f0762e752fbfbc14f4f6f38f591edb306335bc38c
 me/octo/client/Polinex	a	(Lnet/fabricmc/fabric/api/client/rendering/v1/PictureInPictureRendererRegistry$Context;)Lnet/minecraft/client/gui/render/pip/PictureInPictureRenderer;	native	282	code	26	0	1	4	7596f0b10f42404c5fb80ec6c18857605e6a0a81a93376a95d532ec99d318acf
-me/octo/client/Polinex	b	()V	native	274	native	274	0	0	0	
+me/octo/client/Polinex	b	()V	native	274	native	274	0	0	0	""
 me/octo/client/Polinex	b	(Ljava/lang/String;)Ljava/lang/String;	native	281	code	25	0	0	1	faf24c59818e1e50e1212c6129e8e98aa14ceb245b539b59c97d8696b7a16de4
-me/octo/client/Polinex	b	(Ljava/lang/String;Ljava/lang/String;)V	native	274	native	274	0	0	0	
+me/octo/client/Polinex	b	(Ljava/lang/String;Ljava/lang/String;)V	native	274	native	274	0	0	0	""
 me/octo/client/Polinex	b	(Ljava/util/List;)V	native	4377	code	25	1	1	0	44ec28a5cc56e3747f7d42208a80b243bfa939b71b82f145eff0360ea835d9c8
 me/octo/client/Polinex	c	()V	native	274	code	18	0	1	2	4ad7bc516dd1975a42ceaa4acbb6e8014567a8a32ad3ddb0df7df86ee1e19dfe
-me/octo/client/Polinex	c	(Ljava/lang/String;Ljava/lang/String;)V	native	282	native	282	0	0	0	
+me/octo/client/Polinex	c	(Ljava/lang/String;Ljava/lang/String;)V	native	282	native	282	0	0	0	""
 me/octo/client/Polinex	d	()V	native	274	code	18	0	1	11	e0a7860802dacd35cf49d82fcd0d5a45d4cefe8aa8f8307117907ba65de73a1b
 me/octo/client/Polinex	e	()V	native	274	code	18	0	1	2	5558cb430d0a3e453a6598fac3df92c40b88177345b910caab949f8a6b5bffb3
 me/octo/client/Polinex	f	()V	native	274	code	18	0	1	3	4897a654812561ab4ab38fe4387454b1da5b51f5891b15c31dc7134098807048
-me/octo/client/Polinex	g	()V	native	274	native	274	0	0	0	
-me/octo/client/Polinex	h	()Lkotlin/Unit;	native	282	native	282	0	0	0	
+me/octo/client/Polinex	g	()V	native	274	native	274	0	0	0	""
+me/octo/client/Polinex	h	()Lkotlin/Unit;	native	282	native	282	0	0	0	""
 me/octo/client/Polinex	i	()Ljava/util/List;	native	281	code	25	0	0	1	232320560b37b3d09e3cff3378c475bd016e41f174f3ee7827a31b307f42d2fb
 me/octo/client/Polinex	j	()Ljava/util/List;	native	4377	code	25	1	1	0	1735ce186ec0fdb8bc5e32aa675736f8f329ac506a612e4ccf49a26163c27793
 me/octo/client/Polinex	onInitialize	()V	native	257	code	1	0	0	12	8e47da7f1733fdc4654a9dfd89993ffc8e04ffd9aa5a9c86d5ec75d8e11c564b
-me/octo/client/lIllIIIllIllllllIIIIIlIIIIIlIllIIlllIllIIllIlIIIIIIIlIlllIlIIIllIIlIlIIIIIIlIlIIlIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/lIllIIIllIllllllIIIIIlIIIIIlIllIIlllIllIIllIlIIIIIIIlIlllIlIIIllIIlIlIIIIIIlIlIIlIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/llIIlIIIIllIlllIllllIllIlIIllIlIIllIIIlIlIIllIIlIIIIlllIIIIlllIlllIlIlIIlIIIIlIIIIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/lllIlIlllIIIlIIIllllIlIIlIIlllIIlIllllllIlllllIIIIIIlIlllllIIlIlIIIIllllIlllllllIIlII	c	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/lllIlIlllIIIlIIIllllIlIIlIIlllIIlIllllllIlllllIIIIIIlIlllllIIlIlIIIIllllIlllllllIIlII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/lllIlIlllIIIlIIIllllIlIIlIIlllIIlIllllllIlllllIIIIIIlIlllllIIlIlIIIIllllIlllllllIIlII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/lllIlIlllIIIlIIIllllIlIIlIIlllIIlIllllllIlllllIIIIIIlIlllllIIlIlIIIIllllIlllllllIIlII$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/lllIlIlllIIIlIIIllllIlIIlIIlllIIlIllllllIlllllIIIIIIlIlllllIIlIlIIIIllllIlllllllIIlII$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/lllIlllllllllIIlIllIIIIlIIlIlIIIllllIlIlllIlIIIlIlIIIIIIlllIllllIIIllIllIlIlIllIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/lllIlllllllllIIlIllIIIIlIIlIlIIIllllIlIlllIlIIIlIlIIIIIIlllIllllIIIllIllIlIlIllIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
+me/octo/client/lIllIIIllIllllllIIIIIlIIIIIlIllIIlllIllIIllIlIIIIIIIlIlllIlIIIllIIlIlIIIIIIlIlIIlIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/lIllIIIllIllllllIIIIIlIIIIIlIllIIlllIllIIllIlIIIIIIIlIlllIlIIIllIIlIlIIIIIIlIlIIlIIlI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/llIIlIIIIllIlllIllllIllIlIIllIlIIllIIIlIlIIllIIlIIIIlllIIIIlllIlllIlIlIIlIIIIlIIIIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/lllIlIIlIllIIIIIlIIlIlIIIIIlIIlIIIlllllIIllIlIlIIIllIIlIIlIlIlIlIlllIIIIllIlIlIIlIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/lllIlIlllIIIlIIIllllIlIIlIIlllIIlIllllllIlllllIIIIIIlIlllllIIlIlIIIIllllIlllllllIIlII	c	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/lllIlIlllIIIlIIIllllIlIIlIIlllIIlIllllllIlllllIIIIIIlIlllllIIlIlIIIIllllIlllllllIIlII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/lllIlIlllIIIlIIIllllIlIIlIIlllIIlIllllllIlllllIIIIIIlIlllllIIlIlIIIIllllIlllllllIIlII$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/lllIlIlllIIIlIIIllllIlIIlIIlllIIlIllllllIlllllIIIIIIlIlllllIIlIlIIIIllllIlllllllIIlII$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/lllIlIlllIIIlIIIllllIlIIlIIlllIIlIllllllIlllllIIIIIIlIlllllIIlIlIIIIllllIlllllllIIlII$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/lllIlllllllllIIlIllIIIIlIIlIlIIIllllIlIlllIlIIIlIlIIIIIIlllIllllIIIllIllIlIlIllIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/lllIlllllllllIIlIllIIIIlIIlIlIIIllllIlIlllIlIIIlIlIIIIIIlllIllllIIIllIllIlIlIllIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	$jnicClinit	()V	native	4360	code	8	1	1	9	dea38ffed761ff40debd9b93fb58adf33c944fc2d387acd9429691626c438e6b
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	$jnicLoader	()V	native	4361	code	10	1	1	0	149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	a	()Ljava/lang/String;	native	273	code	17	0	0	0	175d7611e15ddf94bc7b3a3d9cab3d8862f9215ade20028a78378158b9b8d0a7
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	a	(I)V	native	273	code	17	1	1	7	1129abe5313200d4af69486d661f47819b3b8204f86a08a6dda28e7474fe4ff0
-me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	a	(II)Ljava/lang/String;	native	266	native	266	0	0	0	
+me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	a	(II)Ljava/lang/String;	native	266	native	266	0	0	0	""
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	a	(Lcom/google/gson/JsonArray;)Ljava/util/List;	native	274	code	18	0	0	13	b5f81f5c26185af81ddc657d21c98ea76dd352b118b30bf8978ad433ee164fde
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	a	(Lcom/google/gson/JsonObject;)Ljava/util/Map;	native	274	code	18	0	0	8	ac52471c0183867cd835410ac39e2262c3671626312e34a11393ce44cb2b3ede
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	a	(Ljava/lang/Exception;)Ljava/lang/Exception;	native	266	code	10	0	0	0	f99858239d4e38fd12a7d76d1d7ffce3bd311a43bc78a96befa18329790f7b28
@@ -90,7 +90,7 @@ me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIl
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	b	(Lcom/google/gson/JsonArray;)Ljava/util/List;	native	274	code	18	0	0	11	819ddedf830cf5be9ea34d9c7784397ec747925db326bdee53672e91ad26d06a
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	b	(Lcom/google/gson/JsonObject;)Ljava/util/List;	native	274	code	18	0	0	15	7240a299f2e4756dae49246306e8dfcc4a3520dbeeb8aca210088f8c8a42f862
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	b	(Ljava/lang/String;)Ljava/util/List;	native	273	code	17	2	3	4	1ca1fa7642bb15fddd869a9b57edb21409778d4c8486514ae66efda3b1a1b4c1
-me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	b	(Ljava/lang/String;Ljava/lang/String;)Lkotlin/Unit;	native	282	native	282	0	1	0	
+me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	b	(Ljava/lang/String;Ljava/lang/String;)Lkotlin/Unit;	native	282	native	282	0	1	0	""
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	b	(Lme/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;	native	4361	code	9	0	0	1	a46193db9f989b86b1fdf8d7f43b540ec507bcb65f266f0a9bf6bcd8189d8ca4
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	c	()Ljava/util/List;	native	273	code	17	1	1	1	f5a81a4d88ddfe287c8fbf70cd5988984ac5de19a1ccf9a0f463d68aa8a6ea14
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	c	(Lcom/google/gson/JsonArray;)Ljava/util/List;	native	274	code	18	0	0	18	d7887251835735d902acb970dd8f9f9c486613888a4b1c0d0a5e7678017b4303
@@ -104,28 +104,28 @@ me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIl
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	e	(Lme/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI;Ljava/lang/String;ILjava/lang/Object;)Z	native	4361	code	9	0	0	1	9b264778d3f971161267092ae461e339d6be4ed34af5b1db3de066cbe7ce47cb
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	f	()V	native	274	code	18	0	3	4	145211284cfe864e613696ec80b465a4ab9280b34892a48f76daf8b3ae7631f9
 me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	f	(Ljava/lang/String;)V	native	274	code	18	0	5	9	531d5ed8cc7840e891b8499e765bcb6ceffe9eae9799da2ced464786df55338f
-me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	g	()Lkotlin/Unit;	native	282	native	282	0	1	0	
-me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	g	(Ljava/lang/String;)Lkotlin/Unit;	native	282	native	282	0	1	0	
-me/octo/client/utils/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/utils/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<init>	()V	code	0	absent		1	0	0	
-me/octo/client/utils/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/utils/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	lambda$new$0	(Lcom/sun/jna/NativeLibrary;Ljava/lang/reflect/Method;)Ljava/lang/String;	code	4106	absent		1	0	0	
+me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	g	()Lkotlin/Unit;	native	282	native	282	0	1	0	""
+me/octo/client/llllIllllllIllllIlIlllllllIllIIlIlllIIIlllllllIlIIIlIIIlIIIIllIIllllIlIlIIIllIIlIIIlI	g	(Ljava/lang/String;)Lkotlin/Unit;	native	282	native	282	0	1	0	""
+me/octo/client/utils/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/utils/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<init>	()V	code	0	absent		1	0	0	""
+me/octo/client/utils/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/utils/IIIlIIIIIlIIlIIIIlllIlIlllIllllIlIIlIlIIlIlllIIlIIlIllIIIllIllIIlIIIIIIllIIIlllIIlIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	lambda$new$0	(Lcom/sun/jna/NativeLibrary;Ljava/lang/reflect/Method;)Ljava/lang/String;	code	4106	absent		1	0	0	""
 me/octo/client/utils/IIIlIlIIlIIIlIIIIIllIIllIIllllIIIIIIIIIlIIIlIIlIlIllIIIIIIIllllIlIlllIIlIlIlIIlIlIlIl	$jnicLoader	()V	native	4361	code	10	1	1	0	149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d
-me/octo/client/utils/IIIlIlIIlIIIlIIIIIllIIllIIllllIIIIIIIIIlIIIlIIlIlIllIIIIIIIllllIlIlllIIlIlIlIIlIlIlIl	a	()V	native	265	native	265	0	1	0	
-me/octo/client/utils/IIIlIlIIlIIIlIIIIIllIIllIIllllIIIIIIIIIlIIIlIIlIlIllIIIIIIIllllIlIlllIIlIlIlIIlIlIlIl	lambda$a$0	()V	native	4362	native	266	0	0	0	
+me/octo/client/utils/IIIlIlIIlIIIlIIIIIllIIllIIllllIIIIIIIIIlIIIlIIlIlIllIIIIIIIllllIlIlllIIlIlIlIIlIlIlIl	a	()V	native	265	native	265	0	1	0	""
+me/octo/client/utils/IIIlIlIIlIIIlIIIIIllIIllIIllllIIIIIIIIIlIIIlIIlIlIllIIIIIIIllllIlIlllIIlIlIlIIlIlIlIl	lambda$a$0	()V	native	4362	native	266	0	0	0	""
 me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	$jnicClinit	()V	native	4360	code	10	1	1	0	149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d
 me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	$jnicLoader	()V	native	4361	code	10	1	1	0	149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d
-me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	a	()Ljava/net/http/HttpClient;	native	273	native	273	0	0	0	
-me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	a	(II)Ljava/lang/String;	native	266	native	266	0	0	0	
+me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	a	()Ljava/net/http/HttpClient;	native	273	native	273	0	0	0	""
+me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	a	(II)Ljava/lang/String;	native	266	native	266	0	0	0	""
 me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	a	(Ljava/lang/Exception;)Ljava/lang/Exception;	native	266	code	10	0	0	0	f99858239d4e38fd12a7d76d1d7ffce3bd311a43bc78a96befa18329790f7b28
-me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	a	(Ljava/lang/String;)Ljava/net/http/HttpRequest$Builder;	native	273	native	273	0	0	0	
-me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	a	(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;	native	273	native	273	0	0	0	
-me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	b	(Ljava/lang/String;)Ljava/lang/String;	native	273	native	273	0	0	0	
-me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	c	(Ljava/lang/String;)[B	native	273	native	273	0	0	0	
-me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	d	(Ljava/lang/String;)Ljava/io/InputStream;	native	273	native	273	0	0	0	
-me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	e	(Ljava/lang/String;)Z	native	273	native	273	0	0	0	
+me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	a	(Ljava/lang/String;)Ljava/net/http/HttpRequest$Builder;	native	273	native	273	0	0	0	""
+me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	a	(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;	native	273	native	273	0	0	0	""
+me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	b	(Ljava/lang/String;)Ljava/lang/String;	native	273	native	273	0	0	0	""
+me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	c	(Ljava/lang/String;)[B	native	273	native	273	0	0	0	""
+me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	d	(Ljava/lang/String;)Ljava/io/InputStream;	native	273	native	273	0	0	0	""
+me/octo/client/utils/IIlIlIIIllIlllIlIIIIIIIIIIIIlIlIIlIIllllIllllIllllIIllIllIlIIllllllIllIlllIllIIIlIllI	e	(Ljava/lang/String;)Z	native	273	native	273	0	0	0	""
 me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI	$jnicClinit	()V	native	4360	code	10	1	1	57	a1b5c53af7d6640571fc797b642462fc79d9b20a81b4ee725be550d6779d3367
-me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI	$jnicLoader	()V	native	4361	code	10	1	1	0	149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d
+me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI	$jnicLoader	()V	native	4361	absent		1	0	0	""
 me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI	a	()V	native	265	code	9	0	1	5	738abace6276a0c5683d8ee90ee7541bd6c9222e86e302c453872e31b20ab717
 me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI	a	(II)Ljava/lang/String;	native	266	code	10	0	0	6	1859b1073789afef5d4f2e9e2d98ab23a53c132bc0fcba3a7abbf72b30ab0f68
 me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI	a	(Lcom/google/gson/JsonObject;)V	native	265	code	9	0	1	61	fcb4049aeaf61035399910a96c5c16870e6ccd80edecf0b7b1e952e1cc1f4761
@@ -147,7 +147,7 @@ me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIl
 me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI	lambda$init$0	(Ljava/lang/Runnable;)Ljava/lang/Thread;	native	4362	code	10	0	1	2	6a61353cb430593dbf997837f6bd25615b7a0c86b0a0a26b2f04d544d0073bdb
 me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI	lambda$init$1	(Lcom/google/gson/JsonObject;)Lkotlin/Unit;	native	4362	code	10	0	1	5	0a9fece54e940202d07155a4672787be02ee51120d6d86c5e5e7e987976e5985
 me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII	$jnicClinit	()V	native	4360	code	8	1	1	4	01578756571358c8df5fa9109523fe434e45ab07336c281563a21a5a06611072
-me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII	$jnicLoader	()V	native	4361	code	10	1	1	0	149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d
+me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII	$jnicLoader	()V	native	4361	absent		1	0	0	""
 me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII	a	()V	native	265	code	9	0	1	2	ca89083a55aff16408b3c1f293b31c68e5c440a8166de59caceb81a5b1199395
 me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII	a	(II)Ljava/lang/String;	native	266	code	10	0	0	6	7934a15e8339b9087889637b8eda0b2533c078f1615ac1d036be4d6a39d34f08
 me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII	a	(Ljava/io/File;)Ljava/lang/String;	native	266	code	10	0	2	16	40ac230f3974ea4de532ea46591cf696a6a5a880936fb4b691c127075eb244bc
@@ -156,14 +156,15 @@ me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllll
 me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII	a	(Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;Ljava/lang/String;)Ljava/lang/String;	native	266	code	10	0	1	1	73e40e814ff7272e1b735faea0e40f8009d2c8a4abd92a228bdb0575518d8e75
 me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII	b	(Lme/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;Ljava/lang/String;)Ljava/lang/String;	native	265	code	9	0	2	2	f28fe5c9377d7875553722875d8535e109eb9245f6dc15fd0cae5d4f0d99c6a7
 me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII	lambda$init$0	()Lkotlin/Unit;	native	4362	code	10	0	1	6	6d3320c04469ba047a2ec60974ac6e1a2ba6f2cf6c3642c86daa602a92516f63
-me/octo/client/utils/commission/PolinexDwarvenClaimPriorityGuard	$jnicLoader	()V	native	4361	code	9	1	1	1	e90283776a2b409339579cabd27e2d73906f9b4b0163dfa6881eff60266760f7
+me/octo/client/utils/commission/PolinexDwarvenClaimPriorityGuard	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/commission/PolinexDwarvenClaimPriorityGuard	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/commission/PolinexDwarvenClaimPriorityGuard	begin	()Z	native	265	code	9	2	2	3	27340a1ac2c76d8afaca3febdcbf37fa74aca539777a4ed69b4d40c94e5f1025
 me/octo/client/utils/commission/PolinexDwarvenClaimPriorityGuard	clear	()V	native	265	code	9	0	2	0	b5d7e84fdd09b4ea9098c09b11494d50687555192543043861c4c91c0072b198
 me/octo/client/utils/commission/PolinexDwarvenClaimPriorityGuard	log	(Ljava/lang/String;)V	native	266	code	10	0	2	3	6f1c860d23b7ac1d4a1524226a11e0edab907a658e6231eece9064fd1ce1c002
 me/octo/client/utils/commission/PolinexDwarvenClaimPriorityGuard	readField	(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;	native	266	code	10	0	2	5	1b93eefc66e09e63b04a74b6f0edf40c316edd63c9cc0563f025e6f979ead543
 me/octo/client/utils/commission/PolinexDwarvenClaimPriorityGuard	shouldForceClaimState	()Z	native	265	code	9	1	1	10	04b6b14257da84e92004d7f35750ed8a3ea3d337516bfcd7c2b5dfe071c4514f
 me/octo/client/utils/commission/PolinexRoyalPigeonRecovery	$jnicClinit	()V	native	4360	code	8	1	1	0	46fca029e2eb11b37bd07e295ad128ca37d5a8f826763b8b78216b517a92f8d1
-me/octo/client/utils/commission/PolinexRoyalPigeonRecovery	$jnicLoader	()V	native	4361	code	9	1	1	1	223e6f385953ceb6882cbe039a77091a6b2d4de2cb51e6a62b17022343867a04
+me/octo/client/utils/commission/PolinexRoyalPigeonRecovery	$jnicLoader	()V	native	4361	absent		1	0	0	""
 me/octo/client/utils/commission/PolinexRoyalPigeonRecovery	ensureRoyalPigeonHotbar	()Z	native	265	code	9	2	4	40	4ab177a6a068f44582d8b28c48752f0f2307d9abe13daa6bff22c4554aa3e8aa
 me/octo/client/utils/commission/PolinexRoyalPigeonRecovery	findIntMethod	(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Method;	native	266	code	10	0	2	3	f2d95fc5bba46a452f23b4bf2a95c840add0359f4c74f7485d31bb9fcc2169f1
 me/octo/client/utils/commission/PolinexRoyalPigeonRecovery	findInventoryClick	(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/reflect/Method;	native	266	code	10	0	1	12	e38082151d2e7d6380e09707aad4ac771f0cfec184917e2bbbad1d8d0b47c629
@@ -177,7 +178,7 @@ me/octo/client/utils/commission/PolinexRoyalPigeonRecovery	isRoyalPigeon	(Ljava/
 me/octo/client/utils/commission/PolinexRoyalPigeonRecovery	log	(Ljava/lang/String;)V	native	266	code	10	0	7	3	112937d19f39621fe6dda743a7672393242b6fcd88573c9d5103ddf47f298a4e
 me/octo/client/utils/commission/PolinexRoyalPigeonRecovery	stripFormatting	(Ljava/lang/String;)Ljava/lang/String;	native	266	code	10	0	1	6	c677497b7ffabe13dba5da18bb474011f121821d5aaa341826c0311970856e98
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery	$jnicClinit	()V	native	4360	code	8	1	1	3	049c282f7e8f581a98ca7e63e88fbd5470dac78eaf40a46c450852285037fd71
-me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery	$jnicLoader	()V	native	4361	code	9	1	1	1	f448aa0409b568160a9d070e9f72f4b07eedd575e4b0515709a35b8935dec6e4
+me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery	$jnicLoader	()V	native	4361	absent		1	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery	access	(Ljava/lang/Class;)Lme/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$Access;	native	266	code	10	0	1	16	b8c06ef1aeca9c0783b1a09edefa5ea18ac561e47522b1c6d01d9e1bb52c42f9
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery	advanceReachedStages	(Lme/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot;)V	native	266	code	10	0	1	3	54a25142e93d3fe4cde69847224cae9d39219d0fb36842b16a9998003a328519
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery	chooseInitialStage	(Lme/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$RouteDefinition;Lme/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot;)I	native	266	code	10	0	1	1	37c2ebe2848bbda240c0c4ca3885db5c13cfe85a09d3f412c0e9665dd0085c04
@@ -217,20 +218,24 @@ me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery	sameBlock	(Lme/o
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery	searchNearby	(Lme/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$Access;Ljava/lang/Object;ZLme/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot;)Ljava/lang/Object;	native	266	code	10	0	1	7	09ed65ce01d2c3b7365f3f25035dd309302fef5ed81e3a4176eb5b37de0738a1
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery	updateMovementProgress	(Lme/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot;)V	native	266	code	10	0	1	3	3c268cbcf859b4eb73507942f51618c4204e0c68521b3859c29c677f13c61ef8
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery	updateStateForRouteAndTeleport	(Lme/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$RouteDefinition;Lme/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot;)V	native	266	code	10	0	1	8	dcfaac52413e452a38df37da58d723413a353f317bb89da6d2ad49522ec581c3
-me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess	$jnicLoader	()V	native	4361	code	9	1	1	1	b58b85b405d5c4f6b959c1616e85d9143b1016b48a10c511f153cd54501106a4
+me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess	blocksMotion	(III)Z	native	258	code	2	0	3	9	be174d6988d0b4b6542cf4acc74c7831feadd7b81923fb70d07ff4f26376863b
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess	create	(Ljava/lang/Object;Ljava/lang/Class;)Lme/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess;	native	264	code	8	0	1	24	f7d7a6e2c4d5c0ae683010b72c078856799abfde9424d36a60c2d37498b20725
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess	currentLevel	()Ljava/lang/Object;	native	256	code	0	0	1	1	7bf2ab2a2069c436e9d650035902e8ec8482291bdccd28ef5ab3106e79a16153
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess	isLoaded	(III)Z	native	258	code	2	0	1	6	2136395d1547a29b5f143ae05a3e8f10c86142bd5073dac64ab771f94bbe37fe
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess	isStandableFloor	(IIILjava/util/Map;)Z	native	256	code	0	0	1	11	75ddba909b6653d04f88811308d5f2449499174b850f7bbb0ed727731dbc8882
-me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlanContext	$jnicLoader	()V	native	4361	code	9	1	1	1	6923cd268a087a09228ce0c4ddca18ef139d125cf07399b49a62b55b438104a2
+me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlanContext	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlanContext	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlanContext	isStandable	(III)Z	native	256	code	0	0	3	1	959f82a2ac6ca1db94067f506fb3518f25941a14ff0e34a92e7609eb77b3fe24
-me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot	$jnicLoader	()V	native	4361	code	9	1	1	1	8e76626a954727276d70a638a91a54eef69eedadc02b50b409f8db880f7574ca
+me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot	toString	()Ljava/lang/String;	native	257	code	1	0	0	3	a1996e3e3ccf27f4b8a1da60fc85d85cc643a7a334a9304ed49c12274e455f2a
-me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$State	$jnicLoader	()V	native	4361	code	9	1	1	1	a66cecf5f08b3438376bc85fb30487cb374769b54684774530a7a599d7f7df4b
+me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$State	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$State	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$State	clear	()V	native	256	code	0	0	1	0	b6d532bb314755562d22c678a1bf9b224bfd739a754406cc462cceb676bca4d9
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	$jnicClinit	()V	native	4360	code	8	1	1	3	c1e491288d5ce1e1124c9a54aa41991d74d694b6498691f91cef66cea7306c7d
-me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	$jnicLoader	()V	native	4361	code	9	1	1	1	cf0b0544b6072700120d2b0a62be37a4547f8a4555d370a0a51d286432407682
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	$jnicLoader	()V	native	4361	absent		1	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	consumePostForgeRestart	(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/lang/Object;Lme/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$State;)Z	native	266	code	10	0	1	17	cd4df0bde9f12be4ad9283273f6d362fb074e40c312ba8c1714fa8a3b95304b5
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	distanceFromPlayer	(Ljava/lang/Object;)D	native	266	code	10	0	1	12	af8895633ea0f48df6c2a399f8c8892d8aac27797fe37792885fb502a78665b1
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	formatDistance	(D)Ljava/lang/String;	native	266	code	10	0	7	2	bf4c46fab345e74f15b01bbe4d54e18fb2a282d5ca0ce54cf32dd9390873273c
@@ -238,7 +243,7 @@ me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	handleDistantAnchor	(Lj
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	invokeNoArg	(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;	native	266	code	10	0	7	1	2831cf3eb1205cf8c9d7902b4aca0fa939068794bdeece47d650f227bb26902b
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	invokeNoArgStrict	(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;	native	266	code	10	0	3	6	b38b37eb8872bb96a0fd3578538ec6074d89503a71be9f341765994b43d7679e
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	isAtForge	(Lme/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$PlayerSnapshot;)Z	native	266	code	10	0	2	2	8c3a70d99d869723d428d5e85e7787b0301c5736794ded4f6aa00e8cd44489cb
-me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	lambda$onMissing$0	(Ljava/lang/Object;)Lme/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$State;	native	4362	code	10	0	1	1	b18b8ccce5cf5bd0bc21c65442f2eae2134047e7da09ca5fe405dc987aa822ee
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	lambda$onMissing$0	(Ljava/lang/Object;)Lme/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$State;	native	4362	code	10	0	1	1	bc34d8c9d5cdd0fddadae7ade21e013dde1bc88a233bd2b1c0d60e5d104afd72
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	log	(Ljava/lang/String;)V	native	266	code	10	0	17	1	4bc3109a81ab6f45943e3e51c4c1f44b8375c0fd5e64f709128b761471ed2906
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	logThrottled	(Ljava/lang/Object;Ljava/lang/String;)V	native	266	code	10	0	7	6	221d9041f562f80d35c4e9796aea740fb7c4d2e6cecbf2829311f9497a3ba494
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	number	(Ljava/lang/Object;)D	native	266	code	10	0	4	1	c74cb84f90980ae378fa01ff525308a968a11e917b1081185cfb45aa8ab39df6
@@ -249,25 +254,30 @@ me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	playerSnapshot	()Lme/oc
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	resolveNearby	(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;	native	265	code	9	1	1	17	5abae5fbaadf73c07478db2f2bc9fad418ae2190220bb917459a6053012e8111
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	rootMessage	(Ljava/lang/Throwable;)Ljava/lang/String;	native	266	code	10	0	5	6	23eed9ca09da19b9fd3b0bd3d7f2d11d46b31189381162eb6e389f9522c15e63
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery	sendForgeWarp	()Z	native	266	code	10	0	2	6	7c3950503cfe88fab684725371bac5ecad9098306fcf68aedfd2846249bcfb61
-me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	$jnicLoader	()V	native	4361	code	9	1	1	1	00799524beaa6f4524e52151c307560be21b72a61564e6013475593e1634b648
-me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	equals	(Ljava/lang/Object;)Z	native	273	code	17	0	0	0	97ad922a19f80424de0608d12982b1c26c88aa8f3aedf69dc4b2caf521271da5
-me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	hashCode	()I	native	273	code	17	0	0	0	b481be85f4722c6243da347deba9bc4ea4dd005f7a1375ee085023f82973ce69
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	<clinit>	()V	code	9	absent		0	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	equals	(Ljava/lang/Object;)Z	native	273	code	17	0	0	0	6daae11bb1ea8e37a250a2cf036d49b0bdb1a9162623c12c410c2bc5083c8476
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	hashCode	()I	native	273	code	17	0	0	0	f0d481c241e4ff2422618b3a56cfcbef6d045e623b44605335898c280efd160e
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	offset	()Ljava/lang/reflect/Method;	native	257	code	1	0	0	0	81c401d3b165002f08397c47f28abed78c3b534f9c49837b7bc8614c63222be8
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	pathfinder	()Ljava/lang/Object;	native	257	code	1	0	0	0	668501b084f2dc96265ceb4e39579391868136fffaeab12c3f93e3c91daee2e4
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	resolve	()Ljava/lang/reflect/Method;	native	257	code	1	0	0	0	d0cf9f922ab010f8c80625ee6685ff3cb0a085a2217bde1a5d580997c5014bcb
-me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	toString	()Ljava/lang/String;	native	273	code	17	0	0	0	3691da76a9f092c90985f16380d7f9a0d69bb6dade6e2598dfd544b76b7d5882
-me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$ForgeWarpState	$jnicLoader	()V	native	4361	code	9	1	1	1	8437ea6ac47486decf4cb95522350e89881dfec066c05edfe610ee8b50627625
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access	toString	()Ljava/lang/String;	native	273	code	17	0	0	0	d9cdb46458f44df6d0fda6cc048daa106c6997d9f5322751f07c068dc10509e1
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$ForgeWarpState	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$ForgeWarpState	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$ForgeWarpState	reset	(Ljava/lang/String;)V	native	256	code	0	0	3	0	90a2b5c783cd3bed11e5669bc27547a32c2a79019ab8882c6319215908f22535
-me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$PlayerSnapshot	$jnicLoader	()V	native	4361	code	9	1	1	1	8e76626a954727276d70a638a91a54eef69eedadc02b50b409f8db880f7574ca
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$PlayerSnapshot	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$PlayerSnapshot	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$PlayerSnapshot	toString	()Ljava/lang/String;	native	257	code	1	0	0	3	a1996e3e3ccf27f4b8a1da60fc85d85cc643a7a334a9304ed49c12274e455f2a
-me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$State	$jnicLoader	()V	native	4361	code	9	1	1	1	467b2be6243bb49ab3a9084159ab736f8659c919c6eb64b84bee81715b6fee2e
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$State	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$State	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$State	reset	(Ljava/lang/Object;)V	native	256	code	0	0	6	0	b986ac544d4cb788191ba6ca948fc3650b7e0685d84934239125b25a29015bbf
-me/octo/client/utils/dwarven/PolinexDwarvenSlayerRouteDispatch	$jnicLoader	()V	native	4361	code	9	1	1	1	e1f7142b0f3afc57e4321bde844b6e846251b8890907c4a37f37f442331da8e3
+me/octo/client/utils/dwarven/PolinexDwarvenSlayerRouteDispatch	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenSlayerRouteDispatch	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerRouteDispatch	ensureAccess	(Ljava/lang/Class;)V	native	266	code	10	0	1	7	deaa6e48bd94be1fe12341a635676501538947d26871c9510a2e662a0ebc72ad
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerRouteDispatch	findNoArg	(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Method;	native	266	code	10	0	3	2	b922659ee477a1d4a35af0ba54939e84da8f7ea6f4ce0d6daa66e4e711beab80
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerRouteDispatch	isGoblinTarget	(Ljava/lang/Object;)Z	native	265	code	9	0	1	8	1a5ec7a288dbc927b8bc5ac4b543dc2f67f84d2dfb9639815ff06bb190bdf303
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery	$jnicClinit	()V	native	4360	code	8	1	1	3	38192fb1e05fadc0035a2dfbdb8d2f30b277e083c96958b3bb60b1aebd68fc53
-me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery	$jnicLoader	()V	native	4361	code	9	1	1	1	e96d6f56b9ad4ed2a87a3742e658a1c2982e36f4d6d2637ee4e2d387bd105c74
+me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery	$jnicLoader	()V	native	4361	absent		1	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery	access	(Ljava/lang/Class;)Lme/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$Access;	native	266	code	10	0	1	16	eddc45664d52afec6a5e69b368ee8ef0d1ab889fb350648d410ab86b381934fc
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery	advanceReachedStages	(Lme/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot;)V	native	266	code	10	0	1	3	c9a4d4a5ef283864e236055b3c49c420e0eba1f1f5c61d0d63cf1c2028222bef
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery	chooseInitialStage	(Lme/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$RouteDefinition;Lme/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot;)I	native	266	code	10	0	1	1	3c4e2a30a4f2354d9f46de81280014b78d0d4e31ff51400c6bc0252b9b3fc2b6
@@ -293,42 +303,44 @@ me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery	sameBlock	(Lme/o
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery	searchNearby	(Lme/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$Access;Ljava/lang/Object;ZLme/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot;)Ljava/lang/Object;	native	266	code	10	0	1	7	694f0ec3da8d10bce08c2a11b75b2590805979546f6ac8dcacb75e18d7c97fa4
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery	updateMovementProgress	(Lme/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot;)V	native	266	code	10	0	1	3	8eda6e3846a7cf9ab9992c86cb50dc38811e65b8035e3b9dce089c10caad00a0
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery	updateStateForRouteAndTeleport	(Lme/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$RouteDefinition;Lme/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot;)V	native	266	code	10	0	1	7	ac0d9d60a0bc674ef38d8dbe0c474f4122e13baae73f66f413197b65c298b8ea
-me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot	$jnicLoader	()V	native	4361	code	9	1	1	1	8e76626a954727276d70a638a91a54eef69eedadc02b50b409f8db880f7574ca
+me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot	toString	()Ljava/lang/String;	native	257	code	1	0	0	3	a1996e3e3ccf27f4b8a1da60fc85d85cc643a7a334a9304ed49c12274e455f2a
-me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$State	$jnicLoader	()V	native	4361	code	9	1	1	1	ccc0e3fcc799f42b7ecbbf3f3575bec7b807cadabd52962a6504b5ed82e4c537
+me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$State	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$State	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$State	clear	()V	native	256	code	0	0	1	0	269b8c9b7a0c8a978f4594fa94630624a27a0daa8af9db40420752a8ae3e66e3
 me/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl	$jnicClinit	()V	native	4360	code	10	1	1	0	149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d
 me/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl	$jnicLoader	()V	native	4361	code	10	1	1	0	149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d
-me/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl	a	(II)Ljava/lang/String;	native	266	native	266	0	0	0	
-me/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl	a	(Ljava/io/File;Ljava/lang/String;Ljava/lang/String;)Lme/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;	native	274	native	274	0	0	0	
-me/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl	a	(Ljava/io/File;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lme/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;	native	281	native	281	0	0	0	
+me/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl	a	(II)Ljava/lang/String;	native	266	native	266	0	0	0	""
+me/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl	a	(Ljava/io/File;Ljava/lang/String;Ljava/lang/String;)Lme/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;	native	274	native	274	0	0	0	""
+me/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl	a	(Ljava/io/File;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lme/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;	native	281	native	281	0	0	0	""
 me/octo/client/utils/lIlIlIllIlllIlIllIIIllIIllIIlIIlIlllIIIlIIlllIIlIlIIllllIIIlIllIIlllIIlIIIIIllIIlIlIl	a	(Ljava/lang/Throwable;)Ljava/lang/Throwable;	native	266	code	10	0	0	0	f99858239d4e38fd12a7d76d1d7ffce3bd311a43bc78a96befa18329790f7b28
 me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	$jnicClinit	()V	native	4360	code	10	1	1	0	149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d
 me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	$jnicLoader	()V	native	4361	code	10	1	1	0	149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d
-me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	a	(II)Ljava/lang/String;	native	266	native	266	0	0	0	
+me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	a	(II)Ljava/lang/String;	native	266	native	266	0	0	0	""
 me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	a	(Ljava/lang/Exception;)Ljava/lang/Exception;	native	266	code	10	0	0	0	f99858239d4e38fd12a7d76d1d7ffce3bd311a43bc78a96befa18329790f7b28
-me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	a	(Ljava/lang/String;)Z	native	281	native	281	0	0	0	
-me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	a	(Ljava/lang/String;Lnet/fabricmc/loader/impl/ModContainerImpl;)Z	native	282	native	282	0	0	0	
-me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	a	(Lkotlin/jvm/functions/Function1;Ljava/lang/Object;)Z	native	282	native	282	0	0	0	
-me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	a	(Lnet/fabricmc/loader/impl/FabricLoaderImpl;Ljava/util/Map;Ljava/lang/String;)Z	native	282	native	282	0	0	0	
-me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	b	(Ljava/lang/String;)Ljava/lang/String;	native	282	native	282	0	0	0	
-me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	c	(Ljava/lang/String;)V	native	282	native	282	0	0	0	
-me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<init>	()V	code	0	absent		0	0	0	
-me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	lambda$new$0	(Lcom/sun/jna/NativeLibrary;Ljava/lang/reflect/Method;)Ljava/lang/String;	code	4106	absent		0	0	0	
-me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	
-me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<init>	()V	code	0	absent		0	0	0	
-me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	lambda$new$0	(Lcom/sun/jna/NativeLibrary;Ljava/lang/reflect/Method;)Ljava/lang/String;	code	4106	absent		0	0	0	
-me/octo/client/utils/llIlllllllllllIlIIlIIIIlllIlllIIlIlllllIllIIIllIIlllIlIIlIlIlIlIIllllllIlllIIIlIlIllI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	
-me/octo/client/utils/net/PolinexNetworkBlocker	$jnicLoader	()V	native	4361	absent		1	0	0	
-me/octo/client/utils/net/PolinexNetworkBlocker	<clinit>	()V	code	9	absent		0	0	0	
+me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	a	(Ljava/lang/String;)Z	native	281	native	281	0	0	0	""
+me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	a	(Ljava/lang/String;Lnet/fabricmc/loader/impl/ModContainerImpl;)Z	native	282	native	282	0	0	0	""
+me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	a	(Lkotlin/jvm/functions/Function1;Ljava/lang/Object;)Z	native	282	native	282	0	0	0	""
+me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	a	(Lnet/fabricmc/loader/impl/FabricLoaderImpl;Ljava/util/Map;Ljava/lang/String;)Z	native	282	native	282	0	0	0	""
+me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	b	(Ljava/lang/String;)Ljava/lang/String;	native	282	native	282	0	0	0	""
+me/octo/client/utils/lIlIllIlllIlllIIllllllIIlIIlIllllIIlIIIIllIlIIIIlIIlIlllllIlIlllIIIlIIIlIlIlIlIllllII	c	(Ljava/lang/String;)V	native	282	native	282	0	0	0	""
+me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<init>	()V	code	0	absent		0	0	0	""
+me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	lambda$new$0	(Lcom/sun/jna/NativeLibrary;Ljava/lang/reflect/Method;)Ljava/lang/String;	code	4106	absent		0	0	0	""
+me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<clinit>	()V	code	8	absent		0	0	0	""
+me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	<init>	()V	code	0	absent		0	0	0	""
+me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/utils/llIIIIlIIlIllIllIllIlIllllIIllIIllIllIIIlIlIIIlIIIIIIIIIIlllIlllIIlIlIIIlIIIlIIIlIIIl$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	lambda$new$0	(Lcom/sun/jna/NativeLibrary;Ljava/lang/reflect/Method;)Ljava/lang/String;	code	4106	absent		0	0	0	""
+me/octo/client/utils/llIlllllllllllIlIIlIIIIlllIlllIIlIlllllIllIIIllIIlllIlIIlIlIlIlIIllllllIlllIIIlIlIllI$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	a	(II)Ljava/lang/String;	code	10	absent		0	0	0	""
+me/octo/client/utils/net/PolinexNetworkBlocker	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/net/PolinexNetworkBlocker	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/net/PolinexNetworkBlocker	isBlocked	(Ljava/lang/String;)Z	native	265	code	9	11	11	2	fead7912c507724286ce2cae4916b361d66cc18e12cd5cba523e8629618fc64b
 me/octo/client/utils/ore/PolinexOreForgeRecovery	$jnicClinit	()V	native	4360	code	8	1	1	2	75a6e617eed2835a45870406d0354ff295203faa85da3dcae3ccff676a2448ec
-me/octo/client/utils/ore/PolinexOreForgeRecovery	$jnicLoader	()V	native	4361	code	9	1	1	1	3935c486fc620a7d339c688fbe72322a10fa9374241cd87c9ddd6ca4143cdd0f
+me/octo/client/utils/ore/PolinexOreForgeRecovery	$jnicLoader	()V	native	4361	absent		1	0	0	""
 me/octo/client/utils/ore/PolinexOreForgeRecovery	afterTick	(Ljava/lang/Object;)V	native	265	code	9	1	1	33	987a00553f0944410150cf1cccb22d9bc553337b59d7eadca074b77c71b49ba2
 me/octo/client/utils/ore/PolinexOreForgeRecovery	asArrayList	(Ljava/lang/Object;)Ljava/util/ArrayList;	native	266	code	10	0	2	2	f67408c5a43ad121fb68bacf9d5e4afc30e28ea2db92733e8bef7eb1412ae1d9
 me/octo/client/utils/ore/PolinexOreForgeRecovery	copySnapshot	(Lme/octo/client/utils/ore/PolinexOreForgeRecovery$State;Lme/octo/client/utils/ore/PolinexOreForgeRecovery$Snapshot;)V	native	266	code	10	0	4	0	eae84ab9baebb5567a6293ba7af55e45ce2f047ee8e392f21c84a2a9ea67110e
@@ -344,10 +356,11 @@ me/octo/client/utils/ore/PolinexOreForgeRecovery	refreshRouteFields	(Ljava/lang/
 me/octo/client/utils/ore/PolinexOreForgeRecovery	safeEquals	(Ljava/lang/Object;Ljava/lang/Object;)Z	native	266	code	10	0	1	1	e7fcc9272ed8c16148ebda8d5ba94f1c70e3f528aea7a6bff09303fe8c5e1cd5
 me/octo/client/utils/ore/PolinexOreForgeRecovery	samePosition	(Lme/octo/client/utils/ore/PolinexOreForgeRecovery$State;Lme/octo/client/utils/ore/PolinexOreForgeRecovery$Snapshot;)Z	native	266	code	10	0	1	0	3cd6caf64c17deb16f2e916f64a2dd0b37fbff7179b855bf9e5a1d66b5f199f4
 me/octo/client/utils/ore/PolinexOreForgeRecovery	snapshot	(Ljava/lang/Object;)Lme/octo/client/utils/ore/PolinexOreForgeRecovery$Snapshot;	native	266	code	10	0	5	15	e685fe1c94314875fbb4bc17c5f9d3e0068ec79ee528b97363b8f719ca85addb
-me/octo/client/utils/ore/PolinexOreForgeRecovery$Snapshot	$jnicLoader	()V	native	4361	code	9	1	1	1	ebc9dec7443794efc97894a98e23a7f596c2e96fb06123103626d2d413f69706
+me/octo/client/utils/ore/PolinexOreForgeRecovery$Snapshot	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/ore/PolinexOreForgeRecovery$Snapshot	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/ore/PolinexOreForgeRecovery$Snapshot	describe	()Ljava/lang/String;	native	256	code	0	0	10	4	dcf477a7e4a81e6b854ef1736b08791364959d4954a18f5c70e32d1382622c3d
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard	$jnicClinit	()V	native	4360	code	8	1	1	2	f5bd66e0409613d2cb2c465cb153f4d9043c64607f0f452a7c0d1f0a095bad66
-me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard	$jnicLoader	()V	native	4361	code	9	1	1	1	203425707f88b84773d2965a255f0750c7861c48feed658e7c46e926145b1f38
+me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard	$jnicLoader	()V	native	4361	absent		1	0	0	""
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard	access	(Ljava/lang/Class;)Lme/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access;	native	266	code	10	0	1	12	87d79b072f6f31ea43b69062044bf46587630366fd354897560c52eb071da1b7
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard	after	(Ljava/lang/Object;Ljava/lang/Object;Z)Z	native	265	code	9	1	1	15	f9b17887a04b44ee761a144de44f7adc2a179589ea7e2c2f201c55440bcd7f52
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard	before	(Ljava/lang/Object;Ljava/lang/Object;)V	native	265	code	9	1	1	26	0f00033481418bf0a86151a35235085f07bd0f60cadc5febbc12a694c7eedd74
@@ -363,21 +376,22 @@ me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard	releaseSharedIn
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard	resetHandler	(Ljava/lang/Object;)V	native	266	code	10	0	3	9	a0825f4428306ec3393a12c1aacf089490c244c75408feab6fdf8af6da6acd16
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard	snapshot	(Ljava/lang/Object;)Ljava/lang/String;	native	266	code	10	0	6	17	8f315d5ee5f8076e9f5121b5f83d4a8e9c88c00297ed6ab3dae972450db49231
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard	writeBoolean	(Ljava/lang/Object;Ljava/lang/String;Z)V	native	266	code	10	0	2	3	d2e0dcf06464df46b3cc2e85186a2bd6015332a5fe302d02ea9501b44a951be5
-me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	$jnicLoader	()V	native	4361	code	9	1	1	1	ddb521bed25fae43ba9fa17daf7907fa205c111bb837a5e997480b5ce3de0d4a
+me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	$jnicLoader	()V	native	4361	absent		1	0	0	""
+me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	<clinit>	()V	code	9	absent		0	0	0	""
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	auxiliaryAim	()Ljava/lang/reflect/Field;	native	257	code	1	0	0	0	5d159aedaf5714f84326c9966981962b7474d34226b625adc14123ec9271eb51
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	cachedAim	()Ljava/lang/reflect/Field;	native	257	code	1	0	0	0	0eec0060b32fcb98482ec72288809eca9f97fb43dc33cd581f87ed7b3ed00525
-me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	equals	(Ljava/lang/Object;)Z	native	273	code	17	0	0	0	198d16cd634498b2357c91bd8a95a726cc310301cea078f4045385c100f35f26
+me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	equals	(Ljava/lang/Object;)Z	native	273	code	17	0	0	0	b166efdd26c885752d7f4c3ab0a4daee1ea1f9d9bc5274223bef4be1379fc25b
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	failure	()Ljava/lang/reflect/Field;	native	257	code	1	0	0	0	e8601800eb43540de362cdc4aa29dbee7b5cd554372a13598386fdb5d27d73f3
-me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	hashCode	()I	native	273	code	17	0	0	0	e27748a48372cb6a53464efa91b1e2514a0834958bc7b2ce7c114d8febcd9fbd
+me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	hashCode	()I	native	273	code	17	0	0	0	8a132ab1860f0696813b0530d78a8c3a3621f6fa86f683fb94dcf16f661a735b
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	lastPlayerPosition	()Ljava/lang/reflect/Field;	native	257	code	1	0	0	0	d0cf9f922ab010f8c80625ee6685ff3cb0a085a2217bde1a5d580997c5014bcb
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	moveStep	()Ljava/lang/reflect/Field;	native	257	code	1	0	0	0	6cba6d2f6e2925f8e14d21afb10699d04d863cd842458a9c097cb81bd8339e3c
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	pendingTeleport	()Ljava/lang/reflect/Field;	native	257	code	1	0	0	0	668501b084f2dc96265ceb4e39579391868136fffaeab12c3f93e3c91daee2e4
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	retries	()Ljava/lang/reflect/Field;	native	257	code	1	0	0	0	b805b19adbf9630ba86303593ac47fadafc3c658e98ceda51257cda42504f784
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	sideStep	()Ljava/lang/reflect/Field;	native	257	code	1	0	0	0	d4cb001bace8bb3a2b0160810962011a36016374bea88040df093a5ff37999c7
 me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	teleportOrigin	()Ljava/lang/reflect/Field;	native	257	code	1	0	0	0	215514a3ba98d8863bce9e3203285417c77ecd99a4bbfb9b8e6245b3f27a5c82
-me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	toString	()Ljava/lang/String;	native	273	code	17	0	0	0	4c1fec7837fe938ce49f91b595cd16a938caa3bd2c0729c1a80368b417dc9c8c
+me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access	toString	()Ljava/lang/String;	native	273	code	17	0	0	0	2570fe33615e39cd98f3a1ea94ecf907ff2a4afe3964a9cc737ace36b6b17743
 me/octo/client/utils/player/etherwarp/PolinexGlaciteTunnelEtherwarpCompatibility	$jnicClinit	()V	native	4360	code	8	1	1	1	4f64f66caab42f856fdfac7b7fc0030855b8e23d7e7ccde906b715effbc15e7f
-me/octo/client/utils/player/etherwarp/PolinexGlaciteTunnelEtherwarpCompatibility	$jnicLoader	()V	native	4361	code	9	1	1	1	1429337916abfa52832ee9383c89cb111a69c023f10ded6090e0bdf790cd937a
+me/octo/client/utils/player/etherwarp/PolinexGlaciteTunnelEtherwarpCompatibility	$jnicLoader	()V	native	4361	absent		1	0	0	""
 me/octo/client/utils/player/etherwarp/PolinexGlaciteTunnelEtherwarpCompatibility	isGlaciteTunnelMacroFrame	(Ljava/lang/String;)Z	native	266	code	10	0	1	3	554f3652ee7eba6308464e43f61d77d97231ff0cf2e4706a735d2f78f1b83d05
 me/octo/client/utils/player/etherwarp/PolinexGlaciteTunnelEtherwarpCompatibility	lambda$shouldUseReferenceSemantics$0	(Ljava/util/stream/Stream;)Ljava/lang/String;	native	4362	code	10	0	1	6	c5ef3c63df20bf6de7c89789c9bbbfea04e8b2f63b305afcf52f62149c322bd1
 me/octo/client/utils/player/etherwarp/PolinexGlaciteTunnelEtherwarpCompatibility	logOnce	(Ljava/lang/String;)V	native	266	code	10	0	2	2	8df3286e7116b934f662f0f911a03ec5d41536bbc469e44917e87a93a3ea3431

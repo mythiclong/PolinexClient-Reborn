@@ -1,7 +1,6 @@
 package me.octo.client.utils;
 
 import com.google.gson.Gson;
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.io.File;
 
 public class IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII {
@@ -175,8 +174,7 @@ public class IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllI
    }
 
    static {
-      JNICLoader.init();
-      $jnicLoader();
+      // All business methods for this class are managed. Keep the original field initialization order.
       $jnicClinit();
    }
 
@@ -271,8 +269,4 @@ public class IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllI
       } while (end < seed.length());
       return slot;
    }
-
-    // PX-FIX JNIC placeholder (Phase 2: Ghidra restore)
-    private static void $jnicLoader() {
-    }
 }

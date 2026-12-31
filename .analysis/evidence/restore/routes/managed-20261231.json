@@ -1,0 +1,1778 @@
+{
+  "id": "r2137-managed-start",
+  "producing_parents": {
+    "priv": "d4b6d49881bcabde4d0e95ed0ae0bd9694d41433",
+    "pub": "44dccda10b2ec8d83a36dac5f80cbded4c489b8c"
+  },
+  "recording_commits": "git log --diff-filter=A -- .analysis/evidence/restore/routes/managed-20261231.json in each repository",
+  "inputs_sha256": {
+    "polinex-src/src/main/java/me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.java": "a70dc8a3b0cd8d173acee56cc7e2a5e36e17716f718f88e285675be6b0b4177d",
+    "polinex-src/src/main/java/me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.java": "0cb65b40996c2f40833389969722d4d30ef32d4916e516c274348c250fea5133",
+    "polinex-src/src/main/java/me/octo/client/utils/commission/PolinexDwarvenClaimPriorityGuard.java": "0596467a61afd572c18a0ee188a1b3030296f66c6d8990117c5dcaa90b3a49e4",
+    "polinex-src/src/main/java/me/octo/client/utils/commission/PolinexRoyalPigeonRecovery.java": "0dfb6d17cc4f1767dbe6f02c318b2b0a635eac64ae1a8a7b527cfc095add5622",
+    "polinex-src/src/main/java/me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery.java": "f7a78dca84afc460c108779caac378af7a531f8d9482bb6f93c139e101f379fe",
+    "polinex-src/src/main/java/me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery.java": "d8687b30a250529c1082eb2c73c84567183f8d769f5c95a5a839ca3f396b5fe5",
+    "polinex-src/src/main/java/me/octo/client/utils/dwarven/PolinexDwarvenSlayerRouteDispatch.java": "1354f37fcd34e53dc273b4dc6537746c5d5bf4b64e5d87aeeb624177aa3c2c1a",
+    "polinex-src/src/main/java/me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery.java": "8ba4d3969bcf0072f210d6f371aa3a5a29d9c6156438a83b14d459bbed0d4844",
+    "polinex-src/src/main/java/me/octo/client/utils/ore/PolinexOreForgeRecovery.java": "04f5c01bc639cf215f3258e9af99835a6b5483b55b068a6c34149305a33f4bf4",
+    "polinex-src/src/main/java/me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard.java": "206b5db7eaad5ae2055ac28e22020dcae70a88f1e2499ea894651bf6ad950926",
+    "polinex-src/src/main/java/me/octo/client/utils/player/etherwarp/PolinexGlaciteTunnelEtherwarpCompatibility.java": "906ba69378e6ebc013591f8c570221c880451364b308c7d11c144c8f5d06bd30",
+    "polinex-src/gradle/from-source.gradle": "243508fd7669cf6b6626926a580f756b9cd65b8985c81cfb7c55e081cdd794ff",
+    "polinex-src/tools/tests/ManagedRouteInit.java": "d873cba506ee24086b536fcbbd70bc3514ea1a77c2c784e132749cb8015c7d64"
+  },
+  "reference": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "screen_capture": null,
+  "scope": "Check replacement of obsolete registration calls for classes with managed code, launch a packaged mod on Fabric and test local terrain via a separate fixture. No production probes or native business payload.",
+  "gate": {
+    "id": "r2137-managed",
+    "edits": {
+      "polinex-src/src/main/java/me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI.java": {
+        "before": "4dc6bbf5099b64758818620de32b2a553c3cec28a5400466219f17713c23f84f",
+        "after": "a70dc8a3b0cd8d173acee56cc7e2a5e36e17716f718f88e285675be6b0b4177d"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII.java": {
+        "before": "00cd9768731da8e2860e61060d7f84e6b22c1084449c56dae4dff440f530087f",
+        "after": "0cb65b40996c2f40833389969722d4d30ef32d4916e516c274348c250fea5133"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/commission/PolinexDwarvenClaimPriorityGuard.java": {
+        "before": "aa6fea85072a24f5d429592efff8f141d5ab69e8cc8b6b0e32c392c52c2b5cc6",
+        "after": "0596467a61afd572c18a0ee188a1b3030296f66c6d8990117c5dcaa90b3a49e4"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/commission/PolinexRoyalPigeonRecovery.java": {
+        "before": "5fc45d1466ac27e94e24ec269035105772efa24605f880d5c9e0cd0ce5d3b896",
+        "after": "0dfb6d17cc4f1767dbe6f02c318b2b0a635eac64ae1a8a7b527cfc095add5622"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery.java": {
+        "before": "9f20d8f356f0445a9d74fe5d10534dcb2eea2aaabc339dfc83116d3ad348bfef",
+        "after": "f7a78dca84afc460c108779caac378af7a531f8d9482bb6f93c139e101f379fe"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery.java": {
+        "before": "9d54ed235bc2001426f19d309e21cdc166be40b2c0bbe8a70f13ea5d0ba5c432",
+        "after": "d8687b30a250529c1082eb2c73c84567183f8d769f5c95a5a839ca3f396b5fe5"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/dwarven/PolinexDwarvenSlayerRouteDispatch.java": {
+        "before": "8a0e92356ff065b50573a4b441283cf1cda6f11e67f6b6c1b249bcd6f858a513",
+        "after": "1354f37fcd34e53dc273b4dc6537746c5d5bf4b64e5d87aeeb624177aa3c2c1a"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery.java": {
+        "before": "7b9d696bcc8c4481601a5b0663f9d88037a550c1486562bf8302305532969ffb",
+        "after": "8ba4d3969bcf0072f210d6f371aa3a5a29d9c6156438a83b14d459bbed0d4844"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/ore/PolinexOreForgeRecovery.java": {
+        "before": "f3b7aa0e554703c4bd0af9caa0bb481cc888c623069d7a0368f2b5997ec80b9a",
+        "after": "04f5c01bc639cf215f3258e9af99835a6b5483b55b068a6c34149305a33f4bf4"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard.java": {
+        "before": "5d32a285865a86ae9ca0073d3a04d0b6ab696228d2f01c71169a659ea9697ddb",
+        "after": "206b5db7eaad5ae2055ac28e22020dcae70a88f1e2499ea894651bf6ad950926"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/player/etherwarp/PolinexGlaciteTunnelEtherwarpCompatibility.java": {
+        "before": "81dc2c3c9041f333f261a700920bcabd47fcb61007f601ae2003366b34f62697",
+        "after": "906ba69378e6ebc013591f8c570221c880451364b308c7d11c144c8f5d06bd30"
+      }
+    },
+    "working_src": {
+      "head": "d4b6d49881bcabde4d0e95ed0ae0bd9694d41433",
+      "source_sha256": "47801fada4e86e5ac815a522a2e101bdda53ba751d206c2268307b516b715a05",
+      "source_files": 1524,
+      "java_files": 1398
+    },
+    "javac": {
+      "command": [
+        "$GIT/bin/bash.EXE",
+        ".analysis/fastjavac.sh"
+      ],
+      "cwd": ".",
+      "start_utc": "2026-12-31T08:52:31+00:00",
+      "end_utc": "2026-12-31T08:53:10+00:00",
+      "exit": 0,
+      "log_sha256": "7fb8d78f9bde7e3daeba878e72f4cc44c2dec9c3709459b71f3aa7562e4b5c2f"
+    },
+    "gradle": {
+      "command": [
+        "$ROOT/polinex-src/gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ],
+      "cwd": "polinex-src",
+      "start_utc": "2026-12-31T08:53:11+00:00",
+      "end_utc": "2026-12-31T08:54:50+00:00",
+      "exit": 0,
+      "log_sha256": "6e0d3ee9eda718023402555753de96521998087bd5dbe73ff41aca0c344ef570",
+      "jar_sha256": "5a9f9c7b8045fed7a400570f35a257e1b41708ef6f0b236a2fbf0ec573bcde0a"
+    },
+    "suite": {
+      "command": [
+        "$PYTHON/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        ".analysis/verify_suite.py",
+        "r2137-managed-gate",
+        "--jobs",
+        "6",
+        "--require-overlap",
+        "6",
+        "--cache-probes"
+      ],
+      "cwd": ".",
+      "start_utc": "2026-12-31T08:52:29+00:00",
+      "end_utc": "2026-12-31T09:01:39+00:00",
+      "exit": 0,
+      "log_sha256": "c34deb713e544da29da68d43a5eae656b0269a50094c253398059b9fdd5c5637"
+    },
+    "suite_record_sha256": "52072f23c878e932ae1d6765738094a3303ee0903cb45385a5d8466652346256",
+    "passed": 667,
+    "failed": 0,
+    "artifact": "5a9f9c7b8045fed7a400570f35a257e1b41708ef6f0b236a2fbf0ec573bcde0a"
+  },
+  "edits_utc": [
+    "2026-12-31T08:52:24+00:00",
+    "2026-12-31T08:52:24+00:00"
+  ],
+  "static": {
+    "input_before": "71e3bcab835c71fe71aca92b1522bd1a25c112edb2d8543468ab81f7d33dc237",
+    "signature": "<clinit>()V -> $jnicLoader()V; sole static caller on both sides. No native declarations remain on these owners. Preserve $jnicClinit()V on the nine stateful owners. The other 14 static initializers only performed registration.",
+    "classes": [
+      {
+        "owner": "me/octo/client/utils/IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI",
+        "retained_managed_initializer": true,
+        "registration_caller_bci": [
+          3,
+          9
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:36:03+00:00",
+          "end_utc": "2026-12-31T08:36:04+00:00",
+          "exit": 0,
+          "log_sha256": "ef9f36380c95e84a69277ed25ef1c6153d98cc06755d86bd61c37e293151ed13"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.IIllIIIlllllIlIIIIlIllllIIlIlllIlIllIlllllllIIIIlIlIIlIllIlIIllllIlllIlIIllIIlIlllIlI"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:36:04+00:00",
+          "end_utc": "2026-12-31T08:36:04+00:00",
+          "exit": 0,
+          "log_sha256": "82123d7c1f616d9625317a4d838e5e23aaeb66de1ea8acca96fb4af356354fb6"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII",
+        "retained_managed_initializer": true,
+        "registration_caller_bci": [
+          3,
+          3
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:36:04+00:00",
+          "end_utc": "2026-12-31T08:36:05+00:00",
+          "exit": 0,
+          "log_sha256": "6ecee64d32dc8caa1b4e0c4ab7d4b826c0374affc328a6887a0a7890c912d33d"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.IIllIlllllIlllIIIlIIllIIlllIllllIllIIIIllIIIIIllIIlIlIlllllIlIIIllIlIllllIIIIlllIIIII"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:36:05+00:00",
+          "end_utc": "2026-12-31T08:36:05+00:00",
+          "exit": 0,
+          "log_sha256": "f535b6788938a57577250448a238e6541d63d7f56943adff9ff19d73192d8cc6"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/ore/PolinexOreForgeRecovery",
+        "retained_managed_initializer": true,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.ore.PolinexOreForgeRecovery"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:45+00:00",
+          "end_utc": "2026-12-31T08:40:46+00:00",
+          "exit": 0,
+          "log_sha256": "9a1ed4ffbdd40654c1f3bf07d8b6423e462fa58fab194492d8733a03fffa9d61"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.ore.PolinexOreForgeRecovery"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:46+00:00",
+          "end_utc": "2026-12-31T08:40:46+00:00",
+          "exit": 0,
+          "log_sha256": "ccb3c8ec1ee75edd78adcaa1e70db0eda96129b2b92c2d5078907cdd8f02a919"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/ore/PolinexOreForgeRecovery$Snapshot",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.ore.PolinexOreForgeRecovery$Snapshot"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:46+00:00",
+          "end_utc": "2026-12-31T08:40:47+00:00",
+          "exit": 0,
+          "log_sha256": "46dab8c6c9f0d4094899fd1c05c8d8bcd0ba7b011288ca2ede44583dcaf390c3"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.ore.PolinexOreForgeRecovery$Snapshot"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:47+00:00",
+          "end_utc": "2026-12-31T08:40:47+00:00",
+          "exit": 0,
+          "log_sha256": "4ad0105d350332412181d5ab51eea858e6e595cc57d6ac64a810296dc914c3fe"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard",
+        "retained_managed_initializer": true,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.player.etherwarp.PolinexEtherwarpStateGuard"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:47+00:00",
+          "end_utc": "2026-12-31T08:40:47+00:00",
+          "exit": 0,
+          "log_sha256": "7306f1484462f1c2dd3e07096a81241e64b6e0494529137b30845ea851ecdf9d"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.player.etherwarp.PolinexEtherwarpStateGuard"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:47+00:00",
+          "end_utc": "2026-12-31T08:40:48+00:00",
+          "exit": 0,
+          "log_sha256": "ae0a2feb3888380d772359d1f6f34c97fb7d671d4300ac9ff05252d98b0fec7c"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/player/etherwarp/PolinexEtherwarpStateGuard$Access",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.player.etherwarp.PolinexEtherwarpStateGuard$Access"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:48+00:00",
+          "end_utc": "2026-12-31T08:40:48+00:00",
+          "exit": 0,
+          "log_sha256": "c4b713f13e349cb8660f887cf0f8a89bd57c983bb253dd3cbe43ef5ce0f83a11"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.player.etherwarp.PolinexEtherwarpStateGuard$Access"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:48+00:00",
+          "end_utc": "2026-12-31T08:40:49+00:00",
+          "exit": 0,
+          "log_sha256": "eaf04404f7f4170be96cb93135f997db0f381e0759d1ae4757588bec0c823d88"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/player/etherwarp/PolinexGlaciteTunnelEtherwarpCompatibility",
+        "retained_managed_initializer": true,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.player.etherwarp.PolinexGlaciteTunnelEtherwarpCompatibility"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:49+00:00",
+          "end_utc": "2026-12-31T08:40:49+00:00",
+          "exit": 0,
+          "log_sha256": "e6856ff9e58de688cc3b12724d2a1236031655a4c57c16949f38ee023603abe9"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.player.etherwarp.PolinexGlaciteTunnelEtherwarpCompatibility"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:49+00:00",
+          "end_utc": "2026-12-31T08:40:49+00:00",
+          "exit": 0,
+          "log_sha256": "cb64e86843eacd445101fefa5ad8cee37bf0ef0d39d5e2a9010eb29bfc3f5f4a"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/commission/PolinexDwarvenClaimPriorityGuard",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.commission.PolinexDwarvenClaimPriorityGuard"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:32+00:00",
+          "end_utc": "2026-12-31T08:40:32+00:00",
+          "exit": 0,
+          "log_sha256": "cf95fd7a1ca6a12d7cd886bd903f0784aaefb1816909d351cac8effaee26fde0"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.commission.PolinexDwarvenClaimPriorityGuard"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:32+00:00",
+          "end_utc": "2026-12-31T08:40:33+00:00",
+          "exit": 0,
+          "log_sha256": "896a7f481fd2fa0d95fa5755beae7b61e9d20c403484793a9e826c21e809093d"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/commission/PolinexRoyalPigeonRecovery",
+        "retained_managed_initializer": true,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.commission.PolinexRoyalPigeonRecovery"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:33+00:00",
+          "end_utc": "2026-12-31T08:40:33+00:00",
+          "exit": 0,
+          "log_sha256": "212b300d704c43414051f58bcf52771bfafe3e751dcfe5418aeceac1086134f9"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.commission.PolinexRoyalPigeonRecovery"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:33+00:00",
+          "end_utc": "2026-12-31T08:40:34+00:00",
+          "exit": 0,
+          "log_sha256": "666fd8b05f517f83f63b6d95fd27e37ec02fd8a5cfb089f6cb337c8da39e5edc"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery",
+        "retained_managed_initializer": true,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenGoblinDirectRecovery"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:34+00:00",
+          "end_utc": "2026-12-31T08:40:34+00:00",
+          "exit": 0,
+          "log_sha256": "8784bb45572130a384c7866302880301e6120cc3cd20ba14d8b90dc8e9c2d9c7"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenGoblinDirectRecovery"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:34+00:00",
+          "end_utc": "2026-12-31T08:40:35+00:00",
+          "exit": 0,
+          "log_sha256": "65ced93fdfabd5a36c0abbc140e4481d9b52f999532c818c965c9014e18fa4b2"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:35+00:00",
+          "end_utc": "2026-12-31T08:40:35+00:00",
+          "exit": 0,
+          "log_sha256": "e369697bfd3fb2dbf977063561f617c749193e48dd9a511e32dbc96c4e43972b"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenGoblinDirectRecovery$LiveWorldAccess"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:35+00:00",
+          "end_utc": "2026-12-31T08:40:35+00:00",
+          "exit": 0,
+          "log_sha256": "1ae6a677381a3d1568b0330b1493dfa283b5d841cb56b6ae2b3501857cdde746"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlanContext",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenGoblinDirectRecovery$PlanContext"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:35+00:00",
+          "end_utc": "2026-12-31T08:40:36+00:00",
+          "exit": 0,
+          "log_sha256": "31db64e82bea64eda395329dc8d8283ea236a07e645bc677eaa7bd7bb4f7fd22"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenGoblinDirectRecovery$PlanContext"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:36+00:00",
+          "end_utc": "2026-12-31T08:40:36+00:00",
+          "exit": 0,
+          "log_sha256": "70e24dbfaf83c215784afa5c043476e0f6496ac21745f5848232ff5b780864c2"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:36+00:00",
+          "end_utc": "2026-12-31T08:40:37+00:00",
+          "exit": 0,
+          "log_sha256": "5df731d98b3e56df9e1dec5dd33714ba5513c9a2acbaf6f70e8efe7b796ec898"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenGoblinDirectRecovery$PlayerSnapshot"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:37+00:00",
+          "end_utc": "2026-12-31T08:40:37+00:00",
+          "exit": 0,
+          "log_sha256": "1f23ead2979b1735d1d27924b0ea8a0d2a8ded7b9791d2cbd1a4d8e037b838d5"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenGoblinDirectRecovery$State",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenGoblinDirectRecovery$State"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:37+00:00",
+          "end_utc": "2026-12-31T08:40:37+00:00",
+          "exit": 0,
+          "log_sha256": "74070dbdd7ca49772bcc48ac063534857c69c3ddd66d81a6236d7a59f25db001"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenGoblinDirectRecovery$State"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:37+00:00",
+          "end_utc": "2026-12-31T08:40:38+00:00",
+          "exit": 0,
+          "log_sha256": "bc97fcf22c06de176dd61175129e740b9c203a543d5644ee7dcd737c472e08bc"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery",
+        "retained_managed_initializer": true,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenRouteRecovery"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:38+00:00",
+          "end_utc": "2026-12-31T08:40:38+00:00",
+          "exit": 0,
+          "log_sha256": "218009f54d722f767930b11f71caff9d6580483eb884aa0fc110c73bbf7c6dab"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenRouteRecovery"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:38+00:00",
+          "end_utc": "2026-12-31T08:40:39+00:00",
+          "exit": 0,
+          "log_sha256": "8ac2135676f84938cceb0477d0f533887eb8110c855cbdb5bce0c59337c55d9d"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$Access",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenRouteRecovery$Access"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:39+00:00",
+          "end_utc": "2026-12-31T08:40:39+00:00",
+          "exit": 0,
+          "log_sha256": "a6fef8f6952d948cf92023f9b0f73c6da2521c848f1c1b83908916154d429e8f"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenRouteRecovery$Access"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:39+00:00",
+          "end_utc": "2026-12-31T08:40:40+00:00",
+          "exit": 0,
+          "log_sha256": "6294310baf2b15bf2f9d77939bc785f08903742f72dc85e4e0eb1a062db8305c"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$ForgeWarpState",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenRouteRecovery$ForgeWarpState"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:40+00:00",
+          "end_utc": "2026-12-31T08:40:40+00:00",
+          "exit": 0,
+          "log_sha256": "28a285e2b149047cd7ca5b070aa8655638b9c12351dca50b682d90c4df3b6fca"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenRouteRecovery$ForgeWarpState"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:40+00:00",
+          "end_utc": "2026-12-31T08:40:40+00:00",
+          "exit": 0,
+          "log_sha256": "43eed84746984676c6695865eae2197a5fa510ccad59c46382614262ab86b1b3"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$PlayerSnapshot",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenRouteRecovery$PlayerSnapshot"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:40+00:00",
+          "end_utc": "2026-12-31T08:40:41+00:00",
+          "exit": 0,
+          "log_sha256": "9c147b9ac3f1ae52d1a6ffffa6fa76720f91acfbd6d07a76bd30bce2bce9a725"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenRouteRecovery$PlayerSnapshot"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:41+00:00",
+          "end_utc": "2026-12-31T08:40:41+00:00",
+          "exit": 0,
+          "log_sha256": "9ec658f9c3b960c088cc3540ab4f1b4c8d5afd94c51861b46f63ff4e65d543bc"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenRouteRecovery$State",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenRouteRecovery$State"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:41+00:00",
+          "end_utc": "2026-12-31T08:40:42+00:00",
+          "exit": 0,
+          "log_sha256": "1930e33f73340340342800da88a9dc106e7e4e0ca8ff4ad52b5d5a7bad36d8a7"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenRouteRecovery$State"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:42+00:00",
+          "end_utc": "2026-12-31T08:40:42+00:00",
+          "exit": 0,
+          "log_sha256": "6de6775c4373f4e877d10c22a8c9c7a4bb9616e3ff111ee29d0bf9fa3586a553"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenSlayerRouteDispatch",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenSlayerRouteDispatch"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:42+00:00",
+          "end_utc": "2026-12-31T08:40:43+00:00",
+          "exit": 0,
+          "log_sha256": "8bceedadb3a6fc157a03c6eb8097554e68b65dccdc2e6f3fbbc72c21caefec6b"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenSlayerRouteDispatch"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:43+00:00",
+          "end_utc": "2026-12-31T08:40:43+00:00",
+          "exit": 0,
+          "log_sha256": "736485740492983429150b2b9a15b2baba2451c6336c0c3f02c96a32a6e7620b"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery",
+        "retained_managed_initializer": true,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenSlayerTravelRecovery"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:43+00:00",
+          "end_utc": "2026-12-31T08:40:43+00:00",
+          "exit": 0,
+          "log_sha256": "898354540f7c536c939311145c6a245a50f0e45c4d020b803df8975212d5eff0"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenSlayerTravelRecovery"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:43+00:00",
+          "end_utc": "2026-12-31T08:40:44+00:00",
+          "exit": 0,
+          "log_sha256": "839022c7799383a265ea8f445356db86b81d8a3f928a5496b6109c2a62d51df0"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:44+00:00",
+          "end_utc": "2026-12-31T08:40:44+00:00",
+          "exit": 0,
+          "log_sha256": "47cbdce84b135df83d42ecd728daf4e265f00c96482d3918ac0ea6437a9f17c9"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenSlayerTravelRecovery$PlayerSnapshot"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:44+00:00",
+          "end_utc": "2026-12-31T08:40:45+00:00",
+          "exit": 0,
+          "log_sha256": "4a47fc545763ce82e3aa10d610553fdc832f1c5879eb795efe7b0cc6e86ccedb"
+        }
+      },
+      {
+        "owner": "me/octo/client/utils/dwarven/PolinexDwarvenSlayerTravelRecovery$State",
+        "retained_managed_initializer": false,
+        "registration_caller_bci": [
+          3,
+          0
+        ],
+        "original_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/.analysis/me-octo-only.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenSlayerTravelRecovery$State"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:45+00:00",
+          "end_utc": "2026-12-31T08:40:45+00:00",
+          "exit": 0,
+          "log_sha256": "5bebebe1c2821b0182c5aaa499ce830b835ed5d70d0b3197a765022bbecb3514"
+        },
+        "previous_dump": {
+          "command": [
+            "$JDK/bin/javap.exe",
+            "-J-Dfile.encoding=UTF-8",
+            "-J-Dstdout.encoding=UTF-8",
+            "-p",
+            "-c",
+            "-s",
+            "-classpath",
+            "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+            "me.octo.client.utils.dwarven.PolinexDwarvenSlayerTravelRecovery$State"
+          ],
+          "cwd": ".",
+          "start_utc": "2026-12-31T08:40:45+00:00",
+          "end_utc": "2026-12-31T08:40:45+00:00",
+          "exit": 0,
+          "log_sha256": "2dee0af0ffc907ee4181fdeccead409ae891321205a53ee45fb9c8245bb4f6db"
+        }
+      }
+    ],
+    "normalized": {
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Xmx256m",
+        "-cp",
+        "$ROOT/.gradle-home/caches/modules-2/files-2.1/org.ow2.asm/asm/9.10.1/ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236/asm-9.10.1.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.10.1/8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b/asm-analysis-9.10.1.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.10.1/4229e4c55fd8e01c23f9fe9884075cc628aacc50/asm-commons-9.10.1.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.10.1/e244332a17564c1d1572449399a842de35881be2/asm-tree-9.10.1.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.10.1/7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15/asm-util-9.10.1.jar",
+        "$ROOT/.analysis/tmp-r2137-managed/CompareBootstrapMethods.java",
+        "$ROOT/.analysis/tmp-r2137-managed/owners.txt",
+        "$ROOT/.analysis/tmp-r2137-managed/baseline.jar",
+        "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+        "$ROOT/.analysis/tmp-r2137-managed/normalized.tsv"
+      ],
+      "cwd": ".analysis/tmp-r2137-managed",
+      "start_utc": "2026-12-31T08:59:38+00:00",
+      "end_utc": "2026-12-31T08:59:41+00:00",
+      "exit": 0,
+      "log_sha256": "bd1c76977fda1c533bad3a2cc31a55a76e5f1d87d8b9ba7d7cfbf8126b218229",
+      "source": "bd57783af516cc65ffc65a7f9503a8af67b7563f9b612c47a64c3ec3ffc6a5ad",
+      "output": "12f2f4a1183d35c62202e1af4039f0097cbbc827a75a9d74336b8e2e11787fdb",
+      "instructions": "ASM SKIP_DEBUG, one new constant pool per method. Exclude <clinit>()V and obsolete $jnicLoader()V only. Compare both reconstructed builds.",
+      "bodies_unchanged": 232,
+      "formerly_native_included": 208,
+      "raw_code_hash_changes": 7
+    },
+    "index": {
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Dstdout.encoding=UTF-8",
+        "-Xmx512m",
+        "$ROOT/polinex-src/tools/RecoveryIndex.java",
+        "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+        "$ROOT/.analysis/tmp-r2137-sync/index"
+      ],
+      "cwd": ".",
+      "start_utc": "2026-12-31T08:55:48+00:00",
+      "end_utc": "2026-12-31T08:55:58+00:00",
+      "exit": 0,
+      "log_sha256": "0597e8b7bacdd929a41f2acac2c5e1d951187c3428bc4e2843428dbc19d22181"
+    },
+    "inventory_before": {
+      "code-absent": 46,
+      "native-absent": 5,
+      "native-code": 304,
+      "native-native": 31
+    },
+    "inventory_after": {
+      "code-absent": 60,
+      "native-absent": 28,
+      "native-code": 281,
+      "native-native": 31
+    },
+    "inventory": "1dbed1d0cb310dc821ee59182fa85d72eb8dd35cc7e709b9b50a62a5807424e3",
+    "pathfinder_entries": "c3e96c452a5ec8d07cda761f06bbe6e5198f5ecdedb690c35e1ed06ee2c8e9ee"
+  },
+  "release": {
+    "archive": {
+      "classes": 2601,
+      "equal_main_class_entries": true,
+      "different": [],
+      "jar": "05e0bdc14569739cac5d793a84ce4e4ae4e737a8c6e4e23b7356478321954494",
+      "vendor": "07979d856121f9cd1d5cf0626f2f60510693fa63b82296830bbcc4f8643cad07",
+      "jnic_payload": false
+    },
+    "builds": [
+      {
+        "command": [
+          "$ROOT/.analysis/q37/polinex-src/gradlew.bat",
+          "-I",
+          "gradle/source.init.gradle",
+          "-PreadableGrid",
+          "build",
+          "--no-build-cache",
+          "--offline",
+          "--max-workers=2",
+          "--no-daemon",
+          "--console=plain",
+          "-Dorg.gradle.jvmargs=-Xmx1500m"
+        ],
+        "cwd": ".analysis/q37/polinex-src",
+        "start_utc": "2026-12-31T08:53:39+00:00",
+        "end_utc": "2026-12-31T08:57:48+00:00",
+        "exit": 0,
+        "log_sha256": "a82aaf23534777172a8521497a5c6b18f976455ef21c0170fdf42f3e820befd9",
+        "before": {
+          "sha256": "45e158d938929cf54bd0c15df9d0f911365df5024edad56a7c8ad72b75e1a8d7",
+          "count": 1491
+        },
+        "after": {
+          "sha256": "45e158d938929cf54bd0c15df9d0f911365df5024edad56a7c8ad72b75e1a8d7",
+          "count": 1491
+        },
+        "jar_sha256": "05e0bdc14569739cac5d793a84ce4e4ae4e737a8c6e4e23b7356478321954494",
+        "excerpts": [
+          "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+          "PolinexDwarvenGoblinDirectRecovery.GOBLIN_ROUTE points=6 hash=299361417",
+          "PolinexDwarvenGoblinDirectRecovery.GLACITE_ROUTE points=13 hash=-1247669638",
+          "PolinexDwarvenSlayerTravelRecovery.GOBLIN_ROUTE points=8 hash=76649093",
+          "PolinexDwarvenSlayerTravelRecovery.GLACITE_ROUTE points=13 hash=-1247669638",
+          "PASS managed route initialization classes=21 routes=4",
+          "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+          "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+          "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+          "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+          "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+          "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+          "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+          "BUILD SUCCESSFUL in 4m 7s"
+        ]
+      },
+      {
+        "command": [
+          "$ROOT/.analysis/q37/polinex-src/gradlew.bat",
+          "-I",
+          "gradle/source.init.gradle",
+          "build",
+          "--no-build-cache",
+          "--rerun-tasks",
+          "--offline",
+          "--max-workers=2",
+          "--no-daemon",
+          "--console=plain",
+          "-Dorg.gradle.jvmargs=-Xmx1500m"
+        ],
+        "cwd": ".analysis/q37/polinex-src",
+        "start_utc": "2026-12-31T09:04:03+00:00",
+        "end_utc": "2026-12-31T09:05:42+00:00",
+        "exit": 0,
+        "log_sha256": "9b74ab3bf966034f7becc915c9a1efc42e46d408dc5c67ccb53c2c0fa59853e0",
+        "before": {
+          "sha256": "45e158d938929cf54bd0c15df9d0f911365df5024edad56a7c8ad72b75e1a8d7",
+          "count": 1491
+        },
+        "after": {
+          "sha256": "45e158d938929cf54bd0c15df9d0f911365df5024edad56a7c8ad72b75e1a8d7",
+          "count": 1491
+        },
+        "jar_sha256": "05e0bdc14569739cac5d793a84ce4e4ae4e737a8c6e4e23b7356478321954494",
+        "excerpts": [
+          "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+          "PolinexDwarvenGoblinDirectRecovery.GOBLIN_ROUTE points=6 hash=299361417",
+          "PolinexDwarvenGoblinDirectRecovery.GLACITE_ROUTE points=13 hash=-1247669638",
+          "PolinexDwarvenSlayerTravelRecovery.GOBLIN_ROUTE points=8 hash=76649093",
+          "PolinexDwarvenSlayerTravelRecovery.GLACITE_ROUTE points=13 hash=-1247669638",
+          "PASS managed route initialization classes=21 routes=4",
+          "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+          "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+          "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+          "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+          "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+          "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+          "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+          "BUILD SUCCESSFUL in 1m 37s"
+        ]
+      }
+    ],
+    "checkout": "Alternate Git index at public parent with listed inputs. Fresh directory, cached dependencies, no local project class directories, no reference JAR."
+  },
+  "direct": {
+    "compilation": {
+      "command": [
+        "$JDK/bin/javac.exe",
+        "-proc:none",
+        "-encoding",
+        "UTF-8",
+        "--release",
+        "25",
+        "-cp",
+        "$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.3.20/ed866de74ad3d49086a27bbd75952cd186479436/kotlin-stdlib-2.3.20.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains/annotations/26.0.2/c7ce3cdeda3d18909368dfe5977332dfad326c6d/annotations-26.0.2.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/com.google.code.gson/gson/2.13.2/48b8230771e573b54ce6e867a9001e75977fe78e/gson-2.13.2.jar",
+        "-d",
+        "$ROOT/.analysis/tmp-r2137-managed/fixture-classes",
+        "$ROOT/.analysis/tools/R2019MacroInitializerProbe.java",
+        "$ROOT/.analysis/tmp-r2137-managed/StandaloneCacheInit.java",
+        "$ROOT/.analysis/tmp-r2014/fixture/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.java",
+        "$ROOT/.analysis/tmp-r2014/fixture/Minecraft.java"
+      ],
+      "cwd": ".analysis/tmp-r2137-managed",
+      "start_utc": "2026-12-31T08:39:59+00:00",
+      "end_utc": "2026-12-31T08:40:00+00:00",
+      "exit": 0,
+      "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359"
+    },
+    "fixture": "Separate JVM without legacy loader classes. Only the cache probe uses a game-directory holder. Compare to the original cold start and re-entry trace, and both missing and existing directory traces. Reference digests are pinned to earlier runs.",
+    "old-release": {
+      "results": {
+        "macro": {
+          "actual": {
+            "command": [
+              "$JDK/bin/java.exe",
+              "-XX:-UsePerfData",
+              "-Duser.home=$ROOT/.analysis/tmp-r2137-managed/old-release",
+              "-Dr2014.gameDir=$ROOT/.analysis/tmp-r2137-managed/old-release/game path macro",
+              "-Xmx192m",
+              "-cp",
+              "$ROOT/.analysis/tmp-r2137-managed/fixture-classes;$ROOT/.analysis/tmp-r2129-ledger/public-r2136.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.3.20/ed866de74ad3d49086a27bbd75952cd186479436/kotlin-stdlib-2.3.20.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains/annotations/26.0.2/c7ce3cdeda3d18909368dfe5977332dfad326c6d/annotations-26.0.2.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/com.google.code.gson/gson/2.13.2/48b8230771e573b54ce6e867a9001e75977fe78e/gson-2.13.2.jar",
+              "R2019MacroInitializerProbe"
+            ],
+            "cwd": ".analysis/tmp-r2137-managed/old-release",
+            "start_utc": "2026-12-31T08:40:00+00:00",
+            "end_utc": "2026-12-31T08:40:00+00:00",
+            "exit": 1,
+            "log_sha256": "b7ac7a78901b1a765901bcd4f074ef5ef08ca773b00b00738c0248fc60303a64"
+          },
+          "expected_stdout_sha256": "d6a337b233714570656d31c8f6b1bdf21bd1e9c262a1d436c0dd8f8b6c68263b",
+          "observed_stdout_sha256": null,
+          "matched": false,
+          "negative": "NoClassDefFoundError dev/jnic"
+        },
+        "missing": {
+          "actual": {
+            "command": [
+              "$JDK/bin/java.exe",
+              "-XX:-UsePerfData",
+              "-Duser.home=$ROOT/.analysis/tmp-r2137-managed/old-release",
+              "-Dr2014.gameDir=$ROOT/.analysis/tmp-r2137-managed/old-release/game path missing",
+              "-Xmx192m",
+              "-cp",
+              "$ROOT/.analysis/tmp-r2137-managed/fixture-classes;$ROOT/.analysis/tmp-r2129-ledger/public-r2136.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.3.20/ed866de74ad3d49086a27bbd75952cd186479436/kotlin-stdlib-2.3.20.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains/annotations/26.0.2/c7ce3cdeda3d18909368dfe5977332dfad326c6d/annotations-26.0.2.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/com.google.code.gson/gson/2.13.2/48b8230771e573b54ce6e867a9001e75977fe78e/gson-2.13.2.jar",
+              "StandaloneCacheInit"
+            ],
+            "cwd": ".analysis/tmp-r2137-managed/old-release",
+            "start_utc": "2026-12-31T08:40:00+00:00",
+            "end_utc": "2026-12-31T08:40:00+00:00",
+            "exit": 1,
+            "log_sha256": "2b61fe89b5794af4a32c78b1464141a30b08c441f8615fb2ce895280d5289407"
+          },
+          "expected_stdout_sha256": "a21578d527e65b57facac86417ea740b11810c00602c5a1f8f2a5f9dcf044293",
+          "observed_stdout_sha256": null,
+          "matched": false,
+          "negative": "NoClassDefFoundError dev/jnic"
+        },
+        "existing": {
+          "actual": {
+            "command": [
+              "$JDK/bin/java.exe",
+              "-XX:-UsePerfData",
+              "-Duser.home=$ROOT/.analysis/tmp-r2137-managed/old-release",
+              "-Dr2014.gameDir=$ROOT/.analysis/tmp-r2137-managed/old-release/game path existing",
+              "-Xmx192m",
+              "-cp",
+              "$ROOT/.analysis/tmp-r2137-managed/fixture-classes;$ROOT/.analysis/tmp-r2129-ledger/public-r2136.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.3.20/ed866de74ad3d49086a27bbd75952cd186479436/kotlin-stdlib-2.3.20.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains/annotations/26.0.2/c7ce3cdeda3d18909368dfe5977332dfad326c6d/annotations-26.0.2.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/com.google.code.gson/gson/2.13.2/48b8230771e573b54ce6e867a9001e75977fe78e/gson-2.13.2.jar",
+              "StandaloneCacheInit"
+            ],
+            "cwd": ".analysis/tmp-r2137-managed/old-release",
+            "start_utc": "2026-12-31T08:40:00+00:00",
+            "end_utc": "2026-12-31T08:40:00+00:00",
+            "exit": 1,
+            "log_sha256": "2b61fe89b5794af4a32c78b1464141a30b08c441f8615fb2ce895280d5289407"
+          },
+          "expected_stdout_sha256": "7ec87cc100a74f79e3cff864ad44b9f5be9b10d6303ac1f55d041e789770c1ad",
+          "observed_stdout_sha256": null,
+          "matched": false,
+          "negative": "NoClassDefFoundError dev/jnic"
+        }
+      },
+      "archive": "85f92f40b7672a1f4eaf4b21b261cb24f1acaac39b6ade24150ea83e9c51cbb8",
+      "sources": {
+        ".analysis/tools/R2019MacroInitializerProbe.java": "0f8075931db63dac0f54b5ffb4cc759b23309e6acb89cf2f5fb06a87fa0fa1d1",
+        ".analysis/tmp-r2137-managed/StandaloneCacheInit.java": "e6e6ca1a087ace4550e843350b60b85252d4e7cebd41d90410c6f3be07a8dda1",
+        ".analysis/tmp-r2014/fixture/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.java": "5ee3994c67f5880c0c665acf2cb4d5d500cda84816343d30fe05da5c3af7cc44",
+        ".analysis/tmp-r2014/fixture/Minecraft.java": "83deb8faf1abb3c971045c8dc1f8241cc9aa1a4b407fe8bc623a0add39319aa2"
+      },
+      "references": {
+        ".analysis/evidence/r2019-macro-initializer/manifest.json": "31a5c03a980c7e10758cf832183549767d8302c431f6cb9706c512053c11af6d",
+        ".analysis/evidence/r2014-cache-clinit/manifest.json": "ee110fd981607be38d3d230f17f7e04151de8533c8e3cf8e46b4853ae1bfb5f9"
+      }
+    },
+    "final-release": {
+      "results": {
+        "macro": {
+          "actual": {
+            "command": [
+              "$JDK/bin/java.exe",
+              "-XX:-UsePerfData",
+              "-Duser.home=$ROOT/.analysis/tmp-r2137-managed/final-release",
+              "-Dr2014.gameDir=$ROOT/.analysis/tmp-r2137-managed/final-release/game path macro",
+              "-Xmx192m",
+              "-cp",
+              "$ROOT/.analysis/tmp-r2137-managed/fixture-classes;$ROOT/.analysis/tmp-r2129-ledger/public-r2137.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.3.20/ed866de74ad3d49086a27bbd75952cd186479436/kotlin-stdlib-2.3.20.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains/annotations/26.0.2/c7ce3cdeda3d18909368dfe5977332dfad326c6d/annotations-26.0.2.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/com.google.code.gson/gson/2.13.2/48b8230771e573b54ce6e867a9001e75977fe78e/gson-2.13.2.jar",
+              "R2019MacroInitializerProbe"
+            ],
+            "cwd": ".analysis/tmp-r2137-managed/final-release",
+            "start_utc": "2026-12-31T09:05:34+00:00",
+            "end_utc": "2026-12-31T09:05:34+00:00",
+            "exit": 0,
+            "log_sha256": "801c407985258b0606d305474ed7726032070827c6dbc4dc43bc1faf94a0355d"
+          },
+          "expected_stdout_sha256": "d6a337b233714570656d31c8f6b1bdf21bd1e9c262a1d436c0dd8f8b6c68263b",
+          "observed_stdout_sha256": "d6a337b233714570656d31c8f6b1bdf21bd1e9c262a1d436c0dd8f8b6c68263b",
+          "matched": true,
+          "negative": null
+        },
+        "missing": {
+          "actual": {
+            "command": [
+              "$JDK/bin/java.exe",
+              "-XX:-UsePerfData",
+              "-Duser.home=$ROOT/.analysis/tmp-r2137-managed/final-release",
+              "-Dr2014.gameDir=$ROOT/.analysis/tmp-r2137-managed/final-release/game path missing",
+              "-Xmx192m",
+              "-cp",
+              "$ROOT/.analysis/tmp-r2137-managed/fixture-classes;$ROOT/.analysis/tmp-r2129-ledger/public-r2137.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.3.20/ed866de74ad3d49086a27bbd75952cd186479436/kotlin-stdlib-2.3.20.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains/annotations/26.0.2/c7ce3cdeda3d18909368dfe5977332dfad326c6d/annotations-26.0.2.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/com.google.code.gson/gson/2.13.2/48b8230771e573b54ce6e867a9001e75977fe78e/gson-2.13.2.jar",
+              "StandaloneCacheInit"
+            ],
+            "cwd": ".analysis/tmp-r2137-managed/final-release",
+            "start_utc": "2026-12-31T09:05:34+00:00",
+            "end_utc": "2026-12-31T09:05:35+00:00",
+            "exit": 0,
+            "log_sha256": "7d8ea26c85094954cd171f214aa423052c5a06a3458b91aea33672acd14e3132"
+          },
+          "expected_stdout_sha256": "a21578d527e65b57facac86417ea740b11810c00602c5a1f8f2a5f9dcf044293",
+          "observed_stdout_sha256": "a21578d527e65b57facac86417ea740b11810c00602c5a1f8f2a5f9dcf044293",
+          "matched": true,
+          "negative": null
+        },
+        "existing": {
+          "actual": {
+            "command": [
+              "$JDK/bin/java.exe",
+              "-XX:-UsePerfData",
+              "-Duser.home=$ROOT/.analysis/tmp-r2137-managed/final-release",
+              "-Dr2014.gameDir=$ROOT/.analysis/tmp-r2137-managed/final-release/game path existing",
+              "-Xmx192m",
+              "-cp",
+              "$ROOT/.analysis/tmp-r2137-managed/fixture-classes;$ROOT/.analysis/tmp-r2129-ledger/public-r2137.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.3.20/ed866de74ad3d49086a27bbd75952cd186479436/kotlin-stdlib-2.3.20.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/org.jetbrains/annotations/26.0.2/c7ce3cdeda3d18909368dfe5977332dfad326c6d/annotations-26.0.2.jar;$ROOT/.gradle-home/caches/modules-2/files-2.1/com.google.code.gson/gson/2.13.2/48b8230771e573b54ce6e867a9001e75977fe78e/gson-2.13.2.jar",
+              "StandaloneCacheInit"
+            ],
+            "cwd": ".analysis/tmp-r2137-managed/final-release",
+            "start_utc": "2026-12-31T09:05:35+00:00",
+            "end_utc": "2026-12-31T09:05:35+00:00",
+            "exit": 0,
+            "log_sha256": "a39386b951a48118ca57319364adfbd2510be2863c0910b2930af1b72488de14"
+          },
+          "expected_stdout_sha256": "7ec87cc100a74f79e3cff864ad44b9f5be9b10d6303ac1f55d041e789770c1ad",
+          "observed_stdout_sha256": "7ec87cc100a74f79e3cff864ad44b9f5be9b10d6303ac1f55d041e789770c1ad",
+          "matched": true,
+          "negative": null
+        }
+      },
+      "archive": "05e0bdc14569739cac5d793a84ce4e4ae4e737a8c6e4e23b7356478321954494",
+      "sources": {
+        ".analysis/tools/R2019MacroInitializerProbe.java": "0f8075931db63dac0f54b5ffb4cc759b23309e6acb89cf2f5fb06a87fa0fa1d1",
+        ".analysis/tmp-r2137-managed/StandaloneCacheInit.java": "e6e6ca1a087ace4550e843350b60b85252d4e7cebd41d90410c6f3be07a8dda1",
+        ".analysis/tmp-r2014/fixture/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.java": "5ee3994c67f5880c0c665acf2cb4d5d500cda84816343d30fe05da5c3af7cc44",
+        ".analysis/tmp-r2014/fixture/Minecraft.java": "83deb8faf1abb3c971045c8dc1f8241cc9aa1a4b407fe8bc623a0add39319aa2"
+      },
+      "references": {
+        ".analysis/evidence/r2019-macro-initializer/manifest.json": "31a5c03a980c7e10758cf832183549767d8302c431f6cb9706c512053c11af6d",
+        ".analysis/evidence/r2014-cache-clinit/manifest.json": "ee110fd981607be38d3d230f17f7e04151de8533c8e3cf8e46b4853ae1bfb5f9"
+      }
+    },
+    "smoke-before": {
+      "command": [
+        "$JDK/bin/java.exe",
+        "@$ROOT/.analysis/tmp-r2137-managed/smoke-before/java.args"
+      ],
+      "cwd": ".analysis/tmp-r2137-managed/smoke-before",
+      "start_utc": "2026-12-31T08:48:16+00:00",
+      "end_utc": "2026-12-31T08:48:18+00:00",
+      "exit": 1,
+      "log_sha256": "89e05a575e3375006d68bd301631f718c297d6a8d13d045d8499e55ab96bae3c",
+      "archive": "85f92f40b7672a1f4eaf4b21b261cb24f1acaac39b6ade24150ea83e9c51cbb8",
+      "source": "06ffa22f386e6c7c27f7088364aff17d888d6d1d4794ed40b7b84f4f4868bb8f",
+      "args_sha256": "964ed97752ece1425ad4078c05a4df33022f91ef0bf4cc776e037760840193c1",
+      "result": "NoClassDefFoundError dev/jnic"
+    },
+    "final-smoke": {
+      "command": [
+        "$JDK/bin/java.exe",
+        "@$ROOT/.analysis/tmp-r2137-managed/final-smoke/java.args"
+      ],
+      "cwd": ".analysis/tmp-r2137-managed/final-smoke",
+      "start_utc": "2026-12-31T09:05:35+00:00",
+      "end_utc": "2026-12-31T09:05:37+00:00",
+      "exit": 0,
+      "log_sha256": "a24f12e29fb39282d86ece499f56354bb6881a8803ea238046cba81fb46c153f",
+      "archive": "05e0bdc14569739cac5d793a84ce4e4ae4e737a8c6e4e23b7356478321954494",
+      "source": "d873cba506ee24086b536fcbbd70bc3514ea1a77c2c784e132749cb8015c7d64",
+      "args_sha256": "c5c257826c8a4695a98563d54cb6404b016c7d663691b940b9abdd3a9cfdd36f",
+      "result": "21 classes, 4 route arrays, only built JAR and test"
+    }
+  },
+  "client": [
+    {
+      "started": "2026-12-31T08:34:16+00:00",
+      "tag": "r2136-snow-release2",
+      "source_gate": "r2136-snow-gate",
+      "public_build": "default-r2136",
+      "expected": [
+        "SNOW-WORLD vanilla outline=0.125 emptyCollision=true",
+        "SNOW-WORLD centers=8 heights=8",
+        "SNOW-WORLD nearest=9,126,71 repeated=true",
+        "SNOW-WORLD path=WALK,JUMP delta=0.625",
+        "SNOW-WORLD PASS"
+      ],
+      "archive": "85f92f40b7672a1f4eaf4b21b261cb24f1acaac39b6ade24150ea83e9c51cbb8",
+      "source": "d76002e990f6d628ee3ac96a72ffc87360378f0840babe49b059d8fcd9bfb4e8",
+      "fixture": "c13168a562d44901d6f4cc7908879906981905cdca6f058375e8aa5edfa30248",
+      "command": [
+        "$ROOT/.analysis/q36/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "-I",
+        "$ROOT/.analysis/tmp-r2136-snow-release2/public.init.gradle",
+        "runClient",
+        "-x",
+        "compileJava",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ],
+      "init": "aee8591d5231639df1080f62d05df25bc80768856f420804a3f69053aa4a9743",
+      "dependencies": true,
+      "sound": {
+        "master": "0.0",
+        "music": "0.0",
+        "record": "0.0",
+        "weather": "0.0",
+        "block": "0.0",
+        "hostile": "0.0",
+        "neutral": "0.0",
+        "player": "0.0",
+        "ambient": "0.0",
+        "voice": "0.0",
+        "ui": "0.0"
+      },
+      "ended": "2026-12-31T08:34:57+00:00",
+      "exit": 1,
+      "timed_out": false,
+      "log_sha256": "d3d22046ad2767c7af61ef8eac61cb6eaa2f0cb157e02d64c17ced764b31268b",
+      "stable": true,
+      "remaining": [],
+      "cp_sha256": "7b4f909f9f6defc744f2cd1ac1356e5c2fe8ed219f2783de955c9ff6882257bb",
+      "cp_entries": 152,
+      "cp_build_outputs": 0,
+      "dev_deps": true,
+      "lines": [],
+      "missing": [
+        "SNOW-WORLD vanilla outline=0.125 emptyCollision=true",
+        "SNOW-WORLD centers=8 heights=8",
+        "SNOW-WORLD nearest=9,126,71 repeated=true",
+        "SNOW-WORLD path=WALK,JUMP delta=0.625",
+        "SNOW-WORLD PASS"
+      ],
+      "errors": {
+        "[POLINEX ERROR]": 0,
+        "Error dispatching event": 0,
+        "Exception in event handler:": 0,
+        "SNOW-WORLD FAIL": 0,
+        "[MacroSession]": 0
+      },
+      "null_output": false,
+      "saved": false,
+      "integrated": false,
+      "success": false,
+      "pass": false,
+      "assertion": "Earlier packaged JAR failed on loader initialization."
+    },
+    {
+      "started": "2026-12-31T08:58:19+00:00",
+      "tag": "r2137-snow-release",
+      "source_gate": "r2137-managed-gate",
+      "public_build": "stage-r2137",
+      "expected": [
+        "SNOW-WORLD vanilla outline=0.125 emptyCollision=true",
+        "SNOW-WORLD centers=8 heights=8",
+        "SNOW-WORLD nearest=9,126,71 repeated=true",
+        "SNOW-WORLD path=WALK,JUMP delta=0.625",
+        "SNOW-WORLD PASS"
+      ],
+      "archive": "05e0bdc14569739cac5d793a84ce4e4ae4e737a8c6e4e23b7356478321954494",
+      "source": "d76002e990f6d628ee3ac96a72ffc87360378f0840babe49b059d8fcd9bfb4e8",
+      "fixture": "ff4d5d59ca6e5e6c90b115567163f0a93d8d16f5ee062d725cc5126264642eb3",
+      "command": [
+        "$ROOT/.analysis/q37/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "-I",
+        "$ROOT/.analysis/tmp-r2137-snow-release/public.init.gradle",
+        "runClient",
+        "-x",
+        "compileJava",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ],
+      "init": "cdf1a739576f4e74bddf766302adea7a7f9cc07757c0c52c35252cd24e4a9fcf",
+      "dependencies": true,
+      "sound": {
+        "master": "0.0",
+        "music": "0.0",
+        "record": "0.0",
+        "weather": "0.0",
+        "block": "0.0",
+        "hostile": "0.0",
+        "neutral": "0.0",
+        "player": "0.0",
+        "ambient": "0.0",
+        "voice": "0.0",
+        "ui": "0.0"
+      },
+      "ended": "2026-12-31T09:01:06+00:00",
+      "exit": 0,
+      "timed_out": false,
+      "log_sha256": "608829e5c37e7bb3e73e4976b92114d434eec68050706303c6fdbd2badc86f36",
+      "stable": true,
+      "remaining": [],
+      "cp_sha256": "9ccc366a48d950ce2c4d1d452be01ad8770c51898baab81a6389fc940c17d39e",
+      "cp_entries": 152,
+      "cp_build_outputs": 0,
+      "dev_deps": true,
+      "lines": [
+        "SNOW-WORLD sent server blocks",
+        "SNOW-WORLD vanilla outline=0.125 emptyCollision=true",
+        "SNOW-WORLD centers=8 heights=8",
+        "SNOW-WORLD nearest=9,126,71 repeated=true",
+        "SNOW-WORLD path=WALK,JUMP delta=0.625",
+        "SNOW-WORLD PASS"
+      ],
+      "missing": [],
+      "errors": {
+        "[POLINEX ERROR]": 0,
+        "Error dispatching event": 0,
+        "Exception in event handler:": 0,
+        "SNOW-WORLD FAIL": 0,
+        "[MacroSession]": 0
+      },
+      "null_output": true,
+      "saved": true,
+      "integrated": true,
+      "success": true,
+      "pass": true,
+      "assertion": "Minecraft 26.1.2 integrated world, vanilla shape and collision, layers 1..8, repeated nearest choice and direct route conversion. Only the mod archive and an external fixture were placed in mods. Fabric Loom also supplied development dependencies.",
+      "unresolved": {
+        "cache_empty_url_MalformedURLException": 9,
+        "DiscordRPC_failed_null_close": 1,
+        "Realms_dev_profile": 1
+      }
+    },
+    {
+      "started": "2026-12-31T09:01:36+00:00",
+      "tag": "r2137-snow-isolated",
+      "source_gate": "r2137-managed-gate",
+      "public_build": "stage-r2137",
+      "expected": [
+        "SNOW-WORLD vanilla outline=0.125 emptyCollision=true",
+        "SNOW-WORLD centers=8 heights=8",
+        "SNOW-WORLD nearest=9,126,71 repeated=true",
+        "SNOW-WORLD path=WALK,JUMP delta=0.625",
+        "SNOW-WORLD PASS"
+      ],
+      "archive": "05e0bdc14569739cac5d793a84ce4e4ae4e737a8c6e4e23b7356478321954494",
+      "source": "d76002e990f6d628ee3ac96a72ffc87360378f0840babe49b059d8fcd9bfb4e8",
+      "fixture": "492130a1237f027e644d7aed3d7463beb539abcdb7383aaccfaea5dd7b499f82",
+      "command": [
+        "$ROOT/.analysis/q37/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "-I",
+        "$ROOT/.analysis/tmp-r2137-snow-isolated/public.init.gradle",
+        "runClient",
+        "-x",
+        "compileJava",
+        "--offline",
+        "--console=plain",
+        "--no-daemon",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ],
+      "init": "d4ccd93337b2db398ff76da98d2d22e3a6ac5d86b50c4c2b2a4be30a678bae00",
+      "dependencies": false,
+      "sound": {
+        "master": "0.0",
+        "music": "0.0",
+        "record": "0.0",
+        "weather": "0.0",
+        "block": "0.0",
+        "hostile": "0.0",
+        "neutral": "0.0",
+        "player": "0.0",
+        "ambient": "0.0",
+        "voice": "0.0",
+        "ui": "0.0"
+      },
+      "ended": "2026-12-31T09:02:07+00:00",
+      "exit": 1,
+      "timed_out": false,
+      "log_sha256": "394d29fe9647d88af87fae2b57a4401adb436dc8a164a41adb7dde86d6ad20ab",
+      "stable": true,
+      "remaining": [],
+      "cp_sha256": "7d4cc221bead69a664e5711fd34c46a7170ffe85a5552e2578d21dab0335f76e",
+      "cp_entries": 151,
+      "cp_build_outputs": 0,
+      "dev_deps": false,
+      "lines": [],
+      "missing": [
+        "SNOW-WORLD vanilla outline=0.125 emptyCollision=true",
+        "SNOW-WORLD centers=8 heights=8",
+        "SNOW-WORLD nearest=9,126,71 repeated=true",
+        "SNOW-WORLD path=WALK,JUMP delta=0.625",
+        "SNOW-WORLD PASS"
+      ],
+      "errors": {
+        "[POLINEX ERROR]": 0,
+        "Error dispatching event": 0,
+        "Exception in event handler:": 0,
+        "SNOW-WORLD FAIL": 0,
+        "[MacroSession]": 0
+      },
+      "null_output": false,
+      "saved": false,
+      "integrated": false,
+      "success": false,
+      "pass": false,
+      "assertion": "Unresolved runtime dependency, missing net/kyori/adventure/text/minimessage/MiniMessage when libs/polinex-deps.jar is absent."
+    }
+  ],
+  "limits": [
+    "No visual assertion or normal GUI use, no macro activation or real server.",
+    "Blank cache URLs, disconnected Discord cleanup and missing standalone dependencies are separate unresolved findings. Realms rejected the development identity.",
+    "A Java declaration or matching trace alone does not prove behavioral parity."
+  ]
+}

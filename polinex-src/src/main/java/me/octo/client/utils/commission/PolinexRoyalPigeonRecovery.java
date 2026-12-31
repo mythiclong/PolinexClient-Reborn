@@ -1,6 +1,5 @@
 package me.octo.client.utils.commission;
 
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.Locale;
@@ -264,12 +263,7 @@ public final class PolinexRoyalPigeonRecovery {
       lastLog = "";
    }
 
-   public static void $jnicLoader() {
-      JNICLoader.init();
-   }
-
    static {
-      $jnicLoader();
       $jnicClinit();
    }
 }

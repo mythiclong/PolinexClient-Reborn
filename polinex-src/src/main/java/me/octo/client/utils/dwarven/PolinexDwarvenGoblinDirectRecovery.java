@@ -1,6 +1,5 @@
 package me.octo.client.utils.dwarven;
 
-import dev.jnic.PdfVaZ.JNICLoader;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
@@ -730,7 +729,6 @@ public final class PolinexDwarvenGoblinDirectRecovery {
    }
 
    static {
-      $jnicLoader();
       $jnicClinit();
    }
 
@@ -854,14 +852,6 @@ public final class PolinexDwarvenGoblinDirectRecovery {
          }
          return !(Boolean)this.stateIsAir.invoke(var4);
       }
-
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
-      }
    }
 
    private static final class PathNode {
@@ -891,14 +881,6 @@ public final class PolinexDwarvenGoblinDirectRecovery {
       boolean isStandable(int var1, int var2, int var3) throws Exception {
          return this.world.isStandableFloor(var1, var2, var3, this.standable);
       }
-
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
-      }
    }
 
    private static final class PlayerSnapshot {
@@ -915,14 +897,6 @@ public final class PolinexDwarvenGoblinDirectRecovery {
       @Override
       public String toString() {
          return "(" + oneDecimal(this.x) + "," + oneDecimal(this.y) + "," + oneDecimal(this.z) + ")";
-      }
-
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
       }
    }
 
@@ -980,14 +954,6 @@ public final class PolinexDwarvenGoblinDirectRecovery {
          this.directLastPlanAt = 0L;
          this.directNoPathSince = 0L;
       }
-
-      public static void $jnicLoader() {
-         JNICLoader.init();
-      }
-
-      static {
-         $jnicLoader();
-      }
    }
 
    static void $jnicClinit() {
@@ -1015,9 +981,5 @@ public final class PolinexDwarvenGoblinDirectRecovery {
          {-104, 144, 139, 1}
       });
       STATE = new State();
-   }
-
-   public static void $jnicLoader() {
-      JNICLoader.init();
    }
 }
