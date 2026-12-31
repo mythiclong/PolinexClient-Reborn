@@ -1,0 +1,565 @@
+{
+  "id": "R2156-COLD",
+  "url_aliases": {
+    "PUBLIC_REMOTE": "github.com/mythiclong/PolinexClient-Reborn.git via HTTPS",
+    "GRADLE_971": "services.gradle.org/distributions/gradle-9.7.1-bin.zip via HTTPS"
+  },
+  "date": "2026-12-31",
+  "evidence_parent": "b4f58b027b7b4ea5452fca2955eac58bf9b72c44",
+  "publication": "git log --diff-filter=A -- .analysis/evidence/restore/routes/runtime-cold-20261231.json",
+  "expected": "With an installed Gradle 9.7.1 and an empty user home, download dependencies, verify all fifteen Maven artifacts, build and run regression tasks. The tested inputs must remain unchanged and the mod must match the warm build for the exact public commit.",
+  "actual": "Pass on Windows with a fresh checkout from local Git objects at the published public commit and an installed Gradle distribution. No Gradle project, Gradle user home or Maven caches seeded. This run did not test downloading the Gradle distribution itself or cloning from GitHub.",
+  "probe": "No instrumentation or live client.",
+  "checkout": {
+    "init": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T15:36:53+00:00",
+      "end_utc": "2026-12-31T15:36:53+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "git",
+        "-c",
+        "credential.helper=",
+        "-c",
+        "core.longpaths=true",
+        "init",
+        "--quiet",
+        "--initial-branch=main",
+        "$ROOT/.analysis/c56e"
+      ]
+    },
+    "config": {
+      "cwd": ".analysis/c56e",
+      "start_utc": "2026-12-31T15:36:53+00:00",
+      "end_utc": "2026-12-31T15:36:53+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "git",
+        "-c",
+        "credential.helper=",
+        "-c",
+        "core.longpaths=true",
+        "config",
+        "core.longpaths",
+        "true"
+      ]
+    },
+    "origin": {
+      "cwd": ".analysis/c56e",
+      "start_utc": "2026-12-31T15:36:53+00:00",
+      "end_utc": "2026-12-31T15:36:53+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "git",
+        "-c",
+        "credential.helper=",
+        "-c",
+        "core.longpaths=true",
+        "remote",
+        "add",
+        "origin",
+        "$PUBLIC_REMOTE"
+      ]
+    },
+    "fetch": {
+      "cwd": ".analysis/c56e",
+      "start_utc": "2026-12-31T15:36:53+00:00",
+      "end_utc": "2026-12-31T15:36:59+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "git",
+        "-c",
+        "credential.helper=",
+        "-c",
+        "core.longpaths=true",
+        "fetch",
+        "--quiet",
+        "--no-tags",
+        "--depth=1",
+        "$ROOT",
+        "b4f58b027b7b4ea5452fca2955eac58bf9b72c44"
+      ]
+    },
+    "checkout": {
+      "cwd": ".analysis/c56e",
+      "start_utc": "2026-12-31T15:36:59+00:00",
+      "end_utc": "2026-12-31T15:37:01+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "git",
+        "-c",
+        "credential.helper=",
+        "-c",
+        "core.longpaths=true",
+        "checkout",
+        "--quiet",
+        "--detach",
+        "b4f58b027b7b4ea5452fca2955eac58bf9b72c44"
+      ]
+    },
+    "gradle": {
+      "cwd": ".analysis/c56e/polinex-src",
+      "start_utc": "2026-12-31T15:37:02+00:00",
+      "end_utc": "2026-12-31T15:47:07+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "bea32753163be6892dd0b9349f612af199fa6e2dd9bceff591f03c3c47f31942",
+      "jar_sha256": "9305dfc7145ec03c7de8008e55083a87c29b22fb2b8228082492d58efd9406a8",
+      "before": {
+        "count": 1517,
+        "sha256": "fdbe625a59a796162078d245e5dcccefa03afc82ef39a425ca6fd739201c5524"
+      },
+      "after": {
+        "count": 1517,
+        "sha256": "fdbe625a59a796162078d245e5dcccefa03afc82ef39a425ca6fd739201c5524"
+      },
+      "command": [
+        "$ROOT/.gradle-home/wrapper/dists/gradle-9.7.1-bin/1w1c7tv4s851m17nbqdsro2tv/gradle-9.7.1/bin/gradle.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "build",
+        "--no-build-cache",
+        "--max-workers=1",
+        "--no-daemon",
+        "--console=plain",
+        "-Dorg.gradle.jvmargs=-Xmx1250m"
+      ]
+    },
+    "fresh": {
+      "utc": "2026-12-31T15:37:02+00:00",
+      "empty_gradle_home": true,
+      "empty_project_cache": true,
+      "empty_maven": true,
+      "source": {
+        "count": 1517,
+        "sha256": "fdbe625a59a796162078d245e5dcccefa03afc82ef39a425ca6fd739201c5524"
+      },
+      "wrapper": "7a9ce74cff467ca1bf60a4fcd9f05185acceda4d0f382434d393e17864262c5d",
+      "alias": ".analysis/tmp-r2156-clean56e/empty-home",
+      "script": "899306dd75835fe016b6e5da90171a7de51773162323144f2caa45b31f92651b"
+    },
+    "clone": {
+      "head": "b4f58b027b7b4ea5452fca2955eac58bf9b72c44",
+      "tree": "0ce874ddefd351300001f6ebb092d39dd5b7f77a",
+      "tracked": 2082,
+      "clean_tracked": true
+    },
+    "log_selection": [
+      "Verified Maven artifacts 15",
+      "PASS runtime artifacts=15 commands=12 invocations=92 MiniMessage=true provider=true httpConstructor=true",
+      "BUILD SUCCESSFUL in 10m 4s"
+    ],
+    "artifact": {
+      "head": "b4f58b027b7b4ea5452fca2955eac58bf9b72c44",
+      "tree": "0ce874ddefd351300001f6ebb092d39dd5b7f77a",
+      "tracked": 2082,
+      "clean_tracked": true,
+      "jar_sha256": "9305dfc7145ec03c7de8008e55083a87c29b22fb2b8228082492d58efd9406a8"
+    },
+    "tool": {
+      "launcher": ".gradle-home/wrapper/dists/gradle-9.7.1-bin/1w1c7tv4s851m17nbqdsro2tv/gradle-9.7.1/bin/gradle.bat",
+      "sha256": "fd3e108a7c94ee42d5d79947fc5f08e026c2b78c2dbfc8c14ace80403c8b9eb1",
+      "dependency_cache_seeded": false,
+      "note": "Installed Gradle 9.7.1. Wrapper fetch excluded. Public commit already acknowledged by github, local shallow checkout."
+    },
+    "warm_result": {
+      "cwd": ".analysis/q56/polinex-src",
+      "start_utc": "2026-12-31T15:27:33+00:00",
+      "end_utc": "2026-12-31T15:29:52+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "d9b9d5d5f65b3995286d40c6bff8cf4b28c33aff8b6452f32cc226c3058ef5ff",
+      "jar_sha256": "9305dfc7145ec03c7de8008e55083a87c29b22fb2b8228082492d58efd9406a8",
+      "before": {
+        "sha256": "fdbe625a59a796162078d245e5dcccefa03afc82ef39a425ca6fd739201c5524",
+        "count": 1517
+      },
+      "after": {
+        "sha256": "fdbe625a59a796162078d245e5dcccefa03afc82ef39a425ca6fd739201c5524",
+        "count": 1517
+      },
+      "command": [
+        "$ROOT/.analysis/q56/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "build",
+        "--no-build-cache",
+        "--offline",
+        "--max-workers=2",
+        "--no-daemon",
+        "--console=plain",
+        "-Dorg.gradle.jvmargs=-Xmx1216m"
+      ]
+    }
+  },
+  "attempts": {
+    "clone": {
+      "cwd": ".",
+      "start_utc": "2026-12-31T15:10:28+00:00",
+      "end_utc": "2026-12-31T15:18:42+00:00",
+      "exit": 128,
+      "expected_exit": 0,
+      "log_sha256": "1c88ab9d47416c429bbd144e5a855acf5523bde70de19dbc6e5b22f2302b250f",
+      "command": [
+        "git",
+        "-c",
+        "credential.helper=",
+        "-c",
+        "core.longpaths=true",
+        "clone",
+        "--quiet",
+        "--depth",
+        "1",
+        "--single-branch",
+        "--no-tags",
+        "--branch",
+        "main",
+        "-c",
+        "core.longpaths=true",
+        "$PUBLIC_REMOTE",
+        "$ROOT/.analysis/c54"
+      ]
+    },
+    "fetch": {
+      "cwd": ".analysis/c54b",
+      "start_utc": "2026-12-31T15:19:29+00:00",
+      "end_utc": "2026-12-31T15:22:32+00:00",
+      "exit": 128,
+      "expected_exit": 0,
+      "log_sha256": "ea790214a15bc842d643e2e1043bf186c646530c00bd48e89262d9da17f4031e",
+      "command": [
+        "git",
+        "-c",
+        "credential.helper=",
+        "-c",
+        "core.longpaths=true",
+        "-c",
+        "http.version=HTTP/1.1",
+        "fetch",
+        "--quiet",
+        "--no-tags",
+        "origin",
+        "main"
+      ]
+    },
+    "normal": {
+      "init": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T15:24:36+00:00",
+        "end_utc": "2026-12-31T15:24:36+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "core.longpaths=true",
+          "init",
+          "--quiet",
+          "--initial-branch=main",
+          "$ROOT/.analysis/c54c"
+        ]
+      },
+      "config": {
+        "cwd": ".analysis/c54c",
+        "start_utc": "2026-12-31T15:24:36+00:00",
+        "end_utc": "2026-12-31T15:24:36+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "core.longpaths=true",
+          "config",
+          "core.longpaths",
+          "true"
+        ]
+      },
+      "origin": {
+        "cwd": ".analysis/c54c",
+        "start_utc": "2026-12-31T15:24:36+00:00",
+        "end_utc": "2026-12-31T15:24:36+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "core.longpaths=true",
+          "remote",
+          "add",
+          "origin",
+          "$PUBLIC_REMOTE"
+        ]
+      },
+      "fetch": {
+        "cwd": ".analysis/c54c",
+        "start_utc": "2026-12-31T15:24:36+00:00",
+        "end_utc": "2026-12-31T15:24:42+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "core.longpaths=true",
+          "fetch",
+          "--quiet",
+          "--no-tags",
+          "--depth=1",
+          "$ROOT",
+          "fa0b92962c3fd92012d170fdba8e77ba19d36eb2"
+        ]
+      },
+      "checkout": {
+        "cwd": ".analysis/c54c",
+        "start_utc": "2026-12-31T15:24:42+00:00",
+        "end_utc": "2026-12-31T15:24:44+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "core.longpaths=true",
+          "checkout",
+          "--quiet",
+          "--detach",
+          "fa0b92962c3fd92012d170fdba8e77ba19d36eb2"
+        ]
+      },
+      "gradle": {
+        "cwd": ".analysis/c54c/polinex-src",
+        "start_utc": "2026-12-31T15:24:45+00:00",
+        "end_utc": "2026-12-31T15:27:48+00:00",
+        "exit": 1,
+        "expected_exit": 0,
+        "log_sha256": "ad1cca866b36876397f986bb1b187b654b5d0add85f2bc63a7dd4074c73613d8",
+        "before": {
+          "count": 1515,
+          "sha256": "7b53ee3d2f38e72eae5b3877107860d75e469d587396c2eca05215dfc4e895a4"
+        },
+        "after": {
+          "count": 1515,
+          "sha256": "7b53ee3d2f38e72eae5b3877107860d75e469d587396c2eca05215dfc4e895a4"
+        },
+        "command": [
+          "$ROOT/.analysis/c54c/polinex-src/gradlew.bat",
+          "-I",
+          "gradle/source.init.gradle",
+          "build",
+          "--no-build-cache",
+          "--max-workers=1",
+          "--no-daemon",
+          "--console=plain",
+          "-Dorg.gradle.jvmargs=-Xmx1250m"
+        ]
+      },
+      "fresh": {
+        "utc": "2026-12-31T15:24:45+00:00",
+        "empty_gradle_home": true,
+        "empty_project_cache": true,
+        "empty_maven": true,
+        "source": {
+          "count": 1515,
+          "sha256": "7b53ee3d2f38e72eae5b3877107860d75e469d587396c2eca05215dfc4e895a4"
+        },
+        "wrapper": "7a9ce74cff467ca1bf60a4fcd9f05185acceda4d0f382434d393e17864262c5d",
+        "alias": ".analysis/tmp-r2154-clean54c/empty-home",
+        "script": "1eb5cc8634d9421baa51ec4cb17c3402527f4b7710d6d539f8019a22b204b92c"
+      },
+      "clone": {
+        "head": "fa0b92962c3fd92012d170fdba8e77ba19d36eb2",
+        "tree": "c208f12e9b832fa5b89bda5cd43679d33d234107",
+        "tracked": 2078,
+        "clean_tracked": true
+      },
+      "log_selection": [
+        "Attempt 1/1 failed. Reason: Downloading from $GRADLE_971 failed: timeout (10000ms)"
+      ]
+    },
+    "timeout_experiment": {
+      "init": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T15:28:44+00:00",
+        "end_utc": "2026-12-31T15:28:44+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "core.longpaths=true",
+          "init",
+          "--quiet",
+          "--initial-branch=main",
+          "$ROOT/.analysis/c54d"
+        ]
+      },
+      "config": {
+        "cwd": ".analysis/c54d",
+        "start_utc": "2026-12-31T15:28:44+00:00",
+        "end_utc": "2026-12-31T15:28:44+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "core.longpaths=true",
+          "config",
+          "core.longpaths",
+          "true"
+        ]
+      },
+      "origin": {
+        "cwd": ".analysis/c54d",
+        "start_utc": "2026-12-31T15:28:44+00:00",
+        "end_utc": "2026-12-31T15:28:44+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "core.longpaths=true",
+          "remote",
+          "add",
+          "origin",
+          "$PUBLIC_REMOTE"
+        ]
+      },
+      "fetch": {
+        "cwd": ".analysis/c54d",
+        "start_utc": "2026-12-31T15:28:44+00:00",
+        "end_utc": "2026-12-31T15:28:53+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "core.longpaths=true",
+          "fetch",
+          "--quiet",
+          "--no-tags",
+          "--depth=1",
+          "$ROOT",
+          "fa0b92962c3fd92012d170fdba8e77ba19d36eb2"
+        ]
+      },
+      "checkout": {
+        "cwd": ".analysis/c54d",
+        "start_utc": "2026-12-31T15:28:53+00:00",
+        "end_utc": "2026-12-31T15:28:58+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "core.longpaths=true",
+          "checkout",
+          "--quiet",
+          "--detach",
+          "fa0b92962c3fd92012d170fdba8e77ba19d36eb2"
+        ]
+      },
+      "gradle": {
+        "cwd": ".analysis/c54d/polinex-src",
+        "start_utc": "2026-12-31T15:29:01+00:00",
+        "end_utc": "2026-12-31T15:34:23+00:00",
+        "exit": 1,
+        "expected_exit": 0,
+        "log_sha256": "5a2b28bd276cd0cd6412fdb539e33741c7d443b6fdca6860baa9a317e6a195b5",
+        "before": {
+          "count": 1515,
+          "sha256": "adffcef2738e1a5f311a63ab6dcd31eaba2be44643c0163f8ec266f91e5b72b8"
+        },
+        "after": {
+          "count": 1515,
+          "sha256": "adffcef2738e1a5f311a63ab6dcd31eaba2be44643c0163f8ec266f91e5b72b8"
+        },
+        "command": [
+          "$ROOT/.analysis/c54d/polinex-src/gradlew.bat",
+          "-I",
+          "gradle/source.init.gradle",
+          "build",
+          "--no-build-cache",
+          "--max-workers=1",
+          "--no-daemon",
+          "--console=plain",
+          "-Dorg.gradle.jvmargs=-Xmx1250m"
+        ]
+      },
+      "fresh": {
+        "utc": "2026-12-31T15:29:01+00:00",
+        "empty_gradle_home": true,
+        "empty_project_cache": true,
+        "empty_maven": true,
+        "source": {
+          "count": 1515,
+          "sha256": "adffcef2738e1a5f311a63ab6dcd31eaba2be44643c0163f8ec266f91e5b72b8"
+        },
+        "wrapper": "7a9ce74cff467ca1bf60a4fcd9f05185acceda4d0f382434d393e17864262c5d",
+        "alias": ".analysis/tmp-r2154-clean54d/empty-home",
+        "script": "ed2904aac8ef1dbcecfaf7cb56f859a6e5c231b7be074ddb22ed5b8c3e8bc181"
+      },
+      "clone": {
+        "head": "fa0b92962c3fd92012d170fdba8e77ba19d36eb2",
+        "tree": "c208f12e9b832fa5b89bda5cd43679d33d234107",
+        "tracked": 2078,
+        "clean_tracked": true
+      },
+      "log_selection": [
+        "Attempt 1/3 failed. Reason: Downloading from $GRADLE_971 failed: timeout (60000ms)",
+        "Attempt 2/3 failed. Reason: Downloading from $GRADLE_971 failed: timeout (60000ms)",
+        "Attempt 3/3 failed. Reason: Downloading from $GRADLE_971 failed: timeout (60000ms)"
+      ],
+      "overrides": {
+        "before": {
+          "count": 1515,
+          "sha256": "7b53ee3d2f38e72eae5b3877107860d75e469d587396c2eca05215dfc4e895a4"
+        },
+        "wrapper_source": "b8177ad860b448b587e0702899283f932fe643c32c69acd3b36c8765a79b67cf",
+        "wrapper_candidate": "e30d0a5967be1f447578c7b7ca8533ddcc70c2154d710f495d7e93924eab1497",
+        "only": [
+          "networkTimeout=60000",
+          "retries=2"
+        ]
+      }
+    },
+    "scope": "Earlier clone and fetch failed before build. Stock wrapper download timed out on the previous public commit. A 60s timeout and two retries in an isolated checkout also timed out. No wrapper changes published. These are separate transport failures."
+  }
+}

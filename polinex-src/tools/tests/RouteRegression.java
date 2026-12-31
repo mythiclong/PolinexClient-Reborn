@@ -27,6 +27,7 @@ public final class RouteRegression {
     private static final String ROTATION_READ = "298f6faf74c7d8fd13dca291a0eb5c65efc7a5cabdf35e1807d858535caba1e2";
     private static final String POWDER_ROUTE = "6120ff8048557b12f856034180c6431297564dc55746fadde5c2219167435209";
     private static final String POWDER_CHOICE = "d819bec3bbdeaa550cf0b7e0cfc682a0ecdf568d736ad65e74e19b700d235eed";
+    private static final String COMMISSION_PICK = "141b4979b57f11b6eebbde1c9854d9bb202561ef1d78d9167d2ccc98f1c427fe";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -208,6 +209,11 @@ public final class RouteRegression {
                 && direction.attempts() == 8135 && direction.interrupted() == 55
                 && direction.noPlayer() == 4 && direction.noSupport() == 2 && direction.reads() == 9748928L
                 && POWDER_CHOICE.equals(direction.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var picked = CommissionPickProbe.compare(archive, null);
+        OUTPUT.println("CommissionPick cases=" + picked.cases() + " sha256=" + picked.sha256());
+        boolean commissionPick = picked.cases() == 9316 && picked.assignments() == 3827
+                && picked.pending() == 1886 && picked.direct() == 1962 && picked.reads() == 51486
+                && picked.failures() == 1608 && COMMISSION_PICK.equals(picked.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }

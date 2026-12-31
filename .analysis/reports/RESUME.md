@@ -2,23 +2,24 @@
 
 ## 当前基线
 
-2026-12-31。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `d163e8a` 加工作树，公开父提交 `fa0b929`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/powder-direction-20261231.json` 查询。本机 `build.gradle` 单独保留。
+2026-12-31。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `2ba9d05` 加工作树，公开父提交 `b4f58b0`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/commission-pick-20261231.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-矮人委托 V2 的任务选择。核对单条委托、无矿点、距离相同及多候选时的胜者、返回对象与后续移动入口。随后检查矿点收集及完成回调。
+矮人委托 V2 的矿点收集。按 Y、X、Z 顺序读取邻近方块，复核候选去重、矿种分类和初始化状态。随后核对采集进度、精准瞄准和完成回调。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。684 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/commission-pick-20261231.json)修复矮人委托 V2 选中任务后误转数字的问题。9,316 个隔离场景与原包一致，涵盖区域和菜单回调。测试提供任务、距离和菜单数据。685 项内部检查通过，两种公开版源码入口产物一致。
+- [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
 - [WALK 转向](../evidence/restore/routes/rotation-read-20261231.json)修复 WALK 的坐标、角度和激活状态重复读取。7,681 次对照一致，2,650 次受控交错中旧版意外空值问题未再出现。
 - [委托工作线程](../evidence/restore/routes/commission-route-20261231.json)矮人委托 V2 到 WALK 工作线程的 14,827 个隔离用例一致。修复同目标首拒误报成功和默认参数分支。受控求解结果中有 2,220 次装入非空路线。
 - [主搜索与负坐标](../evidence/restore/routes/primary-search-20261231.json)覆盖 557 个搜索场景和 768 个净空判定。R2138 旧夹具抑制了 Y 和 Z 符号扩展，已撤回其负坐标结论。改为执行各自的原始坐标辅助类后 17,421 个邻点用例匹配。[单节点与长链回溯](../evidence/restore/routes/primary-20261231.json)匹配 319 例。旧实机对照在世界准备阶段中断，记为 VOID。
-- [初始化与实机](../evidence/restore/routes/managed-20261231.json)覆盖带开发依赖的单人世界、八种雪高、最近落脚点和 WALK → JUMP。该次独立运行因缺失 MiniMessage 中断。新包待重新启动验收。[空缓存联网构建](../evidence/restore/routes/movement-20261231.json)对应公开提交 `5246341`。
+- [初始化与实机](../evidence/restore/routes/managed-20261231.json)覆盖带开发依赖的单人世界、八种雪高、最近落脚点和 WALK → JUMP。该次独立运行因缺失 MiniMessage 中断。新包待重新启动验收。[空缓存联网构建](../evidence/restore/routes/movement-20261231.json)对应公开提交 `5246341`。[依赖空缓存复测](../evidence/restore/routes/runtime-cold-20261231.json)使用已安装的 Gradle 9.7.1，公开提交 `b4f58b0` 的产物与热缓存一致。此前 Wrapper 下载超时。
 - [主调用表](../evidence/restore/pathfinder-entries.tsv)、[网格求解器](../evidence/restore/routes/grid-20261231.json)、[WALK](../evidence/restore/routes/walk-20261231.json)和[单人直接请求](../evidence/r2069-walk-local-lifecycle/manifest.json)分开留证。近距停止无需进入目标方块。ClickGUI 的五参签名和坐标倍率盲扫无需重做。
 
 ## 已知缺陷与后续
 
-- 矮人委托 V2 的任务选择、矿点收集及完成回调、Ghost 近身避让存在静态差异，需逐项核验。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
+- 矮人委托 V2 的矿点收集、采集进度、精准瞄准、完成回调，以及 Ghost 近身避让、追踪取消和 OneTap 的刷新时机仍需核验。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
 - [native 清单](../evidence/restore/native-status.tsv)仍有 31 个原生声明和 28 个未匹配签名，其中 26 个为旧注册入口。正常宏入口、实体寻路、ClickGUI 配置、Route Editor、Powder、Commission、加载屏、航点、原版整机对照和授权服务器登录交互断开重连均待验收。
