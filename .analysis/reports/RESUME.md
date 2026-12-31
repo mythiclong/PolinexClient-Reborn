@@ -2,15 +2,16 @@
 
 ## 当前基线
 
-2026-12-31。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `a108ca5` 加工作树，公开父提交 `410379d`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/runtime-libraries-20261231.json` 查询。本机 `build.gradle` 单独保留。
+2026-12-31。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `d163e8a` 加工作树，公开父提交 `fa0b929`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/powder-direction-20261231.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-Powder Macro 的 MINE 寻路。核对候选路线的 3×3×4 邻域，验证排除中心列、重复禁区、累计惩罚、9 点与 10 点门槛。MOVE 的 WALK 请求与 MINE 的选路分开验收。
+矮人委托 V2 的任务选择。核对单条委托、无矿点、距离相同及多候选时的胜者、返回对象与后续移动入口。随后检查矿点收集及完成回调。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。682 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。684 项内部检查通过，两种公开版源码入口产物一致。
+- [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
 - [WALK 转向](../evidence/restore/routes/rotation-read-20261231.json)修复 WALK 的坐标、角度和激活状态重复读取。7,681 次对照一致，2,650 次受控交错中旧版意外空值问题未再出现。
 - [委托工作线程](../evidence/restore/routes/commission-route-20261231.json)矮人委托 V2 到 WALK 工作线程的 14,827 个隔离用例一致。修复同目标首拒误报成功和默认参数分支。受控求解结果中有 2,220 次装入非空路线。
 - [主搜索与负坐标](../evidence/restore/routes/primary-search-20261231.json)覆盖 557 个搜索场景和 768 个净空判定。R2138 旧夹具抑制了 Y 和 Z 符号扩展，已撤回其负坐标结论。改为执行各自的原始坐标辅助类后 17,421 个邻点用例匹配。[单节点与长链回溯](../evidence/restore/routes/primary-20261231.json)匹配 319 例。旧实机对照在世界准备阶段中断，记为 VOID。
@@ -19,5 +20,5 @@ Powder Macro 的 MINE 寻路。核对候选路线的 3×3×4 邻域，验证排�
 
 ## 已知缺陷与后续
 
-- Powder 评分、矮人委托 V2 的任务选择、矿点收集及完成回调、Ghost 近身避让存在静态差异，需逐项核验。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
+- 矮人委托 V2 的任务选择、矿点收集及完成回调、Ghost 近身避让存在静态差异，需逐项核验。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
 - [native 清单](../evidence/restore/native-status.tsv)仍有 31 个原生声明和 28 个未匹配签名，其中 26 个为旧注册入口。正常宏入口、实体寻路、ClickGUI 配置、Route Editor、Powder、Commission、加载屏、航点、原版整机对照和授权服务器登录交互断开重连均待验收。

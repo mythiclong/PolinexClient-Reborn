@@ -25,6 +25,8 @@ public final class RouteRegression {
     private static final String COMMISSION_ROUTE = "3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a";
     private static final String STRAFE = "55771c465ac9b3491f476fa4d0cadb81fb7d601a5ba8d2e7364e12e360fcc728";
     private static final String ROTATION_READ = "298f6faf74c7d8fd13dca291a0eb5c65efc7a5cabdf35e1807d858535caba1e2";
+    private static final String POWDER_ROUTE = "6120ff8048557b12f856034180c6431297564dc55746fadde5c2219167435209";
+    private static final String POWDER_CHOICE = "d819bec3bbdeaa550cf0b7e0cfc682a0ecdf568d736ad65e74e19b700d235eed";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -193,6 +195,19 @@ public final class RouteRegression {
                 && rotation.interruptions() == 2650 && rotation.moves() == 2211 && rotation.cancels() == 897
                 && rotation.retained() == 542 && rotation.injected() == 200 && rotation.invalid() == 5
                 && rotation.alternateNulls() == 12 && ROTATION_READ.equals(rotation.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var powderRoute = PowderRouteProbe.compare(archive, null);
+        OUTPUT.println("PowderRoute cases=" + powderRoute.cases() + " sha256=" + powderRoute.sha256());
+        boolean powderRouteOk = powderRoute.cases() == 4672 && powderRoute.routes() == 1445
+                && powderRoute.accepted() == 43 && powderRoute.direct() == 3227
+                && powderRoute.injected() == 455 && powderRoute.invalid() == 8
+                && powderRoute.reads() == 472489 && powderRoute.zoneVisits() == 441941
+                && POWDER_ROUTE.equals(powderRoute.sha256());
+        var direction = PowderChoiceProbe.compare(archive, null);
+        OUTPUT.println("PowderChoice cases=" + direction.cases() + " sha256=" + direction.sha256());
+        boolean powderChoiceOk = direction.cases() == 402 && direction.paths() == 217 && direction.turns() == 131
+                && direction.attempts() == 8135 && direction.interrupted() == 55
+                && direction.noPlayer() == 4 && direction.noSupport() == 2 && direction.reads() == 9748928L
+                && POWDER_CHOICE.equals(direction.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }

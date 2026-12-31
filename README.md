@@ -27,7 +27,7 @@ cd polinex-src
 
 macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前实测平台为 Windows。首次运行会联网获取 Gradle、Fabric 依赖和[锁定版本与 SHA-256 的运行库](polinex-src/gradle/runtime-libraries.tsv)。[公开提交 `5246341` 的联网构建](.analysis/evidence/restore/routes/movement-20261231.json)从全新 GitHub 克隆、空 Gradle 目录和空项目缓存开始，约 23 分钟完成。产物与同一提交的离线构建逐字节一致。本批新改动另在干净目录使用已有依赖复测。
 
-产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 25 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
+产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 27 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
 
 ### 修改寻路源码
 
@@ -68,11 +68,12 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | Dwarven Commission V2 | 备选点全部被占时等待 750 毫秒再重算。钛矿复评保留同分首项，修正使者识别及特殊实体的类型转换。[20,286 个隔离用例](.analysis/evidence/restore/routes/dwarven-dispatch-20261231.json)覆盖完整 tick 和三张状态表 | [14,827 个委托到 WALK 用例](.analysis/evidence/restore/routes/commission-route-20261231.json)校正首次拒绝返回值、重试和默认参数。受控求解器提供结果，2,220 次装入非空路线。实地移动、交互与交付待验 |
 | Ghost Macro 近距追踪 | 恢复左移键的按下和释放。距离不超过 3.4 格时清除四向移动并松开疾跑键，超过 4.9 格才疾跑。[20,470 个原包对照用例](.analysis/evidence/restore/routes/ghost-strafe-20261231.json)覆盖同哈希键名、八向选键、旧路线停止及距离边界 | 控制了实体、视角和按键对象。正常启用、实地追踪和攻击仍待验 |
 | WALK 视角更新 | 取消或切换目标时，当前帧继续使用已经读取的坐标或角度。修正 150 毫秒的时间比较。[7,681 个原包对照用例](.analysis/evidence/restore/routes/rotation-read-20261231.json)包括 2,650 次受控交错，旧版 710 个意外空值错误均已消失 | 测试指定了中断时机。实际调度频率、屏幕转向和玩家输入仍需实机验证 |
+| Powder 采矿寻路 | 修复邻域评分提前返回、侧路重试和选中路线被误转型。[4,672 个评分用例](.analysis/evidence/restore/routes/powder-neighborhood-20261231.json)与[402 个完整方向搜索场景](.analysis/evidence/restore/routes/powder-direction-20261231.json)对照原包。实际执行队列、扩展、回溯和选路，返回 217 条路径，其中 131 次选择侧路 | 测试提供落脚点与地形缓存。实际区块识别、宏启动和玩家跟随仍待实机验证 |
 | 路线与配置 | 恢复路线列表读写、伴生对象初始化、资源标识符和[错误 JSON 保留](.analysis/evidence/r2073-route-file-preservation/manifest.json)。原包与重建的列表引用和修改行为通过独立 JVM 对照 | Route Editor 正常导入、编辑、保存、重开，以及 ClickGUI 各页的显示和输入 |
 | 渲染依赖 | 从 6 个上游 Java 文件重建遮挡检测库。3,840 次查询的结果、方块读取、清理和缓存行为与参考库一致 | 游戏内可见性和最终画面 |
 | 其他模块 | [历史测试索引](.analysis/evidence/restore/history-batch.json)保留设置、命令、事件、矿区和馆藏等场景的构建与测试边界 | 其他 Commission 变体、加载屏、航点以及其他用户入口仍有缺口。真实服务器登录、交互、断开和重连尚未验收 |
 
-内部全树回归通过 **682 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五项 Gradle 回归可独立运行。各阶段的结果只适用于对应源码与测试条件。
+内部全树回归通过 **684 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五项 Gradle 回归可独立运行。各阶段的结果只适用于对应源码与测试条件。
 
 ## 参与还原
 
