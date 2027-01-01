@@ -572,24 +572,23 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
    }
 
    @NotNull
-   public final Vec3 b(@NotNull BlockPos var1) {
-      short var10001 = -4927;
-      short var10002 = 27770;
-      Intrinsics.checkNotNullParameter(var1, "pos");
-      return new Vec3(var1.getX() + 0.5, this.c(var1) + 0.05, var1.getZ() + 0.5);
+   public final Vec3 b(@NotNull BlockPos block) {
+      Intrinsics.checkNotNullParameter(block, "pos");
+      return new Vec3(block.getX() + 0.5, this.c(block) + 0.05, block.getZ() + 0.5);
    }
 
-   private final double c(BlockPos param1) {
+   private final double c(BlockPos block) {
       if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() == null) {
          return 1.0;
       }
       net.minecraft.client.multiplayer.ClientLevel level = this.a().level;
-      BlockState state = level == null ? null : level.getBlockState(param1);
+      BlockState state = level == null ? null : level.getBlockState(block);
+      // Snow layers and carpets use the full block top for this landing check.
       if (state != null && (state.getBlock() instanceof net.minecraft.world.level.block.SnowLayerBlock
          || state.getBlock() instanceof net.minecraft.world.level.block.CarpetBlock)) {
-         return param1.getY() + 1.0;
+         return block.getY() + 1.0;
       }
-      return lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(param1).y;
+      return lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(block).y;
    }
 
    @NotNull

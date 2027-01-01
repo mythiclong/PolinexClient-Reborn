@@ -45,9 +45,9 @@ public final class IIlIIlIlIlIlllIllIIllIllllIIlllIlIIllIIlIIlIIlIlllllIIllIllll
    @SubscribeEvent(
       priority = EventPriority.HIGH
    )
-   public final void a(@NotNull me.octo.client.events.impl.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl var1) {
+   public final void a(@NotNull me.octo.client.events.impl.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl event) {
       String guard = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
-      Intrinsics.checkNotNullParameter(var1, "event");
+      Intrinsics.checkNotNullParameter(event, "event");
       if (guard == null && (!this.ag() || this.ap().screen != null)) {
          return;
       }
@@ -72,17 +72,20 @@ public final class IIlIIlIlIlIlllIllIIllIllllIIlllIlIIllIIlIIlIIlIlllllIIllIllll
       }
 
       this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(57.0 + tag.getIntOr("tuned_transmission", 0));
-      boolean valid = guard == null && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl != null && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.a();
+      var first = guard == null ? this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl : null;
+      boolean valid = first != null && first.a();
       if (!valid && !IIIIIlIllllIlIIlIlllIIlIlllllIlllIlIlIlIIIlIlIlllllIIlIllIIIIlIlIlIIIIIIllIlIllIlIlll.a().ae()) {
          return;
       }
-      me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl != null && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.a()
+      var current = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
+      me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll color = current != null && current.a()
          ? new me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(IIIIIlIllllIlIIlIlllIIlIlllllIlllIlIlIlIIIlIlIlllllIIlIllIIIIlIlIlIIIIIIllIlIllIlIlll.c().j())
          : me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl;
-      if (guard != null || this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl == null) {
+      var selected = guard == null ? this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl : null;
+      if (selected == null) {
          return;
       }
-      BlockPos pos = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.b();
+      BlockPos pos = selected.b();
       if (pos == null) {
          return;
       }
@@ -102,172 +105,72 @@ public final class IIlIIlIlIlIlllIllIIllIllllIIlllIlIIllIIlIIlIIlIlllllIIllIllll
    }
 
    @SubscribeEvent
-   public final void a(@NotNull me.octo.client.events.impl.IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll var1) {
-      Object var14 = null; // PX-FIX
-      String var2;
-      IIlIIlIlIlIlllIllIIllIllllIIlllIlIIllIIlIIlIIlIlllllIIllIllllIIlllIlIIIllllIIlIlIIlll var9;
-      label96: {
-         String var10000 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
-         short var10002 = -25927;
-         short var10003 = 24121;
-         Intrinsics.checkNotNullParameter(var1, "event");
-         var2 = var10000;
-         boolean var8 = var1.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI instanceof ServerboundUseItemPacket;
-         if (var2 == null) {
-            if (!var8) {
-               return;
-            }
-
-            var9 = this;
-            if (var2 != null) {
-               break label96;
-            }
-
-            var8 = this.ag();
-         }
-
-         if (!var8) {
-            return;
-         }
-
-         var9 = this;
+   public final void a(@NotNull me.octo.client.events.impl.IlIIIlIlIIlIlllIlIIlIIllIllIlllllIIIlIllllIlIIIlIlIlllllIIIIIllIlllIlIlllllIlllIlIIll event) {
+      String guard = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
+      Intrinsics.checkNotNullParameter(event, "event");
+      if (!(event.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI instanceof ServerboundUseItemPacket)) {
+         return;
+      }
+      if (guard == null && (!this.ag() || this.ap().screen != null)) {
+         return;
       }
 
-      Minecraft var10 = var9.ap();
-      if (var2 == null) {
-         if (var10.screen != null) {
-            return;
-         }
+      LocalPlayer player = this.ap().player;
+      if (player == null) return;
+      ItemStack held = player.getMainHandItem();
+      if (held == null) return;
+      CompoundTag tag = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(held);
+      if (tag == null) return;
+      int merge = tag.getIntOr("ethermerge", 0);
+      boolean eligible = guard == null
+         ? merge == 1 || Intrinsics.areEqual(me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(tag), "ETHERWARP_CONDUIT")
+         : merge != 0;
+      if (!eligible || guard != null) return;
 
-         var10 = this.ap();
-      }
+      // Read the position and the validity separately, in the same order as the render handoff.
+      var hit = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
+      if (hit == null) return;
+      BlockPos block = hit.b();
+      if (block == null) return;
+      var current = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl;
+      if (current != null && !current.a()) return;
 
-      if (var10.player != null) {
-         ItemStack var12 = var10.player.getMainHandItem();
-         if (var12 != null) {
-            CompoundTag var13 = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .a(var12);
-            if (var13 != null) {
-               CompoundTag var4;
-               var4 = var13;
-               boolean var6 = false;
-               short var10001 = -25930;
-               short var19 = 11666;
-               var14 = var4.getIntOr("ethermerge", 0);
-               label72:
-               if (var2 == null) {
-                  if (((Boolean)(var14))) {
-                     String var15 = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                        .a(var4);
-                     var10001 = -25926;
-                     var19 = -13010;
-                     var14 = Intrinsics.areEqual(var15, "ETHERWARP_CONDUIT");
-                     if (var2 != null) {
-                        break label72;
-                     }
-
-                     if (((Boolean)(var14))) {
-                        var14 = 0;
-                        break label72;
-                     }
-                  }
-
-                  var14 = 1;
-               }
-
-               if ((((Boolean)var14 ? var4 : null)) != null) {
-                  if (var2 == null && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl != null) {
-                     BlockPos var16 = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.b();
-                     if (var16 != null) {
-                        BlockPos var3 = var16;
-                        boolean var7 = false;
-                        boolean var17;
-                        if (var2 == null && this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl != null) {
-                           var17 = this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl.a();
-                           if (var2 == null) {
-                              var17 = !var17;
-                           }
-                        } else {
-                           var17 = false;
-                        }
-
-                        if (!var17) {
-                           Vec3 var5 = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                              .b(var3);
-                           this.ap().executeIfPossible(null);
-                        }
-                     }
-                  }
-
-                  return;
-               }
-            }
-         }
-      }
+      Vec3 landing = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(block);
+      this.ap().executeIfPossible(() -> a(this, landing));
    }
 
    private final boolean ag() {
-      String var1;
-      boolean var2;
-      label33: {
-         var1 = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
-         if (var1 == null) {
-            LocalPlayer var10000 = this.ap().player;
-            if (var10000 != null) {
-               var2 = var10000.isShiftKeyDown();
-               if (var1 == null) {
-                  ;
-               }
-               break label33;
-            }
-         }
-
-         var2 = false;
+      String guard = lIIllIlllllllIIlIllIIIIIIllIlIlllIIIIlIIlIllIlllIllIllIlIlllIlIIlIIIlIIIlllIIllllIIIl.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.l();
+      if (guard == null) {
+         LocalPlayer player = this.ap().player;
+         if (player != null && player.isShiftKeyDown()) return true;
       }
-
-      if (!var2) {
-         short var10001 = -25921;
-         short var10002 = -16900;
-         var2 = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .a("sneak");
-         if (var1 != null) {
-            return var2;
-         }
-
-         if (!var2) {
-            return false;
-         }
-      }
-
-      return true;
+      return me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sneak");
    }
 
-   private static final void a(IIlIIlIlIlIlllIllIIllIllllIIlllIlIIllIIlIIlIIlIlllllIIllIllllIIlllIlIIIllllIIlIlIIlll var0, Vec3 var1) {
-      LocalPlayer var10000 = var0.ap().player;
-      if (var10000 != null) {
-         ClientPacketListener var2 = var10000.connection;
-         if (var10000.connection != null) {
-            double var10003 = var1.x;
-            double var10004 = var1.y;
-            double var10005 = var1.z;
-            LocalPlayer var10006 = var0.ap().player;
-            float var5 = var10006 != null ? var10006.getYRot() : 0.0F;
-            LocalPlayer var10007 = var0.ap().player;
-            float var6 = var10007 != null ? var10007.getXRot() : 0.0F;
-            LocalPlayer var10008 = var0.ap().player;
-            var2.send(new PosRot(var10003, var10004, var10005, var5, var6, var10008 != null ? var10008.onGround() : false, false));
+   private static final void a(IIlIIlIlIlIlllIllIIllIllllIIlllIlIIllIIlIIlIIlIlllllIIllIllllIIlllIlIIIllllIIlIlIIlll overlay, Vec3 landing) {
+      // The landing point is captured at submission. Player state is read when the task runs.
+      LocalPlayer player = overlay.ap().player;
+      if (player != null) {
+         ClientPacketListener connection = player.connection;
+         if (connection != null) {
+            double x = landing.x;
+            double y = landing.y;
+            double z = landing.z;
+            LocalPlayer yawSource = overlay.ap().player;
+            float yaw = yawSource != null ? yawSource.getYRot() : 0.0F;
+            LocalPlayer pitchSource = overlay.ap().player;
+            float pitch = pitchSource != null ? pitchSource.getXRot() : 0.0F;
+            LocalPlayer groundSource = overlay.ap().player;
+            connection.send(new PosRot(x, y, z, yaw, pitch, groundSource != null && groundSource.onGround(), false));
          }
       }
 
-      var10000 = var0.ap().player;
-      if (var10000 != null) {
-         var10000.setPos(var1.x, var1.y, var1.z);
-      }
+      player = overlay.ap().player;
+      if (player != null) player.setPos(landing.x, landing.y, landing.z);
 
-      var10000 = var0.ap().player;
-      if (var10000 != null) {
-         var10000.setDeltaMovement(0.0, 0.0, 0.0);
-      }
+      player = overlay.ap().player;
+      if (player != null) player.setDeltaMovement(0.0, 0.0, 0.0);
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -669,10 +572,7 @@ while (true) {
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-      public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker px) {
+      public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker marker) {
          this();
       }
 
@@ -681,11 +581,11 @@ while (true) {
 
       @NotNull
       public final IIlIIlIlIlIlllIllIIllIllllIIlllIlIIllIIlIIlIIlIlllllIIllIllllIIlllIlIIIllllIIlIlIIlll a() {
-         return IIlIIlIlIlIlllIllIIllIllllIIlllIlIIllIIlIIlIIlIlllllIIllIllllIIlllIlIIIllllIIlIlIIlll.lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
+         return IIlIIlIlIlIlllIllIIllIllllIIlllIlIIllIIlIIlIIlIlllllIIllIllllIIlllIlIIIllllIIlIlIIlll.ah();
       }
    }
 
-  // PX-FIX synth restored from jar bytecode
-  // PX-FIX synth restored from jar bytecode: getstatic + return
-  public static me.octo.client.IIlIIlIlIlIlllIllIIllIllllIIlllIlIIllIIlIIlIIlIlllllIIllIllllIIlllIlIIIllllIIlIlIIlll ah() { return lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll; }
+   public static final IIlIIlIlIlIlllIllIIllIllllIIlllIlIIllIIlIIlIIlIlllllIIllIllllIIlllIlIIIllllIIlIlIIlll ah() {
+      return lIlIIIlIlIllllIlIIllIIllIIIIllllIIlIIlllIlIIIlIIlIIIlllIlIllIIlIllllIIIlIlIllIIllIlll;
+   }
 }

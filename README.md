@@ -27,7 +27,7 @@ cd polinex-src
 
 macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前实测平台为 Windows。首次运行会联网获取 Gradle、Fabric 依赖和[锁定版本与 SHA-256 的运行库](polinex-src/gradle/runtime-libraries.tsv)。[公开提交 `5246341` 的联网构建](.analysis/evidence/restore/routes/movement-20261231.json)从全新 GitHub 克隆、空 Gradle 目录和空项目缓存开始，约 23 分钟完成。产物与同一提交的离线构建逐字节一致。[公开提交 `b4f58b0` 的依赖复测](.analysis/evidence/restore/routes/runtime-cold-20261231.json)在本地检出公开提交，使用已安装的 Gradle 9.7.1 和全空依赖缓存，约 10 分钟完成，产物也一致。此前重新下载 Wrapper 发行包超时。当前批次另用已有依赖在干净目录复测。
 
-产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 63 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
+产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 64 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
 
 ### 修改寻路源码
 
@@ -36,7 +36,7 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | [主求解器 PackedPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java)、[落脚面积比较器](polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java)、[WALK 控制器](polinex-src/readable/me/octo/client/WalkController.java)和[运动模拟器](polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementSimulator.java) | [13 个类型、219 个方法、137 个字段和 50 个参数](polinex-src/mappings/packed.tsv) | `-PreadablePacked` |
 | [网格求解器 GridPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/GridPathfinder.java) | [网格求解器名称对照表](polinex-src/mappings/grid.tsv) | `-PreadableGrid` |
 | [路线规划与步型](polinex-src/readable/me/octo/client/utils/player/pathfinder/NativeRoutePlanner.java)、[落脚面积比较](polinex-src/readable/me/octo/client/utils/player/pathfinder/FootprintAreaComparator.java)、[路径后处理](polinex-src/readable/me/octo/client/utils/player/pathfinder/RoutePostProcessor.java)、[移动按键](polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementKeys.java) | [6 个类型、31 个方法、13 个字段和 44 个参数](polinex-src/mappings/routes.tsv) | `-PreadableRoutes` |
-| [传送控制器 EtherwarpController](polinex-src/readable/me/octo/client/EtherwarpController.java)、[物品交互队列](polinex-src/readable/me/octo/client/utils/player/PlayerInteractionQueue.java)、[瞄点选择](polinex-src/readable/me/octo/client/utils/player/EtherwarpTargeting.java)和[评分比较器](polinex-src/readable/me/octo/client/utils/player/EtherwarpAimComparator.java) | [9 个类型、62 个方法和 71 个字段](polinex-src/mappings/etherwarp.tsv) | `-PreadableEtherwarp` |
+| [传送控制器 EtherwarpController](polinex-src/readable/me/octo/client/EtherwarpController.java)、[物品交互队列](polinex-src/readable/me/octo/client/utils/player/PlayerInteractionQueue.java)、[瞄点选择](polinex-src/readable/me/octo/client/utils/player/EtherwarpTargeting.java)、[评分比较器](polinex-src/readable/me/octo/client/utils/player/EtherwarpAimComparator.java)和[落点显示](polinex-src/readable/me/octo/client/EtherwarpOverlay.java) | [11 个类型、70 个方法和 74 个字段](polinex-src/mappings/etherwarp.tsv) | `-PreadableEtherwarp` |
 
 默认构建读取 `src/main/java`。编辑上表文件后，从 `polinex-src` 运行以下命令。按需保留对应的构建选项。命名依据是原包的字段、签名和调用行为，仍有部分符号沿用混淆名。
 
@@ -111,11 +111,12 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | Etherwarp 瞄准和物品使用 | 恢复精确与邻近命中、侧移、失败重试和物品使用队列。修复待处理标志的重复读取 | [12,288 个场景](.analysis/evidence/restore/routes/etherwarp-action-20270101.json)一致。1,024 次受控交错中，旧版会提前一次事件处理请求。1,858 个物品使用包只交给内存监听器 |
 | Etherwarp 瞄点选择 | 恢复六面网格、粗细两次搜索、命中评分和同分排序。补齐空网格检查，恢复回退时先验空再转型的顺序 | [7,646 个对照](.analysis/evidence/restore/routes/etherwarp-target-20270101.json)一致。旧版有 382 处执行过程差异，选点结果相同。世界射线由测试提供 |
 | Etherwarp 世界射线 | 连接瞄点搜索、角度取整、逐格射线和两格净空检查。修正命中对象的默认复制分支与未命中取值路径 | [6,909 个对照](.analysis/evidence/restore/routes/etherwarp-world-20270101.json)一致。测试使用 Minecraft 的方块状态和受控区块，尚未实机传送 |
+| Etherwarp Overlay | 修复使用物品时把整数标签转为布尔值的异常。恢复渲染命中向客户端任务传递落点，以及按执行时玩家状态更新位置和速度的顺序 | [5,568 个对照](.analysis/evidence/restore/routes/etherwarp-overlay-20270101.json)一致，旧包的 1,886 次类型转换异常消失。996 个任务仅在受控环境中执行，未连服 |
 | 路线与配置 | 恢复路线列表读写、伴生对象初始化、资源标识符和[错误 JSON 保留](.analysis/evidence/r2073-route-file-preservation/manifest.json)。原包与重建的列表引用和修改行为通过独立 JVM 对照 | Route Editor 正常导入、编辑、保存、重开，以及 ClickGUI 各页的显示和输入 |
 | 渲染依赖 | 从 6 个上游 Java 文件重建遮挡检测库。3,840 次查询的结果、方块读取、清理和缓存行为与参考库一致 | 游戏内可见性和最终画面 |
 | 其他模块 | [历史测试索引](.analysis/evidence/restore/history-batch.json)保留设置、命令、事件、矿区和馆藏等场景的构建与测试边界 | 其他 Commission 变体、加载屏、航点以及其他用户入口仍有缺口。真实服务器登录、交互、断开和重连尚未验收 |
 
-内部全树回归通过 **720 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五个 Gradle 回归任务可独立运行。各阶段的结果只适用于对应源码与测试条件。
+内部全树回归通过 **721 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五个 Gradle 回归任务可独立运行。各阶段的结果只适用于对应源码与测试条件。
 
 ## 参与还原
 

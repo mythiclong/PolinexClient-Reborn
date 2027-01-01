@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `52c749f` 加工作树，公开父提交 `8493ec1`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/etherwarp-world-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `d21a4b9` 加工作树，公开父提交 `bbf7281`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/etherwarp-overlay-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-优先修复 Etherwarp Overlay 收到物品使用事件后将整数转成布尔、提交空任务的错误。对照从渲染命中到客户端任务的坐标与动作顺序，再核查宏调用方和瞄点缓存。
+修复 Gemstone Macro 调用 Etherwarp 的顺序。核对当前点、下一传送点、LAST_MINE 列表及采矿器未启动、运行中和完成后的状态转移。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/etherwarp-world-20270101.json)Etherwarp 世界射线、净空和命中复制的 6,909 个受控对照通过。旧版 28 个结果差异来自备用复制分支，尚未证明会改变正常传送。当前使用受控区块和 Minecraft 方块状态。720 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/etherwarp-overlay-20270101.json)Etherwarp Overlay 使用事件和延迟任务通过 5,568 个对照。旧包的 1,886 次错误类型转换和 996 个缺失任务已纠正。测试接收器在内存中记录动作，渲染止于绘制调用。721 项内部检查通过，两种公开版源码入口产物一致。
 - [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
