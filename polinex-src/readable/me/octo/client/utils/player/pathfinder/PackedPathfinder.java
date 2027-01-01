@@ -2679,58 +2679,44 @@ public final class PackedPathfinder
       private static String[] b;
 
       @NotNull
-      public final PackedPathfinder.PathNode getByPosition(
-         long var1
-      ) {
-         Object var10000 = this.heap
-            .get(this.indexByPosition.get(var1));
-         short var10002 = 10889;
-         short var10003 = -21759;
-         Intrinsics.checkNotNullExpressionValue(var10000, "get(...)");
-         return (PackedPathfinder.PathNode)var10000;
+      public final PackedPathfinder.PathNode getByPosition(long position) {
+         // The map's default index is zero. Call containsPosition before looking up an unknown key.
+         Object value = this.heap.get(this.indexByPosition.get(position));
+         Intrinsics.checkNotNullExpressionValue(value, "get(...)");
+         return (PackedPathfinder.PathNode)value;
       }
 
-      public final void push(
-         @NotNull PackedPathfinder.PathNode var1
-      ) {
-         short var10001 = 10890;
-         short var10002 = -10001;
-         Intrinsics.checkNotNullParameter(var1, "node");
-         this.heap.add(var1);
-         int var2 = this.heap.size() - 1;
-         ((Map)this.indexByPosition).put(var1.getPosition(), var2);
-         this.siftUp(var2);
+      public final void push(@NotNull PackedPathfinder.PathNode node) {
+         Intrinsics.checkNotNullParameter(node, "node");
+         this.heap.add(node);
+         int index = this.heap.size() - 1;
+         ((Map<Long, Integer>)this.indexByPosition).put(node.getPosition(), index);
+         this.siftUp(index);
       }
 
       @NotNull
       public final PackedPathfinder.PathNode popMin() {
-         int var10000 = PackedPathfinder.Bounds.k();
-         Object var10001 = this.heap.get(0);
-         short var10003 = 10895;
-         short var10004 = -5162;
-         Intrinsics.checkNotNullExpressionValue(var10001, "get(...)");
-         PackedPathfinder.PathNode var2 = (PackedPathfinder.PathNode)var10001;
-         int var1 = var10000;
-         this.indexByPosition.remove(var2.getPosition());
-         Object var4 = this.heap;
-         if (var1 != 0) {
-            if (this.heap.size() == 1) {
+         int mode = PackedPathfinder.Bounds.k();
+         Object first = this.heap.get(0);
+         Intrinsics.checkNotNullExpressionValue(first, "get(...)");
+         PackedPathfinder.PathNode minimum = (PackedPathfinder.PathNode)first;
+         this.indexByPosition.remove(minimum.getPosition());
+
+         ArrayList<?> values = this.heap;
+         Object last = values;
+         if (mode != 0) {
+            if (values.size() == 1) {
                this.heap.remove(0);
-               return var2;
+               return minimum;
             }
-
-            var4 = this.heap
-               .remove(this.heap.size() - 1);
-            short var10002 = 10891;
-            var10003 = 29186;
-            Intrinsics.checkNotNullExpressionValue(var4, "removeAt(...)");
+            last = this.heap.remove(this.heap.size() - 1);
+            Intrinsics.checkNotNullExpressionValue(last, "removeAt(...)");
          }
-
-         PackedPathfinder.PathNode var3 = (PackedPathfinder.PathNode)var4;
-         this.heap.set(0, var3);
-         ((Map)this.indexByPosition).put(var3.getPosition(), 0);
+         PackedPathfinder.PathNode replacement = (PackedPathfinder.PathNode)last;
+         this.heap.set(0, replacement);
+         ((Map<Long, Integer>)this.indexByPosition).put(replacement.getPosition(), 0);
          this.siftDown(0);
-         return var2;
+         return minimum;
       }
 
       public final void clear() {
@@ -2738,37 +2724,22 @@ public final class PackedPathfinder
          this.indexByPosition.clear();
       }
 
-      public final boolean containsPosition(long var1) {
-         return this.indexByPosition.containsKey(var1);
+      public final boolean containsPosition(long position) {
+         return this.indexByPosition.containsKey(position);
       }
 
-      public final void replace(
-         @NotNull PackedPathfinder.PathNode var1
-      ) {
-         short var10001 = 10888;
-         short var10002 = 22266;
-         Intrinsics.checkNotNullParameter(var1, "node");
-         int var10000 = PackedPathfinder.Bounds.k();
-         int var3 = this.indexByPosition.get(var1.getPosition());
-         double var4 = this.heap.get(var3).getTotalScore();
-         int var2 = var10000;
-         this.heap.set(var3, var1);
-         double var7;
-         var10000 = (var7 = var1.getTotalScore()) == var4 ? 0 : (var7 < var4 ? -1 : 1);
-         if (var2 != 0) {
-            if (var10000 < 0) {
-               this.siftUp(var3);
-               if (var2 != 0) {
-                  return;
-               }
-            }
+      public final void replace(@NotNull PackedPathfinder.PathNode node) {
+         Intrinsics.checkNotNullParameter(node, "node");
+         int mode = PackedPathfinder.Bounds.k();
+         int index = this.indexByPosition.get(node.getPosition());
+         double previous = this.heap.get(index).getTotalScore();
+         this.heap.set(index, node);
 
-            double var8;
-            var10000 = (var8 = var1.getTotalScore()) == var4 ? 0 : (var8 > var4 ? 1 : -1);
-         }
-
-         if (var10000 > 0) {
-            this.siftDown(var3);
+         double score = node.getTotalScore();
+         if (mode != 0 && score < previous) {
+            this.siftUp(index);
+         } else if (mode != 0 ? node.getTotalScore() > previous : !(score <= previous)) {
+            this.siftDown(index);
          }
       }
 
@@ -2777,154 +2748,65 @@ public final class PackedPathfinder
       }
 
       public final boolean isNotEmpty() {
-         int var1 = PackedPathfinder.Bounds.k();
-         boolean var10000 = this.heap.isEmpty();
-         if (var1 != 0) {
-            var10000 = !var10000;
-         }
-
-         return var10000;
+         int mode = PackedPathfinder.Bounds.k();
+         boolean empty = ((java.util.Collection<?>)this.heap).isEmpty();
+         return mode != 0 ? !empty : empty;
       }
 
-      private final void siftUp(int var1) {
-         int var10000 = PackedPathfinder.Bounds.j();
-         int var3 = var1;
-         int var2 = var10000;
-         Object var7 = this.heap.get(var1);
-         short var10002 = 10895;
-         short var10003 = -5162;
-         Intrinsics.checkNotNullExpressionValue(var7, "get(...)");
-         PackedPathfinder.PathNode var4 = (PackedPathfinder.PathNode)var7;
+      private final void siftUp(int index) {
+         int mode = PackedPathfinder.Bounds.j();
+         Object value = this.heap.get(index);
+         Intrinsics.checkNotNullExpressionValue(value, "get(...)");
+         PackedPathfinder.PathNode moving = (PackedPathfinder.PathNode)value;
+         while (index > 0) {
+            int parentIndex = (index - 1) / 2;
+            Object item = this.heap.get(parentIndex);
+            Intrinsics.checkNotNullExpressionValue(item, "get(...)");
+            PackedPathfinder.PathNode parent = (PackedPathfinder.PathNode)item;
+            if (parent.getTotalScore() <= moving.getTotalScore() || mode != 0) return;
 
-         while (var3 > 0) {
-            int var5 = (var3 - 1) / 2;
-            Object var8 = this.heap.get(var5);
-            var10002 = 10895;
-            var10003 = -5162;
-            Intrinsics.checkNotNullExpressionValue(var8, "get(...)");
-            PackedPathfinder.PathNode var6 = (PackedPathfinder.PathNode)var8;
-            double var12 = var6.getTotalScore(), childScore = var4.getTotalScore();
-            var10000 = var12 == childScore ? 0 : (var12 < childScore ? -1 : 1);
-            if (var2 == 0) {
-               if (var10000 <= 0 && var2 == 0) {
-                  break;
-               }
-
-               this.heap.set(var3, var6);
-               this.heap.set(var5, var4);
-               ((Map)this.indexByPosition).put(var6.getPosition(), var3);
-               ((Map)this.indexByPosition).put(var4.getPosition(), var5);
-               var10000 = var5;
-            }
-
-            var3 = var10000;
-            if (var2 != 0) {
-               break;
-            }
+            this.heap.set(index, parent);
+            this.heap.set(parentIndex, moving);
+            ((Map<Long, Integer>)this.indexByPosition).put(parent.getPosition(), index);
+            ((Map<Long, Integer>)this.indexByPosition).put(moving.getPosition(), parentIndex);
+            index = parentIndex;
          }
       }
 
-      private final void siftDown(int var1) {
-      PackedPathfinder.PathNode var12 = null; // PX-FIX
-         int var3 = this.heap.size();
-         int var10000 = PackedPathfinder.Bounds.k();
-         int var4 = var1;
-         int var2 = var10000;
-         Object var10 = this.heap.get(var1);
-         short var10002 = 10895;
-         short var10003 = -5162;
-         Intrinsics.checkNotNullExpressionValue(var10, "get(...)");
-         PackedPathfinder.PathNode var5 = (PackedPathfinder.PathNode)var10;
-
+      private final void siftDown(int index) {
+         int size = this.heap.size();
+         int mode = PackedPathfinder.Bounds.k();
+         Object value = this.heap.get(index);
+         Intrinsics.checkNotNullExpressionValue(value, "get(...)");
+         PackedPathfinder.PathNode moving = (PackedPathfinder.PathNode)value;
          do {
-            int var8;
-            label53: {
-               label52: {
-                  label51: {
-                     label59: {
-                        int var10001;
-                        label60: {
-                           label48: {
-                              int var6 = 2 * var4 + 1;
-                              int var7 = 2 * var4 + 2;
-                              var8 = -1;
-                              if (var6 < var3) {
-                                 var8 = var6;
-                                 var10000 = var7;
-                                 var10001 = var3;
-                                 if (var2 == 0 || var2 == 0) {
-                                    break label60;
-                                 }
-
-                                 if (var7 < var3) {
-                                    double var16;
-                                    var10000 = (
-                                             var16 = this.heap.get(var7).getTotalScore()
-                                                - this.heap.get(var6).getTotalScore()
-                                          )
-                                          == 0.0
-                                       ? 0
-                                       : (var16 < 0.0 ? -1 : 1);
-                                    if (var2 == 0) {
-                                       break label48;
-                                    }
-
-                                    if (var10000 < 0) {
-                                       var8 = var7;
-                                    }
-                                 }
-                              }
-
-                              var10000 = var8;
-                           }
-
-                           if (var2 == 0) {
-                              break label59;
-                           }
-
-                           var10001 = -1;
-                        }
-
-                        if (var10000 == var10001) {
-                           break label51;
-                        }
-
-                        var12 = var5;
-                        if (var2 == 0) {
-                           break label53;
-                        }
-
-                        double var17 = var5.getTotalScore();
-                        double childScore = this.heap.get(var8).getTotalScore();
-                        var10000 = var17 == childScore
-                           ? 0
-                           : (var17 < childScore ? -1 : 1);
-                     }
-
-                     if (var10000 > 0) {
-                        break label52;
-                     }
-                  }
-
-                  if (var2 != 0) {
-                     break;
-                  }
+            int left = 2 * index + 1;
+            int right = 2 * index + 2;
+            int child = -1;
+            boolean reuseMoving = false;
+            if (left < size) {
+               child = left;
+               if (mode == 0) {
+                  reuseMoving = right != size;
+               } else if (right < size && this.heap.get(right).getTotalScore() < this.heap.get(left).getTotalScore()) {
+                  child = right;
                }
-
-               Object var13 = this.heap.get(var8);
-               var10002 = 10895;
-               var10003 = -5162;
-               Intrinsics.checkNotNullExpressionValue(var13, "get(...)");
-               var12 = (PackedPathfinder.PathNode)var13;
             }
 
-            PackedPathfinder.PathNode var9 = var12;
-            this.heap.set(var4, var9);
-            this.heap.set(var8, var5);
-            ((Map)this.indexByPosition).put(var9.getPosition(), var4);
-            ((Map)this.indexByPosition).put(var5.getPosition(), var8);
-            var4 = var8;
-         } while (var2 != 0);
+            PackedPathfinder.PathNode next = moving;
+            if (!reuseMoving) {
+               // Keep the left child on ties. The <= check also preserves unordered score behavior.
+               if (mode != 0 && (child == -1 || moving.getTotalScore() <= this.heap.get(child).getTotalScore())) return;
+               Object item = this.heap.get(child);
+               Intrinsics.checkNotNullExpressionValue(item, "get(...)");
+               next = (PackedPathfinder.PathNode)item;
+            }
+            this.heap.set(index, next);
+            this.heap.set(child, moving);
+            ((Map<Long, Integer>)this.indexByPosition).put(next.getPosition(), index);
+            ((Map<Long, Integer>)this.indexByPosition).put(moving.getPosition(), child);
+            index = child;
+         } while (mode != 0);
       }
 
       // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -3980,20 +3862,13 @@ public final class PackedPathfinder
       private Long parent;
       private static String a;
 
-      public PathNode(
-         long var1,
-         byte var3,
-         @NotNull PackedPathfinder.Offset var4,
-         double var5
-      ) {
-         Intrinsics.checkNotNullParameter(var4, a);
+      public PathNode(long position, byte terrain, @NotNull PackedPathfinder.Offset offset, double height) {
+         Intrinsics.checkNotNullParameter(offset, a);
          super();
-         this.position = var1;
-         this.terrain = var3;
-         this.offset = var4;
-         this.surfaceY = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .c(this.position)
-            + var5;
+         this.position = position;
+         this.terrain = terrain;
+         this.offset = offset;
+         this.surfaceY = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(this.position) + height;
       }
 
       public final long getPosition() {
@@ -4017,26 +3892,26 @@ public final class PackedPathfinder
          return this.totalScore;
       }
 
-      public final void setTotalScore(double var1) {
-         this.totalScore = var1;
+      public final void setTotalScore(double score) {
+         this.totalScore = score;
       }
 
       public final double getHeuristic() {
          return this.heuristic;
       }
 
-      public final void setHeuristic(double var1) {
-         this.heuristic = var1;
+      public final void setHeuristic(double estimate) {
+         this.heuristic = estimate;
       }
 
       public final double getTravelCost() {
          return this.travelCost;
       }
 
-      public final void setTravelCost(double var1) {
-         this.travelCost = var1;
-         this.totalScore = this.heuristic
-            + this.travelCost;
+      public final void setTravelCost(double cost) {
+         // Assigning travel cost commits the current estimate to the queue score.
+         this.travelCost = cost;
+         this.totalScore = this.heuristic + this.travelCost;
       }
 
       @Nullable
@@ -4044,8 +3919,8 @@ public final class PackedPathfinder
          return this.parent;
       }
 
-      public final void setParent(@Nullable Long var1) {
-         this.parent = var1;
+      public final void setParent(@Nullable Long parent) {
+         this.parent = parent;
       }
 
       // $VF: Irreducible bytecode was duplicated to produce valid code

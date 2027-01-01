@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `e976fa0` 加工作树，公开父提交 `8bd4f76`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/packed-support-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `60bfaa2` 加工作树，公开父提交 `5580f53`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/packed-heap-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-核对主求解器的二叉堆、位置索引和节点评分。验证重复键、空队列、更新顺序、浮点边界以及异常后的容器状态。
+从 WALK 实际调用的 Etherwarp 控制器入口还原传送步骤。核对默认选槽、跨帧瞄准缓存、超时、重试和重置，保留兼容分支与反射名称。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/packed-support-20270101.json)单列、最近落脚点与实体支撑的 4,997 项对照通过，含 1,200 个面积排序用例。旧版测试挂钩未识别反向条件跳转，超时作废，修正测试后全部重跑。715 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/packed-heap-20270101.json)二叉堆和节点的 26,197 次操作通过原包对照。修正弹出时的重复读和空队列检查的接收者，旧版与新版的结果一致。716 项内部检查通过，两种公开版源码入口产物一致。
 - [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
