@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `ffaf2a2` 加工作树，公开父提交 `a533e1f`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/packed-cache-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `e98dec5` 加工作树，公开父提交 `ddd8d4b`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/packed-entry-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-核对从玩家和指定起点进入主搜索的两条默认参数桥。比较掩码、玩家支撑点、实际搜索结果和统计消息，区分备用分支参数与可见行为。
+还原单列邻点、附近支撑点和实体脚下落点。验证扫描边界、净空、面积排序、平局顺序和梯子回退。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/packed-cache-20270101.json)换区缓存 274 项对照一致。修复零模式多读单例与打开失败后多调关闭的差异。文件和映射为真实临时数据，区域与调度受控。713 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/packed-entry-20270101.json)两条入口及统计的 2,954 项比较通过。备用分支 924 个调用的布尔真值已对齐，原整数 2 或 4 与 Java 的 1 仍有表示差异，未观察到结果变化。714 项内部检查通过，两种公开版源码入口产物一致。
 - [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
