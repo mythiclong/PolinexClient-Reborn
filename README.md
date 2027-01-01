@@ -27,13 +27,13 @@ cd polinex-src
 
 macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前实测平台为 Windows。首次运行会联网获取 Gradle、Fabric 依赖和[锁定版本与 SHA-256 的运行库](polinex-src/gradle/runtime-libraries.tsv)。[公开提交 `5246341` 的联网构建](.analysis/evidence/restore/routes/movement-20261231.json)从全新 GitHub 克隆、空 Gradle 目录和空项目缓存开始，约 23 分钟完成。产物与同一提交的离线构建逐字节一致。[公开提交 `b4f58b0` 的依赖复测](.analysis/evidence/restore/routes/runtime-cold-20261231.json)在本地检出公开提交，使用已安装的 Gradle 9.7.1 和全空依赖缓存，约 10 分钟完成，产物也一致。此前重新下载 Wrapper 发行包超时。当前批次另用已有依赖在干净目录复测。
 
-产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 42 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
+产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 43 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
 
 ### 修改寻路源码
 
 | 可编辑源码 | 名称依据 | 构建选项 |
 | --- | --- | --- |
-| [主求解器 PackedPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java)、[落脚面积比较器](polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java)、[WALK 控制器](polinex-src/readable/me/octo/client/WalkController.java)和[运动模拟器](polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementSimulator.java) | [13 个类型、181 个方法、107 个字段和 50 个参数](polinex-src/mappings/packed.tsv) | `-PreadablePacked` |
+| [主求解器 PackedPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java)、[落脚面积比较器](polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java)、[WALK 控制器](polinex-src/readable/me/octo/client/WalkController.java)和[运动模拟器](polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementSimulator.java) | [13 个类型、184 个方法、107 个字段和 50 个参数](polinex-src/mappings/packed.tsv) | `-PreadablePacked` |
 | [网格求解器 GridPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/GridPathfinder.java) | [网格求解器名称对照表](polinex-src/mappings/grid.tsv) | `-PreadableGrid` |
 | [路线规划与步型](polinex-src/readable/me/octo/client/utils/player/pathfinder/NativeRoutePlanner.java)、[落脚面积比较](polinex-src/readable/me/octo/client/utils/player/pathfinder/FootprintAreaComparator.java)、[路径后处理](polinex-src/readable/me/octo/client/utils/player/pathfinder/RoutePostProcessor.java)、[移动按键](polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementKeys.java) | [6 个类型、31 个方法、13 个字段和 44 个参数](polinex-src/mappings/routes.tsv) | `-PreadableRoutes` |
 
@@ -89,11 +89,12 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | WALK 窄道与采样 | 恢复路段选择、两侧空间判断和可达采样点筛选。[5,689 个场景](.analysis/evidence/restore/routes/walk-segments-20270101.json)均匹配，含 39,880 次碰撞查询 | 修复前的 11 处差异均为备用分支异常。使用受控玩家与地形，实机待验 |
 | WALK 按键与跳跃 | 串联移动派发、方向评分、横向偏移与逐步碰撞预测。[6,636 个受控场景](.analysis/evidence/restore/routes/walk-dispatch-20270101.json)中，51 处调用或结果差异降至零，其中 9 处影响最终按键 | 修复集中在备用分支的侧移判断与跳跃默认参数。真实键盘及游戏内路径待验 |
 | WALK 路线绘制 | 恢复绘制入口的状态读取和备用分支，整理曲线插值与六面裁剪。[4,097 个场景](.analysis/evidence/restore/routes/walk-overlay-20270101.json)中比对了 89,656 次顶点颜色写入及异常清理 | 24 个备用场景的结果或调用发生变化。普通分支顶点已一致，游戏内画面未验 |
+| WALK 传送前移动 | 只用首个 ETHERWARP 之前的连续步行节点选方向。恢复单点按键、最近八次方向判断和历史读取顺序。[68,802 个受控用例](.analysis/evidence/restore/routes/walk-approach-20270101.json)与原包一致 | 修复了传送后路线让角色在传送前误向左移的情况。未实测游戏内传送 |
 | 路线与配置 | 恢复路线列表读写、伴生对象初始化、资源标识符和[错误 JSON 保留](.analysis/evidence/r2073-route-file-preservation/manifest.json)。原包与重建的列表引用和修改行为通过独立 JVM 对照 | Route Editor 正常导入、编辑、保存、重开，以及 ClickGUI 各页的显示和输入 |
 | 渲染依赖 | 从 6 个上游 Java 文件重建遮挡检测库。3,840 次查询的结果、方块读取、清理和缓存行为与参考库一致 | 游戏内可见性和最终画面 |
 | 其他模块 | [历史测试索引](.analysis/evidence/restore/history-batch.json)保留设置、命令、事件、矿区和馆藏等场景的构建与测试边界 | 其他 Commission 变体、加载屏、航点以及其他用户入口仍有缺口。真实服务器登录、交互、断开和重连尚未验收 |
 
-内部全树回归通过 **699 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五个 Gradle 回归任务可独立运行。各阶段的结果只适用于对应源码与测试条件。
+内部全树回归通过 **700 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五个 Gradle 回归任务可独立运行。各阶段的结果只适用于对应源码与测试条件。
 
 ## 参与还原
 

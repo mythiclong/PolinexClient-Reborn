@@ -19,7 +19,7 @@ import static org.objectweb.asm.Opcodes.*;
  * The keyboard, timers, view source, player, terrain, route values and missing-player
  * fallback are external test inputs. Nothing here writes to the operating system.
  */
-public final class WalkDispatchProbe extends StepPhysicsProbe {
+public class WalkDispatchProbe extends StepPhysicsProbe {
     static final String W="me/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll",METRIC="me/octo/client/utils/lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII",ANGLE="me/octo/client/utils/player/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII",HEADING="me/octo/client/utils/player/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll";
     static final String NODE="me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",KIND="me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl",CONTROL="me/octo/client/utils/player/llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl",EYES="me/octo/client/utils/player/IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll",FALLBACK="me/octo/client/utils/player/pathfinder/IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll";
     static final Map<String,String> EXTRA=Map.ofEntries(
@@ -133,6 +133,7 @@ public final class WalkDispatchProbe extends StepPhysicsProbe {
         if(!name.equals(MATH))return super.parts(jar,name,fields,parent,specs);
         return joined(jar,name,Set.of("IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl","IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl","lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI"),parent,"f(F)F","b()[Lme/octo/client/utils/lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll;","c(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)D","a(Lnet/minecraft/world/phys/Vec3;Z)D","d(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)D","d(D)D");
     }
+    Join bindings(boolean walk){return new Join(walk);}
     Class<?> joined(JarFile jar,String name,Set<String> fields,Class<?> parent,String... specs)throws Exception{
         ClassNode src=WalkArrivalProbe.read(jar,name),dst=WalkArrivalProbe.base(src,fields);
         dst.superName=Type.getInternalName(parent);
@@ -143,7 +144,7 @@ public final class WalkDispatchProbe extends StepPhysicsProbe {
             dst.methods.add(WalkArrivalProbe.require(src,spec.substring(0,k),spec.substring(k)));
         }
         ClassWriter writer=new ClassWriter(ClassWriter.COMPUTE_MAXS);
-        dst.accept(new ClassRemapper(writer,new Join(name.equals(W))));
+        dst.accept(new ClassRemapper(writer,bindings(name.equals(W))));
         byte[] bytes=writer.toByteArray();
         Class<?> type=defineClass(name.replace('/','.'),bytes,0,bytes.length);
         if(name.equals(METRIC)||name.equals(ANGLE))type.getField("IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI").set(null,type.getConstructor().newInstance());

@@ -949,56 +949,49 @@ public final class WalkController {
       }
    }
 
-   private final void a(Vec3 param1, boolean param2) {
+   private final void moveTowardPoint(Vec3 target, boolean updateJump) {
       me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.p();
-      float var4 = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(param1).a();
-      if (var4 >= -90.0F && var4 <= 90.0F) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      float yaw = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(target).a();
+      if (mode != null && yaw >= -90.0 && yaw <= 90.0) {
          me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("forward", true);
       }
-      if (var4 >= -160.0F && var4 <= -20.0F) {
+      if (mode != null && yaw >= -160.0F && yaw <= -20.0F) {
          me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("left", true);
       }
-      double var5 = (double) var4;
-      if (20.0D <= var5 && var5 <= 160.0D) {
+      // The alternate edges carry comparison results directly into the tests.
+      double angle = yaw;
+      if (mode == null ? angle != 20.0 : 20.0 <= angle && angle <= 160.0) {
          me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("right", true);
       }
-      if (var4 <= -90.0F || var4 >= 90.0F) {
+      if (mode != null && (yaw <= -90.0F || yaw >= 90.0F)) {
          me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("backward", true);
       }
-      if (param2) {
+      if (mode == null ? yaw != -90.0F : updateJump) {
          me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("jump", me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.j());
       }
    }
 
-   private final void a(
-      me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode param1,
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> param2
-   ) {
-      int[] var3 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> var5 = param2.subList(this.cursor, param2.size());
-      ArrayList<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> var4 = new ArrayList<>();
-      for (me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode var10 : var5) {
-         if (var10.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP || var3 == null) {
-            var4.add(var10);
-         }
+   private final void moveAlongLeg(me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode current, List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> path) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      Iterable<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> remaining = path.subList(this.cursor, path.size());
+      ArrayList<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> prefix = new ArrayList<>();
+      for (me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode node : remaining) {
+         // The first etherwarp ends the walkable prefix. Nodes after it belong to the next leg.
+         if (node.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP && mode != null) break;
+         prefix.add(node);
+         if (mode == null) break;
       }
+      if (mode == null || this.client.player == null) return;
 
-      if (var3 != null && this.client.player == null) {
-         return;
-      }
-      Collection<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> var6 = var4;
-      boolean var7 = var6.isEmpty() == (var3 == null);
-      if (var7) {
-         this.applyMovement(var4, false);
-      }
-      if (!var7 || var3 == null) {
-         this.a(param1.getPoint(), false);
+      Collection<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> nodes = prefix;
+      if (!nodes.isEmpty()) {
+         this.applyMovement(prefix, false);
+      } else {
+         this.moveTowardPoint(current.getPoint(), false);
       }
       me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("jump", false);
-      me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl var8 = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-      String var9 = "sneak";
-      boolean var10 = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g().a((Number)Integer.valueOf(150));
-      var8.a(var9, var3 == null || !var10);
+      me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sneak", !me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g().a((Number)Integer.valueOf(150)));
    }
 
    private final void cancelSprintBeforeCollision() {
@@ -1458,98 +1451,50 @@ public final class WalkController {
       return !this.predictsCollision(7, 1.0, -1.0, true, this.collisionMargin) || !this.predictsCollision(7, 1.0, 1.0, true, this.collisionMargin);
    }
 
-   private final boolean q() {
-      int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      ArrayList<KeySample> history =
-         this.keyHistory;
-      int initialSize = history.size();
-      if (guard != null && initialSize < 8) {
-         return false;
+   private final boolean isOscillating() {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      int positive = this.keyHistory.size();
+      if (mode != null) {
+         if (positive < 8) return false;
+         positive = 0;
       }
-
-      int positive = 0;
       int negative = 0;
-      int directionChanges = 0;
-      int previousNonzero = 0;
-      int start = history.size() - 8;
-      int end = history.size();
-
-      for (int index = start; index < end; index++) {
-         Object entryObject = history.get(index);
-         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(entryObject, "get(...)");
-         KeySample entry =
-            (KeySample)entryObject;
-         boolean firstState = entry.isForward();
-
-         // The original control-flow uses this shared non-null guard to select the
-         // meaningful switch arm. Its null arm exits after the first getter call.
-         if (guard == null) {
+      int changes = 0;
+      int last = 0;
+      int first = this.keyHistory.size() - 8;
+      int end = this.keyHistory.size();
+      for (int index = first; index < end; index++) {
+         Object sample = this.keyHistory.get(index);
+         Intrinsics.checkNotNullExpressionValue(sample, "get(...)");
+         me.octo.client.WalkController.KeySample keys = (me.octo.client.WalkController.KeySample)sample;
+         boolean forward = keys.isForward();
+         if (mode == null) {
+            positive = forward ? 1 : 0;
             break;
          }
-
-         int direction = firstState ? (entry.isBackward() ? 0 : 1) : (entry.isBackward() ? -1 : 0);
-         if (direction == 1) {
-            positive++;
-         } else if (direction == -1) {
-            negative++;
-         }
-
+         int direction = forward && !keys.isBackward() ? 1 : keys.isBackward() && !keys.isForward() ? -1 : 0;
+         if (direction == 1) positive++;
+         else if (direction == -1) negative++;
          if (direction != 0) {
-            if (previousNonzero != 0 && direction != previousNonzero) {
-               directionChanges++;
-            }
-            previousNonzero = direction;
+            if (last != 0 && last != direction) changes++;
+            last = direction;
          }
       }
-
-      return positive >= 2 && negative >= 2 && directionChanges >= 2;
+      return positive >= 2 && (mode == null || negative >= 2 && changes >= 2);
    }
 
    private final void recordInput() {
-      int[] var1 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-
-      while (true) {
-         if (this.keyHistory.size() >= 40) {
-            try {
-               this.keyHistory.remove(0);
-               if (var1 == null) {
-                  break;
-               }
-
-               if (var1 != null) {
-                  continue;
-               }
-            } catch (NoWhenBranchMatchedException var2) {
-               throw (RuntimeException)forwardFailure(var2);
-            }
-         }
-
-         ArrayList var10000 = this.keyHistory;
-         short var10004 = -473;
-         short var10005 = 6500;
-         boolean var10003 = llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .a("forward");
-         var10005 = -462;
-         short var10006 = -23621;
-         boolean var3 = llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .a("left");
-         var10006 = -500;
-         short var10007 = 20769;
-         boolean var5 = llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .a("right");
-         var10007 = -457;
-         short var10008 = -15823;
-         var10000.add(
-            new WalkController.KeySample(
-               var10003,
-               var3,
-               var5,
-               llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .a("backward")
-            )
-         );
-         break;
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      while (this.keyHistory.size() >= 40) {
+         this.keyHistory.remove(0);
+         if (mode == null) return;
       }
+      this.keyHistory.add(new me.octo.client.WalkController.KeySample(
+         me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("forward"),
+         me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("left"),
+         me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("right"),
+         me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("backward")
+      ));
    }
 
    private final Vec3 f(List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> path) {
@@ -3440,7 +3385,7 @@ return true;
          node = list.get(this.cursor);
       }
       a(this, entity, list, vec, flag, false, 16, null);
-      if (this.q() && this.cursor < CollectionsKt.getLastIndex(list)) {
+      if (this.isOscillating() && this.cursor < CollectionsKt.getLastIndex(list)) {
          me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode node2 = list.get(this.cursor + 1);
          if (node.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP && node2.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
             Vec3 nextVelocity = player.getDeltaMovement();
@@ -3476,7 +3421,7 @@ return true;
       }
 
       if (vec3 != null && flag) {
-         this.a(vec3, false);
+         this.moveTowardPoint(vec3, false);
          me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sprint", true);
          me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sneak", !me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g().a((Number)150));
          this.cancelSprintBeforeCollision();
@@ -3508,7 +3453,7 @@ return true;
       if (node == null) {
          return;
       }
-      this.a(node, list);
+      this.moveAlongLeg(node, list);
       me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sprint", true);
       this.cancelSprintBeforeCollision();
       this.suppressSlipperyKeys();
