@@ -46,6 +46,7 @@ public final class RouteRegression {
     private static final String WALK_PROGRESS = "eb0a7ba47f09bb9c271e8bba8193663dcdf93633bfb530d324309524d2f95344";
     private static final String PACKED_SMOOTHING = "0f476dac59c696037578e49d85dedff1f19b27ec0ea57206d79d25486d9ad80e";
     private static final String PACKED_LINKS = "ea41dac836c04995d5ffbf54e9cfd8e988af4eb1f7463584bbf0e7bf1182bb6d";
+    private static final String WALK_HANDOFF = "821cc165d23b1ce70075177a776b38b6ff181ea477372ab8fa0fc8f72b2309ed";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -334,6 +335,13 @@ public final class RouteRegression {
                 && links.samples() == 3587 && links.rays() == 11850 && links.simulated() == 82280
                 && links.contacts() == 330398 && links.failures() == 218 && links.invalid() == 6
                 && PACKED_LINKS.equals(links.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var placement = WalkHandoffProbe.handoff(archive, null);
+        OUTPUT.println("WalkHandoff cases=" + placement.cases() + " sha256=" + placement.sha256());
+        boolean handoffOk = placement.cases() == 3422 && placement.requests() == 445 && placement.solved() == 1806
+                && placement.adopted() == 108 && placement.advances() == 243 && placement.stopped() == 80
+                && placement.deferred() == 239 && placement.simulated() == 577 && placement.injected() == 313
+                && placement.invalid() == 161 && placement.fields() == 66 && placement.finals() == 32
+                && placement.volatiles() == 13 && WALK_HANDOFF.equals(placement.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk || !handoffOk) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
