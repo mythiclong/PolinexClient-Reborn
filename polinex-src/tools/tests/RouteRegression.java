@@ -51,6 +51,7 @@ public final class RouteRegression {
     private static final String WALK_REPATH = "8381f672263f10eafc8676f5801af913aab58aa4d8056bb66ae3563e1a4cb707";
     private static final String WALK_SIGHT = "746a87d13fe289e95588eb2325abff4d754fddb3e276522f030b47924e2c77ab";
     private static final String WALK_ENDPOINT = "77647fe509a392878f4aa30e54d5416425f26b626cadd84d25a7ab543893e024";
+    private static final String WALK_FOCUS = "e0e48d70d9b5ea9011cd02e9f0d6255638c1ed073ba80cc94fa2314b15ddac53";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -373,6 +374,11 @@ public final class RouteRegression {
                 && endpoint.reads() == 2380 && endpoint.three() == 155 && endpoint.moves() == 21701
                 && endpoint.fromRest() == 189 && endpoint.injected() == 78 && endpoint.invalid() == 9
                 && WALK_ENDPOINT.equals(endpoint.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk || !handoffOk || !stallOk || !replacementOk || !sightOk || !endpointOk) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var focus = WalkFocusProbe.focus(archive, null);
+        OUTPUT.println("WalkFocus cases=" + focus.cases() + " sha256=" + focus.sha256());
+        boolean focusOk = focus.cases() == 1856 && focus.yieldAim() == 419 && focus.sight() == 857
+                && focus.cleared() == 258 && focus.completed() == 218 && focus.notices() == 595
+                && focus.collisions() == 5951 && focus.faults() == 113 && WALK_FOCUS.equals(focus.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk || !handoffOk || !stallOk || !replacementOk || !sightOk || !endpointOk || !focusOk) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }

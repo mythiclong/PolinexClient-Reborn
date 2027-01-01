@@ -304,34 +304,27 @@ public final class WalkController {
       }
    }
 
-   private final boolean e() {
-      if (IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) {
-         return false;
-      }
+   private final boolean shouldYieldSteeringToTarget() {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      if (mode == null) return false;
       LocalPlayer player = this.client.player;
-      if (player == null || this.onNarrowSegment(me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player))) {
-         return false;
-      }
+      if (player == null || this.onNarrowSegment(me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player))) return false;
+
       Integer targetId = this.targetEntityId;
-      if (targetId == null) {
-         return false;
-      }
-      int id = targetId.intValue();
+      if (targetId == null) return false;
+      int id = ((Number)targetId).intValue();
       ClientLevel level = this.client.level;
       Entity target = level == null ? null : level.getEntity(id);
-      if (target == null) {
-         return false;
-      }
+      if (target == null) return false;
+
       Vec3 eye = target.getEyePosition();
       Intrinsics.checkNotNullExpressionValue(eye, "getEyePosition(...)");
-      if (me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(eye, true) > 7.0) {
-         return false;
-      }
-      if (player.hasLineOfSight(target)) {
-         return true;
-      }
-      if (lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i()) {
-         lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g();
+      if (me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(eye, true) > 7.0) return false;
+      if (player.hasLineOfSight(target)) return true;
+
+      // An obscured target releases active rotation while route steering continues.
+      if (me.octo.client.utils.player.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i()) {
+         me.octo.client.utils.player.lllIlIIIIllIIIlIllIllIlIIlIllIIlIlllIIlllIlIllIllIllIIIlllIIlIIIlIIIlIllIlllIIllIIIlI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g();
       }
       return false;
    }
@@ -3320,7 +3313,7 @@ public final class WalkController {
          this.suppressSlipperyKeys();
          this.updateJump(list);
          this.jumpIfStuck();
-         if (this.steeringEnabled && this.e()) {
+         if (this.steeringEnabled && this.shouldYieldSteeringToTarget()) {
             me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.stopSteering();
             return;
          }
@@ -3353,7 +3346,7 @@ public final class WalkController {
       this.updateJump(list);
       this.jumpIfStuck();
       this.recordInput();
-      if (this.steeringEnabled && this.e()) {
+      if (this.steeringEnabled && this.shouldYieldSteeringToTarget()) {
          me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.stopSteering();
          return;
       }
