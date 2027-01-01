@@ -1813,108 +1813,85 @@ public final class WalkController {
       return this.canStand(adjusted) ? adjusted.subtract(point) : null;
    }
 
-   private static final boolean a(
-      java.util.List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> list,
-      me.octo.client.WalkController instance
-   ) {
-      int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode current = list.get(instance.cursor);
-      Vec3 pos = current.getPoint();
-      double d = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(pos, false);
-      if (guard == null) {
-         return false;
-      }
-      LocalPlayer player = instance.client.player;
-      if (player == null) {
-         return false;
-      }
-      Vec3 entityPos = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
-      double d9 = instance.proximityRadius();
-      boolean b = instance.ignoreHeight(current);
-      if (b && d < d9) {
-         return true;
-      }
-      if (instance.cursor > 0) {
-         Vec3 prevPos = list.get(instance.cursor - 1).getPoint();
-         double d13 = instance.horizontalProgress(prevPos, pos, entityPos);
-         double d15 = instance.distanceToSegmentXZ(prevPos, pos, entityPos);
-         if (instance.slippery
-            && instance.cursor < CollectionsKt.getLastIndex(list)
-            && current.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP
-            && list.get(instance.cursor + 1).getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
-            me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode next = list.get(instance.cursor + 1);
-            Vec3 velocity = Vec3.ZERO;
-            Intrinsics.checkNotNullExpressionValue(velocity, "ZERO");
-            if (instance.canReachNode(entityPos, next, velocity)) {
-               if (d13 > 1.0) {
-                  return true;
-               }
-               if (d13 >= 0.7 && d15 <= d9 + 0.6) {
-                  return true;
-               }
+   private static final boolean hasReachedCurrentNode(List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> route, WalkController controller) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode current = route.get(controller.cursor);
+      Vec3 point = current.getPoint();
+      double distance = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(point, false);
+      if (mode == null) return false;
+      LocalPlayer player = controller.client.player;
+      if (player == null) return false;
+
+      Vec3 position = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
+      double radius = controller.proximityRadius();
+      if (controller.ignoreHeight(current) && distance < radius) return true;
+
+      if (controller.cursor > 0) {
+         Vec3 previous = route.get(controller.cursor - 1).getPoint();
+         double progress = controller.horizontalProgress(previous, point, position);
+         double offset = controller.distanceToSegmentXZ(previous, point, position);
+         if (controller.slippery
+               && controller.cursor < CollectionsKt.getLastIndex(route)
+               && current.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP
+               && route.get(controller.cursor + 1).getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
+            me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode next = route.get(controller.cursor + 1);
+            Vec3 still = Vec3.ZERO;
+            Intrinsics.checkNotNullExpressionValue(still, "ZERO");
+            if (controller.canReachNode(position, next, still)) {
+               if (progress > 1.0) return true;
+               if (progress >= 0.7 && offset <= radius + 0.6) return true;
             }
          }
-         if (d13 >= 1.0 && d15 <= d9 + 0.45) {
-            return true;
-         }
-         if (d13 >= 0.92 && d15 <= d9) {
-            return true;
-         }
-         if (instance.hasCrossedNode(prevPos, pos, player, entityPos, d9)) {
-            return true;
-         }
-         if (d13 > 1.0
-            && instance.cursor < CollectionsKt.getLastIndex(list)
-            && current.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP
-            && list.get(instance.cursor + 1).getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
-            me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode next = list.get(instance.cursor + 1);
+
+         if (progress >= 1.0 && offset <= radius + 0.45) return true;
+         if (progress >= 0.92 && offset <= radius) return true;
+         if (controller.hasCrossedNode(previous, point, player, position, radius)) return true;
+         if (progress > 1.0
+               && controller.cursor < CollectionsKt.getLastIndex(route)
+               && current.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP
+               && route.get(controller.cursor + 1).getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
+            me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode next = route.get(controller.cursor + 1);
             Vec3 velocity = player.getDeltaMovement();
             Intrinsics.checkNotNullExpressionValue(velocity, "getDeltaMovement(...)");
-            if (instance.canReachNode(entityPos, next, velocity)) {
-               return true;
-            }
+            if (controller.canReachNode(position, next, velocity)) return true;
          }
       }
-      if (instance.cursor < CollectionsKt.getLastIndex(list)) {
-         me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode next = list.get(instance.cursor + 1);
-         Vec3 nextPos = next.getPoint();
-         Vec3 velocity = player.getDeltaMovement();
-         Intrinsics.checkNotNullExpressionValue(velocity, "getDeltaMovement(...)");
-         boolean b14 = instance.canReachNode(entityPos, next, velocity);
-         velocity = player.getDeltaMovement();
-         Intrinsics.checkNotNullExpressionValue(velocity, "getDeltaMovement(...)");
-         boolean b15 = instance.canReachNode(entityPos, current, velocity);
-         if (b14 && b15 && d < d9) {
-            return true;
-         }
+
+      if (controller.cursor < CollectionsKt.getLastIndex(route)) {
+         me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode next = route.get(controller.cursor + 1);
+         Vec3 nextPoint = next.getPoint();
+         // Each simulation gets a fresh velocity, even when the first one fails.
+         Vec3 nextVelocity = player.getDeltaMovement();
+         Intrinsics.checkNotNullExpressionValue(nextVelocity, "getDeltaMovement(...)");
+         boolean nextReachable = controller.canReachNode(position, next, nextVelocity);
+         Vec3 currentVelocity = player.getDeltaMovement();
+         Intrinsics.checkNotNullExpressionValue(currentVelocity, "getDeltaMovement(...)");
+         boolean currentReachable = controller.canReachNode(position, current, currentVelocity);
+         if (nextReachable && currentReachable && distance < radius) return true;
          if (current.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP
-            && next.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP
-            && b14
-            && b15
-            && instance.reachableFromRest(current, entityPos)
-            && instance.reachableFromRest(next, entityPos)
-            && instance.distanceToSegmentXZ(pos, nextPos, entityPos) <= d9 + 0.5) {
+               && next.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP
+               && nextReachable && currentReachable
+               && controller.reachableFromRest(current, position)
+               && controller.reachableFromRest(next, position)
+               && controller.distanceToSegmentXZ(point, nextPoint, position) <= radius + 0.5) {
             return true;
          }
       }
-      if (!player.onGround() && !player.isInWater() && !player.isInLava()) {
-         return d < 2.0;
-      }
-      int index = instance.cursor;
+
+      if (!player.onGround() && !player.isInWater() && !player.isInLava()) return distance < 2.0;
+
+      // The first two segments use a tighter projection and fallback radius.
+      int index = controller.cursor;
       if (index >= 1 && index < 3) {
-         Vec3 prevPos = list.get(instance.cursor - 1).getPoint();
-         Vec3 herePos = list.get(instance.cursor).getPoint();
-         if (d < d9 && instance.horizontalProgress(prevPos, herePos, me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player)) >= 0.9) {
-            return true;
-         }
-         return d < 0.5;
-      } else {
-         if (d < d9 && instance.isSegmentNearlyComplete(list)) {
-            return true;
-         }
-         return d < 1.0;
+         Vec3 start = route.get(controller.cursor - 1).getPoint();
+         Vec3 end = route.get(controller.cursor).getPoint();
+         if (distance < radius && controller.horizontalProgress(start, end, me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player)) >= 0.9) return true;
+         return distance < 0.5;
       }
+      if (distance < radius && controller.isSegmentNearlyComplete(route)) return true;
+      return distance < 1.0;
    }
+
    private final void resetLookahead(int index) {
       this.lookaheadIndex = index;
       this.aimCursor = -1;
@@ -3358,7 +3335,7 @@ public final class WalkController {
          return;
       }
 
-      while (a(list, this)) {
+      while (hasReachedCurrentNode(list, this)) {
          if (!this.advanceCursor(list)) {
             return;
          }
