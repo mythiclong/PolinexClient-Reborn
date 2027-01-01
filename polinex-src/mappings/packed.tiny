@@ -288,6 +288,16 @@ c	me/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlI
 	m	(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/phys/Vec3;D)Z	a	hasCrossedNode
 	m	(Ljava/util/List;Lnet/minecraft/world/phys/Vec3;)Z	a	canAdvanceFromStall
 	m	(Ljava/util/List;Lnet/minecraft/world/phys/Vec3;)I	b	selectJoinIndex
+	m	(Lnet/minecraft/world/entity/Entity;Ljava/util/List;Lnet/minecraft/world/phys/Vec3;ZZ)Z	a	requestRepath
+	m	(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;Lnet/minecraft/world/entity/Entity;Ljava/util/List;Lnet/minecraft/world/phys/Vec3;ZZILjava/lang/Object;)Z	a	requestRepathDefault
+	m	(Lnet/minecraft/world/entity/Entity;Ljava/util/List;Lnet/minecraft/world/phys/Vec3;)V	a	checkForJam
+	m	(Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;D)Z	a	hasDestinationMoved
+	m	(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;DILjava/lang/Object;)Z	a	hasDestinationMovedDefault
+	m	(Ljava/util/List;ILnet/minecraft/world/phys/Vec3;)D	a	remainingRouteCost
+	m	(Ljava/util/List;ILjava/util/List;I)Z	a	sameRoutePrefix
+	m	(ILme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;DZ)Lkotlin/Unit;	a	computeReplacementRoute
+	f	D	lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII	destinationShiftTolerance
+	f	D	llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI	repathCostAllowance
 c	me/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	me/octo/client/WalkController$KeySample
 	f	Z	IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl	forward
 	f	Z	lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII	left

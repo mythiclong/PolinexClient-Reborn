@@ -111,8 +111,8 @@ public final class WalkController {
    private final long repathIntervalMs;
    private final double repathDistance;
    private final double minimumImprovement;
-   private final double lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII;
-   private final double llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI;
+   private final double destinationShiftTolerance;
+   private final double repathCostAllowance;
    private final double collisionMargin;
    private final int simulationLimit;
    private final double sideProbeOffset;
@@ -168,8 +168,8 @@ public final class WalkController {
       this.repathIntervalMs = 450L;
       this.repathDistance = 1.5;
       this.minimumImprovement = 1.25;
-      this.lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII = 0.75;
-      this.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI = 3.0;
+      this.destinationShiftTolerance = 0.75;
+      this.repathCostAllowance = 3.0;
       this.collisionMargin = 0.18;
       this.simulationLimit = 30;
       this.sideProbeOffset = 0.48;
@@ -496,57 +496,47 @@ public final class WalkController {
       return RangesKt.coerceIn(bestIndex, 0, CollectionsKt.getLastIndex(path));
    }
 
-   private final boolean a(
-      Entity entity,
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> route,
-      Vec3 position,
-      boolean fixed,
-      boolean forced
+   private final boolean requestRepath(
+      Entity entity, List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> route, Vec3 position, boolean fixed, boolean forced
    ) {
-      int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (guard == null) return this.repathRunning;
-      if (this.repathRunning || this.pendingRoute != null || this.computing || this.stopped || !this.routeActive) {
-         return false;
-      }
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      boolean running = this.repathRunning;
+      if (mode == null) return running;
+      if (running || this.pendingRoute != null || this.computing || this.stopped || !this.routeActive) return false;
       if (!forced && (entity == null || fixed || !this.repathTimer.a(Long.valueOf(this.repathIntervalMs)))) {
          return false;
       }
       this.repathTimer.f();
-      BlockPos resolved = null;
+
+      BlockPos support = null;
       if (entity != null) {
          synchronized (me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE) {
-            resolved = me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE.supportBlock(entity);
+            support = me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE.supportBlock(entity);
          }
       }
-      BlockPos destination = resolved != null ? resolved : this.destination;
-      if (destination == null || !forced && !this.a(this.destination, destination, this.repathDistance)) {
-         return false;
-      }
+      BlockPos destination = support != null ? support : this.destination;
+      if (destination == null || !forced && !this.hasDestinationMoved(this.destination, destination, this.repathDistance)) return false;
 
       int generation = this.requestGeneration;
       int cursor = this.cursor;
       BlockPos previous = this.destination;
-      double cost = this.a(route, cursor, position);
+      double capturedCost = this.remainingRouteCost(route, cursor, position);
       this.repathRunning = true;
-      me.octo.client.utils.IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(() ->
-         a(generation, this, previous, destination, cost, forced));
+      me.octo.client.utils.IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(() -> computeReplacementRoute(generation, this, previous, destination, capturedCost, forced));
       return true;
    }
 
-   private final boolean a(
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> current,
-      int cursor,
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> candidate,
-      int start
+   private final boolean sameRoutePrefix(
+      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> current, int cursor, List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> candidate, int start
    ) {
-      int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
       int count = Math.min(4, Math.min(current.size() - cursor, candidate.size() - start));
-      // The alternate branch passes count as the initial loop index.
-      if (guard != null && count <= 0) return false;
-      for (int offset = guard == null ? count : 0; offset < count; offset++) {
-         var oldNode = current.get(cursor + offset);
-         var newNode = candidate.get(start + offset);
-         if (!Intrinsics.areEqual(oldNode.getPos(), newNode.getPos()) || oldNode.getType() != newNode.getType()) return false;
+      // At offset 55 the alternate branch starts at count and skips the comparison.
+      if (mode != null && count <= 0) return false;
+      for (int offset = mode == null ? count : 0; offset < count; offset++) {
+         me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode left = current.get(cursor + offset);
+         me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode right = candidate.get(start + offset);
+         if (!Intrinsics.areEqual(left.getPos(), right.getPos()) || left.getType() != right.getType()) return false;
       }
       return true;
    }
@@ -631,52 +621,25 @@ public final class WalkController {
       return true;
    }
 
-   private final void a(
-      Entity param1,
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> param2,
-      Vec3 param3
-   ) {
-      int[] var4 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var4 == null) {
-         return;
-      }
-
-      LocalPlayer var5 = this.client.player;
-      if (var5 == null) {
-         return;
-      }
-
+   private final void checkForJam(Entity target, List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> route, Vec3 position) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      if (mode == null) return;
+      LocalPlayer player = this.client.player;
+      if (player == null) return;
       if (this.slippery) {
          this.blockedTicks = 0;
          return;
       }
 
-      boolean var6 = var5.horizontalCollision || this.heldKeysBlocked(
-         4,
-         this.collisionMargin
-      );
-      this.blockedTicks =
-         var6 ? this.blockedTicks + 1 : 0;
-
-      if (
-         this.blockedTicks
-            < this.blockedTickThreshold
-         || !this.jamRepathTimer
-            .a((Number)Long.valueOf(this.jamRepathDelayMs))
-      ) {
-         return;
-      }
-
-      if (!this.a(param1, param2, param3, false, true)) {
-         return;
-      }
+      boolean blocked = player.horizontalCollision || this.heldKeysBlocked(4, this.collisionMargin);
+      this.blockedTicks = blocked ? this.blockedTicks + 1 : 0;
+      if (this.blockedTicks < this.blockedTickThreshold || !this.jamRepathTimer.a(Long.valueOf(this.jamRepathDelayMs))) return;
+      if (!this.requestRepath(target, route, position, false, true)) return;
 
       this.jamRepathTimer.f();
       this.blockedTicks = 0;
       if (this.debugMessages) {
-         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(
-            "§e[GhostPath] Jam predicted, requesting backup repath"
-         );
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("§e[GhostPath] Jam predicted, requesting backup repath");
       }
    }
 
@@ -825,30 +788,27 @@ public final class WalkController {
       return null;
    }
 
-   private final boolean a(BlockPos previous, BlockPos destination, double limit) {
-      int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+   private final boolean hasDestinationMoved(BlockPos previous, BlockPos destination, double limit) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
       if (previous == null) return true;
       double distance = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(
-         lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(previous), lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(destination));
-      return guard == null ? distance != limit : distance > limit;
+         me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(previous), me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(destination)
+      );
+      return mode == null ? distance != limit : distance > limit;
    }
 
-   private final double a(
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> route,
-      int cursor,
-      Vec3 position
-   ) {
-      int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+   private final double remainingRouteCost(List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> route, int cursor, Vec3 position) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
       boolean empty = route.isEmpty();
-      if (guard != null && empty) return Double.POSITIVE_INFINITY;
-      // Without a guard the initial index is the raw isEmpty result at offset 43.
-      int start = guard == null ? (empty ? 1 : 0) : RangesKt.coerceIn(cursor, 0, CollectionsKt.getLastIndex(route));
+      if (mode != null && empty) return Double.POSITIVE_INFINITY;
+      // The alternate branch uses the result of isEmpty as the start index.
+      int start = mode == null ? (empty ? 1 : 0) : RangesKt.coerceIn(cursor, 0, CollectionsKt.getLastIndex(route));
       double cost = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(position, route.get(start).getPoint());
       int last = CollectionsKt.getLastIndex(route);
-      for (int index = start; index < last; index++) {
-         var next = route.get(index + 1);
-         double length = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(route.get(index).getPoint(), next.getPoint());
-         if (guard == null) return cost;
+      for (int i = start; i < last; i++) {
+         me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode next = route.get(i + 1);
+         double length = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(route.get(i).getPoint(), next.getPoint());
+         if (mode == null) return cost;
          cost += next.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP ? length + 6.0 : length;
       }
       return cost;
@@ -1692,12 +1652,16 @@ return true;
       return self.canReachNode(position, node, velocity);
    }
 
-   static boolean a(WalkController self, Entity entity, List route, Vec3 position, boolean fixed, boolean forced, int mask, Object marker) {
-      int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+   static boolean requestRepathDefault(
+      WalkController self, Entity entity, List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> route, Vec3 position,
+      boolean fixed, boolean forced, int mask, Object marker
+   ) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
       int defaultBit = mask & 16;
       // The direct ireturn at offset 39 narrows the masked value to one bit.
-      if (guard == null) return (defaultBit & 1) != 0;
-      return self.a(entity, route, position, fixed, defaultBit == 0 && forced);
+      if (mode == null) return (defaultBit & 1) != 0;
+      if (defaultBit != 0) forced = false;
+      return self.requestRepath(entity, route, position, fixed, forced);
    }
 
    static boolean reachableDefault(
@@ -1724,11 +1688,12 @@ return true;
       return self.firstHitTick(forward, strafe, ticks, margin);
    }
 
-   static boolean a(WalkController self, BlockPos previous, BlockPos destination, double limit, int mask, Object marker) {
-      int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+   static boolean hasDestinationMovedDefault(WalkController self, BlockPos previous, BlockPos destination, double limit, int mask, Object marker) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
       int defaultBit = mask & 4;
-      if (guard == null) return (defaultBit & 1) != 0;
-      return self.a(previous, destination, defaultBit != 0 ? self.lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII : limit);
+      if (mode == null) return (defaultBit & 1) != 0;
+      if (defaultBit != 0) limit = self.destinationShiftTolerance;
+      return self.hasDestinationMoved(previous, destination, limit);
    }
 
    static void applyMovementDefault(me.octo.client.WalkController self, List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> upcoming, boolean updateJump, int mask, Object marker) {
@@ -2141,66 +2106,59 @@ return true;
       return false;
    }
 
-   private static final Unit a(
-      int param0,
-      WalkController param1,
-      BlockPos param2,
-      BlockPos param3,
-      double param4,
-      boolean param6
+   private static final Unit computeReplacementRoute(
+      int generation, WalkController controller, BlockPos previous, BlockPos destination, double capturedCost, boolean forced
    ) {
-      int[] var7 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
       try {
-         var var11 = me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE;
-         List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> var8;
-         synchronized (var11) {
-            var8 = me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE.findPathFromPlayer(param3, param1.debugMessages);
+         List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> candidate;
+         synchronized (me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE) {
+            candidate = me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE.findPathFromPlayer(destination, controller.debugMessages);
          }
+         if (candidate == null) return Unit.INSTANCE;
 
-         if (var8 == null) {
+         boolean empty = candidate.isEmpty();
+         if (mode == null ? !empty : empty || generation != controller.requestGeneration
+               || controller.stopped || !controller.routeActive) {
             return Unit.INSTANCE;
          }
+         LocalPlayer player = controller.client.player;
+         if (player == null) return Unit.INSTANCE;
+         Vec3 position = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
+         int start = controller.selectJoinIndex(candidate, position);
+         double newCost = controller.remainingRouteCost(candidate, start, position);
+         if (mode == null) return Unit.INSTANCE;
 
-         boolean empty = var8.isEmpty();
-         if (var7 == null ? !empty : empty || param0 != param1.requestGeneration || param1.stopped || !param1.routeActive) {
-            return Unit.INSTANCE;
+         List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> current = controller.route;
+         if (current == null) return Unit.INSTANCE;
+         int cursor = RangesKt.coerceIn(controller.cursor, 0, CollectionsKt.getLastIndex(current));
+         double liveCost = controller.remainingRouteCost(current, cursor, position);
+         boolean movedSinceRequest = hasDestinationMovedDefault(controller, previous, destination, 0.0, 4, null);
+         boolean movedSinceUpdate = hasDestinationMovedDefault(controller, controller.destination, destination, 0.0, 4, null);
+         double lowerCost = Math.min(capturedCost, liveCost);
+
+         boolean accept;
+         if (forced) {
+            accept = !controller.sameRoutePrefix(current, cursor, candidate, start)
+                  && newCost <= lowerCost + controller.repathCostAllowance * 2.0;
+         } else {
+            accept = newCost + controller.minimumImprovement < liveCost
+                  || (movedSinceRequest || movedSinceUpdate) && newCost <= lowerCost + controller.repathCostAllowance;
          }
+         if (!accept) return Unit.INSTANCE;
 
-         var var9 = param1.client.player;
-         if (var9 == null) {
-            return Unit.INSTANCE;
-         }
-
-         var var10 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity) var9);
-         var var12 = param1.selectJoinIndex(var8, var10);
-         var var13 = param1.a(var8, var12, var10);
-         if (var7 == null) return Unit.INSTANCE;
-         var var14 = param1.route;
-         if (var14 == null) {
-            return Unit.INSTANCE;
-         }
-
-         var var15 = RangesKt.coerceIn(param1.cursor, 0, CollectionsKt.getLastIndex(var14));
-         var var16 = param1.a(var14, var15, var10);
-         var var18 = a(param1, param2, param3, 0.0, 4, (Object) null);
-         var var19 = a(param1, param1.destination, param3, 0.0, 4, (Object) null);
-         var var20 = Math.min(param4, var16);
-         var var22 = param6 ? !param1.a(var14, var15, var8, var12) && var13 <= var20 + param1.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI * 2.0 : var13 + param1.minimumImprovement < var16 || (var18 || var19) && var13 <= var20 + param1.llIlllIlIIllIlIllIIIIIIlllllIlIlIllIlIllIIIlIIIIIlIllIlIllIIIlllIllIlIIIllIllIIlIlllI;
-         if (!var22) {
-            return Unit.INSTANCE;
-         }
-
-         param1.pendingCursor = RangesKt.coerceIn(var12, 0, CollectionsKt.getLastIndex(var8));
-         param1.pendingDestination = param3;
-         param1.pendingRoute = var8;
-      } catch (Throwable var8x) {
-         if (var7 != null && param1.debugMessages) {
-            var var8m = var8x.getMessage();
-            String var8p = "\u00a7c[GhostPath] Dynamic repath failed: ";
-            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(var8p + (var8m != null ? var8m : var8x.getClass().getSimpleName()));
+         // Publish the route after its cursor and destination are available.
+         controller.pendingCursor = RangesKt.coerceIn(start, 0, CollectionsKt.getLastIndex(candidate));
+         controller.pendingDestination = destination;
+         controller.pendingRoute = candidate;
+      } catch (Throwable failure) {
+         if (mode != null && controller.debugMessages) {
+            String message = failure.getMessage();
+            String prefix = "§c[GhostPath] Dynamic repath failed: ";
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(prefix + (message != null ? message : failure.getClass().getSimpleName()));
          }
       } finally {
-         param1.repathRunning = false;
+         controller.repathRunning = false;
       }
       return Unit.INSTANCE;
    }
@@ -3338,7 +3296,7 @@ return true;
       if (this.tryShortcut(list, vec)) {
          node = list.get(this.cursor);
       }
-      a(this, entity, list, vec, flag, false, 16, null);
+      requestRepathDefault(this, entity, list, vec, flag, false, 16, null);
       if (this.isOscillating() && this.cursor < CollectionsKt.getLastIndex(list)) {
          me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode node2 = list.get(this.cursor + 1);
          if (node.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP && node2.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
@@ -3411,7 +3369,7 @@ return true;
       me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sprint", true);
       this.cancelSprintBeforeCollision();
       this.suppressSlipperyKeys();
-      this.a(entity, list, vec);
+      this.checkForJam(entity, list, vec);
       this.updateJump(list);
       this.jumpIfStuck();
       this.recordInput();
