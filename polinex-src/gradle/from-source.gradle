@@ -98,7 +98,7 @@ tasks.named('processResources') {
 // Inspect real source files. A '$' can be part of a top-level filename too.
 def runtimeRoot = file('src/main/java')
 def readableRoot = file('readable')
-def solvers = ['Grid', 'Packed', 'Routes', 'Etherwarp'].collect { label ->
+def solvers = ['Grid', 'Packed', 'Routes', 'Etherwarp', 'Mining'].collect { label ->
     def table = file("mappings/" + label.toLowerCase(Locale.ROOT) + ".tiny")
     def sources = table.readLines('UTF-8').findAll { it.startsWith('c\t') }.collect { line ->
         def names = line.split('\t')
@@ -220,6 +220,7 @@ def gridTests = tasks.register('compileGridChecks', JavaCompile) {
            file('../.analysis/evidence/restore/ore/EtherwarpTargetProbe.java'),
            file('../.analysis/evidence/restore/ore/EtherwarpWorldProbe.java'),
            file('../.analysis/evidence/restore/ore/EtherwarpOverlayProbe.java'),
+           file('../.analysis/evidence/restore/ore/GemstoneRouteProbe.java'),
            file('../.analysis/evidence/restore/ore/TracebackProbe.java'),
            file('tools/tests/GridRegression.java'), file('tools/tests/RouteRegression.java'),
            file('tools/tests/ManagedRouteInit.java'))
