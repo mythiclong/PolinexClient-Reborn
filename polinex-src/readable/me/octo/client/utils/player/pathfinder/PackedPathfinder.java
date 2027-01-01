@@ -968,210 +968,68 @@ public final class PackedPathfinder
       return terrain == 0 || terrain == 5;
    }
 
-   private final byte terrainAt(long var1) {
-      int var10000 = PackedPathfinder.Bounds.k();
-      byte var4 = terrainCache.get(var1);
-      int var3 = var10000;
-      var10000 = var4;
-      if (var3 != 0) {
-         if (var4 != -1) {
-            return var4;
-         }
+   private final byte terrainAt(long position) {
+      int mode = PackedPathfinder.Bounds.k();
+      byte cached = terrainCache.get(position);
+      if (mode != 0 && cached != -1) return cached;
 
-         var10000 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-            .b(var1);
+      int x = mode == 0 ? cached : IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(position);
+      int y = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(position);
+      int z = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(position);
+      int chunkX = x >> 4;
+      int chunkZ = z >> 4;
+      if (mode == 0) {
+         // The alternate branch carries the shifted cache byte to the Z field.
+         cachedChunkZ = chunkX;
+      } else if (chunkX != cachedChunkX || chunkZ != cachedChunkZ) {
+         cachedChunk = this.clientLevel().getChunk(chunkX, chunkZ, ChunkStatus.FULL, false);
+         cachedChunkX = chunkX;
+         cachedChunkZ = chunkZ;
       }
 
-      int var5;
-      int var6;
-      int var7;
-      label42: {
-         label41: {
-            var5 = var10000;
-            var6 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .c(var1);
-            var7 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .d(var1);
-            int var8 = var5 >> 4;
-            int var9 = var7 >> 4;
-            var10000 = var8;
-            if (var3 != 0) {
-               if (var8 == cachedChunkX) {
-                  if (var3 == 0) {
-                     break label42;
-                  }
-
-                  if (var9 == cachedChunkZ) {
-                     break label41;
-                  }
-               }
-
-               cachedChunk = this.clientLevel().getChunk(var8, var9, ChunkStatus.FULL, false);
-               cachedChunkX = var8;
-               var10000 = var9;
-            }
-
-            cachedChunkZ = var10000;
-         }
-
-         boolean var15 = false;
+      ChunkAccess chunk = cachedChunk;
+      byte terrain = 0;
+      if (mode == 0 || chunk != null) {
+         if (mode != 0) scratchPos.set(x, y, z);
+         BlockState state = chunk.getBlockState(scratchPos);
+         Intrinsics.checkNotNullExpressionValue(state, "getBlockState(...)");
+         terrain = this.classifyTerrain(state, scratchPos);
       }
-
-      byte var10;
-      label31: {
-         label30: {
-            ChunkAccess var11 = cachedChunk;
-            ChunkAccess var16 = var11;
-            if (var3 != 0) {
-               if (var11 == null) {
-                  break label30;
-               }
-
-               scratchPos.set(var5, var6, var7);
-               var16 = var11;
-            }
-
-            BlockState var17 = var16.getBlockState(scratchPos);
-            short var10002 = -18173;
-            short var10003 = -3614;
-            Intrinsics.checkNotNullExpressionValue(var17, "getBlockState(...)");
-            BlockState var12 = var17;
-            var10 = this.classifyTerrain(var12, scratchPos);
-            if (var3 != 0) {
-               break label31;
-            }
-         }
-
-         var10 = fallbackTerrain.get(var1);
-      }
-
-      ((Map)terrainCache).put(var1, var10);
-      return var10;
+      if (mode == 0 || chunk == null) terrain = fallbackTerrain.get(position);
+      ((Map<Long, Byte>)terrainCache).put(position, terrain);
+      return terrain;
    }
 
-   private final byte classifyTerrain(BlockState var1, BlockPos var2) {
-      Object var5 = null; // PX-FIX
-      int var3 = PackedPathfinder.Bounds.j();
-      int var10000 = ((var1.isAir()) ? 1 : 0);
-      if (var3 == 0) {
-         if ((var10000 != 0)) {
-            return 0;
-         }
-
-         var10000 = ((var1.getFluidState().isEmpty()) ? 1 : 0);
+   private final byte classifyTerrain(BlockState state, BlockPos pos) {
+      int mode = PackedPathfinder.Bounds.j();
+      if (state.isAir()) return 0;
+      if (mode == 0) {
+         if (!state.getFluidState().isEmpty()) return 5;
+         if (state.getCollisionShape(this.clientLevel(), pos).isEmpty()) return 0;
       }
 
-      label116: {
-         if (var3 == 0) {
-            if ((var10000 == 0)) {
-               return 5;
-            }
+      Block block = state.getBlock();
+      Intrinsics.checkNotNullExpressionValue(block, "getBlock(...)");
+      boolean slab = block instanceof SlabBlock;
+      if (mode != 0) return (byte)(slab ? 1 : 0);
 
-            var5 = var1;
-            if (var3 != 0) {
-               break label116;
-            }
-
-            var10000 = ((var1.getCollisionShape(this.clientLevel(), var2).isEmpty()) ? 1 : 0);
-         }
-
-         if ((var10000 != 0)) {
-            return 0;
-         }
-
-         var5 = var1;
+      if (slab && state.getValue(SlabBlock.TYPE) == SlabType.BOTTOM) return 2;
+      if (block instanceof StairBlock) return (byte)(state.getValue(StairBlock.HALF) == Half.BOTTOM ? 3 : 1);
+      if (block instanceof CarpetBlock) return 4;
+      if (block instanceof FenceBlock || block instanceof FenceGateBlock || block instanceof WallBlock) return 6;
+      if (block instanceof SnowLayerBlock) {
+         return switch (state.getValue(SnowLayerBlock.LAYERS)) {
+            case 1 -> 7;
+            case 2 -> 8;
+            case 3 -> 9;
+            case 4 -> 10;
+            case 5 -> 11;
+            case 6 -> 12;
+            case 7 -> 13;
+            default -> 14;
+         };
       }
-
-      Block var6 = var1.getBlock();
-      short var10002 = -18176;
-      short var10003 = -29400;
-      Intrinsics.checkNotNullExpressionValue(var6, "getBlock(...)");
-      Block var4 = var6;
-      var10000 = ((var4 instanceof SlabBlock) ? 1 : 0);
-      if (var3 == 0) {
-         if (var10000 != 0 && var1.getValue(SlabBlock.TYPE) == SlabType.BOTTOM) {
-            return 2;
-         }
-
-         var10000 = ((var4 instanceof StairBlock) ? 1 : 0);
-      }
-
-      if (var3 == 0) {
-         if (var10000 != 0) {
-            return (byte)(var1.getValue(StairBlock.HALF) == Half.BOTTOM ? 3 : 1);
-         }
-
-         var10000 = ((var4 instanceof CarpetBlock) ? 1 : 0);
-      }
-
-      if (var3 == 0) {
-         if (var10000 != 0) {
-            return 4;
-         }
-
-         var10000 = ((var4 instanceof FenceBlock) ? 1 : 0);
-      }
-
-      if (var3 == 0) {
-         if (var10000 == 0) {
-            var10000 = ((var4 instanceof FenceGateBlock) ? 1 : 0);
-            if (var3 != 0) {
-               return (byte)(var10000);
-            }
-
-            label83:
-            if (var10000 == 0) {
-               var10000 = ((var4 instanceof WallBlock) ? 1 : 0);
-               if (var3 == 0) {
-                  if (var10000 != 0) {
-                     break label83;
-                  }
-
-                  var10000 = ((var4 instanceof SnowLayerBlock) ? 1 : 0);
-               }
-
-               if (var3 == 0) {
-                  if (var10000 != 0) {
-                     var10000 = var1.getValue(SnowLayerBlock.LAYERS);
-                     if (var3 == 0) {
-                        switch (var10000) {
-                           case 1:
-                              return 7;
-                           case 2:
-                              return 8;
-                           case 3:
-                              return 9;
-                           case 4:
-                              return 10;
-                           case 5:
-                              return 11;
-                           case 6:
-                              return 12;
-                           case 7:
-                              return 13;
-                           default:
-                              var10000 = 14;
-                        }
-                     }
-
-                     return (byte)var10000;
-                  }
-
-                  var10000 = ((Intrinsics.areEqual(var4, Blocks.SNOW)) ? 1 : 0);
-               }
-
-               if (var3 == 0) {
-                  var10000 = var10000 != 0 ? 15 : 1;
-               }
-
-               return (byte)var10000;
-            }
-         }
-
-         var10000 = (byte)6;
-      }
-
-      return (byte)(var10000);
+      return (byte)(Intrinsics.areEqual(block, Blocks.SNOW) ? 15 : 1);
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
