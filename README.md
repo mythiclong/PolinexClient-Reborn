@@ -27,7 +27,7 @@ cd polinex-src
 
 macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前实测平台为 Windows。首次运行会联网获取 Gradle、Fabric 依赖和[锁定版本与 SHA-256 的运行库](polinex-src/gradle/runtime-libraries.tsv)。[公开提交 `5246341` 的联网构建](.analysis/evidence/restore/routes/movement-20261231.json)从全新 GitHub 克隆、空 Gradle 目录和空项目缓存开始，约 23 分钟完成。产物与同一提交的离线构建逐字节一致。[公开提交 `b4f58b0` 的依赖复测](.analysis/evidence/restore/routes/runtime-cold-20261231.json)在本地检出公开提交，使用已安装的 Gradle 9.7.1 和全空依赖缓存，约 10 分钟完成，产物也一致。此前重新下载 Wrapper 发行包超时。当前批次另用已有依赖在干净目录复测。
 
-产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 38 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
+产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 39 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
 
 ### 修改寻路源码
 
@@ -83,11 +83,12 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | Glacite 矿脉选择 | 恢复采矿器读取顺序与黑名单检查，按批次比较路线并写入任务目标。[4,599 个场景](.analysis/evidence/restore/routes/glacite-veins-20270101.json)与原包一致，含 2,350 次选中 | 区块、落脚点和求解结果受控。两版均有 525 次删除无效落脚点时下标越界，实机流程待验 |
 | WALK 移动方向 | 修复丢弃目标偏差和避障右移条件反转。面朝正 Z 时，正 X 目标选左移，正后方远目标选后退。[5,194 个受控场景](.analysis/evidence/restore/routes/walk-direction-20270101.json)中，修复前 3,585 个最终按键状态不符，修复后全部匹配 | 执行按键派发、向量和距离计算。地形、碰撞预测和输入设备由测试控制，实机转向待验 |
 | WALK 运动模拟 | 恢复逐轴碰撞、跨台阶与跳跃，使用 Minecraft 碰撞形状对照 [5,064 个场景](.analysis/evidence/restore/routes/walk-physics-20270101.json)，13,122 个状态样本全部一致 | 原有 66 处差异只涉及备用参数分支与非有限数。世界与玩家属性受控，实机运动待验 |
+| WALK 连续预测 | 恢复反向按键重复读取、玩家快照短路、首次碰撞与空采样重试。[8,714 个场景](.analysis/evidence/restore/routes/walk-forecast-20270101.json)中，返回值或最终运动状态的差异从 1,180 降到零 | 已调用实际模拟器。按键变化、地形和玩家属性由测试控制，实机待验 |
 | 路线与配置 | 恢复路线列表读写、伴生对象初始化、资源标识符和[错误 JSON 保留](.analysis/evidence/r2073-route-file-preservation/manifest.json)。原包与重建的列表引用和修改行为通过独立 JVM 对照 | Route Editor 正常导入、编辑、保存、重开，以及 ClickGUI 各页的显示和输入 |
 | 渲染依赖 | 从 6 个上游 Java 文件重建遮挡检测库。3,840 次查询的结果、方块读取、清理和缓存行为与参考库一致 | 游戏内可见性和最终画面 |
 | 其他模块 | [历史测试索引](.analysis/evidence/restore/history-batch.json)保留设置、命令、事件、矿区和馆藏等场景的构建与测试边界 | 其他 Commission 变体、加载屏、航点以及其他用户入口仍有缺口。真实服务器登录、交互、断开和重连尚未验收 |
 
-内部全树回归通过 **695 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五个 Gradle 回归任务可独立运行。各阶段的结果只适用于对应源码与测试条件。
+内部全树回归通过 **696 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五个 Gradle 回归任务可独立运行。各阶段的结果只适用于对应源码与测试条件。
 
 ## 参与还原
 

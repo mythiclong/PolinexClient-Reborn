@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `d26dadb` 加工作树，公开父提交 `0e0c032`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/walk-physics-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `8eac5d5` 加工作树，公开父提交 `4b8b84f`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/walk-forecast-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-把 WALK 按键读取和多步碰撞预测接入已对照的运动模拟器。核对同时按反向键、读键间隙变化、首跳、空状态和默认参数的短路。
+核对 WALK 窄道识别、前后路段选择和最远可达采样点。把预测与 Minecraft 碰撞形状接在一起，分别验证普通路径与备用分支。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/walk-physics-20270101.json)恢复 WALK 单步模拟、跨台阶、碰撞与采样。在 5,064 个场景中，备用分支和非有限数导致的 66 处差异已消除。实机未测。695 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/walk-forecast-20270101.json)恢复 WALK 按键轮询与连续碰撞预测，移除无调用且原包不存在的空构造。8,714 个场景中的返回值或最终状态差异由 1,180 降到零。尚未实机验收。696 项内部检查通过，两种公开版源码入口产物一致。
 - [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
@@ -22,5 +22,5 @@
 
 ## 已知缺陷与后续
 
-- WALK 预测层 u() 和多步检查缺少原版短路。模拟器自身 l() 的快照检查原已存在。Glacite 同批多个落脚点无效时，按原下标依次删除可能越界。原包与重建版均复现，未改写原算法。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
+- WALK 的路段选择与采样筛选在空标志下绕过了原有异常。Glacite 同批多个落脚点无效时，按原下标依次删除可能越界。原包与重建版均复现，未改写原算法。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
 - [native 清单](../evidence/restore/native-status.tsv)仍有 31 个原生声明和 28 个未匹配签名，其中 26 个为旧注册入口。正常宏入口、实体寻路、ClickGUI 配置、Route Editor、Powder、Commission、加载屏、航点、原版整机对照和授权服务器登录交互断开重连均待验收。

@@ -941,76 +941,62 @@ public final class IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllI
    }
 
    private final double h() {
-      int[] var1 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      boolean var2 = llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("forward");
-      boolean var3 = llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("backward");
-      if (var1 == null) { return var3 ? 0.0d : -1.0d; }
-      return var2 ? (var3 ? 0.0d : 1.0d) : (var3 ? -1.0d : 0.0d);
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      boolean forward = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("forward");
+      if (mode == null) return forward ? 0.0 : -1.0;
+      if (forward && !me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("backward")) return 1.0;
+      // The original polls the opposite direction again after simultaneous presses.
+      if (me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("backward") && !me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("forward")) return -1.0;
+      return 0.0;
    }
 
    private final double i() {
-      int[] var1 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      boolean var2 = llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("left");
-      boolean var3 = llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("right");
-      if (var1 == null) { return var2 ? 0.0d : 1.0d; }
-      return var2 ? (var3 ? 0.0d : -1.0d) : (var3 ? 1.0d : 0.0d);
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      boolean left = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("left");
+      if (mode == null) return left ? 0.0 : 1.0;
+      if (left && !me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("right")) return -1.0;
+      if (me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("right") && !me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("left")) return 1.0;
+      return 0.0;
    }
 
-   private final boolean a(int param1, double param2) {
-int[] var4 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-double var5 = this.h();
-double var7 = this.i();
-if (var4 != null) {
-  if (var5 == 0.0 && var7 == 0.0) { return false; }
-} else if (var5 != 0.0 && var7 != 0.0) {
-  return false;
-}
-return this.a(var5, var7, param1, param2) != null;
+   private final boolean a(int ticks, double margin) {
+      boolean normal = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() != null;
+      double forward = this.h();
+      double strafe = this.i();
+      if ((forward == 0.0) == normal && (strafe == 0.0) == normal) return false;
+      return this.a(forward, strafe, ticks, margin) != null;
    }
 
-   private final Integer a(double param1, double param3, int param5, double param6) {
-int[] var8 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-if (var8 != null) {
-  if (param1 == 0.0 && param3 == 0.0) { return null; }
-} else if (param1 != 0.0 && param3 != 0.0) {
-  return null;
-}
-var var9 = this.u();
-if (var9 == null) { return null; }
-for (int var10 = 1; var10 <= param5; var10++) {
-  double var11 = var9.a().y;
-  var9 = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1, param3, var9, true, param6);
-  if (var9 == null) { return null; }
-  boolean var13 = var9.a().y - var11 > 0.05;
-  boolean var14 = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k();
-  if (var8 != null && var14 && !var13) { return Integer.valueOf(var10); }
-}
-return null;
+   private final Integer a(double forward, double strafe, int ticks, double margin) {
+      boolean normal = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() != null;
+      if ((forward == 0.0) == normal && (strafe == 0.0) == normal) return null;
+      var state = this.u();
+      if (state == null) return null;
+      for (int tick = 1; tick <= ticks; tick++) {
+         double oldY = state.a().y;
+         state = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(forward, strafe, state, true, margin);
+         if (state == null) return null;
+         boolean climbed = state.a().y - oldY > 0.05;
+         boolean blocked = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k();
+         if (normal && blocked && !climbed) return Integer.valueOf(tick);
+         if (!normal || tick == ticks) break;
+      }
+      return null;
    }
 
-   private final Integer a(double param1, double param3, boolean param5, int param6) {
-int[] var7 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-if (var7 == null) { return null; }
-var var8 = this.u();
-if (var8 == null) { return null; }
-for (int var9 = 1; var9 <= param6; var9++) {
-  var var12 = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-  boolean var13 = param5 && var9 == 1;
-  var8 = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a(
-     var12,
-     param1,
-     param3,
-     var13,
-     var8,
-     true,
-     0.0,
-     32,
-     null
-  );
-  if (var8 == null) { return null; }
-  if (me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k()) { return Integer.valueOf(var9); }
-}
-return null;
+   private final Integer a(double forward, double strafe, boolean jump, int ticks) {
+      if (me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return null;
+      var state = this.u();
+      if (state == null) return null;
+      for (int tick = 1; tick <= ticks; tick++) {
+         state = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a(
+            me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, forward, strafe, jump && tick == 1, state, true, 0.0, 32, null
+         );
+         if (state == null) return null;
+         if (me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k()) return Integer.valueOf(tick);
+         if (tick == ticks) break;
+      }
+      return null;
    }
 
    private final boolean a(BlockPos previous, BlockPos destination, double limit) {
@@ -2056,15 +2042,13 @@ return true;
    }
 
    private final me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI u() {
-      LocalPlayer var1 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
-      if (var1 == null) {
-         return null;
-      } else {
-         Vec3 var2 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)var1);
-         Vec3 var3 = var1.getDeltaMovement();
-         Intrinsics.checkNotNullExpressionValue(var3, "getDeltaMovement(...)");
-         return new me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(var2, var3, var1.getYRot(), var1.getXRot(), var1.onGround());
-      }
+      if (me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return null;
+      LocalPlayer player = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
+      if (player == null) return null;
+      Vec3 position = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
+      Vec3 velocity = player.getDeltaMovement();
+      Intrinsics.checkNotNullExpressionValue(velocity, "getDeltaMovement(...)");
+      return new me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(position, velocity, player.getYRot(), player.getXRot(), player.onGround());
    }
 
    private final void w() {
@@ -2132,27 +2116,15 @@ return true;
       return var11 != null && param0.a(param1, param2, param3, param4, param5, param6, param7, param8);
    }
 
-   static boolean a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll param0, int param1, double param2, int param3, Object param4) {
-      int[] var5 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var5 != null) {
-         try {
-            if ((param3 & 2) != 0) {
-               param2 = 0.0;
-            }
-         } catch (NoWhenBranchMatchedException var6) {
-            throw (RuntimeException)a(var6);
-         }
-      }
-
-      return param0.a(param1, param2);
+   static boolean a(me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll self, int ticks, double margin, int mask, Object marker) {
+      if (me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return false;
+      if ((mask & 2) != 0) margin = 0.0;
+      return self.a(ticks, margin);
    }
 
-   static Integer a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll param0, double param1, double param2, int param3, double param4, int param5, Object param6) {
-      if ((param5 & 8) != 0) {
-         param4 = 0.0;
-      }
-
-      return param0.a(param1, param2, param3, param4);
+   static Integer a(me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll self, double forward, double strafe, int ticks, double margin, int mask, Object marker) {
+      if ((mask & 8) != 0) margin = 0.0;
+      return self.a(forward, strafe, ticks, margin);
    }
 
    static boolean a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll self, BlockPos previous, BlockPos destination, double limit, int mask, Object marker) {
@@ -2199,31 +2171,16 @@ return true;
       return self.a(target, route, aim, fixed, debug);
    }
 
-   static boolean a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll param0, int param1, double param2, double param3, boolean param4, double param5, int param6, Object param7) {
-      int[] var8 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var8 != null) {
-         try {
-            if ((param6 & 2) != 0) {
-               param2 = 1.0;
-            }
-
-            if ((param6 & 4) != 0) {
-               param3 = 0.0;
-            }
-
-            if ((param6 & 8) != 0) {
-               param4 = false;
-            }
-
-            if ((param6 & 16) != 0) {
-               param5 = 0.0;
-            }
-         } catch (NoWhenBranchMatchedException var9) {
-            throw (RuntimeException)a(var9);
-         }
-      }
-
-      return param0.a(param1, param2, param3, param4, param5);
+   static boolean a(
+      me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll self, int ticks, double forward, double strafe, boolean usePlayerSpeed,
+      double margin, int mask, Object marker
+   ) {
+      if (me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return false;
+      if ((mask & 2) != 0) forward = 1.0;
+      if ((mask & 4) != 0) strafe = 0.0;
+      if ((mask & 8) != 0) usePlayerSpeed = false;
+      if ((mask & 16) != 0) margin = 0.0;
+      return self.a(ticks, forward, strafe, usePlayerSpeed, margin);
    }
 
    private final Vec3 g(Vec3 param1, Vec3 param2, Vec3 param3) {
@@ -2617,16 +2574,16 @@ return true;
       }
    }
 
-   private final boolean a(int param1, double param2, double param4, boolean param6, double param7) {
-      int[] var9 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      var var10 = this.u();
-      if (var10 == null) { return false; }
-      for (int var11 = 0; var11 < param1; var11++) {
-         var var12 = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2, param4, var10, param6, param7);
-         if (var12 != null) {
-            var10 = var12;
-            if (me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k()) { return true; }
-         }
+   private final boolean a(int ticks, double forward, double strafe, boolean usePlayerSpeed, double margin) {
+      if (me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return false;
+      var state = this.u();
+      if (state == null) return false;
+      for (int i = 0; i < ticks; i++) {
+         var next = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(forward, strafe, state, usePlayerSpeed, margin);
+         // A missing step leaves the last usable state for the remaining attempts.
+         if (next == null) continue;
+         state = next;
+         if (me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k()) return true;
       }
       return false;
    }
@@ -3164,10 +3121,6 @@ return true;
    }
 
    public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(Object... px) {
-        }
-
       private boolean IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       private boolean lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
       private boolean IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
