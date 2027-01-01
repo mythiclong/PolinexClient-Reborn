@@ -2,15 +2,16 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `76c7f9b` 加工作树，公开父提交 `0e288eb`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/glacite-veins-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `9214b31` 加工作树，公开父提交 `606eeee`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/route-names-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-把路径规划、步型与后处理、移动按键接入可读源码构建，增加参数语义映射，验证双向生成和改动构建。
+恢复 WALK 移动方向评分与侧移选择。原包 c(List) 在 1680 至 1684 累加路径偏差，当前版丢弃返回值。b(List) 在 1036 至 1083 用非负偏航选择右侧，当前版条件相反。对照真实距离、方向向量和按键写入顺序。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。693 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/route-names-20270101.json)路线规划、后处理和按键接入双向构建，支持按槽映射参数。左移改角度使 281 个原包对照出现差异。恢复后默认、路线组和三组同开产物一致。693 项内部检查通过。
+- [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
 - [WALK 转向](../evidence/restore/routes/rotation-read-20261231.json)修复 WALK 的坐标、角度和激活状态重复读取。7,681 次对照一致，2,650 次受控交错中旧版意外空值问题未再出现。

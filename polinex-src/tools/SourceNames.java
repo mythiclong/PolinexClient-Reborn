@@ -12,15 +12,19 @@ import javax.lang.model.util.*;
 import javax.tools.*;
 
 /**
- * Apply the class, method and field subset of Tiny v2 using javac's attributed trees.
+ * Apply the class, method, field and method parameter subset of Tiny v2 using javac's attributed trees.
  * One source per mapped top-level class. No edits to strings or comments. The reverse
  * transform restores the runtime namespace before packaging the readable sources.
  */
 public final class SourceNames {
     record Member(String owner, String name, String descriptor) {}
+    record Parameter(Member method, int slot) {}
+    record Rename(String before, String after) {}
     record Edit(int end, String replacement) {}
     final Map<String,String> classes = new LinkedHashMap<>();
     final Map<Member,String> members = new LinkedHashMap<>();
+    final Map<Parameter,Rename> parameters = new LinkedHashMap<>();
+    final Set<Parameter> resolvedParameters = new HashSet<>();
     final Set<String> resolvedTypes = new HashSet<>();
     final Set<Member> resolvedMembers = new HashSet<>();
     final Map<Path,String> output = new TreeMap<>();
@@ -44,19 +48,32 @@ public final class SourceNames {
             throw new IOException("Expected Tiny v2 with two namespaces");
         var forward = new LinkedHashMap<String,String>();
         var names = new LinkedHashMap<Member,String>();
+        var arguments = new LinkedHashMap<Member,Map<Integer,Rename>>();
         String owner = null;
+        Member method = null;
         for (String line : lines.subList(1,lines.size())) {
             if (line.isBlank()) continue;
             String[] c = line.split("\t",-1);
             if (c.length == 3 && c[0].equals("c")) {
+                method = null;
                 owner = binaryName(c[1]);
                 if (forward.putIfAbsent(owner,binaryName(c[2])) != null)
                     throw new IOException("Duplicate class " + owner);
             } else if (owner != null && c.length == 5 && c[0].isEmpty() && (c[1].equals("m") || c[1].equals("f"))
                     && c[1].equals("m") == c[2].startsWith("(") && SourceVersion.isIdentifier(c[3])
                     && SourceVersion.isIdentifier(c[4]) && !SourceVersion.isKeyword(c[4])) {
-                if (names.putIfAbsent(new Member(owner,c[3],c[2]),c[4]) != null)
+                Member key = new Member(owner,c[3],c[2]);
+                method = c[1].equals("m") ? key : null;
+                if (names.putIfAbsent(key,c[4]) != null)
                     throw new IOException("Duplicate member " + line);
+            } else if (method != null && c.length == 6 && c[0].isEmpty() && c[1].isEmpty()
+                    && c[2].equals("p") && c[3].matches("[0-9]{1,5}")
+                    && SourceVersion.isIdentifier(c[4]) && !SourceVersion.isKeyword(c[4])
+                    && SourceVersion.isIdentifier(c[5]) && !SourceVersion.isKeyword(c[5])) {
+                int slot = Integer.parseInt(c[3]);
+                var entries = arguments.computeIfAbsent(method, ignored -> new LinkedHashMap<>());
+                if (entries.putIfAbsent(slot,new Rename(c[4],c[5])) != null)
+                    throw new IOException("Duplicate parameter slot " + method + " " + slot);
             } else throw new IOException("Unsupported mapping " + line);
         }
         Set<Member> unique = new HashSet<>();
@@ -70,7 +87,12 @@ public final class SourceNames {
             var original = pair.getKey();
             var named = new Member(forward.get(original.owner),pair.getValue(),descriptor(original.descriptor,forward));
             if (!unique.add(named)) throw new IOException("Ambiguous member " + named);
-            members.put(reverse ? named : original, reverse ? original.name : named.name);
+            Member input = reverse ? named : original;
+            members.put(input, reverse ? original.name : named.name);
+            for (var entry : arguments.getOrDefault(original,Map.of()).entrySet()) {
+                Rename arg = entry.getValue();
+                parameters.put(new Parameter(input,entry.getKey()),reverse ? new Rename(arg.after,arg.before) : arg);
+            }
         }
     }
 
@@ -79,6 +101,7 @@ public final class SourceNames {
         final Elements elements;
         final Types types;
         final CompilationUnitTree unit;
+        final Map<Element,String> argumentNames = new HashMap<>();
         final String source;
         final NavigableMap<Integer, Edit> edits = new TreeMap<>();
 
@@ -150,6 +173,8 @@ public final class SourceNames {
                 String renamed = classes.get(owner(t));
                 if (renamed == null) return;
                 target = mappedName(t);
+            } else if (argumentNames.containsKey(e)) {
+                target = argumentNames.get(e);
             } else target = members.get(member(e));
             if (target != null) edit(end(tree)-old.length(),end(tree),old,target);
         }
@@ -163,6 +188,27 @@ public final class SourceNames {
             }
             return super.visitClass(node,state);
         }
+        // Tiny v2 uses local variable slots. Instance receivers occupy slot zero.
+        void bindArguments(Member key, ExecutableElement method) {
+            if (parameters.isEmpty()) return;
+            int slot = method.getModifiers().contains(Modifier.STATIC) ? 0 : 1;
+            Set<String> distinct = new HashSet<>();
+            for (VariableElement arg : method.getParameters()) {
+                var id = new Parameter(key,slot);
+                var name = arg.getSimpleName().toString();
+                var rename = parameters.get(id);
+                if (rename != null) {
+                    if (!name.equals(rename.before))
+                        throw new IllegalArgumentException("Wrong parameter at " + id + ", found " + name);
+                    name = rename.after;
+                    argumentNames.put(arg,name);
+                    resolvedParameters.add(id);
+                }
+                if (!distinct.add(name)) throw new IllegalArgumentException("Parameter name collision " + key + " " + name);
+                TypeKind type = arg.asType().getKind();
+                slot += type == TypeKind.LONG || type == TypeKind.DOUBLE ? 2 : 1;
+            }
+        }
         @Override public Void visitMethod(MethodTree node,Void state) {
             Element e = trees.getElement(getCurrentPath());
             if (e != null && e.getKind()==ElementKind.CONSTRUCTOR && e.getEnclosingElement() instanceof TypeElement t) {
@@ -173,13 +219,20 @@ public final class SourceNames {
                 Member key = member(e);
                 if (members.containsKey(key)) {
                     resolvedMembers.add(key);
+                    bindArguments(key,(ExecutableElement)e);
                     declaration(node,key.name,members.get(key),"","\\s*\\(",end(node.getReturnType()));
                 }
             }
             return super.visitMethod(node,state);
         }
         @Override public Void visitVariable(VariableTree node,Void state) {
-            Member key = member(trees.getElement(getCurrentPath()));
+            Element variable = trees.getElement(getCurrentPath());
+            if (argumentNames.containsKey(variable)) {
+                // An identifier in an annotation or a preceding comment is not the declaration.
+                declaration(node,node.getName().toString(),argumentNames.get(variable),"",
+                    "(?:\\s*\\[\\s*\\])*\\s*$",start(node));
+            }
+            Member key = member(variable);
             if (members.containsKey(key)) {
                 resolvedMembers.add(key);
                 declaration(node,key.name,members.get(key),"","",Math.max(start(node),end(node.getType())));
@@ -255,6 +308,11 @@ public final class SourceNames {
             var missing = new LinkedHashSet<>(members.keySet());
             missing.removeAll(resolvedMembers);
             throw new IOException("Unresolved mappings " + types + " " + missing);
+        }
+        if (!resolvedParameters.containsAll(parameters.keySet())) {
+            var missing = new LinkedHashSet<>(parameters.keySet());
+            missing.removeAll(resolvedParameters);
+            throw new IOException("Unresolved parameter slots " + missing);
         }
         if (Files.exists(target)) throw new IOException("Use a fresh output directory " + target);
         Files.createDirectories(target);

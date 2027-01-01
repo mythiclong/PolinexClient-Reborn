@@ -14,7 +14,7 @@
 OpenPolinex is a community effort to reconstruct Polinex in maintainable Java. The aim is to let developers read, change and build the behavior originally distributed in obfuscated classes and native methods. Pathfinder is the current priority, followed by Powder Macro, Glacite Commission Macro and ClickGUI.
 
 > **Development snapshot · 1 January 2027**<br>
-> Both pathfinders can be built from editable, named sources. The latest JAR includes 15 runtime libraries, including the previously missing MiniMessage. They passed an isolated JVM check. **A standalone game launch remains unverified.** The earlier single-player run used a development environment. Real-server testing is pending.
+> Both solvers, route planning, post-processing and movement keys build from editable, named sources. The latest JAR includes 15 runtime libraries, including the previously missing MiniMessage. They passed an isolated JVM check. **A standalone game launch remains unverified.** The earlier single-player run used a development environment. Real-server testing is pending.
 
 ## Build from source
 
@@ -35,14 +35,17 @@ The output is `polinex-src/build/libs/polinex-1.0.0.jar`. Keep the `-I` argument
 | --- | --- | --- |
 | [PackedPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java) and [SupportAreaComparator](polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java) | [9 types, 67 methods and 50 fields](polinex-src/mappings/packed.tsv) | `-PreadablePacked` |
 | [GridPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/GridPathfinder.java) | [Grid solver mappings](polinex-src/mappings/grid.tsv) | `-PreadableGrid` |
+| [NativeRoutePlanner](polinex-src/readable/me/octo/client/utils/player/pathfinder/NativeRoutePlanner.java), [FootprintAreaComparator](polinex-src/readable/me/octo/client/utils/player/pathfinder/FootprintAreaComparator.java), [RoutePostProcessor](polinex-src/readable/me/octo/client/utils/player/pathfinder/RoutePostProcessor.java), [MovementKeys](polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementKeys.java) | [6 types, 31 methods, 13 fields and 44 parameters](polinex-src/mappings/routes.tsv) | `-PreadableRoutes` |
 
-The default build reads `src/main/java`. After editing the files above, run the following command from `polinex-src`. Keep either flag or both to select which source files to replace. Proposed names follow field usage, signatures and observed behavior. Some symbols retain their runtime names.
+The default build reads `src/main/java`. After editing the files above, run the following command from `polinex-src`. Keep the flags for the groups you edited. Proposed names follow field usage, signatures and observed behavior. Some symbols retain their runtime names.
 
 ```powershell
-.\gradlew.bat -I gradle/source.init.gradle -PreadablePacked -PreadableGrid build
+.\gradlew.bat -I gradle/source.init.gradle -PreadablePacked -PreadableGrid -PreadableRoutes build
 ```
 
-Use `generateReadablePacked` or `generateReadableGrid` to generate named copies from runtime sources. Use `bindReadablePacked` or `bindReadableGrid` for the reverse conversion. Each task writes its own directory under `build/generated/sources`. Review the differences before merging. Run `.\gradlew.bat -I gradle/source.init.gradle verifyReadableSources` after merging to check both directions.
+For the Routes group, `generateReadableRoutes` generates named copies and `bindReadableRoutes` converts them back to runtime names. Replace `Routes` with `Packed` or `Grid` for the other groups. Tasks write separate directories under `build/generated/sources`. Review the differences before merging. After merging, run `.\gradlew.bat -I gradle/source.init.gradle verifyReadableSources` to check both directions and the parameter bindings. Parameter rows use JVM local slots. Instance methods start at slot 1, and `long` and `double` each use two slots.
+
+In the [movement key edit test](.analysis/evidence/restore/routes/route-names-20270101.json), changing the single-target left turn from `90°` to `60°` in an isolated copy changed only the class for `MovementKeys`. Outcomes or event sequences differed in 281 of 20,470 paired cases. After reverting the edit, the default build, Routes alone and all three groups together produced identical JARs.
 
 In the [primary solver edit test](.analysis/evidence/restore/routes/packed-names-20261231.json), changing the diagonal cost from `1.4` to `1.25` in an isolated copy changed only the primary solver class. The regression check detected differences in 840 neighbor expansion cases and 242 search traces. Restoring the cost reproduced the same JAR across all four source combinations.
 
@@ -82,7 +85,7 @@ In an isolated checkout we changed the corner offset in `smoothPath` from `0.2` 
 | Rendering dependency | Rebuilt occlusion culling from six upstream Java files. Results, provider calls, cleanup and cache behavior matched over 3,840 queries. | In-game visibility and rendered output. |
 | Other modules | The [historical test index](.analysis/evidence/restore/history-batch.json) covers settings, commands, events, mining areas and museum fixtures. | Other Commission variants, loading screen, waypoints and other user flows. Login, interaction, disconnect and reconnect on an authorized server. |
 
-The internal whole-tree suite passed **693 checks**. It uses separate reference samples and fixtures. The five Gradle checks shipped here run independently of that environment. Evidence applies to the indicated source snapshot and test conditions.
+The internal whole-tree suite passed **693 checks**. It uses separate reference samples and fixtures. The five Gradle regression tasks shipped here run independently of that environment. Evidence applies to the indicated source snapshot and test conditions.
 
 ## Contribute
 

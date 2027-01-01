@@ -14,7 +14,7 @@
 OpenPolinex 是一个社区源码重建工程。我们希望开发者能读懂、修改和构建 Polinex，逐步把原来藏在混淆代码和 native 方法中的行为恢复成可维护的 Java 源码。目前优先处理寻路，再推进 Powder Macro、Glacite Commission Macro 和 ClickGUI。
 
 > **2027-01-01 · 开发快照**<br>
-> 主求解器和网格求解器都能从可读源码构建。新打包的 15 个运行库已通过独立 JVM 检查，包含此前缺失的 MiniMessage。**独立安装后进入游戏仍待验证。** 已通过的单人世界测试使用了开发环境，真实服务器尚未验收。
+> 两种求解器、路线规划、后处理和移动按键均可从可读源码构建。新打包的 15 个运行库已通过独立 JVM 检查，包含此前缺失的 MiniMessage。**独立安装后进入游戏仍待验证。** 已通过的单人世界测试使用了开发环境，真实服务器尚未验收。
 
 ## 从源码构建
 
@@ -35,14 +35,17 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | --- | --- | --- |
 | [主求解器 PackedPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java) 和[落脚面积比较器](polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java) | [9 个类型、67 个方法和 50 个字段](polinex-src/mappings/packed.tsv) | `-PreadablePacked` |
 | [网格求解器 GridPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/GridPathfinder.java) | [网格求解器名称对照表](polinex-src/mappings/grid.tsv) | `-PreadableGrid` |
+| [路线规划与步型](polinex-src/readable/me/octo/client/utils/player/pathfinder/NativeRoutePlanner.java)、[落脚面积比较](polinex-src/readable/me/octo/client/utils/player/pathfinder/FootprintAreaComparator.java)、[路径后处理](polinex-src/readable/me/octo/client/utils/player/pathfinder/RoutePostProcessor.java)、[移动按键](polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementKeys.java) | [6 个类型、31 个方法、13 个字段和 44 个参数](polinex-src/mappings/routes.tsv) | `-PreadableRoutes` |
 
-默认构建读取 `src/main/java`。编辑上表文件后，从 `polinex-src` 运行以下命令。可以只保留要替换的那一组参数。命名依据是原包的字段、签名和调用行为，仍有部分符号沿用混淆名。
+默认构建读取 `src/main/java`。编辑上表文件后，从 `polinex-src` 运行以下命令。按需保留对应的构建选项。命名依据是原包的字段、签名和调用行为，仍有部分符号沿用混淆名。
 
 ```powershell
-.\gradlew.bat -I gradle/source.init.gradle -PreadablePacked -PreadableGrid build
+.\gradlew.bat -I gradle/source.init.gradle -PreadablePacked -PreadableGrid -PreadableRoutes build
 ```
 
-从运行时源码生成副本可用 `generateReadablePacked` 或 `generateReadableGrid`。反向转换用 `bindReadablePacked` 或 `bindReadableGrid`。各任务只写入 `build/generated/sources` 下相应目录。合并两份源码前请先比较差异，合并后运行 `.\gradlew.bat -I gradle/source.init.gradle verifyReadableSources`，检查两个方向是否一致。
+以路线组为例，`generateReadableRoutes` 从运行时源码生成可读副本，`bindReadableRoutes` 做反向转换。其他两组将任务名末尾的 `Routes` 换成 `Packed` 或 `Grid`。各任务写入 `build/generated/sources` 下的独立目录。合并前请比较差异。合并后运行 `.\gradlew.bat -I gradle/source.init.gradle verifyReadableSources`，检查双向转换和参数绑定。参数表按 JVM 局部变量槽编号，实例方法从 1 开始，`long` 和 `double` 各占两个槽。
+
+[移动按键改参实验](.analysis/evidence/restore/routes/route-names-20270101.json)在隔离副本中把单目标左移角度从 `90°` 改为 `60°`。只有 `MovementKeys` 对应的类发生变化，20,470 个原包对照中有 281 个结果或事件序列不同。恢复参数后，默认构建、只启用路线组和同时启用三组的 JAR 逐字节一致。
 
 [主求解器改参实验](.analysis/evidence/restore/routes/packed-names-20261231.json)把隔离副本中的对角移动代价从 `1.4` 调到 `1.25`。只有主求解器类发生变化，840 个邻点展开用例和 242 个搜索对照用例出现差异，回归检查如期失败。恢复后，默认、单独替换任一求解器及同时替换两者的 JAR 逐字节相同。
 
@@ -82,7 +85,7 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | 渲染依赖 | 从 6 个上游 Java 文件重建遮挡检测库。3,840 次查询的结果、方块读取、清理和缓存行为与参考库一致 | 游戏内可见性和最终画面 |
 | 其他模块 | [历史测试索引](.analysis/evidence/restore/history-batch.json)保留设置、命令、事件、矿区和馆藏等场景的构建与测试边界 | 其他 Commission 变体、加载屏、航点以及其他用户入口仍有缺口。真实服务器登录、交互、断开和重连尚未验收 |
 
-内部全树回归通过 **693 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五项 Gradle 回归可独立运行。各阶段的结果只适用于对应源码与测试条件。
+内部全树回归通过 **693 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五个 Gradle 回归任务可独立运行。各阶段的结果只适用于对应源码与测试条件。
 
 ## 参与还原
 

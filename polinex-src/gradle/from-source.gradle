@@ -98,7 +98,7 @@ tasks.named('processResources') {
 // Inspect real source files. A '$' can be part of a top-level filename too.
 def runtimeRoot = file('src/main/java')
 def readableRoot = file('readable')
-def solvers = ['Grid', 'Packed'].collect { label ->
+def solvers = ['Grid', 'Packed', 'Routes'].collect { label ->
     def table = file("mappings/" + label.toLowerCase(Locale.ROOT) + ".tiny")
     def sources = table.readLines('UTF-8').findAll { it.startsWith('c\t') }.collect { line ->
         def names = line.split('\t')
@@ -113,7 +113,7 @@ def solvers = ['Grid', 'Packed'].collect { label ->
 }
 def selected = solvers.findAll { it.enabled }
 if (selected) {
-    if (project.hasProperty('pxSrc')) throw new GradleException('Use readable solver options and pxSrc in separate builds')
+    if (project.hasProperty('pxSrc')) throw new GradleException('Use readable source options and pxSrc in separate builds')
     def replaced = selected.collectMany { it.sources*.runtime }
     def remaining = sourceSets.main.java.matching { exclude(replaced) }
     mainCompiler.configure {
@@ -124,9 +124,22 @@ if (selected) {
 
 // Optional synchronization check. An intentional edit can still be built before
 // the maintainer has merged it into the other namespace.
+def checkSourceNames = tasks.register('sourceNamesTest') { task ->
+    group = 'verification'
+    description = 'Check Tiny method parameter bindings with overloaded methods and wide arguments.'
+    def test = file('tools/SourceNamesTest.java')
+    inputs.files(mapper, test).withPathSensitivity(PathSensitivity.RELATIVE)
+    doLast {
+        services.execOperations.exec {
+            commandLine(launcher.get().executablePath.asFile, '-Xmx384m', '-Dfile.encoding=UTF-8', test, task.temporaryDir)
+        }
+    }
+}
+
 tasks.register('verifyReadableSources') {
     group = 'verification'
-    description = 'Compare both editable solvers with their runtime sources in both directions.'
+    description = 'Compare each editable source group with their runtime sources in both directions.'
+    dependsOn(checkSourceNames)
     dependsOn(solvers.collectMany { [it.named.task, it.bound.task] })
     doLast {
         def compareSource = { File expected, File generated ->
