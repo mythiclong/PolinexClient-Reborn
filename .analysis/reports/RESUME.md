@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `525424c` 加工作树，公开父提交 `c9fdf1a`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/etherwarp-action-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `192efbc` 加工作树，公开父提交 `f4678b5`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/etherwarp-target-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-继续 Etherwarp 的瞄点选择。按原包核对粗细采样、候选分组与回退排序，复核空网格分支和检查后再转型的顺序。
+进入 Etherwarp 世界射线遍历，按原包检查区块状态、方块边界、命中后净空和无效结果，补足世界几何与瞄点选择的连续调用对照。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/etherwarp-action-20270101.json)修复物品队列重复读取待处理标志，避免读完后到达的请求提前一个事件执行。12,288 个用例与原包一致，其中 1,024 个用例控制请求插入时机。1,858 个真实类型的数据包只交给内存监听器。718 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/etherwarp-target-20270101.json)Etherwarp 的六面采样和候选排序通过 7,646 个对照。空网格检查和迭代器转型顺序的 382 处差异已修复，原先选点结果相同。世界射线由夹具提供。719 项内部检查通过，两种公开版源码入口产物一致。
 - [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。

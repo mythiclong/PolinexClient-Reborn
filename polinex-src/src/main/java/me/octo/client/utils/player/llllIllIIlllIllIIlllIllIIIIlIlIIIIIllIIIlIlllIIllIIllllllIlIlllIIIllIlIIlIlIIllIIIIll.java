@@ -82,11 +82,9 @@ public final class llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIl
       return llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
    }
 
-   public final void a(@NotNull BlockPos var1) {
-      short var10001 = -4907;
-      short var10002 = -3247;
-      Intrinsics.checkNotNullParameter(var1, "<set-?>");
-      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = var1;
+   public final void a(@NotNull BlockPos target) {
+      Intrinsics.checkNotNullParameter(target, "<set-?>");
+      llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = target;
    }
 
    public final double i() {
@@ -195,20 +193,21 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
    }
 
    @Nullable
-   public final Vec3 b(@NotNull BlockPos param1, @NotNull Vec3 param2) {
+   public final Vec3 b(@NotNull BlockPos target, @NotNull Vec3 from) {
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      Intrinsics.checkNotNullParameter(param1, "pos");
-      Intrinsics.checkNotNullParameter(param2, "from");
+      Intrinsics.checkNotNullParameter(target, "pos");
+      Intrinsics.checkNotNullParameter(from, "from");
       Vec3 zero = Vec3.ZERO;
-      Vec3 candidate = param2;
+      Vec3 candidate = from;
       if (guard != null) {
-         if (Intrinsics.areEqual(param2, zero)) {
+         if (Intrinsics.areEqual(from, zero)) {
             return null;
          }
-         candidate = this.a(param1, param2, 0.0667);
+         // A fine grid is needed only when the first pass has no candidate.
+         candidate = this.a(target, from, 0.0667);
          zero = candidate;
       }
-      return zero != null ? candidate : this.a(param1, param2, 0.025);
+      return zero != null ? candidate : this.a(target, from, 0.025);
    }
 
    public final boolean a(@NotNull BlockPos param1, @NotNull Vec3 param2, @Nullable int[] param3) {
@@ -237,64 +236,62 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       return false;
    }
 
-   private final Vec3 a(BlockPos param1, Vec3 param2, double param3) {
+   private final Vec3 a(BlockPos target, Vec3 from, double spacing) {
       double reach = this.i();
       ArrayList<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> preferred = new ArrayList<>();
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
       ArrayList<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> fallback = new ArrayList<>();
-      boolean usePreferred = true;
-      for (Vec3 point : this.b(param1, param2, param3)) {
-         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(param2, point);
-         boolean matches = hit.a();
-         if (guard == null) {
-            usePreferred = matches;
-            break;
-         }
-         if (!matches || !Intrinsics.areEqual(hit.b(), param1)) {
-            continue;
-         }
-         hit.a(point);
-         if (reach > 0.0) {
-            lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI angles = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2, point);
-            lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI rounded = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(angles.a(), angles.b());
-            if (a(param2, reach, param1, rounded.a(), rounded.b())) {
-               int score = 0;
-               for (Pair<Float, Float> delta : IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl) {
-                  float yaw = ((Number)delta.component1()).floatValue();
-                  float pitch = ((Number)delta.component2()).floatValue();
-                  if (a(param2, reach, param1, rounded.a() + yaw, rounded.b() + pitch)) {
-                     ++score;
-                  }
-               }
-               hit.a(score);
-               preferred.add(hit);
-               continue;
+      boolean usePreferred;
+      scan: {
+         for (Vec3 point : this.b(target, from, spacing)) {
+            IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(from, point);
+            boolean valid = hit.a();
+            if (guard == null) {
+               usePreferred = valid;
+               break scan;
             }
+            if (!valid || !Intrinsics.areEqual(hit.b(), target)) continue;
+
+            hit.a(point);
+            if (reach > 0.0) {
+               lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI angles = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(from, point);
+               lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI rounded = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(angles.a(), angles.b());
+               if (a(from, reach, target, rounded.a(), rounded.b())) {
+                  int score = 0;
+                  for (Pair<Float, Float> delta : IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl) {
+                     float yaw = ((Number)delta.component1()).floatValue();
+                     float pitch = ((Number)delta.component2()).floatValue();
+                     if (a(from, reach, target, rounded.a() + yaw, rounded.b() + pitch)) ++score;
+                  }
+                  hit.a(score);
+                  preferred.add(hit);
+                  continue;
+               }
+            }
+            fallback.add(hit);
          }
-         fallback.add(hit);
+
+         // Exhaustion always queries the preferred list, including an empty alternate scan.
+         boolean empty = ((Collection<?>)preferred).isEmpty();
+         usePreferred = guard == null ? empty : !empty;
       }
 
-      if (guard != null) {
-         usePreferred = !((Collection<?>)preferred).isEmpty();
-      }
       if (usePreferred) {
-         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI best = this.a(preferred, param1);
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI best = this.a(preferred, target);
          return best == null ? null : best.d();
       }
-      if (guard != null && fallback.isEmpty()) {
-         return null;
-      }
-      Iterator<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> iterator = fallback.iterator();
+      if (guard != null && fallback.isEmpty()) return null;
+
+      Iterator<?> iterator = fallback.iterator();
       Intrinsics.checkNotNullExpressionValue(iterator, "iterator(...)");
       while (iterator.hasNext()) {
-         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = iterator.next();
-         Intrinsics.checkNotNullExpressionValue(hit, "next(...)");
+         Object next = iterator.next();
+         Intrinsics.checkNotNullExpressionValue(next, "next(...)");
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)next;
          Vec3 point = hit.d();
-         if (point != null) {
-            hit.a(IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(param1, param2, point));
-         }
+         if (point != null) hit.a(IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(target, from, point));
       }
-      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI best = this.a(fallback, param1);
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI best = this.a(fallback, target);
       return best == null ? null : best.d();
    }
 
@@ -318,34 +315,35 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       return results;
    }
 
-   private final List<Vec3> b(BlockPos var1, Vec3 var2, double var3) {
+   private final List<Vec3> b(BlockPos target, Vec3 from, double spacing) {
       ArrayList<Vec3> points = new ArrayList<>();
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      Vec3 center = Vec3.atCenterOf(var1);
+      Vec3 center = Vec3.atCenterOf(target);
       Intrinsics.checkNotNullExpressionValue(center, "atCenterOf(...)");
       points.add(center);
 
       for (Direction face : llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl) {
-         double dot = var2.subtract(center).dot(new Vec3(face.getStepX(), face.getStepY(), face.getStepZ()));
+         double dot = from.subtract(center).dot(new Vec3(face.getStepX(), face.getStepY(), face.getStepZ()));
          if (guard != null && dot <= 0.0) {
             continue;
          }
-         double u = guard == null ? dot / 0.0 : var3 / 2;
+         double u = guard == null ? dot / 0.0 : spacing / 2;
          while (u < 1.0) {
-            double v = var3 / 2;
+            double v = spacing / 2;
             if (guard == null) {
                // The original repeats the division at offset 115 with the new half-step.
                u = v / 0.0;
                continue;
             }
             while (v < 1.0) {
-               points.add(this.a(var1, face, u, v, 0.05));
-               v += var3;
+               points.add(this.a(target, face, u, v, 0.05));
+               v += spacing;
             }
-            u += var3;
+            u += spacing;
          }
       }
 
+      // Deduplicate at milliblock precision, keeping the first sample in face order.
       Iterable<Vec3> candidates = points;
       HashSet<Triple<Integer, Integer, Integer>> seen = new HashSet<>();
       ArrayList<Vec3> distinct = new ArrayList<>();
@@ -366,55 +364,54 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       return distinct;
    }
 
-   private final Vec3 a(BlockPos var1, Direction var2, double var3, double var5, double var7) {
-      double offset = var2.getAxisDirection() == AxisDirection.POSITIVE ? 1.0 - var7 : var7;
-      Direction.Axis axis = var2.getAxis();
+   private final Vec3 a(BlockPos target, Direction face, double u, double v, double inset) {
+      double offset = face.getAxisDirection() == AxisDirection.POSITIVE ? 1.0 - inset : inset;
+      Direction.Axis axis = face.getAxis();
       Vec3 local = switch (IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[axis.ordinal()]) {
-         case 1 -> new Vec3(offset, var3, var5);
-         case 2 -> new Vec3(var3, offset, var5);
-         case 3 -> new Vec3(var3, var5, offset);
+         case 1 -> new Vec3(offset, u, v);
+         case 2 -> new Vec3(u, offset, v);
+         case 3 -> new Vec3(u, v, offset);
          default -> throw new NoWhenBranchMatchedException();
       };
-      Vec3 result = local.add(var1.getX(), var1.getY(), var1.getZ());
+      Vec3 result = local.add(target.getX(), target.getY(), target.getZ());
       Intrinsics.checkNotNullExpressionValue(result, "add(...)");
       return result;
    }
 
    private final llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
-      List<llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> param1,
-      BlockPos param2
+      List<llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> hits,
+      BlockPos target
    ) {
-      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() != null && param1.isEmpty()) {
+      if (IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h() != null && hits.isEmpty()) {
          return null;
       }
-      List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> sorted = CollectionsKt.sortedWith(param1, new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>(param2));
+      List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> sorted = CollectionsKt.sortedWith(hits, new llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI>(target));
       return CollectionsKt.firstOrNull(sorted);
    }
 
-   private final double a(Vec3 var1, BlockPos var2) {
-      double var3 = var1.x - var2.getX();
-      double var5 = var1.y - var2.getY();
-      double var7 = var1.z - var2.getZ();
-      double[] var9 = new double[]{var5, var7, 1.0 - var3, 1.0 - var5, 1.0 - var7};
-      return ComparisonsKt.minOf(var3, var9);
+   private final double a(Vec3 point, BlockPos target) {
+      double x = point.x - target.getX();
+      double y = point.y - target.getY();
+      double z = point.z - target.getZ();
+      return ComparisonsKt.minOf(x, new double[]{y, z, 1.0 - x, 1.0 - y, 1.0 - z});
    }
 
-   private final int b(BlockPos param1, Vec3 param2, Vec3 param3) {
-      lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI angles = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2, param3);
-      double reach = Math.max(this.i(), IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param2, param3) + 2.0);
+   private final int b(BlockPos target, Vec3 from, Vec3 point) {
+      lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI angles = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(from, point);
+      double reach = Math.max(this.i(), IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(from, point) + 2.0);
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
       int score = 0;
       for (Pair<Float, Float> delta : llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI) {
          float yaw = ((Number)delta.component1()).floatValue();
          float pitch = ((Number)delta.component2()).floatValue();
          Vec3 end = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(angles.a() + yaw, angles.b() + pitch)
-            .normalize().scale(reach).add(param2);
+            .normalize().scale(reach).add(from);
          Intrinsics.checkNotNullExpressionValue(end, "add(...)");
-         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(param2, end);
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = this.a(from, end);
          if (guard == null) {
             break;
          }
-         if (hit.a() && Intrinsics.areEqual(hit.b(), param1)) {
+         if (hit.a() && Intrinsics.areEqual(hit.b(), target)) {
             ++score;
          }
       }
@@ -657,10 +654,10 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       return ((Collection<?>)sameHeight).isEmpty() ? all : sameHeight;
    }
 
-   private static final boolean a(Vec3 param0, double param1, BlockPos param3, float param4, float param5) {
+   private static final boolean a(Vec3 from, double reach, BlockPos target, float yaw, float pitch) {
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param0, param4, RangesKt.coerceIn(param5, -90.0F, 90.0F), param1);
-      return hit.a() && (guard == null || Intrinsics.areEqual(hit.b(), param3));
+      IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI hit = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(from, yaw, RangesKt.coerceIn(pitch, -90.0F, 90.0F), reach);
+      return hit.a() && (guard == null || Intrinsics.areEqual(hit.b(), target));
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -1416,8 +1413,8 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       return "?";
    }
 
-   public static final double a(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll var0, @NotNull Vec3 vec3, @NotNull BlockPos blockPos) {
-      return var0.a(vec3, blockPos);
+   public static final double a(llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll targeting, @NotNull Vec3 point, @NotNull BlockPos target) {
+      return targeting.a(point, target);
    }
 
    public final boolean c(@NotNull BlockPos blockPos, @NotNull Vec3 playerPos, double var3) {
@@ -1492,11 +1489,11 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       private static String[] b;
 
       public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-         boolean var1, @Nullable BlockPos var2, @Nullable BlockState var3
+         boolean valid, @Nullable BlockPos block, @Nullable BlockState state
       ) {
-         this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = var1;
-         this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = var2;
-         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = var3;
+         this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII = valid;
+         this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl = block;
+         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI = state;
       }
 
       public final boolean a() {
@@ -1518,16 +1515,16 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
          return this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII;
       }
 
-      public final void a(@Nullable Vec3 var1) {
-         this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = var1;
+      public final void a(@Nullable Vec3 aim) {
+         this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII = aim;
       }
 
       public final int e() {
          return this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
       }
 
-      public final void a(int var1) {
-         this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = var1;
+      public final void a(int score) {
+         this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = score;
       }
 
       public final boolean f() {

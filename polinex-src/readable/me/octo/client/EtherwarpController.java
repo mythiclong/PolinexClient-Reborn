@@ -157,14 +157,14 @@ public final class EtherwarpController
       }
       this.lastPlayerPosition = current;
 
-      if (guard == null || !Intrinsics.areEqual(target, me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.h())
-         || me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g().a((Number)this.targetRefreshMillis)) {
+      if (guard == null || !Intrinsics.areEqual(target, me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.getTarget())
+         || me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.getTargetTimer().a((Number)this.targetRefreshMillis)) {
          if (guard != null) {
-            me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(target);
+            me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.setTarget(target);
          }
          this.resetAttempt();
       }
-      me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g().f();
+      me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.getTargetTimer().f();
 
       if (guard != null && hotbarSlot == null) {
          me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll slot = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.n();
@@ -178,11 +178,11 @@ public final class EtherwarpController
       }
 
       boolean jump = this.updateJumpAndSneak();
-      Vec3 eye = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k();
+      Vec3 eye = me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.k();
       // Test a retained aim first. A fresh or stale point still needs a visibility check.
       Vec3 cached = this.cachedAim;
-      boolean held = cached != null && me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(target, eye, cached);
-      Vec3 found = held ? cached : me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(target, eye);
+      boolean held = cached != null && me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.a(target, eye, cached);
+      Vec3 found = held ? cached : me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.findAim(target, eye);
       Vec3 aim;
       if (guard != null && found != null) {
          this.cachedAim = found;
@@ -194,7 +194,7 @@ public final class EtherwarpController
       }
 
       String aimSource = aim == null ? "none" : (held ? "held" : (found != null ? "fresh" : "stale"));
-      boolean aimValid = aim != null && (held && aim == cached || me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(target, eye, aim));
+      boolean aimValid = aim != null && (held && aim == cached || me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.a(target, eye, aim));
       if (aim == null) {
          LocalPlayer player = this.a().player;
          if (player != null && player.onGround()) {
@@ -203,7 +203,7 @@ public final class EtherwarpController
       }
 
       // Check ordinary arrival before accepting displacement since the last teleport.
-      boolean reached = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.b(me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, target, current, 0.0, 4, null);
+      boolean reached = me.octo.client.utils.player.EtherwarpTargeting.b(me.octo.client.utils.player.EtherwarpTargeting.INSTANCE, target, current, 0.0, 4, null);
       if (guard == null) {
          return reached;
       }
@@ -217,7 +217,7 @@ public final class EtherwarpController
       Vec3 teleportOrigin = this.teleportOrigin;
       if (teleportOrigin != null && !this.teleportTimer.a((Number)this.teleportWindowMillis)
          && me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(current, teleportOrigin) > 1.0
-         && me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(target, current, 1.0, 1.1)) {
+         && me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.a(target, current, 1.0, 1.1)) {
          me.octo.client.utils.player.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.h();
          me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.p();
          this.retryCount = 0;
@@ -287,12 +287,12 @@ public final class EtherwarpController
          return false;
       }
 
-      var hit = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(
-         me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k(),
+      var hit = me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.a(
+         me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.k(),
          player.getYRot(), player.getXRot(),
-         me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i()
+         me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.i()
       );
-      return hit.a() && Intrinsics.areEqual(hit.b(), target);
+      return hit.isValid() && Intrinsics.areEqual(hit.getBlock(), target);
    }
 
    private final void moveWithoutAim(BlockPos target, Vec3 currentPosition, boolean jump) {
@@ -300,7 +300,7 @@ public final class EtherwarpController
       int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
       this.resetSidestep();
       me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sneak", guard == null ? jump : !jump);
-      Vec3 eye = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k();
+      Vec3 eye = me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.k();
       Vec3 center = me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(target);
       var directions = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(eye, center);
       // The two scores steer toward the opposite key. Equal scores release both.
@@ -382,13 +382,13 @@ public final class EtherwarpController
          return false;
       }
 
-      var hit = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(
-         me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.k(),
+      var hit = me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.a(
+         me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.k(),
          player.getYRot(), player.getXRot(),
-         me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i()
+         me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.i()
       );
-      BlockPos actual = hit.b();
-      if (actual == null || !hit.a()) {
+      BlockPos actual = hit.getBlock();
+      if (actual == null || !hit.isValid()) {
          return false;
       }
       return me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(
@@ -444,7 +444,7 @@ public final class EtherwarpController
    private final Pair<BlockPos, Vec3> a(BlockPos var1, Vec3 var2) {
       double height = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.B();
       Vec3 center = me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(var1);
-      double reach = me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i();
+      double reach = me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.i();
       double maxDistance = reach * reach;
       Iterable<? extends BlockPos> candidates = this.candidateBlocks;
       int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
@@ -471,7 +471,7 @@ public final class EtherwarpController
                if (distance < minimum && budget[0] > 0) {
                   Vec3 from = point.add(0.0, height, 0.0);
                   Intrinsics.checkNotNullExpressionValue(from, "add(...)");
-                  if (me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(from, center) <= maxDistance && me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var1, from, budget)) {
+                  if (me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(from, center) <= maxDistance && me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.a(var1, from, budget)) {
                      best = TuplesKt.to(block, point);
                      minimum = distance;
                   }

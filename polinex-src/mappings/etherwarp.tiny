@@ -86,3 +86,41 @@ c	me/octo/client/utils/player/IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllll
 	m	()V	p	sendUsePacket
 	m	()V	q	syncCarriedItem
 	m	()V	r	resetClickCooldown
+c	me/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll	me/octo/client/utils/player/EtherwarpTargeting
+	f	Lme/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;	IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI	INSTANCE
+	f	Lme/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI;	IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII	targetTimer
+	f	Lnet/minecraft/core/BlockPos;	llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI	targetBlock
+	f	[Lkotlin/Pair;	llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI	fallbackOffsets
+	f	[Lkotlin/Pair;	IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl	preferredOffsets
+	m	()Lme/octo/client/utils/lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI;	g	getTargetTimer
+	m	()Lnet/minecraft/core/BlockPos;	h	getTarget
+	m	(Lnet/minecraft/core/BlockPos;)V	a	setTarget
+	m	(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;	b	findAim
+	m	(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;D)Lnet/minecraft/world/phys/Vec3;	a	selectAim
+	m	(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;D)Ljava/util/List;	b	sampleFaces
+	m	(Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;DDD)Lnet/minecraft/world/phys/Vec3;	a	facePoint
+	m	(Ljava/util/List;Lnet/minecraft/core/BlockPos;)Lme/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;	a	bestHit
+	m	(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;)D	a	faceMargin
+	m	(Lme/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;)D	a	measureMargin
+	m	()[Lkotlin/Pair;	m	getFallbackOffsets
+	m	(Lnet/minecraft/world/phys/Vec3;DLnet/minecraft/core/BlockPos;FF)Z	a	testDirection
+	m	(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)I	b	scoreFallback
+c	me/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI	me/octo/client/utils/player/EtherwarpTargeting$Hit
+	f	Z	lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII	valid
+	f	Lnet/minecraft/core/BlockPos;	IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl	block
+	f	Lnet/minecraft/world/level/block/state/BlockState;	lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI	state
+	f	Lnet/minecraft/world/phys/Vec3;	IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII	aim
+	f	I	IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI	score
+	m	()Z	a	isValid
+	m	()Lnet/minecraft/core/BlockPos;	b	getBlock
+	m	()Lnet/minecraft/world/level/block/state/BlockState;	c	getState
+	m	()Lnet/minecraft/world/phys/Vec3;	d	getAim
+	m	(Lnet/minecraft/world/phys/Vec3;)V	a	setAim
+	m	()I	e	getScore
+	m	(I)V	a	setScore
+c	me/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll	me/octo/client/utils/player/EtherwarpTargeting$Faces
+	f	Lkotlin/enums/EnumEntries;	IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl	ALL
+c	me/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll	me/octo/client/utils/player/EtherwarpTargeting$AxisSwitch
+	f	[I	IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl	AXES
+c	me/octo/client/utils/player/llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll$IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll	me/octo/client/utils/player/EtherwarpAimComparator
+	f	Lnet/minecraft/core/BlockPos;	IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl	target
