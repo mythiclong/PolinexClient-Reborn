@@ -73,15 +73,15 @@ public final class WalkController {
    private volatile BlockPos pendingDestination;
    private volatile int lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll;
    @Nullable
-   private Vec3 llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl;
+   private Vec3 directTarget;
    @Nullable
-   private Vec3 lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll;
-   private boolean IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll;
-   private int IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII;
-   private int IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll;
-   private int llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI;
+   private Vec3 directOrigin;
+   private boolean directReachable;
+   private int lookaheadIndex;
+   private int aimCursor;
+   private int aimTick;
    @Nullable
-   private Vec3 lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII;
+   private Vec3 cachedAim;
    @NotNull
    private lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll;
    @NotNull
@@ -97,17 +97,17 @@ public final class WalkController {
    private boolean[] previousKeys;
    private int avoidanceSide;
    @NotNull
-   private lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII;
+   private lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI shortcutTimer;
    @NotNull
    private lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII;
    @NotNull
-   private lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI;
+   private lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI directReachTimer;
    @NotNull
    private lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI lIlIllIlIlIIlIllIlllllIlIllIlIIllIlIIIIlllIIIIlIIIIIlllIIIlIIIIlIIIIllllllIIIIllIIllI;
    private long IIlIllIIlllllIlIlllllllIllllIIlIIIllIIllIIllIlIIIllllIIIlllIllIIIIlIlIIIllIllllIlIlll;
    private long llllIIlIIIIlIIllIIIIIllIlIlIllIlIllllIlllIIlIllIIlIIIIllllllIllllIIllIIlIIlIlllIlllll;
    private long stallJumpDelay;
-   private long IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIllIllIIIIIII;
+   private long reachCheckIntervalMs;
    private long llIllIIIlllIlIIIIlIlIIlIlIllllIlIlllIIlllllIlIllllIIllIIllllIIIllIIIlIIlIIlllIlllllIl;
    private double lIIIllIlIIIlllIIllIIlllIIIlIIIllIIlIlllllllllIIIIIIllllllIllIllIIlIIIIIllIIIllIIIIlIl;
    private double IllIllIIllIIIIlIIlIlIIlIllIIIlIIlllIlIllIIlIlIIlllllIIIlIlIlIllIIIIIIlIlIIIIlllIllllI;
@@ -143,7 +143,7 @@ public final class WalkController {
       short var10004 = -22891;
       Intrinsics.checkNotNullExpressionValue(var10001, "getInstance(...)");
       this.client = var10001;
-      this.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll = -1;
+      this.aimCursor = -1;
       this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
       this.stallTimer = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
       Vec3 var10 = Vec3.ZERO;
@@ -157,14 +157,14 @@ public final class WalkController {
       Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
       this.lIlllllIIIIlllllIlIIIIIIIllllIlIllIllIIlIIIIIIIIIlIlIIIlIIlIlIIIlIlllIllIIllIllIllllI = var11;
       this.keyHistory = new ArrayList<>();
-      this.IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
+      this.shortcutTimer = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
       this.lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
-      this.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
+      this.directReachTimer = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
       this.lIlIllIlIlIIlIllIlllllIlIllIlIIllIlIIIIlllIIIIlIIIIIlllIIIlIIIIlIIIIllllllIIIIllIIllI = new lIIllIIIlllIIIlIIIIllllllIIlllIIllllIIIllllllllIIlIIIlllIllllIlllIllIIIIIIllIIIlllIlI();
       this.IIlIllIIlllllIlIlllllllIllllIIlIIIllIIllIIllIlIIIllllIIIlllIllIIIIlIlIIIllIllllIlIlll = 1500L;
       this.llllIIlIIIIlIIllIIIIIllIlIlIllIlIllllIlllIIlIllIIlIIIIllllllIllllIIllIIlIIlIlllIlllll = 500L;
       this.stallJumpDelay = 500L;
-      this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIllIllIIIIIII = 100L;
+      this.reachCheckIntervalMs = 100L;
       this.llIllIIIlllIlIIIIlIlIIlIlIllllIlIlllIIlllllIlIllllIIllIIllllIIIllIIIlIIlIIlllIlllllIl = 450L;
       this.lIIIllIlIIIlllIIllIIlllIIIlIIIllIIlIlllllllllIIIIIIllllllIllIllIIlIIIIIllIIIllIIIIlIl = 1.5;
       this.IllIllIIllIIIIlIIlIlIIlIllIIIlIIlllIlIllIIlIlIIlllllIIIlIlIlIllIIIIIIlIlIIIIlllIllllI = 1.25;
@@ -627,7 +627,7 @@ public final class WalkController {
       this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl = true;
       this.routeActive = true;
       this.routeFailed = false;
-      this.a(this.cursor);
+      this.resetLookahead(this.cursor);
       this.IIIlIIIIIlIllIIllIlIIllIIllIlllIllIIIllIlIlIlIIIIIllIIIIlIlllIIIIIllIIlIIlIllIllIIIll.f();
       this.stallTimer.f();
       this.lIIlllIlIIlIIIllIllllllIIIIIIllIIllIIIIIllIllIllllllIIlIIlIIIlllIIIIIlIIllIlIIIIIIIlI = var4;
@@ -637,68 +637,50 @@ public final class WalkController {
       }
    }
 
-   private final boolean c(
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> param1,
-      Vec3 param2
-   ) {
-      int[] var3 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      boolean elapsed = this.IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.a((Number)Long.valueOf(this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIllIllIIIIIII));
-      if (var3 != null) {
-         if (!elapsed) {
-            return false;
-         }
-         this.IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.f();
+   private final boolean tryShortcut(List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> route, Vec3 position) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      boolean elapsed = this.shortcutTimer.a((Number)Long.valueOf(this.reachCheckIntervalMs));
+      if (mode != null) {
+         if (!elapsed) return false;
+         this.shortcutTimer.f();
       }
-      int index = var3 != null ? this.cursor : (elapsed ? 1 : 0);
-      if (index >= CollectionsKt.getLastIndex(param1)) {
-         return false;
-      }
-      if (param1.get(this.cursor).getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
-         return false;
-      }
+      int current = mode != null ? this.cursor : (elapsed ? 1 : 0);
+      if (current >= CollectionsKt.getLastIndex(route)) return false;
+      if (route.get(this.cursor).getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) return false;
 
-      boolean narrow = this.onNarrowSegment(param2);
-      int var5;
-      if (var3 == null) {
-         // Offsets 143 and 304 compare the next index with the raw boolean.
-         var5 = this.cursor;
-         if (this.cursor + 1 <= (narrow ? 1 : 0)) {
-            return false;
-         }
+      boolean narrow = this.onNarrowSegment(position);
+      int limit;
+      if (mode == null) {
+         limit = narrow ? 1 : 0;
       } else {
-         if (narrow) {
-            return false;
-         }
-         int var4 = Math.min(this.cursor + 8, CollectionsKt.getLastIndex(param1));
-         var5 = this.cursor;
-         int var6 = this.cursor + 1;
-         while (var6 <= var4) {
-            me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode var7 = param1.get(var6);
-            if (var7.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
-               break;
-            }
+         if (narrow) return false;
+         limit = Math.min(this.cursor + 8, CollectionsKt.getLastIndex(route));
+      }
+      int best = this.cursor;
+      int next = this.cursor + 1;
+      if (mode == null) {
+         if (next <= limit) return false;
+      } else {
+         // Keep looking beyond an unreachable node, but never past an etherwarp.
+         for (int index = next; index <= limit; index++) {
+            me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode node = route.get(index);
+            if (node.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) break;
             Vec3 velocity = Vec3.ZERO;
             Intrinsics.checkNotNullExpressionValue(velocity, "ZERO");
-            if (this.canReachNode(param2, var7, velocity)) {
-               var5 = var6;
-            }
-            if (var6 == var4) {
-               break;
-            }
-            var6++;
+            if (this.canReachNode(position, node, velocity)) best = index;
+            if (index == limit) break;
          }
-         if (var5 <= this.cursor + 1) {
-            return false;
-         }
+         if (best <= this.cursor + 1) return false;
       }
-      this.cursor = var5;
-      this.a(Math.max(this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII, var5));
+      this.cursor = best;
+      this.resetLookahead(Math.max(this.lookaheadIndex, best));
       this.stallTimer.f();
       this.keyHistory.clear();
-      if (var3 == null) {
-         return this.debugMessages;
+      boolean debug = this.debugMessages;
+      if (mode == null) return debug;
+      if (debug) {
+         me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("§7[GhostPath] Shortcut to node " + best + "/" + CollectionsKt.getLastIndex(route));
       }
-      if (this.debugMessages) { me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g("§7[GhostPath] Shortcut to node " + var5 + "/" + CollectionsKt.getLastIndex(param1)); }
       return true;
    }
 
@@ -751,21 +733,37 @@ public final class WalkController {
       }
    }
 
-   private final boolean c(Vec3 param1, Vec3 param2, Vec3 param3) {
-      int[] var4 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (param2 == null) { this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl = null; this.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll = null; this.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = false; return false; }
-      Vec3 var5 = this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl;
-      Vec3 var6 = this.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll;
-      boolean var7 = var5 == null || me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(var5, param2) > 0.4 || Math.abs(var5.y - param2.y) > 0.6;
-      boolean var8 = var6 == null || me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(var6, param1) > 0.4 || Math.abs(var6.y - param1.y) > 0.6;
-      if (var7 || var8 || this.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.a((Number)Long.valueOf(this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIllIllIIIIIII))) { this.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = this.d(param1, param2, param3); this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl = param2; this.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll = param1; }
-      this.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.f();
-      return this.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll;
+   private final boolean cachedDirectReach(Vec3 position, @Nullable Vec3 destination, Vec3 velocity) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      if (mode != null && destination == null) {
+         this.directTarget = null;
+         this.directOrigin = null;
+         this.directReachable = false;
+         return false;
+      }
+
+      Vec3 lastDestination = mode == null ? destination : this.directTarget;
+      Vec3 lastPosition = this.directOrigin;
+      boolean targetMoved = lastDestination == null
+         || me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(lastDestination, destination) > 0.4
+         || mode != null && Math.abs(lastDestination.y - destination.y) > 0.6;
+      boolean playerMoved = lastPosition == null
+         || me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(lastPosition, position) > 0.4
+         || mode != null && Math.abs(lastPosition.y - position.y) > 0.6;
+      // A cache hit must leave the timer anchored to the last simulation.
+      if (mode == null || targetMoved || playerMoved || this.directReachTimer.a((Number)Long.valueOf(this.reachCheckIntervalMs))) {
+         if (mode != null) {
+            this.directReachable = this.canReachDestination(position, destination, velocity);
+            this.directTarget = destination;
+            this.directOrigin = position;
+         }
+         this.directReachTimer.f();
+      }
+      return this.directReachable;
    }
 
-   private final boolean d(Vec3 var1, Vec3 var2, Vec3 var3) {
-      return reachableDefault(
-         this, var1, var2, var3, 0, 0.85, 2.0, false, this.collisionMargin, 72, null); // PX-RESTORE R2042: original typed default bridge.
+   private final boolean canReachDestination(Vec3 position, Vec3 destination, Vec3 velocity) {
+      return reachableDefault(this, position, destination, velocity, 0, 0.85, 2.0, false, this.collisionMargin, 72, null);
    }
 
    private final boolean reachable(
@@ -915,20 +913,20 @@ public final class WalkController {
       this.pendingRoute = null;
       this.pendingDestination = null;
       this.lllllIllllIlIIIIIIlllIIllllllIlIlIIlIIllIIlllllIIlIIIIIIlllllIIllllllllIIIlllIlllllll = 0;
-      this.llllllIIIlIlIIIllllIIIIllIIlIlIlIIIlIIlIlIIIlllIlIllIlllIIllIlIIIIIllIlIlIlIlllllllIl = null;
-      this.lIIIIIllIllIllIllllIIlllIlIlllIIIlIllIlIlIIIIIIIIlIIllllIIIIIIIllIlIlIIIlIlIllIllIlll = null;
-      this.IIllIllIlllIlllIIllIlIIlllIlIIlIIIIIIIlIllIlIlIlIIIlIIIlllIIIIlIllIlIlIlllIIIllIllIll = false;
+      this.directTarget = null;
+      this.directOrigin = null;
+      this.directReachable = false;
       this.IlllllIllIlIIlIllllIlIlIIlIIllIlIIlIIllIlllllllllIlIIlIIlIlIlIIIllIlIllllIIIlIIlllIIl = 0;
       this.previousKeys = null;
-      this.IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.f();
+      this.shortcutTimer.f();
       this.lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII.f();
-      this.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.f();
+      this.directReachTimer.f();
       this.lIlIllIlIlIIlIllIlllllIlIllIlIIllIlIIIIlllIIIIlIIIIIlllIIIlIIIIlIIIIllllllIIIIllIIllI.f();
       if (var2 != null) {
          if (!starting) return;
-         this.IIllllIllIlIIIIIllIIllIlllIIlIIIIlIllIIlllllIIlllIIIllIlllIIlIlIIlIIlIIIlIIlllIlIIIII.a((int)this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIllIllIIIIIII);
+         this.shortcutTimer.a((int)this.reachCheckIntervalMs);
          this.lIIIIlllllIlIllIllllllllllllIIllIllIIlllllIlIIIlIlIIIIIIlIIllIIIIIlIIIllIIIIlIIlIIlII.a((int)this.llIllIIIlllIlIIIIlIlIIlIlIllllIlIlllIIlllllIlIllllIIllIIllllIIIllIIIlIIlIIlllIlllllIl);
-         this.lIllllIlllIIllIllllllIIIIIIIIIIllIIlllIIIlllIIlIIIIllIIllIIllIIllIIIIlllIIIlIlllIlIlI.a((int)this.IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIllIllIIIIIII);
+         this.directReachTimer.a((int)this.reachCheckIntervalMs);
       }
       this.lIlIllIlIlIIlIllIlllllIlIllIlIIllIlIIIIlllIIIIlIIIIIlllIIIlIIIIlIIIIllllllIIIIllIIllI.a((int)this.IIIlIIllIIlIlIlIlllIIIIlIlIIIIlIllllllIIlllIllIlllIlIllIIllllIIIllllIIlIlIllIIIIllIll);
    }
@@ -1535,16 +1533,16 @@ public final class WalkController {
       if (fixed != null && me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(fixed, true) < 10.0) {
          return fixed;
       }
-      if (this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII < this.cursor) {
-         this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = this.cursor;
+      if (this.lookaheadIndex < this.cursor) {
+         this.lookaheadIndex = this.cursor;
       }
       int tick = player.tickCount;
-      Vec3 cached = this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII;
-      if (cached != null && this.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll == this.cursor && tick - this.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI < 3) {
+      Vec3 cached = this.cachedAim;
+      if (cached != null && this.aimCursor == this.cursor && tick - this.aimTick < 3) {
          return cached;
       }
-      this.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll = this.cursor;
-      this.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI = tick;
+      this.aimCursor = this.cursor;
+      this.aimTick = tick;
 
       Vec3 current = path.get(this.cursor).getPoint();
       me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode next = path.get(Math.min(this.cursor + 1, CollectionsKt.getLastIndex(path)));
@@ -1555,7 +1553,7 @@ public final class WalkController {
          || (distance < 6.0 && segment > 10.0)
          || (distance < 12.0 && next.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP
             && this.cursor != CollectionsKt.getLastIndex(path))) {
-         this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = Math.min(this.cursor + 1, CollectionsKt.getLastIndex(path));
+         this.lookaheadIndex = Math.min(this.cursor + 1, CollectionsKt.getLastIndex(path));
       }
 
       for (int ahead = 6; ahead > 0; --ahead) {
@@ -1567,17 +1565,17 @@ public final class WalkController {
          Intrinsics.checkNotNullExpressionValue(projected, "add(...)");
          if (this.b(eye, projected)
             || me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player), point) < 4.5) {
-            if (this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII < index) {
-               this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = index;
+            if (this.lookaheadIndex < index) {
+               this.lookaheadIndex = index;
             }
             break;
          }
       }
 
-      Vec3 aim = path.get(this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII).getPoint().add(eyeOffset);
+      Vec3 aim = path.get(this.lookaheadIndex).getPoint().add(eyeOffset);
       Intrinsics.checkNotNullExpressionValue(aim, "add(...)");
       Vec3 result = new Vec3(aim.x, aim.y + 0.4 * (player.getEyeY() - aim.y), aim.z);
-      this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII = result;
+      this.cachedAim = result;
       return result;
    }
 
@@ -2004,10 +2002,10 @@ return true;
          return d < 1.0;
       }
    }
-   private final void a(int var1) {
-      this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = var1;
-      this.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll = -1;
-      this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII = null;
+   private final void resetLookahead(int index) {
+      this.lookaheadIndex = index;
+      this.aimCursor = -1;
+      this.cachedAim = null;
    }
 
    public final boolean requestRoute(@Nullable Object target, @Nullable Vec3 aim, boolean fixed, boolean debug) {
@@ -2150,7 +2148,7 @@ return true;
       this.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl = true;
       this.route = prefetchedPath;
       this.cursor = this.b(prefetchedPath, var17);
-      this.a(0);
+      this.resetLookahead(0);
       return true;
    }
 
@@ -2285,7 +2283,7 @@ return true;
          }
          param1.route = list;
          param1.cursor = 0;
-         param1.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = 0;
+         param1.lookaheadIndex = 0;
          if (param1.IIllIlIlIlIIlIIIlIIIIlIlIllllIlIlIIIIlIIlIIlIIlllIllllllIlIIIlIllIllIlllIlIllIllIllIl) {
             net.minecraft.client.player.LocalPlayer player = param1.client.player;
             if (player != null) {
@@ -3375,13 +3373,13 @@ return true;
       double d = vec3 == null ? 999.0 : me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(vec, vec3);
       Vec3 currentVelocity = player.getDeltaMovement();
       Intrinsics.checkNotNullExpressionValue(currentVelocity, "getDeltaMovement(...)");
-      boolean flag = this.c(vec, vec3, currentVelocity);
+      boolean flag = this.cachedDirectReach(vec, vec3, currentVelocity);
       if (d < 1.5 && flag) {
          this.stop();
          return;
       }
       this.c(vec);
-      if (this.c(list, vec)) {
+      if (this.tryShortcut(list, vec)) {
          node = list.get(this.cursor);
       }
       a(this, entity, list, vec, flag, false, 16, null);

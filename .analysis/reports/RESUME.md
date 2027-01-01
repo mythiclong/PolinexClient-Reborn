@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `9b341eb` 加工作树，公开父提交 `4be4749`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/walk-approach-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `f7dd75a` 加工作树，公开父提交 `ecadc62`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/walk-progress-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-修复 WALK 直达判定缓存。固定两端位置，连续跨过 100 毫秒并改变速度或障碍，比较计时器、移动模拟和重新判定结果。
+还原主求解器回溯后的步型分类和直行平滑。用原版移动模拟对比步行、跳跃、传送的边界以及支撑块和遮挡判定。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/walk-approach-20270101.json)WALK 在 ETHERWARP 前只评估本段节点，恢复单点移动和方向反复判定。68,802 个受控用例一致，旧版有 753 个最终按键差异。穷举的八条方向历史中，65,280 项差异只有读取轨迹变化。700 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/walk-progress-20270101.json)WALK 直达缓存、跨帧重算与八节点跳点的 4,711 次受控对照一致。此前常规模式有 311 项返回值不同。原包以最后一次模拟为起点计时，恰好 100 毫秒时复用，101 毫秒时重算。701 项内部检查通过，两种公开版源码入口产物一致。
 - [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
@@ -22,5 +22,5 @@
 
 ## 已知缺陷与后续
 
-- WALK 直达判定在复用缓存时也重置计时，可能推迟下一次重算，原包仅在重算后重置。Glacite 同批多个落脚点无效时，按原下标依次删除可能越界。原包与重建版均复现，未改写原算法。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
+- 主求解器在高度差为 NaN 时的步型分类和原包不同，尚未确认真实地形是否会触发。Glacite 同批多个落脚点无效时，按原下标依次删除可能越界。原包与重建版均复现，未改写原算法。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
 - [native 清单](../evidence/restore/native-status.tsv)仍有 31 个原生声明和 28 个未匹配签名，其中 26 个为旧注册入口。正常宏入口、实体寻路、ClickGUI 配置、Route Editor、Powder、Commission、加载屏、航点、原版整机对照和授权服务器登录交互断开重连均待验收。
