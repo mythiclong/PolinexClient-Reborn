@@ -1472,159 +1472,79 @@ public final class IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllI
       return CollectionsKt.any(shapes);
    }
 
-   private final ArrayList<Vec3> a(ArrayList<Vec3> param1, Vec3 param2, Vec3 param3) {
-int[] var4 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-if (var4 != null) {
-   Vec3 var5 = CollectionsKt.firstOrNull(param1);
-   if (var5 != null) {
-      Vec3 var6 = this.g(var5, param2, param3);
-      if (var6 != null) {
-          Iterable<Vec3> var7 = param1;
-          ArrayList<Vec3> var8 = new ArrayList<Vec3>();
-          java.util.Collection<Vec3> var9 = var8;
-          for (Vec3 var12 : var7) {
-             var9.add(var12.add(var6));
-          }
-          return (ArrayList<Vec3>)var9;
-      }
-   }
-}
-return param1;
+   private final ArrayList<Vec3> a(ArrayList<Vec3> samples, Vec3 start, Vec3 end) {
+      if (me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return samples;
+      Vec3 first = CollectionsKt.firstOrNull(samples);
+      if (first == null) return samples;
+      Vec3 offset = this.g(first, start, end);
+      if (offset == null) return samples;
+      Iterable<Vec3> ordered = samples;
+      Collection<Vec3> shifted = new ArrayList<>();
+      for (Vec3 point : ordered) shifted.add(point.add(offset));
+      return (ArrayList<Vec3>)shifted;
    }
 
-   private final void d(
-      List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> param1
-   ) {
-      int[] var2 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var2 != null && this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player == null) {
-         return;
-      }
-
-      var var3 = this.b(param1, false);
-      if (var2 == null) {
-         return;
-      }
-      if (var3 == null) {
+   private final void d(List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> upcoming) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      if (mode != null && this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player == null) return;
+      me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll rise = this.b(upcoming, false);
+      if (mode == null) return;
+      if (rise == null) {
          me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("jump", false);
          return;
       }
 
-      boolean var4 = this.e(param1);
-      boolean var5 = this.n();
-      boolean var6 = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i().a((Number)Integer.valueOf(700)) && var5 && !this.p();
-      boolean var7 = this.o();
-      boolean var8 = this.a(this.llIlllIlIlllllllIlllIIlllIlIIIllllIIlIlIIIIIIIIlIIIIIIIIlIIllIIIIIIIIlIllllIlllIlllIl, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
-      boolean var9 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(var3.b(), false) <= this.lIlIlIIllIIIllIIlllllIlIIlIllIlIIlIllIIIlIIlllIlIllllllllllIIIIlIIIlIllIIlIlIlIlIlIIl;
-      boolean var10 = !this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl
-         && var9
-         && (var6 || var7);
-      boolean var11 = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.j() && !var8 && (var4 || var10);
-      me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("jump", var11);
+      boolean jumpNode = this.e(upcoming);
+      boolean blocked = this.n();
+      boolean noSideExit = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i().a((Number)Integer.valueOf(700)) && blocked && !this.p();
+      boolean jumpHelps = this.o();
+      boolean clipped = this.a(this.llIlllIlIlllllllIlllIIlllIlIIIllllIIlIlIIIIIIIIlIIIIIIIIlIIllIIIIIIIIlIllllIlllIlllIl, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
+      boolean near = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(rise.b(), false) <= this.lIlIlIIllIIIllIIlllllIlIIlIllIlIIlIllIIIlIIlllIlIllllllllllIIIIlIIIlIllIIlIlIlIlIlIIl;
+      boolean automatic = !this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl && near && (noSideExit || jumpHelps);
+      boolean jump = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.j() && !clipped && (jumpNode || automatic);
+      me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("jump", jump);
    }
 
    private final void m() {
-      int[] var1 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var1 == null) {
-         return;
+      if (me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return;
+      LocalPlayer player = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
+      if (player == null || this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl || !player.onGround() || !me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.j()) return;
+      if (this.IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI.a((Number)Long.valueOf(this.llIlIIllIIllIIlIIlIlIlIIlIlllIlIlIIIIllIlllIlIllIIlIIIIIIIlIIllllIIIIlIIllIlIIIIIllll)) && player.horizontalCollision) {
+         me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("jump", true);
       }
-      LocalPlayer var2 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
-      if (var2 == null) {
-         return;
-      }
-      if (this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl) {
-         return;
-      }
-      if (!var2.onGround()) {
-         return;
-      }
-      if (!me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.j()) {
-         return;
-      }
-      if (!this.IIIlllIIIIlIIllIlIIIllIIIllllllIIIIIIlIIIlllllIIIlllllIIIIIlIIlIIlIIIIIIIIlIlllIIlIlI.a((Number)this.llIlIIllIIllIIlIIlIlIlIIlIlllIlIlIIIIllIlllIlIllIIlIIIIIIIlIIllllIIIIlIIllIlIIIIIllll)) {
-         return;
-      }
-      if (!var2.horizontalCollision) {
-         return;
-      }
-      me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("jump", true);
    }
 
-   private final boolean e(
-      List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> var1
-   ) {
-      try {
-         if (this.b(var1, true) != null) {
-            return true;
-         }
-      } catch (NoWhenBranchMatchedException var2) {
-         throw (RuntimeException)a(var2);
-      }
-
-      return false;
+   private final boolean e(List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> upcoming) {
+      return this.b(upcoming, true) != null;
    }
 
-   private final me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll b(
-      List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> param1,
-      boolean param2
-   ) {
-      int[] var3 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var3 == null) {
-         return null;
-      }
-      LocalPlayer var4 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
-      if (var4 == null) {
-         return null;
-      }
-      if (var3 != null && param1.isEmpty()) {
-         return null;
-      }
-      int var5 = RangesKt.coerceIn(this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, 0, CollectionsKt.getLastIndex(param1));
-      Vec3 var6 = var5 > 0 ? param1.get(var5 - 1).b() : me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)var4);
-      Vec3 var7 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)var4);
-      double var8 = 0.0;
-      int var11 = CollectionsKt.getLastIndex(param1);
-      for (int var10 = var5; var10 <= var11; var10++) {
-         me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var12 = param1.get(var10);
-         var8 += me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(var7, var12.b());
-         if (var8 > this.lIlIIlIIIlIllIIIlIIIIlllllllllIIlllIlIllllIIIIIIlIlIIlIIIIIllIllllIllllIlllIlIlIlllII) {
-            return null;
-         }
-         if (var12.b().y - var6.y > this.IIIIIIIIllIllIIIlIllIllllIlIIlIIIIllIIIIIllIIIllIIlllIIlIIIlIIllIIllIIlIlIIIIIIIlllII) {
-            if (!param2) {
-               return var12;
-            }
-            if (var12.c() == me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl) {
-               return var12;
-            }
-         }
-         var6 = var12.b();
-         var7 = var12.b();
+   private final me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll b(List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> upcoming, boolean jumpNodesOnly) {
+      if (me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return null;
+      LocalPlayer player = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
+      if (player == null || upcoming.isEmpty()) return null;
+      int index = RangesKt.coerceIn(this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll, 0, CollectionsKt.getLastIndex(upcoming));
+      Vec3 previous = index > 0 ? upcoming.get(index - 1).b() : me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
+      Vec3 from = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
+      double distance = 0.0;
+      int last = CollectionsKt.getLastIndex(upcoming);
+      for (int i = index; i <= last; i++) {
+         me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll node = upcoming.get(i);
+         distance += me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(from, node.b());
+         if (distance > this.lIlIIlIIIlIllIIIlIIIIlllllllllIIlllIlIllllIIIIIIlIlIIlIIIIIllIllllIllllIlllIlIlIlllII) return null;
+         if (node.b().y - previous.y > this.IIIIIIIIllIllIIIlIllIllllIlIIlIIIIllIIIIIllIIIllIIlllIIlIIIlIIllIIllIIlIlIIIIIIIlllII && (!jumpNodesOnly || node.c() == me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl)) return node;
+         previous = node.b();
+         from = node.b();
+         if (i == last) break;
       }
       return null;
    }
 
    private final boolean p() {
-      int[] var1 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      boolean var2 = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("forward");
-      if (var1 != null && !var2) {
-         return false;
-      }
-      boolean var3 = a(this, 5, 0.0, 0.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII, 6, (Object)null);
-      if (var1 != null && !var3) {
-         return false;
-      }
-      boolean var4 = this.a(7, 1.0, -1.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
-      if (var1 == null) {
-         return var4;
-      }
-      if (!var4) {
-         return true;
-      }
-      boolean var5 = this.a(7, 1.0, 1.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
-      if (var1 == null) {
-         return var5;
-      }
-      return !var5;
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      boolean forward = me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("forward");
+      if (mode == null) return forward;
+      if (!forward || !a(this, 5, 0.0, 0.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII, 6, null)) return false;
+      return !this.a(7, 1.0, -1.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII) || !this.a(7, 1.0, 1.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
    }
 
    private final boolean q() {
@@ -1887,104 +1807,58 @@ return true;
       );
    }
 
-   private final boolean b(Vec3 param1) {
-      int[] var11 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var11 == null) {
-         return false;
-      }
-      LocalPlayer var1 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
-      if (var1 == null) {
-         return false;
-      } else {
-         ClientLevel var2 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.level;
-         if (var2 == null) {
-            return false;
-         } else {
-            double var3 = RangesKt.coerceAtLeast((double)var1.getBbWidth() / 2.0 - 0.02, 0.2);
-            net.minecraft.world.phys.AABB var5 = new net.minecraft.world.phys.AABB(param1.x - var3, param1.y + 0.04, param1.z - var3, param1.x + var3, param1.y + (double)var1.getBbHeight(), param1.z + var3);
-            Iterable<VoxelShape> var6 = var2.getBlockCollisions(var1, var5);
-            Intrinsics.checkNotNullExpressionValue(var6, "getBlockCollisions(...)");
-            if (CollectionsKt.any(var6)) {
-               return false;
-            } else {
-               double var7 = RangesKt.coerceAtLeast((double)var1.getBbWidth() / 2.0 - 0.08, 0.15);
-               net.minecraft.world.phys.AABB var9 = new net.minecraft.world.phys.AABB(param1.x - var7, param1.y - 0.08, param1.z - var7, param1.x + var7, param1.y + 0.02, param1.z + var7);
-               Iterable<VoxelShape> var10 = var2.getBlockCollisions(var1, var9);
-               Intrinsics.checkNotNullExpressionValue(var10, "getBlockCollisions(...)");
-               return CollectionsKt.any(var10);
-            }
-         }
-      }
+   private final boolean b(Vec3 point) {
+      if (me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return false;
+      LocalPlayer player = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
+      if (player == null) return false;
+      ClientLevel level = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.level;
+      if (level == null) return false;
+      double bodyRadius = RangesKt.coerceAtLeast(player.getBbWidth() / 2.0 - 0.02, 0.2);
+      net.minecraft.world.phys.AABB body = new net.minecraft.world.phys.AABB(
+         point.x - bodyRadius, point.y + 0.04, point.z - bodyRadius,
+         point.x + bodyRadius, point.y + player.getBbHeight(), point.z + bodyRadius
+      );
+      Iterable<VoxelShape> obstacles = level.getBlockCollisions((Entity)player, body);
+      Intrinsics.checkNotNullExpressionValue(obstacles, "getBlockCollisions(...)");
+      if (CollectionsKt.any(obstacles)) return false;
+
+      double footRadius = RangesKt.coerceAtLeast(player.getBbWidth() / 2.0 - 0.08, 0.15);
+      net.minecraft.world.phys.AABB feet = new net.minecraft.world.phys.AABB(
+         point.x - footRadius, point.y - 0.08, point.z - footRadius,
+         point.x + footRadius, point.y + 0.02, point.z + footRadius
+      );
+      Iterable<VoxelShape> support = level.getBlockCollisions((Entity)player, feet);
+      Intrinsics.checkNotNullExpressionValue(support, "getBlockCollisions(...)");
+      return CollectionsKt.any(support);
    }
 
    private final boolean n() {
-      int[] var5 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      double var1 = this.h();
-      double var3 = this.i();
-      if (var5 != null) {
-         if (var1 == 0.0 && var3 == 0.0) {
-            return false;
-         }
-      } else if (var1 != 0.0 && var3 != 0.0) {
-         return false;
-      }
-
-      return this.a(var1, var3, false, this.llIlllIlIlllllllIlllIIlllIlIIIllllIIlIlIIIIIIIIlIIIIIIIIlIIllIIIIIIIIlIllllIlllIlllIl) != null;
+      boolean normal = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() != null;
+      double forward = this.h();
+      double strafe = this.i();
+      if ((forward == 0.0) == normal && (strafe == 0.0) == normal) return false;
+      return this.a(forward, strafe, false, this.llIlllIlIlllllllIlllIIlllIlIIIllllIIlIlIIIIIIIIlIIIIIIIIlIIllIIIIIIIIlIllllIlllIlllIl) != null;
    }
 
    private final boolean o() {
-      int[] var11 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var11 == null) {
-         return false;
-      }
-      LocalPlayer var1 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
-      if (var1 == null) {
-         return false;
-      } else if (!var1.onGround()) {
-         return false;
-      } else if (var1.isInWater()) {
-         return false;
-      } else if (var1.isInLava()) {
-         return false;
-      } else {
-         double var2 = this.h();
-         double var4 = this.i();
-         if (var2 == 0.0 && var4 == 0.0) {
-            return false;
-         } else {
-            Integer var6 = this.a(var2, var4, false, this.llIlllIlIlllllllIlllIIlllIlIIIllllIIlIlIIIIIIIIlIIIIIIIIlIIllIIIIIIIIlIllllIlllIlllIl);
-            if (var6 == null) {
-               return false;
-            } else {
-               int var7 = var6;
-                boolean var8 = false;
-                Iterable<boolean[]> var10 = this.IllIIlIllIIIlIllIlIIlIIIIlllIIIIIIlIllIllIllIIlIIIIIlIIIlIIlllIlllIIlllIIIlIIlIlIlIII;
-                if (!(var10 instanceof java.util.Collection<?> var13) || !var13.isEmpty()) {
-                   for (boolean[] var12 : var10) {
-                      if (var12[1]) {
-                         continue;
-                      }
-
-                      if (!var12[2] && !var12[3]) {
-                         continue;
-                      }
-
-                      if (this.a(this.a(var12), this.b(var12), false, this.llIlllIlIlllllllIlllIIlllIlIIIllllIIlIlIIIIIIIIlIIIIIIIIlIIllIIIIIIIIlIllllIlllIlllIl) == null) {
-                         var8 = true;
-                         break;
-                      }
-                   }
-                }
-
-               if (var8) {
-                  return false;
-               } else {
-                  Integer var9 = this.a(var2, var4, true, this.llIlllIlIlllllllIlllIIlllIlIIIllllIIlIlIIIIIIIIlIIIIIIIIlIIllIIIIIIIIlIllllIlllIlllIl);
-                  return var9 == null || var9 > var7;
-               }
-            }
+      if (me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return false;
+      LocalPlayer player = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
+      if (player == null || !player.onGround() || player.isInWater() || player.isInLava()) return false;
+      double forward = this.h();
+      double strafe = this.i();
+      if (forward == 0.0 && strafe == 0.0) return false;
+      Integer hit = this.a(forward, strafe, false, this.llIlllIlIlllllllIlllIIlllIlIIIllllIIlIlIIIIIIIIlIIIIIIIIlIIllIIIIIIIIlIllllIlllIlllIl);
+      if (hit == null) return false;
+      int firstHit = hit.intValue();
+      Iterable<boolean[]> choices = this.IllIIlIllIIIlIllIlIIlIIIIlllIIIIIIlIllIllIllIIlIIIIIlIIIlIIlllIlllIIlllIIIlIIlIlIlIII;
+      if (!(choices instanceof Collection<?> list) || !list.isEmpty()) {
+         for (boolean[] keys : choices) {
+            if (keys[1] || (!keys[2] && !keys[3])) continue;
+            if (this.a(this.a(keys), this.b(keys), false, this.llIlllIlIlllllllIlllIIlllIlIIIllllIIlIlIIIIIIIIlIIIIIIIIlIIllIIIIIIIIlIllllIlllIlllIl) == null) return false;
          }
       }
+      Integer jumpingHit = this.a(forward, strafe, true, this.llIlllIlIlllllllIlllIIlllIlIIIllllIIlIlIIIIIIIIlIIIIIIIIlIIllIIIIIIIIlIllllIlllIlllIl);
+      return jumpingHit == null || jumpingHit.intValue() > firstHit;
    }
 
    private final me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI u() {
@@ -2056,19 +1930,12 @@ return true;
       return self.a(previous, destination, defaultBit != 0 ? self.lIlIIIIIlIlIIIllIIIIlIlIllllllllllIIIIIIIIIIllIIlIlIIIlllIllIIlIIIlllIlIlIlIlllllIlII : limit);
    }
 
-   static void a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll param0, List param1, boolean param2, int param3, Object param4) {
-      int[] var5 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var5 != null) {
-         try {
-            if ((param3 & 2) != 0) {
-               param2 = true;
-            }
-         } catch (NoWhenBranchMatchedException var6) {
-            throw (RuntimeException)a(var6);
-         }
-      }
-
-      param0.a(param1, param2);
+   static void a(me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll self, List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> upcoming, boolean updateJump, int mask, Object marker) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      boolean defaultJump = (mask & 2) != 0;
+      // The alternate edge stores the mask bit directly before the boolean call.
+      if (mode == null || defaultJump) updateJump = defaultJump;
+      self.a(upcoming, updateJump);
    }
 
    public static boolean a(IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll self, Object target, Vec3 aim, boolean fixed, boolean debug, int mask, Object marker) {
@@ -2105,118 +1972,76 @@ return true;
       return self.a(ticks, forward, strafe, usePlayerSpeed, margin);
    }
 
-   private final Vec3 g(Vec3 param1, Vec3 param2, Vec3 param3) {
-      int[] var4 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var4 == null) {
-         return null;
-      }
+   private final Vec3 g(Vec3 point, Vec3 start, Vec3 end) {
+      if (me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l() == null) return null;
       LocalPlayer player = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
-      if (player == null) {
-         return null;
-      } else {
-         ClientLevel level = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.level;
-         if (level == null) {
-            return null;
-         } else {
-            // horizontal delta from param2 to param3
-            double dx = param3.x - param2.x;
-            double dz = param3.z - param2.z;
-            double horizontalLength = Math.sqrt(dx * dx + dz * dz);
-            if (horizontalLength < 1.0E-6) {
-               return null;
+      if (player == null) return null;
+      ClientLevel level = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.level;
+      if (level == null) return null;
+      double dx = end.x - start.x;
+      double dz = end.z - start.z;
+      double length = Math.sqrt(dx * dx + dz * dz);
+      if (length < 1.0E-6) return null;
+      net.minecraft.world.phys.AABB sweep = new net.minecraft.world.phys.AABB(
+         point.x - this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl, point.y + 0.04, point.z - this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl,
+         point.x + this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl, point.y + player.getBbHeight(), point.z + this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl
+      );
+
+      double pushX = 0.0;
+      double pushZ = 0.0;
+      Iterator<?> shapes = level.getBlockCollisions((Entity)player, sweep).iterator();
+      while (shapes.hasNext()) {
+         Object next = shapes.next();
+         Intrinsics.checkNotNullExpressionValue(next, "next(...)");
+         net.minecraft.world.phys.AABB bounds = ((VoxelShape)next).bounds();
+         Intrinsics.checkNotNullExpressionValue(bounds, "bounds(...)");
+         if (bounds.maxY <= point.y + 0.04 || bounds.minY >= point.y + player.getBbHeight()) continue;
+
+         double offsetX = point.x - RangesKt.coerceIn(point.x, bounds.minX, bounds.maxX);
+         double offsetZ = point.z - RangesKt.coerceIn(point.z, bounds.minZ, bounds.maxZ);
+         double distance = Math.sqrt(offsetX * offsetX + offsetZ * offsetZ);
+         if (distance < 1.0E-6) {
+            double minX = Math.abs(point.x - bounds.minX);
+            double maxX = Math.abs(bounds.maxX - point.x);
+            double minZ = Math.abs(point.z - bounds.minZ);
+            double maxZ = Math.abs(bounds.maxZ - point.z);
+            double nearest = ComparisonsKt.minOf(minX, new double[]{maxX, minZ, maxZ});
+            if (nearest == minX) {
+               offsetX = -1.0;
+               offsetZ = 0.0;
+               distance = minX;
+            } else if (nearest == maxX) {
+               offsetX = 1.0;
+               offsetZ = 0.0;
+               distance = maxX;
+            } else if (nearest == minZ) {
+               offsetX = 0.0;
+               offsetZ = -1.0;
+               distance = minZ;
             } else {
-               // player box grown by the configured width (@Field #258, 0.85)
-               net.minecraft.world.phys.AABB playerBox = new net.minecraft.world.phys.AABB(
-                  param1.x - this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl, param1.y + 0.04, param1.z - this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl,
-                  param1.x + this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl, param1.y + (double)player.getBbHeight(), param1.z + this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl
-               );
-
-               // accumulated "push back" along X / Z
-               double pushX = 0.0;
-               double pushZ = 0.0;
-
-               for (Iterator<?> it = level.getBlockCollisions(player, playerBox).iterator(); it.hasNext(); ) {
-                  Object nextShape = it.next();
-                  Intrinsics.checkNotNullExpressionValue(nextShape, "next(...)");
-                  VoxelShape shape = (VoxelShape)nextShape;
-                  net.minecraft.world.phys.AABB bounds = shape.bounds();
-                  Intrinsics.checkNotNullExpressionValue(bounds, "bounds(...)");
-
-                  // only obstacles whose top is above (feet + 0.04) and whose bottom is below (feet + height)
-                  if (bounds.maxY > param1.y + 0.04 && bounds.minY < param1.y + (double)player.getBbHeight()) {
-                     // distance from param1 to the closest point of the box, in the XZ plane
-                     double offsetX = param1.x - RangesKt.coerceIn(param1.x, bounds.minX, bounds.maxX);
-                     double offsetZ = param1.z - RangesKt.coerceIn(param1.z, bounds.minZ, bounds.maxZ);
-                     double offsetLength = Math.sqrt(offsetX * offsetX + offsetZ * offsetZ);
-
-                     if (offsetLength < 1.0E-6) {
-                        // param1 is inside the box horizontally: pick the nearest face
-                        double minX = Math.abs(param1.x - bounds.minX);
-                        double maxX = Math.abs(bounds.maxX - param1.x);
-                        double minZ = Math.abs(param1.z - bounds.minZ);
-                        double maxZ = Math.abs(bounds.maxZ - param1.z);
-                        double nearest = ComparisonsKt.minOf(minX, new double[]{maxX, minZ, maxZ});
-
-                        if (nearest == minX) {
-                           offsetX = -1.0;
-                           offsetZ = 0.0;
-                           offsetLength = minX;
-                        } else if (nearest == maxX) {
-                           offsetX = 1.0;
-                           offsetZ = 0.0;
-                           offsetLength = maxX;
-                        } else if (nearest == minZ) {
-                           offsetX = 0.0;
-                           offsetZ = -1.0;
-                           offsetLength = minZ;
-                        } else {
-                           offsetX = 0.0;
-                           offsetZ = 1.0;
-                           offsetLength = maxZ;
-                        }
-                     }
-
-                     // Only accumulate penetration while param1 remains inside the configured radius.
-                     if (offsetLength >= this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl) {
-                        continue;
-                     }
-                     double depth = RangesKt.coerceIn(
-                        (this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl - offsetLength) / this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl, 0.0, 1.0
-                     );
-
-                     pushX += offsetX / RangesKt.coerceAtLeast(offsetLength, 1.0E-6) * depth;
-                     pushZ += offsetZ / RangesKt.coerceAtLeast(offsetLength, 1.0E-6) * depth;
-                  }
-               }
-
-               // move along the collision normal, then remove that component from the remaining motion
-               double dirX = dx / horizontalLength;
-               double dirZ = dz / horizontalLength;
-               double along = pushX * dirX + pushZ * dirZ;
-               pushX -= dirX * along;
-               pushZ -= dirZ * along;
-               double pushLength = Math.sqrt(pushX * pushX + pushZ * pushZ);
-
-               if (pushLength < 1.0E-4) {
-                  return null;
-               } else {
-                  double applied = RangesKt.coerceAtMost(pushLength * 0.28, this.IIllIIllIllIIlIlIlIllIlIIlIIlIIlIIIIIlIIIIIllIllIIIIIllllIIIlIIllllIIIIllIIllIllIllll);
-                  Vec3 levitated = param1.add(
-                     pushX / pushLength * applied,
-                     0.0,
-                     pushZ / pushLength * applied
-                  );
-                  Intrinsics.checkNotNullExpressionValue(levitated, "add(...)");
-
-                  if (this.b(levitated)) {
-                     return levitated.subtract(param1);
-                  } else {
-                     return null;
-                  }
-               }
+               offsetX = 0.0;
+               offsetZ = 1.0;
+               distance = maxZ;
             }
          }
+         if (distance >= this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl) continue;
+         double weight = RangesKt.coerceIn((this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl - distance) / this.lIIlIIIIIIIIIIlIlllIlIlIIlllIlIllIIIIIlllIlIlIlllIIIlIlllllllllllllllllllIIIllIIIlIIl, 0.0, 1.0);
+         pushX += offsetX / RangesKt.coerceAtLeast(distance, 1.0E-6) * weight;
+         pushZ += offsetZ / RangesKt.coerceAtLeast(distance, 1.0E-6) * weight;
       }
+
+      // Remove the component parallel to the route so the shift is purely lateral.
+      double axisX = dx / length;
+      double axisZ = dz / length;
+      double parallel = pushX * axisX + pushZ * axisZ;
+      pushX -= axisX * parallel;
+      pushZ -= axisZ * parallel;
+      double lateral = Math.sqrt(pushX * pushX + pushZ * pushZ);
+      if (lateral < 1.0E-4) return null;
+      double shift = RangesKt.coerceAtMost(lateral * 0.28, this.IIllIIllIllIIlIlIlIllIlIIlIIlIIlIIIIIlIIIIIllIllIIIIIllllIIIlIIllllIIIIllIIllIllIllll);
+      Vec3 adjusted = point.add(pushX / lateral * shift, 0.0, pushZ / lateral * shift);
+      Intrinsics.checkNotNullExpressionValue(adjusted, "add(...)");
+      return this.b(adjusted) ? adjusted.subtract(point) : null;
    }
 
    private static final boolean a(
