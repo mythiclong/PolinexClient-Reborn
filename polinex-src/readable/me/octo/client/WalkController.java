@@ -235,160 +235,71 @@ public final class WalkController {
    @SubscribeEvent(
       priority = EventPriority.HIGH
    )
-   public final void a(@NotNull IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl param1) {
-      Intrinsics.checkNotNullParameter(param1, "event");
-
-      try {
-         if (this.stopped) {
-            return;
-         }
-      } catch (NoWhenBranchMatchedException var12) {
-         throw (RuntimeException)forwardFailure(var12);
+   public final void renderRoute(@NotNull me.octo.client.events.impl.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl event) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      Intrinsics.checkNotNullParameter(event, "event");
+      if (mode != null && this.stopped) return;
+      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> path = this.route;
+      if (path == null) return;
+      int color = path.size();
+      if (mode != null) {
+         if (color < 2) return;
+         color = new me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(40, 110, 215).o();
       }
 
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> var3;
-
-      try {
-         var3 = this.route;
-         if (var3 == null) {
-            return;
-         }
-      } catch (NoWhenBranchMatchedException var11) {
-         throw (RuntimeException)forwardFailure(var11);
-      }
-
-      try {
-         if (var3.size() < 2) {
-            return;
-         }
-      } catch (NoWhenBranchMatchedException var10) {
-         throw (RuntimeException)forwardFailure(var10);
-      }
-
-      int var4 = new me.octo.client.utils.llIIIIlIIIllIIllIllIIllIlIIlIlIlllIlllIlIlIlIIlIlIIIIllllllIllIIIIlIllIllIIIlIIlIllll(40, 110, 215).o();
-      com.mojang.blaze3d.vertex.PoseStack var5 = param1.k();
-      com.mojang.blaze3d.pipeline.RenderTarget var6 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.getMainRenderTarget();
-      Intrinsics.checkNotNullExpressionValue(var6, "getMainRenderTarget(...)");
-      me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var7 = me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-      net.minecraft.client.Camera var8 = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.gameRenderer.getMainCamera();
-      Intrinsics.checkNotNullExpressionValue(var8, "getMainCamera(...)");
-      int var9 = 0;
+      var poseStack = event.k();
+      var target = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.getMainRenderTarget();
+      Intrinsics.checkNotNullExpressionValue(target, "getMainRenderTarget(...)");
+      me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl preferred = me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+      var camera = me.octo.client.utils.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.gameRenderer.getMainCamera();
+      Intrinsics.checkNotNullExpressionValue(camera, "getMainCamera(...)");
       org.lwjgl.opengl.GL11C.glEnable(2848);
-      me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var10 = me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(var6, var5, var8);
-
+      me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI drawing = me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(target, poseStack, camera);
       try {
-         switch (me.octo.client.lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[var7.ordinal()]) {
-            case 1: {
-               me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var11 = var10;
-               int var12 = 0;
-               me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var13 = var11;
-               me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var14 = me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-               int var15 = 0;
-               me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var16 = var13.d();
-               var13.a(var14);
-
-               try {
-                  me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var17 = var13;
-                  int var18 = 0;
-
-                  if (var3.size() >= 3) {
-                     int var19 = RangesKt.coerceIn(96 / (var3.size() - 1), 2, 8);
-                     Vec3 var20 = var3.get(0).getPoint();
-                     int var21 = 0;
-                     int var22 = var3.size() - 1;
-
-                     while (var21 < var22) {
-                        Vec3 var23 = var3.get(Math.max(0, var21 - 1)).getPoint();
-                        Vec3 var24 = var3.get(var21).getPoint();
-                        Vec3 var25 = var3.get(var21 + 1).getPoint();
-                        Vec3 var26 = var3.get(Math.min(var3.size() - 1, var21 + 2)).getPoint();
-                        int var27 = 1;
-
-                        while (var27 <= var19) {
-                           Vec3 var28 = this.a(var23, var24, var25, var26, (double)var27 / (double)var19);
-                           me.octo.client.lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.b(var17, var20, var28, var4, 5.0F, true);
-                           var20 = var28;
-                           if (var27 == var19) {
-                              break;
-                           }
-
-                           var27++;
-                        }
-
-                        var21++;
-                     }
-                  } else {
-                     int var19 = 0;
-                     int var20 = var3.size() - 1;
-
-                     while (var19 < var20) {
-                        me.octo.client.lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.b(var17, var3.get(var19).getPoint(), var3.get(var19 + 1).getPoint(), var4, 5.0F, true);
-                        var19++;
+         int pass = lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl[preferred.ordinal()];
+         while (true) {
+            // Both original passes use the same sampling and line submission.
+            me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl selected = switch (pass) {
+               case 1 -> me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+               case 2 -> me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+               default -> throw new NoWhenBranchMatchedException();
+            };
+            me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl previousMode = drawing.d();
+            drawing.a(selected);
+            try {
+               int count = path.size();
+               if (mode != null && count < 3) {
+                  int last = path.size() - 1;
+                  for (int i = 0; i < last; i++) {
+                     me.octo.client.lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.b(drawing, path.get(i).getPoint(), path.get(i + 1).getPoint(), color, 5.0F, true);
+                  }
+               } else {
+                  int samples = mode == null ? RangesKt.coerceIn(count, 3, 8)
+                     : RangesKt.coerceIn(96 / (path.size() - 1), 2, 8);
+                  Vec3 previous = path.get(0).getPoint();
+                  int last = path.size() - 1;
+                  for (int i = 0; i < last; i++) {
+                     Vec3 before = path.get(Math.max(0, i - 1)).getPoint();
+                     Vec3 start = path.get(i).getPoint();
+                     Vec3 end = path.get(i + 1).getPoint();
+                     Vec3 after = path.get(Math.min(path.size() - 1, i + 2)).getPoint();
+                     if (mode == null) break;
+                     for (int step = 1; step <= samples; step++) {
+                        Vec3 next = this.catmullRom(before, start, end, after, (double)step / (double)samples);
+                        me.octo.client.lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.b(drawing, previous, next, color, 5.0F, true);
+                        previous = next;
                      }
                   }
-               } finally {
-                  var13.a(var16);
                }
-               break;
+            } finally {
+               drawing.a(previousMode);
             }
-            case 2: {
-               me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var11 = var10;
-               int var12 = 0;
-               me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var13 = var11;
-               me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var14 = me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-               int var15 = 0;
-               me.octo.client.IIllIlIllIllllIIllllllIIlIlIIIlllIlIIllIllIllIIlIIIlIlIIIllIIIllllIlIIIIllllIIlIlIlIl var16 = var13.d();
-               var13.a(var14);
-
-               try {
-                  me.octo.client.IIllIlllIlIIllIlIIIlllIIIIIIllllllIIlIIIIlllIIIllllIIIIIIIlIllIllIIIIllIIIlIllIlIIIlI var17 = var13;
-                  int var18 = 0;
-
-                  if (var3.size() >= 3) {
-                     int var19 = RangesKt.coerceIn(96 / (var3.size() - 1), 2, 8);
-                     Vec3 var20 = var3.get(0).getPoint();
-                     int var21 = 0;
-                     int var22 = var3.size() - 1;
-
-                     while (var21 < var22) {
-                        Vec3 var23 = var3.get(Math.max(0, var21 - 1)).getPoint();
-                        Vec3 var24 = var3.get(var21).getPoint();
-                        Vec3 var25 = var3.get(var21 + 1).getPoint();
-                        Vec3 var26 = var3.get(Math.min(var3.size() - 1, var21 + 2)).getPoint();
-                        int var27 = 1;
-
-                        while (var27 <= var19) {
-                           Vec3 var28 = this.a(var23, var24, var25, var26, (double)var27 / (double)var19);
-                           me.octo.client.lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.b(var17, var20, var28, var4, 5.0F, true);
-                           var20 = var28;
-                           if (var27 == var19) {
-                              break;
-                           }
-
-                           var27++;
-                        }
-
-                        var21++;
-                     }
-                  } else {
-                     int var19 = 0;
-                     int var20 = var3.size() - 1;
-
-                     while (var19 < var20) {
-                        me.octo.client.lllIIIlIIIlllllIllIIIllllIlIlIIIIllIIlIIIlIlIIlIllIlllIIllIlIlIIlllIIIlIlIIIIIlllllll.b(var17, var3.get(var19).getPoint(), var3.get(var19 + 1).getPoint(), var4, 5.0F, true);
-                        var19++;
-                     }
-                  }
-               } finally {
-                  var13.a(var16);
-               }
-               break;
-            }
-            default:
-               throw new NoWhenBranchMatchedException();
+            if (mode != null) break;
+            // The alternate edges fall through from BATCH to IMMEDIATE and then default.
+            pass++;
          }
       } finally {
-         var10.f();
+         drawing.f();
          org.lwjgl.opengl.GL11C.glDisable(2848);
       }
    }
@@ -1793,17 +1704,19 @@ return true;
       this.releaseControls();
    }
 
-   private static final double a(double param1, double param2, double param3, double param4, double param5, double param6, double param7) {
-      return 0.5 * (2.0 * param5 + (-param4 + param6) * param1 + (2.0 * param4 - 5.0 * param5 + 4.0 * param6 - param7) * param2 + (-param4 + 3.0 * param5 - 3.0 * param6 + param7) * param3);
+   private static final double catmullRomAxis(double t, double t2, double t3, double before, double start, double end, double after) {
+      return 0.5 * (2.0 * start + (-before + end) * t
+         + (2.0 * before - 5.0 * start + 4.0 * end - after) * t2
+         + (-before + 3.0 * start - 3.0 * end + after) * t3);
    }
 
-   private final Vec3 a(Vec3 param1, Vec3 param2, Vec3 param3, Vec3 param4, double param5) {
-      double var6 = param5 * param5;
-      double var8 = var6 * param5;
+   private final Vec3 catmullRom(Vec3 before, Vec3 start, Vec3 end, Vec3 after, double t) {
+      double t2 = t * t;
+      double t3 = t2 * t;
       return new Vec3(
-         a(param5, var6, var8, param1.x, param2.x, param3.x, param4.x),
-         a(param5, var6, var8, param1.y, param2.y, param3.y, param4.y),
-         a(param5, var6, var8, param1.z, param2.z, param3.z, param4.z)
+         catmullRomAxis(t, t2, t3, before.x, start.x, end.x, after.x),
+         catmullRomAxis(t, t2, t3, before.y, start.y, end.y, after.y),
+         catmullRomAxis(t, t2, t3, before.z, start.z, end.z, after.z)
       );
    }
 

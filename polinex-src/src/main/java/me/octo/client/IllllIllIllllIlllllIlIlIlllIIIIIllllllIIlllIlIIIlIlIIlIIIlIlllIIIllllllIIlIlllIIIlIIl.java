@@ -109,183 +109,64 @@ public final class IllllIllIllllIlllllIlIlIlllIIIIIllllllIIlllIlIIIlIlIIlIIIlIll
    @JvmStatic
    @JvmOverloads
    @Nullable
-   public static final Pair<Vector3f, Vector3f> a(@NotNull Vec3 var0, @NotNull Vec3 var1, @NotNull Vec3 var2) { Vector3f var10 = null; // PX-FIX hoist
-      Pair<Vector3f, Vector3f> var20 = null; // PX-FIX hoist
-        
-      short var10001 = 10229;
-      short var10002 = 7010;
-      Intrinsics.checkNotNullParameter(var0, "from");
-      var10001 = 10238;
-      var10002 = 20733;
-      Intrinsics.checkNotNullParameter(var1, "to");
-      String[] var10000 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.b();
-      var10002 = 10228;
-      short var10003 = -11441;
-      Intrinsics.checkNotNullParameter(var2, "cameraPos");
-      Vector4f var4 = new Vector4f((float)(var0.x - var2.x), (float)(var0.y - var2.y), (float)(var0.z - var2.z), 1.0F)
-         .mul((Matrix4fc)lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
-      String[] var3 = var10000;
-      Vector4f var5 = new Vector4f((float)(var1.x - var2.x), (float)(var1.y - var2.y), (float)(var1.z - var2.z), 1.0F)
-         .mul((Matrix4fc)lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
-      if (var3 == null) {
-         IllllIllIllllIlllllIlIlIlllIIIIIllllllIIlllIlIIIlIlIIlIIIlIlllIIIllllllIIlIlllIIIlIIl var11 = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
-         Intrinsics.checkNotNull(var4);
-         Intrinsics.checkNotNull(var5);
-         Pair var12 = var11.a(var4, var5);
-         if (var12 != null) {
-            Pair var6 = var12;
-            Vector4f var7 = (Vector4f)var6.getFirst();
-            Vector4f var8 = (Vector4f)var6.getSecond();
-            float var24;
-            int var13 = (var24 = Math.abs(var7.w) - 1.0E-6F) == 0.0F ? 0 : (var24 < 0.0F ? -1 : 1);
-            if (var3 == null) {
-               if (var13 < 0) {
-                  return null;
-               }
+   public static final Pair<Vector3f, Vector3f> a(@NotNull Vec3 from, @NotNull Vec3 to, @NotNull Vec3 cameraPos) {
+      Intrinsics.checkNotNullParameter(from, "from");
+      Intrinsics.checkNotNullParameter(to, "to");
+      String[] mode = me.octo.client.lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.b();
+      Intrinsics.checkNotNullParameter(cameraPos, "cameraPos");
+      Vector4f first = new Vector4f((float)(from.x - cameraPos.x), (float)(from.y - cameraPos.y),
+         (float)(from.z - cameraPos.z), 1.0F).mul((Matrix4fc)lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
+      Vector4f second = new Vector4f((float)(to.x - cameraPos.x), (float)(to.y - cameraPos.y),
+         (float)(to.z - cameraPos.z), 1.0F).mul((Matrix4fc)lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
+      if (mode != null) return null;
 
-               float var25;
-               var13 = (var25 = Math.abs(var8.w) - 1.0E-6F) == 0.0F ? 0 : (var25 < 0.0F ? -1 : 1);
-            }
+      var projection = IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      Intrinsics.checkNotNull(first);
+      Intrinsics.checkNotNull(second);
+      Pair<Vector4f, Vector4f> clipped = projection.a(first, second);
+      if (clipped == null) return null;
+      Vector4f start = clipped.getFirst();
+      Vector4f end = clipped.getSecond();
+      if (Math.abs(start.w) < 1.0E-6F || Math.abs(end.w) < 1.0E-6F) return null;
 
-            if (var13 >= 0) {
-               Vector3f var9 = new Vector3f(var7.x / var7.w, var7.y / var7.w, var7.z / var7.w);
-                var10 = new Vector3f(var8.x / var8.w, var8.y / var8.w, var8.z / var8.w);
-               float var26;
-               int var14 = (var26 = Math.abs(var9.x) - (Float.MAX_VALUE)) == 0.0F ? 0 : (var26 < 0.0F ? -1 : 1);
-               if (var3 == null) {
-                  var14 = var14 <= 0 ? 1 : 0;
-               }
-
-               label80: {
-                  if (var14 != 0) {
-                     float var27;
-                     int var15 = (var27 = Math.abs(var9.y) - (Float.MAX_VALUE)) == 0.0F ? 0 : (var27 < 0.0F ? -1 : 1);
-                     if (var3 == null) {
-                        var15 = var15 <= 0 ? 1 : 0;
-                     }
-
-                     if (var15 != 0) {
-                        float var28;
-                        int var16 = (var28 = Math.abs(var9.z) - (Float.MAX_VALUE)) == 0.0F ? 0 : (var28 < 0.0F ? -1 : 1);
-                        if (var3 == null) {
-                           var16 = var16 <= 0 ? 1 : 0;
-                        }
-
-                        if (var16 != 0) {
-                           float var29;
-                           int var17 = (var29 = Math.abs(var10.x) - (Float.MAX_VALUE)) == 0.0F ? 0 : (var29 < 0.0F ? -1 : 1);
-                           if (var3 == null) {
-                              var17 = var17 <= 0 ? 1 : 0;
-                           }
-
-                           if (var17 != 0) {
-                              float var30;
-                              int var18 = (var30 = Math.abs(var10.y) - (Float.MAX_VALUE)) == 0.0F ? 0 : (var30 < 0.0F ? -1 : 1);
-                              if (var3 == null) {
-                                 var18 = var18 <= 0 ? 1 : 0;
-                              }
-
-                              if (var18 != 0) {
-                                 float var31;
-                                 int var19 = (var31 = Math.abs(var10.z) - (Float.MAX_VALUE)) == 0.0F ? 0 : (var31 < 0.0F ? -1 : 1);
-                                 if (var3 == null) {
-                                    var19 = var19 <= 0 ? 1 : 0;
-                                 }
-
-                                 if (var19 != 0) {
-                                    var20 = TuplesKt.to(var9, var10);
-                                    break label80;
-                                 }
-                              }
-                           }
-                        }
-                     }
-                  }
-
-                  var20 = null;
-               }
-
-               if (var3 != null) {
-                  me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(
-                     new me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[2]
-                  );
-               }
-
-               return ((Pair<Vector3f,Vector3f>)(Object)(var20));
-            }
-
-            return null;
-         }
-      }
-
-      return null;
+      Vector3f a = new Vector3f(start.x / start.w, start.y / start.w, start.z / start.w);
+      Vector3f b = new Vector3f(end.x / end.w, end.y / end.w, end.z / end.w);
+      boolean finite = Math.abs(a.x) <= Float.MAX_VALUE && Math.abs(a.y) <= Float.MAX_VALUE
+         && Math.abs(a.z) <= Float.MAX_VALUE && Math.abs(b.x) <= Float.MAX_VALUE
+         && Math.abs(b.y) <= Float.MAX_VALUE && Math.abs(b.z) <= Float.MAX_VALUE;
+      Pair<Vector3f, Vector3f> result = finite ? TuplesKt.to(a, b) : null;
+      if (mode != null) me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll.b(new me.octo.client.utils.lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[2]);
+      return result;
    }
 
    @JvmStatic
-   public static final void a(@NotNull Matrix4fc var0, @NotNull Matrix4fc var1) {
-      short var10001 = 10237;
-      short var10002 = -23345;
-      Intrinsics.checkNotNullParameter(var0, "projectionMatrix");
-      var10001 = 10231;
-      var10002 = 7959;
-      Intrinsics.checkNotNullParameter(var1, "modelViewMatrix");
-      lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.set(var0).mul(var1);
+   public static final void a(@NotNull Matrix4fc projectionMatrix, @NotNull Matrix4fc modelViewMatrix) {
+      Intrinsics.checkNotNullParameter(projectionMatrix, "projectionMatrix");
+      Intrinsics.checkNotNullParameter(modelViewMatrix, "modelViewMatrix");
+      lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.set(projectionMatrix).mul(modelViewMatrix);
    }
 
-   private final Pair<Vector4f, Vector4f> a(Vector4f var1, Vector4f var2) {
-      FloatRef var4 = new FloatRef();
-      FloatRef var5 = new FloatRef();
-      var5.element = 1.0F;
-      String[] var10000 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.b();
-      float var6 = 1.0E-5F;
-      String[] var3 = var10000;
-      boolean var7 = a(var6, var4, var5, var1.x + var1.w, var2.x + var2.w);
-      if (var3 == null) {
-         if (!var7) {
-            return null;
-         }
-
-         var7 = a(var6, var4, var5, -var1.x + var1.w, -var2.x + var2.w);
+   private final Pair<Vector4f, Vector4f> a(Vector4f from, Vector4f to) {
+      FloatRef enter = new FloatRef();
+      FloatRef exit = new FloatRef();
+      exit.element = 1.0F;
+      String[] mode = me.octo.client.lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.b();
+      float epsilon = 1.0E-5F;
+      if (!a(epsilon, enter, exit, from.x + from.w, to.x + to.w)) return null;
+      if (mode == null) {
+         if (!a(epsilon, enter, exit, -from.x + from.w, -to.x + to.w)) return null;
+         if (!a(epsilon, enter, exit, from.y + from.w, to.y + to.w)) return null;
+         if (!a(epsilon, enter, exit, -from.y + from.w, -to.y + to.w)) return null;
+         if (!a(epsilon, enter, exit, from.z + from.w, to.z + to.w)) return null;
+         if (!a(epsilon, enter, exit, -from.z + from.w, -to.z + to.w)) return null;
       }
-
-      if (var3 == null) {
-         if (!var7) {
-            return null;
-         }
-
-         var7 = a(var6, var4, var5, var1.y + var1.w, var2.y + var2.w);
-      }
-
-      if (var3 == null) {
-         if (!var7) {
-            return null;
-         }
-
-         var7 = a(var6, var4, var5, -var1.y + var1.w, -var2.y + var2.w);
-      }
-
-      if (var3 == null) {
-         if (!var7) {
-            return null;
-         }
-
-         var7 = a(var6, var4, var5, var1.z + var1.w, var2.z + var2.w);
-      }
-
-      if (var3 == null) {
-         if (!var7) {
-            return null;
-         }
-
-         var7 = a(var6, var4, var5, -var1.z + var1.w, -var2.z + var2.w);
-      }
-
-      return !var7 ? null : TuplesKt.to(this.a(var1, var2, var4.element), this.a(var1, var2, var5.element));
+      return TuplesKt.to(this.a(from, to, enter.element), this.a(from, to, exit.element));
    }
 
-   private final Vector4f a(Vector4f var1, Vector4f var2, float var3) {
+   private final Vector4f a(Vector4f from, Vector4f to, float t) {
       return new Vector4f(
-         var1.x + (var2.x - var1.x) * var3, var1.y + (var2.y - var1.y) * var3, var1.z + (var2.z - var1.z) * var3, var1.w + (var2.w - var1.w) * var3
+         from.x + (to.x - from.x) * t, from.y + (to.y - from.y) * t,
+         from.z + (to.z - from.z) * t, from.w + (to.w - from.w) * t
       );
    }
 
@@ -396,33 +277,24 @@ public final class IllllIllIllllIlllllIlIlIlllIIIIIllllllIIlllIlIIIlIlIIlIIIlIll
       return b(var0, null, 2, null);
    }
 
-   private static final boolean a(float var0, FloatRef var1, FloatRef var2, float var3, float var4) {
-      String[] var5 = lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.b();
-      if (var5 != null) {
-         float var6 = var4 - (var3 >= -var0 ? var3 : -var0);
-         float var7 = Math.abs(var6) / var0;
-         var2.element = Math.min(var2.element, var7);
-         return var1.element != var2.element;
+   private static final boolean a(float epsilon, FloatRef enter, FloatRef exit, float from, float to) {
+      String[] mode = me.octo.client.lIIIllIlllllIIIllIllIlllIIIlIIIIIIIIlllllIIIlIIlllIlIIlIllIlIlIlIIIIIIIIlIIIlllIlIIlI.b();
+      if (mode != null) {
+         float delta = to - (from >= -epsilon ? from : -epsilon);
+         exit.element = Math.min(exit.element, Math.abs(delta) / epsilon);
+         return enter.element != exit.element;
       }
-
-      if (var3 >= -var0 && var4 >= -var0) {
-         return true;
-      }
-      if (var3 < -var0 && var4 < -var0) {
-         return false;
-      }
-
-      float var6 = var4 - var3;
-      if (Math.abs(var6) < var0) {
-         return false;
-      }
-      float var7 = -var3 / var6;
-      if (var3 < -var0) {
-         var1.element = Math.max(var1.element, var7);
+      if (from >= -epsilon && to >= -epsilon) return true;
+      if (from < -epsilon && to < -epsilon) return false;
+      float delta = to - from;
+      if (Math.abs(delta) < epsilon) return false;
+      float t = -from / delta;
+      if (from < -epsilon) {
+         enter.element = Math.max(enter.element, t);
       } else {
-         var2.element = Math.min(var2.element, var7);
+         exit.element = Math.min(exit.element, t);
       }
-      return var1.element <= var2.element;
+      return enter.element <= exit.element;
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code

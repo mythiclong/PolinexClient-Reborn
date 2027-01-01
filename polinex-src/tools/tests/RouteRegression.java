@@ -41,6 +41,7 @@ public final class RouteRegression {
     private static final String WALK_FORECAST = "366912ff09d5cac38a9ca5e46ae4a804a14871ca67e9538d89ae458764bd191c";
     private static final String WALK_SEGMENTS = "8ae7d86a4f6c02df01acb5e9b0692759330423530800319d0f694ee0f159f2f2";
     private static final String WALK_DISPATCH = "4cebc206223e1746651a4b963d161479964968baf15730e335a3615beb9eab79";
+    private static final String WALK_OVERLAY = "f9d653ef06ad9dd2eb7546151fa9ee669883f86672b1ccce8ab685528dee5278";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -297,6 +298,12 @@ public final class RouteRegression {
                 && walkDispatch.jumpWrites() == 702 && walkDispatch.jumps() == 119 && walkDispatch.tickSamples() == 172375
                 && walkDispatch.shifts() == 248 && walkDispatch.injected() == 4055 && walkDispatch.invalid() == 3
                 && WALK_DISPATCH.equals(walkDispatch.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var overlayTrace = WalkOverlayProbe.overlay(archive, null);
+        OUTPUT.println("WalkOverlay cases=" + overlayTrace.cases() + " sha256=" + overlayTrace.sha256());
+        boolean overlayOk = overlayTrace.cases() == 4097 && overlayTrace.direct() == 1848
+                && overlayTrace.lines() == 22772 && overlayTrace.vertices() == 89656 && overlayTrace.injected() == 1156
+                && overlayTrace.alternate() == 24 && overlayTrace.rejected() == 889 && overlayTrace.invalid() == 8
+                && WALK_OVERLAY.equals(overlayTrace.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
