@@ -57,6 +57,14 @@ c	me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllll
 	m	(Z)V	a	setSearchReady
 	m	()Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;	l	getFallbackTerrain
 	m	(Ljava/util/HashMap;)V	a	setEtherwarpLinks
+	f	Lme/octo/client/IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI;	IIlIllIIlllllIlIlllllllIllllIIlIIIllIIllIIllIlIIIllllIIIlllIllIIIIlIlIIIllIllllIlIlll	lastCacheRegion
+	m	(Lme/octo/client/events/impl/llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII;)V	a	onRegionTick
+	m	(Ljava/lang/Throwable;)Ljava/lang/Throwable;	a	forwardFailure
+	m	()Lkotlin/Unit;	n	loadRegionCache
+	m	()Lkotlin/Unit;	polinex$loadPathfinderCacheOriginal	readRegionCache
+	m	(Ljava/io/File;)Z	polinex$validPathfinderCache	isValidRegionCache
+	m	(Ljava/io/File;)Lkotlin/Unit;	polinex$invalidatePathfinderCache	discardInvalidRegionCache
+	m	(Ljava/lang/Throwable;)Lkotlin/Unit;	polinex$recoverPathfinderLoadFailure	recoverRegionCacheFailure
 c	me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI	me/octo/client/utils/player/pathfinder/SupportAreaComparator
 c	me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIIIIIIlIIIIIlIlllIllllIllllIlIlllIIllIIlllIIIlIIIlllIlIlIlIIlllIIlllIIIIIlIIIlIIllI	me/octo/client/utils/player/pathfinder/PackedPathfinder$Offset
 	f	I	IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl	x
