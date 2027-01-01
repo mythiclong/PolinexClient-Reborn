@@ -56,8 +56,8 @@ public final class WalkController {
    private Vec3 aimPoint;
    @Nullable
    private Integer targetEntityId;
-   private int llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI;
-   private boolean lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl;
+   private int etherwarpSlot;
+   private boolean fixedRequest;
    private boolean debugMessages;
    private boolean slippery;
    private volatile boolean computing;
@@ -1892,62 +1892,57 @@ public final class WalkController {
    }
 
    public final boolean requestRoute(@Nullable Object target, @Nullable Vec3 aim, boolean fixed, boolean debug) {
-      int var6 = this.requestGeneration;
-      int[] var5 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      this.requestGeneration = var6 + 1;
+      int generation = this.requestGeneration;
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      this.requestGeneration = generation + 1;
       this.stopped = false;
       this.routeFailed = false;
       this.prefetched = false;
-      Vec3 var16 = null;
-      if (var5 != null) {
-         LocalPlayer var17 = this.client.player;
-         if (var17 != null) {
-            Vec3 var18 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)var17);
-            if (var18 != null) {
-               var16 = var18;
-            }
-         }
+
+      Vec3 start = null;
+      if (mode != null) {
+         LocalPlayer player = this.client.player;
+         if (player != null) start = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
       }
-      if (var16 == null) {
-         var16 = Vec3.ZERO;
-         Intrinsics.checkNotNullExpressionValue(var16, "ZERO");
+      if (start == null) {
+         start = Vec3.ZERO;
+         Intrinsics.checkNotNullExpressionValue(start, "ZERO");
       }
       this.movementTimer.f();
       this.stallTimer.f();
-      this.lastMovementPos = var16;
-      this.lastHorizontalPos = var16;
+      this.lastMovementPos = start;
+      this.lastHorizontalPos = start;
       this.resetTracking(true);
       this.targetEntityId = null;
-      BlockPos var7;
-      boolean entity = target instanceof Entity;
-      if (var5 == null) {
-         // Offset 235 branches on the first instanceof result, before the BlockPos test.
-         var7 = entity ? (BlockPos)target : null;
-      } else if (entity) {
+
+      BlockPos goal;
+      boolean isEntity = target instanceof Entity;
+      if (mode == null) {
+         // The alternate branch uses the entity test before checking for a block.
+         goal = isEntity ? (BlockPos)target : null;
+      } else if (isEntity) {
          this.targetEntityId = ((Entity)target).getId();
          synchronized (me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE) {
-            var7 = me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE.supportBlock((Entity)target);
+            goal = me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE.supportBlock((Entity)target);
          }
       } else {
-         var7 = target instanceof BlockPos ? (BlockPos)target : null;
+         goal = target instanceof BlockPos ? (BlockPos)target : null;
       }
-      if (var5 != null) {
-         if (var7 != null) {
-            this.destination = var7;
-            this.aimPoint = aim;
-         } else {
-            if (debug) {
-               me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Invalid pathfind target");
-            }
+      if (mode != null) {
+         if (goal == null) {
+            if (debug) me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Invalid pathfind target");
             this.stop();
             return false;
          }
+         this.destination = goal;
+         this.aimPoint = aim;
       }
-      var area = var5 == null ? null : me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.n();
-      this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = area == null ? 0 : area.b();
-      this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = fixed;
+
+      var etherItem = mode == null ? null : me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.n();
+      this.etherwarpSlot = etherItem == null ? 0 : etherItem.b();
+      this.fixedRequest = fixed;
       this.debugMessages = debug;
-      this.scheduleRoute(var7, debug);
+      this.scheduleRoute(goal, debug);
       return true;
    }
 
@@ -1958,79 +1953,60 @@ public final class WalkController {
       boolean fixed,
       boolean debug
    ) {
-      int[] var6 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
       Intrinsics.checkNotNullParameter(prefetchedPath, "prefetchedPath");
-      int var7 = this.requestGeneration;
-      this.requestGeneration = var7 + 1;
+      this.requestGeneration++;
       this.stopped = false;
       this.routeFailed = false;
       this.prefetched = true;
-      Vec3 var17 = null;
-      if (var6 != null) {
-         LocalPlayer var18 = this.client.player;
-         if (var18 != null) {
-            Vec3 var19 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)var18);
-            if (var19 != null) {
-               var17 = var19;
-            }
-         }
+
+      Vec3 start = null;
+      if (mode != null) {
+         LocalPlayer player = this.client.player;
+         if (player != null) start = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
       }
-      if (var17 == null) {
-         var17 = Vec3.ZERO;
-         Intrinsics.checkNotNullExpressionValue(var17, "ZERO");
+      if (start == null) {
+         start = Vec3.ZERO;
+         Intrinsics.checkNotNullExpressionValue(start, "ZERO");
       }
       this.movementTimer.f();
       this.stallTimer.f();
-      this.lastMovementPos = var17;
-      this.lastHorizontalPos = var17;
+      this.lastMovementPos = start;
+      this.lastHorizontalPos = start;
       this.resetTracking(true);
       this.targetEntityId = null;
-      Object var9 = target;
-      BlockPos var8;
-      boolean var10 = var9 instanceof Entity;
-      if (var10 && var6 != null) {
+
+      BlockPos goal;
+      boolean isEntity = target instanceof Entity;
+      if (mode == null) {
+         goal = isEntity ? (BlockPos)target : null;
+      } else if (isEntity) {
          this.targetEntityId = ((Entity)target).getId();
          synchronized (me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE) {
-            var8 = me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE.supportBlock((Entity)target);
+            goal = me.octo.client.utils.player.pathfinder.PackedPathfinder.INSTANCE.supportBlock((Entity)target);
          }
-      } else if (var6 == null) {
-         var8 = var10 ? (BlockPos)target : null;
-      } else if (var9 instanceof BlockPos) {
-         var8 = (BlockPos)target;
       } else {
-         var8 = null;
+         goal = target instanceof BlockPos ? (BlockPos)target : null;
       }
-      boolean var11;
-      if (var8 == null) {
-         if (var6 == null) {
-            return debug;
-         }
-         var11 = true;
-      } else {
-         var11 = prefetchedPath.isEmpty();
-         if (var6 == null) {
-            return var11;
-         }
-      }
-      if (var11) {
-         if (debug) {
-            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Invalid prefetched path target");
-         }
+      boolean invalid = goal == null || prefetchedPath.isEmpty();
+      if (mode == null) return goal == null ? debug : invalid;
+      if (invalid) {
+         if (debug) me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c("Invalid prefetched path target");
          this.stop();
          return false;
       }
-      this.destination = var8;
+      this.destination = goal;
       this.aimPoint = aim;
-      me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var20 = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.n();
-      this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI = var20 == null ? 0 : var20.b();
-      this.lIIIIIIlllIlllllIlllIllIIIlIlllIllIlIllIIIlllIlIllIlIllllllIIlIIlIlllIIIlIIIlIIlIlIIl = fixed;
+      var etherItem = me.octo.client.utils.player.IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.n();
+      this.etherwarpSlot = etherItem == null ? 0 : etherItem.b();
+      this.fixedRequest = fixed;
       this.debugMessages = debug;
       this.computing = false;
       this.routeActive = true;
       this.stopped = false;
       this.hasInstalledRoute = true;
       this.route = prefetchedPath;
-      this.cursor = this.selectJoinIndex(prefetchedPath, var17);
+      this.cursor = this.selectJoinIndex(prefetchedPath, start);
       this.resetLookahead(0);
       return true;
    }
@@ -3185,112 +3161,80 @@ public final class WalkController {
    }
 
    @SubscribeEvent
-   public final void a(@NotNull me.octo.client.events.impl.llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII event) {
-      int[] eventGate = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+   public final void onWalkTick(@NotNull me.octo.client.events.impl.llIlIIIIlIlllIIllllIIllIllIIIlIIIIIIIlIIIllIIllIllllllllllIllIIIllIlIlIlIlIIlIIIllIII event) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
       Intrinsics.checkNotNullParameter(event, "event");
-      boolean pendingRefresh = this.pendingRelease;
-      if (eventGate != null && pendingRefresh) {
-         this.pendingRelease = false;
-         this.releaseControls();
+      boolean releaseNow = this.pendingRelease;
+      if (mode != null) {
+         if (releaseNow) {
+            this.pendingRelease = false;
+            this.releaseControls();
+         }
+         if (this.stopped || !me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m() || !this.routeActive) return;
+         releaseNow = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.n();
       }
-
-      boolean callStopAction;
-      if (eventGate == null) {
-         callStopAction = pendingRefresh;
-      } else {
-         if (this.stopped) {
-            return;
-         }
-         if (!me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.m()) {
-            return;
-         }
-         if (!this.routeActive) {
-            return;
-         }
-
-         callStopAction = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.n();
-      }
-
-      if (callStopAction) {
+      if (releaseNow) {
          this.releaseControls();
          return;
       }
 
       this.adoptPendingRoute();
-      if (eventGate == null) {
-         return;
-      }
-
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> list = this.route;
-      if (list == null) {
-         return;
-      }
-      if (this.isRouteExhausted(list)) {
+      if (mode == null) return;
+      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> path = this.route;
+      if (path == null) return;
+      if (this.isRouteExhausted(path)) {
          this.stop();
          return;
       }
-      me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode node = CollectionsKt.getOrNull(list, this.cursor);
-      if (node == null) {
-         return;
-      }
-
+      me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode node = CollectionsKt.getOrNull(path, this.cursor);
+      if (node == null) return;
       LocalPlayer player = this.client.player;
-      if (player == null) {
-         return;
-      }
-      Vec3 vec = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
+      if (player == null) return;
+      Vec3 position = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
       this.updateSlippery();
 
-      Entity entity = null;
-      Integer selectedEntityId = this.targetEntityId;
-      if (selectedEntityId != null) {
-         int i = ((Number)selectedEntityId).intValue();
+      Entity target = null;
+      Integer targetId = this.targetEntityId;
+      if (targetId != null) {
+         int id = ((Number)targetId).intValue();
          ClientLevel level = this.client.level;
-         if (level != null) {
-            entity = level.getEntity(i);
-         }
+         if (level != null) target = level.getEntity(id);
       }
-
-      BlockPos selectedTarget = this.destination;
-      Vec3 vec2 = selectedTarget != null ? me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(selectedTarget) : null;
-      Vec3 vec3 = entity == null ? null : me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(entity);
-      if (vec3 == null) {
-         vec3 = vec2;
-      }
-      double d = vec3 == null ? 999.0 : me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(vec, vec3);
-      Vec3 currentVelocity = player.getDeltaMovement();
-      Intrinsics.checkNotNullExpressionValue(currentVelocity, "getDeltaMovement(...)");
-      boolean flag = this.cachedDirectReach(vec, vec3, currentVelocity);
-      if (d < 1.5 && flag) {
+      // The block lookup also runs when an entity supplies the final position.
+      BlockPos block = this.destination;
+      Vec3 blockPoint = block == null ? null : me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g(block);
+      Vec3 goal = target == null ? null : me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(target);
+      if (goal == null) goal = blockPoint;
+      double distance = goal == null ? 999.0 : me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(position, goal);
+      Vec3 velocity = player.getDeltaMovement();
+      Intrinsics.checkNotNullExpressionValue(velocity, "getDeltaMovement(...)");
+      boolean direct = this.cachedDirectReach(position, goal, velocity);
+      if (distance < 1.5 && direct) {
          this.stop();
          return;
       }
-      this.updateProgressTimers(vec);
-      if (this.tryShortcut(list, vec)) {
-         node = list.get(this.cursor);
-      }
-      requestRepathDefault(this, entity, list, vec, flag, false, 16, null);
-      if (this.isOscillating() && this.cursor < CollectionsKt.getLastIndex(list)) {
-         me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode node2 = list.get(this.cursor + 1);
-         if (node.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP && node2.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
+
+      this.updateProgressTimers(position);
+      if (this.tryShortcut(path, position)) node = path.get(this.cursor);
+      requestRepathDefault(this, target, path, position, direct, false, 16, null);
+
+      // Oscillation and a timed stall can both advance a node. Only the first clears input history.
+      if (this.isOscillating() && this.cursor < CollectionsKt.getLastIndex(path)) {
+         me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode next = path.get(this.cursor + 1);
+         if (node.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP && next.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
             Vec3 nextVelocity = player.getDeltaMovement();
             Intrinsics.checkNotNullExpressionValue(nextVelocity, "getDeltaMovement(...)");
-            if (this.canReachNode(vec, node2, nextVelocity)) {
-               if (this.advanceCursor(list)) {
-                  this.keyHistory.clear();
-                  this.stallTimer.f();
-               }
+            if (this.canReachNode(position, next, nextVelocity)) {
+               if (!this.advanceCursor(path)) return;
+               this.keyHistory.clear();
+               this.stallTimer.f();
                return;
             }
          }
       }
-      if (this.stallTimer.a((Number)this.stallAdvanceDelayMs)) {
-         if (this.canAdvanceFromStall(list, vec)) {
-            if (this.advanceCursor(list)) {
-               this.stallTimer.f();
-            }
-            return;
-         }
+      if (this.stallTimer.a((Number)this.stallAdvanceDelayMs) && this.canAdvanceFromStall(path, position)) {
+         if (this.advanceCursor(path)) this.stallTimer.f();
+         return;
       }
       if (this.stallTimer.a((Number)this.stallFailureDelayMs)
             && (predictsCollisionDefault(this, 2, 0.0, 0.0, false, 0.0, 30, null) || player.horizontalCollision)) {
@@ -3298,20 +3242,19 @@ public final class WalkController {
          this.stop();
          return;
       }
+
       if (node.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
-         if (IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.f().a(node.getPos(), this.llIllIllIllllllIllIlIIIlIllIIlIlIllIllIllIIIllIIlIlIIIllllllllIllIlllllIlIIlIlIlllllI)) {
-            this.advanceCursor(list);
-         }
+         if (me.octo.client.IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.IllIlllIlIIlIlIllIlllIlIlIIIIIIIllllllIIIIIllIIIlIlIllllIlllIllIllllIllllIlllllIllIIl.f().a(node.getPos(), this.etherwarpSlot)) this.advanceCursor(path);
          return;
       }
 
-      if (vec3 != null && flag) {
-         this.moveTowardPoint(vec3, false);
+      if (goal != null && direct) {
+         this.moveTowardPoint(goal, false);
          me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sprint", true);
          me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sneak", !me.octo.client.utils.player.llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.g().a((Number)150));
          this.cancelSprintBeforeCollision();
          this.suppressSlipperyKeys();
-         this.updateJump(list);
+         this.updateJump(path);
          this.jumpIfStuck();
          if (this.steeringEnabled && this.shouldYieldSteeringToTarget()) {
             me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.stopSteering();
@@ -3319,47 +3262,43 @@ public final class WalkController {
          }
          if (this.steeringEnabled) {
             me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.setTurnScale(1.0F);
-            Vec3 elevatedPosition = vec3.add(new Vec3(0.0, 1.6, 0.0));
-            Intrinsics.checkNotNullExpressionValue(elevatedPosition, "add(...)");
-            me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.aimAtPoint(elevatedPosition);
+            Vec3 aboveGoal = goal.add(new Vec3(0.0, 1.6, 0.0));
+            Intrinsics.checkNotNullExpressionValue(aboveGoal, "add(...)");
+            me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.aimAtPoint(aboveGoal);
          } else {
             me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.stopSteering();
          }
          return;
       }
 
-      while (hasReachedCurrentNode(list, this)) {
-         if (!this.advanceCursor(list)) {
-            return;
-         }
+      while (hasReachedCurrentNode(path, this)) {
+         if (!this.advanceCursor(path)) return;
       }
-
-      node = CollectionsKt.getOrNull(list, this.cursor);
-      if (node == null) {
-         return;
-      }
-      this.moveAlongLeg(node, list);
+      node = CollectionsKt.getOrNull(path, this.cursor);
+      if (node == null) return;
+      this.moveAlongLeg(node, path);
       me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sprint", true);
       this.cancelSprintBeforeCollision();
       this.suppressSlipperyKeys();
-      this.checkForJam(entity, list, vec);
-      this.updateJump(list);
+      this.checkForJam(target, path, position);
+      this.updateJump(path);
       this.jumpIfStuck();
       this.recordInput();
+
       if (this.steeringEnabled && this.shouldYieldSteeringToTarget()) {
          me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.stopSteering();
          return;
       }
       if (this.steeringEnabled) {
-         Vec3 vec4 = this.selectLookaheadAim(list);
+         Vec3 aim = this.selectLookaheadAim(path);
          me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.setTurnScale(1.0F);
-         boolean flag2 = this.cursor == CollectionsKt.getLastIndex(list)
-               && me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(list.get(this.cursor).getPoint(), false) < 2.0;
-         if (flag2) {
+         boolean nearLast = this.cursor == CollectionsKt.getLastIndex(path)
+               && me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(path.get(this.cursor).getPoint(), false) < 2.0;
+         if (nearLast) {
             me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.stopSteering();
             return;
          }
-         me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.aimAtPoint(vec4);
+         me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.aimAtPoint(aim);
       } else {
          me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.stopSteering();
       }
