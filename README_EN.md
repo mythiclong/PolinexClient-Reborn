@@ -13,7 +13,7 @@
 
 OpenPolinex is a community effort to reconstruct Polinex in maintainable Java. The aim is to let developers read, change and build the behavior originally distributed in obfuscated classes and native methods. Pathfinder is the current priority, followed by Powder Macro, Glacite Commission Macro and ClickGUI.
 
-> **Development snapshot · 31 December 2026**  
+> **Development snapshot · 1 January 2027**<br>
 > Both pathfinders can be built from editable, named sources. The latest JAR includes 15 runtime libraries, including the previously missing MiniMessage. They passed an isolated JVM check. **A standalone game launch remains unverified.** The earlier single-player run used a development environment. Real-server testing is pending.
 
 ## Build from source
@@ -27,7 +27,7 @@ cd polinex-src
 
 On macOS or Linux use `./gradlew -I gradle/source.init.gradle build`. The tested platform is Windows. The first run fetches Gradle, Fabric dependencies and the [runtime libraries pinned by version and SHA-256](polinex-src/gradle/runtime-libraries.tsv). A [network build of public commit `5246341`](.analysis/evidence/restore/routes/movement-20261231.json) took about 23 minutes on a fresh GitHub clone with empty Gradle and project caches. The resulting JAR matched the offline build of that commit byte for byte. A [clean dependency build of `b4f58b0`](.analysis/evidence/restore/routes/runtime-cold-20261231.json) used a local checkout of that public commit, an installed Gradle 9.7.1 and empty dependency caches. It took about ten minutes and matched the warm build. A separate wrapper distribution download timed out. The current batch was tested with previously downloaded dependencies in clean directories.
 
-The output is `polinex-src/build/libs/polinex-1.0.0.jar`. Keep the `-I` argument. The script handles long nested class names, restores enum names, builds occlusion culling from [MIT sources](polinex-src/vendor/occlusionculling) and excludes the old loader payload. The compiler and source mapper still need `libs/polinex-deps.jar` to resolve legacy loader references in five classes. The packaged mod and its runtime library test exclude the bundle. The build runs 32 groups of checks without a reference Polinex JAR. To check pathfinding and mining macro decisions separately, run `.\gradlew.bat -I gradle/source.init.gradle routeRegression` in `polinex-src`.
+The output is `polinex-src/build/libs/polinex-1.0.0.jar`. Keep the `-I` argument. The script handles long nested class names, restores enum names, builds occlusion culling from [MIT sources](polinex-src/vendor/occlusionculling) and excludes the old loader payload. The compiler and source mapper still need `libs/polinex-deps.jar` to resolve legacy loader references in five classes. The packaged mod and its runtime library test exclude the bundle. The build runs 33 groups of checks without a reference Polinex JAR. To check pathfinding and mining macro decisions separately, run `.\gradlew.bat -I gradle/source.init.gradle routeRegression` in `polinex-src`.
 
 ### Edit the pathfinders
 
@@ -74,11 +74,12 @@ In an isolated checkout we changed the corner offset in `smoothPath` from `0.2` 
 | Mining progress and precision | Fixed repeated progress resets, particle height correction and ray defaults. [10,880 comparisons](.analysis/evidence/restore/routes/mining-feedback-20261231.json) exercise both progress calculations and precision aiming. The 560 additional null failures are gone. | The fixture supplies tool stats, terrain and final ray hits. Live block breaking, continuous mining and particle feedback remain open. |
 | Commission completion | The message handler now starts the correct worker and rechecks the captured stage after each delay. [4,246 comparisons](.analysis/evidence/restore/routes/commission-completion-20261231.json) include 15 real JVM worker scenarios. The following tick handled 110 completions and selected a return in 42 cases. | Messages were supplied by the fixture. Live turn-in, return travel and the next commission remain open. |
 | Ghost avoidance | Proximity within 0.75 blocks or box overlap triggers avoidance. Ignore keeps the route, and OneTap resets its 30-second timer with debug off. [9,184 comparisons](.analysis/evidence/restore/routes/ghost-movement-20261231.json) cover movement keys, WALK cancellation, the prefetch queue and timing boundaries | Controlled input and keys. Live avoidance, sustained pursuit and cancellation remain open |
+| Ghost OneTap pursuit | Restored position prediction, diagonal movement and height correction. The macro can move forward and left together, or back off a nearby target at a different height when the crosshair misses. [8,311 comparisons](.analysis/evidence/restore/routes/ghost-steering-20270101.json) include multi-tick pursuit and target changes | Controlled entities, crosshair and clock. Live pursuit remains open |
 | Routes and configuration | Rebuilt catalog access, companion initialization, identifiers and [preservation of invalid JSON](.analysis/evidence/r2073-route-file-preservation/manifest.json). Separate JVMs compared list identity and mutations. | Route Editor import, edit, save and reopen. Visuals and input across ClickGUI pages. |
 | Rendering dependency | Rebuilt occlusion culling from six upstream Java files. Results, provider calls, cleanup and cache behavior matched over 3,840 queries. | In-game visibility and rendered output. |
 | Other modules | The [historical test index](.analysis/evidence/restore/history-batch.json) covers settings, commands, events, mining areas and museum fixtures. | Other Commission variants, loading screen, waypoints and other user flows. Login, interaction, disconnect and reconnect on an authorized server. |
 
-The internal whole-tree suite passed **689 checks**. It uses separate reference samples and fixtures. The five Gradle checks shipped here run independently of that environment. Evidence applies to the indicated source snapshot and test conditions.
+The internal whole-tree suite passed **690 checks**. It uses separate reference samples and fixtures. The five Gradle checks shipped here run independently of that environment. Evidence applies to the indicated source snapshot and test conditions.
 
 ## Contribute
 

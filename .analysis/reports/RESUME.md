@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2026-12-31。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `f05c957` 加工作树，公开父提交 `7f66aff`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/ghost-movement-20261231.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `8b1e9af` 加工作树，公开父提交 `ca450aa`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/ghost-steering-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-Ghost Macro 的 OneTap 移动判定。对照斜向寻路、近距转向与高度差分支，复查实际选键和上一帧状态。
+恢复公共宏的停滞检测。核对阶段变化、进度采样、超时回调和重复超时后的停机行为，再追踪 Glacite 委托的恢复路径。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/ghost-movement-20261231.json)修复 Ghost 近身避让、Ignore 误取消路线和 OneTap 重置计时器的条件。9,184 例与原包一致。测试控制了实体与按键。中断后复用同一编译产物重跑全部检查。689 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/ghost-steering-20270101.json)修复 Ghost OneTap 追踪预判、斜向选键和高度差分支。8,311 个受控场景与原包一致，包括 2,256 组四帧序列。游戏内追踪待验。690 项内部检查通过，两种公开版源码入口产物一致。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
 - [WALK 转向](../evidence/restore/routes/rotation-read-20261231.json)修复 WALK 的坐标、角度和激活状态重复读取。7,681 次对照一致，2,650 次受控交错中旧版意外空值问题未再出现。
@@ -21,5 +21,5 @@ Ghost Macro 的 OneTap 移动判定。对照斜向寻路、近距转向与高度
 
 ## 已知缺陷与后续
 
-- OneTap 追踪存在方向评分、浮点截断和高低差判定偏差。Glacite 委托超时恢复存在空实现，待对照。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
+- 公共宏停滞检测仍保留反编译空壳。Glacite 委托超时恢复存在空实现，待对照。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
 - [native 清单](../evidence/restore/native-status.tsv)仍有 31 个原生声明和 28 个未匹配签名，其中 26 个为旧注册入口。正常宏入口、实体寻路、ClickGUI 配置、Route Editor、Powder、Commission、加载屏、航点、原版整机对照和授权服务器登录交互断开重连均待验收。

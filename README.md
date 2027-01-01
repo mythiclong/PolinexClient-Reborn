@@ -13,7 +13,7 @@
 
 OpenPolinex 是一个社区源码重建工程。我们希望开发者能读懂、修改和构建 Polinex，逐步把原来藏在混淆代码和 native 方法中的行为恢复成可维护的 Java 源码。目前优先处理寻路，再推进 Powder Macro、Glacite Commission Macro 和 ClickGUI。
 
-> **2026-12-31 · 开发快照**  
+> **2027-01-01 · 开发快照**<br>
 > 主求解器和网格求解器都能从可读源码构建。新打包的 15 个运行库已通过独立 JVM 检查，包含此前缺失的 MiniMessage。**独立安装后进入游戏仍待验证。** 已通过的单人世界测试使用了开发环境，真实服务器尚未验收。
 
 ## 从源码构建
@@ -27,7 +27,7 @@ cd polinex-src
 
 macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前实测平台为 Windows。首次运行会联网获取 Gradle、Fabric 依赖和[锁定版本与 SHA-256 的运行库](polinex-src/gradle/runtime-libraries.tsv)。[公开提交 `5246341` 的联网构建](.analysis/evidence/restore/routes/movement-20261231.json)从全新 GitHub 克隆、空 Gradle 目录和空项目缓存开始，约 23 分钟完成。产物与同一提交的离线构建逐字节一致。[公开提交 `b4f58b0` 的依赖复测](.analysis/evidence/restore/routes/runtime-cold-20261231.json)在本地检出公开提交，使用已安装的 Gradle 9.7.1 和全空依赖缓存，约 10 分钟完成，产物也一致。此前重新下载 Wrapper 发行包超时。当前批次另用已有依赖在干净目录复测。
 
-产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 32 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
+产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 33 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
 
 ### 修改寻路源码
 
@@ -74,11 +74,12 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | 采集进度与精准瞄准 | 修复持续开采反复重置进度、粒子高度修正和射线检测参数错误。[10,880 个对照场景](.analysis/evidence/restore/routes/mining-feedback-20261231.json)覆盖两种进度计算和精准瞄准，旧版多出的 560 次空值异常已消失 | 测试控制工具属性、地形和射线命中结果。游戏内破坏方块、连续挖矿和真实粒子反馈待验 |
 | 委托完成 | 修复收到完成消息后误读计时器的问题，恢复两次等待和状态复核。[4,246 个场景](.analysis/evidence/restore/routes/commission-completion-20261231.json)包含 15 个真实 JVM 工作线程场景。110 次由下一次游戏更新处理完成标志，其中 42 次选择返回 | 输入为测试消息。游戏中的任务交付、返回路线及下一条委托待验 |
 | Ghost 近身避让 | 水平距离不超过 0.75 格或碰撞箱相交时触发避让。选择 Ignore 时保留当前路线，关闭调试也能重置 OneTap 的 30 秒计时器。[9,184 个对照场景](.analysis/evidence/restore/routes/ghost-movement-20261231.json)覆盖方向键、取消行走、清空预取队列和计时边界 | 输入和按键由测试控制，游戏内避让、持续追踪与取消待验 |
+| Ghost OneTap 追踪 | 恢复目标位置预测、斜向选键和高度差修正。目标在左前方时可以同时按下前进和左移，近距离仰俯偏差也会影响是否后退。[8,311 个原包对照场景](.analysis/evidence/restore/routes/ghost-steering-20270101.json)包含跨帧追踪和切换目标 | 测试控制了实体、准星与时钟。游戏内持续追踪待验 |
 | 路线与配置 | 恢复路线列表读写、伴生对象初始化、资源标识符和[错误 JSON 保留](.analysis/evidence/r2073-route-file-preservation/manifest.json)。原包与重建的列表引用和修改行为通过独立 JVM 对照 | Route Editor 正常导入、编辑、保存、重开，以及 ClickGUI 各页的显示和输入 |
 | 渲染依赖 | 从 6 个上游 Java 文件重建遮挡检测库。3,840 次查询的结果、方块读取、清理和缓存行为与参考库一致 | 游戏内可见性和最终画面 |
 | 其他模块 | [历史测试索引](.analysis/evidence/restore/history-batch.json)保留设置、命令、事件、矿区和馆藏等场景的构建与测试边界 | 其他 Commission 变体、加载屏、航点以及其他用户入口仍有缺口。真实服务器登录、交互、断开和重连尚未验收 |
 
-内部全树回归通过 **689 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五项 Gradle 回归可独立运行。各阶段的结果只适用于对应源码与测试条件。
+内部全树回归通过 **690 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五项 Gradle 回归可独立运行。各阶段的结果只适用于对应源码与测试条件。
 
 ## 参与还原
 

@@ -175,6 +175,7 @@ def gridTests = tasks.register('compileGridChecks', JavaCompile) {
            file('../.analysis/evidence/restore/ore/MiningFeedbackProbe.java'),
            file('../.analysis/evidence/restore/ore/CommissionCompletionProbe.java'),
            file('../.analysis/evidence/restore/ore/GhostMovementProbe.java'),
+           file('../.analysis/evidence/restore/ore/GhostSteeringProbe.java'),
            file('../.analysis/evidence/restore/ore/TracebackProbe.java'),
            file('tools/tests/GridRegression.java'), file('tools/tests/RouteRegression.java'),
            file('tools/tests/ManagedRouteInit.java'))
