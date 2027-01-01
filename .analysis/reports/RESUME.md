@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `60bfaa2` 加工作树，公开父提交 `5580f53`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/packed-heap-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `d430282` 加工作树，公开父提交 `f2e3004`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/etherwarp-tick-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-从 WALK 实际调用的 Etherwarp 控制器入口还原传送步骤。核对默认选槽、跨帧瞄准缓存、超时、重试和重置，保留兼容分支与反射名称。
+从 Etherwarp 瞄准和侧移进入实际的物品使用队列，核对精确与邻近命中、无瞄点时的移动、同 tick 的事件处理和失败重试。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/packed-heap-20270101.json)二叉堆和节点的 26,197 次操作通过原包对照。修正弹出时的重复读和空队列检查的接收者，旧版与新版的结果一致。716 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/etherwarp-tick-20270101.json)Etherwarp 的 8,192 次受控调用与原包一致。修复四个计时器的 final 声明，修复前忽略修饰符时调用和值已一致。公开包的 9 个反射字段和重置方法可解析。717 项内部检查通过，两种公开版源码入口产物一致。
 - [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。

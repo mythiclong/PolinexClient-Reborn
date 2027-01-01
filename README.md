@@ -14,7 +14,7 @@
 OpenPolinex 是一个社区源码重建工程。我们希望开发者能读懂、修改和构建 Polinex，逐步把原来藏在混淆代码和 native 方法中的行为恢复成可维护的 Java 源码。目前优先处理寻路，再推进 Powder Macro、Glacite Commission Macro 和 ClickGUI。
 
 > **2027-01-01 · 开发快照**<br>
-> 两种求解器、路线规划、后处理、WALK 控制器和运动模拟器均可从可读源码构建。新打包的 15 个运行库已通过独立 JVM 检查，包含此前缺失的 MiniMessage。**独立安装后进入游戏仍待验证。** 已通过的单人世界测试使用了开发环境，真实服务器尚未验收。
+> 两种求解器、路线规划、后处理、WALK 控制器、Etherwarp 控制器和运动模拟器均可从可读源码构建。新打包的 15 个运行库已通过独立 JVM 检查，包含此前缺失的 MiniMessage。**独立安装后进入游戏仍待验证。** 已通过的单人世界测试使用了开发环境，真实服务器尚未验收。
 
 ## 从源码构建
 
@@ -27,7 +27,7 @@ cd polinex-src
 
 macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前实测平台为 Windows。首次运行会联网获取 Gradle、Fabric 依赖和[锁定版本与 SHA-256 的运行库](polinex-src/gradle/runtime-libraries.tsv)。[公开提交 `5246341` 的联网构建](.analysis/evidence/restore/routes/movement-20261231.json)从全新 GitHub 克隆、空 Gradle 目录和空项目缓存开始，约 23 分钟完成。产物与同一提交的离线构建逐字节一致。[公开提交 `b4f58b0` 的依赖复测](.analysis/evidence/restore/routes/runtime-cold-20261231.json)在本地检出公开提交，使用已安装的 Gradle 9.7.1 和全空依赖缓存，约 10 分钟完成，产物也一致。此前重新下载 Wrapper 发行包超时。当前批次另用已有依赖在干净目录复测。
 
-产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 59 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
+产物位于 `polinex-src/build/libs/polinex-1.0.0.jar`。保留命令中的 `-I` 参数。构建脚本处理超长内部类名、恢复枚举名，从 [MIT 源码](polinex-src/vendor/occlusionculling) 编译遮挡检测库，并排除旧版加载载荷。编译和源码映射仍使用仓库已有的 `libs/polinex-deps.jar` 解析 5 个类引用的旧加载器。发布包和运行库测试均排除此文件。构建会运行 60 组检查，无需原版 JAR。单独复查寻路和矿区宏的决策逻辑，可在 `polinex-src` 下运行 `.\gradlew.bat -I gradle/source.init.gradle routeRegression`。
 
 ### 修改寻路源码
 
@@ -36,14 +36,15 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | [主求解器 PackedPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java)、[落脚面积比较器](polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java)、[WALK 控制器](polinex-src/readable/me/octo/client/WalkController.java)和[运动模拟器](polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementSimulator.java) | [13 个类型、219 个方法、137 个字段和 50 个参数](polinex-src/mappings/packed.tsv) | `-PreadablePacked` |
 | [网格求解器 GridPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/GridPathfinder.java) | [网格求解器名称对照表](polinex-src/mappings/grid.tsv) | `-PreadableGrid` |
 | [路线规划与步型](polinex-src/readable/me/octo/client/utils/player/pathfinder/NativeRoutePlanner.java)、[落脚面积比较](polinex-src/readable/me/octo/client/utils/player/pathfinder/FootprintAreaComparator.java)、[路径后处理](polinex-src/readable/me/octo/client/utils/player/pathfinder/RoutePostProcessor.java)、[移动按键](polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementKeys.java) | [6 个类型、31 个方法、13 个字段和 44 个参数](polinex-src/mappings/routes.tsv) | `-PreadableRoutes` |
+| [传送控制器 EtherwarpController](polinex-src/readable/me/octo/client/EtherwarpController.java) | [2 个类型、8 个方法和 36 个字段](polinex-src/mappings/etherwarp.tsv) | `-PreadableEtherwarp` |
 
 默认构建读取 `src/main/java`。编辑上表文件后，从 `polinex-src` 运行以下命令。按需保留对应的构建选项。命名依据是原包的字段、签名和调用行为，仍有部分符号沿用混淆名。
 
 ```powershell
-.\gradlew.bat -I gradle/source.init.gradle -PreadablePacked -PreadableGrid -PreadableRoutes build
+.\gradlew.bat -I gradle/source.init.gradle -PreadablePacked -PreadableGrid -PreadableRoutes -PreadableEtherwarp build
 ```
 
-以路线组为例，`generateReadableRoutes` 从运行时源码生成可读副本，`bindReadableRoutes` 做反向转换。其他两组将任务名末尾的 `Routes` 换成 `Packed` 或 `Grid`。各任务写入 `build/generated/sources` 下的独立目录。合并前请比较差异。合并后运行 `.\gradlew.bat -I gradle/source.init.gradle verifyReadableSources`，检查双向转换和参数绑定。参数表按 JVM 局部变量槽编号，实例方法从 1 开始，`long` 和 `double` 各占两个槽。
+以路线组为例，`generateReadableRoutes` 从运行时源码生成可读副本，`bindReadableRoutes` 做反向转换。其他组将任务名末尾的 `Routes` 换成 `Packed`、`Grid` 或 `Etherwarp`。各任务写入 `build/generated/sources` 下的独立目录。合并前请比较差异。合并后运行 `.\gradlew.bat -I gradle/source.init.gradle verifyReadableSources`，检查双向转换和参数绑定。参数表按 JVM 局部变量槽编号，实例方法从 1 开始，`long` 和 `double` 各占两个槽。
 
 [模拟器改参实验](.analysis/evidence/restore/routes/walk-names-20270101.json)在隔离副本里把基础起跳速度从 `0.42` 改为 `0.35`。只有 `MovementSimulator` 对应的类发生变化。跳跃提升等级参数为 2 时，首步垂直速度从 `0.62` 降到 `0.55`，5,064 个场景中有 937 个出现差异。撤回改动后，三种构建方式再次生成相同的发布包。
 
@@ -106,11 +107,12 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 | 寻路入口与统计 | 还原玩家起点、显式起点的默认参数和统计消息。备用分支原包传 2 或 4，Java 传 1，按非零判定一致 | [2,954 项对照](.analysis/evidence/restore/routes/packed-entry-20270101.json)中 232 次返回路径，核对 1,398 行消息。未观察到旧差异影响普通路线 |
 | 落脚点与净空 | 还原纵向搜索、附近候选排序、实体脚下四角面积和梯子回退。单列向下 20 格，脚下探测含偏移 0 至 256 | [4,997 项对照](.analysis/evidence/restore/routes/packed-support-20270101.json)一致。使用受控地形和包围盒，备用模式的循环由测试限次 |
 | 搜索队列与节点评分 | 还原二叉堆、位置索引和评分写入顺序。子节点同分先选左侧，更新行进代价才重算总分 | [26,197 次操作](.analysis/evidence/restore/routes/packed-heap-20270101.json)一致，逐步核对 1,750 个队列。覆盖重复键、浮点边界和中断后的状态 |
+| WALK 传送步骤 | 恢复 Etherwarp 入口、默认选槽、瞄点保留、到达和超时重置，按原包把四个计时器引用改为只读 | [8,192 次调用](.analysis/evidence/restore/routes/etherwarp-tick-20270101.json)与原包一致。公开包能按原名反射访问 9 个字段和重置方法。物品使用与移动由测试替身记录 |
 | 路线与配置 | 恢复路线列表读写、伴生对象初始化、资源标识符和[错误 JSON 保留](.analysis/evidence/r2073-route-file-preservation/manifest.json)。原包与重建的列表引用和修改行为通过独立 JVM 对照 | Route Editor 正常导入、编辑、保存、重开，以及 ClickGUI 各页的显示和输入 |
 | 渲染依赖 | 从 6 个上游 Java 文件重建遮挡检测库。3,840 次查询的结果、方块读取、清理和缓存行为与参考库一致 | 游戏内可见性和最终画面 |
 | 其他模块 | [历史测试索引](.analysis/evidence/restore/history-batch.json)保留设置、命令、事件、矿区和馆藏等场景的构建与测试边界 | 其他 Commission 变体、加载屏、航点以及其他用户入口仍有缺口。真实服务器登录、交互、断开和重连尚未验收 |
 
-内部全树回归通过 **716 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五个 Gradle 回归任务可独立运行。各阶段的结果只适用于对应源码与测试条件。
+内部全树回归通过 **717 项**。这些检查依赖另行保存的原始样本和测试环境。仓库自带的五个 Gradle 回归任务可独立运行。各阶段的结果只适用于对应源码与测试条件。
 
 ## 参与还原
 

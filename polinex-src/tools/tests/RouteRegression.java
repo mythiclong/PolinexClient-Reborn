@@ -59,6 +59,7 @@ public final class RouteRegression {
     private static final String PACKED_ENTRY = "b409fab71a2cf738ad80d4cb3102e2e96e17fae899297c16dc23b2475bf648dd";
     private static final String PACKED_SUPPORT = "364114b9204d9167387de93da70c08c733b41c418b92d93ad52367e6f8809433";
     private static final String PACKED_HEAP = "55412318b7fd967484cda5cea55de6300e893500815b3adaccdf67ce5127dcaa";
+    private static final String ETHERWARP_TICK = "f12d19c33e1dbfefdb93b7a500d3df8eef6685b5b60108bc4f4e2cb3724b6bdb";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -420,6 +421,12 @@ public final class RouteRegression {
         boolean heapChecksOk = heapChecks.cases() == 26197 && heapChecks.queues() == 1750 && heapChecks.pops() == 6755
                 && heapChecks.updates() == 4085 && heapChecks.reads() == 142261 && heapChecks.errors() == 44
                 && heapChecks.faults() == 53 && PACKED_HEAP.equals(heapChecks.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk || !handoffOk || !stallOk || !replacementOk || !sightOk || !endpointOk || !focusOk || !warpSlotsOk || !penaltyOk || !chunksOk || !regionFilesOk || !entryStatsOk || !groundChecksOk || !heapChecksOk) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var warpTick = EtherwarpTickProbe.ticks(archive, null);
+        OUTPUT.println("EtherwarpTick cases=" + warpTick.cases() + " sha256=" + warpTick.sha256());
+        boolean warpTickOk = warpTick.cases() == 8192 && warpTick.reached() == 1713 && warpTick.shifted() == 37
+                && warpTick.use() == 1024 && warpTick.failures() == 320 && warpTick.stale() == 384 && warpTick.held() == 949
+                && warpTick.retryReads() == 2069 && warpTick.faults() == 260 && warpTick.exceptions() == 44
+                && ETHERWARP_TICK.equals(warpTick.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk || !handoffOk || !stallOk || !replacementOk || !sightOk || !endpointOk || !focusOk || !warpSlotsOk || !penaltyOk || !chunksOk || !regionFilesOk || !entryStatsOk || !groundChecksOk || !heapChecksOk || !warpTickOk) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
