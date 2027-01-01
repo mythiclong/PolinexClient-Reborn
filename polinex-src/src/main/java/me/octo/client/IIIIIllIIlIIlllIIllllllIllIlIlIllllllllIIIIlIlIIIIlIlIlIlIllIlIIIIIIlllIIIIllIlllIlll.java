@@ -1416,7 +1416,7 @@ public final class IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllI
 
       Integer targetId = this.IlIIlllIllIIlIlllIlIIlIIlIIIlllIIIllIlIllllllIlllIIIIIIlIlIIIIllIIlllIIlIlIIIIlllllII;
       if (targetId != null) {
-         int id = targetId.intValue();
+         int id = ((Number)targetId).intValue();
          ClientLevel level = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.level;
          Entity target = level == null ? null : level.getEntity(id);
          if (target != null) {
@@ -1424,11 +1424,13 @@ public final class IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllI
             Intrinsics.checkNotNullExpressionValue(eye, "getEyePosition(...)");
             if (me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(eye, true) < Math.pow(10.0, 2.0)) {
                List<?> points = me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.a(
-                  me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, target, null, null, 0.0, 0.0, 0.0, 62, null);
-               if (!points.isEmpty()) {
+                  me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, target, null, null, 0.0, 0.0, 0.0, 62, null
+               );
+               if (!((Collection<?>)points).isEmpty()) {
                   Vec3 lead = target.getDeltaMovement().normalize().scale(0.3);
                   Intrinsics.checkNotNullExpressionValue(lead, "scale(...)");
-                  Vec3 aim = ((Vec3)CollectionsKt.first(points)).add(new Vec3(lead.x, 0.0, lead.z));
+                  Vec3 offset = new Vec3(lead.x, 0.0, lead.z);
+                  Vec3 aim = ((Vec3)CollectionsKt.first(points)).add(offset);
                   Intrinsics.checkNotNullExpressionValue(aim, "add(...)");
                   return aim;
                }
@@ -1443,6 +1445,7 @@ public final class IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllI
       if (this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII < this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) {
          this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
       }
+      // Only the route aim is cached. Entity and fixed aims are checked every tick.
       int tick = player.tickCount;
       Vec3 cached = this.lIllIIllIlllIlIlllIllIlIlIIIllllllllllIlllIllIlIIlIIlllIlIIlllIlIIIlllIIllIIllIllIlII;
       if (cached != null && this.IIlllllIlIlIIIIIlIIlllllIIIIllIlIIIIllIIllIIIIllIIIIIIIIlllIllIllIlIllIIlllIlllIlIlll == this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll && tick - this.llIlIIlIlIIllIlIIIlIIlIlIIIlIlIIIIIIIIIllllIlIllIIlIIlIllIIIIIIlIlIllIIIllIlllllIlllI < 3) {
@@ -1463,6 +1466,7 @@ public final class IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllI
          this.IIlllllIlIIlIllIllllIlIIlIIIlllllIIllIlIlIlIIIIlllIIlllIllIllIIIIIllllIIIIllllIIlIlII = Math.min(this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll + 1, CollectionsKt.getLastIndex(path));
       }
 
+      // Try the farthest node first, falling back to a nearby node even through a wall.
       for (int ahead = 6; ahead > 0; --ahead) {
          int index = Math.min(this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll + ahead, CollectionsKt.getLastIndex(path));
          Vec3 point = path.get(index).b();
@@ -1486,22 +1490,21 @@ public final class IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllI
       return result;
    }
 
-   private final boolean b(Vec3 param1, Vec3 param2) {
-int[] var3 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-if (var3 != null) {
-   ClientLevel var4 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.level;
-   if (var4 != null) {
-      LocalPlayer var5 = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
-      if (var5 != null) {
-         BlockHitResult var6 = var4.clip(new net.minecraft.world.level.ClipContext(param1, param2, net.minecraft.world.level.ClipContext.Block.COLLIDER, net.minecraft.world.level.ClipContext.Fluid.NONE, var5));
-         Intrinsics.checkNotNullExpressionValue(var6, "clip(...)");
-         if (var6.getType() != net.minecraft.world.phys.HitResult.Type.BLOCK) { return true; }
-         return param1.distanceTo(var6.getLocation()) >= param1.distanceTo(param2) - 0.4;
-      }
-      return true;
-   }
-}
-return true;
+   private final boolean b(Vec3 from, Vec3 to) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      if (mode == null) return true;
+      ClientLevel level = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.level;
+      if (level == null) return true;
+      LocalPlayer player = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
+      if (player == null) return true;
+
+      BlockHitResult hit = level.clip(new net.minecraft.world.level.ClipContext(
+         from, to, net.minecraft.world.level.ClipContext.Block.COLLIDER,
+         net.minecraft.world.level.ClipContext.Fluid.NONE, (Entity)player
+      ));
+      Intrinsics.checkNotNullExpressionValue(hit, "clip(...)");
+      if (hit.getType() != net.minecraft.world.phys.HitResult.Type.BLOCK) return true;
+      return from.distanceTo(hit.getLocation()) >= from.distanceTo(to) - 0.4;
    }
 
    private final boolean g(List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> path) {

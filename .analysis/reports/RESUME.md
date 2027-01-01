@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `687fa1c` 加工作树，公开父提交 `20bda20`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/walk-repath-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `34ece78` 加工作树，公开父提交 `9d52495`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/walk-sight-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-核对 WALK 前视点的可见性、视线容差与缓存更新。让原版判断直接接收方块碰撞结果，按连续帧检查目标优先级和视角变化。
+恢复 WALK 当前节点的到达判定。用原包投影、运动模拟和速度读取顺序验证起步段、后续段、滑动、液体和越过节点后的分支。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/walk-repath-20270101.json)遇阻重算和代价选择的 3,421 项对照在整理前后均一致。16 次受控双线程交错中，求解时修改代次有 8 次拒收，检查后修改则有 8 次照常发布。实际调度待验。706 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/walk-sight-20270101.json)视线容差和前视选点的 3,786 项受控对照一致，使用 Minecraft 方块遍历与碰撞形状求交，覆盖 4,655 次射线调用。改变容差或缓存时长分别改变 9 和 336 个结果。707 项内部检查通过，两种公开版源码入口产物一致。
 - [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。

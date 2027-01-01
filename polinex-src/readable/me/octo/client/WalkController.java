@@ -1402,7 +1402,7 @@ public final class WalkController {
       ));
    }
 
-   private final Vec3 f(List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> path) {
+   private final Vec3 selectLookaheadAim(List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> path) {
       int[] guard = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
       Vec3 eyeOffset = new Vec3(0.0, 1.6, 0.0);
       LocalPlayer player = this.client.player;
@@ -1416,7 +1416,7 @@ public final class WalkController {
 
       Integer targetId = this.targetEntityId;
       if (targetId != null) {
-         int id = targetId.intValue();
+         int id = ((Number)targetId).intValue();
          ClientLevel level = this.client.level;
          Entity target = level == null ? null : level.getEntity(id);
          if (target != null) {
@@ -1424,11 +1424,13 @@ public final class WalkController {
             Intrinsics.checkNotNullExpressionValue(eye, "getEyePosition(...)");
             if (me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(eye, true) < Math.pow(10.0, 2.0)) {
                List<?> points = me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.a(
-                  me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, target, null, null, 0.0, 0.0, 0.0, 62, null);
-               if (!points.isEmpty()) {
+                  me.octo.client.utils.llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl, target, null, null, 0.0, 0.0, 0.0, 62, null
+               );
+               if (!((Collection<?>)points).isEmpty()) {
                   Vec3 lead = target.getDeltaMovement().normalize().scale(0.3);
                   Intrinsics.checkNotNullExpressionValue(lead, "scale(...)");
-                  Vec3 aim = ((Vec3)CollectionsKt.first(points)).add(new Vec3(lead.x, 0.0, lead.z));
+                  Vec3 offset = new Vec3(lead.x, 0.0, lead.z);
+                  Vec3 aim = ((Vec3)CollectionsKt.first(points)).add(offset);
                   Intrinsics.checkNotNullExpressionValue(aim, "add(...)");
                   return aim;
                }
@@ -1443,6 +1445,7 @@ public final class WalkController {
       if (this.lookaheadIndex < this.cursor) {
          this.lookaheadIndex = this.cursor;
       }
+      // Only the route aim is cached. Entity and fixed aims are checked every tick.
       int tick = player.tickCount;
       Vec3 cached = this.cachedAim;
       if (cached != null && this.aimCursor == this.cursor && tick - this.aimTick < 3) {
@@ -1463,6 +1466,7 @@ public final class WalkController {
          this.lookaheadIndex = Math.min(this.cursor + 1, CollectionsKt.getLastIndex(path));
       }
 
+      // Try the farthest node first, falling back to a nearby node even through a wall.
       for (int ahead = 6; ahead > 0; --ahead) {
          int index = Math.min(this.cursor + ahead, CollectionsKt.getLastIndex(path));
          Vec3 point = path.get(index).getPoint();
@@ -1470,7 +1474,7 @@ public final class WalkController {
          Intrinsics.checkNotNullExpressionValue(eye, "getEyePosition(...)");
          Vec3 projected = point.add(eyeOffset);
          Intrinsics.checkNotNullExpressionValue(projected, "add(...)");
-         if (this.b(eye, projected)
+         if (this.hasClearSight(eye, projected)
             || me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player), point) < 4.5) {
             if (this.lookaheadIndex < index) {
                this.lookaheadIndex = index;
@@ -1486,22 +1490,21 @@ public final class WalkController {
       return result;
    }
 
-   private final boolean b(Vec3 param1, Vec3 param2) {
-int[] var3 = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-if (var3 != null) {
-   ClientLevel var4 = this.client.level;
-   if (var4 != null) {
-      LocalPlayer var5 = this.client.player;
-      if (var5 != null) {
-         BlockHitResult var6 = var4.clip(new net.minecraft.world.level.ClipContext(param1, param2, net.minecraft.world.level.ClipContext.Block.COLLIDER, net.minecraft.world.level.ClipContext.Fluid.NONE, var5));
-         Intrinsics.checkNotNullExpressionValue(var6, "clip(...)");
-         if (var6.getType() != net.minecraft.world.phys.HitResult.Type.BLOCK) { return true; }
-         return param1.distanceTo(var6.getLocation()) >= param1.distanceTo(param2) - 0.4;
-      }
-      return true;
-   }
-}
-return true;
+   private final boolean hasClearSight(Vec3 from, Vec3 to) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      if (mode == null) return true;
+      ClientLevel level = this.client.level;
+      if (level == null) return true;
+      LocalPlayer player = this.client.player;
+      if (player == null) return true;
+
+      BlockHitResult hit = level.clip(new net.minecraft.world.level.ClipContext(
+         from, to, net.minecraft.world.level.ClipContext.Block.COLLIDER,
+         net.minecraft.world.level.ClipContext.Fluid.NONE, (Entity)player
+      ));
+      Intrinsics.checkNotNullExpressionValue(hit, "clip(...)");
+      if (hit.getType() != net.minecraft.world.phys.HitResult.Type.BLOCK) return true;
+      return from.distanceTo(hit.getLocation()) >= from.distanceTo(to) - 0.4;
    }
 
    private final boolean isRouteExhausted(List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> path) {
@@ -3378,7 +3381,7 @@ return true;
          return;
       }
       if (this.steeringEnabled) {
-         Vec3 vec4 = this.f(list);
+         Vec3 vec4 = this.selectLookaheadAim(list);
          me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE.setTurnScale(1.0F);
          boolean flag2 = this.cursor == CollectionsKt.getLastIndex(list)
                && me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(list.get(this.cursor).getPoint(), false) < 2.0;
