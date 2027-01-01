@@ -104,309 +104,90 @@ public final class IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllI
    }
 
    public final void d() {
-      Object IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll = null; // PX-FIX
-      // $VF: Couldn't be decompiled
-      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      // java.lang.RuntimeException: parsing failure!
-      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
-      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:166)
-      //
-      // Bytecode:
-      // 000: invokestatic me/octo/client/IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h ()[I
-      // 003: invokestatic java/lang/System.currentTimeMillis ()J
-      // 006: lstore 2
-      // 007: astore 1
-      // 008: aload 0
-      // 009: aload 1
-      // 00a: ifnonnull 050
-      // 00d: getfield me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI;
-      // 010: invokevirtual me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.W ()Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 013: aload 0
-      // 014: getfield me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 017: if_acmpeq 04f
-      // 01a: goto 021
-      // 01d: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 020: athrow
-      // 021: aload 0
-      // 022: aload 0
-      // 023: getfield me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI;
-      // 026: invokevirtual me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.W ()Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 029: putfield me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 02c: aload 0
-      // 02d: lload 2
-      // 02e: putfield me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll J
-      // 031: aload 0
-      // 032: getfield me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Ljava/util/HashMap;
-      // 035: invokevirtual java/util/HashMap.keySet ()Ljava/util/Set;
-      // 038: invokedynamic invoke ()Lkotlin/jvm/functions/Function1; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ (Ljava/lang/Object;)Ljava/lang/Object;, me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.b (Lme/octo/client/IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll;)Z, (Lme/octo/client/IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll;)Ljava/lang/Boolean; ]
-      // 03d: invokedynamic test (Lkotlin/jvm/functions/Function1;)Ljava/util/function/Predicate; bsm=java/lang/invoke/LambdaMetafactory.metafactory (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite; args=[ (Ljava/lang/Object;)Z, me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Lkotlin/jvm/functions/Function1;Ljava/lang/Object;)Z, (Ljava/lang/Object;)Z ]
-      // 042: invokeinterface java/util/Set.removeIf (Ljava/util/function/Predicate;)Z 2
-      // 047: pop
-      // 048: goto 04f
-      // 04b: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 04e: athrow
-      // 04f: aload 0
-      // 050: aload 1
-      // 051: ifnonnull 06b
-      // 054: invokespecial me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.e ()Z
-      // 057: ifeq 06a
-      // 05a: goto 061
-      // 05d: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 060: athrow
-      // 061: aload 0
-      // 062: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.b ()V
-      // 065: return
-      // 066: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 069: athrow
-      // 06a: aload 0
-      // 06b: getfield me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl Ljava/util/ArrayList;
-      // 06e: invokevirtual java/util/ArrayList.iterator ()Ljava/util/Iterator;
-      // 071: dup
-      // 072: sipush 22327
-      // 075: sipush 11874
-      // 078: pop2
-      // 079: ldc "iterator(...)"
-      // 07b: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 07e: astore 4
-      // 080: aload 4
-      // 082: invokeinterface java/util/Iterator.hasNext ()Z 1
-      // 087: ifeq 298
-      // 08a: aload 4
-      // 08c: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
-      // 091: dup
-      // 092: sipush 22321
-      // 095: sipush -10127
-      // 098: pop2
-      // 099: ldc "next(...)"
-      // 09b: invokestatic kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue (Ljava/lang/Object;Ljava/lang/String;)V
-      // 09e: checkcast me/octo/client/IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll
-      // 0a1: astore 5
-      // 0a3: aload 5
-      // 0a5: invokevirtual me/octo/client/IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll.b ()Ljava/util/Set;
-      // 0a8: aload 0
-      // 0a9: getfield me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI;
-      // 0ac: invokevirtual me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.W ()Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 0af: invokeinterface java/util/Set.contains (Ljava/lang/Object;)Z 2
-      // 0b4: aload 1
-      // 0b5: ifnonnull 087
-      // 0b8: ifeq 080
-      // 0bb: aload 0
-      // 0bc: getfield me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI Ljava/util/HashMap;
-      // 0bf: checkcast java/util/Map
-      // 0c2: astore 7
-      // 0c4: aload 5
-      // 0c6: astore 8
-      // 0c8: bipush 0
-      // 0c9: istore 9
-      // 0cb: aload 7
-      // 0cd: aload 8
-      // 0cf: invokeinterface java/util/Map.get (Ljava/lang/Object;)Ljava/lang/Object; 2
-      // 0d4: astore 10
-      // 0d6: aload 10
-      // 0d8: ifnonnull 0fd
-      // 0db: bipush 0
-      // 0dc: istore 11
-      // 0de: new me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
-      // 0e1: dup
-      // 0e2: aconst_null
-      // 0e3: lload 2
-      // 0e4: bipush 0
-      // 0e5: bipush 5
-      // 0e6: aconst_null
-      // 0e7: invokespecial me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.<init> (Ljava/lang/Object;JZILkotlin/jvm/internal/DefaultConstructorMarker;)V
-      // 0ea: astore 12
-      // 0ec: aload 7
-      // 0ee: aload 8
-      // 0f0: aload 12
-      // 0f2: invokeinterface java/util/Map.put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; 3
-      // 0f7: pop
-      // 0f8: aload 12
-      // 0fa: goto 0ff
-      // 0fd: aload 10
-      // 0ff: nop
-      // 100: checkcast me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI
-      // 103: astore 6
-      // 105: invokestatic me/octo/client/utils/player/IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.n ()Z
-      // 108: aload 1
-      // 109: ifnonnull 159
-      // 10c: ifeq 14d
-      // 10f: goto 116
-      // 112: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 115: athrow
-      // 116: aload 5
-      // 118: invokevirtual me/octo/client/IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll.f ()Z
-      // 11b: aload 1
-      // 11c: ifnonnull 159
-      // 11f: goto 126
-      // 122: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 125: athrow
-      // 126: ifne 14d
-      // 129: goto 130
-      // 12c: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 12f: athrow
-      // 130: aload 6
-      // 132: bipush 0
-      // 133: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a (Z)V
-      // 136: aload 6
-      // 138: aconst_null
-      // 139: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a (Ljava/lang/Object;)V
-      // 13c: aload 6
-      // 13e: lload 2
-      // 13f: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a (J)V
-      // 142: aload 1
-      // 143: ifnull 080
-      // 146: goto 14d
-      // 149: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 14c: athrow
-      // 14d: lload 2
-      // 14e: aload 0
-      // 14f: getfield me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll J
-      // 152: lsub
-      // 153: aload 5
-      // 155: invokevirtual me/octo/client/IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll.e ()J
-      // 158: lcmp
-      // 159: aload 1
-      // 15a: ifnonnull 087
-      // 15d: iflt 080
-      // 160: nop
-      // 161: aload 5
-      // 163: invokevirtual me/octo/client/IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll.d ()Lkotlin/jvm/functions/Function0;
-      // 166: invokeinterface kotlin/jvm/functions/Function0.invoke ()Ljava/lang/Object; 1
-      // 16b: checkcast me/octo/client/llIllllIlIllIlIIIlIIIIlIlIIIIlIIIllIIIlIIlIIIllllIIIlIIIIlIlllllIIIlllIIllllIIllIIIlI
-      // 16e: astore 8
-      // 170: goto 1ab
-      // 173: astore 9
-      // 175: aload 5
-      // 177: invokevirtual me/octo/client/IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll.a ()Ljava/lang/String;
-      // 17a: aload 9
-      // 17c: invokevirtual java/lang/Throwable.getMessage ()Ljava/lang/String;
-      // 17f: sipush 22324
-      // 182: sipush -32699
-      // 185: pop2
-      // 186: ldc "[MacroStuck] "
-      // 188: dup_x2
-      // 189: pop
-      // 18a: sipush 22323
-      // 18d: sipush 14832
-      // 190: pop2
-      // 191: ldc " progress failed: "
-      // 193: swap
-      // 194: invokedynamic makeConcatWithConstants (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String; bsm=java/lang/invoke/StringConcatFactory.makeConcatWithConstants (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; args=[ "\u0001\u0001\u0001\u0001" ]
-      // 199: invokestatic me/octo/client/utils/player/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g (Ljava/lang/String;)V
-      // 19c: aload 6
-      // 19e: bipush 0
-      // 19f: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a (Z)V
-      // 1a2: aload 6
-      // 1a4: lload 2
-      // 1a5: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a (J)V
-      // 1a8: goto 080
-      // 1ab: aload 8
-      // 1ad: astore 7
-      // 1af: aload 7
-      // 1b1: invokevirtual me/octo/client/llIllllIlIllIlIIIlIIIIlIlIIIIlIIIllIIIlIIlIIIllllIIIlIIIIlIlllllIIIlllIIllllIIllIIIlI.b ()Z
-      // 1b4: aload 1
-      // 1b5: ifnonnull 1ef
-      // 1b8: ifne 1df
-      // 1bb: goto 1c2
-      // 1be: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1c1: athrow
-      // 1c2: aload 6
-      // 1c4: bipush 0
-      // 1c5: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a (Z)V
-      // 1c8: aload 6
-      // 1ca: aconst_null
-      // 1cb: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a (Ljava/lang/Object;)V
-      // 1ce: aload 6
-      // 1d0: lload 2
-      // 1d1: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a (J)V
-      // 1d4: aload 1
-      // 1d5: ifnull 080
-      // 1d8: goto 1df
-      // 1db: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1de: athrow
-      // 1df: aload 6
-      // 1e1: aload 1
-      // 1e2: ifnonnull 22d
-      // 1e5: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.c ()Z
-      // 1e8: goto 1ef
-      // 1eb: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1ee: athrow
-      // 1ef: ifeq 214
-      // 1f2: aload 6
-      // 1f4: aload 1
-      // 1f5: ifnonnull 22d
-      // 1f8: goto 1ff
-      // 1fb: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 1fe: athrow
-      // 1ff: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a ()Ljava/lang/Object;
-      // 202: aload 7
-      // 204: invokevirtual me/octo/client/llIllllIlIllIlIIIlIIIIlIlIIIIlIIIllIIIlIIlIIIllllIIIlIIIIlIlllllIIIlllIIllllIIllIIIlI.a ()Ljava/lang/Object;
-      // 207: invokestatic kotlin/jvm/internal/Intrinsics.areEqual (Ljava/lang/Object;Ljava/lang/Object;)Z
-      // 20a: ifne 235
-      // 20d: goto 214
-      // 210: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 213: athrow
-      // 214: aload 6
-      // 216: bipush 1
-      // 217: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a (Z)V
-      // 21a: aload 6
-      // 21c: aload 7
-      // 21e: invokevirtual me/octo/client/llIllllIlIllIlIIIlIIIIlIlIIIIlIIIllIIIlIIlIIIllllIIIlIIIIlIlllllIIIlllIIllllIIllIIIlI.a ()Ljava/lang/Object;
-      // 221: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a (Ljava/lang/Object;)V
-      // 224: aload 6
-      // 226: goto 22d
-      // 229: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 22c: athrow
-      // 22d: lload 2
-      // 22e: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.a (J)V
-      // 231: aload 1
-      // 232: ifnull 080
-      // 235: lload 2
-      // 236: aload 6
-      // 238: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.b ()J
-      // 23b: lsub
-      // 23c: lstore 8
-      // 23e: lload 8
-      // 240: aload 5
-      // 242: invokevirtual me/octo/client/IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll.c ()Lkotlin/jvm/functions/Function0;
-      // 245: invokeinterface kotlin/jvm/functions/Function0.invoke ()Ljava/lang/Object; 1
-      // 24a: checkcast java/lang/Number
-      // 24d: invokevirtual java/lang/Number.longValue ()J
-      // 250: lcmp
-      // 251: aload 1
-      // 252: ifnonnull 087
-      // 255: iflt 080
-      // 258: new me/octo/client/IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll
-      // 25b: dup
-      // 25c: aload 5
-      // 25e: aload 0
-      // 25f: getfield me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI;
-      // 262: invokevirtual me/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI.W ()Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;
-      // 265: lload 8
-      // 267: invokespecial me/octo/client/IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.<init> (Lme/octo/client/IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll;Lme/octo/client/IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;J)V
-      // 26a: astore 10
-      // 26c: aload 0
-      // 26d: aload 1
-      // 26e: ifnonnull 296
-      // 271: lload 2
-      // 272: aload 10
-      // 274: invokespecial me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (JLme/octo/client/IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll;)Z
-      // 277: ifne 286
-      // 27a: goto 281
-      // 27d: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 280: athrow
-      // 281: return
-      // 282: invokestatic me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.a (Ljava/lang/Throwable;)Ljava/lang/Throwable;
-      // 285: athrow
-      // 286: aload 0
-      // 287: invokevirtual me/octo/client/IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll.b ()V
-      // 28a: aload 5
-      // 28c: invokevirtual me/octo/client/IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll.h ()Lkotlin/jvm/functions/Function1;
-      // 28f: aload 10
-      // 291: invokeinterface kotlin/jvm/functions/Function1.invoke (Ljava/lang/Object;)Ljava/lang/Object; 2
-      // 296: pop
-      // 297: return
-      // 298: return
+      int[] mode = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
+      long now = System.currentTimeMillis();
+      if (mode == null && this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.W() != this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI) {
+         this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.W();
+         this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = now;
+         Function1<IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll, Boolean> resetOnChange = IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllIlIIIIIlIlIIIIIIIlIIlllll::b;
+         this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.keySet().removeIf(check -> a(resetOnChange, check));
+      }
+
+      if (mode == null && this.e()) {
+         this.b();
+         return;
+      }
+
+      Iterator<?> checks = this.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl.iterator();
+      Intrinsics.checkNotNullExpressionValue(checks, "iterator(...)");
+      // The alternate branch feeds contains() back into the loop test.
+      boolean applies;
+      for (boolean more = checks.hasNext(); more; more = mode == null ? checks.hasNext() : applies) {
+         Object entry = checks.next();
+         Intrinsics.checkNotNullExpressionValue(entry, "next(...)");
+         IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll check = (IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll) entry;
+         applies = check.b().contains(this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.W());
+         if (mode != null || !applies) {
+            continue;
+         }
+
+         java.util.Map<IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI> samples = this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI;
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI sample = samples.get(check);
+         if (sample == null) {
+            sample = new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(null, now, false, 5, null);
+            samples.put(check, sample);
+         }
+
+         if (me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.n() && !check.f()) {
+            sample.a(false);
+            sample.a((Object) null);
+            sample.a(now);
+            continue;
+         }
+         if (now - this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll < check.e()) {
+            continue;
+         }
+
+         llIllllIlIllIlIIIlIIIIlIlIIIIlIIIllIIIlIIlIIIllllIIIlIIIIlIlllllIIIlllIIllllIIllIIIlI progress;
+         try {
+            progress = check.d().invoke();
+         } catch (Throwable failure) {
+            me.octo.client.utils.player.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.g(
+               "[MacroStuck] " + check.a() + " progress failed: " + failure.getMessage()
+            );
+            // A failed read keeps the previous value but invalidates the comparison.
+            sample.a(false);
+            sample.a(now);
+            continue;
+         }
+
+         if (!progress.b()) {
+            sample.a(false);
+            sample.a((Object) null);
+            sample.a(now);
+            continue;
+         }
+         if (!sample.c() || !Intrinsics.areEqual(sample.a(), progress.a())) {
+            sample.a(true);
+            sample.a(progress.a());
+            sample.a(now);
+            continue;
+         }
+
+         long elapsed = now - sample.b();
+         Number timeout = check.c().invoke();
+         if (elapsed < timeout.longValue()) {
+            continue;
+         }
+
+         IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll report = new IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll(check, this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII.W(), elapsed);
+         if (!this.a(now, report)) {
+            return;
+         }
+         this.b();
+         check.h().invoke(report);
+         return;
+      }
    }
 
    private final boolean e() {
@@ -447,69 +228,32 @@ public final class IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllI
       return (var10000 != 0);
    }
 
-   private final boolean a(long var1, IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll var3) {
-      Object IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll = null; // PX-FIX
-      int[] var4 = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
-
-      int var5;
-      while (true) {
-         boolean var10000;
-         if (!((Collection)this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII).isEmpty()) {
-            var10000 = true;
-            if (var4 == null) {
-            }
-         } else {
-            var10000 = false;
+   private final boolean a(long now, IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll report) {
+      int[] mode = IIllIlIIlIIlIllIIlllllllIlllIIlIIllllIlIlIllIlllIIllIIllIlIlllIllIIIlIlIllIlIllllllll.h();
+      while (!((Collection<?>) this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII).isEmpty()) {
+         long age = now - ((Number) this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.first()).longValue();
+         if (mode != null) {
+            return (Long.compare(age, 600000L) & 1) != 0;
          }
-
-         if (var10000) {
-            long var7;
-            var5 = (
-                     var7 = var1
-                        - ((Number)this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.first()).longValue()
-                        - 600000L
-                  )
-                  == 0L
-               ? 0
-               : (var7 < 0L ? -1 : 1);
-            if (var4 != null) {
-               break;
-            }
-
-            if (var5 > 0) {
-               this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.removeFirst();
-               if (var4 == null) {
-                  continue;
-               }
-            }
+         if (age <= 600000L) {
+            break;
          }
-
-         var5 = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.size();
-         break;
+         this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.removeFirst();
       }
 
-      if (var4 == null) {
-         if (var5 >= 2) {
-            IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI var6 = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
-            String var10001 = var3.a().a();
-            short var10002 = 22322;
-            short var10003 = -7187;
-            var6.a(
-               "Stopping: repeated stuck resets (" + var10001 + ")",
-               me.octo.client.utils.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII
-            );
-            IllIIlIIlIlIlIIIlIlIllIlllIIIllIIIIlllIllIlIIIlIllIIIlIlIlIIIIIIIlllIIIIlIIIIIIlIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-               .a(
-                  IllIIlIIlIlIlIIIlIlIllIlllIIIllIIIIlllIllIlIIIlIllIIIlIlIlIIIIIIIlllIIIIlIIIIIIlIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-               );
-            return false;
-         }
-
-         this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.addLast(var1);
-         var5 = 1;
+      int count = this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.size();
+      if (mode != null) {
+         return (count & 1) != 0;
       }
-
-      return (var5 != 0);
+      if (count >= 2) {
+         IllllllIllIIIllIllIIlIIIllIllIlIlIlIllllllllIIlllIllllIllIlIIIIlIIlIIIlIIlIlIIlIIIIlI macro = this.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
+         String name = report.a().a();
+         macro.a("Stopping: repeated stuck resets (" + name + ")", me.octo.client.utils.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII);
+         IllIIlIIlIlIlIIIlIlIllIlllIIIllIIIIlllIllIlIIIlIllIIIlIlIlIIIIIIIlllIIIIlIIIIIIlIlIlI.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(IllIIlIIlIlIlIIIlIlIllIlllIIIllIIIIlllIllIlIIIlIllIIIlIlIlIIIIIIIlllIIIIlIIIIIIlIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII);
+         return false;
+      }
+      this.IIIlIlIIlIIIIIIlIllIlllIIlIllllIllIIIIIIIIIlIllllllIIllIllIllIllIIlllIlllllIlIllIlIII.addLast(now);
+      return true;
    }
 
    private static final boolean b(IllIlIllllIIIIIlllIIllIIIIlllIIllIlIIIlIIIlIIlIllIIIIllIlIlllIIIllIIIllIIIlIIIllllIll var0) {
@@ -941,10 +685,6 @@ public final class IllIIIlIlIIlllllIIllIllIIIIllllIIllIllIIllllIIIllIlllIIIIlllI
       if ((mask & 4) != 0) { p3 = self.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl; }
       return self.a(p1, p2, p3);
         }
-        // PX-FIX varargs-ctor: entry args lost by obfuscator
-        public IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(Object... px) {
-        }
-
       @Nullable
       private Object IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
       private long lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII;
