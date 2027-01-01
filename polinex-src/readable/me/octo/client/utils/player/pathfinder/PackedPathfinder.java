@@ -860,7 +860,7 @@ public final class PackedPathfinder
       short var10006 = -18123;
       short var10007 = -18255;
       Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-      me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var8 = new me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
+      me.octo.client.utils.player.pathfinder.MovementSimulator.State var8 = new me.octo.client.utils.player.pathfinder.MovementSimulator.State(
          var1, var23, var4.a(), var4.b(), true
       );
       int var3 = var14;
@@ -871,10 +871,10 @@ public final class PackedPathfinder
 
          while (var15 <= 200) {
             var7++;
-            me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var16 = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+            me.octo.client.utils.player.pathfinder.MovementSimulator var16 = me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE;
             if (var3 != 0) {
-               me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var17 = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.a(
-                  me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
+               me.octo.client.utils.player.pathfinder.MovementSimulator.State var17 = me.octo.client.utils.player.pathfinder.MovementSimulator.stepDefault(
+                  me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE,
                   1.0,
                   0.0,
                   var8,
@@ -887,23 +887,23 @@ public final class PackedPathfinder
                }
 
                var8 = var17;
-               var16 = me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+               var16 = me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE;
             }
 
-            var15 = ((var16.k()) ? 1 : 0);
+            var15 = ((var16.hasHorizontalCollision()) ? 1 : 0);
             if (var3 != 0) {
                if (var15 != 0) {
                   return false;
                }
 
                var15 = ((lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .a(var2, var8.a(), 0.5)) ? 1 : 0);
+                  .a(var2, var8.getPosition(), 0.5)) ? 1 : 0);
             }
 
             if (var3 != 0) {
                if (var15 != 0) {
                   var10000 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-                  var10001 = BlockPos.containing(var8.a());
+                  var10001 = BlockPos.containing(var8.getPosition());
                   var10003 = -18150;
                   var10004 = -1790;
                   Intrinsics.checkNotNullExpressionValue(var10001, "containing(...)");

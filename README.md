@@ -14,7 +14,7 @@
 OpenPolinex 是一个社区源码重建工程。我们希望开发者能读懂、修改和构建 Polinex，逐步把原来藏在混淆代码和 native 方法中的行为恢复成可维护的 Java 源码。目前优先处理寻路，再推进 Powder Macro、Glacite Commission Macro 和 ClickGUI。
 
 > **2027-01-01 · 开发快照**<br>
-> 两种求解器、路线规划、后处理和移动按键均可从可读源码构建。新打包的 15 个运行库已通过独立 JVM 检查，包含此前缺失的 MiniMessage。**独立安装后进入游戏仍待验证。** 已通过的单人世界测试使用了开发环境，真实服务器尚未验收。
+> 两种求解器、路线规划、后处理、WALK 控制器和运动模拟器均可从可读源码构建。新打包的 15 个运行库已通过独立 JVM 检查，包含此前缺失的 MiniMessage。**独立安装后进入游戏仍待验证。** 已通过的单人世界测试使用了开发环境，真实服务器尚未验收。
 
 ## 从源码构建
 
@@ -33,7 +33,7 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 
 | 可编辑源码 | 名称依据 | 构建选项 |
 | --- | --- | --- |
-| [主求解器 PackedPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java) 和[落脚面积比较器](polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java) | [9 个类型、67 个方法和 50 个字段](polinex-src/mappings/packed.tsv) | `-PreadablePacked` |
+| [主求解器 PackedPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java)、[落脚面积比较器](polinex-src/readable/me/octo/client/utils/player/pathfinder/SupportAreaComparator.java)、[WALK 控制器](polinex-src/readable/me/octo/client/WalkController.java)和[运动模拟器](polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementSimulator.java) | [13 个类型、178 个方法、107 个字段和 50 个参数](polinex-src/mappings/packed.tsv) | `-PreadablePacked` |
 | [网格求解器 GridPathfinder](polinex-src/readable/me/octo/client/utils/player/pathfinder/GridPathfinder.java) | [网格求解器名称对照表](polinex-src/mappings/grid.tsv) | `-PreadableGrid` |
 | [路线规划与步型](polinex-src/readable/me/octo/client/utils/player/pathfinder/NativeRoutePlanner.java)、[落脚面积比较](polinex-src/readable/me/octo/client/utils/player/pathfinder/FootprintAreaComparator.java)、[路径后处理](polinex-src/readable/me/octo/client/utils/player/pathfinder/RoutePostProcessor.java)、[移动按键](polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementKeys.java) | [6 个类型、31 个方法、13 个字段和 44 个参数](polinex-src/mappings/routes.tsv) | `-PreadableRoutes` |
 
@@ -44,6 +44,8 @@ macOS 或 Linux 使用 `./gradlew -I gradle/source.init.gradle build`。当前�
 ```
 
 以路线组为例，`generateReadableRoutes` 从运行时源码生成可读副本，`bindReadableRoutes` 做反向转换。其他两组将任务名末尾的 `Routes` 换成 `Packed` 或 `Grid`。各任务写入 `build/generated/sources` 下的独立目录。合并前请比较差异。合并后运行 `.\gradlew.bat -I gradle/source.init.gradle verifyReadableSources`，检查双向转换和参数绑定。参数表按 JVM 局部变量槽编号，实例方法从 1 开始，`long` 和 `double` 各占两个槽。
+
+[模拟器改参实验](.analysis/evidence/restore/routes/walk-names-20270101.json)在隔离副本里把基础起跳速度从 `0.42` 改为 `0.35`。只有 `MovementSimulator` 对应的类发生变化。跳跃提升等级参数为 2 时，首步垂直速度从 `0.62` 降到 `0.55`，5,064 个场景中有 937 个出现差异。撤回改动后，三种构建方式再次生成相同的发布包。
 
 [移动按键改参实验](.analysis/evidence/restore/routes/route-names-20270101.json)在隔离副本中把单目标左移角度从 `90°` 改为 `60°`。只有 `MovementKeys` 对应的类发生变化，20,470 个原包对照中有 281 个结果或事件序列不同。恢复参数后，默认构建、只启用路线组和同时启用三组的 JAR 逐字节一致。
 

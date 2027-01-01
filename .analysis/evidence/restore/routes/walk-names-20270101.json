@@ -1,0 +1,1337 @@
+{
+  "id": "R2172",
+  "generated_from": {
+    "private_head": "96f04a69ef6611cde7afeaa0c262d78b3fef5d6e",
+    "public_parent": "abc668ab16955ff77f1bf110aaa5a2f12d5f8b78",
+    "recorded_by": "git log --diff-filter=A -- .analysis/evidence/restore/routes/walk-names-20270101.json"
+  },
+  "oracle_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "procedure": "Absolute executable and workspace prefixes use $JDK, $GIT, $PYTHON and $ROOT. Hashes identify the original logs and command-line argument files. Both repositories share the same tested build inputs.",
+  "integration": {
+    "integration_sha256": "86733642df7770c0f69f14f4016dcf9e9a9fe364ce8aef07dfee24bb34abd155",
+    "started": "2027-01-01T09:43:39+00:00",
+    "head": "96f04a69ef6611cde7afeaa0c262d78b3fef5d6e",
+    "edits": {
+      "polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java": {
+        "before": "6edafa108641b02de53e7dcb0180fe0f9d338887ad8b9879f95aa9244fa02028",
+        "after": "b7b8aa3e8656ca8762ea3e976fcfaaa83eca2acb0fbdd3e54e38d389558f2610"
+      },
+      "polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.java": {
+        "before": "0295c9b94caec73fe0bdc3d964b775cf37756a111c32a44ac8168c4293d8e8cd",
+        "after": "9b4d4fbed4858773ddf705884a752cf4e94efeac850d0bf0264afbdb99897256"
+      },
+      "polinex-src/readable/me/octo/client/WalkController.java": {
+        "before": null,
+        "after": "3db5ed80ae3886cf58bb2c5b77cb7f3db71ec9ac7d97c7a91a5724ae8e604c5b"
+      },
+      "polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementSimulator.java": {
+        "before": null,
+        "after": "fe5983f6507c57b9b5aed498d4dc8ddb715999e9a6dc1c9d86964ecee9161d72"
+      },
+      "polinex-src/mappings/packed.tiny": {
+        "before": "218a0d1e3ffaceee6b3d1d34432bfa57e2bd1fad6916a004e6e1882ad3450108",
+        "after": "02c62eecf8b780794964cac66f7d872a834b75dab60f87859f67d5e05f20dad8"
+      },
+      "polinex-src/mappings/packed.tsv": {
+        "before": "a7b00cdae5f3c87438abda4bf18537cd7413621044e6a538f21b99e2098dd7ec",
+        "after": "735fdb52fe0a7df9348c3ca8b52f7f425f4f0c47c0988ac0b374660e6462767d"
+      }
+    },
+    "probes": [],
+    "completed": "2027-01-01T09:43:40+00:00"
+  },
+  "build": {
+    "gate_sha256": "7e2b32c5601e93cbab1df0a29f9c95342ed43f9513aed2765708c770f00a454b",
+    "baseline": {
+      "head": "96f04a69ef6611cde7afeaa0c262d78b3fef5d6e",
+      "source_files": 1524,
+      "java_files": 1398,
+      "source_sha256": "72f0256d8618f08aa1b631bae2b5e6d88d5b99d5adca7e17c11e7da47b94fb20",
+      "classpath_sha256": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+      "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+      "modified_sources": {
+        "polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.java": "9b4d4fbed4858773ddf705884a752cf4e94efeac850d0bf0264afbdb99897256"
+      }
+    },
+    "javac": {
+      "cwd": ".",
+      "start_utc": "2027-01-01T09:43:53+00:00",
+      "end_utc": "2027-01-01T09:44:14+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "85cd1eec4bf6eef5683c8aa314022d79daf73be24f64eceb7dbf80053022ff62",
+      "env": {
+        "FASTJAVAC_TAG": "r2172-readable-gate"
+      },
+      "errors": 0,
+      "source_count": 1398,
+      "compiler_log_sha256": "26322b5426a8f67baef664b18596b349c3e25c04d993672f851ed4bc71fa16bc",
+      "command": [
+        "$GIT/bin/bash.EXE",
+        ".analysis/fastjavac.sh"
+      ]
+    },
+    "gradle": {
+      "cwd": "polinex-src",
+      "start_utc": "2027-01-01T09:44:15+00:00",
+      "end_utc": "2027-01-01T09:44:49+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "eb04b08d88df75be31fca6289a3385df830cfbc01b8f388da5ba71a1e1e8cdbf",
+      "jar_sha256": "40f390028ce0276d159aa6b260c4772cda69948f5cbed6c975403050af9a7d63",
+      "excerpts": [
+        "> Task :compileJava",
+        "> Task :jar UP-TO-DATE",
+        "> Task :test NO-SOURCE",
+        "BUILD SUCCESSFUL in 33s"
+      ],
+      "command": [
+        "$ROOT/polinex-src/gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ]
+    },
+    "classes": {
+      "pass": true,
+      "jar": {
+        "classes": 2599,
+        "sha256": "9d4f0e7afee9bd06791fddc4e7f8437b45c383cde76e3a2571df07aa23e9d9c4"
+      },
+      "gradle": {
+        "classes": 2599,
+        "sha256": "9d4f0e7afee9bd06791fddc4e7f8437b45c383cde76e3a2571df07aa23e9d9c4"
+      },
+      "javac": {
+        "classes": 2599,
+        "sha256": "9d4f0e7afee9bd06791fddc4e7f8437b45c383cde76e3a2571df07aa23e9d9c4"
+      },
+      "differences": 0
+    },
+    "driver": {
+      "cwd": ".",
+      "start_utc": "2027-01-01T09:43:53+00:00",
+      "end_utc": "2027-01-01T09:49:52+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "78f99d4d2a46e5606c77285ffbc1e5e9ac30e0ed4f17aa787231675afbcacf1a",
+      "command": [
+        "$PYTHON/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        ".analysis/verify_suite.py",
+        "r2172-readable-gate",
+        "--jobs",
+        "3",
+        "--require-overlap",
+        "3",
+        "--cache-probes"
+      ]
+    },
+    "suite": {
+      "start": "2027-01-01T09:44:57+00:00",
+      "end": "2027-01-01T09:49:52+00:00",
+      "workers": 3,
+      "stable_inputs": true,
+      "script_sha256": "332f3ec4fead2514827e8c69c33a291d2fe31df7c5ce75389ee834241c7c41b6",
+      "pass": true,
+      "failures": [],
+      "count": 698,
+      "sha256": "1f2f81f29ae1b5658f320a9d0d4bf6b2aaba084c0a0c33fe5dd48c4b3bbbf024"
+    }
+  },
+  "distribution": {
+    "cwd": ".analysis/q72/polinex-src",
+    "start_utc": "2027-01-01T09:45:42+00:00",
+    "end_utc": "2027-01-01T09:47:41+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "9ebbfc42f9f25cb7260a382575f20e26e7e1159160c666231bddc80cc2f677da",
+    "jar_sha256": "c6bb0268423b609ba2ef779e2ebc71ac749a14de67592b56a8c432cfc465a58a",
+    "before": {
+      "sha256": "77d0eac08b33c91047fd224dec5822d622883ca4c32ca0c7476f5256972fe20c",
+      "count": 1540
+    },
+    "after": {
+      "sha256": "77d0eac08b33c91047fd224dec5822d622883ca4c32ca0c7476f5256972fe20c",
+      "count": 1540
+    },
+    "command": [
+      "$ROOT/.analysis/q72/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "build",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "CommissionRoute cases=14827 sha256=3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a",
+      "Strafe cases=20470 sha256=55771c465ac9b3491f476fa4d0cadb81fb7d601a5ba8d2e7364e12e360fcc728",
+      "RotationRead cases=7681 sha256=298f6faf74c7d8fd13dca291a0eb5c65efc7a5cabdf35e1807d858535caba1e2",
+      "PowderRoute cases=4672 sha256=6120ff8048557b12f856034180c6431297564dc55746fadde5c2219167435209",
+      "PowderChoice cases=402 sha256=d819bec3bbdeaa550cf0b7e0cfc682a0ecdf568d736ad65e74e19b700d235eed",
+      "CommissionPick cases=9316 sha256=141b4979b57f11b6eebbde1c9854d9bb202561ef1d78d9167d2ccc98f1c427fe",
+      "CommissionOre cases=1725 sha256=8d7e3ddb9145efaf697e3a9bc4a66d92aa16e76f67d0da97518ecfc15d135c7c",
+      "MiningFeedback cases=10880 sha256=2a423f0829550baf70c9aa8942da53f26c0cf9004773acedd73736ca22963ed6",
+      "CommissionCompletion cases=4246 sha256=b6390998442b04c9f7fb8d71a66cedb9b14d3fd7c1e8a701726d992089071d89",
+      "GhostMovement cases=9184 sha256=e97c821f98956a435ca3bd7a6bb8c7a3d391b6f341dc8d733b41e606d166ad59",
+      "GhostSteering cases=8311 sha256=fb22ba46923c0579fe8b382d529740f0dbae08c2f2b73d3bf9f5db10df638371",
+      "MacroStuck cases=983 sha256=e01e7a9c5de9163cf41eafb57416a7d1f525085f8e123b046c54f7fc844af514",
+      "GlaciteArea cases=3342 sha256=ebf8090ccf5ebf36a55ee28101715fa3c7eec6b0d6255b0df0d441954086a08d",
+      "GlaciteVein cases=4599 sha256=e8be34ffc0e85296f4a867038c472b8d723c87147d753082a694e94c49c7234d",
+      "WalkDirection cases=5194 sha256=9cc969ebcba7713c90c2377564a00d9e0861b516de8d5d5c4ad2dc0dfc6b6538",
+      "StepPhysics cases=5064 sha256=89241236d9381ab377a5ecad361c6e73eb991d13343a54e46cc0a1c3061d3de4",
+      "WalkForecast cases=8714 sha256=366912ff09d5cac38a9ca5e46ae4a804a14871ca67e9538d89ae458764bd191c",
+      "WalkSegments cases=5689 sha256=8ae7d86a4f6c02df01acb5e9b0692759330423530800319d0f694ee0f159f2f2",
+      "WalkDispatch cases=6636 sha256=4cebc206223e1746651a4b963d161479964968baf15730e335a3615beb9eab79",
+      "PASS runtime artifacts=15 commands=12 invocations=92 MiniMessage=true provider=true httpConstructor=true",
+      "BUILD SUCCESSFUL in 1m 58s"
+    ]
+  },
+  "jar": {
+    "classes": 2599,
+    "equal_main_class_entries": true,
+    "different": [],
+    "jar": "c6bb0268423b609ba2ef779e2ebc71ac749a14de67592b56a8c432cfc465a58a",
+    "vendor": "07979d856121f9cd1d5cf0626f2f60510693fa63b82296830bbcc4f8643cad07",
+    "jnic_payload": false
+  },
+  "staging": {
+    "inputs": 1540,
+    "entries_sha256": "566c75d95854df3aa09ae182925bcfc805fe78845d48861822ef32f463aec71f",
+    "files": {
+      "polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java": "b7b8aa3e8656ca8762ea3e976fcfaaa83eca2acb0fbdd3e54e38d389558f2610",
+      "polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.java": "9b4d4fbed4858773ddf705884a752cf4e94efeac850d0bf0264afbdb99897256",
+      "polinex-src/readable/me/octo/client/WalkController.java": "3db5ed80ae3886cf58bb2c5b77cb7f3db71ec9ac7d97c7a91a5724ae8e604c5b",
+      "polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementSimulator.java": "fe5983f6507c57b9b5aed498d4dc8ddb715999e9a6dc1c9d86964ecee9161d72",
+      "polinex-src/mappings/packed.tiny": "02c62eecf8b780794964cac66f7d872a834b75dab60f87859f67d5e05f20dad8",
+      "polinex-src/mappings/packed.tsv": "735fdb52fe0a7df9348c3ca8b52f7f425f4f0c47c0988ac0b374660e6462767d"
+    }
+  },
+  "invocation_index": {
+    "cwd": ".",
+    "start_utc": "2027-01-01T09:45:37+00:00",
+    "end_utc": "2027-01-01T09:45:42+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "579d529a536ff155b7119d9472bcedb30f1283fed9e825698938aaefdacbcc8c",
+    "command": [
+      "$JDK/bin/java.exe",
+      "-Dstdout.encoding=UTF-8",
+      "-Xmx352m",
+      "$ROOT/polinex-src/tools/RecoveryIndex.java",
+      "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+      "$ROOT/.analysis/tmp-r2172-sync/index"
+    ]
+  },
+  "all_three_readable": {
+    "cwd": ".analysis/q72/polinex-src",
+    "start_utc": "2027-01-01T09:53:00+00:00",
+    "end_utc": "2027-01-01T09:55:36+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "defdbc2bae818ba005dcfe0dab3afbe64c4a51950db206d983196886a1eafd74",
+    "jar_sha256": "c6bb0268423b609ba2ef779e2ebc71ac749a14de67592b56a8c432cfc465a58a",
+    "before": {
+      "sha256": "77d0eac08b33c91047fd224dec5822d622883ca4c32ca0c7476f5256972fe20c",
+      "count": 1540
+    },
+    "after": {
+      "sha256": "77d0eac08b33c91047fd224dec5822d622883ca4c32ca0c7476f5256972fe20c",
+      "count": 1540
+    },
+    "command": [
+      "$ROOT/.analysis/q72/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "-PreadableGrid",
+      "-PreadablePacked",
+      "-PreadableRoutes",
+      "verifyReadableSources",
+      "build",
+      "--rerun-tasks",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "PASS source names, overloaded methods, wide slots, lambda capture, round trip and 8 invalid tables",
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "CommissionRoute cases=14827 sha256=3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a",
+      "Strafe cases=20470 sha256=55771c465ac9b3491f476fa4d0cadb81fb7d601a5ba8d2e7364e12e360fcc728",
+      "RotationRead cases=7681 sha256=298f6faf74c7d8fd13dca291a0eb5c65efc7a5cabdf35e1807d858535caba1e2",
+      "PowderRoute cases=4672 sha256=6120ff8048557b12f856034180c6431297564dc55746fadde5c2219167435209",
+      "PowderChoice cases=402 sha256=d819bec3bbdeaa550cf0b7e0cfc682a0ecdf568d736ad65e74e19b700d235eed",
+      "CommissionPick cases=9316 sha256=141b4979b57f11b6eebbde1c9854d9bb202561ef1d78d9167d2ccc98f1c427fe",
+      "CommissionOre cases=1725 sha256=8d7e3ddb9145efaf697e3a9bc4a66d92aa16e76f67d0da97518ecfc15d135c7c",
+      "MiningFeedback cases=10880 sha256=2a423f0829550baf70c9aa8942da53f26c0cf9004773acedd73736ca22963ed6",
+      "CommissionCompletion cases=4246 sha256=b6390998442b04c9f7fb8d71a66cedb9b14d3fd7c1e8a701726d992089071d89",
+      "GhostMovement cases=9184 sha256=e97c821f98956a435ca3bd7a6bb8c7a3d391b6f341dc8d733b41e606d166ad59",
+      "GhostSteering cases=8311 sha256=fb22ba46923c0579fe8b382d529740f0dbae08c2f2b73d3bf9f5db10df638371",
+      "MacroStuck cases=983 sha256=e01e7a9c5de9163cf41eafb57416a7d1f525085f8e123b046c54f7fc844af514",
+      "GlaciteArea cases=3342 sha256=ebf8090ccf5ebf36a55ee28101715fa3c7eec6b0d6255b0df0d441954086a08d",
+      "GlaciteVein cases=4599 sha256=e8be34ffc0e85296f4a867038c472b8d723c87147d753082a694e94c49c7234d",
+      "WalkDirection cases=5194 sha256=9cc969ebcba7713c90c2377564a00d9e0861b516de8d5d5c4ad2dc0dfc6b6538",
+      "StepPhysics cases=5064 sha256=89241236d9381ab377a5ecad361c6e73eb991d13343a54e46cc0a1c3061d3de4",
+      "WalkForecast cases=8714 sha256=366912ff09d5cac38a9ca5e46ae4a804a14871ca67e9538d89ae458764bd191c",
+      "WalkSegments cases=5689 sha256=8ae7d86a4f6c02df01acb5e9b0692759330423530800319d0f694ee0f159f2f2",
+      "WalkDispatch cases=6636 sha256=4cebc206223e1746651a4b963d161479964968baf15730e335a3615beb9eab79",
+      "PASS runtime artifacts=15 commands=12 invocations=92 MiniMessage=true provider=true httpConstructor=true",
+      "BUILD SUCCESSFUL in 2m 35s"
+    ]
+  },
+  "packed_only": {
+    "cwd": ".analysis/q72/polinex-src",
+    "start_utc": "2027-01-01T09:47:43+00:00",
+    "end_utc": "2027-01-01T09:48:54+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "5c7f140f14dc51baabeeaf1c1d68452ecb56e854f49e358a96b34fd33a6d4700",
+    "jar_sha256": "c6bb0268423b609ba2ef779e2ebc71ac749a14de67592b56a8c432cfc465a58a",
+    "before": {
+      "sha256": "77d0eac08b33c91047fd224dec5822d622883ca4c32ca0c7476f5256972fe20c",
+      "count": 1540
+    },
+    "after": {
+      "sha256": "77d0eac08b33c91047fd224dec5822d622883ca4c32ca0c7476f5256972fe20c",
+      "count": 1540
+    },
+    "command": [
+      "$ROOT/.analysis/q72/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "-PreadablePacked",
+      "build",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "CommissionRoute cases=14827 sha256=3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a",
+      "Strafe cases=20470 sha256=55771c465ac9b3491f476fa4d0cadb81fb7d601a5ba8d2e7364e12e360fcc728",
+      "RotationRead cases=7681 sha256=298f6faf74c7d8fd13dca291a0eb5c65efc7a5cabdf35e1807d858535caba1e2",
+      "PowderRoute cases=4672 sha256=6120ff8048557b12f856034180c6431297564dc55746fadde5c2219167435209",
+      "PowderChoice cases=402 sha256=d819bec3bbdeaa550cf0b7e0cfc682a0ecdf568d736ad65e74e19b700d235eed",
+      "CommissionPick cases=9316 sha256=141b4979b57f11b6eebbde1c9854d9bb202561ef1d78d9167d2ccc98f1c427fe",
+      "CommissionOre cases=1725 sha256=8d7e3ddb9145efaf697e3a9bc4a66d92aa16e76f67d0da97518ecfc15d135c7c",
+      "MiningFeedback cases=10880 sha256=2a423f0829550baf70c9aa8942da53f26c0cf9004773acedd73736ca22963ed6",
+      "CommissionCompletion cases=4246 sha256=b6390998442b04c9f7fb8d71a66cedb9b14d3fd7c1e8a701726d992089071d89",
+      "GhostMovement cases=9184 sha256=e97c821f98956a435ca3bd7a6bb8c7a3d391b6f341dc8d733b41e606d166ad59",
+      "GhostSteering cases=8311 sha256=fb22ba46923c0579fe8b382d529740f0dbae08c2f2b73d3bf9f5db10df638371",
+      "MacroStuck cases=983 sha256=e01e7a9c5de9163cf41eafb57416a7d1f525085f8e123b046c54f7fc844af514",
+      "GlaciteArea cases=3342 sha256=ebf8090ccf5ebf36a55ee28101715fa3c7eec6b0d6255b0df0d441954086a08d",
+      "GlaciteVein cases=4599 sha256=e8be34ffc0e85296f4a867038c472b8d723c87147d753082a694e94c49c7234d",
+      "WalkDirection cases=5194 sha256=9cc969ebcba7713c90c2377564a00d9e0861b516de8d5d5c4ad2dc0dfc6b6538",
+      "StepPhysics cases=5064 sha256=89241236d9381ab377a5ecad361c6e73eb991d13343a54e46cc0a1c3061d3de4",
+      "WalkForecast cases=8714 sha256=366912ff09d5cac38a9ca5e46ae4a804a14871ca67e9538d89ae458764bd191c",
+      "WalkSegments cases=5689 sha256=8ae7d86a4f6c02df01acb5e9b0692759330423530800319d0f694ee0f159f2f2",
+      "WalkDispatch cases=6636 sha256=4cebc206223e1746651a4b963d161479964968baf15730e335a3615beb9eab79",
+      "PASS runtime artifacts=15 commands=12 invocations=92 MiniMessage=true provider=true httpConstructor=true",
+      "BUILD SUCCESSFUL in 1m 10s"
+    ]
+  },
+  "originals": [
+    {
+      "owner": "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "()Z",
+          "method_sha256": "41d7a2bb206371e62511a693872955f00331cec4d680434a9e57be5cbe671345"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Z)V",
+          "method_sha256": "b2924b11bbcafc96ed946a68dc2cff211095943759c86e6204c9e466f6bf461a"
+        },
+        {
+          "name": "b",
+          "descriptor": "()Z",
+          "method_sha256": "06c23bc137c91a8f5677a6f61a7d2e2065435bfc57b3374c3433a35f9dd77dd1"
+        },
+        {
+          "name": "b",
+          "descriptor": "(Z)V",
+          "method_sha256": "fdec9831b70480b6143254e88939639d15fd3acb73cc39a2e4e2b3647a1c62d7"
+        },
+        {
+          "name": "c",
+          "descriptor": "()Z",
+          "method_sha256": "14bff2447641e719b8b0756770a6229b8f2429aafcf67d2aef10b4e1188a17e8"
+        },
+        {
+          "name": "c",
+          "descriptor": "(Z)V",
+          "method_sha256": "efd6e95ca6d6e53e273194a3849a961db4aaf864e4a4af1a5e0a32234056a9eb"
+        },
+        {
+          "name": "d",
+          "descriptor": "()Z",
+          "method_sha256": "b6286a5be2c83532d861a67fa4524fb5297f2cb9d4a6fa4d6e8dd3e6dfaf4b9f"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/lang/Object;Lnet/minecraft/world/phys/Vec3;ZZ)Z",
+          "method_sha256": "95e7f1f211f6fbd17bb20d0b36657097534ebd0b319786897cde2c5b21d0f946"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;Ljava/lang/Object;Lnet/minecraft/world/phys/Vec3;ZZILjava/lang/Object;)Z",
+          "method_sha256": "f7df51076318fb87a1e55866c540cd9a362326b196e84aee689457c4bbcd1da5"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/lang/Object;Ljava/util/List;Lnet/minecraft/world/phys/Vec3;ZZ)Z",
+          "method_sha256": "dfa6ff3e2e08badabfb5936cd76f8fe34e6984e9de733a99a59ccb6a405350f8"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;Ljava/lang/Object;Ljava/util/List;Lnet/minecraft/world/phys/Vec3;ZZILjava/lang/Object;)Z",
+          "method_sha256": "5d378dcf7b5d93b2cb422aa95120523acbd50006e768f5202a07319836d5a7c8"
+        },
+        {
+          "name": "v",
+          "descriptor": "()V",
+          "method_sha256": "f62c4da7a2c55677202af804d45c21ce45d1f0fff04aa66aef536f7e5d2df651"
+        },
+        {
+          "name": "w",
+          "descriptor": "()V",
+          "method_sha256": "e75a2f5eeb7e1ddc0a47e9ac574f867ae8cfa0e1ab3027536690cece406cd846"
+        },
+        {
+          "name": "t",
+          "descriptor": "()V",
+          "method_sha256": "27dae6344fe24529f275027c688010c75717a0a46b199bce6ec2e7bb267dc46a"
+        },
+        {
+          "name": "s",
+          "descriptor": "()V",
+          "method_sha256": "82305e37484bf729bad09824d4ff9e41846bfb776b5a45d523673918596c8ca0"
+        },
+        {
+          "name": "d",
+          "descriptor": "(Z)V",
+          "method_sha256": "61a5a449bf4cff3d8e33d0d852cd77f2b3fbc5bd0567e1ad4d6515aa5d308991"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/core/BlockPos;Z)V",
+          "method_sha256": "16e1f176c67619f6cf85f5f9ea90dd0d834b26136422d1f54cb5a4d0480c40be"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/lang/Throwable;)Ljava/lang/Throwable;",
+          "method_sha256": "572e46336c8930255feb02ed389a3d51b8690427f6eb5b3af1658e76501ce0b5"
+        },
+        {
+          "name": "k",
+          "descriptor": "()V",
+          "method_sha256": "69a181a7c461f084ad355a24889438f4aa8dc4c7f3cf77d1d8e0f58eb3f26035"
+        },
+        {
+          "name": "j",
+          "descriptor": "()V",
+          "method_sha256": "265934e2744be934d4d822cd2a6a077d61590e4115f3ce5acc14d84654c0f2e5"
+        },
+        {
+          "name": "l",
+          "descriptor": "()V",
+          "method_sha256": "daa153e49407561d818568b418a84bec8ae2c1a9904864921d39e1b5e36cb934"
+        },
+        {
+          "name": "r",
+          "descriptor": "()V",
+          "method_sha256": "e7396931305125c510fbed598ffcbfbb8767a491b3c381aeb70ec87e27c7fd3d"
+        },
+        {
+          "name": "f",
+          "descriptor": "()D",
+          "method_sha256": "018d609f009918a6b64f763f7008047870c5c544bc071fbceefa1c9998e243f0"
+        },
+        {
+          "name": "a",
+          "descriptor": "([Z)D",
+          "method_sha256": "faf097da034e76a1999bc1398f56965507feff5dde792b61c4066ce4e0cccce2"
+        },
+        {
+          "name": "b",
+          "descriptor": "([Z)D",
+          "method_sha256": "d22750906ff991ded944f81a0143a2d106cb70ab4c1bbb59bd58417a0b431c00"
+        },
+        {
+          "name": "h",
+          "descriptor": "()D",
+          "method_sha256": "f10a99c95dad50015e3ced45f04c2a7f602ab0bd32d018b7e39373eeaea9cf3d"
+        },
+        {
+          "name": "i",
+          "descriptor": "()D",
+          "method_sha256": "027d84d0eb1cf27c768af124c069441a136313b86925a218c36ec3ee8023dfd1"
+        },
+        {
+          "name": "u",
+          "descriptor": "()Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;",
+          "method_sha256": "ea4ac884390cf991004d163d66af650ef2a3c6acec284c5d7dd878097657d18d"
+        },
+        {
+          "name": "a",
+          "descriptor": "(ID)Z",
+          "method_sha256": "5f677dc6aafc98cbce773d41caed5f28083eafcacbc132c673aa7e051f2e8473"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;IDILjava/lang/Object;)Z",
+          "method_sha256": "fcdb9d64437a3563a2f6eface722d2ad4af7658fc355f97da42bd75c0e2f657a"
+        },
+        {
+          "name": "a",
+          "descriptor": "(DDID)Ljava/lang/Integer;",
+          "method_sha256": "b419984e87cbc44442621da92f516ad7a6b92b760493b4c5b562332cab3dba07"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;DDIDILjava/lang/Object;)Ljava/lang/Integer;",
+          "method_sha256": "6e62a2b783e854f36414c636a023e4bc313fbd847b5670a1db415141609eba4f"
+        },
+        {
+          "name": "a",
+          "descriptor": "(DDZI)Ljava/lang/Integer;",
+          "method_sha256": "22b7f96b1b983e709e3139d895901abdf235a1103b0a79a655cc2b6c74b9e822"
+        },
+        {
+          "name": "a",
+          "descriptor": "(IDDZD)Z",
+          "method_sha256": "a5177b47e78dd4a2329f002f4de491c3109d1510f2e0ef02b769e465ef9d262a"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;IDDZDILjava/lang/Object;)Z",
+          "method_sha256": "da15020da0bf96d79e4a21f4f5dbec0b28967461d48d1ba9c1dbbeabfb0a824e"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/util/List;Z)V",
+          "method_sha256": "2f78c57f33731bb5e500d2de267dbdaa42c4f7558183028bbeb18f713291a680"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;Ljava/util/List;ZILjava/lang/Object;)V",
+          "method_sha256": "0cfb67485bb3bc7d15b43ea45f6ad6c147e770d0a6d62f8dd3659a29c347781d"
+        },
+        {
+          "name": "b",
+          "descriptor": "(Ljava/util/List;)Ljava/util/ArrayList;",
+          "method_sha256": "b420c2839f2d7b4247bb603c894e56ae053513e0d24c93290a157bcfe426b14a"
+        },
+        {
+          "name": "c",
+          "descriptor": "(Ljava/util/List;)Ljava/util/ArrayList;",
+          "method_sha256": "0922ed258a5f9135a4434b533ed3331b504fc185949fe3aff0e88b2fb09ddc3b"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Ljava/util/List;Lnet/minecraft/world/phys/Vec3;)Lkotlin/Pair;",
+          "method_sha256": "102a94f3b925e9f68422bfe9d37512d9d62bb3dd602441616215d130a245e011"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;)Z",
+          "method_sha256": "b06922710cbdc71ee0f99f1b4b2dae2bdb7b69ca25e362a78f53c70c4238cc24"
+        },
+        {
+          "name": "f",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Z",
+          "method_sha256": "70ab443d7ba7ac345f39fc84b2130ca31805aa85e52a8343a87e468d0c0f0bed"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;D)Z",
+          "method_sha256": "120c3d36c353bb4badb1f65455f718d26b873c085722a9bc95355ce36e65dbcb"
+        },
+        {
+          "name": "e",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Ljava/util/ArrayList;",
+          "method_sha256": "880122f65c4d99f80d4f275e45bfc5baeeb7585914296a45385dfd675258ee82"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;)Z",
+          "method_sha256": "df7e19ea47ed0af9e9577301b8646be8b81ad31fae30ea71f5fe9900bae9f707"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;)Z",
+          "method_sha256": "e6e3ac8f67578fcf9f60f96421505da949db83cef4a843a0837474a3b9f94938"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;IDDZD)Z",
+          "method_sha256": "7d33d4390aebf79b05def273ef4ec164d61ac4d3527d02723854148260e8a6d0"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;IDDZDILjava/lang/Object;)Z",
+          "method_sha256": "fd6a81cf07c748f0e8ab04ca2268b348aa66aceb0790077f7d45aa22c032fb89"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;Lnet/minecraft/world/phys/Vec3;)Z",
+          "method_sha256": "a2b1cf3dcb3341b5c98408e65aec515c42a30bf79de5e0a1325f8919d53064f0"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll;Lnet/minecraft/world/phys/Vec3;Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;Lnet/minecraft/world/phys/Vec3;ILjava/lang/Object;)Z",
+          "method_sha256": "ef78bfd9a74d2bbfa2136514fe50b0bfdfca6ac54554351d64d5d324b5894c36"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;Lnet/minecraft/world/phys/Vec3;)Z",
+          "method_sha256": "87d653a7037a484b80cc18f46dd20db71b458f50ffcb632417400ce485d470ba"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/util/ArrayList;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;ZD)Ljava/util/ArrayList;",
+          "method_sha256": "4db6612f5030006259cc1c021c0a912b8c280378545eac75cffeb968c120e3f9"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)F",
+          "method_sha256": "13abbd41dba423005bb0e2a6bb345f244b5bbbc857563307b5fab634ce70a859"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Ljava/util/ArrayList;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Ljava/util/ArrayList;",
+          "method_sha256": "44dee6587d177b9a9c50948b73db0d0501f223eafeb3ebd5b2ab86beb4c8c91a"
+        },
+        {
+          "name": "d",
+          "descriptor": "(Ljava/util/List;)V",
+          "method_sha256": "4ab031dd7328bfadc094168def446c56bb557bf6c3bfce4ffb093e7309f96186"
+        },
+        {
+          "name": "m",
+          "descriptor": "()V",
+          "method_sha256": "9f9349f1fa9025bfe0a97648bfd118b71189527520ae83fb2f3dd8cb51a4a0c2"
+        },
+        {
+          "name": "e",
+          "descriptor": "(Ljava/util/List;)Z",
+          "method_sha256": "e08f836dc11d090297da15bfa92f6925376196e7fec21c39b3c2647e6f3fca4f"
+        },
+        {
+          "name": "b",
+          "descriptor": "(Ljava/util/List;Z)Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll;",
+          "method_sha256": "05cc664d3a37114e7831fdee218cce428c2eb13cbbeb1a0b15be06fe8c17e6b9"
+        },
+        {
+          "name": "p",
+          "descriptor": "()Z",
+          "method_sha256": "638c6070833a8e1ad17b61c19ed905b397f268371871d1075f78d14a5904e450"
+        },
+        {
+          "name": "b",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;)Z",
+          "method_sha256": "815b6b0e08b14edac150481eb8390acafdb485f6af293ec0f4ae6c7bb2eb4e03"
+        },
+        {
+          "name": "n",
+          "descriptor": "()Z",
+          "method_sha256": "6e42093b78a30c2714f42c7e6816754061a0cd3d8c17ff2534a3d39ad56f8d02"
+        },
+        {
+          "name": "o",
+          "descriptor": "()Z",
+          "method_sha256": "d2112d6daa9e039f308c48e146a3240dd7c561f52b8678f5e2089c393a9df17c"
+        },
+        {
+          "name": "g",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;",
+          "method_sha256": "53df673235514c5b46202ddcf8815dc4a55b87ae7a7321d7d0e1d4e0d6efe3b3"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2027-01-01T08:26:11+00:00",
+        "end_utc": "2027-01-01T08:26:12+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "07c8411e82b9b5569bf1018dc0cc66ad5bec4630c9146d5f4b8a9bf431b6523e",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "()Z",
+          "method_sha256": "d8e2a810fc35310b4363a8927614f5a1d37cf2a3a593560f114ffd1951275662"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Z)V",
+          "method_sha256": "bbae770869c54410a475af153072ccfdf00c164435f8c21ffadf8a78c0c19798"
+        },
+        {
+          "name": "b",
+          "descriptor": "()Z",
+          "method_sha256": "0c54ba97c6dac29de5cc133758a8f4d41ee0ef7fcfa0f23d00724d60dc6ca013"
+        },
+        {
+          "name": "b",
+          "descriptor": "(Z)V",
+          "method_sha256": "b0d277b168837e650e931c28e19a9443cf786b1e8f1d246130e141d706e4dbc4"
+        },
+        {
+          "name": "c",
+          "descriptor": "()Z",
+          "method_sha256": "5b2834c4c543d900ec5579a88599327963f16640ba1cdef75d3a49509b66aa86"
+        },
+        {
+          "name": "c",
+          "descriptor": "(Z)V",
+          "method_sha256": "2fb8f52396563829d29d2c88a32495cbc6865c62349fc05d292a6d934931217b"
+        },
+        {
+          "name": "d",
+          "descriptor": "()Z",
+          "method_sha256": "1ee2c6a6f672745292741c9f8bca571e58c545227ed214af0a163179b7e3fe8a"
+        },
+        {
+          "name": "d",
+          "descriptor": "(Z)V",
+          "method_sha256": "29122c9f970b9e85a80e904e7f60d8a63713a35b85e2929ed2215c4b2cc14444"
+        },
+        {
+          "name": "e",
+          "descriptor": "()Z",
+          "method_sha256": "39c0df1900d442bfc9222be35fb273add56de843ab9b8ce73c428d8e620ffcf6"
+        },
+        {
+          "name": "f",
+          "descriptor": "()Z",
+          "method_sha256": "43fa9ff5f0fb541043a04cf4ab12b63fee392dd0b5138cbb691613bd00e78cb3"
+        },
+        {
+          "name": "g",
+          "descriptor": "()Z",
+          "method_sha256": "7e7dc17a26223bbdb8f3bb4ed66888b615402c8caa15c471ecaa212b885b4192"
+        },
+        {
+          "name": "h",
+          "descriptor": "()Z",
+          "method_sha256": "7bb4dcc4c4980969111b64e9e6b27aefd293a68790e0a5f18db8522c80e8bf7c"
+        },
+        {
+          "name": "a",
+          "descriptor": "(ZZZZ)Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;",
+          "method_sha256": "5b23e396f268b1701631313623e303d64f0447aab695d34af85896e27cd3d51c"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;ZZZZILjava/lang/Object;)Lme/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;",
+          "method_sha256": "e85d5548da3da6cf972593f6c4ca6f540d237ae8af34ec4e696b3bb8de908485"
+        },
+        {
+          "name": "<init>",
+          "descriptor": "(ZZZZ)V",
+          "method_sha256": "0701d224f810699ff4c085472e37187fb277dc43a26e0dd2e19fc3028b8da0d4"
+        },
+        {
+          "name": "<init>",
+          "descriptor": "(ZZZZILkotlin/jvm/internal/DefaultConstructorMarker;)V",
+          "method_sha256": "48e241da2abdab110625537b90ba64b5edacccbf357aeedb64dac190bea122b2"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2027-01-01T08:42:46+00:00",
+        "end_utc": "2027-01-01T08:42:46+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e05617eea35d4f2323f97774eb914e8b3feac9fddbdb9ba60f7d3dc028f3866b",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+      "methods": [
+        {
+          "name": "g",
+          "descriptor": "()F",
+          "method_sha256": "11ae0b05e6be1f7cf5ddfa41c9d6b1dd50a97108792e0a0ae4dc8b452d37f206"
+        },
+        {
+          "name": "i",
+          "descriptor": "()F",
+          "method_sha256": "9192410f5bdf9de0013b73a17b4f21f932cf7d576fa9441430a4d5a40f02cbe1"
+        },
+        {
+          "name": "a",
+          "descriptor": "(F)V",
+          "method_sha256": "90b1d3e3f0d86b4e4ffd92239f8fe9786399c3972b838867a16822ff23a13536"
+        },
+        {
+          "name": "j",
+          "descriptor": "()V",
+          "method_sha256": "96293fce1e56a86d47c63031a10d1ca5ed143ebf8c676888d822757dd8612c0d"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/events/impl/IIllIlllIIIIIllllIlllIIllIIIlIIllIIllIIlIllIIllIIIlIllIIlIIIIIlIIIIlIlIIIIIIlIlllIllI;)V",
+          "method_sha256": "21d6c04794f60ee791dd9221153d40e40f797d540065118c8db1b64e15421738"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;FF)Lme/octo/client/utils/player/lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI;",
+          "method_sha256": "4d1b6276024cafa79a44510e87d09ee074ea91cedfdba1312e12f4d62d645a2d"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI;FF)Lme/octo/client/utils/player/lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI;",
+          "method_sha256": "e3114406211bdecd5ac1ecc7982f1d45ff29b6dfd3d5568eed08a8309bfa3fb9"
+        },
+        {
+          "name": "b",
+          "descriptor": "(F)F",
+          "method_sha256": "9a7205cbbd40051254738752ddad85104e503740790d1c9b8c13d8129d204275"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI;)V",
+          "method_sha256": "b5905fb4881419dd809a46aecf955d9b2a34e6ebdebccdb1005ba172b4ba4722"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;)V",
+          "method_sha256": "872846715d07c09a1f7434c88221ea014076f6563352f925713d1f8feebb66a0"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Z)V",
+          "method_sha256": "1c78be2ff347262d347e431b9c00d3293275baa1957bba5dd4ab30a69e7b51f9"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;DDLme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;ZDILjava/lang/Object;)Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;",
+          "method_sha256": "107148ee63e8055cf224c3475d002733f4fe374fb5aaff2c5d123b9ef2f642c5"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;DDZLme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;ZDILjava/lang/Object;)Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;",
+          "method_sha256": "ec1f87d86ac20d5c1233911964183e388ee449f68ad1bd042e3cb915fca01e76"
+        },
+        {
+          "name": "a",
+          "descriptor": "(DDLme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;ZD)Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;",
+          "method_sha256": "fa3f429554f5ccf0249d66653d2cdcd81dc11d4eab670975a13a975cee58b39a"
+        },
+        {
+          "name": "a",
+          "descriptor": "(DDZLme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;ZD)Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;",
+          "method_sha256": "ad1f725912edef5c97c7632666c8d4da38c5e1f87d0cef6f591d6d340a6cb021"
+        },
+        {
+          "name": "c",
+          "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Lnet/minecraft/world/phys/Vec3;)Z",
+          "method_sha256": "631a18b07f9e67233b532cd4643123dc78723a35dd87e790e523d66f60f2a8bc"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Lnet/minecraft/world/phys/Vec3;Z)Lnet/minecraft/world/phys/Vec3;",
+          "method_sha256": "0de4fc97357fd7d669b8aa108f88858ab36635d0d32bc5002bd30b7f65b6a3c3"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;",
+          "method_sha256": "9da28310a102738f816d427014b1b5be85f98b0401bb9b2240376fd5f01724bc"
+        },
+        {
+          "name": "b",
+          "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Lnet/minecraft/world/phys/Vec3;)D",
+          "method_sha256": "7902943a1704112c9c9a67ffd1bf277961871276964480dfd839ffdd79689254"
+        },
+        {
+          "name": "l",
+          "descriptor": "()Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;",
+          "method_sha256": "13e0794589fec30681026ffa5f96b670613809396d0764789dfd0b6f074f23dd"
+        },
+        {
+          "name": "k",
+          "descriptor": "()Z",
+          "method_sha256": "e58525e1b38e3201d01e5a90d850cb07101a05dc01a62df22fbf8282875e4e03"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Z)V",
+          "method_sha256": "1d00678d08d00321b2e1f68f8b7139e4498cd7f6165aa16981597f9851ddebb2"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2027-01-01T08:43:55+00:00",
+        "end_utc": "2027-01-01T08:43:55+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "b0ca4dcc1b03974a4755236f0cea3a4919db392e25dcbc4210f3fe402e499a2d",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "()Lnet/minecraft/world/phys/Vec3;",
+          "method_sha256": "724175f368afccfaf4da20bac561209053fad111319cb8f8389cf03e040819bb"
+        },
+        {
+          "name": "b",
+          "descriptor": "()Lnet/minecraft/world/phys/Vec3;",
+          "method_sha256": "c065c06c70aa118054d7cbe863e96127d7479f038db1e6ca77a746f676c53e58"
+        },
+        {
+          "name": "c",
+          "descriptor": "()F",
+          "method_sha256": "ff33353c21fd64d0fec906ee8927933b7511c954e03eef3b708466f0bd5f4a37"
+        },
+        {
+          "name": "d",
+          "descriptor": "()F",
+          "method_sha256": "66d6701f433bbe8ec14af8cb8312172c68f7a734c368c9ecdefe749cc441acfd"
+        },
+        {
+          "name": "e",
+          "descriptor": "()Z",
+          "method_sha256": "d13b19a71e3ba72a7ab00196b64999e1563820396028720d38bc5b25f8c43954"
+        },
+        {
+          "name": "f",
+          "descriptor": "()Lnet/minecraft/world/phys/Vec3;",
+          "method_sha256": "6b9049225f10bf04fea3943a1757f82c828e1c741f4a34159d5f47278df2dd09"
+        },
+        {
+          "name": "g",
+          "descriptor": "()Lnet/minecraft/world/phys/Vec3;",
+          "method_sha256": "f20140db419e643aadc07f3e1b07653bf463c1771ff4ae04ec8874f7a3fa9e08"
+        },
+        {
+          "name": "h",
+          "descriptor": "()F",
+          "method_sha256": "3ded07382e11a3a86ba16d52d46f1c11d9401e08442fdf190ff98edcbc31f781"
+        },
+        {
+          "name": "i",
+          "descriptor": "()F",
+          "method_sha256": "5e5e56254c276c94d0b16b66c1d0c27708ea929d4ecb4170f106e2ef7dd4994f"
+        },
+        {
+          "name": "j",
+          "descriptor": "()Z",
+          "method_sha256": "778d01b257816b96be05e64295e3eeaa5b9d4a68d341be5a4328e01d0dc7f94c"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;FFZ)Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;",
+          "method_sha256": "1a8372bfe291788e5ef32cdd13c61ea2da3943a8862130265bd67eb50c14d320"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;FFZILjava/lang/Object;)Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;",
+          "method_sha256": "29a390b1649cab27e9c59d57ad973c315a4b67f29552930e5fb694bac767706f"
+        },
+        {
+          "name": "<init>",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;FFZ)V",
+          "method_sha256": "4381ebad21d3d8c5eebf4f80edca0777cb154eafe1b2d54fa1e2b8d85ac2db8a"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2027-01-01T08:44:30+00:00",
+        "end_utc": "2027-01-01T08:44:31+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "7de47be86c6474e6358da6b62e7e02f3fcb2ba8daa749ba86c14cbc056c99c21",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Z",
+          "method_sha256": "5742e3d538d54f6f911d72241f4f29d06a5711dead5f81d57f035e3ba986c37a"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2026-12-31T13:54:24+00:00",
+        "end_utc": "2026-12-31T13:54:25+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "1000fc403562d80011f9081861c71fad098a1d558f8f32a53cfd6a1a05687206",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+        ]
+      }
+    }
+  ],
+  "mappings": {
+    "types": 4,
+    "methods": 111,
+    "fields": 57,
+    "parameters": 50,
+    "parameter_methods": 21,
+    "tiny": "02c62eecf8b780794964cac66f7d872a834b75dab60f87859f67d5e05f20dad8",
+    "basis": "735fdb52fe0a7df9348c3ca8b52f7f425f4f0c47c0988ac0b374660e6462767d",
+    "mapper": "03b83d3c3944fc487ec5fea42e1da8696f127e681f0b5ce2ac2e23fe87936faa",
+    "selftest": "7a4876a0361544b91e7a7f99d2fe0ac988427a21e0a4c177e84f7283b054a824"
+  },
+  "preflight": {
+    "namedTrial-forward": {
+      "cwd": ".analysis/tmp-r2172-readable",
+      "start_utc": "2027-01-01T09:41:53+00:00",
+      "end_utc": "2027-01-01T09:42:07+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "135a67f4eb10f38614c913e9da3a0bc2fd7dba0cc7c28f7329d99ed352b022c9",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Xmx1152m",
+        "-Duser.language=en",
+        "-Dfile.encoding=UTF-8",
+        "$ROOT/polinex-src/tools/SourceNames.java",
+        "forward",
+        "$ROOT/.analysis/tmp-r2172-readable/namedTrial/packed.tiny",
+        "$ROOT/polinex-src/src/main/java",
+        "$ROOT/.analysis/tmp-r2172-readable/namedTrial/named",
+        "$ROOT/.analysis/q70/polinex-src/build/tmp/bindReadablePacked/map-7628259192421077616/classpath.txt",
+        "$ROOT/polinex-src/src/main/java"
+      ]
+    },
+    "namedTrial-reverse": {
+      "cwd": ".analysis/tmp-r2172-readable",
+      "start_utc": "2027-01-01T09:42:07+00:00",
+      "end_utc": "2027-01-01T09:42:21+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "c1abda8f96bfd15ffd7ac46dc6d7c8b3d52101847d04611a6a58365f5b495494",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Xmx1152m",
+        "-Duser.language=en",
+        "-Dfile.encoding=UTF-8",
+        "$ROOT/polinex-src/tools/SourceNames.java",
+        "reverse",
+        "$ROOT/.analysis/tmp-r2172-readable/namedTrial/packed.tiny",
+        "$ROOT/.analysis/tmp-r2172-readable/namedTrial/named",
+        "$ROOT/.analysis/tmp-r2172-readable/namedTrial/reverse",
+        "$ROOT/.analysis/q70/polinex-src/build/tmp/bindReadablePacked/map-7628259192421077616/classpath.txt",
+        "$ROOT/polinex-src/src/main/java"
+      ]
+    },
+    "note": "Combined the controller and simulator with the solver they actually consume. Resolved 1,178 identifiers in WalkController and 291 in MovementSimulator. The existing solver now calls the named simulation methods. Removed trailing spaces on one empty line in both copies of the simulator. The first public driver check ran while the internal build was still recording its archive hash. No public build had started. Rechecked once the hash was available."
+  },
+  "round_trip": {
+    "forward": {
+      "me/octo/client/utils/player/pathfinder/PackedPathfinder.java": {
+        "expected": "b7b8aa3e8656ca8762ea3e976fcfaaa83eca2acb0fbdd3e54e38d389558f2610",
+        "generated": "e9713ec656432b1410396a8e33c196704564347f56b777de17fca431628c6d21",
+        "byte_equal": false
+      },
+      "me/octo/client/utils/player/pathfinder/SupportAreaComparator.java": {
+        "expected": "cc3eda2698fa89bd1c091f3f664f5dab8e56cea1b01c7e85c3929be9845d5191",
+        "generated": "0f54dc36602e5c2ff45845a4b30bdff927653c864df6e198924b2e821db4152b",
+        "byte_equal": false
+      },
+      "me/octo/client/WalkController.java": {
+        "expected": "3db5ed80ae3886cf58bb2c5b77cb7f3db71ec9ac7d97c7a91a5724ae8e604c5b",
+        "generated": "707402387e9cc9cd0935994bee4a043629cdbef1b3b6aca148a8173cbf32e795",
+        "byte_equal": false
+      },
+      "me/octo/client/utils/player/pathfinder/MovementSimulator.java": {
+        "expected": "fe5983f6507c57b9b5aed498d4dc8ddb715999e9a6dc1c9d86964ecee9161d72",
+        "generated": "21782f7aeb77b34641edb73be73e696f8e20017742e839e87fd34f8e90f0d303",
+        "byte_equal": false
+      }
+    },
+    "reverse": {
+      "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.java": {
+        "expected": "9bebcc26fd3f64aaf07369b0970d0ec7cb8be295c22a22b9ff362c8962c8fbf4",
+        "generated": "8fb31338fb9261c7072221847c8d65c3dedfedd9220091a495c7bc51e4d9445b",
+        "byte_equal": false
+      },
+      "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.java": {
+        "expected": "a5af628314ac03737d981469b13d8a095c662a7762dc2db1a5d821a71132d57e",
+        "generated": "f3f3ae680bce41736a49708786d70c0d84bdc6028be5f528e90390f51d3f4b92",
+        "byte_equal": false
+      },
+      "me/octo/client/IIIIIllIIlIIlllIIllllllIllIlIlIllllllllIIIIlIlIIIIlIlIlIlIllIlIIIIIIlllIIIIllIlllIlll.java": {
+        "expected": "5a90d04421c76c931220b42b457787321f5ed7912b1815d3526c9760f32146ce",
+        "generated": "6c187da4db44ede39803a2e26f366394f1e3d331c3a5546d0b4589474d6b0342",
+        "byte_equal": false
+      },
+      "me/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.java": {
+        "expected": "768fe6d6505e25f66b5a1163cc1492f5df7163e40a3eb981ef1756fbe2703b61",
+        "generated": "9b4d4fbed4858773ddf705884a752cf4e94efeac850d0bf0264afbdb99897256",
+        "byte_equal": false
+      }
+    }
+  },
+  "verified": [
+    "PASS source names, overloaded methods, wide slots, lambda capture, round trip and 8 invalid tables",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/GridPathfinder.java",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/PackedPathfinder.java",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/SupportAreaComparator.java",
+    "Verified both source mappings for me/octo/client/WalkController.java",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/MovementSimulator.java",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/NativeRoutePlanner.java",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/FootprintAreaComparator.java",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/MovementKeys.java",
+    "Verified both source mappings for me/octo/client/utils/player/pathfinder/RoutePostProcessor.java"
+  ],
+  "expected": "Forward names must bind to the right typed receiver and overload. Verify nine editable files in both directions. Build the default, Packed only and all groups. Change base vertical jump velocity only in the isolated readable source and require a changed simulator class and a failing physics check. Restore and require the same distribution bytes.",
+  "mutation": {
+    "changes": {
+      "source": "polinex-src/readable/me/octo/client/utils/player/pathfinder/MovementSimulator.java",
+      "at": "2027-01-01T09:50:44+00:00",
+      "before": "fe5983f6507c57b9b5aed498d4dc8ddb715999e9a6dc1c9d86964ecee9161d72",
+      "modified": "fd2316185ff86c4aaf607d8b99dbff8ed65b854a488f93c3f2668656b46ce88f",
+      "original": "0.42 + amplifier * 0.1",
+      "trial": "0.35 + amplifier * 0.1",
+      "build_exit": 1,
+      "modified_jar": "7c494e3a2001590668a78eb5f61da2105e0e779629d8d8d05414e34d04e1d7b5",
+      "changed_entries": {
+        "me/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.class": [
+          "e021a2f5831cb30a43598819832b1564328373d3ced71e454a911d8ec15e4b33",
+          "b0e7b0b9608fe55ff57d116d9fdf65654efa29ad293393ed988779ffc113dc45"
+        ]
+      },
+      "after": "fe5983f6507c57b9b5aed498d4dc8ddb715999e9a6dc1c9d86964ecee9161d72",
+      "restored_at": "2027-01-01T09:52:06+00:00"
+    },
+    "build": {
+      "cwd": ".analysis/q72/polinex-src",
+      "start_utc": "2027-01-01T09:50:45+00:00",
+      "end_utc": "2027-01-01T09:52:05+00:00",
+      "exit": 1,
+      "expected_exit": 1,
+      "log_sha256": "d6d4fc2c5733c6697ecf8ef041968e9c9a0a4aa01c530718cd68edf80e42c564",
+      "jar_sha256": null,
+      "before": {
+        "sha256": "5168503b9ce42c956c6f8c49bbea8e1cf0f33d92c72112133b9680e9130693b3",
+        "count": 1540
+      },
+      "after": {
+        "sha256": "5168503b9ce42c956c6f8c49bbea8e1cf0f33d92c72112133b9680e9130693b3",
+        "count": 1540
+      },
+      "command": [
+        "$ROOT/.analysis/q72/polinex-src/gradlew.bat",
+        "-I",
+        "gradle/source.init.gradle",
+        "-PreadablePacked",
+        "routeRegression",
+        "--no-build-cache",
+        "--offline",
+        "--max-workers=2",
+        "--no-daemon",
+        "--console=plain",
+        "-Dorg.gradle.jvmargs=-Xmx1216m"
+      ]
+    },
+    "excerpts": [
+      "Exception in thread \"main\" [17:52:05] [main/INFO]: [STDERR]: java.lang.AssertionError: Result[frames=[Frame[value=Motion[position=(2.135403117966298E-8, 64.55, 0.1414213562373095), velocity=(2.135403117966298E-8, 0.55, 0.1414213562373095), yaw=0.0, pitch=15.0, grounded=true], rise=0.0, blocked=false]], events=[j, client, client, width, height, k, AA",
+      "[17:52:05] [main/INFO]: [STDERR]: \tat StepPhysicsProbe$Matrix.controls(StepPhysicsProbe.java:314)",
+      "BUILD FAILED in 1m 19s"
+    ],
+    "paired": {
+      "report_sha256": "414ce37771d3fced2185fcf886081b6025b0c3e54591911815332572ac0d5237",
+      "binary_sha256": "7c494e3a2001590668a78eb5f61da2105e0e779629d8d8d05414e34d04e1d7b5",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "StepPhysicsProbe.java": "9f92c835310c7041620b9a93a8c9ef60cc9227f397f731add2d14070a09b7ea6",
+        "WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2172-readable/mutated-physics",
+        "start_utc": "2027-01-01T09:52:57+00:00",
+        "end_utc": "2027-01-01T09:52:58+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "f2ea3dd5247144681ad231f953a08e84f7a54341686ff33ff1045ab5e494d0bd",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2172-readable/mutated-physics/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2172-readable/mutated-physics",
+        "start_utc": "2027-01-01T09:52:58+00:00",
+        "end_utc": "2027-01-01T09:53:00+00:00",
+        "exit": 1,
+        "expected_exit": 1,
+        "log_sha256": "849bf79a568b61168109788060ad7742fcd217058f04a28d81b2c9f796c7c94d",
+        "argfile_sha256": "f89f32b593553f800fb22a475e443948532b37023b705d7002bc2f6453861c0d",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2172-readable/mutated-physics/java.args"
+        ]
+      },
+      "observations": [
+        "jump#4 expected=Frame[value=Motion[position=(2.135403117966298E-8, 64.62, 0.1414213562373095), velocity=(2.135403117966298E-8, 0.62, 0.1414213562373095), yaw=0.0, pitch=15.0, grounded=true], rise=0.0, blocked=false] probes=4 ok actual=Frame[value=Motion[position=(2.135403117966298E-8, 64.55, 0.1414213562373095), velocity=(2.135403117966298E-8, 0.55, 0.1414213562373095), yaw=0.0, pitch=15.0, grounded=true], rise=0.0, blocked=false] probes=4 ok",
+        "Trace[cases=5064, steps=13122, contacts=59800, blocked=2430, rises=453, jumps=949, grounded=8354, nullResults=134, injected=148, invalid=9, differences=937, stateDifferences=909, sha256=89241236d9381ab377a5ecad361c6e73eb991d13343a54e46cc0a1c3061d3de4]",
+        "Exception in thread \"main\" java.lang.AssertionError: Trace[cases=5064, steps=13122, contacts=59800, blocked=2430, rises=453, jumps=949, grounded=8354, nullResults=134, injected=148, invalid=9, differences=937, stateDifferences=909, sha256=89241236d9381ab377a5ecad361c6e73eb991d13343a54e46cc0a1c3061d3de4]"
+      ]
+    }
+  },
+  "actual": "The isolated edit changed only the movement simulator class. With amplifier 2, observed vertical velocity was 0.55 instead of 0.62. The first control in the packaged physics test failed before the aggregate hash assertion the driver expected. The source had already been restored in finally. Confirmed the specific failure and measured the isolated archive against the original. Of 5,064 cases, 937 differed including 909 changed states. Restoring the edit reproduced the preceding archive bytes in the full three-group build.",
+  "acceptance": {
+    "source_edited": true,
+    "algorithm_change": false,
+    "production_probe": false,
+    "editable": true,
+    "build": true,
+    "reversible": true,
+    "client": null,
+    "normal_user": null,
+    "server": null,
+    "screenshots": null,
+    "limitations": "Only selected names are translated. These are inferred names. Other fields, methods and local variables remain opaque. Uses cached Maven dependencies. The edit test concerns vertical velocity, not an in-game jump height measurement."
+  }
+}

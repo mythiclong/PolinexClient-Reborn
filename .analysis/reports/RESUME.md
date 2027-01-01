@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `d502824` 加工作树，公开父提交 `72f5c99`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/walk-dispatch-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `96f04a6` 加工作树，公开父提交 `abc668a`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/walk-names-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-给 WALK 控制器、运动模拟器和两种状态对象接入可读源码双向映射，核对公开构建、修改生效和还原。
+恢复 WALK 路线绘制的条件、采样和状态清理，核对从控制点插值、齐次裁剪到线段顶点的实际调用。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/walk-dispatch-20270101.json)串联 WALK 方向评分、侧移、碰撞预测及跳跃。6,636 个受控场景中原有 51 处差异降至零，含 9 处最终按键状态。均在备用分支，未测实机输入。698 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/walk-names-20270101.json)WALK 控制器和运动模拟器已接入可读构建。隔离副本修改起跳速度使 937 个场景出现差异，只有模拟器类发生变化。还原后默认、Packed 和全部三组的发布包逐字节一致。698 项内部检查通过，公开版的三种构建方式均已通过。
 - [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
@@ -22,5 +22,5 @@
 
 ## 已知缺陷与后续
 
-- Glacite 同批多个落脚点无效时，按原下标依次删除可能越界。原包与重建版均复现，未改写原算法。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
+- WALK 渲染入口缺失原始状态读取，备用分支的处理不同。Glacite 同批多个落脚点无效时，按原下标依次删除可能越界。原包与重建版均复现，未改写原算法。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
 - [native 清单](../evidence/restore/native-status.tsv)仍有 31 个原生声明和 28 个未匹配签名，其中 26 个为旧注册入口。正常宏入口、实体寻路、ClickGUI 配置、Route Editor、Powder、Commission、加载屏、航点、原版整机对照和授权服务器登录交互断开重连均待验收。
