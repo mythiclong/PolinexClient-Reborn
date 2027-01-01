@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `f7dd75a` 加工作树，公开父提交 `ecadc62`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/walk-progress-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `f8045a9` 加工作树，公开父提交 `651c260`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/packed-smoothing-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-还原主求解器回溯后的步型分类和直行平滑。用原版移动模拟对比步行、跳跃、传送的边界以及支撑块和遮挡判定。
+整理主求解器的 ETHERWARP 连接分支。对照分段步行采样、从远到近的候选顺序、视线被挡后改用后续位置和末节点处理。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/walk-progress-20270101.json)WALK 直达缓存、跨帧重算与八节点跳点的 4,711 次受控对照一致。此前常规模式有 311 项返回值不同。原包以最后一次模拟为起点计时，恰好 100 毫秒时复用，101 毫秒时重算。701 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/packed-smoothing-20270101.json)主求解器回溯后的分类与直行平滑共 2,082 个场景一致。修复 NaN 高差的 28 处步型结果偏差。688 个场景使用两边各自的运动模拟器，余下用受控输入检查步型及第 201 次尝试等边界。702 项内部检查通过，两种公开版源码入口产物一致。
 - [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
@@ -22,5 +22,5 @@
 
 ## 已知缺陷与后续
 
-- 主求解器在高度差为 NaN 时的步型分类和原包不同，尚未确认真实地形是否会触发。Glacite 同批多个落脚点无效时，按原下标依次删除可能越界。原包与重建版均复现，未改写原算法。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
+- Glacite 同批多个落脚点无效时，按原下标依次删除可能越界。原包与重建版均复现，未改写原算法。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
 - [native 清单](../evidence/restore/native-status.tsv)仍有 31 个原生声明和 28 个未匹配签名，其中 26 个为旧注册入口。正常宏入口、实体寻路、ClickGUI 配置、Route Editor、Powder、Commission、加载屏、航点、原版整机对照和授权服务器登录交互断开重连均待验收。

@@ -1,0 +1,2831 @@
+{
+  "id": "R2176",
+  "generated_from": {
+    "private_head": "f8045a970089f002e66f201dcb3d98ffebbb67d7",
+    "public_parent": "651c2609c3c2ee06f30ab4f01bae59f1b32affc0",
+    "recorded_by": "git log --diff-filter=A -- .analysis/evidence/restore/routes/packed-smoothing-20270101.json"
+  },
+  "oracle_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+  "procedure": "Absolute executable and workspace prefixes use $JDK, $GIT, $PYTHON and $ROOT. Hashes identify the original logs and command-line argument files. Both repositories share the same tested build inputs.",
+  "integration": {
+    "integration_sha256": "da055d18410df76b7fcddc293eeb792cf632e1ff72a901e60c8413bcf3d2ec7d",
+    "started": "2027-01-01T10:38:58+00:00",
+    "head": "f8045a970089f002e66f201dcb3d98ffebbb67d7",
+    "edits": {
+      "polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.java": {
+        "before": "9bebcc26fd3f64aaf07369b0970d0ec7cb8be295c22a22b9ff362c8962c8fbf4",
+        "after": "b7df2f253fd659aab93152f20f6d5594ff8ba5569230378e42791de2bb2fee2a"
+      }
+    },
+    "probes": {
+      "ore/PackedSmoothingProbe.java": "4d3399bebf473b2c8cc018bf142fb4ffa29869280ade42997936b3fdace8e184"
+    },
+    "completed": "2027-01-01T10:38:58+00:00",
+    "preview": {
+      "cwd": ".",
+      "start_utc": "2027-01-01T10:38:58+00:00",
+      "end_utc": "2027-01-01T10:38:58+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "f168f35acb4bdec6984acc2f87a57648557b064ae7e9f08e395c0d824768ef11",
+      "command": [
+        "$PYTHON/python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        ".analysis/integrate_candidates.py",
+        "r2176-integrated",
+        ".analysis/tmp-r2176-smooth/plan.json"
+      ]
+    },
+    "install": {
+      "cwd": ".",
+      "start_utc": "2027-01-01T10:38:58+00:00",
+      "end_utc": "2027-01-01T10:38:58+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "d35b8ef3829b9bf18cb0bed42852e68315a7e192c0bea623c68724075589937c",
+      "command": [
+        "$PYTHON/python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        ".analysis/integrate_candidates.py",
+        "r2176-integrated",
+        ".analysis/tmp-r2176-smooth/plan.json",
+        "--apply"
+      ]
+    },
+    "test_inputs": {
+      "after": {
+        ".analysis/verify_suite.py": "389a43ed5454c72ce868d6b22121ad37204bbd8a6da711373ad8a71e7a2cf2dc",
+        "polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java": "d40b2c3fa7d8258d367ac410885d97f0d882e91f1a6138bcdfd1f054f59c17b6",
+        "polinex-src/gradle/from-source.gradle": "367d84766fdb0e2a68a78102e1fec320e7a7f43bdf33bb12a1cff4e06c16a130",
+        "polinex-src/tools/tests/RouteRegression.java": "7d3a8e20000299092d8086ec4c355195a01e11c9060a4c9db730d29af0937c62"
+      },
+      "before": {
+        "polinex-src/tools/tests/RouteRegression.java": "4d3fcab340f99105da6eda43a3ac1f47e407b1b5f712e8519c54ed3e9a471c4b",
+        "polinex-src/gradle/from-source.gradle": "d753af77305cbc6035936a1e31976ecf207035741a7834e349364b1a4088aa49",
+        ".analysis/verify_suite.py": "592d0f3a13465e31a555e71c4e6f9eb331086a28586c3ff797fdee3a60a66a5d",
+        "polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java": "b7b8aa3e8656ca8762ea3e976fcfaaa83eca2acb0fbdd3e54e38d389558f2610"
+      }
+    }
+  },
+  "build": {
+    "gate_sha256": "62c8404c995251e01c2f0720bbdba9c92e19bee6a6c34948b9160d5c80cf6751",
+    "baseline": {
+      "head": "f8045a970089f002e66f201dcb3d98ffebbb67d7",
+      "source_files": 1524,
+      "java_files": 1398,
+      "source_sha256": "95147bbecedee2ccc136f38139b20566359dc94d87ca9850c13630945b57338e",
+      "classpath_sha256": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+      "original_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+      "modified_sources": {
+        "polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.java": "b7df2f253fd659aab93152f20f6d5594ff8ba5569230378e42791de2bb2fee2a"
+      }
+    },
+    "javac": {
+      "cwd": ".",
+      "start_utc": "2027-01-01T10:39:05+00:00",
+      "end_utc": "2027-01-01T10:39:24+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "4e1f2801e2559cf92e583e9b998c833ec7f43eaf0035665997a8eeb20e17753a",
+      "env": {
+        "FASTJAVAC_TAG": "r2176-smooth-gate"
+      },
+      "errors": 0,
+      "source_count": 1398,
+      "compiler_log_sha256": "6ab6168cf890b3c289fae185516799e4f4834bcb61eb243d6f4f3f5ba6e159ce",
+      "command": [
+        "$GIT/bin/bash.EXE",
+        ".analysis/fastjavac.sh"
+      ]
+    },
+    "gradle": {
+      "cwd": "polinex-src",
+      "start_utc": "2027-01-01T10:39:25+00:00",
+      "end_utc": "2027-01-01T10:40:02+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "9afd6f3b0a37f5ab298859cf7c7000e769f021b3f71ef2e3260b26071235415b",
+      "jar_sha256": "c787ccff1a2f9f73ca651a1958aa711bebfdbe61b9bb5ca593efe89a396b3613",
+      "excerpts": [
+        "> Task :compileJava",
+        "> Task :test NO-SOURCE",
+        "> Task :jar",
+        "BUILD SUCCESSFUL in 37s"
+      ],
+      "command": [
+        "$ROOT/polinex-src/gradlew.bat",
+        "build",
+        "--offline",
+        "--console=plain",
+        "--max-workers=2",
+        "-Dorg.gradle.jvmargs=-Xmx1100m"
+      ]
+    },
+    "classes": {
+      "pass": true,
+      "jar": {
+        "classes": 2599,
+        "sha256": "b9bf663465bc1e50be1306cb93e611a641469d083a6a87e3a717631477626b92"
+      },
+      "gradle": {
+        "classes": 2599,
+        "sha256": "b9bf663465bc1e50be1306cb93e611a641469d083a6a87e3a717631477626b92"
+      },
+      "javac": {
+        "classes": 2599,
+        "sha256": "b9bf663465bc1e50be1306cb93e611a641469d083a6a87e3a717631477626b92"
+      },
+      "differences": 0
+    },
+    "driver": {
+      "cwd": ".",
+      "start_utc": "2027-01-01T10:39:03+00:00",
+      "end_utc": "2027-01-01T10:45:39+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "bc600e0a4474e86a5c0ac375a3f148ff0b38f761341f7c87d8bdb332e7082349",
+      "command": [
+        "$PYTHON/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        ".analysis/verify_suite.py",
+        "r2176-smooth-gate",
+        "--jobs",
+        "3",
+        "--require-overlap",
+        "3",
+        "--cache-probes"
+      ]
+    },
+    "suite": {
+      "start": "2027-01-01T10:40:12+00:00",
+      "end": "2027-01-01T10:45:39+00:00",
+      "workers": 3,
+      "stable_inputs": true,
+      "script_sha256": "389a43ed5454c72ce868d6b22121ad37204bbd8a6da711373ad8a71e7a2cf2dc",
+      "pass": true,
+      "failures": [],
+      "count": 702,
+      "sha256": "af2ceaccfb773e822b3dffe7a73cb7dd225f9db3f83911b542a249a0963799a2"
+    }
+  },
+  "distribution": {
+    "cwd": ".analysis/q76/polinex-src",
+    "start_utc": "2027-01-01T10:40:23+00:00",
+    "end_utc": "2027-01-01T10:42:42+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "892c4443ab7790a17dc50bb6ea293cbc01cd00d435748ff85c13289410599ae2",
+    "jar_sha256": "c3ccd793509eb4791bb7c42e128eff86733aeb3a77bd9a68682c5f45075232d3",
+    "before": {
+      "sha256": "e7ab6c8316cc6db665b99b8943a8721dd77d04e050734cb63e97eff0199f9fec",
+      "count": 1544
+    },
+    "after": {
+      "sha256": "e7ab6c8316cc6db665b99b8943a8721dd77d04e050734cb63e97eff0199f9fec",
+      "count": 1544
+    },
+    "command": [
+      "$ROOT/.analysis/q76/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "build",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "CommissionRoute cases=14827 sha256=3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a",
+      "Strafe cases=20470 sha256=55771c465ac9b3491f476fa4d0cadb81fb7d601a5ba8d2e7364e12e360fcc728",
+      "RotationRead cases=7681 sha256=298f6faf74c7d8fd13dca291a0eb5c65efc7a5cabdf35e1807d858535caba1e2",
+      "PowderRoute cases=4672 sha256=6120ff8048557b12f856034180c6431297564dc55746fadde5c2219167435209",
+      "PowderChoice cases=402 sha256=d819bec3bbdeaa550cf0b7e0cfc682a0ecdf568d736ad65e74e19b700d235eed",
+      "CommissionPick cases=9316 sha256=141b4979b57f11b6eebbde1c9854d9bb202561ef1d78d9167d2ccc98f1c427fe",
+      "CommissionOre cases=1725 sha256=8d7e3ddb9145efaf697e3a9bc4a66d92aa16e76f67d0da97518ecfc15d135c7c",
+      "MiningFeedback cases=10880 sha256=2a423f0829550baf70c9aa8942da53f26c0cf9004773acedd73736ca22963ed6",
+      "CommissionCompletion cases=4246 sha256=b6390998442b04c9f7fb8d71a66cedb9b14d3fd7c1e8a701726d992089071d89",
+      "GhostMovement cases=9184 sha256=e97c821f98956a435ca3bd7a6bb8c7a3d391b6f341dc8d733b41e606d166ad59",
+      "GhostSteering cases=8311 sha256=fb22ba46923c0579fe8b382d529740f0dbae08c2f2b73d3bf9f5db10df638371",
+      "MacroStuck cases=983 sha256=e01e7a9c5de9163cf41eafb57416a7d1f525085f8e123b046c54f7fc844af514",
+      "GlaciteArea cases=3342 sha256=ebf8090ccf5ebf36a55ee28101715fa3c7eec6b0d6255b0df0d441954086a08d",
+      "GlaciteVein cases=4599 sha256=e8be34ffc0e85296f4a867038c472b8d723c87147d753082a694e94c49c7234d",
+      "WalkDirection cases=5194 sha256=9cc969ebcba7713c90c2377564a00d9e0861b516de8d5d5c4ad2dc0dfc6b6538",
+      "StepPhysics cases=5064 sha256=89241236d9381ab377a5ecad361c6e73eb991d13343a54e46cc0a1c3061d3de4",
+      "WalkForecast cases=8714 sha256=366912ff09d5cac38a9ca5e46ae4a804a14871ca67e9538d89ae458764bd191c",
+      "WalkSegments cases=5689 sha256=8ae7d86a4f6c02df01acb5e9b0692759330423530800319d0f694ee0f159f2f2",
+      "WalkDispatch cases=6636 sha256=4cebc206223e1746651a4b963d161479964968baf15730e335a3615beb9eab79",
+      "WalkOverlay cases=4097 sha256=f9d653ef06ad9dd2eb7546151fa9ee669883f86672b1ccce8ab685528dee5278",
+      "WalkApproach cases=68802 sha256=f8aeac2fe0496a8ce7341b0fd66bba2c6d015d2977549763b89781d9ca410efe",
+      "WalkProgress cases=4711 sha256=eb0a7ba47f09bb9c271e8bba8193663dcdf93633bfb530d324309524d2f95344",
+      "PackedSmoothing cases=2082 sha256=0f476dac59c696037578e49d85dedff1f19b27ec0ea57206d79d25486d9ad80e",
+      "PASS runtime artifacts=15 commands=12 invocations=92 MiniMessage=true provider=true httpConstructor=true",
+      "BUILD SUCCESSFUL in 2m 18s"
+    ]
+  },
+  "jar": {
+    "classes": 2599,
+    "equal_main_class_entries": true,
+    "different": [],
+    "jar": "c3ccd793509eb4791bb7c42e128eff86733aeb3a77bd9a68682c5f45075232d3",
+    "vendor": "07979d856121f9cd1d5cf0626f2f60510693fa63b82296830bbcc4f8643cad07",
+    "jnic_payload": false
+  },
+  "staging": {
+    "inputs": 1544,
+    "entries_sha256": "6bd73c4f8c2baefb51755a68de8e16531176438a0aeeadf48c8ac01ccf1887b8",
+    "files": {
+      "polinex-src/readable/me/octo/client/utils/player/pathfinder/PackedPathfinder.java": "d40b2c3fa7d8258d367ac410885d97f0d882e91f1a6138bcdfd1f054f59c17b6",
+      "polinex-src/gradle/from-source.gradle": "367d84766fdb0e2a68a78102e1fec320e7a7f43bdf33bb12a1cff4e06c16a130",
+      "polinex-src/tools/tests/RouteRegression.java": "7d3a8e20000299092d8086ec4c355195a01e11c9060a4c9db730d29af0937c62",
+      ".analysis/evidence/restore/ore/PackedSmoothingProbe.java": "4d3399bebf473b2c8cc018bf142fb4ffa29869280ade42997936b3fdace8e184",
+      "polinex-src/src/main/java/me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.java": "b7df2f253fd659aab93152f20f6d5594ff8ba5569230378e42791de2bb2fee2a"
+    }
+  },
+  "invocation_index": {
+    "cwd": ".",
+    "start_utc": "2027-01-01T10:40:17+00:00",
+    "end_utc": "2027-01-01T10:40:22+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "29b2ef9038ddfb6baecf0667256a6ed65068be78801b79704175c19d63359bce",
+    "command": [
+      "$JDK/bin/java.exe",
+      "-Dstdout.encoding=UTF-8",
+      "-Xmx352m",
+      "$ROOT/polinex-src/tools/RecoveryIndex.java",
+      "$ROOT/polinex-src/build/libs/polinex-1.0.0.jar",
+      "$ROOT/.analysis/tmp-r2176-sync/index"
+    ]
+  },
+  "readable_grid_packed_routes": {
+    "cwd": ".analysis/q76/polinex-src",
+    "start_utc": "2027-01-01T10:42:45+00:00",
+    "end_utc": "2027-01-01T10:46:51+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log_sha256": "c917a254bfb5af1f42d47b17c7124656b9ae6ed111f90b331ccf0736fe424bb0",
+    "jar_sha256": "c3ccd793509eb4791bb7c42e128eff86733aeb3a77bd9a68682c5f45075232d3",
+    "before": {
+      "sha256": "e7ab6c8316cc6db665b99b8943a8721dd77d04e050734cb63e97eff0199f9fec",
+      "count": 1544
+    },
+    "after": {
+      "sha256": "e7ab6c8316cc6db665b99b8943a8721dd77d04e050734cb63e97eff0199f9fec",
+      "count": 1544
+    },
+    "command": [
+      "$ROOT/.analysis/q76/polinex-src/gradlew.bat",
+      "-I",
+      "gradle/source.init.gradle",
+      "-PreadableGrid",
+      "-PreadablePacked",
+      "-PreadableRoutes",
+      "verifyReadableSources",
+      "build",
+      "--rerun-tasks",
+      "--no-build-cache",
+      "--offline",
+      "--max-workers=2",
+      "--no-daemon",
+      "--console=plain",
+      "-Dorg.gradle.jvmargs=-Xmx1216m"
+    ],
+    "checks": [
+      "PASS source names, overloaded methods, wide slots, lambda capture, round trip and 8 invalid tables",
+      "Grid results cases=603 paths=297 unreachable=87 effects=166731 sha256=d3c47162a36e43b10035ef5d3f5cc350ab474723d2dd8e9baeb239e9885dd44f",
+      "PASS managed route initialization classes=21 routes=4",
+      "PASS occlusion provider, cache reads/writes, repeated queries and resets",
+      "RouteBounds cases=490 sha256=b0d573ca5968f8fb48af7121f8696cbfb42bb455f8c10aa4d61b667838350a9f",
+      "MinerRoute cases=792 sha256=a256e39ef1527106b78102c2188d90d87a783543c7201666d1d2338e3a987507",
+      "WalkArrival cases=11966 sha256=04be1a522a2041fecd402444540283121d47e7eded4cacfaeacade3821aed2c8",
+      "Lookahead cases=11366 sha256=127507ec6a232faa671384e5942367777920fb75505e85b292de7031f102876e",
+      "WalkTick cases=13511 sha256=54d2120b4668a9281fa63b10da1deee1b988771fb22d79944879f96ae2618cca",
+      "SnowRoute cases=2213 sha256=4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c",
+      "NeighborScore cases=17421 sha256=d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47",
+      "Traceback cases=319 sha256=43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3",
+      "PrimarySearch cases=1325 sha256=7454d27b76a00e8ec713d75430dc4a9afd45f6ca6265cf869840b120eb4d5a70",
+      "PowderRegion cases=19928 sha256=31cf63c892ebd8ff781b5e6ffba4a92f4889ae743304ab39b733c8b6832bba38",
+      "GlaciteDispatch cases=17745 sha256=3adfbc973f53cf19305f0a99c1a425ec452ea3a19775089b605528957055e961",
+      "Reachability cases=3697 sha256=d50566c87955a742af1ca6213e70aca4cad497279fb9c628c02a35ed5f421756",
+      "RouteMessages cases=2196 sha256=54716b998125e2d30eaa01fbdfb9094606dc3c580c3acd31adb85f6243c54829",
+      "WalkTarget cases=14772 sha256=5c1992f88e453b9d570f79364436629286564f0a9a989af77efaf2db4df8c964",
+      "Repath cases=7780 sha256=7045af332e81db47138198107c996140a2da3c84ebe26a938ed2e75e7aaef6a9",
+      "GhostPrefetch cases=12136 sha256=54a6f6a07247037079b943e8006fbda59f21afc13987f81499738ac1b253d853",
+      "GhostTarget cases=18302 sha256=3d23c523bf164a77377fa97242da5afcdfd328bdc7373b0120e344368503cd4f",
+      "DwarvenDispatch cases=20286 sha256=bb994dbd25eaecc857cee89d0945dfd8a8a3efd36c528fa81ae9d4e4d5ef71bf",
+      "CommissionRoute cases=14827 sha256=3914eaf422aeab35368e42395ac19a3ac445c42fa8844528519c2c814b88758a",
+      "Strafe cases=20470 sha256=55771c465ac9b3491f476fa4d0cadb81fb7d601a5ba8d2e7364e12e360fcc728",
+      "RotationRead cases=7681 sha256=298f6faf74c7d8fd13dca291a0eb5c65efc7a5cabdf35e1807d858535caba1e2",
+      "PowderRoute cases=4672 sha256=6120ff8048557b12f856034180c6431297564dc55746fadde5c2219167435209",
+      "PowderChoice cases=402 sha256=d819bec3bbdeaa550cf0b7e0cfc682a0ecdf568d736ad65e74e19b700d235eed",
+      "CommissionPick cases=9316 sha256=141b4979b57f11b6eebbde1c9854d9bb202561ef1d78d9167d2ccc98f1c427fe",
+      "CommissionOre cases=1725 sha256=8d7e3ddb9145efaf697e3a9bc4a66d92aa16e76f67d0da97518ecfc15d135c7c",
+      "MiningFeedback cases=10880 sha256=2a423f0829550baf70c9aa8942da53f26c0cf9004773acedd73736ca22963ed6",
+      "CommissionCompletion cases=4246 sha256=b6390998442b04c9f7fb8d71a66cedb9b14d3fd7c1e8a701726d992089071d89",
+      "GhostMovement cases=9184 sha256=e97c821f98956a435ca3bd7a6bb8c7a3d391b6f341dc8d733b41e606d166ad59",
+      "GhostSteering cases=8311 sha256=fb22ba46923c0579fe8b382d529740f0dbae08c2f2b73d3bf9f5db10df638371",
+      "MacroStuck cases=983 sha256=e01e7a9c5de9163cf41eafb57416a7d1f525085f8e123b046c54f7fc844af514",
+      "GlaciteArea cases=3342 sha256=ebf8090ccf5ebf36a55ee28101715fa3c7eec6b0d6255b0df0d441954086a08d",
+      "GlaciteVein cases=4599 sha256=e8be34ffc0e85296f4a867038c472b8d723c87147d753082a694e94c49c7234d",
+      "WalkDirection cases=5194 sha256=9cc969ebcba7713c90c2377564a00d9e0861b516de8d5d5c4ad2dc0dfc6b6538",
+      "StepPhysics cases=5064 sha256=89241236d9381ab377a5ecad361c6e73eb991d13343a54e46cc0a1c3061d3de4",
+      "WalkForecast cases=8714 sha256=366912ff09d5cac38a9ca5e46ae4a804a14871ca67e9538d89ae458764bd191c",
+      "WalkSegments cases=5689 sha256=8ae7d86a4f6c02df01acb5e9b0692759330423530800319d0f694ee0f159f2f2",
+      "WalkDispatch cases=6636 sha256=4cebc206223e1746651a4b963d161479964968baf15730e335a3615beb9eab79",
+      "WalkOverlay cases=4097 sha256=f9d653ef06ad9dd2eb7546151fa9ee669883f86672b1ccce8ab685528dee5278",
+      "WalkApproach cases=68802 sha256=f8aeac2fe0496a8ce7341b0fd66bba2c6d015d2977549763b89781d9ca410efe",
+      "WalkProgress cases=4711 sha256=eb0a7ba47f09bb9c271e8bba8193663dcdf93633bfb530d324309524d2f95344",
+      "PackedSmoothing cases=2082 sha256=0f476dac59c696037578e49d85dedff1f19b27ec0ea57206d79d25486d9ad80e",
+      "PASS runtime artifacts=15 commands=12 invocations=92 MiniMessage=true provider=true httpConstructor=true",
+      "BUILD SUCCESSFUL in 4m 5s"
+    ]
+  },
+  "originals": [
+    {
+      "owner": "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+      "methods": [
+        {
+          "name": "b",
+          "descriptor": "(Ljava/util/List;)Ljava/util/List;",
+          "method_sha256": "c9a2b0a0a246ec8f8537abfd18377009bf3026e8c6011f31ef7e238c204dd23e"
+        },
+        {
+          "name": "c",
+          "descriptor": "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;)Lnet/minecraft/world/phys/Vec3;",
+          "method_sha256": "5e6911daafa100e159fc650d64a266d987c0b459d4ca43565821a3b4fae67acb"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Z",
+          "method_sha256": "5742e3d538d54f6f911d72241f4f29d06a5711dead5f81d57f035e3ba986c37a"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2027-01-01T10:27:39+00:00",
+        "end_utc": "2027-01-01T10:27:40+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "1000fc403562d80011f9081861c71fad098a1d558f8f32a53cfd6a1a05687206",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;D)Z",
+          "method_sha256": "e10d9f4172ab74af6b75adb62f9270b8e32c453784755d4916b2181d28d31f87"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lkotlin/NoWhenBranchMatchedException;)Lkotlin/NoWhenBranchMatchedException;",
+          "method_sha256": "0fbb3e4974cd995de78f2b8771b3aa8a5a7da7f83ad9c2a5ab605bf0b920ab32"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2027-01-01T10:33:00+00:00",
+        "end_utc": "2027-01-01T10:33:01+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "d35ec9c87bb91014b1035fc5473273b0d5aa79449bfb4c93dd7c4be5115647ea",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "(III)J",
+          "method_sha256": "e73729fafaaead5d19b059048e06445494ce574f6cb04c2068f6777d65f2ca16"
+        },
+        {
+          "name": "b",
+          "descriptor": "(J)I",
+          "method_sha256": "48352b11ddd3eb8bb7e63c2e94331ddc358a53dca51e2cb5105ff53c96df1c6c"
+        },
+        {
+          "name": "c",
+          "descriptor": "(J)I",
+          "method_sha256": "990365766a2ac1c5f11408e8db7752992195351fc74b3a4f7f98199416ff0521"
+        },
+        {
+          "name": "d",
+          "descriptor": "(J)I",
+          "method_sha256": "e5370a7f1b98065e6d5df493d45fcf24d4c6a647f04638c113b80b8978ea8124"
+        },
+        {
+          "name": "b",
+          "descriptor": "(JJ)J",
+          "method_sha256": "060c6a1dc237247c04e80f46425c71cc9dcee8d43ce30e2e6b89810e77269109"
+        },
+        {
+          "name": "a",
+          "descriptor": "(JIII)J",
+          "method_sha256": "eee88c7e6a2234222c3b887cba1377c347206e9cdfe88dda7c7ac76ccf4cc83e"
+        },
+        {
+          "name": "e",
+          "descriptor": "(J)Lnet/minecraft/core/BlockPos;",
+          "method_sha256": "9d867295821f7c53956ad0dcf6a7ff36e96fe49d7b4ecc6b5a0a85695709532a"
+        },
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/core/BlockPos;)J",
+          "method_sha256": "8849a6d8af0eb6013a53b9df83b6eea71ef24135427c0777bbd4e5548cdf5e6a"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2027-01-01T10:33:12+00:00",
+        "end_utc": "2027-01-01T10:33:12+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "0b982cad3700aeececc16d048cbf87bf3676ae85614e3eea3c2333072f8e5088",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII"
+        ]
+      }
+    },
+    {
+      "owner": "me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII",
+      "methods": [
+        {
+          "name": "a",
+          "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lme/octo/client/utils/player/lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI;",
+          "method_sha256": "687ec2a2132d5c3335003aec153af06569c0c1636df51d3b60afb7f08f0ed593"
+        }
+      ],
+      "disassembly": {
+        "cwd": ".",
+        "start_utc": "2027-01-01T08:26:08+00:00",
+        "end_utc": "2027-01-01T08:26:08+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "2213160c111f05c44812a61c6d375161cd4e33e8e522944dfbef2466d284efda",
+        "jar_sha256": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "command": [
+          "$JDK/bin/javap.exe",
+          "-J-Dfile.encoding=UTF-8",
+          "-J-Dstdout.encoding=UTF-8",
+          "-p",
+          "-c",
+          "-s",
+          "-classpath",
+          "$ROOT/.analysis/me-octo-only.jar",
+          "me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII"
+        ]
+      }
+    }
+  ],
+  "sites": {
+    "triples": {
+      "47471": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+        "b",
+        "(Ljava/util/List;)Ljava/util/List;"
+      ],
+      "47472": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+        "c",
+        "(Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll;)Lnet/minecraft/world/phys/Vec3;"
+      ],
+      "47473": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+        "a",
+        "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Z"
+      ],
+      "251": [
+        "java/util/ArrayList",
+        "<init>",
+        "()V"
+      ],
+      "46968": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+        "k",
+        "()I"
+      ],
+      "1451": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",
+        "",
+        ""
+      ],
+      "9918": [
+        "me/octo/client/utils/IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII",
+        "IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI",
+        "Lme/octo/client/utils/IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII;"
+      ],
+      "424": [
+        "kotlin/collections/CollectionsKt",
+        "first",
+        "(Ljava/util/List;)Ljava/lang/Object;"
+      ],
+      "47344": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll",
+        "",
+        ""
+      ],
+      "47346": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll",
+        "a",
+        "()J"
+      ],
+      "9926": [
+        "me/octo/client/utils/IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII",
+        "e",
+        "(J)Lnet/minecraft/core/BlockPos;"
+      ],
+      "1528": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl",
+        "IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl",
+        "Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl;"
+      ],
+      "47325": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",
+        "<init>",
+        "(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl;)V"
+      ],
+      "260": [
+        "java/util/ArrayList",
+        "add",
+        "(Ljava/lang/Object;)Z"
+      ],
+      "451": [
+        "kotlin/collections/CollectionsKt",
+        "getLastIndex",
+        "(Ljava/util/List;)I"
+      ],
+      "426": [
+        "java/util/List",
+        "get",
+        "(I)Ljava/lang/Object;"
+      ],
+      "38133": [
+        "me/octo/client/utils/IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII",
+        "b",
+        "(JJ)J"
+      ],
+      "47407": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll",
+        "d",
+        "()D"
+      ],
+      "452": [
+        "net/minecraft/core/BlockPos",
+        "getX",
+        "()I"
+      ],
+      "5711": [
+        "java/lang/Math",
+        "abs",
+        "(I)I"
+      ],
+      "453": [
+        "net/minecraft/core/BlockPos",
+        "getZ",
+        "()I"
+      ],
+      "1196": [
+        "net/minecraft/core/BlockPos",
+        "getY",
+        "()I"
+      ],
+      "47405": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llllIllIIlllIllIIlllIllIIIIlIlIIIIIllIIIlIlllIIllIIllllllIlIlllIIIllIlIIlIlIIllIIIIll",
+        "b",
+        "()B"
+      ],
+      "1629": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl",
+        "IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl",
+        "Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl;"
+      ],
+      "1479": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl",
+        "lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII",
+        "Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl;"
+      ],
+      "261": [
+        "java/util/ArrayList",
+        "size",
+        "()I"
+      ],
+      "258": [
+        "java/util/ArrayList",
+        "get",
+        "(I)Ljava/lang/Object;"
+      ],
+      "267": [
+        "kotlin/jvm/internal/Intrinsics",
+        "checkNotNullExpressionValue",
+        "(Ljava/lang/Object;Ljava/lang/String;)V"
+      ],
+      "1478": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",
+        "c",
+        "()Lme/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl;"
+      ],
+      "47462": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+        "i",
+        "()Lnet/minecraft/client/multiplayer/ClientLevel;"
+      ],
+      "1488": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",
+        "a",
+        "()Lnet/minecraft/core/BlockPos;"
+      ],
+      "5163": [
+        "net/minecraft/client/multiplayer/ClientLevel",
+        "isLoaded",
+        "(Lnet/minecraft/core/BlockPos;)Z"
+      ],
+      "1452": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI$IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll",
+        "b",
+        "()Lnet/minecraft/world/phys/Vec3;"
+      ],
+      "429": [
+        "kotlin/collections/CollectionsKt",
+        "last",
+        "(Ljava/util/List;)Ljava/lang/Object;"
+      ],
+      "25": [
+        "kotlin/jvm/internal/Intrinsics",
+        "areEqual",
+        "(Ljava/lang/Object;Ljava/lang/Object;)Z"
+      ],
+      "22614": [
+        "me/octo/client/utils/IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII",
+        "b",
+        "(J)I"
+      ],
+      "22616": [
+        "me/octo/client/utils/IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII",
+        "d",
+        "(J)I"
+      ],
+      "1459": [
+        "net/minecraft/world/phys/Vec3",
+        "<init>",
+        "(DDD)V"
+      ],
+      "86": [
+        "me/octo/client/utils/player/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII",
+        "IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI",
+        "Lme/octo/client/utils/player/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII;"
+      ],
+      "431": [
+        "me/octo/client/utils/player/lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII",
+        "a",
+        "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lme/octo/client/utils/player/lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI;"
+      ],
+      "3456": [
+        "net/minecraft/core/BlockPos",
+        "containing",
+        "(DDD)Lnet/minecraft/core/BlockPos;"
+      ],
+      "9919": [
+        "me/octo/client/utils/IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII",
+        "a",
+        "(Lnet/minecraft/core/BlockPos;)J"
+      ],
+      "1552": [
+        "me/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+        "",
+        ""
+      ],
+      "432": [
+        "me/octo/client/utils/player/lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI",
+        "a",
+        "()F"
+      ],
+      "8315": [
+        "me/octo/client/utils/player/lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI",
+        "b",
+        "()F"
+      ],
+      "1554": [
+        "me/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+        "<init>",
+        "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;FFZ)V"
+      ],
+      "1500": [
+        "me/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+        "IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI",
+        "Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;"
+      ],
+      "12449": [
+        "me/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+        "a",
+        "(Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll;DDLme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;ZDILjava/lang/Object;)Lme/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI;"
+      ],
+      "1557": [
+        "me/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll",
+        "k",
+        "()Z"
+      ],
+      "400": [
+        "me/octo/client/utils/lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI",
+        "IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI",
+        "Lme/octo/client/utils/lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI;"
+      ],
+      "1555": [
+        "me/octo/client/utils/player/pathfinder/llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll$IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+        "a",
+        "()Lnet/minecraft/world/phys/Vec3;"
+      ],
+      "1665": [
+        "me/octo/client/utils/lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI",
+        "a",
+        "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;D)Z"
+      ],
+      "3455": [
+        "net/minecraft/core/BlockPos",
+        "containing",
+        "(Lnet/minecraft/core/Position;)Lnet/minecraft/core/BlockPos;"
+      ],
+      "9925": [
+        "me/octo/client/utils/IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII",
+        "a",
+        "(JIII)J"
+      ],
+      "47475": [
+        "me/octo/client/utils/player/pathfinder/IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI",
+        "e",
+        "(J)B"
+      ]
+    },
+    "reference": {
+      "inputs": {
+        "symbols.tsv": "04c7c49312ec2eeb3bb311e8615d3d7bd4320c30de587ab15f8d33be4d9af029",
+        "edges.tsv": "090664f32df1ba5c33046a596d9ae58391b5d0bc75f9f1b59b67793c22e54c13"
+      },
+      "sites": {
+        "47471": {
+          "251": [
+            [
+              4,
+              "INVOKESPECIAL"
+            ],
+            [
+              272,
+              "INVOKESPECIAL"
+            ]
+          ],
+          "46968": [
+            [
+              8,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1451": [
+            [
+              12,
+              "NEW"
+            ],
+            [
+              232,
+              "NEW"
+            ],
+            [
+              324,
+              "CHECKCAST"
+            ],
+            [
+              405,
+              "CHECKCAST"
+            ],
+            [
+              522,
+              "CHECKCAST"
+            ],
+            [
+              535,
+              "CHECKCAST"
+            ]
+          ],
+          "9918": [
+            [
+              16,
+              "GETSTATIC"
+            ],
+            [
+              97,
+              "GETSTATIC"
+            ],
+            [
+              100,
+              "GETSTATIC"
+            ],
+            [
+              236,
+              "GETSTATIC"
+            ]
+          ],
+          "424": [
+            [
+              20,
+              "INVOKESTATIC"
+            ],
+            [
+              33,
+              "INVOKESTATIC"
+            ],
+            [
+              283,
+              "INVOKESTATIC"
+            ]
+          ],
+          "47344": [
+            [
+              23,
+              "CHECKCAST"
+            ],
+            [
+              36,
+              "CHECKCAST"
+            ],
+            [
+              77,
+              "CHECKCAST"
+            ],
+            [
+              92,
+              "CHECKCAST"
+            ]
+          ],
+          "47346": [
+            [
+              26,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              105,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              110,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              241,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "9926": [
+            [
+              29,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              116,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              244,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47472": [
+            [
+              39,
+              "INVOKESTATIC"
+            ],
+            [
+              249,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1528": [
+            [
+              42,
+              "GETSTATIC"
+            ],
+            [
+              220,
+              "GETSTATIC"
+            ],
+            [
+              449,
+              "GETSTATIC"
+            ]
+          ],
+          "47325": [
+            [
+              45,
+              "INVOKESPECIAL"
+            ],
+            [
+              254,
+              "INVOKESPECIAL"
+            ]
+          ],
+          "260": [
+            [
+              48,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              257,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              286,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              498,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              556,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "451": [
+            [
+              57,
+              "INVOKESTATIC"
+            ]
+          ],
+          "426": [
+            [
+              72,
+              "INVOKEINTERFACE"
+            ],
+            [
+              87,
+              "INVOKEINTERFACE"
+            ]
+          ],
+          "38133": [
+            [
+              113,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47407": [
+            [
+              123,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              128,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "452": [
+            [
+              136,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "5711": [
+            [
+              139,
+              "INVOKESTATIC"
+            ],
+            [
+              155,
+              "INVOKESTATIC"
+            ]
+          ],
+          "453": [
+            [
+              152,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1196": [
+            [
+              168,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47405": [
+            [
+              194,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              207,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1629": [
+            [
+              214,
+              "GETSTATIC"
+            ]
+          ],
+          "1479": [
+            [
+              226,
+              "GETSTATIC"
+            ],
+            [
+              338,
+              "GETSTATIC"
+            ],
+            [
+              430,
+              "GETSTATIC"
+            ]
+          ],
+          "261": [
+            [
+              296,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              366,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "258": [
+            [
+              307,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              388,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              495,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "267": [
+            [
+              321,
+              "INVOKESTATIC"
+            ],
+            [
+              402,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1478": [
+            [
+              331,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              427,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              446,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47462": [
+            [
+              411,
+              "INVOKESPECIAL"
+            ]
+          ],
+          "1488": [
+            [
+              416,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              525,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              538,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "5163": [
+            [
+              419,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1452": [
+            [
+              458,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              463,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47473": [
+            [
+              466,
+              "INVOKESPECIAL"
+            ]
+          ],
+          "429": [
+            [
+              519,
+              "INVOKESTATIC"
+            ],
+            [
+              532,
+              "INVOKESTATIC"
+            ],
+            [
+              553,
+              "INVOKESTATIC"
+            ]
+          ],
+          "25": [
+            [
+              541,
+              "INVOKESTATIC"
+            ]
+          ]
+        },
+        "47472": {
+          "9918": [
+            [
+              4,
+              "GETSTATIC"
+            ],
+            [
+              23,
+              "GETSTATIC"
+            ]
+          ],
+          "47346": [
+            [
+              8,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              27,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "22614": [
+            [
+              11,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47407": [
+            [
+              20,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "22616": [
+            [
+              30,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1459": [
+            [
+              38,
+              "INVOKESPECIAL"
+            ]
+          ]
+        },
+        "47473": {
+          "86": [
+            [
+              0,
+              "GETSTATIC"
+            ]
+          ],
+          "431": [
+            [
+              5,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "9918": [
+            [
+              10,
+              "GETSTATIC"
+            ],
+            [
+              173,
+              "GETSTATIC"
+            ],
+            [
+              216,
+              "GETSTATIC"
+            ]
+          ],
+          "3456": [
+            [
+              29,
+              "INVOKESTATIC"
+            ]
+          ],
+          "267": [
+            [
+              43,
+              "INVOKESTATIC"
+            ],
+            [
+              76,
+              "INVOKESTATIC"
+            ],
+            [
+              198,
+              "INVOKESTATIC"
+            ]
+          ],
+          "9919": [
+            [
+              46,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              201,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "46968": [
+            [
+              51,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1552": [
+            [
+              57,
+              "NEW"
+            ]
+          ],
+          "432": [
+            [
+              81,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "8315": [
+            [
+              86,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1554": [
+            [
+              90,
+              "INVOKESPECIAL"
+            ]
+          ],
+          "1500": [
+            [
+              107,
+              "GETSTATIC"
+            ],
+            [
+              136,
+              "GETSTATIC"
+            ]
+          ],
+          "12449": [
+            [
+              123,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1557": [
+            [
+              139,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "400": [
+            [
+              151,
+              "GETSTATIC"
+            ]
+          ],
+          "1555": [
+            [
+              157,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              178,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1665": [
+            [
+              163,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "3455": [
+            [
+              184,
+              "INVOKESTATIC"
+            ]
+          ],
+          "9925": [
+            [
+              225,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47475": [
+            [
+              237,
+              "INVOKESPECIAL"
+            ]
+          ]
+        }
+      }
+    },
+    "prior": {
+      "inputs": {
+        "symbols.tsv": "ec751f4d917ad68be583f959b5a4b57498cdea349f3576e6a6729949f21d5651",
+        "edges.tsv": "a390c51a78bdf9dbcd7e43b16e7cd1d4558cdb94cf189c903e544c454782c29b"
+      },
+      "sites": {
+        "47471": {
+          "251": [
+            [
+              11,
+              "INVOKESPECIAL"
+            ],
+            [
+              394,
+              "INVOKESPECIAL"
+            ]
+          ],
+          "46968": [
+            [
+              16,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1451": [
+            [
+              23,
+              "NEW"
+            ],
+            [
+              347,
+              "NEW"
+            ],
+            [
+              454,
+              "CHECKCAST"
+            ],
+            [
+              563,
+              "CHECKCAST"
+            ],
+            [
+              750,
+              "CHECKCAST"
+            ],
+            [
+              761,
+              "CHECKCAST"
+            ]
+          ],
+          "9918": [
+            [
+              27,
+              "GETSTATIC"
+            ],
+            [
+              111,
+              "GETSTATIC"
+            ],
+            [
+              114,
+              "GETSTATIC"
+            ],
+            [
+              351,
+              "GETSTATIC"
+            ]
+          ],
+          "424": [
+            [
+              31,
+              "INVOKESTATIC"
+            ],
+            [
+              44,
+              "INVOKESTATIC"
+            ],
+            [
+              403,
+              "INVOKESTATIC"
+            ]
+          ],
+          "47344": [
+            [
+              34,
+              "CHECKCAST"
+            ],
+            [
+              47,
+              "CHECKCAST"
+            ],
+            [
+              91,
+              "CHECKCAST"
+            ],
+            [
+              106,
+              "CHECKCAST"
+            ]
+          ],
+          "47346": [
+            [
+              37,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              119,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              124,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              356,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "9926": [
+            [
+              40,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              130,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              359,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47472": [
+            [
+              50,
+              "INVOKESTATIC"
+            ],
+            [
+              364,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1528": [
+            [
+              53,
+              "GETSTATIC"
+            ],
+            [
+              325,
+              "GETSTATIC"
+            ],
+            [
+              626,
+              "GETSTATIC"
+            ]
+          ],
+          "47325": [
+            [
+              56,
+              "INVOKESPECIAL"
+            ],
+            [
+              369,
+              "INVOKESPECIAL"
+            ]
+          ],
+          "260": [
+            [
+              59,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              372,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              406,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              708,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              780,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "451": [
+            [
+              71,
+              "INVOKESTATIC"
+            ]
+          ],
+          "426": [
+            [
+              86,
+              "INVOKEINTERFACE"
+            ],
+            [
+              101,
+              "INVOKEINTERFACE"
+            ]
+          ],
+          "38133": [
+            [
+              127,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47407": [
+            [
+              137,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              142,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "452": [
+            [
+              150,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "5711": [
+            [
+              153,
+              "INVOKESTATIC"
+            ],
+            [
+              180,
+              "INVOKESTATIC"
+            ]
+          ],
+          "453": [
+            [
+              177,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1196": [
+            [
+              205,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47405": [
+            [
+              278,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              302,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1629": [
+            [
+              317,
+              "GETSTATIC"
+            ]
+          ],
+          "1479": [
+            [
+              333,
+              "GETSTATIC"
+            ],
+            [
+              474,
+              "GETSTATIC"
+            ],
+            [
+              589,
+              "GETSTATIC"
+            ],
+            [
+              603,
+              "GETSTATIC"
+            ]
+          ],
+          "261": [
+            [
+              417,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              503,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "258": [
+            [
+              429,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              538,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              705,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "267": [
+            [
+              449,
+              "INVOKESTATIC"
+            ],
+            [
+              558,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1478": [
+            [
+              461,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              585,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              622,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47462": [
+            [
+              569,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1488": [
+            [
+              574,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              753,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              764,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "5163": [
+            [
+              577,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1452": [
+            [
+              643,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              648,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47473": [
+            [
+              651,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "429": [
+            [
+              742,
+              "INVOKESTATIC"
+            ],
+            [
+              758,
+              "INVOKESTATIC"
+            ],
+            [
+              777,
+              "INVOKESTATIC"
+            ]
+          ],
+          "25": [
+            [
+              767,
+              "INVOKESTATIC"
+            ]
+          ]
+        },
+        "47472": {
+          "9918": [
+            [
+              4,
+              "GETSTATIC"
+            ],
+            [
+              23,
+              "GETSTATIC"
+            ]
+          ],
+          "47346": [
+            [
+              8,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              27,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "22614": [
+            [
+              11,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47407": [
+            [
+              20,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "22616": [
+            [
+              30,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1459": [
+            [
+              38,
+              "INVOKESPECIAL"
+            ]
+          ]
+        },
+        "47473": {
+          "86": [
+            [
+              0,
+              "GETSTATIC"
+            ]
+          ],
+          "431": [
+            [
+              5,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "9918": [
+            [
+              9,
+              "GETSTATIC"
+            ],
+            [
+              240,
+              "GETSTATIC"
+            ],
+            [
+              292,
+              "GETSTATIC"
+            ]
+          ],
+          "3456": [
+            [
+              30,
+              "INVOKESTATIC"
+            ]
+          ],
+          "267": [
+            [
+              50,
+              "INVOKESTATIC"
+            ],
+            [
+              91,
+              "INVOKESTATIC"
+            ],
+            [
+              270,
+              "INVOKESTATIC"
+            ]
+          ],
+          "9919": [
+            [
+              57,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              277,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "46968": [
+            [
+              62,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1552": [
+            [
+              94,
+              "NEW"
+            ]
+          ],
+          "432": [
+            [
+              102,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "8315": [
+            [
+              106,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1554": [
+            [
+              110,
+              "INVOKESPECIAL"
+            ]
+          ],
+          "1500": [
+            [
+              134,
+              "GETSTATIC"
+            ],
+            [
+              144,
+              "GETSTATIC"
+            ],
+            [
+              173,
+              "GETSTATIC"
+            ]
+          ],
+          "12449": [
+            [
+              156,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1557": [
+            [
+              180,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "400": [
+            [
+              205,
+              "GETSTATIC"
+            ]
+          ],
+          "1555": [
+            [
+              211,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              247,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1665": [
+            [
+              217,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "3455": [
+            [
+              250,
+              "INVOKESTATIC"
+            ]
+          ],
+          "9925": [
+            [
+              301,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47475": [
+            [
+              309,
+              "INVOKEVIRTUAL"
+            ]
+          ]
+        }
+      }
+    },
+    "after": {
+      "inputs": {
+        "symbols.tsv": "ec751f4d917ad68be583f959b5a4b57498cdea349f3576e6a6729949f21d5651",
+        "edges.tsv": "d2bc349cedb8f819ca60bb22acf8214246e3f9dba6ed480ff900cbef0fa833bc"
+      },
+      "sites": {
+        "47471": {
+          "251": [
+            [
+              4,
+              "INVOKESPECIAL"
+            ],
+            [
+              270,
+              "INVOKESPECIAL"
+            ]
+          ],
+          "46968": [
+            [
+              8,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1451": [
+            [
+              13,
+              "NEW"
+            ],
+            [
+              224,
+              "NEW"
+            ],
+            [
+              281,
+              "CHECKCAST"
+            ],
+            [
+              325,
+              "CHECKCAST"
+            ],
+            [
+              406,
+              "CHECKCAST"
+            ],
+            [
+              497,
+              "CHECKCAST"
+            ],
+            [
+              513,
+              "CHECKCAST"
+            ],
+            [
+              523,
+              "CHECKCAST"
+            ],
+            [
+              541,
+              "CHECKCAST"
+            ]
+          ],
+          "9918": [
+            [
+              17,
+              "GETSTATIC"
+            ],
+            [
+              97,
+              "GETSTATIC"
+            ],
+            [
+              100,
+              "GETSTATIC"
+            ],
+            [
+              228,
+              "GETSTATIC"
+            ]
+          ],
+          "424": [
+            [
+              21,
+              "INVOKESTATIC"
+            ],
+            [
+              34,
+              "INVOKESTATIC"
+            ],
+            [
+              278,
+              "INVOKESTATIC"
+            ]
+          ],
+          "47344": [
+            [
+              24,
+              "CHECKCAST"
+            ],
+            [
+              37,
+              "CHECKCAST"
+            ],
+            [
+              77,
+              "CHECKCAST"
+            ],
+            [
+              92,
+              "CHECKCAST"
+            ]
+          ],
+          "47346": [
+            [
+              27,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              105,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              110,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              233,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "9926": [
+            [
+              30,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              116,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              236,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47472": [
+            [
+              40,
+              "INVOKESTATIC"
+            ],
+            [
+              241,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1528": [
+            [
+              43,
+              "GETSTATIC"
+            ],
+            [
+              218,
+              "GETSTATIC"
+            ],
+            [
+              453,
+              "GETSTATIC"
+            ]
+          ],
+          "47325": [
+            [
+              46,
+              "INVOKESPECIAL"
+            ],
+            [
+              246,
+              "INVOKESPECIAL"
+            ]
+          ],
+          "260": [
+            [
+              49,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              249,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              284,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              500,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              544,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "451": [
+            [
+              54,
+              "INVOKESTATIC"
+            ]
+          ],
+          "426": [
+            [
+              72,
+              "INVOKEINTERFACE"
+            ],
+            [
+              87,
+              "INVOKEINTERFACE"
+            ]
+          ],
+          "38133": [
+            [
+              113,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47407": [
+            [
+              123,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              128,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "452": [
+            [
+              136,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "5711": [
+            [
+              139,
+              "INVOKESTATIC"
+            ],
+            [
+              155,
+              "INVOKESTATIC"
+            ]
+          ],
+          "453": [
+            [
+              152,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1196": [
+            [
+              164,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47405": [
+            [
+              194,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              203,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1629": [
+            [
+              210,
+              "GETSTATIC"
+            ]
+          ],
+          "1479": [
+            [
+              171,
+              "GETSTATIC"
+            ],
+            [
+              358,
+              "GETSTATIC"
+            ],
+            [
+              439,
+              "GETSTATIC"
+            ]
+          ],
+          "261": [
+            [
+              294,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              386,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "258": [
+            [
+              322,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              403,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              494,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "267": [
+            [
+              335,
+              "INVOKESTATIC"
+            ],
+            [
+              416,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1478": [
+            [
+              340,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              436,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              450,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47462": [
+            [
+              420,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1488": [
+            [
+              425,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              516,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              526,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "5163": [
+            [
+              428,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1452": [
+            [
+              462,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              467,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47473": [
+            [
+              470,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "429": [
+            [
+              311,
+              "INVOKESTATIC"
+            ],
+            [
+              520,
+              "INVOKESTATIC"
+            ],
+            [
+              538,
+              "INVOKESTATIC"
+            ]
+          ],
+          "25": [
+            [
+              529,
+              "INVOKESTATIC"
+            ]
+          ]
+        },
+        "47472": {
+          "9918": [
+            [
+              4,
+              "GETSTATIC"
+            ],
+            [
+              23,
+              "GETSTATIC"
+            ]
+          ],
+          "47346": [
+            [
+              8,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              27,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "22614": [
+            [
+              11,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47407": [
+            [
+              20,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "22616": [
+            [
+              30,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1459": [
+            [
+              38,
+              "INVOKESPECIAL"
+            ]
+          ]
+        },
+        "47473": {
+          "86": [
+            [
+              0,
+              "GETSTATIC"
+            ]
+          ],
+          "431": [
+            [
+              5,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "9918": [
+            [
+              9,
+              "GETSTATIC"
+            ],
+            [
+              215,
+              "GETSTATIC"
+            ],
+            [
+              257,
+              "GETSTATIC"
+            ]
+          ],
+          "3456": [
+            [
+              30,
+              "INVOKESTATIC"
+            ]
+          ],
+          "267": [
+            [
+              40,
+              "INVOKESTATIC"
+            ],
+            [
+              70,
+              "INVOKESTATIC"
+            ],
+            [
+              235,
+              "INVOKESTATIC"
+            ]
+          ],
+          "9919": [
+            [
+              47,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              242,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "46968": [
+            [
+              52,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1552": [
+            [
+              73,
+              "NEW"
+            ]
+          ],
+          "432": [
+            [
+              81,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "8315": [
+            [
+              85,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1554": [
+            [
+              89,
+              "INVOKESPECIAL"
+            ]
+          ],
+          "1500": [
+            [
+              109,
+              "GETSTATIC"
+            ],
+            [
+              151,
+              "GETSTATIC"
+            ]
+          ],
+          "12449": [
+            [
+              130,
+              "INVOKESTATIC"
+            ]
+          ],
+          "1557": [
+            [
+              158,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "400": [
+            [
+              190,
+              "GETSTATIC"
+            ]
+          ],
+          "1555": [
+            [
+              196,
+              "INVOKEVIRTUAL"
+            ],
+            [
+              222,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "1665": [
+            [
+              202,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "3455": [
+            [
+              225,
+              "INVOKESTATIC"
+            ]
+          ],
+          "9925": [
+            [
+              266,
+              "INVOKEVIRTUAL"
+            ]
+          ],
+          "47475": [
+            [
+              274,
+              "INVOKEVIRTUAL"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "sites_note": "The direct check now passes the receiver it already loaded at 107 to the default bridge at 123, then reloads after a successful step at 136. The typed lists add three CHECKCAST instructions to ExecutionNode when copying the first, best and last local entries into the path. All those entries come from the two ExecutionNode constructors inside the method.",
+  "bindings": {
+    "smooth-forward": {
+      "cwd": ".analysis/tmp-r2176-smooth",
+      "start_utc": "2027-01-01T10:32:24+00:00",
+      "end_utc": "2027-01-01T10:32:51+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "7f1545e61b224000e35aa303b4e4088fe836e03ec94eaff144f709643ab6e045",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Xmx1152m",
+        "-Duser.language=en",
+        "-Dfile.encoding=UTF-8",
+        "$ROOT/polinex-src/tools/SourceNames.java",
+        "forward",
+        "$ROOT/polinex-src/mappings/packed.tiny",
+        "$ROOT/.analysis/tmp-r2176-smooth/runtime",
+        "$ROOT/.analysis/tmp-r2176-smooth/named",
+        "$ROOT/.analysis/q72/polinex-src/build/tmp/bindReadablePacked/map-6288746654069109363/classpath.txt",
+        "$ROOT/polinex-src/src/main/java"
+      ]
+    },
+    "smooth-reverse": {
+      "cwd": ".analysis/tmp-r2176-smooth",
+      "start_utc": "2027-01-01T10:32:51+00:00",
+      "end_utc": "2027-01-01T10:33:11+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "18181c865d9d7801b576b17b34dc34ec69377b0c33cfbfb071c03097b00080c6",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Xmx1152m",
+        "-Duser.language=en",
+        "-Dfile.encoding=UTF-8",
+        "$ROOT/polinex-src/tools/SourceNames.java",
+        "reverse",
+        "$ROOT/polinex-src/mappings/packed.tiny",
+        "$ROOT/.analysis/tmp-r2176-smooth/named",
+        "$ROOT/.analysis/tmp-r2176-smooth/reverse",
+        "$ROOT/.analysis/q72/polinex-src/build/tmp/bindReadablePacked/map-6288746654069109363/classpath.txt",
+        "$ROOT/polinex-src/src/main/java"
+      ]
+    }
+  },
+  "runs": {
+    "before": {
+      "report_sha256": "1dae963497dc65a454fd0c8d54fcadbe4e994804b2c1da1fa048996828e06621",
+      "binary_sha256": "1cdb3f9bcecc5d697b5041d94f2353370a87e9028bb5922fee6a6818aa737058",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "PackedSmoothingProbe.java": "4d3399bebf473b2c8cc018bf142fb4ffa29869280ade42997936b3fdace8e184",
+        "WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+        "StepPhysicsProbe.java": "9f92c835310c7041620b9a93a8c9ef60cc9227f397f731add2d14070a09b7ea6",
+        "WalkSegmentProbe.java": "4e0a75c514cdc2d2885b1ae1d0eeca07ce0c4ed85cfa2c1fe227530167b1ca0b",
+        "WalkDispatchProbe.java": "de6d805b1b1d74ba344442e5400c6e2aa43affe7ea61e894d3669319a5350fb4",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2176-smooth/prior",
+        "start_utc": "2027-01-01T10:38:30+00:00",
+        "end_utc": "2027-01-01T10:38:32+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "bcaa4db1779ea35d649626a2313343c02381d3045198f8733fe4ec97f8d157ee",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2176-smooth/prior/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2176-smooth/prior",
+        "start_utc": "2027-01-01T10:38:32+00:00",
+        "end_utc": "2027-01-01T10:38:33+00:00",
+        "exit": 1,
+        "expected_exit": 1,
+        "log_sha256": "ad6bf4109c5582b5bc7e9e6f1eb9bdb66d599e3ac93febacede721c8f22deeb6",
+        "argfile_sha256": "fc220e4c1e412315244320247a1f966b87d796b2e2cf1b240c68a27875a70043",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2176-smooth/prior/java.args"
+        ]
+      },
+      "observations": [
+        "first nan ref=[Output[block=BlockPos{x=-3, y=0, z=-7}, center=(-2.5, 0.0, -6.5), type=WALK], Output[block=BlockPos{x=-2, y=0, z=-6}, center=(-1.5, NaN, -5.5), type=WALK]] checks=0 steps=0 reads=0 ok rebuilt=[Output[block=BlockPos{x=-3, y=0, z=-7}, center=(-2.5, 0.0, -6.5), type=WALK], Output[block=BlockPos{x=-2, y=0, z=-6}, center=(-1.5, NaN, -5.5), type=JUMP]] checks=0 steps=0 reads=0 ok",
+        "first loaded-nan ref=[Output[block=BlockPos{x=0, y=63, z=0}, center=(0.5, 64.0, 0.5), type=WALK], Output[block=BlockPos{x=0, y=63, z=1}, center=(0.5, NaN, 1.5), type=WALK]] checks=1 steps=0 reads=2 ok rebuilt=[Output[block=BlockPos{x=0, y=63, z=0}, center=(0.5, 64.0, 0.5), type=WALK], Output[block=BlockPos{x=0, y=63, z=1}, center=(0.5, NaN, 1.5), type=JUMP]] checks=0 steps=0 reads=0 ok",
+        "open [Output[block=BlockPos{x=0, y=63, z=0}, center=(0.5, 64.0, 0.5), type=WALK], Output[block=BlockPos{x=0, y=63, z=7}, center=(0.5, 64.0, 7.5), type=WALK]] checks=0 steps=90 reads=14 ok",
+        "changed {loaded-nan=1, nan=48}",
+        "outcomes {loaded-nan=1, nan=27}",
+        "Trace[cases=2082, paths=1478, direct=604, script=1394, simulated=8518, contacts=34054, loaded=2936, terrain=3538, failures=285, invalid=5, differences=49, outcomes=28, sha256=0f476dac59c696037578e49d85dedff1f19b27ec0ea57206d79d25486d9ad80e]"
+      ]
+    },
+    "candidate": {
+      "report_sha256": "12d968246770503d816c1583c8f4e186417c1b0e1c12c418b41d28ae126e95c5",
+      "binary_sha256": "7eebdc4b0c3ed117281fd913bfda19207dbbdac4e84a968bde3521de39c4276d",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "PackedSmoothingProbe.java": "4d3399bebf473b2c8cc018bf142fb4ffa29869280ade42997936b3fdace8e184",
+        "WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+        "StepPhysicsProbe.java": "9f92c835310c7041620b9a93a8c9ef60cc9227f397f731add2d14070a09b7ea6",
+        "WalkSegmentProbe.java": "4e0a75c514cdc2d2885b1ae1d0eeca07ce0c4ed85cfa2c1fe227530167b1ca0b",
+        "WalkDispatchProbe.java": "de6d805b1b1d74ba344442e5400c6e2aa43affe7ea61e894d3669319a5350fb4",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2176-smooth/pair4",
+        "start_utc": "2027-01-01T10:38:38+00:00",
+        "end_utc": "2027-01-01T10:38:40+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "237eb4146b98a87c96f92af5f56d58c18154582a3b7331fd3ae709a543d26359",
+        "argfile_sha256": "db05365f08ee616f8688e8aa0be016c55618cd01a90a8528b42864ae50740a48",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2176-smooth/pair4/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2176-smooth/pair4",
+        "start_utc": "2027-01-01T10:38:40+00:00",
+        "end_utc": "2027-01-01T10:38:41+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e4f741ea0e39720f8fd27c6369d95872d8b42cc8bc09349b0a46ce38132aaf8f",
+        "argfile_sha256": "9626cbb0df9b02e40a5ecbec5649cea8cce32a3d422df6545581a7f0fe86d1d6",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2176-smooth/pair4/java.args"
+        ]
+      },
+      "observations": [
+        "open [Output[block=BlockPos{x=0, y=63, z=0}, center=(0.5, 64.0, 0.5), type=WALK], Output[block=BlockPos{x=0, y=63, z=7}, center=(0.5, 64.0, 7.5), type=WALK]] checks=0 steps=90 reads=14 ok",
+        "changed {}",
+        "outcomes {}",
+        "Trace[cases=2082, paths=1478, direct=604, script=1394, simulated=8518, contacts=34054, loaded=2936, terrain=3538, failures=285, invalid=5, differences=0, outcomes=0, sha256=0f476dac59c696037578e49d85dedff1f19b27ec0ea57206d79d25486d9ad80e]",
+        "PASS packed step type, movement, direct support and route smoothing"
+      ]
+    },
+    "compile": {
+      "cwd": ".analysis/tmp-r2176-smooth/compact2",
+      "start_utc": "2027-01-01T10:32:18+00:00",
+      "end_utc": "2027-01-01T10:32:22+00:00",
+      "exit": 0,
+      "expected_exit": 0,
+      "log_sha256": "02f47fa35bb011fdba0b8262d3c5a37f9185d630c817693900f56ade97ce75cc",
+      "command": [
+        "$JDK/bin/java.exe",
+        "-Duser.language=en",
+        "-Duser.country=US",
+        "-Xmx680m",
+        "$ROOT/polinex-src/tools/ArchiveJavac.java",
+        "$ROOT/.analysis/tmp-r2176-smooth/compact2/sources.txt",
+        "$ROOT/.analysis/tmp-r2176-smooth/compact2/classpath.txt",
+        "$ROOT/.analysis/tmp-r2176-smooth/compact2/classes",
+        "$ROOT/.analysis/tmp-r2176-smooth/compact2/long.jar",
+        "-proc:none",
+        "-g",
+        "--release",
+        "25",
+        "-encoding",
+        "UTF-8"
+      ]
+    },
+    "integrated": {
+      "report_sha256": "7c3dcfa6a2229fa3bfa8cddd6712eedc0b83314e7e4abd23c483004e1c8b73cc",
+      "binary_sha256": "c787ccff1a2f9f73ca651a1958aa711bebfdbe61b9bb5ca593efe89a396b3613",
+      "inputs": {
+        "me-octo-only.jar": "2b32bb78447d3a5fd35a6d5ec3f8ea340d8ac489a232ac5b05d38fdf351f1230",
+        "PackedSmoothingProbe.java": "4d3399bebf473b2c8cc018bf142fb4ffa29869280ade42997936b3fdace8e184",
+        "WalkArrivalProbe.java": "414023a5bce76d0df3a8e096f18b081531be0ad7f7d55325b1360de090099c61",
+        "StepPhysicsProbe.java": "9f92c835310c7041620b9a93a8c9ef60cc9227f397f731add2d14070a09b7ea6",
+        "WalkSegmentProbe.java": "4e0a75c514cdc2d2885b1ae1d0eeca07ce0c4ed85cfa2c1fe227530167b1ca0b",
+        "WalkDispatchProbe.java": "de6d805b1b1d74ba344442e5400c6e2aa43affe7ea61e894d3669319a5350fb4",
+        "cp.txt": "57160d38e80f0f238533fc70349941a5fcae46e4b5d4b4cd266e31b98d81fb60",
+        "verify_mesh.py": "7f3c6e887f49b650e6333b17d144e09dd6af0d8ca6a2274c5868d2b82c68554c"
+      },
+      "compile": {
+        "cwd": ".analysis/tmp-r2176-smooth-gate/suite/packed-smoothing",
+        "start_utc": "2027-01-01T10:43:09+00:00",
+        "end_utc": "2027-01-01T10:43:13+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "argfile_sha256": "108c45a0196a71f42780be9a2557847e51fa58dda2b51ce13355bef322f695a3",
+        "command": [
+          "$JDK/bin/javac.exe",
+          "-J-Duser.language=en",
+          "@$ROOT/.analysis/tmp-r2176-smooth-gate/suite/packed-smoothing/javac.args"
+        ]
+      },
+      "run": {
+        "cwd": ".analysis/tmp-r2176-smooth-gate/suite/packed-smoothing",
+        "start_utc": "2027-01-01T10:43:13+00:00",
+        "end_utc": "2027-01-01T10:43:16+00:00",
+        "exit": 0,
+        "expected_exit": 0,
+        "log_sha256": "a7317b624b3ba01b2ee87ba98dd097c24333ab13fabeba5817fefee1190453e3",
+        "argfile_sha256": "3270aed855d15ee7a7ce8995d143d5819a5a5f258942a303928d93a660a31d4f",
+        "command": [
+          "$JDK/bin/java.exe",
+          "@$ROOT/.analysis/tmp-r2176-smooth-gate/suite/packed-smoothing/java.args"
+        ]
+      },
+      "observations": [
+        "open [Output[block=BlockPos{x=0, y=63, z=0}, center=(0.5, 64.0, 0.5), type=WALK], Output[block=BlockPos{x=0, y=63, z=7}, center=(0.5, 64.0, 7.5), type=WALK]] checks=0 steps=90 reads=14 ok",
+        "changed {}",
+        "outcomes {}",
+        "Trace[cases=2082, paths=1478, direct=604, script=1394, simulated=8518, contacts=34054, loaded=2936, terrain=3538, failures=285, invalid=5, differences=0, outcomes=0, sha256=0f476dac59c696037578e49d85dedff1f19b27ec0ea57206d79d25486d9ad80e]",
+        "PASS packed step type, movement, direct support and route smoothing"
+      ]
+    }
+  },
+  "inputs": "Adjacent and long steps, negative positions, height around 0.5625, infinities and NaN, terrain flags, unloaded chunks, jump and etherwarp boundaries, obstacle and floor changes, 201st and 202nd attempts, nonzero support bytes, stateful terrain, injected failures and alternate mode.",
+  "expected": "The original dcmpl treats NaN as below the jump threshold. Smooth contiguous reachable WALK candidates, stopping on unloaded, nonwalking or blocked steps. Check collision before half-open horizontal arrival. The first nonzero support from offsets 0 through -3 must equal the destination support at Y minus 0.01.",
+  "actual": "All 2,082 controlled cases agree. Of 49 former trace differences, 28 changed output step types and all involved NaN heights. There was no demonstrated error on finite heights. The 688 cases with the archive simulator exercised 8,518 player speed reads and 34,054 block collision queries. An eight-point flat route reduced to both endpoints. A separate 1,394 cases used scripted step results for precise limits or controlled classification.",
+  "acceptance": {
+    "original_methods": true,
+    "production_instrumentation": false,
+    "public_gradle": true,
+    "scope": "Runs smoothing and direct checks from the two archives with signed coordinate helpers, angle conversion and half-open horizontal tests. Path and step data carriers, world, input flags and terrain are fixtures. Does not include link shortcuts or a full search. No claim that real terrain supplies NaN.",
+    "normal_user": null,
+    "client": null,
+    "server": null,
+    "screenshots": null
+  }
+}

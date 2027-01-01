@@ -327,249 +327,71 @@ public final class PackedPathfinder
       return CollectionsKt.reversed(chain);
    }
 
-   private final List<PackedPathfinder.ExecutionNode> buildAndSmoothSteps(
-      List<PackedPathfinder.PathNode> var1
-   ) {
-      Object var24 = null; // PX-FIX
-      Object var21 = null; // PX-FIX
-      Object var19 = null; // PX-FIX
-      ArrayList var3 = new ArrayList();
-      int var10000 = PackedPathfinder.Bounds.k();
-      var3.add(
-         new PackedPathfinder.ExecutionNode(
-            IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .e(
-                  ((PackedPathfinder.PathNode)CollectionsKt.first(
-                        var1
-                     ))
-                     .getPosition()
-               ),
-            surfaceCenter(
-               (PackedPathfinder.PathNode)CollectionsKt.first(
-                  var1
-               )
-            ),
-            PackedPathfinder.StepType.WALK
-         )
-      );
-      int var4 = 0;
-      int var2 = var10000;
-      int var5 = CollectionsKt.getLastIndex(var1);
+   private final List<PackedPathfinder.ExecutionNode> buildAndSmoothSteps(List<PackedPathfinder.PathNode> chain) {
+      ArrayList<PackedPathfinder.ExecutionNode> steps = new ArrayList<>();
+      int mode = PackedPathfinder.Bounds.k();
+      steps.add(new PackedPathfinder.ExecutionNode(
+         IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(CollectionsKt.first(chain).getPosition()),
+         surfaceCenter(CollectionsKt.first(chain)), PackedPathfinder.StepType.WALK
+      ));
 
-      while (var4 < var5) {
-         PackedPathfinder.PathNode var7;
-         label136: {
-            label144: {
-               PackedPathfinder.PathNode var6 = (PackedPathfinder.PathNode)var1.get(
-                  var4
-               );
-               var7 = (PackedPathfinder.PathNode)var1.get(
-                  var4 + 1
-               );
-               BlockPos var8 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .e(
-                     IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                        .b(var7.getPosition(), var6.getPosition())
-                  );
-               double var9 = var7.getSurfaceY() - var6.getSurfaceY();
-               var10000 = Math.abs(var8.getX());
-               byte var10001 = 1;
-               if (var2 != 0) {
-                  if (var10000 > 1) {
-                     break label144;
-                  }
-
-                  var10000 = Math.abs(var8.getZ());
-                  var10001 = 1;
-               }
-
-               label145: {
-                  if (var2 != 0) {
-                     if (var10000 > var10001) {
-                        break label144;
-                     }
-
-                     var10000 = var8.getY();
-                     if (var2 == 0) {
-                        break label145;
-                     }
-
-                     var10001 = 2;
-                  }
-
-                  if (var10000 > var10001) {
-                     break label144;
-                  }
-
-                  double var31;
-                  var10000 = (var31 = var9 - 0.5625) == 0.0 ? 0 : (var31 < 0.0 ? -1 : 1);
-               }
-
-               label147: {
-                  if (var2 != 0) {
-                     if (var10000 <= 0) {
-                        break label147;
-                     }
-
-                     var10000 = var6.getTerrain();
-                  }
-
-                  var10001 = 3;
-                  if (var2 != 0) {
-                     if (var10000 == 3) {
-                        break label147;
-                     }
-
-                     var10000 = var7.getTerrain();
-                     var10001 = 3;
-                  }
-
-                  if (var10000 != var10001) {
-                     var19 = PackedPathfinder.StepType.JUMP;
-                     break label136;
-                  }
-               }
-
-               var19 = PackedPathfinder.StepType.WALK;
-               break label136;
-            }
-
-            var19 = PackedPathfinder.StepType.ETHERWARP;
-         }
-
-         PackedPathfinder.StepType var11 =((StepType)( var19));
-         var3.add(
-            new PackedPathfinder.ExecutionNode(
-               IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .e(var7.getPosition()),
-               surfaceCenter(var7),
-               var11
-            )
+      int last = CollectionsKt.getLastIndex(chain);
+      for (int index = 0; index < last; index++) {
+         PackedPathfinder.PathNode from = chain.get(index);
+         PackedPathfinder.PathNode to = chain.get(index + 1);
+         BlockPos delta = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(
+            IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(to.getPosition(), from.getPosition())
          );
-         var4++;
-         if (var2 == 0) {
+         double rise = to.getSurfaceY() - from.getSurfaceY();
+         PackedPathfinder.StepType type;
+         if (Math.abs(delta.getX()) > 1 || mode != 0 && (Math.abs(delta.getZ()) > 1 || delta.getY() > 2)) {
+            type = PackedPathfinder.StepType.ETHERWARP;
+         } else if (mode == 0 || rise > 0.5625 && from.getTerrain() != 3 && to.getTerrain() != 3) {
+            type = PackedPathfinder.StepType.JUMP;
+         } else {
+            type = PackedPathfinder.StepType.WALK;
+         }
+         steps.add(new PackedPathfinder.ExecutionNode(
+            IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(to.getPosition()), surfaceCenter(to), type
+         ));
+         if (mode == 0) break;
+      }
+
+      ArrayList<PackedPathfinder.ExecutionNode> path = new ArrayList<>();
+      path.add(CollectionsKt.first(steps));
+      int current = 0;
+      Object tail;
+      while (true) {
+         if (current >= steps.size() - 1) {
+            if (mode == 0) return path;
+            tail = CollectionsKt.last(path);
             break;
          }
-      }
-
-      ArrayList var12 = new ArrayList();
-      var12.add(CollectionsKt.first(var3));
-      var5 = 0;
-
-      while (true) {
-         if (var5 < var3.size() - 1) {
-            Object var20 = var3.get(var5);
-            short var10002 = -18149;
-            short var10003 = -8092;
-            Intrinsics.checkNotNullExpressionValue(var20, "get(...)");
-            PackedPathfinder.ExecutionNode var14 = (PackedPathfinder.ExecutionNode)var20;
-            var21 = var14.getType();
-            if (var2 == 0) {
-               break;
-            }
-
-            int var15 = var21
-                  == PackedPathfinder.StepType.ETHERWARP
-               ? 1
-               : 0;
-            int var16 = var5 + 1;
-            int var17 = var5 + 1;
-
-            label95: {
-               while (var17 < var3.size()) {
-                  var10000 = var15;
-                  if (var2 == 0 || var2 == 0) {
-                     break label95;
-                  }
-
-                  if (var15 != 0) {
-                     break;
-                  }
-
-                  PackedPathfinder.ExecutionNode var10;
-                  PackedPathfinder.StepType var28;
-                  label91: {
-                     label90: {
-                        Object var23 = var3.get(var17);
-                        var10002 = -18168;
-                        var10003 = 16312;
-                        Intrinsics.checkNotNullExpressionValue(var23, "get(...)");
-                        var10 = (PackedPathfinder.ExecutionNode)var23;
-                        if (this.clientLevel().isLoaded(var10.getPos())) {
-                           var24 = var10.getType();
-                           var28 = PackedPathfinder.StepType.ETHERWARP;
-                           if (var2 == 0) {
-                              break label91;
-                           }
-
-                           if (var24
-                              != PackedPathfinder.StepType.ETHERWARP
-                              )
-                            {
-                              break label90;
-                           }
-                        }
-
-                        if (var2 != 0) {
-                           break;
-                        }
-                     }
-
-                     var24 = var10.getType();
-                     var28 = PackedPathfinder.StepType.WALK;
-                  }
-
-                  if (var24 != var28) {
-                     break;
-                  }
-
-                  var10000 = ((this.canWalkDirectly(var14.getPoint(), var10.getPoint())) ? 1 : 0);
-                  if (var2 != 0) {
-                     if (var10000 == 0) {
-                        break;
-                     }
-
-                     var10000 = var17;
-                  }
-
-                  var16 = var10000;
-                  var17++;
-                  if (var2 == 0) {
-                     break;
-                  }
-               }
-
-               var12.add(var3.get(var16));
-               var10000 = var16;
-            }
-
-            var5 = var10000;
-            if (var2 != 0) {
-               continue;
-            }
+         PackedPathfinder.ExecutionNode start = steps.get(current);
+         Intrinsics.checkNotNullExpressionValue(start, "get(...)");
+         PackedPathfinder.StepType type = start.getType();
+         if (mode == 0) {
+            // The alternate edge reaches the original final cast with the type still on the stack.
+            tail = type;
+            break;
          }
-
-         List var26 = var12;
-         if (var2 == 0) {
-            return var26;
+         boolean afterWarp = type == PackedPathfinder.StepType.ETHERWARP;
+         int best = current + 1;
+         for (int candidate = current + 1; candidate < steps.size(); candidate++) {
+            if (afterWarp) break;
+            PackedPathfinder.ExecutionNode end = steps.get(candidate);
+            Intrinsics.checkNotNullExpressionValue(end, "get(...)");
+            if (!this.clientLevel().isLoaded(end.getPos()) || end.getType() == PackedPathfinder.StepType.ETHERWARP) break;
+            if (end.getType() != PackedPathfinder.StepType.WALK || !this.canWalkDirectly(start.getPoint(), end.getPoint())) break;
+            best = candidate;
          }
-
-         var21 = CollectionsKt.last(var26);
-         break;
+         path.add(steps.get(best));
+         current = best;
       }
-
-      if (!Intrinsics.areEqual(
-         ((PackedPathfinder.ExecutionNode)var21)
-            .getPos(),
-         ((PackedPathfinder.ExecutionNode)CollectionsKt.last(
-               var3
-            ))
-            .getPos()
-      )) {
-         var12.add(CollectionsKt.last(var3));
+      if (!Intrinsics.areEqual(((PackedPathfinder.ExecutionNode)tail).getPos(), CollectionsKt.last(steps).getPos())) {
+         path.add(CollectionsKt.last(steps));
       }
-
-      return var12;
+      return path;
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -845,84 +667,55 @@ public final class PackedPathfinder
       }
    }
 
-   private final boolean canWalkDirectly(Vec3 var1, Vec3 var2) {
-      lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var4 = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-         .a(var1, var2);
-      IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII var10000 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-      BlockPos var10001 = BlockPos.containing(var2.x, var2.y - 0.01, var2.z);
-      short var10003 = -18158;
-      short var10004 = -17488;
-      Intrinsics.checkNotNullExpressionValue(var10001, "containing(...)");
-      long var5 = var10000.a(var10001);
-      int var14 = PackedPathfinder.Bounds.k();
-      int var7 = 0;
-      Vec3 var23 = Vec3.ZERO;
-      short var10006 = -18123;
-      short var10007 = -18255;
-      Intrinsics.checkNotNullExpressionValue(Vec3.ZERO, "ZERO");
-      me.octo.client.utils.player.pathfinder.MovementSimulator.State var8 = new me.octo.client.utils.player.pathfinder.MovementSimulator.State(
-         var1, var23, var4.a(), var4.b(), true
-      );
-      int var3 = var14;
+   private final boolean canWalkDirectly(Vec3 start, Vec3 destination) {
+      var rotation = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(start, destination);
+      var coordinates = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      BlockPos foot = BlockPos.containing(destination.x, destination.y - 0.01, destination.z);
+      Intrinsics.checkNotNullExpressionValue(foot, "containing(...)");
+      long support = coordinates.a(foot);
+      int mode = PackedPathfinder.Bounds.k();
+      int attempts = 0;
+      Vec3 velocity = Vec3.ZERO;
+      Intrinsics.checkNotNullExpressionValue(velocity, "ZERO");
+      me.octo.client.utils.player.pathfinder.MovementSimulator.State state = new me.octo.client.utils.player.pathfinder.MovementSimulator.State(start, velocity, rotation.a(), rotation.b(), true);
 
-      label66:
-      while (true) {
-         int var15 = var7;
-
-         while (var15 <= 200) {
-            var7++;
-            me.octo.client.utils.player.pathfinder.MovementSimulator var16 = me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE;
-            if (var3 != 0) {
-               me.octo.client.utils.player.pathfinder.MovementSimulator.State var17 = me.octo.client.utils.player.pathfinder.MovementSimulator.stepDefault(
-                  me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE,
-                  1.0,
-                  0.0,
-                  var8,
-                  false,
-                   0.0,
-                   16,
-                   null);
-               if (var17 == null) {
-                  continue label66;
-               }
-
-               var8 = var17;
-               var16 = me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE;
+      int limitValue = attempts;
+      while (limitValue <= 200) {
+         attempts++;
+         me.octo.client.utils.player.pathfinder.MovementSimulator simulator = me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE;
+         if (mode != 0) {
+            me.octo.client.utils.player.pathfinder.MovementSimulator.State next = me.octo.client.utils.player.pathfinder.MovementSimulator.stepDefault(simulator, 1.0, 0.0, state, false, 0.0, 16, null);
+            if (next == null) {
+               limitValue = attempts;
+               continue;
             }
-
-            var15 = ((var16.hasHorizontalCollision()) ? 1 : 0);
-            if (var3 != 0) {
-               if (var15 != 0) {
-                  return false;
-               }
-
-               var15 = ((lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-                  .a(var2, var8.getPosition(), 0.5)) ? 1 : 0);
-            }
-
-            if (var3 != 0) {
-               if (var15 != 0) {
-                  var10000 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-                  var10001 = BlockPos.containing(var8.getPosition());
-                  var10003 = -18150;
-                  var10004 = -1790;
-                  Intrinsics.checkNotNullExpressionValue(var10001, "containing(...)");
-                  long var9 = var10000.a(var10001);
-                  // PX-RESTORE R2041: offsets 209-275 scan for the first nonzero block-state byte.
-                  for (int var11 = 0; var11 > -4; var11--) {
-                     long var12 = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var9, 0, var11, 0);
-                     if (this.terrainAt(var12) != 0) {
-                        return var12 == var5;
-                     }
-                  }
-                  return false;
-               }
-               continue label66;
-            }
+            state = next;
+            simulator = me.octo.client.utils.player.pathfinder.MovementSimulator.INSTANCE;
+         }
+         boolean collision = simulator.hasHorizontalCollision();
+         if (mode == 0) {
+            // This edge feeds the collision result back to the loop comparison.
+            limitValue = collision ? 1 : 0;
+            continue;
+         }
+         if (collision) return false;
+         if (!lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(destination, state.getPosition(), 0.5)) {
+            limitValue = attempts;
+            continue;
          }
 
+         coordinates = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         BlockPos reached = BlockPos.containing(state.getPosition());
+         Intrinsics.checkNotNullExpressionValue(reached, "containing(...)");
+         long base = coordinates.a(reached);
+         // The first nonempty block decides the result, even when a lower block would match.
+         for (int dy = 0; dy > -4; dy--) {
+            long block = IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(base, 0, dy, 0);
+            if (this.terrainAt(block) != 0) return block == support;
+         }
          return false;
       }
+      return false;
    }
 
    @Nullable
@@ -2369,17 +2162,11 @@ public final class PackedPathfinder
       // 22c: areturn
    }
 
-   private static final Vec3 surfaceCenter(
-      PackedPathfinder.PathNode var0
-   ) {
+   private static final Vec3 surfaceCenter(PackedPathfinder.PathNode node) {
       return new Vec3(
-         IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .b(var0.getPosition())
-            + 0.5,
-         var0.getSurfaceY(),
-         IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .d(var0.getPosition())
-            + 0.5
+         IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(node.getPosition()) + 0.5,
+         node.getSurfaceY(),
+         IIllIIIIllIlIIIlIIIIlIIlIIllIlIIlIIlIlIlIlIIIIlllIIIIlIllllIlIllIIIIIIlllIlllIIIIllII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(node.getPosition()) + 0.5
       );
    }
 
