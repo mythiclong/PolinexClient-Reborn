@@ -53,6 +53,7 @@ public final class RouteRegression {
     private static final String WALK_ENDPOINT = "77647fe509a392878f4aa30e54d5416425f26b626cadd84d25a7ab543893e024";
     private static final String WALK_FOCUS = "e0e48d70d9b5ea9011cd02e9f0d6255638c1ed073ba80cc94fa2314b15ddac53";
     private static final String WALK_WARP_SLOT = "6e88bbf0fab7aa65ae75126918321664756b1bf8552a3e110290fec7242e8c51";
+    private static final String PACKED_PENALTY = "7a9fb93a6d6f0b6cc86cab4593bb5262f317df08aeabdd011fa6cd1791ffb1e8";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -385,6 +386,11 @@ public final class RouteRegression {
         boolean warpSlotsOk = warpSlots.cases() == 3350 && warpSlots.selected() == 2595 && warpSlots.lookups() == 8730
                 && warpSlots.ticks() == 4452 && warpSlots.warps() == 4316 && warpSlots.shifts() == 820
                 && warpSlots.faults() == 68 && WALK_WARP_SLOT.equals(warpSlots.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk || !handoffOk || !stallOk || !replacementOk || !sightOk || !endpointOk || !focusOk || !warpSlotsOk) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var penalties = PackedPenaltyProbe.estimates(archive, null);
+        OUTPUT.println("PackedPenalty cases=" + penalties.cases() + " sha256=" + penalties.sha256());
+        boolean penaltyOk = penalties.cases() == 9587 && penalties.ordinary() == 4745 && penalties.alternate() == 4842
+                && penalties.cast() == 56 && penalties.boxed() == 6604 && penalties.untouched() == 2892
+                && penalties.faults() == 45 && penalties.lookups() == 32114 && PACKED_PENALTY.equals(penalties.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk || !handoffOk || !stallOk || !replacementOk || !sightOk || !endpointOk || !focusOk || !warpSlotsOk || !penaltyOk) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
