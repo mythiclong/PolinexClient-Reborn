@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `7d84fc1` 加工作树，公开父提交 `1db98a5`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/glacite-area-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `76c7f9b` 加工作树，公开父提交 `0e288eb`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/glacite-veins-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-恢复 Glacite 矿脉筛选和寻路请求。复核候选排序、五个一组的筛选、路线长度比较、目标写入及矿脉耗尽后的回退。
+把路径规划、步型与后处理、移动按键接入可读源码构建，增加参数语义映射，验证双向生成和改动构建。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/glacite-area-20270101.json)修复 Glacite 区域起点选择，恢复缺失玩家与任务短路和跨任务读写顺序。3,342 个受控场景与原包一致。692 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。693 项内部检查通过，两种公开版源码入口产物一致。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
 - [WALK 转向](../evidence/restore/routes/rotation-read-20261231.json)修复 WALK 的坐标、角度和激活状态重复读取。7,681 次对照一致，2,650 次受控交错中旧版意外空值问题未再出现。
@@ -21,5 +21,5 @@
 
 ## 已知缺陷与后续
 
-- Glacite 矿脉筛选的备用分支重复获取矿工对象，任务阶段切换时的读写顺序待测。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
+- Glacite 同批多个落脚点无效时，按原下标依次删除可能越界。原包与重建版均复现，未改写原算法。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
 - [native 清单](../evidence/restore/native-status.tsv)仍有 31 个原生声明和 28 个未匹配签名，其中 26 个为旧注册入口。正常宏入口、实体寻路、ClickGUI 配置、Route Editor、Powder、Commission、加载屏、航点、原版整机对照和授权服务器登录交互断开重连均待验收。
