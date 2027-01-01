@@ -2,15 +2,15 @@
 
 ## 当前基线
 
-2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `e98dec5` 加工作树，公开父提交 `ddd8d4b`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/packed-entry-20270101.json` 查询。本机 `build.gradle` 单独保留。
+2027-01-01。私有分支 `codex/handoff-progress-2026-11-15`，公开分支 `main`。证据生成基线为私有 `e976fa0` 加工作树，公开父提交 `8bd4f76`。入库提交由各仓库 `git log --diff-filter=A -- .analysis/evidence/restore/routes/packed-support-20270101.json` 查询。本机 `build.gradle` 单独保留。
 
 ## 当前唯一切片
 
-还原单列邻点、附近支撑点和实体脚下落点。验证扫描边界、净空、面积排序、平局顺序和梯子回退。
+核对主求解器的二叉堆、位置索引和节点评分。验证重复键、空队列、更新顺序、浮点边界以及异常后的容器状态。
 
 ## 有效证据
 
-- [当前批次](../evidence/restore/routes/packed-entry-20270101.json)两条入口及统计的 2,954 项比较通过。备用分支 924 个调用的布尔真值已对齐，原整数 2 或 4 与 Java 的 1 仍有表示差异，未观察到结果变化。714 项内部检查通过，两种公开版源码入口产物一致。
+- [当前批次](../evidence/restore/routes/packed-support-20270101.json)单列、最近落脚点与实体支撑的 4,997 项对照通过，含 1,200 个面积排序用例。旧版测试挂钩未识别反向条件跳转，超时作废，修正测试后全部重跑。715 项内部检查通过，两种公开版源码入口产物一致。
 - [Glacite 矿脉](../evidence/restore/routes/glacite-veins-20270101.json)恢复 Glacite 矿脉选择，修正备用分支读取采矿器和候选类型检查的顺序。原包与重建版在 4,599 个受控场景中结果一致，含 6,675 次路线尝试。
 - [Powder 方向搜索](../evidence/restore/routes/powder-direction-20261231.json)修复 Powder 采矿路线 [邻域判定](../evidence/restore/routes/powder-neighborhood-20261231.json)和侧路重试、选择。402 个场景共执行 8,135 次搜索尝试，131 次转向。输入为受控缓存，不涉及实际区块和人物运动。
 - [发布包依赖](../evidence/restore/routes/runtime-libraries-20261231.json)内嵌 15 个可核验的 Maven 运行库。隔离测试通过 MiniMessage、JSON 服务、命令注解扫描和 92 个调用签名解析。移除 MiniMessage 的负控产生预期异常。
@@ -22,5 +22,5 @@
 
 ## 已知缺陷与后续
 
-- WALK 工作线程检查请求代次后仍可能发布过期结果。两侧受控交错均复现。Glacite 同批多个落脚点无效时，按原下标依次删除可能越界。原包与重建版均复现，未改写原算法。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
+- WALK 工作线程检查请求代次后仍可能发布过期结果。两侧受控交错均复现。Glacite 同批多个落脚点无效时，按原下标依次删除可能越界。原包与重建版均复现，未改写原算法。最近落脚点的非零备用模式在外循环不前进，原包与重建版限次观察一致，自然可达性未证。空缓存网址与原版叶子函数样本一致，网络下载未验。Discord 断开清理异常和开发身份的 Realms 登录告警单列。
 - [native 清单](../evidence/restore/native-status.tsv)仍有 31 个原生声明和 28 个未匹配签名，其中 26 个为旧注册入口。正常宏入口、实体寻路、ClickGUI 配置、Route Editor、Powder、Commission、加载屏、航点、原版整机对照和授权服务器登录交互断开重连均待验收。

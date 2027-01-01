@@ -57,6 +57,7 @@ public final class RouteRegression {
     private static final String PACKED_CHUNKS = "9b1d79a1ab6446f95abbdf5949c3de436b33114c32d5ce42f34666654ec4dba0";
     private static final String PACKED_CACHE = "0e45e9e0bd85c6305ebd91d66c51278f37125e593f74bfe1a943afdc9ae2e283";
     private static final String PACKED_ENTRY = "b409fab71a2cf738ad80d4cb3102e2e96e17fae899297c16dc23b2475bf648dd";
+    private static final String PACKED_SUPPORT = "364114b9204d9167387de93da70c08c733b41c418b92d93ad52367e6f8809433";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -408,6 +409,11 @@ public final class RouteRegression {
         OUTPUT.println("PackedEntry cases=" + entryStats.cases() + " sha256=" + entryStats.sha256());
         boolean entryStatsOk = entryStats.cases() == 2954 && entryStats.routes() == 232 && entryStats.lines() == 1398
                 && entryStats.faults() == 308 && entryStats.alternate() == 2166 && PACKED_ENTRY.equals(entryStats.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk || !handoffOk || !stallOk || !replacementOk || !sightOk || !endpointOk || !focusOk || !warpSlotsOk || !penaltyOk || !chunksOk || !regionFilesOk || !entryStatsOk) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var groundChecks = PackedSupportProbe.support(archive, null);
+        OUTPUT.println("PackedSupport cases=" + groundChecks.cases() + " sha256=" + groundChecks.sha256());
+        boolean groundChecksOk = groundChecks.cases() == 4997 && groundChecks.nodes() == 1563 && groundChecks.supports() == 1685
+                && groundChecks.reads() == 101996 && groundChecks.level() == 14919 && groundChecks.limits() == 3
+                && groundChecks.faults() == 405 && PACKED_SUPPORT.equals(groundChecks.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk || !handoffOk || !stallOk || !replacementOk || !sightOk || !endpointOk || !focusOk || !warpSlotsOk || !penaltyOk || !chunksOk || !regionFilesOk || !entryStatsOk || !groundChecksOk) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
