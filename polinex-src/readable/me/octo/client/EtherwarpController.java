@@ -287,7 +287,7 @@ public final class EtherwarpController
          return false;
       }
 
-      var hit = me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.a(
+      var hit = me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.castFrom(
          me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.k(),
          player.getYRot(), player.getXRot(),
          me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.i()
@@ -382,7 +382,7 @@ public final class EtherwarpController
          return false;
       }
 
-      var hit = me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.a(
+      var hit = me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.castFrom(
          me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.k(),
          player.getYRot(), player.getXRot(),
          me.octo.client.utils.player.EtherwarpTargeting.INSTANCE.i()

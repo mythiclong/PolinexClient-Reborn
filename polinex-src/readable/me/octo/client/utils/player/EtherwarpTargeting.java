@@ -63,9 +63,9 @@ public final class EtherwarpTargeting
    @NotNull
    private static Pair<Float, Float>[] preferredOffsets;
    @NotNull
-   private static BitSet IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl;
+   private static BitSet rayPassable;
    @NotNull
-   private static BitSet IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll;
+   private static BitSet blockedClearance;
    private static String[] c;
    private static String[] d;
 
@@ -228,7 +228,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
             }
             --param3[0];
          }
-         Hit hit = this.a(param2, point);
+         Hit hit = this.traceSegment(param2, point);
          if (hit.isValid() && Intrinsics.areEqual(hit.getBlock(), param1)) {
             return true;
          }
@@ -244,7 +244,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       boolean usePreferred;
       scan: {
          for (Vec3 point : this.sampleFaces(target, from, spacing)) {
-            Hit hit = this.a(from, point);
+            Hit hit = this.traceSegment(from, point);
             boolean valid = hit.isValid();
             if (guard == null) {
                usePreferred = valid;
@@ -301,7 +301,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
       ArrayList<Hit> results = new ArrayList<>();
       for (Vec3 point : var3) {
-         Hit hit = this.a(var2, point);
+         Hit hit = this.traceSegment(var2, point);
          boolean valid = hit.isValid();
          if (guard == null) {
             break;
@@ -407,7 +407,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
          Vec3 end = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(angles.a() + yaw, angles.b() + pitch)
             .normalize().scale(reach).add(from);
          Intrinsics.checkNotNullExpressionValue(end, "add(...)");
-         Hit hit = this.a(from, end);
+         Hit hit = this.traceSegment(from, end);
          if (guard == null) {
             break;
          }
@@ -428,13 +428,13 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       Vec3 end = from;
       if (guard != null) {
          if (Intrinsics.areEqual(from, zero)) {
-            return Hit.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+            return Hit.Companion.getMiss();
          }
          end = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1, param2).normalize().scale(param3).add(from);
       }
       Intrinsics.checkNotNullExpressionValue(guard == null ? zero : end, "add(...)");
-      Hit hit = this.a(from, end);
-      boolean fallback = Intrinsics.areEqual(hit, Hit.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a()) && (guard == null || param5);
+      Hit hit = this.traceSegment(from, end);
+      boolean fallback = Intrinsics.areEqual(hit, Hit.Companion.getMiss()) && (guard == null || param5);
       if (!fallback && hit != null) {
          return hit;
       }
@@ -456,42 +456,42 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
             }
          }
       }
-      return Hit.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+      return Hit.Companion.getMiss();
    }
 
    @NotNull
-   public final EtherwarpTargeting.Hit a(
-      @NotNull Vec3 param1, float param2, float param3, double param4
+   public final EtherwarpTargeting.Hit castFrom(
+      @NotNull Vec3 from, float yaw, float pitch, double reach
    ) {
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      Intrinsics.checkNotNullParameter(param1, "from");
+      Intrinsics.checkNotNullParameter(from, "from");
       Vec3 zero = Vec3.ZERO;
-      Vec3 end = param1;
+      Vec3 end = from;
       if (guard != null) {
-         if (Intrinsics.areEqual(param1, zero)) {
-            return Hit.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+         if (Intrinsics.areEqual(from, zero)) {
+            return Hit.Companion.getMiss();
          }
-         end = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2, param3).normalize().scale(param4).add(param1);
+         end = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(yaw, pitch).normalize().scale(reach).add(from);
       }
       Intrinsics.checkNotNullExpressionValue(guard == null ? zero : end, "add(...)");
-      return this.a(param1, end);
+      return this.traceSegment(from, end);
    }
 
-   private final EtherwarpTargeting.Hit a(
-      Vec3 param1, Vec3 param2
+   private final EtherwarpTargeting.Hit traceSegment(
+      Vec3 from, Vec3 to
    ) {
-      double fromX = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param1);
-      double fromY = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(param1);
-      double fromZ = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(param1);
-      double toX = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(param2);
-      double toY = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(param2);
-      double toZ = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(param2);
-      Vec3 start = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(param1);
+      double fromX = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(from);
+      double fromY = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(from);
+      double fromZ = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(from);
+      double toX = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(to);
+      double toY = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(to);
+      double toZ = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(to);
+      Vec3 start = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(from);
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
       double x = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(start);
       double y = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(start);
       double z = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(start);
-      Vec3 end = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(param2);
+      Vec3 end = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.e(to);
       double endX = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(end);
       double endY = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(end);
       double endZ = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(end);
@@ -499,7 +499,8 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       double dx = toX - fromX;
       double dy = toY - fromY;
       double dz = toZ - fromZ;
-      int limit = RangesKt.coerceAtMost((int)(IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param1, param2) * 3.0), 200);
+      // Keep the original distance budget, including a zero-iteration ray below 1/3 block.
+      int limit = RangesKt.coerceAtMost((int)(IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(from, to) * 3.0), 200);
       int stepX = (int)Math.signum(dx);
       int stepY = (int)Math.signum(dy);
       int stepZ = (int)Math.signum(dz);
@@ -520,28 +521,30 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
             SectionPos.blockToSectionCoord(pos.getX()), SectionPos.blockToSectionCoord(pos.getZ())
          );
          if (chunk == null) {
-            return Hit.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+            return Hit.Companion.getMiss();
          }
 
          BlockState state = chunk.getBlockState(pos);
          Intrinsics.checkNotNullExpressionValue(state, "getBlockState(...)");
-         if (!state.isAir() && !INSTANCE.a(state)) {
+         if (!state.isAir() && !INSTANCE.isRayPassable(state)) {
+            // Either obstruction invalidates the first solid hit. Keep its base block and state.
             BlockState above = chunk.getBlockState(pos.above());
             Intrinsics.checkNotNullExpressionValue(above, "getBlockState(...)");
-            if (!INSTANCE.b(above)) {
+            if (!INSTANCE.hasClearance(above)) {
                return new Hit(false, pos, state);
             }
             BlockState upper = chunk.getBlockState(pos.above(2));
             Intrinsics.checkNotNullExpressionValue(upper, "getBlockState(...)");
-            if (!INSTANCE.b(upper)) {
+            if (!INSTANCE.hasClearance(upper)) {
                return new Hit(false, pos, state);
             }
             return new Hit(true, pos, state);
          }
 
          if (x == endX && y == endY && z == endZ) {
-            return Hit.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+            return Hit.Companion.getMiss();
          }
+         // Resolve simultaneous crossings in X, Y, Z order, visiting one cell at a time.
          if (nextX <= nextY && nextX <= nextZ) {
             nextX += deltaX;
             x += stepX;
@@ -553,21 +556,19 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
             z += stepZ;
          }
       }
-      return Hit.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a();
+      return Hit.Companion.getMiss();
    }
 
-   public final boolean a(@NotNull BlockState var1) {
-      short var10001 = -4902;
-      short var10002 = 7896;
-      Intrinsics.checkNotNullParameter(var1, "state");
-      return IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl.get(Block.getId(var1));
+   public final boolean isRayPassable(@NotNull BlockState state) {
+      Intrinsics.checkNotNullParameter(state, "state");
+      return rayPassable.get(Block.getId(state));
    }
 
-   public final boolean b(@NotNull BlockState param1) {
+   public final boolean hasClearance(@NotNull BlockState state) {
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      Intrinsics.checkNotNullParameter(param1, "state");
-      int id = Block.getId(param1);
-      return IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl.get(id) && (guard == null || !IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll.get(id));
+      Intrinsics.checkNotNullParameter(state, "state");
+      int id = Block.getId(state);
+      return rayPassable.get(id) && (guard == null || !blockedClearance.get(id));
    }
 
    @NotNull
@@ -592,8 +593,8 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
    }
 
    @NotNull
-   public final BitSet l() {
-      return IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl;
+   public final BitSet getRayPassable() {
+      return rayPassable;
    }
 
    @NotNull
@@ -626,7 +627,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
                   Intrinsics.checkNotNullExpressionValue(lower, "getBlockState(...)");
                   BlockState upper = level.getBlockState(pos.above(2));
                   Intrinsics.checkNotNullExpressionValue(upper, "getBlockState(...)");
-                  if (this.b(lower) && this.b(upper)) {
+                  if (this.hasClearance(lower) && this.hasClearance(upper)) {
                      double distance = Math.sqrt(pos.distToLowCornerSqr(origin.getX(), origin.getY(), origin.getZ()));
                      if (!(distance > param1)) {
                         Hit hit = this.a(pos, eyes);
@@ -656,7 +657,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
 
    private static final boolean testDirection(Vec3 from, double reach, BlockPos target, float yaw, float pitch) {
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
-      Hit hit = INSTANCE.a(from, yaw, RangesKt.coerceIn(pitch, -90.0F, 90.0F), reach);
+      Hit hit = INSTANCE.castFrom(from, yaw, RangesKt.coerceIn(pitch, -90.0F, 90.0F), reach);
       return hit.isValid() && (guard == null || Intrinsics.areEqual(hit.getBlock(), target));
    }
 
@@ -899,7 +900,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
                         }
                      }
 
-                     IlIlIlIIIIIlIllllllIllIIIIllIlIIlIIIlllllIllIIlIIlIIIllIlIlIIllIlIIllIIllllIlIIllIlIl = var26;
+                     rayPassable = var26;
                      BitSet var27 = new BitSet(65536);
                      var8 = var27;
                      var9 = false;
@@ -936,7 +937,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
                         }
                      }
 
-                     IIllllIllllIIIIllIIlIllIIlIllIlIlllIlIlIlIIIllIllIllIllIlIIIlllIlllIlIllllIlIIlIIllll = var27;
+                     blockedClearance = var27;
                      break pxClinit;
                   }
 
@@ -1274,7 +1275,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       Intrinsics.checkNotNullExpressionValue(eyes, "getEyePosition(...)");
       Vec3 center = Vec3.atCenterOf(blockPos);
       Intrinsics.checkNotNullExpressionValue(center, "atCenterOf(...)");
-      Hit hit = this.a(eyes, center);
+      Hit hit = this.traceSegment(eyes, center);
       Vec3 low = base.add(0.0, 1.27, 0.0);
       Intrinsics.checkNotNullExpressionValue(low, "add(...)");
       int visibleLow = a(blockPos, low, 0.0, 4, null);
@@ -1302,7 +1303,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
       int count = 0;
       for (Vec3 point : INSTANCE.sampleFaces(blockPos, vec3, d)) {
-         Hit hit = INSTANCE.a(vec3, point);
+         Hit hit = INSTANCE.traceSegment(vec3, point);
          boolean valid = hit.isValid();
          if (guard == null) {
             return valid ? 1 : 0;
@@ -1344,13 +1345,13 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       if (reach <= 0.0 || Intrinsics.areEqual(from, Vec3.ZERO)) {
          return false;
       }
-      Hit direct = this.a(from, point);
+      Hit direct = this.traceSegment(from, point);
       if (!direct.isValid() || !Intrinsics.areEqual(direct.getBlock(), pos)) {
          return false;
       }
       lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI angles = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(from, point);
       lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI rounded = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.b(angles.a(), angles.b());
-      Hit hit = this.a(from, rounded.a(), rounded.b(), reach);
+      Hit hit = this.castFrom(from, rounded.a(), rounded.b(), reach);
       return hit.isValid() && Intrinsics.areEqual(hit.getBlock(), pos);
    }
 
@@ -1474,7 +1475,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
 
    public static final class Hit {
       @NotNull
-      public static EtherwarpTargeting.Hit.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl;
+      public static EtherwarpTargeting.Hit.Companion Companion;
       private final boolean valid;
       @Nullable
       private final BlockPos block;
@@ -1484,7 +1485,7 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
       private Vec3 aim;
       private int score;
       @NotNull
-      private static EtherwarpTargeting.Hit IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+      private static EtherwarpTargeting.Hit MISS;
       private static String[] a;
       private static String[] b;
 
@@ -1527,27 +1528,23 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
          this.score = score;
       }
 
-      public final boolean f() {
+      public final boolean component1() {
          return this.valid;
       }
 
       @Nullable
-      public final BlockPos g() {
+      public final BlockPos component2() {
          return this.block;
       }
 
       @Nullable
-      public final BlockState h() {
+      public final BlockState component3() {
          return this.state;
       }
 
       @NotNull
-      public final EtherwarpTargeting.Hit a(
-         boolean var1, @Nullable BlockPos var2, @Nullable BlockState var3
-      ) {
-         return new EtherwarpTargeting.Hit(
-            var1, var2, var3
-         );
+      public final Hit copy(boolean valid, @Nullable BlockPos block, @Nullable BlockState state) {
+         return new Hit(valid, block, state);
       }
 
       @NotNull
@@ -1732,8 +1729,8 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
                a = var5;
                b = new String[3];
                // R2025: original result <clinit> stores both the companion and the miss singleton.
-               IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = new EtherwarpTargeting.Hit.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll((kotlin.jvm.internal.DefaultConstructorMarker) null);
-               IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll = new EtherwarpTargeting.Hit(
+               Companion = new EtherwarpTargeting.Hit.Companion((kotlin.jvm.internal.DefaultConstructorMarker) null);
+               MISS = new EtherwarpTargeting.Hit(
                   false, null, null
                );
                break pxClinit;
@@ -2035,38 +2032,36 @@ return 57.0 + (double)var4.getIntOr("tuned_transmission", 0);
          return b[var2];
       }
 
-      public static final Hit i() {
-         return IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+      public static final Hit accessMiss() {
+         return MISS;
       }
 
-      public static Hit a(Hit var0, boolean var1, BlockPos var2, BlockState var3, int var4, Object var5) {
-         // PX-FIX default-bridge prologue simplified: the jar also null-checks the obfuscator's
-         // static array (arr = <sibling>.h()) before each mask assignment; that array is built in
-         // <clinit> and is never null, so the three mask tests below are the observable behaviour.
-         if ((var4 & 1) != 0) {
-            var1 = var0.valid;
+      public static Hit copyDefault(
+         Hit source, boolean valid, BlockPos block, BlockState state, int mask, Object marker
+      ) {
+         lllIlIIllIlIIIIIllllIllIlllllIlIIIIIIlIlIllIIlIIlllIllIlllllIIIIIIlIIIIIlIllllIlllIll[] guard = IlIllIIllIIIlllIlIIlIlIIIIIIlIIlIIlllIIIlIllIllllIlIIlIIlllIIIllIllIllIIlIIIlllllIllI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.h();
+         int inheritState = mask & 1;
+         if (guard != null) {
+            if (inheritState != 0) valid = source.valid;
+            if ((mask & 2) != 0) block = source.block;
+            inheritState = mask & 4;
          }
-         if ((var4 & 2) != 0) {
-            var2 = var0.block;
-         }
-         if ((var4 & 4) != 0) {
-            var3 = var0.state;
-         }
-         return var0.a(var1, var2, var3);
+         // The alternate path carries the first bit directly to the state test.
+         if (inheritState != 0) state = source.state;
+         return source.copy(valid, block, state);
       }
 
-      public static final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll {
-         public static net.minecraft.core.Direction[] IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl = null; // PX-FIX missing field
-         public llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll(kotlin.jvm.internal.DefaultConstructorMarker var1) {
+      public static final class Companion {
+         public Companion(kotlin.jvm.internal.DefaultConstructorMarker marker) {
             this();
          }
 
-         private llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll() {
+         private Companion() {
          }
 
          @NotNull
-         public final EtherwarpTargeting.Hit a() {
-            return EtherwarpTargeting.Hit.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll;
+         public final EtherwarpTargeting.Hit getMiss() {
+            return Hit.accessMiss();
          }
       }
    }

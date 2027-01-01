@@ -62,6 +62,7 @@ public final class RouteRegression {
     private static final String ETHERWARP_TICK = "f12d19c33e1dbfefdb93b7a500d3df8eef6685b5b60108bc4f4e2cb3724b6bdb";
     private static final String ETHERWARP_ACTION = "92822b2955223cfcac9fee47addc5419ffcb39df425763e261caac90f73335d7";
     private static final String ETHERWARP_TARGET = "799802ca900ac6362bfc8b4aed1bae290702af94672d19da6da814cdfa50b8bb";
+    private static final String ETHERWARP_WORLD = "23e3a8de1d8b5c84559ac45699af805ea0bfa8950e9f98d75464fc78d2d28065";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -442,6 +443,12 @@ public final class RouteRegression {
                 && warpAim.angular() == 21877 && warpAim.castChecks() == 9435 && warpAim.alternateChecks() == 59
                 && warpAim.selected() == 472 && warpAim.fine() == 7 && warpAim.faults() == 88 && warpAim.exceptional() == 175
                 && ETHERWARP_TARGET.equals(warpAim.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk || !handoffOk || !stallOk || !replacementOk || !sightOk || !endpointOk || !focusOk || !warpSlotsOk || !penaltyOk || !chunksOk || !regionFilesOk || !entryStatsOk || !groundChecksOk || !heapChecksOk || !warpTickOk || !warpActionOk || !warpAimOk) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var warpWorld = EtherwarpWorldProbe.rays(archive, null);
+        OUTPUT.println("EtherwarpWorld cases=" + warpWorld.cases() + " sha256=" + warpWorld.sha256());
+        boolean warpWorldOk = warpWorld.cases() == 6909 && warpWorld.reads() == 325033 && warpWorld.rays() == 32915
+                && warpWorld.angles() == 3257 && warpWorld.bridges() == 4385 && warpWorld.valid() == 1622
+                && warpWorld.rejected() == 788 && warpWorld.selected() == 74 && warpWorld.faults() == 77
+                && warpWorld.invalid() == 133 && ETHERWARP_WORLD.equals(warpWorld.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk || !forecastOk || !segmentsOk || !dispatchOk || !overlayOk || !approachOk || !progressOk || !smoothingOk || !linksOk || !handoffOk || !stallOk || !replacementOk || !sightOk || !endpointOk || !focusOk || !warpSlotsOk || !penaltyOk || !chunksOk || !regionFilesOk || !entryStatsOk || !groundChecksOk || !heapChecksOk || !warpTickOk || !warpActionOk || !warpAimOk || !warpWorldOk) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
