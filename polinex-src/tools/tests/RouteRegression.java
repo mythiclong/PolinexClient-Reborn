@@ -37,6 +37,7 @@ public final class RouteRegression {
     private static final String GLACITE_AREA = "ebf8090ccf5ebf36a55ee28101715fa3c7eec6b0d6255b0df0d441954086a08d";
     private static final String GLACITE_VEIN = "e8be34ffc0e85296f4a867038c472b8d723c87147d753082a694e94c49c7234d";
     private static final String WALK_DIRECTION = "9cc969ebcba7713c90c2377564a00d9e0861b516de8d5d5c4ad2dc0dfc6b6538";
+    private static final String STEP_PHYSICS = "89241236d9381ab377a5ecad361c6e73eb991d13343a54e46cc0a1c3061d3de4";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -271,6 +272,11 @@ public final class RouteRegression {
                 && directions.forecasts() == 34603 && directions.sideMoves() == 288 && directions.sideRight() == 154
                 && directions.overrides() == 188 && directions.failures() == 171 && directions.invalid() == 3
                 && WALK_DIRECTION.equals(directions.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var physics = StepPhysicsProbe.compare(archive, null);
+        OUTPUT.println("StepPhysics cases=" + physics.cases() + " sha256=" + physics.sha256());
+        boolean physicsOk = physics.cases() == 5064 && physics.steps() == 13122 && physics.contacts() == 59800
+                && physics.blocked() == 2430 && physics.rises() == 453 && physics.jumps() == 949
+                && physics.injected() == 148 && physics.invalid() == 9 && STEP_PHYSICS.equals(physics.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint || !veinRouting || !directionOk || !physicsOk) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }

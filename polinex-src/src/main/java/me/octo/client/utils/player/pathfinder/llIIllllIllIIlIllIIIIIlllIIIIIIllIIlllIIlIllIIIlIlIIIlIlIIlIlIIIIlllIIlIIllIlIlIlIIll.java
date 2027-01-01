@@ -225,282 +225,102 @@ public final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIl
 
    @Nullable
    public static me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
-      @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0,
-      double var1,
-      double var3,
-      @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var5,
-      boolean var6,
-      double var7,
-      int var9,
-      Object var10
+      @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll simulator,
+      double forward, double strafe, @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI lastState,
+      boolean usePlayerSpeed, double margin, int mask, Object marker
    ) {
-      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      if (mode != 0 && (var9 & 8) != 0) {
-         var6 = false;
-      }
-      if ((var9 & 16) != 0) {
-         var7 = 0.0;
-      }
-      return var0.a(var1, var3, var5, var6, var7);
+      boolean normal = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k() != 0;
+      if (normal && (mask & 8) != 0) usePlayerSpeed = false;
+      if ((mask & (normal ? 16 : 8)) != 0) margin = 0.0;
+      return simulator.a(forward, strafe, lastState, usePlayerSpeed, margin);
    }
 
    @Nullable
    public static me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
-      @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll var0,
-      double var1,
-      double var3,
-      boolean var5,
-      @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var6,
-      boolean var7,
-      double var8,
-      int var10,
-      Object var11
+      @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll simulator,
+      double forward, double strafe, boolean jump, @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI lastState,
+      boolean usePlayerSpeed, double margin, int mask, Object marker
+   ) {
+      boolean normal = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j() == 0;
+      if (normal && (mask & 16) != 0) usePlayerSpeed = false;
+      if ((mask & (normal ? 32 : 16)) != 0) margin = 0.0;
+      return simulator.a(forward, strafe, jump, lastState, usePlayerSpeed, margin);
+   }
+
+   @Nullable
+   public final me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
+      double forward, double strafe, @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI lastState, boolean usePlayerSpeed, double margin
+   ) {
+      Intrinsics.checkNotNullParameter(lastState, "lastState");
+      return this.a(forward, strafe, false, lastState, usePlayerSpeed, margin);
+   }
+
+   @Nullable
+   public final me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
+      double forward, double strafe, boolean jump, @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI lastState, boolean usePlayerSpeed, double margin
    ) {
       int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
-      if (mode == 0 && (var10 & 16) != 0) {
-         var7 = false;
-      }
-      if ((var10 & 32) != 0) {
-         var8 = 0.0;
-      }
-      return var0.a(var1, var3, var5, var6, var7, var8);
-   }
+      Intrinsics.checkNotNullParameter(lastState, "lastState");
+      if (mode != 0) return null;
+      LocalPlayer player = this.a().player;
+      if (player == null) return null;
+      ClientLevel level = this.a().level;
+      if (level == null) return null;
 
-   @Nullable
-   public final me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
-      double var1,
-      double var3,
-      @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var5,
-      boolean var6,
-      double var7
-   ) {
-      short var10001 = -14902;
-      short var10002 = 10021;
-      Intrinsics.checkNotNullParameter(var5, "lastState");
-      return this.a(var1, var3, false, var5, var6, var7);
-   }
-
-   @Nullable
-   public final me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI a(
-      double var1,
-      double var3,
-      boolean var5,
-      @NotNull me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var6,
-      boolean var7,
-      double var8
-   ) { float var16 = 0.0f; // PX-FIX hoist
-        
-      Object var71 = null; // PX-FIX
-      boolean var70 = false; // PX-FIX
-      Object var67 = null; // PX-FIX
-      Object var63 = null; // PX-FIX
-      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
-      short var10002 = -14908;
-      short var10003 = 26084;
-      Intrinsics.checkNotNullParameter(var6, "lastState");
-      int var10 = var10000;
-      if (var10 == 0) {
-         LocalPlayer var59 = this.a().player;
-         if (var59 != null) {
-            LocalPlayer var11 = var59;
-            if (var10 == 0) {
-               ClientLevel var60 = this.a().level;
-               if (var60 != null) {
-                  ClientLevel var12 = var60;
-                  Vec3 var13 = var6.a();
-                  Vec3 var14 = var6.b();
-                  float var15 = var6.c();
-                   var16 = var6.d();
-                  boolean var17 = var6.e();
-                  double var18 = var11.getBbWidth() / 2.0;
-                  float var20 = var11.getBbHeight();
-                  AABB var21 = new AABB(
-                     var13.x - var18 - var8, var13.y, var13.z - var18 - var8, var13.x + var18 + var8, var13.y + var20, var13.z + var18 + var8
-                  );
-                  boolean var22 = this.c(var12, var11, var21, var14);
-                  if (var10 == 0) {
-                     AttributeInstance var61 = var11.getAttribute(Attributes.MOVEMENT_SPEED);
-                     if (var61 != null) {
-                        AttributeInstance var23 = var61;
-                        Set var62 = var23.getModifiers();
-                        var10002 = -14900;
-                        var10003 = 12396;
-                        Intrinsics.checkNotNullExpressionValue(var62, "getModifiers(...)");
-                        Iterable var25 = var62;
-                        boolean var26 = false;
-                        Iterator var27 = var25.iterator();
-
-                        label130:
-                        while (true) {
-                           if (var27.hasNext()) {
-                              Object var28 = var27.next();
-                              var63 = var28;
-
-                              while (true) {
-                                 AttributeModifier var29 = (AttributeModifier)var63;
-                                 boolean var30 = false;
-                                 Identifier var64 = var29.id();
-                                 short var10001 = -14903;
-                                 var10002 = 6576;
-                                 if (!var64.equals(UUID.fromString("662A6B8D-DA3E-4C1C-8813-96EA6097278D"))) {
-                                    continue label130;
-                                 }
-
-                                 var63 = var28;
-                                 if (var10 == 0) {
-                                    break label130;
-                                 }
-                              }
-                           }
-
-                           var63 = null;
-                           break;
-                        }
-
-                        label146: {
-                           AttributeModifier var24 = (AttributeModifier)var63;
-                           double var56 = var7 ? var23.getValue() / var23.getBaseValue() : 2.0;
-                           var10000 = ((var11.isSprinting()) ? 1 : 0);
-                           if (var10 == 0) {
-                              if ((var10000 != 0)) {
-                                 var67 = var56 + (var10 == 0 && var24 != null ? var24.amount() : 0.3);
-                                 break label146;
-                              }
-
-                              double var79;
-                              var10000 = (var79 = var1 - 0.0) == 0.0 ? 0 : (var79 < 0.0 ? -1 : 1);
-                           }
-
-                           if (var10 == 0) {
-                              var10000 = (((var10000 == 0) ? 1 : 0));
-                           }
-
-                           if ((var10000 != 0)) {
-                              double var80;
-                              var10000 = (var80 = var3 - 0.0) == 0.0 ? 0 : (var80 < 0.0 ? -1 : 1);
-                              if (var10 == 0) {
-                                 var10000 = (((var10000 == 0) ? 1 : 0));
-                              }
-
-                              if ((var10000 != 0)) {
-                                 var67 = 0.0;
-                                 break label146;
-                              }
-                           }
-
-                           var67 = var56;
-                        }
-
-                        double var33;
-                        double var35;
-                        double var37;
-                        double var39;
-                        double var43;
-                        double var45;
-                        label100: {
-                           double var57 =((Double)( var67));
-                           double var58 = 1.0;
-                           double var31 = var17 ? 0.6 : 1.0;
-                           var33 = var14.x * var31 * 0.91;
-                           var35 = var22 ? 0.1 * var57 * var58 : 0.02 * var57;
-                           var37 = var14.z * var31 * 0.91;
-                           var39 = var22 ? 0.1 * var57 * var58 : 0.02 * var57;
-                           float var41 = var15 + 180.0F;
-                           float var42 = var41 + 90.0F;
-                           var43 = (
-                                 var1
-                                       * (float)Math.sin(
-                                          IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                             .f(var41)
-                                       )
-                                    + var3
-                                       * (float)Math.sin(
-                                          IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                             .f(var42)
-                                       )
-                              )
-                              / IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-                           var45 = (
-                                 var1
-                                       * -(
-                                          (float)Math.cos(
-                                             IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                                .f(var41)
-                                          )
-                                       )
-                                    + var3
-                                       * -(
-                                          (float)Math.cos(
-                                             IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                                .f(var42)
-                                          )
-                                       )
-                              )
-                              / IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
-                           if (var10 == 0) {
-                              MobEffectInstance var68 = var11.getEffect(MobEffects.JUMP_BOOST);
-                              if (var68 != null) {
-                                 var10000 = var68.getAmplifier();
-                                 break label100;
-                              }
-                           }
-
-                           var10000 = 0;
-                        }
-
-                        double var48;
-                        double var50;
-                        label147: {
-                           int var47 = var10000;
-                           var48 = var33 + var35 * var43;
-                           var50 = var37 + var39 * var45;
-                           var70 = var22;
-                           label93:
-                           if (var10 == 0) {
-                              if (var22) {
-                                 var70 = var5;
-                                 if (var10 != 0) {
-                                    break label93;
-                                 }
-
-                                 if (var5) {
-                                    var71 = 0.42 + var47 * 0.1;
-                                    break label147;
-                                 }
-                              }
-
-                              var70 = var22;
-                           }
-
-                           var71 = (var70 ? -0.08 : var14.y - 0.08) * 0.98;
-                        }
-
-                        double var52 =((Double)( var71));
-                        Vec3 var54 = this.a(var12, var11, var21, new Vec3(var48, var52, var50), var22);
-                        Vec3 var72 = var13.add(var54);
-                        var10002 = -14894;
-                        var10003 = 32155;
-                        Intrinsics.checkNotNullExpressionValue(var72, "add(...)");
-                        Vec3 var55 = var72;
-                        Vec3 var78 = var54.subtract(0.0, IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, 0.0);
-                        short var10005 = -14904;
-                        short var10006 = -20473;
-                        Intrinsics.checkNotNullExpressionValue(var78, "subtract(...)");
-                        return new me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-                           var55, var78, var15, var16, var22
-                        );
-                     }
-                  }
-
-                  return null;
-               }
-            }
-
-            return null;
+      Vec3 position = lastState.a();
+      Vec3 velocity = lastState.b();
+      float yaw = lastState.c();
+      float pitch = lastState.d();
+      boolean wasOnGround = lastState.e();
+      double halfWidth = player.getBbWidth() / 2.0;
+      float height = player.getBbHeight();
+      AABB box = new AABB(
+         position.x - halfWidth - margin, position.y, position.z - halfWidth - margin,
+         position.x + halfWidth + margin, position.y + height, position.z + halfWidth + margin
+      );
+      boolean grounded = this.c(level, player, box, velocity);
+      AttributeInstance speed = player.getAttribute(Attributes.MOVEMENT_SPEED);
+      if (speed == null) return null;
+      Set<AttributeModifier> modifiers = speed.getModifiers();
+      Intrinsics.checkNotNullExpressionValue(modifiers, "getModifiers(...)");
+      Iterable<AttributeModifier> ordered = modifiers;
+      AttributeModifier sprintModifier = null;
+      for (AttributeModifier modifier : ordered) {
+         // The original compares an Identifier with a UUID, even on this version of Minecraft.
+         Identifier id = modifier.id();
+         if (id.equals(UUID.fromString("662A6B8D-DA3E-4C1C-8813-96EA6097278D"))) {
+            sprintModifier = modifier;
+            break;
          }
       }
 
-      return null;
+      double base = usePlayerSpeed ? speed.getValue() / speed.getBaseValue() : 2.0;
+      double multiplier = player.isSprinting()
+         ? base + (sprintModifier == null ? 0.3 : sprintModifier.amount())
+         : (forward == 0.0 && strafe == 0.0 ? 0.0 : base);
+      // Drag uses the previous sample. Acceleration and jumping use the new contact test.
+      double drag = wasOnGround ? 0.6 : 1.0;
+      double motionX = velocity.x * drag * 0.91;
+      double accelerationX = grounded ? 0.1 * multiplier * 1.0 : 0.02 * multiplier;
+      double motionZ = velocity.z * drag * 0.91;
+      double accelerationZ = grounded ? 0.1 * multiplier * 1.0 : 0.02 * multiplier;
+      float facing = yaw + 180.0F;
+      float lateral = facing + 90.0F;
+      double inputX = (forward * (float)Math.sin(IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.f(facing))
+         + strafe * (float)Math.sin(IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.f(lateral))) / IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+      double inputZ = (forward * -(float)Math.cos(IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.f(facing))
+         + strafe * -(float)Math.cos(IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.f(lateral))) / IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IllllIlIIIlIlIIlIlIIIlIlIllllIIIlIllIIIIlllllIlIIIlIIlllIIIIlIIllIlIIlIlllIlIIIlIlIIl;
+      MobEffectInstance boost = player.getEffect(MobEffects.JUMP_BOOST);
+      int amplifier = boost == null ? 0 : boost.getAmplifier();
+      double dx = motionX + accelerationX * inputX;
+      double dz = motionZ + accelerationZ * inputZ;
+      double dy = grounded && jump ? 0.42 + amplifier * 0.1 : (grounded ? -0.08 : velocity.y - 0.08) * 0.98;
+      Vec3 displacement = this.a(level, player, box, new Vec3(dx, dy, dz), grounded);
+      Vec3 nextPosition = position.add(displacement);
+      Intrinsics.checkNotNullExpressionValue(nextPosition, "add(...)");
+      Vec3 nextVelocity = displacement.subtract(0.0, IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl, 0.0);
+      Intrinsics.checkNotNullExpressionValue(nextVelocity, "subtract(...)");
+      return new me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(nextPosition, nextVelocity, yaw, pitch, grounded);
    }
 
    public final boolean k() {
@@ -511,250 +331,93 @@ public final class llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIl
       llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = var1;
    }
 
-   private final Vec3 a(Level var1, Entity var2, AABB var3, Vec3 var4, boolean var5) { double var16 = 0.0; // PX-FIX hoist
-        
-      boolean var30 = false; // PX-FIX
-      boolean var24 = false; // PX-FIX
-      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j();
+   private final Vec3 a(Level level, Entity entity, AABB box, Vec3 requested, boolean grounded) {
+      boolean normal = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.j() == 0;
       IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = 0.0;
       llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = false;
-      int var6 = var10000;
-      Vec3 var7 = this.a(var1, var2, var3, var4);
-      double var33;
-      var10000 = (var33 = var7.x - var4.x) == 0.0 ? 0 : (var33 < 0.0 ? -1 : 1);
-      if (var6 == 0) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
-      }
+      Vec3 direct = this.a(level, entity, box, requested);
+      boolean clipped = (direct.x == requested.x) != normal || (direct.z == requested.z) != normal;
+      if (normal && !clipped) return direct;
 
-      label70: {
-         if ((var10000 != 0)) {
-            double var34;
-            var10000 = (var34 = var7.z - var4.z) == 0.0 ? 0 : (var34 < 0.0 ? -1 : 1);
-            if (var6 == 0) {
-               var10000 = (((var10000 == 0) ? 1 : 0));
-            }
-
-            if ((var10000 != 0)) {
-               var24 = false;
-               break label70;
-            }
-         }
-
-         var24 = true;
-      }
-
-      boolean var8 = var24;
-      int var25 =(( var8) ? 1 : 0);
-      if (var6 == 0) {
-         if (!var8) {
-            return var7;
-         }
-
-         var25 =(( var5) ? 1 : 0);
-      }
-
-      double var9 =(( ((var25 != 0 ? 1 : 0)!= 0) ? var2.maxUpStep() : 0.0));
-      Vec3 var12 = this.a(var1, var2, var3, new Vec3(0.0, var9, 0.0));
-      AABB var26 = var3.move(var12);
-      short var10002 = -14897;
-      short var10003 = 14244;
-      Intrinsics.checkNotNullExpressionValue(var26, "move(...)");
-      AABB var11 = var26;
-      Vec3 var13 = this.a(var1, var2, var11, new Vec3(var4.x, 0.0, var4.z));
-      AABB var27 = var11.move(var13);
-      var10002 = -14901;
-      var10003 = 16819;
-      Intrinsics.checkNotNullExpressionValue(var27, "move(...)");
-      var11 = var27;
-      Vec3 var14 = this.a(var1, var2, var11, new Vec3(0.0, -var9, 0.0));
-      Vec3 var15 = new Vec3(var13.x, var12.y + var14.y, var13.z);
-      IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = var15.y;
-       var16 = var7.x * var7.x + var7.z * var7.z;
-      double var18 = var15.x * var15.x + var15.z * var15.z;
-      Vec3 var20 = var18 > var16 ? var15 : var7;
-      double var35;
-      var25 = (var35 = var20.x - var4.x) == 0.0 ? 0 : (var35 < 0.0 ? -1 : 1);
-      if (var6 == 0) {
-         var25 = (((var25 == 0) ? 1 : 0));
-      }
-
-      label61: {
-         if ((var25 != 0)) {
-            double var36;
-            var25 = (var36 = var20.z - var4.z) == 0.0 ? 0 : (var36 < 0.0 ? -1 : 1);
-            if (var6 == 0) {
-               var25 = (((var25 == 0) ? 1 : 0));
-            }
-
-            if ((var25 != 0)) {
-               var30 = false;
-               break label61;
-            }
-         }
-
-         var30 = true;
-      }
-
-      llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = var30;
-      return var20;
+      double height = (normal ? grounded : clipped) ? entity.maxUpStep() : 0.0;
+      Vec3 up = this.a(level, entity, box, new Vec3(0.0, height, 0.0));
+      AABB raised = box.move(up);
+      Intrinsics.checkNotNullExpressionValue(raised, "move(...)");
+      Vec3 across = this.a(level, entity, raised, new Vec3(requested.x, 0.0, requested.z));
+      AABB shifted = raised.move(across);
+      Intrinsics.checkNotNullExpressionValue(shifted, "move(...)");
+      Vec3 down = this.a(level, entity, shifted, new Vec3(0.0, -height, 0.0));
+      Vec3 stepped = new Vec3(across.x, up.y + down.y, across.z);
+      // The next velocity subtracts this rise even if the direct candidate wins.
+      IIllIlIIIIlIllllllllllIlIIllIIIIllIlIllIlllIIlIIlIIIIIlIlIIlIlIIlIllIllIIIIIllllIlIIl = stepped.y;
+      double directDistance = direct.x * direct.x + direct.z * direct.z;
+      double steppedDistance = stepped.x * stepped.x + stepped.z * stepped.z;
+      Vec3 result = steppedDistance > directDistance ? stepped : direct;
+      llIIlIIIlIlIlIIIllIlIlllllllllIllIlIlIIIlIlIllIllIIIllIIlllllIIllIlIIlIllllIlIllIlllI = (result.x == requested.x) != normal || (result.z == requested.z) != normal;
+      return result;
    }
 
-   private final Vec3 a(Level var1, Entity var2, AABB var3, Vec3 var4) { AABB var16 = null; // PX-FIX hoist
-        
-      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      AABB var6 = var3;
-      double var7 = var4.x;
-      int var5 = var10000;
-      double var9 = var4.y;
-      double var11 = var4.z;
-      double var20;
-      var10000 = (var20 = var9 - 0.0) == 0.0 ? 0 : (var20 < 0.0 ? -1 : 1);
-      if (var5 != 0) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
+   private final Vec3 a(Level level, Entity entity, AABB box, Vec3 requested) {
+      boolean normal = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k() != 0;
+      double dx = requested.x;
+      double dy = requested.y;
+      double dz = requested.z;
+      if ((dy != 0.0) == normal) {
+         dy = Shapes.collide(Axis.Y, box, level.getBlockCollisions(entity, box.expandTowards(0.0, dy, 0.0)), dy);
+         box = box.move(0.0, dy, 0.0);
+         Intrinsics.checkNotNullExpressionValue(box, "move(...)");
       }
-
-      if ((var10000 == 0)) {
-         var9 = Shapes.collide(Axis.Y, var3, var1.getBlockCollisions(var2, var3.expandTowards(0.0, var9, 0.0)), var9);
-         AABB var14 = var3.move(0.0, var9, 0.0);
-         short var10002 = -14901;
-         short var10003 = 16819;
-         Intrinsics.checkNotNullExpressionValue(var14, "move(...)");
-         var6 = var14;
+      if ((dx != 0.0) == normal) {
+         dx = Shapes.collide(Axis.X, box, level.getBlockCollisions(entity, box.expandTowards(dx, 0.0, 0.0)), dx);
+         box = box.move(dx, 0.0, 0.0);
+         Intrinsics.checkNotNullExpressionValue(box, "move(...)");
       }
-
-      double var21;
-      var10000 = (var21 = var7 - 0.0) == 0.0 ? 0 : (var21 < 0.0 ? -1 : 1);
-      if (var5 != 0) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
+      if ((dz != 0.0) == normal) {
+         dz = Shapes.collide(Axis.Z, box, level.getBlockCollisions(entity, box.expandTowards(0.0, 0.0, dz)), dz);
       }
-
-      if ((var10000 == 0)) {
-         var7 = Shapes.collide(Axis.X, var6, var1.getBlockCollisions(var2, var6.expandTowards(var7, 0.0, 0.0)), var7);
-          var16 = var6.move(var7, 0.0, 0.0);
-         short var18 = -14901;
-         short var19 = 16819;
-         Intrinsics.checkNotNullExpressionValue(var16, "move(...)");
-         var6 = var16;
-      }
-
-      double var22;
-      var10000 = (var22 = var11 - 0.0) == 0.0 ? 0 : (var22 < 0.0 ? -1 : 1);
-      if (var5 != 0) {
-         var10000 = (((var10000 == 0) ? 1 : 0));
-      }
-
-      if ((var10000 == 0)) {
-         var11 = Shapes.collide(Axis.Z, var6, var1.getBlockCollisions(var2, var6.expandTowards(0.0, 0.0, var11)), var11);
-      }
-
-      return new Vec3(var7, var9, var11);
+      return new Vec3(dx, dy, dz);
    }
 
-   private final double b(Level var1, Entity var2, AABB var3, Vec3 var4) {
-       double var16 = 0.0; // PX-FIX decl var16
-      int var10000 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      AABB var10001 = var3.expandTowards(var4.x, 0.0, var4.z);
-      short var10003 = -14905;
-      short var10004 = 4258;
-      Intrinsics.checkNotNullExpressionValue(var10001, "expandTowards(...)");
-      AABB var6 = var10001;
-      double var7 = 0.0;
-      int var5 = var10000;
-      Iterator var9 = var1.getBlockCollisions(var2, var6).iterator();
-
-      while (true) {
-         if (var9.hasNext()) {
-            Object var14 = var9.next();
-            short var10002 = -14912;
-            var10003 = -5904;
-            Intrinsics.checkNotNullExpressionValue(var14, "next(...)");
-            VoxelShape var10 = (VoxelShape)var14;
-            AABB var15 = var10.bounds();
-            var10002 = -14899;
-            var10003 = -16908;
-            Intrinsics.checkNotNullExpressionValue(var15, "bounds(...)");
-            AABB var11 = var15;
-            var16 = var11.maxY;
-            if (var5 == 0) {
-               break;
-            }
-
-            double var18 = var3.minY;
-            if (var5 != 0) {
-               if (!(var11.maxY > var3.minY)) {
-                  continue;
-               }
-
-               var16 = var11.maxY;
-               var18 = var3.minY;
-            }
-
-            double var12 = var16 - var18;
-            double var17 = var12;
-            if (var5 != 0) {
-               if (!(var12 > var7)) {
-                  continue;
-               }
-
-               var17 = var12;
-            }
-
-            var7 = var17;
-            if (var5 != 0) {
-               continue;
-            }
+   private final double b(Level level, Entity entity, AABB box, Vec3 requested) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      AABB sweep = box.expandTowards(requested.x, 0.0, requested.z);
+      Intrinsics.checkNotNullExpressionValue(sweep, "expandTowards(...)");
+      double maxRise = 0.0;
+      Iterator<?> shapes = level.getBlockCollisions(entity, sweep).iterator();
+      while (shapes.hasNext()) {
+         Object next = shapes.next();
+         Intrinsics.checkNotNullExpressionValue(next, "next(...)");
+         AABB bounds = ((VoxelShape)next).bounds();
+         Intrinsics.checkNotNullExpressionValue(bounds, "bounds(...)");
+         if (mode == 0) return bounds.maxY;
+         if (bounds.maxY > box.minY) {
+            double rise = bounds.maxY - box.minY;
+            if (rise > maxRise) maxRise = rise;
          }
-
-         var16 = var7;
-         break;
       }
-
-      return var16;
+      return maxRise;
    }
 
-   private final boolean c(Level var1, Entity var2, AABB var3, Vec3 var4) {
-      int var5 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      double var11;
-      int var10000 = (var11 = var4.y - 0.0) == 0.0 ? 0 : (var11 < 0.0 ? -1 : 1);
-      if (var5 != 0) {
-         if (var10000 <= 0) {
-            AABB var7 = var3.move(0.0, -1.0E-4, 0.0);
-            short var10002 = -14901;
-            short var10003 = 16819;
-            Intrinsics.checkNotNullExpressionValue(var7, "move(...)");
-            AABB var6 = var7;
-            Iterable var8 = var1.getBlockCollisions(var2, var6);
-            var10002 = -14910;
-            var10003 = 31345;
-            Intrinsics.checkNotNullExpressionValue(var8, "getBlockCollisions(...)");
-            return CollectionsKt.any(var8);
-         }
-
-         var10000 = 0;
-      }
-
-      return (var10000 != 0);
+   private final boolean c(Level level, Entity entity, AABB box, Vec3 velocity) {
+      int mode = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      if (mode == 0) return velocity.y != 0.0;
+      if (velocity.y > 0.0) return false;
+      AABB below = box.move(0.0, -1.0E-4, 0.0);
+      Intrinsics.checkNotNullExpressionValue(below, "move(...)");
+      Iterable<VoxelShape> collisions = level.getBlockCollisions(entity, below);
+      Intrinsics.checkNotNullExpressionValue(collisions, "getBlockCollisions(...)");
+      return CollectionsKt.any(collisions);
    }
 
    @Nullable
    public final me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI l() {
-      int var1 = me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      if (var1 != 0) {
-         LocalPlayer var10000 = this.a().player;
-         if (var10000 != null) {
-            LocalPlayer var2 = var10000;
-            Vec3 var10002 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a(var2);
-            Vec3 var10003 = var2.getDeltaMovement();
-            short var10005 = -14898;
-            short var10006 = 15321;
-            Intrinsics.checkNotNullExpressionValue(var10003, "getDeltaMovement(...)");
-            return new me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(
-               var10002, var10003, var2.getYRot(), var2.getXRot(), var2.onGround()
-            );
-         }
-      }
-
-      return null;
+      if (me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k() == 0) return null;
+      LocalPlayer player = this.a().player;
+      if (player == null) return null;
+      Vec3 position = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
+      Vec3 velocity = player.getDeltaMovement();
+      Intrinsics.checkNotNullExpressionValue(velocity, "getDeltaMovement(...)");
+      return new me.octo.client.utils.player.pathfinder.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI(position, velocity, player.getYRot(), player.getXRot(), player.onGround());
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
