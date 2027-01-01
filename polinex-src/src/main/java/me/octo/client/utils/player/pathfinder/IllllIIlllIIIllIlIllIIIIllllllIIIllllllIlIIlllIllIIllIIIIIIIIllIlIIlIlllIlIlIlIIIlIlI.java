@@ -394,277 +394,74 @@ public final class IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIII
       return path;
    }
 
-   // $VF: Irreducible bytecode was duplicated to produce valid code
-   private final List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> c(
-      List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> var1
-   ) { IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var25 = null; // PX-FIX hoist
+   private final List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> c(List<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> steps) {
+      int mode = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
+      if (!llIlIIllIIllIIlIIlIlIlIIlIlllIlIlIIIIllIlllIlIllIIlIIIIIIIlIIllllIIIIlIIllIlIIIIIllll) return steps;
 
-      int var2 = IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIllllIllIIlIllIIIIIlllIIIIIIllIIlllIIlIllIIIlIlIIIlIlIIlIlIIIIlllIIlIIllIlIlIlIIll.k();
-      if (!llIlIIllIIllIIlIIlIlIlIIlIlllIlIlIIIIllIlllIlIllIIlIIIIIIIlIIllllIIIIlIIllIlIIIIIllll) {
-         return var1;
-      } else {
-         Iterable var4 = CollectionsKt.withIndex(var1);
-         int var5 = 0;
-         var var7 = new ArrayList();
-         boolean var8 = false;
-         Iterator var9 = var4.iterator();
-
-         Object var36;
-         label153: {
-            label152: {
-               while (true) {
-                  if (var9.hasNext()) {
-                     Object var10 = var9.next();
-                     IndexedValue var11 = (IndexedValue)var10;
-                     boolean var12 = false;
-                     var36 = ((IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var11.getValue())
-                        .c();
-                     if (var2 == 0) {
-                        break;
-                     }
-
-                     boolean var35;
-                     if (var36
-                        == IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                        )
-                      {
-                        var35 = IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i()
-                           .isLoaded(
-                              ((IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var11.getValue())
-                                 .a()
-                           );
-                        if (var2 != 0) {
-                           ;
-                        }
-                     } else {
-                        var35 = false;
-                     }
-
-                     if (!var35) {
-                        continue;
-                     }
-
-                     var7.add(var10);
-                     if (var2 != 0) {
-                        continue;
-                     }
-                  }
-
-                  var4 = var7;
-                  var5 = (int)((0 != 0) ? 1 : 0);
-                  var7 = new ArrayList(CollectionsKt.collectionSizeOrDefault(var4, 10));
-                  var8 = false;
-                  var9 = var4.iterator();
-                  if (!var9.hasNext()) {
-                     break label152;
-                  }
-
-                  var36 = var9.next();
-                  break;
-               }
-
-               while (true) {
-                  Object var29 = var36;
-                  var36 = var7;
-                  IndexedValue var31 = (IndexedValue)var29;
-                  if (var2 == 0) {
-                     break label153;
-                  }
-
-                  boolean var33 = false;
-                  var7.add(var31.getIndex());
-                  if (var2 == 0 || !var9.hasNext()) {
-                     break;
-                  }
-
-                  var36 = var9.next();
-               }
-            }
-
-            var36 = var7;
+      java.util.Collection<IndexedValue<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll>> loaded = new ArrayList<>();
+      for (IndexedValue<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> entry : CollectionsKt.withIndex(steps)) {
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl type = entry.getValue().c();
+         if (mode == 0) {
+            // The alternate path takes the step type into the indexed-value cast at offset 225.
+            IndexedValue<?> checked = (IndexedValue<?>)(Object)type;
+            break;
          }
-
-         List var3 = CollectionsKt.reversed((Iterable)var36);
-         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll[] var23 = new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll[]{
-            (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)CollectionsKt.first(
-               var1
-            )
-         };
-         ArrayList var21 = CollectionsKt.arrayListOf(var23);
-         var5 = 0;
-
-         label121:
-         while (true) {
-            int var37 = var5;
-            int var10001 = CollectionsKt.getLastIndex(var1) - 1;
-
-            label118:
-            while (var37 < var10001) {
-               IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var6 = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var1.get(
-                  var5
-               );
-                var25 = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var1.get(
-                  var5 + 1
-               );
-               var5++;
-               boolean var38 = this.i().isLoaded(var25.a());
-               if (var2 == 0) {
-                  return var21;
-               }
-
-               label115: {
-                  if (var2 != 0) {
-                     if (var38) {
-                        break label115;
-                     }
-
-                     var21.add(var25);
-                  }
-
-                  if (var2 != 0) {
-                     continue label121;
-                  }
-               }
-
-               ArrayList var27 = lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.a(
-                  lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI,
-                  var6.b(),
-                  var25.b(),
-                  0,
-                  4,
-                  null
-               );
-               byte var28 = 0;
-               var36 = var27.iterator();
-               short var10002 = -18172;
-               short var10003 = -19206;
-               Intrinsics.checkNotNullExpressionValue(var36, "iterator(...)");
-               Iterator var30 = (Iterator)var36;
-
-               label108:
-               while (var30.hasNext()) {
-                  var36 = var30.next();
-                  var10002 = -18145;
-                  var10003 = 6457;
-                  Intrinsics.checkNotNullExpressionValue(var36, "next(...)");
-                  Vec3 var32 = (Vec3)var36;
-                  var36 = var32.add(
-                     0.0, me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.B(), 0.0
-                  );
-                  var10002 = -18151;
-                  var10003 = -21579;
-                  Intrinsics.checkNotNullExpressionValue(var36, "add(...)");
-                  Vec3 var34 = (Vec3)var36;
-                  Iterator var13 = var3.iterator();
-
-                  label106:
-                  while (true) {
-                     var37 = ((var13.hasNext()) ? 1 : 0);
-
-                     while (var37 != 0) {
-                        int var14 = ((Number)var13.next()).intValue();
-                        var37 = var14;
-                        if (var2 != 0) {
-                           var10001 = var5;
-                           if (var2 == 0) {
-                              continue label118;
-                           }
-
-                           if (var14 <= var5) {
-                              continue label106;
-                           }
-
-                           IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var15 = (IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var1.get(
-                              var14
-                           );
-                           if (IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .b(var34, var15.b())
-                                 > IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIllIllIIIIIII
-                              && var2 != 0) {
-                              continue label106;
-                           }
-
-                           label100: {
-                              label165: {
-                                 BlockPos var16 = var15.a();
-                                 llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI var17 = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                    .a(var16, var34);
-                                 var36 = var17;
-                                 if (var2 != 0) {
-                                    if (var17.b()
-                                       != llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII
-                                       )
-                                     {
-                                       break label165;
-                                    }
-
-                                    var36 = var17;
-                                 }
-
-                                 var37 = ((Intrinsics.areEqual(
-                                    ((llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI)var36).c(),
-                                    var16
-                                 )) ? 1 : 0);
-                                 if (var2 == 0) {
-                                    break label100;
-                                 }
-
-                                 if (var37 != 0) {
-                                    var36 = BlockPos.containing(var32.x, var32.y - 0.01, var32.z);
-                                    var10002 = -18150;
-                                    var10003 = -1790;
-                                    Intrinsics.checkNotNullExpressionValue(var36, "containing(...)");
-                                    BlockPos var18 = (BlockPos)var36;
-                                    var21.add(
-                                       new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(
-                                          var18,
-                                          var32,
-                                          IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl
-                                       )
-                                    );
-                                    var21.add(var15);
-                                    var5 = var14;
-                                    var28 = 1;
-                                 }
-                              }
-
-                              var37 = var28;
-                           }
-
-                           if (var2 != 0) {
-                              if (var37 == 0) {
-                                 continue label106;
-                              }
-                              break;
-                           }
-                        }
-                     }
-
-                     if (var28 != 0) {
-                        break label108;
-                     }
-                     break;
-                  }
-               }
-
-               if (var2 != 0) {
-                  if (var28 != 0) {
-                     continue label121;
-                  }
-
-                  var21.add(var25);
-               }
-
-               if (var2 != 0) {
-                  continue label121;
-               }
-               break;
-            }
-
-            var21.add(CollectionsKt.last(var1));
-            return var21;
+         if (type == IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII && IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.i().isLoaded(entry.getValue().a())) {
+            loaded.add(entry);
          }
       }
+      Iterable<IndexedValue<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll>> candidates = loaded;
+      java.util.Collection<Integer> indices = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(candidates, 10));
+      for (IndexedValue<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> entry : candidates) {
+         indices.add(entry.getIndex());
+      }
+      List<Integer> farthestFirst = CollectionsKt.reversed(indices);
+
+      ArrayList<IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> path = CollectionsKt.arrayListOf(CollectionsKt.first(steps));
+      int current = 0;
+      while (current < CollectionsKt.getLastIndex(steps) - 1) {
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll start = steps.get(current);
+         IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll next = steps.get(current + 1);
+         current++;
+         boolean loadedNext = this.i().isLoaded(next.a());
+         if (mode == 0) return path;
+         if (!loadedNext) {
+            path.add(next);
+            continue;
+         }
+
+         ArrayList<Vec3> samples = lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.a(lIllIIlIlIlIlllllIlIIIIlIIlllllllIlllIllIIIlllIIlIIlIllllllllIlIlIlllIlIIIIllIlIIIllI.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI, start.b(), next.b(), 0, 4, null);
+         boolean linked = false;
+         Iterator<Vec3> iterator = samples.iterator();
+         Intrinsics.checkNotNullExpressionValue(iterator, "iterator(...)");
+         // At each successive simulated position, prefer the farthest visible warp ahead.
+         while (iterator.hasNext()) {
+            Vec3 feet = iterator.next();
+            Intrinsics.checkNotNullExpressionValue(feet, "next(...)");
+            Vec3 eye = feet.add(0.0, me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.B(), 0.0);
+            Intrinsics.checkNotNullExpressionValue(eye, "add(...)");
+            for (int index : farthestFirst) {
+               if (index <= current) continue;
+               IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll target = steps.get(index);
+               if (IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.b(eye, target.b()) > IIIlllIIlIIIIlIIIIIllIIIIlllIllIlIIIlllIlIlllllllllIlIIIllIIlIIlllIlIlllIllIllIIIIIII) continue;
+               BlockPos block = target.a();
+               var hit = llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(block, eye);
+               if (hit.b() != llIIlIllllIllllIlIIIlllIllllIlllIlIllIIIIlIlIlllIIIllIIlllIIllllIlllIIIllIlIIIIIIIlll.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII || !Intrinsics.areEqual(hit.c(), block)) continue;
+
+               BlockPos support = BlockPos.containing(feet.x, feet.y - 0.01, feet.z);
+               Intrinsics.checkNotNullExpressionValue(support, "containing(...)");
+               path.add(new IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll(support, feet, IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl));
+               path.add(target);
+               current = index;
+               linked = true;
+               break;
+            }
+            if (linked) break;
+         }
+         if (!linked) path.add(next);
+      }
+      path.add(CollectionsKt.last(steps));
+      return path;
    }
 
    private final boolean a(Vec3 start, Vec3 destination) {
