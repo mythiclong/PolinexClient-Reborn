@@ -1066,40 +1066,19 @@ return null;
       this.lIlIllIlIlIIlIllIlllllIlIllIlIIllIlIIIIlllIIIIlIIIIIlllIIIlIIIIlIIIIllllllIIIIllIIllI.a((int)this.IIIlIIllIIlIlIlIlllIIIIlIlIIIIlIllllllIIlllIllIlllIlIllIIllllIIIllllIIlIlIllIIIIllIll);
    }
 
-   private final void a(
-      List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> var1,
-      boolean var2
-   ) {
-      int[] var10000 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      ArrayList var4 = this.b(var1);
-      llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-         .p();
-      int[] var3 = var10000;
-      Iterable var5 = var4;
-      boolean var6 = false;
-
-      for (Object var8 : var5) {
-         String var9 = (String)var8;
-         boolean var10 = false;
-
-         try {
-            llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI
-               .a(var9, true);
-            if (var3 != null && var3 != null) {
-               continue;
-            }
+   private final void a(List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> upcoming, boolean updateAfterInput) {
+      int[] mode = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      ArrayList<String> selected = this.b(upcoming);
+      llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.p();
+      Iterable<String> keys = selected;
+      for (String key : keys) {
+         llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(key, true);
+         if (mode == null) {
             break;
-         } catch (NoWhenBranchMatchedException var12) {
-            throw (RuntimeException)a(var12);
          }
       }
-
-      try {
-         if (var2) {
-            this.d(var1);
-         }
-      } catch (NoWhenBranchMatchedException var11) {
-         throw (RuntimeException)a(var11);
+      if (updateAfterInput) {
+         this.d(upcoming);
       }
    }
 
@@ -1196,214 +1175,218 @@ return null;
       me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("sprint", false);
    }
 
-   private final ArrayList<String> b(
-      List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> param1
-   ) {
-int[] var2 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      net.minecraft.client.player.LocalPlayer var3 = var2 == null
-         ? null
-         : this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
-      if (var3 == null) {
-         var var3s = IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-         Iterable<?> var30Iterable = (Iterable<?>)param1;
-         ArrayList<Vec3> var30 = new ArrayList<Vec3>(CollectionsKt.collectionSizeOrDefault(var30Iterable, 10));
-         java.util.Collection<Vec3> var30Collection = var30;
-         for (Object var31v : var30Iterable) {
-            me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var31 = (me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var31v;
-            if (var2 == null) {
+   private final ArrayList<String> b(List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> upcoming) {
+      int[] mode = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      LocalPlayer player = mode == null ? null : this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
+      if (player == null) {
+         var selector = IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         Iterable<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> nodes = upcoming;
+         Collection<Vec3> points = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(nodes, 10));
+         for (var node : nodes) {
+            if (mode == null) {
                break;
             }
-            var30Collection.add(var31.b());
+            points.add(node.b());
          }
-         return var3s.a(var30, 1);
-      } else {
-         Vec3 var4 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)var3);
-         Iterable<?> var5Iterable = (Iterable<?>)param1;
-         ArrayList<Vec3> var5 = new ArrayList<Vec3>(CollectionsKt.collectionSizeOrDefault(var5Iterable, 10));
-         java.util.Collection<Vec3> var5Collection = var5;
-         for (Object var32v : var5Iterable) {
-            me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var32 = (me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var32v;
-            var5Collection.add(var32.b());
-         }
-         ArrayList<String> var6 = this.c(param1);
-         List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> var7 = this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-         Vec3 var8 = this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll > 0 && var7 != null ? var7.get(this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll - 1).b() : var4;
-         Vec3 var9 = null;
-         if (var7 != null) {
-            me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var33 = (me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)CollectionsKt.getOrNull(var7, this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll);
-            if (var33 != null) {
-               Vec3 var34 = var33.b();
-               if (var34 != null) {
-                  var9 = var34;
-               }
-            }
-         }
-         if (var9 == null) {
-            Vec3 var35 = (Vec3)CollectionsKt.firstOrNull(var5);
-            if (var35 == null) {
-               return var6;
-            }
-            var9 = var35;
-         }
-         Pair<Vec3, Vec3> var10 = this.a(var8, var9, param1, var4);
-         if (var10 != null) {
-            return this.e(var10.getFirst(), var10.getSecond(), var4);
-         }
-         boolean var11 = a(this, 5, 0.0, 0.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII, 6, (Object)null) && var6.contains("forward");
-         if (!var11 || var6.contains("left") || var6.contains("right")) {
-            this.IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII = 0;
-            return var6;
-         }
-         boolean var12 = !this.a(7, 1.0, -1.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
-         boolean var13 = !this.a(7, 1.0, 1.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
-         if (!var12 && !var13) {
-            return var6;
-         }
-         Vec3 var14 = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var8, var9, var4, false);
-         Vec3 var15 = var9.subtract(var8).normalize();
-         Intrinsics.checkNotNullExpressionValue(var15, "normalize(...)");
-         Vec3 var16 = var14.add(var15.scale(3.0));
-         Intrinsics.checkNotNullExpressionValue(var16, "add(...)");
-         boolean var17 = me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(var16).a() < 0.0F;
-         int var18 = this.IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII < 0 && var12 ? -1 : (this.IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII > 0 && var13 ? 1 : (var17 && var12 ? -1 : (var17 && var13 ? 1 : (var12 ? -1 : (var13 ? 1 : 0)))));
-         this.IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII = var18;
-         ArrayList<String> var19 = new ArrayList<String>(var6);
-         if (var18 < 0) {
-            var19.add("left");
-         }
-         if (var18 > 0) {
-            var19.add("right");
-         }
-         return var19;
+         return selector.a((List<Vec3>)points, 1);
       }
+
+      Vec3 position = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
+      Iterable<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> nodes = upcoming;
+      Collection<Vec3> points = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(nodes, 10));
+      for (var node : nodes) {
+         points.add(node.b());
+      }
+      ArrayList<String> selected = this.c(upcoming);
+      List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> route = this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      Vec3 start = this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll > 0 && route != null ? route.get(this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll - 1).b() : position;
+      var current = route == null ? null : CollectionsKt.getOrNull(route, this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll);
+      Vec3 end = current == null ? null : current.b();
+      if (end == null) {
+         end = CollectionsKt.firstOrNull((List<Vec3>)points);
+         if (end == null) {
+            return selected;
+         }
+      }
+      Pair<Vec3, Vec3> override = this.a(start, end, upcoming, position);
+      if (override != null) {
+         return this.e(override.getFirst(), override.getSecond(), position);
+      }
+
+      boolean blocked = a(this, 5, 0.0, 0.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII, 6, null) && selected.contains("forward");
+      if (!blocked || selected.contains("left") || selected.contains("right")) {
+         this.IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII = 0;
+         return selected;
+      }
+      boolean leftFree = !this.a(7, 1.0, -1.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
+      boolean rightFree = !this.a(7, 1.0, 1.0, true, this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
+      if (!leftFree && !rightFree) {
+         return selected;
+      }
+
+      Vec3 projected = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(start, end, position, false);
+      Vec3 direction = end.subtract(start).normalize();
+      Intrinsics.checkNotNullExpressionValue(direction, "normalize(...)");
+      Vec3 ahead = projected.add(direction.scale(3.0));
+      Intrinsics.checkNotNullExpressionValue(ahead, "add(...)");
+      boolean preferLeft = lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.c(ahead).a() < 0.0F;
+      int side;
+      if (this.IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII < 0 && leftFree) {
+         side = -1;
+      } else if (this.IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII > 0 && rightFree) {
+         side = 1;
+      } else if (preferLeft && leftFree) {
+         side = -1;
+      } else if (!preferLeft && rightFree) {
+         side = 1;
+      } else {
+         side = leftFree ? -1 : rightFree ? 1 : 0;
+      }
+      this.IIIllIllIllllIIlIIIIIIIlIlIIllIIlIlIIlIIlIllIllIIIlIIllIIlllIlIlllIlllIlIlIlIllIIIIII = side;
+      ArrayList<String> result = new ArrayList<>(selected);
+      if (side < 0) {
+         result.add("left");
+      }
+      if (side > 0) {
+         result.add("right");
+      }
+      return result;
    }
 
-   private final ArrayList<String> c(
-      List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> param1
-   ) {
-        int[] var2 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-        LocalPlayer var3 = var2 == null
-            ? null
-            : this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
-        if (var3 == null) {
-            var var3s = me.octo.client.utils.player.pathfinder.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-            Iterable<?> var3Iterable = (Iterable<?>)param1;
-            ArrayList<Vec3> var3v = new ArrayList<Vec3>(CollectionsKt.collectionSizeOrDefault(var3Iterable, 10));
-            java.util.Collection<Vec3> var3Collection = var3v;
-            for (Object var4o : var3Iterable) {
-                me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var4v = (me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)var4o;
-                if (var2 == null) {
-                    break;
-                }
-                var3Collection.add(var4v.b());
+   private final ArrayList<String> c(List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> upcoming) {
+      int[] mode = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      LocalPlayer player = mode == null ? null : this.lIIIlIIlIIIllIIIlIlllIIlllIlIlIIlIIlIIIllIlIlIIlIllIIllIlIlIIIlllIlIIIIIlIlIlIIlIlIlI.player;
+      if (player == null) {
+         var selector = IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+         Iterable<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> nodes = upcoming;
+         Collection<Vec3> points = new ArrayList<>(CollectionsKt.collectionSizeOrDefault(nodes, 10));
+         for (var node : nodes) {
+            if (mode == null) {
+               break;
             }
-            return var3s.a(var3v, 1);
-        }
-        me.octo.client.utils.player.lllllIllIlIIllIIlIllllIlIIlIlllllIlIllllIIIlIllIlllllllllIllIIlllIIIIIlIllIIllllIlllI var4 = me.octo.client.utils.player.IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.o();
-        Vec3 var5 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)var3);
-        List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> var6 = this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
-        me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var7 = var6 != null ? (me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)CollectionsKt.getOrNull(var6, this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll) : null;
-        if (var7 == null) {
-            var7 = (me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)CollectionsKt.firstOrNull(param1);
-        }
-        if (var7 == null) {
-            return new ArrayList<String>();
-        }
-        Vec3 var8 = var7.b();
-        Vec3 var9 = this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll > 0 && var6 != null ? var6.get(this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll - 1).b() : var5;
-        Pair<Vec3, Vec3> var10 = this.a(var9, var8, param1, var5);
-        if (var10 != null) {
-            return this.e((Vec3)var10.getFirst(), (Vec3)var10.getSecond(), var5);
-        }
-        double var11 = var8.subtract(var9).length();
-        Vec3 var12 = me.octo.client.utils.lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var9, var8, var5, false);
-        double var13 = RangesKt.coerceIn(var11 < 1.0E-6D ? 0.0D : var12.subtract(var9).length() / var11, 0.0D, 1.0D);
-        double var15 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(var5, var8);
-        ArrayList<Vec3> var17 = var15 < this.f() ? CollectionsKt.arrayListOf(new Vec3[]{ var8 }) : (ArrayList<Vec3>)me.octo.client.utils.lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var9, var8, 0.35D, var13);
-        boolean var18 = this.f(var9, var8, var5);
-        ArrayList<Vec3> var17v = this.a(var9, var8, var7) ? this.a(var17, var9, var8) : var17;
-        Vec3 var18v = var3.getDeltaMovement();
-        Intrinsics.checkNotNullExpressionValue(var18v, "getDeltaMovement(...)");
-        boolean var19v = this.a(var7);
-        ArrayList<Vec3> var19 = this.a(var17v, var5, var18v, var19v, var18 ? 0.0D : this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
-        me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll var22 = (me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll)CollectionsKt.getOrNull(param1, 1);
-        if (var22 != null && var22.c() != me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
-            Vec3 var22v = var3.getDeltaMovement();
-            Intrinsics.checkNotNullExpressionValue(var22v, "getDeltaMovement(...)");
-            if (this.a(var5, var22, var22v)) {
-                ArrayList<Vec3> var25 = this.a(var8, var22.b(), var22) ? this.a(CollectionsKt.arrayListOf(new Vec3[]{ var22.b() }), var8, var22.b()) : CollectionsKt.arrayListOf(new Vec3[]{ var22.b() });
-                var19.add((Vec3)CollectionsKt.first(var25));
-            }
-        }
-        boolean[] var20 = new boolean[4];
-        double var21 = Double.POSITIVE_INFINITY;
-        double var23 = var18 ? 0.0D : this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII;
-        boolean var24 = (var3.horizontalCollision || this.a(7, 1.0D, 0.0D, true, var23)) && me.octo.client.utils.player.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("forward");
-        Vec3 var26 = var3.getDeltaMovement();
-        Intrinsics.checkNotNullExpressionValue(var26, "getDeltaMovement(...)");
-        boolean var27 = var26.x * var26.x + var26.z * var26.z > 0.0064D;
-        for (boolean[] var29 : this.IllIIlIllIIIlIllIlIIlIIIIlllIIIIIIlIllIllIllIIlIIIIIlIIIlIIlllIlllIIlllIIIlIIlIlIlIII) {
-            if (var24 && !var18 && !this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl && !var29[2] && !var29[3]) {
-                continue;
-            }
-            if (var27 && var29[1]) {
-                continue;
-            }
-            Number var30 = this.a(this.a(var29), this.b(var29), 6, var23);
-            if (var30 != null && !var18 && !this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl && !var29[2] && !var29[3]) {
-                continue;
-            }
-            float var31 = var4.a();
-            if (var29[0]) {
-                if (var29[2]) { var31 -= 45.0F; }
-                if (var29[3]) { var31 += 45.0F; }
-            } else if (var29[1]) {
-                var31 -= 180.0F;
-                if (var29[2]) { var31 += 45.0F; }
-                if (var29[3]) { var31 -= 45.0F; }
-            } else {
-                if (var29[2]) { var31 -= 90.0F; }
-                if (var29[3]) { var31 += 90.0F; }
-            }
-            double var39 = 0.0D;
-            Vec3 var32 = var5.add(me.octo.client.utils.player.lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(var31).b().scale(10.0D));
-            Intrinsics.checkNotNullExpressionValue(var32, "add(...)");
-            java.util.Iterator<?> var33 = var19.iterator();
-            Intrinsics.checkNotNullExpressionValue(var33, "iterator(...)");
-            while (var33.hasNext()) {
-                Object var34v = var33.next();
-                Intrinsics.checkNotNullExpressionValue(var34v, "next(...)");
-                Vec3 var34 = (Vec3)var34v;
-                me.octo.client.utils.lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(var5, var32, var34, false, true);
-            }
-            if (!var18 && !this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl && var30 != null) {
-                var39 += (double)RangesKt.coerceAtLeast(7 - var30.intValue(), 1) * 2.0D;
-            }
-            if (var29[1]) {
-                var39 += 4.0D;
-            } else if (!var29[0] && (var29[2] || var29[3])) {
-                var39 += 1.5D;
-            }
-            boolean[] var35 = this.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI;
-            if (var35 != null && !Arrays.equals(var29, var35)) {
-                var39 += this.lllIIllIIIlIllIllIlllIIlllIIIIlIIIllIIIlIlIIlIIlIllIlllIIllIlIllllIIlIIIllllIllIlIllI;
-            }
-            if (var39 < var21) {
-                var20 = var29;
-                var21 = var39;
-                continue;
-            }
-            if (var39 < var21 + this.lIIIIIIIllIllIlIIIlllIlIIlIIllIllllIlIlIIlIIllIIllIIIlIIlllIlIIIIIlllllIllllllIIlIllI && Arrays.equals(var29, this.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI)) {
-                var20 = var29;
-            }
-        }
-        this.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI = var20;
-        ArrayList<String> var28 = new ArrayList<String>();
-        if (var20[0]) { var28.add("forward"); }
-        if (var20[1]) { var28.add("backward"); }
-        if (var20[2]) { var28.add("left"); }
-        if (var20[3]) { var28.add("right"); }
-        return var28;
+            points.add(node.b());
+         }
+         return selector.a((List<Vec3>)points, 1);
+      }
+
+      var view = IllIIlIIIIlIIIlIlIlllllIIIIlllllIlIllIllIIllIIlllIllllIIIlIIIllIIlIIIIllIlIlIIIlllIll.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.o();
+      Vec3 position = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player);
+      List<me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.IIIlIlllIlllIIIIlllIIIlIIlIlIIlIlIlIlIIIllIIIlllllllIlIlIlIIIIllllIllIllIIIlllIlIIlll> route = this.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI;
+      var current = route == null ? null : CollectionsKt.getOrNull(route, this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll);
+      if (current == null) {
+         current = CollectionsKt.firstOrNull(upcoming);
+         if (current == null) {
+            return new ArrayList<>();
+         }
+      }
+      Vec3 end = current.b();
+      Vec3 start = this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll > 0 && route != null ? route.get(this.IIIIlIIIIlllllIlIllIllIIllIIlllllIlllIllllIlIllIIIIlIIIllIIIlIllIllIIlllIIIIIIIIlllll - 1).b() : position;
+      Pair<Vec3, Vec3> override = this.a(start, end, upcoming, position);
+      if (override != null) {
+         return this.e(override.getFirst(), override.getSecond(), position);
+      }
+
+      double length = end.subtract(start).length();
+      Vec3 projected = lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(start, end, position, false);
+      double fraction = length < 1.0E-6 ? 0.0 : RangesKt.coerceIn(projected.subtract(start).length() / length, 0.0, 1.0);
+      double horizontal = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(position, end);
+      ArrayList<Vec3> samples = horizontal < this.f()
+         ? CollectionsKt.arrayListOf(new Vec3[]{end})
+         : lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(start, end, 0.35, fraction);
+
+      boolean constrained = this.f(start, end, position);
+      if (this.a(start, end, current)) {
+         samples = this.a(samples, start, end);
+      }
+      Vec3 velocity = player.getDeltaMovement();
+      Intrinsics.checkNotNullExpressionValue(velocity, "getDeltaMovement(...)");
+      ArrayList<Vec3> targets = this.a(samples, position, velocity, this.a(current), constrained ? 0.0 : this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII);
+      var next = CollectionsKt.getOrNull(upcoming, 1);
+      if (next != null && next.c() != me.octo.client.utils.player.pathfinder.IllllIIlllIIIllIlIllIIIIllllllIIIllllllIlIIlllIllIIllIIIIIIIIllIlIIlIlllIlIlIlIIIlIlI.llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.lIIIIIllIIlIlllIllIIIllllIIIIIlIlllllllIIIlIIIIllIlIllIlIIlIIllllIIlIlIIlIIlIIlIlIIII) {
+         Vec3 nextVelocity = player.getDeltaMovement();
+         Intrinsics.checkNotNullExpressionValue(nextVelocity, "getDeltaMovement(...)");
+         if (this.a(position, next, nextVelocity)) {
+            ArrayList<Vec3> extra = this.a(end, next.b(), next)
+               ? this.a(CollectionsKt.arrayListOf(new Vec3[]{next.b()}), end, next.b())
+               : CollectionsKt.arrayListOf(new Vec3[]{next.b()});
+            targets.add(CollectionsKt.first(extra));
+         }
+      }
+
+      boolean[] best = new boolean[4];
+      double bestScore = Double.POSITIVE_INFINITY;
+      double margin = constrained ? 0.0 : this.lIIIIIlIlIIIIIIlIIlIIIlIlIIIllIlIIlIlIlllIllIllIIIlIlIllIlIlIlIIIIIIIIIllIIIlIIIIllII;
+      boolean pushingForward = (player.horizontalCollision || this.a(7, 1.0, 0.0, true, margin))
+         && llIIlllIIllIlllllllIllIlIIIIllllllIlIlIIllllllIllllIIIIlIIIlllllIlllIlIIlIlIllIIIlIIl.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a("forward");
+      Vec3 motion = player.getDeltaMovement();
+      Intrinsics.checkNotNullExpressionValue(motion, "getDeltaMovement(...)");
+      boolean moving = motion.x * motion.x + motion.z * motion.z > 0.0064;
+
+      for (boolean[] keys : this.IllIIlIllIIIlIllIlIIlIIIIlllIIIIIIlIllIllIllIIlIIIIIlIIIlIIlllIlllIIlllIIIlIIlIlIlIII) {
+         if (pushingForward && !constrained && !this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl && !keys[2] && !keys[3]) {
+            continue;
+         }
+         if (moving && keys[1]) {
+            continue;
+         }
+         Integer collisionTick = this.a(this.a(keys), this.b(keys), 6, margin);
+         if (collisionTick != null && !constrained && !this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl && !keys[2] && !keys[3]) {
+            continue;
+         }
+
+         float yaw = view.a();
+         if (keys[0]) {
+            if (keys[2]) yaw -= 45.0F;
+            if (keys[3]) yaw += 45.0F;
+         } else if (keys[1]) {
+            yaw -= 180.0F;
+            if (keys[2]) yaw += 45.0F;
+            if (keys[3]) yaw -= 45.0F;
+         } else if (keys[2]) {
+            yaw -= 90.0F;
+         } else if (keys[3]) {
+            yaw += 90.0F;
+         }
+
+         double score = 0.0;
+         Vec3 axis = position.add(lIlIIIlIlIllllllIllllIIIIllIlllIIllIlllIlIIllIlllllllIllIIIIlIIIIIIIIllllIIIlllIlIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.d(yaw).b().scale(10.0));
+         Intrinsics.checkNotNullExpressionValue(axis, "add(...)");
+         Iterator<?> points = targets.iterator();
+         Intrinsics.checkNotNullExpressionValue(points, "iterator(...)");
+         while (points.hasNext()) {
+            Object point = points.next();
+            Intrinsics.checkNotNullExpressionValue(point, "next(...)");
+            score += lIIlIIlllIllIlIIIlIlIIlIlIIllllIIIIlIlIllIlllllllIIllIlllIIllIllIlIlIIllIllIlIIllIlII.IIIIlIlllllIlIlIIIlllIlIIIllIlIIIIlIllllIlllIIlllIlllllIIIlIlIllllIlllllIllIlIIlllllI.a(position, axis, (Vec3)point, false, true);
+         }
+
+         if (!constrained && !this.lIIlIlIlIllIlIIIlllIllllIllIIlllllIlIlIIlIIlIIlIIlllIlllIIllIIlllIIIIIlIIIIIlIlllllIl && collisionTick != null) {
+            score += (double)RangesKt.coerceAtLeast(7 - collisionTick.intValue(), 1) * 2.0;
+         }
+         if (keys[1]) {
+            score += 4.0;
+         } else if (!keys[0] && (keys[2] || keys[3])) {
+            score += 1.5;
+         }
+         boolean[] previous = this.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI;
+         if (previous != null && !Arrays.equals(keys, previous)) {
+            score += this.lllIIllIIIlIllIllIlllIIlllIIIIlIIIllIIIlIlIIlIIlIllIlllIIllIlIllllIIlIIIllllIllIlIllI;
+         }
+         if (score < bestScore) {
+            best = keys;
+            bestScore = score;
+         } else if (score < bestScore + this.lIIIIIIIllIllIlIIIlllIlIIlIIllIllllIlIlIIlIIllIIllIIIlIIlllIlIIIIIlllllIllllllIIlIllI && Arrays.equals(keys, this.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI)) {
+            // Keep the minimum score as the threshold for the remaining combinations.
+            best = keys;
+         }
+      }
+
+      this.IIllIlIlIIIIIIIIIlIlIlIIllllIIlllIlllIlIIIlIllIIIIIlllIIIlllIIIIllIlIlllIlIIllIIIlIlI = best;
+      ArrayList<String> result = new ArrayList<>();
+      if (best[0]) result.add("forward");
+      if (best[1]) result.add("backward");
+      if (best[2]) result.add("left");
+      if (best[3]) result.add("right");
+      return result;
    }
 
    private final Pair<Vec3, Vec3> a(
