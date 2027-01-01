@@ -336,89 +336,62 @@ public final class WalkController {
       return false;
    }
 
-   private final boolean a(
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> param1
-   ) {
-      int[] var2 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var2 != null && this.cursor == 0) {
-         return true;
-      }
+   private final boolean isSegmentNearlyComplete(List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> path) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      if (mode != null && this.cursor == 0) return true;
 
-      // At offset 40 the null branch leaves this on the stack for checkcast.
-      Object prior = var2 == null ? this : param1.get(this.cursor - 1);
-      Vec3 var3 = ((me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode)prior).getPoint();
-      Vec3 var4 = param1.get(this.cursor).getPoint();
-
-      LocalPlayer var5;
-
-      try {
-         var5 = this.client.player;
-         if (var5 == null) {
-            return false;
-         }
-      } catch (NoWhenBranchMatchedException var7) {
-         throw (RuntimeException)forwardFailure(var7);
-      }
-
-      try {
-         return this.a(var3, var4, me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)var5)) >= 0.8;
-      } catch (NoWhenBranchMatchedException var6) {
-         throw (RuntimeException)forwardFailure(var6);
-      }
+      // The alternate branch casts the controller itself at offset 40.
+      Object previous = mode == null ? this : path.get(this.cursor - 1);
+      Vec3 start = ((me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode)previous).getPoint();
+      Vec3 end = path.get(this.cursor).getPoint();
+      LocalPlayer player = this.client.player;
+      if (player == null) return false;
+      return this.horizontalProgress(start, end, me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player)) >= 0.8;
    }
 
    private final double proximityRadius() {
       return 1.65;
    }
 
-   private final double a(Vec3 param1, Vec3 param2, Vec3 param3) {
-      int[] var4 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      double var5 = param2.x - param1.x;
-      double var7 = param2.z - param1.z;
-      double var9 = param3.x - param1.x;
-      double var11 = param3.z - param1.z;
-      double var13 = var5 * var5 + var7 * var7;
-      if (var4 == null) {
-         return var13 / 1.0E-6;
+   private final double horizontalProgress(Vec3 start, Vec3 end, Vec3 position) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      double dx = end.x - start.x;
+      double dz = end.z - start.z;
+      double offsetX = position.x - start.x;
+      double offsetZ = position.z - start.z;
+      double lengthSquared = dx * dx + dz * dz;
+      if (mode == null) return lengthSquared / 1.0E-6;
+      if (lengthSquared < 1.0E-6) {
+         return me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(position, end) <= this.proximityRadius() ? 1.0 : 0.0;
       }
-      if (var13 < 1.0E-6) {
-         return me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(param3, param2) <= this.proximityRadius() ? 1.0 : 0.0;
-      }
-      return (var9 * var5 + var11 * var7) / var13;
+      return (offsetX * dx + offsetZ * dz) / lengthSquared;
    }
 
-   private final double b(Vec3 var1, Vec3 var2, Vec3 var3) {
-      double var4 = RangesKt.coerceIn(this.a(var1, var2, var3), 0.0, 1.0);
-      double var6 = var1.x + (var2.x - var1.x) * var4;
-      double var8 = var1.z + (var2.z - var1.z) * var4;
-      double var10 = var3.x - var6;
-      double var12 = var3.z - var8;
-      return Math.sqrt(var10 * var10 + var12 * var12);
+   private final double distanceToSegmentXZ(Vec3 start, Vec3 end, Vec3 position) {
+      double progress = RangesKt.coerceIn(this.horizontalProgress(start, end, position), 0.0, 1.0);
+      double nearestX = start.x + (end.x - start.x) * progress;
+      double nearestZ = start.z + (end.z - start.z) * progress;
+      double dx = position.x - nearestX;
+      double dz = position.z - nearestZ;
+      return Math.sqrt(dx * dx + dz * dz);
    }
 
-   private final boolean a(Vec3 param1, Vec3 param2, LocalPlayer param3, Vec3 param4, double param5) {
-      int[] var7 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      Vec3 var8 = new Vec3(param3.xo, param3.yo, param3.zo);
-      double var9 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(var8, param4);
-      if (var7 != null) {
-         if (var9 < 0.05) {
-            return false;
-         }
-         var9 = this.a(param1, param2, var8);
+   private final boolean hasCrossedNode(Vec3 start, Vec3 end, LocalPlayer player, Vec3 position, double radius) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      Vec3 previous = new Vec3(player.xo, player.yo, player.zo);
+      double before = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(previous, position);
+      if (mode != null) {
+         if (before < 0.05) return false;
+         before = this.horizontalProgress(start, end, previous);
       }
 
-      double var11 = this.a(param1, param2, param4);
-      if (var7 == null) {
-         // The original returns the low bit of dcmpg on this branch.
-         return var11 != var9;
-      }
-      if (var11 <= var9 || var11 < 0.9) {
-         return false;
-      }
-
-      boolean var13 = this.b(param1, param2, param4) <= param5 + 0.45;
-      boolean var14 = this.b(var8, param4, param2) <= param5;
-      return var13 || var14;
+      double now = this.horizontalProgress(start, end, position);
+      // On the alternate branch ireturn consumes the low bit of dcmpg.
+      if (mode == null) return now != before;
+      if (now <= before || now < 0.9) return false;
+      boolean nearPath = this.distanceToSegmentXZ(start, end, position) <= radius + 0.45;
+      boolean crossedEnd = this.distanceToSegmentXZ(previous, position, end) <= radius;
+      return nearPath || crossedEnd;
    }
 
    private final boolean ignoreHeight(me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode node) {
@@ -443,106 +416,84 @@ public final class WalkController {
       return reachableDefault(this, start, destination, velocity, 0, 0.0, 0.0, this.ignoreHeight(origin), 0.0, 184, null);
    }
 
-   private final boolean a(
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> param1,
-      Vec3 param2
-   ) {
-      int[] var3 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (var3 != null && this.cursor >= CollectionsKt.getLastIndex(param1)) {
-         return false;
-      }
-      LocalPlayer var4 = this.client.player;
-      if (var4 == null) {
-         return false;
-      }
-      me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode var5 = param1.get(this.cursor);
-      me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode var6 = param1.get(this.cursor + 1);
-      if (var5.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP
-         || var3 != null && var6.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
+   private final boolean canAdvanceFromStall(List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> path, Vec3 position) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      if (mode != null && this.cursor >= CollectionsKt.getLastIndex(path)) return false;
+      LocalPlayer player = this.client.player;
+      if (player == null) return false;
+
+      me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode current = path.get(this.cursor);
+      me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode next = path.get(this.cursor + 1);
+      if (current.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP
+            || mode != null && next.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
          return false;
       }
 
-      Vec3 var7 = var5.getPoint();
-      double var8 = this.proximityRadius();
-      boolean var10 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(param2, var7) <= var8 + 0.4;
-      boolean var11 = false;
-      if (var3 == null || this.cursor > 0) {
-         // As at offset 40 in a(List), the null branch casts this at offset 228.
-         Object prior = var3 == null ? this : param1.get(this.cursor - 1);
-         Vec3 var12 = ((me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode)prior).getPoint();
-         var11 = this.a(var12, var7, param2) >= 0.65 && this.b(var12, var7, param2) <= var8 + 0.4;
+      Vec3 endpoint = current.getPoint();
+      double radius = this.proximityRadius();
+      boolean nearby = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(position, endpoint) <= radius + 0.4;
+      boolean alongSegment = false;
+      if (mode == null || this.cursor > 0) {
+         // A null guard leaves the controller itself for checkcast at 228.
+         Object previous = mode == null ? this : path.get(this.cursor - 1);
+         Vec3 start = ((me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode)previous).getPoint();
+         alongSegment = this.horizontalProgress(start, endpoint, position) >= 0.65
+               && this.distanceToSegmentXZ(start, endpoint, position) <= radius + 0.4;
       }
-      if (!var10 && !var11) {
-         return false;
-      }
-      Vec3 var13 = var4.getDeltaMovement();
-      Intrinsics.checkNotNullExpressionValue(var13, "getDeltaMovement(...)");
-      return this.canReachNode(param2, var6, var13);
+      if (!nearby && !alongSegment) return false;
+      Vec3 velocity = player.getDeltaMovement();
+      Intrinsics.checkNotNullExpressionValue(velocity, "getDeltaMovement(...)");
+      return this.canReachNode(position, next, velocity);
    }
 
-   private final int b(
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> param1,
-      Vec3 param2
-   ) {
-      int[] var3 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      int size = param1.size();
-      if (var3 == null) {
-         return size;
-      }
-      if (size <= 1) {
-         return 0;
-      }
-      LocalPlayer var4 = this.client.player;
-      if (var4 == null) {
-         return 0;
-      }
-      int var5 = 0;
-      double var6 = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(param2, param1.get(0).getPoint());
-      int var9 = CollectionsKt.getLastIndex(param1);
-      for (int var8 = 0; var8 < var9; var8++) {
-         Vec3 var10 = param1.get(var8).getPoint();
-         Vec3 var11 = param1.get(var8 + 1).getPoint();
-         double var12 = this.a(var10, var11, param2);
-         double var14 = this.b(var10, var11, param2);
-         double var16 = var12 < 0.0 ? -var12 * 4.0 : (var12 > 1.0 ? (var12 - 1.0) * 4.0 : 0.0);
-         double var18 = var4.onGround() ? 0.0 : Math.abs(param2.y - var11.y) * 0.15;
-         double var20 = var14 + var16 + var18;
-         if (var20 < var6) {
-            var6 = var20;
-            var5 = var12 > 0.15 ? var8 + 1 : var8;
+   private final int selectJoinIndex(List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> path, Vec3 position) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      int size = path.size();
+      if (mode == null) return size;
+      if (size <= 1) return 0;
+      LocalPlayer player = this.client.player;
+      if (player == null) return 0;
+
+      int bestIndex = 0;
+      double bestScore = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(position, path.get(0).getPoint());
+      int last = CollectionsKt.getLastIndex(path);
+      for (int i = 0; i < last; i++) {
+         Vec3 start = path.get(i).getPoint();
+         Vec3 end = path.get(i + 1).getPoint();
+         double progress = this.horizontalProgress(start, end, position);
+         double distance = this.distanceToSegmentXZ(start, end, position);
+         double outside = progress < 0.0 ? -progress * 4.0 : (progress > 1.0 ? (progress - 1.0) * 4.0 : 0.0);
+         double height = player.onGround() ? 0.0 : Math.abs(position.y - end.y) * 0.15;
+         double score = distance + outside + height;
+         if (score < bestScore) {
+            bestScore = score;
+            bestIndex = progress > 0.15 ? i + 1 : i;
          }
       }
-      if (var5 <= 0) {
-         return 0;
+      if (bestIndex <= 0) return 0;
+
+      // Joining the path farther ahead may never skip a required teleport.
+      int index = 0;
+      for (me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode step : path.subList(0, bestIndex + 1)) {
+         if (step.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) return index;
+         index++;
       }
-      List<me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode> var22 = param1.subList(0, var5 + 1);
-      int var24 = 0;
-      for (me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode var25 : var22) {
-         if (var25.getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
-            return var24;
-         }
-         var24++;
-      }
-      if (param1.get(var5).getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
-         me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode selected = param1.get(var5);
-         Vec3 var26 = var4.getDeltaMovement();
-         Intrinsics.checkNotNullExpressionValue(var26, "getDeltaMovement(...)");
-         if (!this.canReachNode(param2, selected, var26)) {
-            for (int var27 = var5 - 1; var27 >= 0; var27--) {
-               if (param1.get(var27).getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
-                  return var27;
-               }
-               me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode previous = param1.get(var27);
-               Vec3 var28 = var4.getDeltaMovement();
-               Intrinsics.checkNotNullExpressionValue(var28, "getDeltaMovement(...)");
-               if (this.canReachNode(param2, previous, var28)) {
-                  return var27;
-               }
+      if (path.get(bestIndex).getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) {
+         me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode selected = path.get(bestIndex);
+         Vec3 velocity = player.getDeltaMovement();
+         Intrinsics.checkNotNullExpressionValue(velocity, "getDeltaMovement(...)");
+         if (!this.canReachNode(position, selected, velocity)) {
+            for (int i = bestIndex - 1; i >= 0; i--) {
+               if (path.get(i).getType() == me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP) return i;
+               me.octo.client.utils.player.pathfinder.PackedPathfinder.ExecutionNode earlier = path.get(i);
+               Vec3 retryVelocity = player.getDeltaMovement();
+               Intrinsics.checkNotNullExpressionValue(retryVelocity, "getDeltaMovement(...)");
+               if (this.canReachNode(position, earlier, retryVelocity)) return i;
             }
             return 0;
          }
       }
-      return RangesKt.coerceIn(var5, 0, CollectionsKt.getLastIndex(param1));
+      return RangesKt.coerceIn(bestIndex, 0, CollectionsKt.getLastIndex(path));
    }
 
    private final boolean a(
@@ -1917,8 +1868,8 @@ return true;
       }
       if (instance.cursor > 0) {
          Vec3 prevPos = list.get(instance.cursor - 1).getPoint();
-         double d13 = instance.a(prevPos, pos, entityPos);
-         double d15 = instance.b(prevPos, pos, entityPos);
+         double d13 = instance.horizontalProgress(prevPos, pos, entityPos);
+         double d15 = instance.distanceToSegmentXZ(prevPos, pos, entityPos);
          if (instance.slippery
             && instance.cursor < CollectionsKt.getLastIndex(list)
             && current.getType() != me.octo.client.utils.player.pathfinder.PackedPathfinder.StepType.ETHERWARP
@@ -1941,7 +1892,7 @@ return true;
          if (d13 >= 0.92 && d15 <= d9) {
             return true;
          }
-         if (instance.a(prevPos, pos, player, entityPos, d9)) {
+         if (instance.hasCrossedNode(prevPos, pos, player, entityPos, d9)) {
             return true;
          }
          if (d13 > 1.0
@@ -1974,7 +1925,7 @@ return true;
             && b15
             && instance.reachableFromRest(current, entityPos)
             && instance.reachableFromRest(next, entityPos)
-            && instance.b(pos, nextPos, entityPos) <= d9 + 0.5) {
+            && instance.distanceToSegmentXZ(pos, nextPos, entityPos) <= d9 + 0.5) {
             return true;
          }
       }
@@ -1985,12 +1936,12 @@ return true;
       if (index >= 1 && index < 3) {
          Vec3 prevPos = list.get(instance.cursor - 1).getPoint();
          Vec3 herePos = list.get(instance.cursor).getPoint();
-         if (d < d9 && instance.a(prevPos, herePos, me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player)) >= 0.9) {
+         if (d < d9 && instance.horizontalProgress(prevPos, herePos, me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player)) >= 0.9) {
             return true;
          }
          return d < 0.5;
       } else {
-         if (d < d9 && instance.a(list)) {
+         if (d < d9 && instance.isSegmentNearlyComplete(list)) {
             return true;
          }
          return d < 1.0;
@@ -2141,7 +2092,7 @@ return true;
       this.stopped = false;
       this.hasInstalledRoute = true;
       this.route = prefetchedPath;
-      this.cursor = this.b(prefetchedPath, var17);
+      this.cursor = this.selectJoinIndex(prefetchedPath, var17);
       this.resetLookahead(0);
       return true;
    }
@@ -2159,15 +2110,20 @@ return true;
       me.octo.client.utils.IIIlIIIIlIlIIllIIIIIlIlllIIIIlllIllllIllllIllllIIllllIlIIIlIlIIIIIIlllIIIlllIllIIIlII.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(() -> computeAndInstallRoute(generation, this, debug, start, destination));
    }
 
-   private final void c(Vec3 param1) {
-      int[] var2 = IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
-      if (me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(param1, this.lastMovementPos) > 1.0) {
-         this.movementTimer.f();
-         this.lastMovementPos = param1;
+   private final void updateProgressTimers(Vec3 position) {
+      int[] mode = me.octo.client.IllIllllIlIllIIIlIlIlIllllllllIlIlIIllIIIIIllllIIlllIllIlIlIIIIIlIlllIlllIllIIlllllll.l();
+      double distance = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.a(position, this.lastMovementPos);
+      if (mode != null) {
+         if (distance > 1.0) {
+            this.movementTimer.f();
+            this.lastMovementPos = position;
+         }
+         distance = me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(position, this.lastHorizontalPos);
       }
-      if (me.octo.client.utils.IlIIIllIllIIIIIIIIllIIIIIlIlIIIlIllIlllIlIlIlIIIllIlIIIlIIlIlIllIllIIlllIlllIllllIlIl.IIIIIIIIIllIlIllIIllIlIIIllIllIlIlIIIllllIlllIIlIllIIlllIIIIIIllIIlllIIIIlIIllIIlllIl.c(param1, this.lastHorizontalPos) > 1.0) {
+      // The alternate branch reuses the three-dimensional comparison.
+      if (distance > 1.0) {
          this.stallTimer.f();
-         this.lastHorizontalPos = param1;
+         this.lastHorizontalPos = position;
       }
    }
 
@@ -2216,7 +2172,7 @@ return true;
          }
 
          var var10 = me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity) var9);
-         var var12 = param1.b(var8, var10);
+         var var12 = param1.selectJoinIndex(var8, var10);
          var var13 = param1.a(var8, var12, var10);
          if (var7 == null) return Unit.INSTANCE;
          var var14 = param1.route;
@@ -2307,7 +2263,7 @@ return true;
                   }
                }
                controller.cursor = Math.max(controller.cursor,
-                  controller.b(path, me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player)));
+                  controller.selectJoinIndex(path, me.octo.client.utils.player.IIlllIlIIIlllllllIIlllllIIIlIIllIIlllIlllllIIlIllllIIlllIIllllIIlIlIllllIllIlllllIlll.a((Entity)player)));
             }
          }
          controller.routeActive = true;
@@ -3378,7 +3334,7 @@ return true;
          this.stop();
          return;
       }
-      this.c(vec);
+      this.updateProgressTimers(vec);
       if (this.tryShortcut(list, vec)) {
          node = list.get(this.cursor);
       }
@@ -3398,7 +3354,7 @@ return true;
          }
       }
       if (this.stallTimer.a((Number)this.stallAdvanceDelayMs)) {
-         if (this.a(list, vec)) {
+         if (this.canAdvanceFromStall(list, vec)) {
             if (this.advanceCursor(list)) {
                this.stallTimer.f();
             }
