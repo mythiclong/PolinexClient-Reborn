@@ -34,6 +34,7 @@ public final class RouteRegression {
     private static final String GHOST_MOVEMENT = "e97c821f98956a435ca3bd7a6bb8c7a3d391b6f341dc8d733b41e606d166ad59";
     private static final String GHOST_STEERING = "fb22ba46923c0579fe8b382d529740f0dbae08c2f2b73d3bf9f5db10df638371";
     private static final String MACRO_STUCK = "e01e7a9c5de9163cf41eafb57416a7d1f525085f8e123b046c54f7fc844af514";
+    private static final String GLACITE_AREA = "ebf8090ccf5ebf36a55ee28101715fa3c7eec6b0d6255b0df0d441954086a08d";
     private static final String TRACEBACK = "43f26890f46e4128f2db28713d8e4c35bc86a64611faab89f55e051bbd6acca3";
     private static final String NEIGHBOR = "d2d0efdd234ebb8a16086de9414228f26df69b18092c7d0b36094d8b254d2c47";
     private static final String SNOW = "4f228696110e1125539d8b9e7155500dffe28ecaa6a238fe94f795094dd8460c";
@@ -252,6 +253,11 @@ public final class RouteRegression {
         boolean monitorOk = monitor.cases() == 983 && monitor.ticks() == 9610 && monitor.samples() == 6039
                 && monitor.callbacks() == 1499 && monitor.stops() == 443 && monitor.failures() == 7
                 && monitor.thrown() == 73 && MACRO_STUCK.equals(monitor.sha256());
-        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk) throw new AssertionError("Route behavior diverged from the recorded reference");
+        var points = GlaciteAreaProbe.compare(archive, null);
+        OUTPUT.println("GlaciteArea cases=" + points.cases() + " sha256=" + points.sha256());
+        boolean areaPoint = points.cases() == 3342 && points.written() == 1732 && points.transfers() == 702
+                && points.scores() == 10174 && points.injected() == 226 && points.invalid() == 586
+                && GLACITE_AREA.equals(points.sha256());
+        if (!miner || !walk || !profiles || !ahead || !ticks || !heights || !neighbors || !traceback || !primary || !powder || !glacite || !reachability || !notifications || !follower || !repath || !ghostPrefetch || !ghostTarget || !dwarvenDispatch || !commissionRoute || !strafe || !rotationRead || !powderRouteOk || !powderChoiceOk || !commissionPick || !commissionOre || !miningFeedback || !commissionCompletion || !ghostMovement || !ghostSteering || !monitorOk || !areaPoint) throw new AssertionError("Route behavior diverged from the recorded reference");
     }
 }
